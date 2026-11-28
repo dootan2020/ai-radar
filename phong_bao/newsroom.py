@@ -49,55 +49,6 @@ from .search import (READABLE_PER_STORY, RUNNERS as SEARCH_RUNNERS, SearchBudget
                      search as same_event_search, split_trusted, trusted_publishers)
 
 DESKS = ("intake", "reporter", "editor", "checker", "writer", "chief")
-CODEX_CHECKER_MODEL = "gpt-6-astra"
-CODEX_CHECKER_EXPIRES_AT = datetime(2026, 11, 28, 9, tzinfo=timezone.utc)
-SAME_BOAT_CHECKER_MARKER = f"same-boat checker: codex ({CODEX_CHECKER_MODEL})"
-SAME_BOAT_SCORER_MARKER = f"same-boat scorer: codex ({CODEX_CHECKER_MODEL})"
-
-
-def _codex_checker_profile(tools, discovery):
-    """Return a separate checker model only when no independent checker is eligible."""
-    if providers("kiem-chung", tools, discovery, boat_exclude={"codex"}, desk="checker"):
-        return None
-    codex = next((tool for tool in providers("bien-tap", tools, discovery, desk="editor")
-                  if tool.get("boat") == "codex" and tool.get("runner") == "batch-cli"), None)
-    if not codex or "kiem-chung" not in codex["capabilities"]:
-        return None
-    argv = codex.get("argv", [])
-    if "--model" not in argv:
-        return None
-    index = argv.index("--model") + 1
-    if index >= len(argv) or not isinstance(argv[index], str) or argv[index] == CODEX_CHECKER_MODEL:
-        return None
-    checker_argv = list(argv)
-    checker_argv[index] = CODEX_CHECKER_MODEL
-    return {**codex, "argv": checker_argv, "model": CODEX_CHECKER_MODEL}
-
-
-def _codex_scorer_profile(tools, discovery, excluded, writer_models):
-    """Grant the same-boat scorer only while no independent scorer can read the prose."""
-    if (not discovery.get("codex_checker_exception")
-            or datetime.now(timezone.utc) >= CODEX_CHECKER_EXPIRES_AT or "codex" not in excluded
-            or not isinstance(writer_models, (list, set, tuple)) or not writer_models
-            or not all(isinstance(model, str) and model for model in writer_models)
-            or CODEX_CHECKER_MODEL in writer_models):
-        return None
-    if any(tool.get("runner") in {"batch-cli", "gemini-api"}
-           for tool in providers("kiem-chung", tools, discovery, boat_exclude=excluded, desk="scorer")):
-        return None
-    codex = next((tool for tool in providers("bien-tap", tools, discovery, desk="writer")
-                  if tool.get("boat") == "codex" and tool.get("runner") == "batch-cli"), None)
-    if not codex or "kiem-chung" not in codex["capabilities"]:
-        return None
-    argv = codex.get("argv", [])
-    if "--model" not in argv:
-        return None
-    index = argv.index("--model") + 1
-    if index >= len(argv):
-        return None
-    scorer_argv = list(argv)
-    scorer_argv[index] = CODEX_CHECKER_MODEL
-    return {**codex, "argv": scorer_argv, "model": CODEX_CHECKER_MODEL}
 # The writer ("Người viết") only drafts stories published within this many hours
 # of the snapshot; older stories are never backfilled. Set
 # PHONG_BAO_WRITER_WINDOW_HOURS to change it, or to 0 to turn the writer off.
@@ -851,43 +802,24 @@ def _checker(stories, intake, reporter, editor, tools, discovery, runner, raw_di
                 {"id": story["id"], "title": story["title"], "claims": editor[story["id"]]["claims"],
                  "source_url": reporter[story["id"]]["selected_url"],
                  "cited_paragraphs": cited_paragraphs(reporter[story["id"]]["source_text"], story["title"], editor[story["id"]]["claims"])})
-    replies, usage, same_boat_ids, same_boat_profiles = {}, [], set(), {}
-
-    def note_same_boat(replies, events):
-        same_boat_ids.update(sid for sid, row in replies.items() if row.get("provider") == "codex")
-        same_boat_ids.update(sid for event in events if event.get("provider") == "codex"
-                             and (event.get("event") != "budget_exhausted" or event.get("attempted"))
-                             for sid in event.get("ids", []))
+    replies, usage = {}, []
 
     for boat, payload in payload_by_boat.items():
-        same_boat_profile = (_codex_checker_profile(tools, discovery)
-                             if boat == "codex" and discovery.get("codex_checker_exception") else None)
-        same_boat_profiles[boat] = same_boat_profile
-        checker_tools = [same_boat_profile] if same_boat_profile else tools
-        excluded = () if same_boat_profile else {boat}
-        group_replies, group_usage = _agent_desk("checker", payload, CHECKER_PROMPT, "kiem-chung", checker_tools, discovery, runner,
-                                                 boat_exclude=excluded, raw_dir=raw_dir, require_success=False, deadline=deadline, call_timeout=call_timeout)
-        if same_boat_profile:
-            note_same_boat(group_replies, group_usage)
+        group_replies, group_usage = _agent_desk("checker", payload, CHECKER_PROMPT, "kiem-chung", tools, discovery, runner,
+                                                 boat_exclude={boat}, raw_dir=raw_dir, require_success=False, deadline=deadline, call_timeout=call_timeout)
         replies.update(group_replies)
         usage.extend(group_usage)
 
     def invalid_reply(row, boat):
-        distinct_model = (row is not None and row.get("id") in same_boat_ids
-                          and row.get("model") == CODEX_CHECKER_MODEL)
-        return not validate_checker_reply(row, None if distinct_model else boat)
+        return not validate_checker_reply(row, boat)
 
     for boat, payload in payload_by_boat.items():
         retry_payload = [item for item in payload if invalid_reply(replies.get(item["id"]), boat)
                          and not (replies.get(item["id"]) or {}).get("model_failure")]
         if retry_payload:
-            same_boat_profile = same_boat_profiles[boat]
             retry, retry_usage = _agent_desk("checker", retry_payload, CHECKER_PROMPT, "kiem-chung",
-                                             [same_boat_profile] if same_boat_profile else tools,
-                                             discovery, runner, boat_exclude=() if same_boat_profile else {boat}, raw_dir=raw_dir,
+                                             tools, discovery, runner, boat_exclude={boat}, raw_dir=raw_dir,
                                              require_success=False, deadline=deadline, call_timeout=call_timeout)
-            if same_boat_profile:
-                note_same_boat(retry, retry_usage)
             replies.update(retry)
             usage.extend(retry_usage)
     budget_exhausted = any(row.get("event") == "budget_exhausted" for row in usage)
@@ -927,8 +859,6 @@ def _checker(stories, intake, reporter, editor, tools, discovery, runner, raw_di
                            "checker_invalid" if invalid else reason, "invalid_response": invalid,
                            "skip_reason": skip_reason,
                            "provider": row.get("provider") if row else None, "boat": row.get("boat") if row else None}
-        if story["id"] in same_boat_ids:
-            out_row["same_boat_checker"] = True
         validate_checker_output(out_row)
         output[story["id"]] = out_row
     return output, usage
@@ -1633,7 +1563,7 @@ def _writer(stories, intake, reporter, editor, articles, tools, discovery, runne
     return output, usage
 
 
-def _score_prose(packets, boats, tools, discovery, runner, *, writer_models=None, raw_dir=None, deadline=None,
+def _score_prose(packets, boats, tools, discovery, runner, *, raw_dir=None, deadline=None,
                  call_timeout=None, record_as="scorer"):
     """Verdicts for scorer packets (ID -> packet); returns (verdicts, events).
 
@@ -1644,21 +1574,15 @@ def _score_prose(packets, boats, tools, discovery, runner, *, writer_models=None
     for sid in packets:
         groups.setdefault(tuple(sorted(boat for boat in boats[sid] if isinstance(boat, str) and boat)), []).append(sid)
     verdicts, events = {}, []
-    writer_models = writer_models or {}
     for excluded, sids in groups.items():
         replies = {}
         independent = [tool for tool in providers("kiem-chung", tools, discovery, boat_exclude=excluded, desk="scorer")
                        if tool.get("runner") in {"batch-cli", "gemini-api"}]
-        profiles = ({sid: _codex_scorer_profile(tools, discovery, excluded, writer_models.get(sid)) for sid in sids}
-                    if not independent else {})
-        eligible = [sid for sid, profile in profiles.items() if profile]
-        scorer_profile = profiles[eligible[0]] if eligible else None
-        if excluded and (independent or scorer_profile):
+        if excluded and independent:
             try:
-                call_ids = sids if independent else eligible
-                replies, batches = _agent_desk("scorer", [packets[sid] for sid in call_ids], SCORER_PROMPT, "kiem-chung",
-                                               tools if independent else [scorer_profile], discovery, runner,
-                                               boat_exclude=excluded if independent else (), raw_dir=raw_dir,
+                replies, batches = _agent_desk("scorer", [packets[sid] for sid in sids], SCORER_PROMPT, "kiem-chung",
+                                               tools, discovery, runner,
+                                               boat_exclude=excluded, raw_dir=raw_dir,
                                                require_success=False, deadline=deadline, call_timeout=call_timeout,
                                                record_as=record_as, batch_size=SCORER_BATCH_SIZE)
                 events.extend({"desk": record_as, **event} for event in batches)
@@ -1669,9 +1593,7 @@ def _score_prose(packets, boats, tools, discovery, runner, *, writer_models=None
         elif excluded:
             events.append({"desk": record_as, "event": "scorer_unavailable", "ids": sids})
         for sid in sids:
-            verdicts[sid] = verdict(packets[sid], replies.get(sid), excluded,
-                                    same_boat_model=scorer_profile["model"] if scorer_profile and sid in eligible else None,
-                                    writer_models=writer_models.get(sid))
+            verdicts[sid] = verdict(packets[sid], replies.get(sid), excluded)
     return verdicts, events
 
 
@@ -1695,7 +1617,6 @@ def _scoring_stage(finals, inputs_by_id, evidence_by_id, tools, discovery, runne
 
     verdicts, events = _score_prose({sid: packet(sid, row) for sid, row in written.items()},
                                     {sid: row["boats"] for sid, row in written.items()}, tools, discovery, runner,
-                                    writer_models={sid: row["models"] for sid, row in written.items()},
                                     raw_dir=raw_dir, deadline=score_deadline, call_timeout=call_timeout)
     usage.extend(events)
     failed = [sid for sid, result in verdicts.items() if result["state"] == "failed" and sid in inputs_by_id]
@@ -1731,7 +1652,6 @@ def _scoring_stage(finals, inputs_by_id, evidence_by_id, tools, discovery, runne
     if revised:
         again, events = _score_prose({sid: packet(sid, row) for sid, row in revised.items()},
                                      {sid: row["boats"] for sid, row in revised.items()}, tools, discovery, runner,
-                                     writer_models={sid: row["models"] for sid, row in revised.items()},
                                      raw_dir=raw_dir, deadline=score_deadline, call_timeout=call_timeout,
                                      record_as="rescorer")
         usage.extend(events)
@@ -1810,8 +1730,6 @@ def _chief(stories, intake, reporter, editor, checker, now, writer=None):
             tier_capped = True
             degradations.append("top tier needs four to eight verified key points")
         scored_row = writer.get(sid)
-        same_boat_score = (isinstance(scored_row, dict) and isinstance(scored_row.get("score"), dict)
-                           and scored_row["score"].get("same_boat_exception") == "codex-different-model")
         written = scored_row
         written = written if not gate and validate_writer_output(written) and written["written"] else None
         out_row = {"id": sid, "decision": "hold" if gate else "publish",
@@ -1820,9 +1738,7 @@ def _chief(stories, intake, reporter, editor, checker, now, writer=None):
                        "round": gate[0] if gate else "chief", "reason": gate[1] if gate else "; ".join(degradations) if degradations else "news and claims checked",
                        "importance_tier": tier, "tier_capped": tier_capped,
                         "summary": summary if not gate else "none",
-                        "degradation_reasons": (degradations if not gate else []) +
-                        ([SAME_BOAT_CHECKER_MARKER] if checker[sid].get("same_boat_checker") else []) +
-                        ([SAME_BOAT_SCORER_MARKER] if same_boat_score else []),
+                        "degradation_reasons": degradations if not gate else [],
                        "use_original_title": use_original_title,
                        "source_url": reporter[sid]["selected_url"] or story.get("url"),
                        "key_points": supported if not gate and summary != "none" else [],
