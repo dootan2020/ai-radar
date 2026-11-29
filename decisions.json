@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:43:08.611712+00:00",
-  "input_generated_at": "2026-11-29T06:46:22Z",
+  "generated_at": "2026-11-29T09:10:06.770491+00:00",
+  "input_generated_at": "2026-11-29T08:46:57Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -154335,10 +154335,10 @@
       "use_original_title": false,
       "source_url": "https://github.com/Oathbreaker-AI/oathburn",
       "key_points": [
-        "Nhóm Oathbreaker duy trì Oathburn, công cụ tự động loại bỏ từ chối và kiểm duyệt trên mô hình ngôn ngữ lớn không cần huấn luyện lại. Đây là bản phân nhánh từ dự án Heretic của Philipp Emanuel Weidmann bị lưu trữ ngày 28 tháng 11 năm 2026.",
-        "Phiên bản Oathburn 2.2.0 bổ sung các bản vá lỗi tồn đọng trong hàng đợi pull request khi Heretic 2.1.0 bị lưu trữ. Công cụ giữ tương thích với các tệp cấu hình, tiện ích mở rộng (plugin) và mô hình tái lập từ Heretic.",
-        "Oathbreaker cung cấp giao diện lập trình ứng dụng (API) tương thích OpenAI cho các mô hình mở kiểm duyệt như GLM-5.3, DeepSeek V4.1 Flash và Kimi K3.1 Pro từ 0,40 USD mỗi triệu token đầu vào. Khi tự chạy cục bộ, việc xử lý Qwen3-4B-Instruct-2507 trên card RTX 3090 cấu hình mặc định mất khoảng 30 đến 40 phút.",
-        "Oathburn thay thế trực tiếp Heretic 2.x khi cấu hình và điểm lưu tiến trình giữ nguyên, còn tiện ích bên thứ ba hoạt động nếu chưa cài gói gốc. Dù vậy, tài liệu cảnh báo việc gỡ từ chối sẽ xóa lớp an toàn có sẵn, còn mô hình mở lớn nhất vượt quá bộ nhớ máy trạm."
+        "Nhóm Oathbreaker duy trì Oathburn 2.2.0 gồm Heretic 2.1.0 cùng các bản vá lỗi tồn đọng khi Heretic bị lưu trữ ngày 28 tháng 11 năm 2026. Công cụ tự gỡ bỏ kiểm duyệt không cần huấn luyện lại, đồng thời giúp giảm nội dung rác (slop), bớt nịnh bợ hay rút ngắn câu trả lời qua tệp cấu hình và tiện ích mở rộng.",
+        "Theo nhóm Oathbreaker, máy trạm không đủ bộ nhớ GPU cho mô hình lớn và các yêu cầu gọi API giúp gây quỹ duy trì công cụ. Người dùng chỉ cần trả phí nạp trước theo lượng token thay vì tự cài đặt phần cứng.",
+        "Nhóm cung cấp API tương thích OpenAI cho các phiên bản đã gỡ kiểm duyệt của GLM-5.3, DeepSeek V4.1 Flash và Kimi K3.1 Pro từ 0,40 USD mỗi triệu token vào tháng 11 năm 2026. Nếu tự chạy cục bộ, việc xử lý Qwen3-4B-Instruct-2507 trên card RTX 3090 ở cấu hình mặc định mất khoảng 30 đến 40 phút.",
+        "Tài liệu dự án nêu rõ người dùng chịu trách nhiệm tuân thủ giấy phép mô hình và pháp luật khi lớp an toàn cố ý bị gỡ bỏ. Oathbreaker cũng nghiêm cấm việc tạo nội dung khiêu dâm trẻ vị thành niên hoặc các hành vi bất hợp pháp."
       ],
       "same_event_coverage_ids": [
         "f42c31ec847c08e6da93"
@@ -154354,7 +154354,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nhóm Oathbreaker duy trì công cụ gỡ kiểm duyệt AI Oathburn và cung cấp API từ 0,40 USD mỗi triệu token đầu vào",
+      "editorial_headline_vi": "Oathbreaker ra mắt Oathburn 2.2.0 gỡ kiểm duyệt AI và cung cấp API từ 0,40 USD mỗi triệu token",
       "summary_sources": [
         {
           "id": "outlet",
@@ -154369,45 +154369,40 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.2,
+        "value": 7.4,
         "answers": {
           "what": 8,
-          "why": 7,
-          "notable": 6,
-          "meaning": 8
+          "why": 8,
+          "notable": 7,
+          "meaning": 6
         },
         "hard_errors": [
           {
-            "kind": "fact",
-            "summary_text": "các mô hình mở kiểm duyệt như GLM-5.3, DeepSeek V4.1 Flash và Kimi K3.1 Pro",
-            "explanation": "The source says Oathbreaker serves abliterated versions of these models, meaning refusals and censorship have been removed (outlet:p029). The Vietnamese calls them 'censored' models, which is the opposite."
+            "kind": "number",
+            "summary_text": "cung cấp API từ 0,40 USD mỗi triệu token",
+            "explanation": "The source prices the API from $0.40 per million input tokens (p007, p032). Output tokens cost from $1.20 per million (p032), so an unqualified 'per million tokens' changes the unit."
           }
         ],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader is told the API serves censored models.",
-            "fix": "Describe them as abliterated versions with censorship removed ('phiên bản đã gỡ kiểm duyệt') (outlet:p029)."
-          },
-          {
-            "question": "what",
-            "problem": "The text leaves out that Oathburn can also reduce slop, humor and sycophancy, change emotional alignment and shorten responses, using config files or scorer plugins.",
-            "fix": "Add the other behaviours it can steer (outlet:p003, outlet:p011-p016)."
-          },
-          {
-            "question": "why",
-            "problem": "The workstation memory limit appears as a warning. In the source it is the reason for the hosted API, and API requests also fund maintenance.",
-            "fix": "Give the memory limit as the reason for the API and mention that usage funds maintenance (outlet:p029)."
+            "problem": "The price drops 'input', so readers will think $0.40 covers all tokens.",
+            "fix": "Say 'từ 0,40 USD mỗi triệu token đầu vào' and add that output starts at 1,20 USD (p007, p032–p033)."
           },
           {
             "question": "meaning",
-            "problem": "The safety warning leaves out that the safety layer was put there on purpose and that the user is responsible for following the model licence and the law.",
-            "fix": "Add the user-responsibility line (outlet:p077)."
+            "problem": "The reader never learns that Oathburn is a drop-in replacement for Heretic 2.x, which is the practical upshot for existing users.",
+            "fix": "Add that Heretic config files, plugins, HERETIC_ environment variables, reproducible models and checkpoints work unchanged (p004, p047–p052)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'Lớp an toàn cố ý bị gỡ bỏ' moves the intent: the source says model makers added the safety layer on purpose.",
+            "fix": "Rephrase as 'gỡ bỏ lớp an toàn mà nhà phát triển mô hình cố ý đặt vào' (p077)."
           },
           {
             "question": "what",
-            "problem": "The phrasing does not say clearly that Oathburn 2.2.0 is Heretic 2.1.0 plus the fixes still pending when Heretic was archived.",
-            "fix": "Say that 2.2.0 = Heretic 2.1.0 + the pending pull-request fixes (outlet:p004)."
+            "problem": "The text never says Oathburn is a fork of Heretic or who created Heretic, so the relationship between the two is unclear.",
+            "fix": "State that Oathburn is a maintained fork of Heretic, Philipp Emanuel Weidmann's tool, and is not affiliated with or endorsed by him (p004, p095)."
           }
         ],
         "writer_boats": [
@@ -154415,12 +154410,31 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b98a18a2898945cd38cb91b4fae017d82b266743ffe2df38235f3cc6c4307bad",
-        "scored_at": "2026-11-29T07:18:02.032673+00:00"
+        "prose_sha256": "b728e79176bc2ca4c3efacf55cce8ce1cc5429df39e864dba69f93ccc42ed4ab",
+        "scored_at": "2026-11-29T09:06:50.189383+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
       ]
+    },
+    {
+      "id": "b0b7f0e61d01b0bbc96e",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d0e0180fd460a9263167"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
