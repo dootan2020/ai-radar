@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T15:09:05.346200+00:00",
-  "input_generated_at": "2026-11-29T14:46:18Z",
+  "generated_at": "2026-11-29T17:11:57.365911+00:00",
+  "input_generated_at": "2026-11-29T16:46:46Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -154547,6 +154547,172 @@
       ],
       "split_coverage_ids": [],
       "subject": "Xinde Semiconductor",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b58470888b50ddd53121",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "key_points": [
+        "Trong đơn khiếu nại sửa đổi, các tác giả cáo buộc NVIDIA không tắt chia sẻ sách lậu và phân phối cho bên ngoài qua BitTorrent. Đơn kiện nêu rõ NVIDIA đã dùng công cụ aria2c và put.io để tải sách lậu từ Anna’s Archive và LibGen.",
+        "Theo đơn kiện của các tác giả, NVIDIA chia sẻ sách lậu vì muốn trích xuất dữ liệu từ PDF để tạo mô hình riêng và đưa vào quy trình NeMo. Đổi lại, đơn kiện cho biết Adobe cam kết sử dụng các mô hình của NVIDIA trong một số sản phẩm.",
+        "Các tác giả chỉ rõ NVIDIA chia sẻ sách lậu với Adobe qua dự án trích xuất 250 triệu trang PDF, đồng thời cung cấp cho Cohere và Imbue. Tuy nhiên, TorrentFreak lưu ý cáo buộc NVIDIA tải lên sách của chính các tác giả chỉ dựa trên suy đoán chứ thiếu chứng cứ trực tiếp.",
+        "Thẩm phán Jon Tigar lưu ý việc phân phối tác phẩm cho mục đích thương mại có thể làm suy yếu biện hộ sử dụng hợp lý của NVIDIA. Theo TorrentFreak, số phận các cáo buộc chia sẻ tệp này chưa rõ, trong khi NVIDIA phải nộp phản hồi trước tòa vào tháng 12."
+      ],
+      "same_event_coverage_ids": [
+        "28999e6e0b54620814ac"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Abdi Nazemian",
+          "Susan Orlean",
+          "Jon Tigar"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "NVIDIA bị các tác giả cáo buộc không tắt chia sẻ sách lậu qua BitTorrent và cung cấp cho Adobe",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.85,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "name",
+            "summary_text": "TorrentFreak lưu ý ... Theo TorrentFreak",
+            "explanation": "The supplied source never names TorrentFreak; its publisher is listed as hacker-news. The observation that \"information and belief\" means the authors lack direct knowledge (p016) and the remark that the outcome is not yet known (p028) appear in the text unattributed, so crediting them to TorrentFreak is not supported by the source."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that the new allegations support the existing direct and contributory infringement claims. The reader also misses that BitTorrent claims against Meta survived even after Meta won on fair use, which is why the seeding claims matter.",
+            "fix": "Add that the amended complaint now accuses NVIDIA of distributing the books itself and of helping others infringe (p023), and that in the Meta case the BitTorrent claims outlived a fair use ruling (p025)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn where the seeding allegation comes from.",
+            "fix": "State that the authors say they found out in June from the torrenting code NVIDIA handed over, which showed NVIDIA did not disable uploading (p014), and that the judge allowed the amendment based on documents NVIDIA produced between April and July (p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The case context is missing. The reader is not told that this is a class action over training AI on pirated books, or who the named authors are. The distinction between uploading during download and seeding afterwards is also flattened.",
+            "fix": "Mention the class action by authors including Abdi Nazemian and Susan Orlean over AI training on pirated books (p002). Note that NVIDIA allegedly uploaded pieces while downloading and also seeded completed files, taking some steps to limit seeding without stopping it (p012)."
+          },
+          {
+            "question": "why",
+            "problem": "The Adobe motive is thinner than the source, which ties it to customers using their own PDF content.",
+            "fix": "Render the quote more fully: create differentiated models and add PDF extraction to NeMo \"so that customers can leverage their PDF content\" (p019)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text attributes commentary to TorrentFreak, which the supplied source does not name.",
+            "fix": "Drop the TorrentFreak attribution or credit the article generically. Say the authors make the claims about their own books being uploaded or shared \"on information and belief\", meaning they lack direct knowledge (p016, p022)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0ef090a4a8d8fa3141984e959317c08bfddf85ece3eb4890b8b2f1e01d23f133",
+        "scored_at": "2026-11-29T17:07:42.164741+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "6eef0180b3930edce0a2",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d507f7d4c238c0e03554"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Perplexity and Cloudflare",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "481020cd678e44f1a0d0",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://wiki.arenatech.dev/ai-wiki-clones/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7120e930dec6295d2836"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI wiki clones",
       "video_labels": {
         "video_hook": "other",
         "named_people": [],
