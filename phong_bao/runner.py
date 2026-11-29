@@ -37,8 +37,11 @@ def _json_response(stdout):
         result = json.loads(text)
     except json.JSONDecodeError as error:
         raise RunnerError("boat did not return JSON") from error
-    if isinstance(result, dict) and isinstance(result.get("response"), str):
-        response = result["response"].strip()
+    # agy puts the answer in `response`; `claude -p --output-format json` puts it in `result`.
+    envelope = next((key for key in ("response", "result") if isinstance(result, dict)
+                     and isinstance(result.get(key), str)), None)
+    if envelope:
+        response = result[envelope].strip()
         if response.startswith("```"):
             response = re.sub(r"^```(?:json)?\s*|\s*```$", "", response)
         try:

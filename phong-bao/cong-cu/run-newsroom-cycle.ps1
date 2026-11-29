@@ -79,6 +79,19 @@ try {
     Remove-Variable keyValue -ErrorAction SilentlyContinue
 }
 
+$tokenPath = Join-Path ([Environment]::GetFolderPath('UserProfile')) '.halcyon-claude-token'
+try {
+    if (Test-Path -LiteralPath $tokenPath -PathType Leaf) {
+        $tokenValue = [IO.File]::ReadAllText($tokenPath).Trim()
+        if ($tokenValue) { $env:CLAUDE_CODE_OAUTH_TOKEN = $tokenValue }
+    }
+} catch {
+    Remove-Item Env:CLAUDE_CODE_OAUTH_TOKEN -ErrorAction SilentlyContinue
+    Write-Warning 'Claude token file unavailable; Claude checker disabled.'
+} finally {
+    Remove-Variable tokenValue -ErrorAction SilentlyContinue
+}
+
 $temporaryRoot = [IO.Path]::GetFullPath([IO.Path]::GetTempPath())
 $clone = Join-Path $temporaryRoot ("newsroom-decisions-{0}" -f [guid]::NewGuid().ToString('N'))
 try {

@@ -1,16 +1,15 @@
 id = "claude-code"
-capabilities = ["tim-kiem", "doc-bai", "bien-tap", "kiem-chung", "tao-anh"]
+capabilities = ["tim-kiem", "doc-bai", "bien-tap", "kiem-chung"]
 kind = "subscription-boat"
 cost_class = "subscription"
 priority = 30
 monthly_cap_usd = 0
 boat = "claude"
-# Disabled 2026-11-11: Anthropic's Claude Code legal-and-compliance page says developers building a product or
-# service should use API key authentication, not Free/Pro/Max plan credentials, so the scheduled newsroom must not
-# run `claude -p` on the owner's subscription. providers() skips this runner and CLIRunner.run refuses it. Re-enabling
-# means a metered API-key adapter with a spending cap, which is the owner's decision.
-runner = "disabled-until-budget-adapter"
-argv = ["claude", "-p", "{prompt}"]
+# Re-enabled 2026-11-29: the owner chose to run `claude -p` on his Max plan as the newsroom checker, an informed
+# override of the 2026-11-11 compliance disable. Unattended auth needs CLAUDE_CODE_OAUTH_TOKEN (`claude setup-token`),
+# so the env_key detect keeps the lane off until the token is present.
+runner = "batch-cli"
+argv = ["claude", "-p", "{prompt}", "--output-format", "json"]
 prompt_transport = "argument"
 [detect]
-command = "claude"
+env_key = "CLAUDE_CODE_OAUTH_TOKEN"

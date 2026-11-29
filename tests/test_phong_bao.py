@@ -22,7 +22,7 @@ from phong_bao.newsroom import DEFAULT_DESK_BUDGET_SECONDS, DEFAULT_RUN_BUDGET_S
 from phong_bao.evaluation import evaluate
 from phong_bao.newsroom import ARGUMENT_BATCH_CHARS, BATCH_SIZE, EDITOR_PROMPT, JUNK_KINDS, FixtureArticles, _agent_desk, _batches, _checker, _chief, _editor, _intake, _same_rep_url, run
 from phong_bao.paywall import HOLD_REASON as PAYWALL_HOLD_REASON, held_for_paywall
-from phong_bao.registry import load_registry, providers
+from phong_bao.registry import fuel_status, load_registry, providers
 from phong_bao.runner import AdmissionError, CLIRunner, FixtureRunner, RunnerError, _admission_excerpt, _json_response
 
 
@@ -136,21 +136,46 @@ class NewsroomTests(unittest.TestCase):
         self.assertIn("codex", report_data["selected"]["bien-tap"])
         self.assertIn("agy", report_data["selected"]["bien-tap"])
 
-    def test_no_enabled_newsroom_tool_runs_on_the_claude_subscription(self):
-        # Anthropic's Claude Code docs ask products to use API keys, not plan credentials, so the scheduled
-        # newsroom never calls `claude -p`, however much Claude fuel is measured.
-        enabled = [tool for tool in self.tools if tool.get("runner") != "disabled-until-budget-adapter"]
-        self.assertTrue(enabled)
-        self.assertEqual([tool["id"] for tool in enabled if tool.get("boat") == "claude"], [])
-        fueled = {**self.discovery, "commands": [*self.discovery.get("commands", []), "codex", "agy", "claude"],
-                  "fuel": "codex: CÒN 50%\ngemini: CÒN 50%\nclaude: CÒN 90%"}
-        for capability in sorted({cap for tool in self.tools for cap in tool["capabilities"]}):
-            with self.subTest(capability):
-                chosen = providers(capability, self.tools, fueled)
-                self.assertNotIn("claude", {tool.get("boat") for tool in chosen})
+    def test_claude_checker_lane_needs_the_token_and_stays_below_reserve(self):
         claude = next(tool for tool in self.tools if tool.get("boat") == "claude")
-        with self.assertRaises(RunnerError):
-            CLIRunner().run("editor", [], claude, "")
+        self.assertEqual(claude["runner"], "batch-cli")
+        self.assertEqual(claude["detect"], {"env_key": "CLAUDE_CODE_OAUTH_TOKEN"})
+        self.assertEqual(claude["argv"][-2:], ["--output-format", "json"])
+        self.assertNotIn("tao-anh", claude["capabilities"])
+        lines = fixture("fuel-lines.json")
+        base = {**self.discovery, "commands": [*self.discovery.get("commands", []), "codex", "agy", "claude"]}
+        below = {**base, "key_names": [*base["key_names"], "CLAUDE_CODE_OAUTH_TOKEN"],
+                 "fuel": "codex: CÒN 50%\ngemini: CÒN 50%\n" + lines["claude_below_reserve"]}
+        self.assertIn("claude-code", report(below, self.tools)["selected"]["kiem-chung"])
+        # The unattended token is the gate: a fueled claude without it is never selected.
+        no_token = {**below, "key_names": [name for name in below["key_names"] if name != "CLAUDE_CODE_OAUTH_TOKEN"]}
+        self.assertNotIn("claude-code", report(no_token, self.tools)["selected"]["kiem-chung"])
+        # At or above the reserve the lane is dry even with the token.
+        at_reserve = {**below, "fuel": "codex: CÒN 50%\ngemini: CÒN 50%\n" + lines["reserve_exit_3"]}
+        self.assertNotIn("claude-code", report(at_reserve, self.tools)["selected"]["kiem-chung"])
+        # The runner guard no longer refuses claude; with no real CLI it fails later, not on the guard.
+        with patch("phong_bao.runner._run_cli", side_effect=OSError("no claude CLI")):
+            with self.assertRaisesRegex(RunnerError, "claude-code CLI unavailable or timed out"):
+                CLIRunner().run("checker", [], claude, "")
+
+    def test_fuel_status_reads_claude_usage_lines(self):
+        lines = fixture("fuel-lines.json")
+        claude = {"boat": "claude"}
+        self.assertEqual(fuel_status(claude, {"fuel": lines["claude_below_reserve"]}), "available")
+        self.assertEqual(fuel_status(claude, {"fuel": lines["reserve_exit_3"]}), "dry")
+        self.assertEqual(fuel_status(claude, {"fuel": "  claude       : chưa đo"}), "unmeasured")
+        self.assertEqual(fuel_status(claude, {"fuel": ""}), "unmeasured")
+
+    def test_claude_json_envelope_result_is_unwrapped(self):
+        answer = json.dumps({"stories": [{"id": "a"}]})
+        for text in (answer, "```json\n" + answer + "\n```"):
+            envelope = json.dumps({"type": "result", "subtype": "success", "is_error": False, "result": text,
+                                   "usage": {"input_tokens": 10, "output_tokens": 5}})
+            parsed = _json_response(envelope)
+            self.assertEqual(parsed["stories"], [{"id": "a"}])
+            self.assertEqual(parsed["usage"], {"input_tokens": 10, "output_tokens": 5})
+        listed = json.dumps({"result": json.dumps([{"id": "b"}])})
+        self.assertEqual(_json_response(listed)["stories"], [{"id": "b"}])
 
     def test_fuel_discovery_stops_on_account_or_payment_prompt(self):
         echoed_prompt = type("Completed", (), {"returncode": 1,

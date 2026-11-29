@@ -62,6 +62,9 @@ def fuel_status(tool, discovery):
                 return "dry"
             if verdict.startswith(("CÒN", "CON NHIEN LIEU", "ĐỦ", "DU ")):
                 return "available"
+            # Claude reports usage, not a verdict; a usage line without the reserve marker is below reserve.
+            if verdict.startswith("ĐÃ DÙNG"):
+                return "available"
     return "unmeasured"
 
 
