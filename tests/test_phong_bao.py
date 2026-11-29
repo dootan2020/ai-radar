@@ -141,6 +141,8 @@ class NewsroomTests(unittest.TestCase):
         self.assertEqual(claude["runner"], "batch-cli")
         self.assertEqual(claude["detect"], {"env_key": "CLAUDE_CODE_OAUTH_TOKEN"})
         self.assertEqual(claude["argv"][-2:], ["--output-format", "json"])
+        self.assertEqual(claude["prompt_transport"], "stdin")
+        self.assertFalse([piece for piece in claude["argv"] if "{prompt}" in piece])
         self.assertNotIn("tao-anh", claude["capabilities"])
         lines = fixture("fuel-lines.json")
         base = {**self.discovery, "commands": [*self.discovery.get("commands", []), "codex", "agy", "claude"]}

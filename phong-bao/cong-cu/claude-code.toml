@@ -9,7 +9,9 @@ boat = "claude"
 # override of the 2026-11-11 compliance disable. Unattended auth needs CLAUDE_CODE_OAUTH_TOKEN (`claude setup-token`),
 # so the env_key detect keeps the lane off until the token is present.
 runner = "batch-cli"
-argv = ["claude", "-p", "{prompt}", "--output-format", "json"]
-prompt_transport = "argument"
+# The prompt goes on stdin: the npm claude.CMD shim runs through cmd.exe, which cut argument prompts at 8191 chars
+# and mangled quotes and &|<> from article text (measured 2026-11-29); stdin passes both, as codex does.
+argv = ["claude", "-p", "--output-format", "json"]
+prompt_transport = "stdin"
 [detect]
 env_key = "CLAUDE_CODE_OAUTH_TOKEN"
