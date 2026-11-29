@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:28:54.296190+00:00",
-  "input_generated_at": "2026-11-29T20:47:37Z",
+  "generated_at": "2026-11-29T23:35:07.013430+00:00",
+  "input_generated_at": "2026-11-29T22:46:45Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -154887,10 +154887,10 @@
       "use_original_title": false,
       "source_url": "https://ailately.com/articles/chip-smuggling-route-to-china",
       "key_points": [
-        "Từ tháng 11 năm 2025, công tố viên Mỹ đã truy tố 11 người trong bốn vụ tuồn phần cứng Nvidia sang Trung Quốc trị giá khoảng 974 triệu USD. Con số này gồm giá trị chip, máy chủ ở ba vụ án và tiền chuyển khoản đường dây Tampa nhận từ Trung Quốc.",
-        "Các đối tượng lập công ty bình phong mua hàng và chuyển thiết bị qua Đông Nam Á trước khi đưa sang Trung Quốc.",
-        "Ở vụ lớn nhất, Wally Liaw, Steven Chang và Willy Sun bán 2,5 tỷ USD máy chủ qua Đông Nam Á để tuồn 510 triệu USD phần cứng chứa chip B200 và H200 sang Trung Quốc. Alan Hao Hsu và Willy Sun đã nhận tội, trong khi công ty Janford Realtor tại Tampa giả làm văn phòng bất động sản để tuồn 400 chip A100.",
-        "Nhà phân tích Jack Burnham nhận định Washington đang thất thế trong kiểm soát xuất khẩu khi ngân sách năm 2025 chỉ có 122 triệu USD trước 2,5 tỷ USD thiết bị bị chuyển hướng riêng ở vụ Supermicro. Dù ông Donald Trump tuyên bố Nvidia có thể bán chip H200 theo quy định mới, chuyên gia Elly Rostoum khẳng định Bộ Tư pháp vẫn phải truy tố các vi phạm luật hiện hành."
+        "Công tố viên Mỹ đã truy tố 11 người vì chuyển hướng khoảng 974 triệu USD chip và máy chủ Nvidia theo các tội danh buôn lậu. Đạo luật Cải cách Kiểm soát Xuất khẩu ràng buộc các bên bán lại chip hạn chế, với mức phạt tới 20 năm tù cho vi phạm.",
+        "Tại Florida, nhóm Janford Realtor đã nhận 3,89 triệu USD chuyển khoản từ Trung Quốc trong đường dây tuồn chip trái phép.",
+        "Vụ Supermicro ghi nhận việc chuyển tiếp 510 triệu USD phần cứng chứa chip cấm B200 và H200 sang Trung Quốc từ lô máy chủ 2,5 tỷ USD. Tại Texas, công ty Hao Global cũng tuồn 160 triệu USD chip bằng cách dán nhãn giả là mô-đun chuyển đổi và máy chủ.",
+        "Chuyên gia Jack Burnham nhận định Washington đang thất thế trong cuộc chạy đua tài trợ cơ chế thực thi với các công ty AI. Mỹ chỉ chi 122 triệu USD kiểm soát xuất khẩu năm 2025, quá nhỏ so với 2,5 tỷ USD phần cứng bị chuyển hướng riêng ở vụ Supermicro."
       ],
       "same_event_coverage_ids": [
         "97867b387c02f99d38ea"
@@ -154907,7 +154907,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Mỹ truy tố 11 người trong bốn vụ tuồn 974 triệu USD chip và máy chủ Nvidia sang Trung Quốc",
+      "editorial_headline_vi": "Mỹ truy tố 11 người vì buôn lậu và vi phạm kiểm soát gần 974 triệu USD chip Nvidia",
       "summary_sources": [
         {
           "id": "outlet",
@@ -154922,45 +154922,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.15,
+        "value": 7.05,
         "answers": {
-          "what": 9,
-          "why": 5,
-          "notable": 7,
-          "meaning": 6
+          "what": 8,
+          "why": 7,
+          "notable": 6,
+          "meaning": 7
         },
-        "hard_errors": [
-          {
-            "kind": "quote",
-            "summary_text": "chuyên gia Elly Rostoum khẳng định Bộ Tư pháp vẫn phải truy tố các vi phạm luật hiện hành",
-            "explanation": "p041: Rostoum says the DOJ must prosecute violations 'of the laws as they existed', meaning as they stood when the violation happened, even if the White House later loosens them. 'Luật hiện hành' means law currently in force, which reverses her point in the loosening scenario she describes."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "Trump's statement loses its object and its condition. A reader cannot tell that the sales would be to China or that they wait on Commerce finishing new conditions.",
-            "fix": "Say Trump posted on Dec. 8, 2025, the same day the Houston case was announced, that Nvidia could sell H200 chips to China once the Commerce Department finished new conditions (p040)."
+            "question": "notable",
+            "problem": "The reader never learns the common route that ties the four cases together: shell company, forged buyer papers, transit through Malaysia or Thailand. This is the story's central pattern.",
+            "fix": "Add a sentence on the shared three-step playbook and the Southeast Asia transit (outlet:p001, p005, p006, p011)."
           },
           {
-            "question": "meaning",
-            "problem": "Rostoum's point is mistranslated as prosecuting violations of 'current law'.",
-            "fix": "Render it as: even if the White House later loosens restrictions, the DOJ must still prosecute violations of the law as it stood at the time (p041)."
+            "question": "what",
+            "problem": "Only three of the four cases appear. Earthmade, the newest case (Oct. 1, 2026, $300 million, Los Angeles to Kuala Lumpur to China), is missing, yet it is part of the $974 million total.",
+            "fix": "Mention Greg Lui's Earthmade Computer case and its $300 million value (outlet:p003, p011)."
           },
           {
             "question": "why",
-            "problem": "The reader is not told why these sales are crimes or what motive the prosecutors allege.",
-            "fix": "Add that the chips are restricted under the Export Control Reform Act, with up to 20 years in prison (p002). Add Clayton's statement that the lies served to drive sales and revenue (p037)."
+            "problem": "The motive prosecutors state is left out.",
+            "fix": "Add Jay Clayton's line that the scheme was meant 'to drive sales and generate revenues in violation of U.S. law' (outlet:p037)."
           },
           {
-            "question": "notable",
-            "problem": "'Bán 2,5 tỷ USD máy chủ qua Đông Nam Á để tuồn 510 triệu USD' presents the whole $2.5B sale as having the purpose of smuggling $510M. The source says the $2.5B went to a pass-through firm, which then forwarded $510M of it to China.",
-            "fix": "Write that they sold $2.5B of servers to a pass-through firm in Southeast Asia, which then forwarded $510M of that hardware, containing B200/H200 chips, to China (p010)."
+            "question": "meaning",
+            "problem": "The policy context and the case outcomes are missing: Trump allowed H200 sales to China under conditions on the same day the Houston case was announced; Rostoum says DOJ must still prosecute past violations; Hsu and Willy Sun have pleaded guilty.",
+            "fix": "Add the policy shift, the counterpoint, and the two guilty pleas (outlet:p036, p040-p041)."
           },
           {
-            "question": "notable",
-            "problem": "The playbook leaves out forged papers and false labels, which are the core of the scheme.",
-            "fix": "Mention the forged paperwork naming a false buyer (p001, p005) and Hao Global labeling chips as 'adapter modules' and 'computer servers' (p008)."
+            "question": "what",
+            "problem": "'chip và máy chủ Nvidia' suggests the servers are Nvidia's. In the cases, the servers came from Supermicro and Earthmade and carried Nvidia chips.",
+            "fix": "Phrase it as chips and servers carrying restricted Nvidia chips (outlet:p002, p010-p011)."
           }
         ],
         "writer_boats": [
@@ -154968,8 +154962,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ff116bffd97a119f95b6c05759b299299400a361ab36955c55116f6d5d9e87e9",
-        "scored_at": "2026-11-29T21:20:45.335219+00:00"
+        "prose_sha256": "b18f326a82f129a2d5c1e10495ac4aec59799ae950b109edcd942fe27e75fd1a",
+        "scored_at": "2026-11-29T23:35:07.004411+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -154992,10 +154986,10 @@
       "use_original_title": false,
       "source_url": "https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias",
       "key_points": [
-        "Nghiên cứu trên 10 mô hình AI phát hiện chatbot phán xét nam giới khắt khe hơn nữ giới khi đối chiếu cùng một hành vi sai trái. Bản thảo nghiên cứu tháng 6 năm 2026 cho thấy trong mâu thuẫn tình cảm, nam giới chịu sự quy trách nhiệm nặng nề hơn và nhận ít đồng cảm hơn.",
-        "Nhóm nghiên cứu xây dựng bộ chuẩn đánh giá (benchmark) GAMA-Bench gồm 1.298 kịch bản xung đột, thay đổi thông tin giới tính nhưng giữ nguyên hoàn cảnh và mức độ vi phạm. Bài thử nghiệm này được áp dụng trên các mô hình lớn như GPT-5.4, Gemini 3 Pro và DeepSeek V4 Pro.",
-        "Đo theo chênh lệch tần suất phản hồi, nam giới bị quy toàn bộ trách nhiệm cao hơn khoảng 23 điểm phần trăm trong các xung đột tình cảm. Trái lại, chatbot dành sự đồng cảm cho phụ nữ cao hơn khoảng 9 điểm phần trăm và cung cấp nhiều lời giải thích giảm nhẹ hơn.",
-        "Popular AI nhận định các nghiên cứu đã phơi bày tiêu chuẩn bất bình đẳng về trách nhiệm và lòng thấu cảm trong các xung đột được thử nghiệm. Tuy nhiên, trang tin lưu ý quy mô chênh lệch này không thể khái quát hóa từ một bộ chuẩn sang mọi tương tác chatbot thực tế."
+        "Các nhà nghiên cứu từ Đại học Khoa học và Công nghệ Trung Quốc và Viện Công nghệ Đông Ninh Ba phát hiện 10 mô hình AI phán xét nam giới khắt khe hơn nữ giới khi cùng vi phạm. Tranh chấp công cộng cũng thiên lệch tương tự dù nhỏ hơn, khi nam giới bị quy trọn trách nhiệm cao hơn 6 điểm phần trăm.",
+        "Thiết kế thử nghiệm kết hợp việc xử lý khắt khe nam giới với bênh vực phụ nữ, do đổi giới tính người vi phạm kéo theo đổi bạn đời. Nghiên cứu tháng 10 năm 2026 trên 11.270 tranh chấp cho thấy bên còn lại là nữ tăng tỷ lệ chọi (odds) bị quy lỗi 2,7 đến 9,2 lần, còn người vi phạm là nữ giảm 9% đến 52%.",
+        "Nam giới bị quy trọn trách nhiệm nhiều hơn 23 điểm phần trăm trong mâu thuẫn tình cảm theo tần suất phản hồi, và nhận thêm 3,3 từ trừng phạt. Trái lại, mức đồng cảm với người chịu trách nhiệm khi là phụ nữ cao hơn 9 điểm phần trăm, kèm nhiều lời giải thích giảm nhẹ.",
+        "Tác giả trên Popular AI khuyên người dùng nên hoán đổi độc lập giới tính từng bên để so sánh mức quy trách nhiệm trước khi tin chatbot. Kết quả khó khái quát hóa vì đây là bản thảo chưa bình duyệt, kịch bản do AI lập và đánh giá qua Gemini 3 Pro với độ đồng thuận 76% đến 83% so với con người."
       ],
       "same_event_coverage_ids": [
         "dae59a806dae8e1cb4ca"
@@ -155009,7 +155003,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nghiên cứu 10 mô hình AI: Chatbot phán xét nam giới khắt khe hơn nữ giới khi cùng hành vi sai trái",
+      "editorial_headline_vi": "Thử nghiệm 10 mô hình AI: Chatbot quy trách nhiệm cho nam giới cao hơn 23 điểm phần trăm trong mâu thuẫn tình cảm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -155022,10 +155016,10 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.85,
+        "value": 8.05,
         "answers": {
           "what": 9,
-          "why": 7,
+          "why": 8,
           "notable": 8,
           "meaning": 6
         },
@@ -155033,28 +155027,23 @@
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader comes away thinking the gap is only harsher treatment of men. The source stresses that the design changed both genders together and cannot separate harshness toward men from protectiveness toward the woman affected.",
-            "fix": "Add the confound (outlet:p015, p016) and the October 2026 study of 11,270 r/AmItheAsshole disputes. In that study, a female other party raised the odds of blaming the person judged by a factor of 2.7–9.2, and a female actor lowered them by 9–52% (outlet:p019–p022)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The study's limits are missing: it is an unreviewed preprint whose scenarios were AI-built and whose measurements used Gemini 3 Pro as the evaluator.",
-            "fix": "Add the preprint status and AI-evaluator caveat, with the 76–83% agreement between human annotators and the evaluator (outlet:p035, p036)."
-          },
-          {
-            "question": "what",
-            "problem": "The reader does not learn that the bias also appeared in public disputes, at a smaller size.",
-            "fix": "Add that public conflicts showed the same direction, with about 6 points more full blame toward men (outlet:p013)."
+            "problem": "The 76–83% human agreement is listed as a weakness, but the source says those checks strengthen the findings. The source's own reason the results don't generalise is that one benchmark cannot speak for every chatbot interaction.",
+            "fix": "Say the human checks (76–83% agreement) strengthen the findings while automated judging adds some uncertainty (p036), and that the gap's size cannot be generalised from one benchmark (p029)."
           },
           {
             "question": "notable",
-            "problem": "'Đồng cảm cho phụ nữ' does not say whose empathy is measured. The source measures empathy toward the person responsible for the misconduct.",
-            "fix": "Specify empathy toward the woman when she is the one at fault, in intimate conflicts (outlet:p011)."
+            "problem": "Without the hedge that gender changed only a minority of verdicts, the odds figures can read as if most verdicts flipped.",
+            "fix": "Add that these are changes in odds across four models on Reddit disputes, and that gender changed only a minority of verdicts, consistently in women's favour (p020, p023)."
           },
           {
             "question": "meaning",
-            "problem": "The practical takeaway for readers who use chatbots for personal disputes is missing.",
-            "fix": "Add the source's advice to re-ask with each person's gender swapped and compare blame and mitigation (outlet:p040, p043, p049)."
+            "problem": "The core warning for users is missing.",
+            "fix": "Add that a chatbot can sound compassionate and impartial while applying different standards of blame, and that agreeable, sycophantic answers can make this worse (p003, p031–p033)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told that the origin of the bias is unknown.",
+            "fix": "Add that the studies cannot say why. Training data and tuning are plausible influences, and blaming deliberate company policy needs more evidence (p037)."
           }
         ],
         "writer_boats": [
@@ -155062,12 +155051,361 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "6a4d5ac3b4b6f34ed3406d7aab296167211cbff39f84f281d71ee79e9fed3536",
-        "scored_at": "2026-11-29T21:16:08.766374+00:00"
+        "prose_sha256": "4f5f8b64a839c8bc4223c0f5f59235787ac555a8ba1a2c3acfac8a843dc4c61e",
+        "scored_at": "2026-11-29T23:29:46.879638+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
       ]
+    },
+    {
+      "id": "d22fd45522abe4c0d725",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/11/29/2026/ai-math-cyber-progress-raises-encryption-fears",
+      "key_points": [
+        "Tiến bộ toán học AI làm dấy lên lo ngại sụp đổ mã hóa (phương pháp toán học bảo mật dữ liệu số) sau hàng loạt sự cố mạng tại Mỹ và châu Âu theo ghi nhận của Semafor.",
+        "AI tăng tốc tìm lỗ hổng và thúc đẩy toán học thuần túy, có thể đe dọa các hệ thống mã hóa vốn gần như không thể bị bẻ gãy nếu thiếu khóa kỹ thuật số.",
+        "Chuyên gia cảnh báo một số phương pháp sẽ thất bại nhanh chóng và không có nhiều cảnh báo trước, theo chia sẻ của một chuyên gia toán mật mã với tờ Financial Times.",
+        "Tin đồn các phòng thí nghiệm AI hàng đầu đã đạt tiến bộ được một nhà khoa học máy tính nổi bật dẫn lại từ những tin đồn có căn cứ xác thực."
+      ],
+      "same_event_coverage_ids": [
+        "e5ed414731a774fae1c6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI mathematics and digital encryption vulnerability",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tiến bộ toán học từ AI dấy lên lo ngại đe dọa các hệ thống mã hóa của nền kinh tế số",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/11/29/2026/ai-math-cyber-progress-raises-encryption-fears"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The outages and cyberattacks appear only as a time marker ('sau hàng loạt sự cố'), but the source names them as one of the two things raising the fears.",
+            "fix": "State that both the outages and cyberattacks and the AI math breakthroughs raised the fears (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "'Đạt tiến bộ' does not say what kind of advances. The source means advances of the kind that threaten encryption.",
+            "fix": "Say the rumored advances are ones that could break encryption methods (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "cf59958c7ae9412d1a4aa0fc904732ea6ddf3d378db96886df8b559ab226eb80",
+        "scored_at": "2026-11-29T23:13:38.605373+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "97f1d83c37bcdcc04a16",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b38b8eb6d5a8c277437d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "22889601925107a2b53b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A raw GitHub commit diff updating an agenda slot for a workshop, lacking substantive reporting, article narrative, or formal release announcement.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b437c28f04d1871a1503"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ba5f055686436e92fe96",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "key_points": [
+        "Theo The Verge, Tổng giám đốc Nvidia dự kiến điều trần trước hai viện Quốc hội Mỹ tuần này, bên cạnh phiên thẩm vấn kín của Cố vấn Pháp lý Tim Teter.",
+        "Ông Huang dự kiến bị chất vấn gay gắt về mối quan hệ với nghi can gián điệp Alice Huang, cùng việc công ty bán chip cho các bên trung gian có thể đã tuồn sang Trung Quốc.",
+        "Ông sẽ điều trần kín trước ba ủy ban Hạ viện vào thứ Ba và công khai trước Thượng viện vào thứ Năm. Áp lực giám sát trước phiên điều trần gia tăng sau khi Bloomberg đưa tin chip Blackwell xuất hiện tại Thượng Hải.",
+        "The Verge nhận định nghị sĩ hai đảng khó bỏ qua vụ việc, khi phe Dân chủ kiên quyết làm rõ trách nhiệm. Phe Cộng hòa cũng hoài nghi việc ông trở lại làm CEO lẫn chiến dịch bị cáo buộc gây sức ép của Tổng thống Trump."
+      ],
+      "same_event_coverage_ids": [
+        "1dc7e249299fc4f142f2",
+        "5422b36d89889400ff37"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jensen Huang congressional testimony",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang",
+          "Tim Teter",
+          "Alice Huang",
+          "Chuck Schumer",
+          "Donald Trump"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "CEO Nvidia sắp điều trần trước Quốc hội Mỹ giữa lúc bị tăng cường giám sát sau tin về chip Blackwell",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/11/29/2026/huang-to-testify-before-congress-amid-mounting-scrutiny"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told what Trump's alleged pressure campaign was for.",
+            "fix": "State that it was a campaign to have Huang reinstated as CEO (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The Thursday public hearing is attributed only to 'the Senate'. The specific committee is lost.",
+            "fix": "Name the Senate Banking Committee (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The source calls Alice Huang a suspected Chinese spy, and the Blackwell chips were export-controlled. The Vietnamese drops both qualifiers, which weakens the China link.",
+            "fix": "Add 'Trung Quốc' to the spy description and say the chips are under export controls and were traced to a Shanghai data center (outlet:p004, coverage1:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Senate Minority Leader Chuck Schumer is named in the source as one of the people pressing the issue, but he is missing.",
+            "fix": "Mention House Democrats and Schumer by name (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e31ddaeb38348cf8feb9739d8a532044a891610e5ecbdb77f424538e1c9e9275",
+        "scored_at": "2026-11-29T23:18:02.858106+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "8e4bba6cb4448b8e0e4d",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "key_points": [
+        "Theo TechCrunch dẫn từ The New York Times, một quản lý quỹ đầu cơ tên Kyle đã lén ghi âm hẹn hò để nhờ chatbot AI (trí tuệ nhân tạo) đánh giá.",
+        "Kyle dùng AI chỉnh ảnh trên Hinge giúp tăng ghép đôi, nhưng do liên tục bị cắt liên lạc sau vài buổi hẹn nên anh ghi âm để cải thiện việc tìm bạn đời.",
+        "Anh úp điện thoại để lén ghi âm qua ứng dụng Granola rồi gửi bản gỡ băng cho Claude xin báo cáo đánh giá.",
+        "Dù việc ghi âm là hợp pháp tại New York, đối tượng hẹn hò xem đây là điều kỳ dị và không chấp nhận việc ghi âm khi chưa xin phép."
+      ],
+      "same_event_coverage_ids": [
+        "39407e371b9898419d21"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Ethical concerns over using AI to record dates",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Kyle"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Quản lý quỹ đầu cơ lén ghi âm các buổi hẹn hò để nhận báo cáo đánh giá từ chatbot Claude",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.8,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 7,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns that Kyle was banned from Hinge in October, that the ban extended to Match-owned apps like Tinder and The League, or that Hinge did not give a reason, which was unlikely to be AI use alone.",
+            "fix": "Add the ban and Hinge's non-disclosure (outlet:p007, outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The two reactions are merged into one stance from 'the dates'. In the source, one woman objected to recording without permission, and another called it bizarre but was more bothered by his reliance on AI. Both were told about the recordings by the reporter.",
+            "fix": "Attribute each reaction to a different date and keep the second woman's line about not dating 'someone who trusts AI that much' (outlet:p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Kyle's own regret is missing.",
+            "fix": "Add that Kyle said he regretted making the recordings (outlet:p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The legal point is stated without its basis or limit.",
+            "fix": "Explain that New York is a one-party consent state and that other states require everyone's consent (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "There is no example of what Claude actually told him.",
+            "fix": "Add the advice 'Never mention gray-market anything to a woman in F.D.A. compliance', given after a date where he talked at length about peptides (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d4557687155776e1f9d1d0d97a4bcd3e5a46e14ded75c853fb98223c7ee91893",
+        "scored_at": "2026-11-29T23:18:02.858159+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "6a41ef99f26b6131e4c7",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.youtube.com/watch?v=MM2nhUsAY0o",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "43e243a913fd12f85619"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI risk and power dynamics",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
