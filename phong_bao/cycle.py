@@ -8,11 +8,13 @@ from datetime import datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
+import sys
 import tempfile
 import time
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
+from radar import summary_pipeline
 from radar.items import instant
 from radar.newsroom_decisions import SCORER_VERSION, answers_pass, prose_digest, score_passed, weighted_score
 
@@ -394,6 +396,15 @@ def _retry_writer(candidates, decisions, job_dir, tools, discovery, runner, arti
     return summary
 
 
+EXTRACTOR_MISSING_WARNING = ("WARNING: trafilatura is not installed for this Python; the newsroom reads articles with the "
+                             "fallback parser and may refuse readable stories. Run: python -m pip install -r requirements-summary.txt")
+
+
+def article_extractor():
+    """Name the extractor radar.summary_pipeline will use: trafilatura, or the weaker fallback parser."""
+    return "trafilatura" if summary_pipeline.trafilatura is not None else "parser"
+
+
 def cycle(*, snapshot_url=SNAPSHOT_URL, snapshot_fetcher=None, decisions_path=DECISIONS_PATH, cycles_dir=CYCLES_DIR,
           discovery=None, runner=None, articles=None, tools=None,
           desk_budget_seconds=DEFAULT_DESK_BUDGET_SECONDS, writer_budget_seconds=DEFAULT_WRITER_BUDGET_SECONDS,
@@ -409,6 +420,10 @@ def cycle(*, snapshot_url=SNAPSHOT_URL, snapshot_fetcher=None, decisions_path=DE
         if job_dir.exists():
             raise ValueError("cycle timestamp already exists")
         job_dir.mkdir(parents=True)
+        extractor = article_extractor()
+        if extractor != "trafilatura":
+            # stderr keeps stdout one JSON document; the run never stops for a missing extractor.
+            print(EXTRACTOR_MISSING_WARNING, file=sys.stderr, flush=True)
         old = _read_history(decisions_path)
         known = {row["id"] for row in old}
         snapshot = snapshot_fetcher() if snapshot_fetcher is not None else fetch_snapshot(snapshot_url)
@@ -427,7 +442,8 @@ def cycle(*, snapshot_url=SNAPSHOT_URL, snapshot_fetcher=None, decisions_path=DE
         retries = writer_retries(old, stories, cycles_dir, writer_now, current=job_dir,
                                  tools=tools if tools is not None else load_registry(), rescore_limit=rescore_limit())
         _write_json(job_dir / "status.json", {"started_at": started.isoformat(), "considered_count": len(recent), "new_count": len(new),
-                                              "writer_retry_count": len(retries), "state": "running"})
+                                              "writer_retry_count": len(retries), "state": "running",
+                                              "extractor": extractor})
         fresh, writer_used, retried, paid_budget_error = [], 0.0, None, None
         if new or retries:
             tools = tools if tools is not None else load_registry()
@@ -478,7 +494,10 @@ def cycle(*, snapshot_url=SNAPSHOT_URL, snapshot_fetcher=None, decisions_path=DE
                 # Retries are an addition: a failure here must not lose this cycle's own decisions.
                 retried = {"candidates": len(retries), "error": str(error)[:300]}
         status = {"started_at": started.isoformat(), "state": state, "considered_count": len(recent), "new_count": len(new),
-                  "decided_count": len(fresh), "total_decisions": len(old) + len(fresh)}
+                  "decided_count": len(fresh), "total_decisions": len(old) + len(fresh),
+                  "extractor": extractor}
+        if extractor != "trafilatura":
+            status["extractor_warning"] = EXTRACTOR_MISSING_WARNING
         same_boat_count = sum(SAME_BOAT_CHECKER_MARKER in row.get("degradation_reasons", []) for row in fresh)
         if same_boat_count:
             status["same_boat_checker_count"] = same_boat_count

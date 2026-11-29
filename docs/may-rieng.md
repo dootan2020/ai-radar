@@ -38,6 +38,15 @@ python -m unittest discover -s tests
 
 Không cần cài `requirements-translate.txt` để chạy collector cốt lõi. File đó chứa PyTorch CPU và thư viện Transformers/Hugging Face cho dịch NLLB tùy chọn; bước cài trong GitHub Actions có thể tải package và model. Trên máy riêng, chỉ cài khi chủ máy chủ động chọn chạy dịch NLLB và đã dành dung lượng, thời gian tải phù hợp.
 
+Phòng báo đọc bài gốc bằng `trafilatura`. Phải cài `requirements-summary.txt` cho đúng bản Python mà scheduled task dùng (bản `python.exe` đầu tiên trong PATH của tài khoản chạy task), không phải bản nào khác trên máy:
+
+```powershell
+python -m pip install -r requirements-summary.txt
+python -c "import trafilatura; print(trafilatura.__version__)"
+```
+
+Lệnh thứ hai in ra số phiên bản (hiện ghim `2.3.1`) là đã đủ; báo `ModuleNotFoundError` là chưa cài. Nếu thiếu, phòng báo vẫn chạy nhưng đọc bài bằng parser dự phòng nên có thể từ chối tin đọc được. Khi đó mỗi chu kỳ ghi `"extractor": "parser"` trong `status.json` và in một dòng `WARNING: trafilatura is not installed` ra stderr, đồng thời thêm một dòng vào `phong-bao/cycles/extractor-warning.log`.
+
 Chạy checker từ thư mục gốc:
 
 ```powershell
