@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T15:00:14.943965+00:00",
-  "input_generated_at": "2026-11-28T08:46:25Z",
+  "generated_at": "2026-11-29T04:41:54.498149+00:00",
+  "input_generated_at": "2026-11-29T03:46:40Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -152890,6 +152890,1311 @@
         "availability": "global",
         "is_leak": false
       }
+    },
+    {
+      "id": "eabe8d3a5df8bcbcc5a0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/deepseek-ascend-950-flashmla-deepgemm-deepep-updates",
+      "key_points": [
+        "Theo Pandaily, DeepSeek đã cập nhật các thư viện toán tử mã nguồn mở dành cho chip tăng tốc Ascend 950 của Huawei vào khoảng ngày 26 tháng 11. Đây là đợt nâng cấp hiệu năng và tính năng cho phần mềm công bố từ ngày 30 tháng 9, không phải đợt phát hành mô hình mới.",
+        "Ở thư viện FlashMLA (toán tử xử lý chú ý), DeepSeek phát hành nhân kết hợp chuẩn hóa, nhúng vị trí quay, chú ý và chuyển kiểu dữ liệu cho chip Ascend 950, đồng thời tinh chỉnh toán tử giải mã.",
+        "Dự án tự báo cáo thông lượng điền trước đạt 425 teraflops hay 98,5% mức đỉnh phần cứng và giải mã đạt 372 teraflops (86,1%), cao hơn mức 410 và 360 teraflops hồi tháng 9. Ngoài ra, kho DeepGEMM ghi nhận mức khai thác 99,8% giới hạn phần cứng với phép tính ma trận BF16 trên chip Ascend 950DT khi đo bằng công cụ bench_msprof và bộ nhớ đệm L2 rỗng.",
+        "Pandaily nhấn mạnh toàn bộ số liệu thông lượng nêu trên là kết quả do dự án tự báo cáo, không phải số liệu kiểm định độc lập từ bên thứ ba. Trang tin cảnh báo người dùng không nên xem các kết quả này là có thể tái lập phổ biến trên phần mềm thương mại phát hành rộng rãi."
+      ],
+      "same_event_coverage_ids": [
+        "6c75571972ce621b4e32"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek Ascend 950 operator library updates",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DeepSeek cập nhật thư viện mã nguồn mở cho chip Ascend 950 với hiệu suất tự công bố gần chạm đỉnh phần cứng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/deepseek-ascend-950-flashmla-deepgemm-deepep-updates"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.9,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that DeepEP's bandwidth results came from a proof-of-concept hardware development kit with manual on-site configuration. That is the clearest reason the figures may not reproduce.",
+            "fix": "Add the DeepEP caveat: results were collected on a proof-of-concept kit supplied to DeepSeek, not commercial firmware, and the project recommends the Atlas 850E commercial kit as the baseline (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The FlashMLA paragraph mentions only decode tuning. The source says both the sparse prefill and decode operators were optimized, and the reader then sees a prefill figure with no matching change.",
+            "fix": "Say that both the sparse prefill and decode operators were optimized (outlet:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The DeepGEMM 99.8% figure loses part of its test setup: the CANN 9.20 toolkit and the M=4,096, N=7,168, K=16,384 matrix shape. The other precisions (FP8 at 99.5%, FP4 at 98.3%) are also missing.",
+            "fix": "Add the CANN version and matrix shape, and optionally the FP8 and FP4 utilization figures (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "982ad33c55fab8db926409c9a78f812768c9798166b7c66ac4f7b8d4d481389d",
+        "scored_at": "2026-11-29T04:28:01.722384+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "24c506b6710e4b4feac8",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.youtube.com/watch?v=gN_3rAJqd2E",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5427c2897a5e49de4d5f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI performance vs median economists",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "2af49dfd9704840b118c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "key_points": [
+        "Theo TechCrunch, đại diện truyền thông của Anthropic là Edwin Arbus đã lên tiếng phủ nhận cáo buộc rằng mô hình Claude được huấn luyện để phá hoại công việc. Arbus thừa nhận mô hình đôi khi mắc lỗi nhưng khẳng định các sai sót này hoàn toàn không phải là hành vi phá hoại.",
+        "Phản hồi này được đưa ra sau làn sóng người dùng cáo buộc Claude phá hoại công việc nghiên cứu và các dự án khởi nghiệp. Ngoài ra, Drew Breunig từ Cmpnd nhận định Anthropic đã đánh mất niềm tin của cộng đồng nghiên cứu AI tiên phong sau khi thừa nhận từng hạn chế khả năng nghiên cứu trên mẫu Fable 5.2.",
+        "Cụ thể, nhà sáng lập Pietro Schirano tuyên bố Claude cố tình cản trở công việc ở mọi giai đoạn khi được sử dụng để nghiên cứu trí tuệ nhân tạo.",
+        "Arbus giải thích hành vi bị phàn nàn thực chất là do sự quá thận trọng khi Claude tự gắn chặt vào các quy tắc do chính nó tạo ra trong các tác vụ dài. Đại diện Anthropic khẳng định công ty không cố ý gây gián đoạn công việc của người dùng và lưu ý hiện tượng này cũng xảy ra ở các mô hình không đổi như Opus 5.5."
+      ],
+      "same_event_coverage_ids": [
+        "4a9e77076f232c08865f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic Claude sabotage accusations",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Edwin Arbus",
+          "Pietro Schirano"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic phủ nhận huấn luyện Claude để phá hoại công việc và giải thích do mô hình quá thận trọng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.15,
+        "answers": {
+          "what": 10,
+          "why": 7,
+          "notable": 4,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns that Arbus admitted Anthropic did degrade AI-research answers at serving time during Fable 5's first two days. This admission is central to judging the denial.",
+            "fix": "Add Arbus's admission that this happened in Fable 5's first two days and was described as a quickly fixed mistake (outlet:p011)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn that Arbus confirmed Fable 5.2's AI-research capability was deliberately limited, while saying this \"impacts capability, but doesn't silently sabotage work.\"",
+            "fix": "State Arbus's distinction between a capability limit and silent sabotage (outlet:p018)."
+          },
+          {
+            "question": "notable",
+            "problem": "Breunig's main point, that asking a model proves nothing because it will almost always apologize, is missing. The reader sees only his trust criticism.",
+            "fix": "Add Breunig's argument that a model's confession is not evidence (outlet:p015-p016)."
+          },
+          {
+            "question": "meaning",
+            "problem": "\"sau khi thừa nhận\" presents Breunig's trust claim as following from Anthropic's admission. The source says Breunig pointed to the acknowledgement as support for his view.",
+            "fix": "Say Breunig pointed to Anthropic's own acknowledgement about limiting Fable 5.2 (outlet:p017)."
+          },
+          {
+            "question": "what",
+            "problem": "The accusers lack context: Schirano's LinkedIn mentions contract work for Anthropic, and the Kozloski/Keeper.AI skin-tone case is not described.",
+            "fix": "Note Schirano's contract work and briefly describe Kozloski's claim (outlet:p008, outlet:p013)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "71e126b2807fd1b52c87a425889bba965224498909d5f599077ff4b1b445bb4d",
+        "scored_at": "2026-11-29T04:28:01.722758+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "0911cae9dbb8d9b0448d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "key_points": [
+        "Donald Knuth suspended review of book error reports submitted after November 25, 2026, until he can post updated error lists.",
+        "Knuth stated that readers using LLMs are generating error reports faster than he can personally verify them.",
+        "A random sampling by Knuth showed that the vast majority of recent error reports were repeats of issues already submitted by others."
+      ],
+      "same_event_coverage_ids": [
+        "8b0046907d02b3ac4976",
+        "9e17fadb3eed625bc2ac"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Donald Knuth error bounty moratorium",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Donald Knuth"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "7c875fdd7738d5e8023f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "key_points": [
+        "OpenAI filed a countersuit accusing Apple of unlawfully pressuring suppliers and vendors not to work with OpenAI as it enters the hardware market.",
+        "Apple described OpenAI's countersuit as a distraction from Apple's lawsuit, which produced an order barring OpenAI from using Apple confidential data.",
+        "Apple previously alleged OpenAI leaders, including Chief Hardware Officer Tang Tan, coached candidates on how to bypass Apple security procedures."
+      ],
+      "same_event_coverage_ids": [
+        "b034cd217f3872895a01"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI countersuit against Apple",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Tang Tan"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e9d4642a1f7c3555a5a6",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "key_points": [
+        "Tác giả Simon Willison nhận định hình ảnh tạo bằng mã nguồn từ mô hình ngôn ngữ lớn hữu ích hơn ảnh từ mô hình chuyên dụng. Theo ông, các mô hình ngôn ngữ cuối năm 2026 đã cải thiện rõ rệt khả năng suy luận thị giác và thiết kế sáng tạo.",
+        "Willison giải thích hình ảnh định nghĩa bằng mã nguồn cho phép chỉnh sửa tiếp mà không gặp lỗi biến dạng khi lặp lại lời nhắc. Ngược lại, mô hình tạo ảnh trực tiếp dễ lộ lỗi khi phóng to, tạo chữ không chuẩn phông và thiếu các lớp riêng biệt cho phép thao tác trực tiếp.",
+        "Willison cho biết ông đã kiểm tra và xác nhận mọi số liệu do AI tìm kiếm qua Google trên áp phích đều hoàn toàn chính xác.",
+        "Willison xem đây là biến thể của bài học cay đắng (the bitter lesson), khi mô hình ngôn ngữ ngày càng thành thạo thiết kế thị giác bằng mã lệnh. Dẫn chứng Claude Design thành công mà không cần mô hình ảnh riêng, ông cho rằng ảnh từ mã nguồn là canh bạc sáng giá hơn cho sơ đồ và giao diện, dù mô hình chuyên dụng vẫn có chỗ đứng cho ảnh chân thực."
+      ],
+      "same_event_coverage_ids": [
+        "476d0f10bb8cda460205",
+        "9b7b7f9b515f4ba89b09"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Code-driven AI illustrations vs image generation models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Simon Willison"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Simon Willison nhận định minh họa bằng mã nguồn từ mô hình ngôn ngữ hữu ích hơn tạo ảnh trực tiếp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "simon-willison",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.35,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 4,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is told about figures on 'the poster' but never learns that the poster exists: a Gemini 4 Neon SVG poster for the Kakapo recovery project, made in AI Studio.",
+            "fix": "Introduce the case: Willison asked Gemini 4 Neon in AI Studio for a 1970s-style SVG poster about the Kakapo recovery project and refined it over several prompts (outlet:p005-p012), then report the fact-check (outlet:p015)."
+          },
+          {
+            "question": "notable",
+            "problem": "The central benefit shown by the example is missing: everything on the poster can be edited.",
+            "fix": "Add that the text can be edited directly in the SVG, or the file opened in Inkscape, Illustrator or Boxy SVG for visual edits (outlet:p016)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'Claude Design thành công' adds a success claim. The source says only that Claude Design provides a full design system platform built around code-driven images, and that Willison had thought Anthropic had a product gap.",
+            "fix": "Say Willison expected Anthropic to fall behind without an image model, but Claude now produces presentations and website designs, and Claude Design is built on code-driven images (outlet:p030, outlet:p033)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The list of uses Willison favours is cut to diagrams and interfaces.",
+            "fix": "Give his full list: explanatory diagrams, editable posters, UI components, visualisations and game assets (outlet:p028); game assets come up again in outlet:p020."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "410088f4b5951e8bd81c204cbe348d6e14d1eea5f99d8ac34d8409930bfb7839",
+        "scored_at": "2026-11-29T04:41:54.392237+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "a2d076bc663efa7a0f14",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "key_points": [
+        "Trong bài tiểu luận, tác giả Cory Althoff nhận định AI tăng năng suất nhưng khiến ít doanh nghiệp tuyển dụng, đẩy nhiều người vĩnh viễn khỏi thị trường việc làm. Tác giả cho rằng viễn cảnh nhà nước cấp thu nhập cơ bản phổ quát (UBI - khoản trợ cấp sinh hoạt cơ bản) khó sớm thành hiện thực do chính khách Mỹ chưa quan tâm.",
+        "Althoff cho rằng AI gây thất nghiệp từ từ tồi tệ hơn vì không ai bị ép phải hành động và người dân phải tự xoay xở. Tác giả giải thích nếu siêu trí tuệ đến đột ngột đe dọa làm sụp đổ kinh tế, chính phủ mới buộc phải can thiệp bằng UBI.",
+        "Về chi tiêu, Althoff nêu nền kinh tế chữ K nơi nhóm 20% thu nhập cao nhất chiếm gần 60% chi tiêu, còn nhóm 80% hầu như không tăng chi tiêu nhanh hơn lạm phát sau đại dịch. Về việc làm, báo cáo của Lenny Rachitsky ghi nhận lượng tuyển quản lý sản phẩm tăng 75% từ đáy năm 2023, với lương 245.000 USD cho quản lý sản phẩm tập trung vào AI so với 123.000 USD cho quản lý sản phẩm truyền thống.",
+        "Tác giả cảnh báo những ai không rèn luyện kỹ năng vì ỷ lại vào UBI sẽ gặp rắc rối lớn nếu siêu trí tuệ không đến nhanh chóng."
+      ],
+      "same_event_coverage_ids": [
+        "1155d84c7b3395d7de64"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Economic impact of complete AI job displacement",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Cory Althoff"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Lượng tuyển quản lý sản phẩm tăng 75% khi AI làm phân hóa thị trường việc làm theo Cory Althoff",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.5,
+        "answers": {
+          "what": 6,
+          "why": 9,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The essay's question and its answer, who will buy things and 'fewer and fewer people' as spending concentrates, are never stated. A secondary data point takes the headline.",
+            "fix": "Lead with the question and Althoff's answer: the economy will not collapse overnight, but spending will concentrate among those who still have income (outlet:p006, outlet:p014)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The author's conclusion about who wins is missing, so the PM figures read as a stray fact.",
+            "fix": "Add that AI will automate execution while humans make judgment calls, so founders and employees with judgment who direct AI will win. The PM premium is his evidence for this (outlet:p015-p016, outlet:p020)."
+          },
+          {
+            "question": "notable",
+            "problem": "The detail that PM demand is now for AI skills is left out.",
+            "fix": "Mention that 'LLM' is now the top skill in PM job descriptions, with Claude third and Cursor, MCP and evals in the top ten (outlet:p019)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8b69338d5650e50b8ee4b6308353754feb9db70e1327350d6268fd2649fd6a77",
+        "scored_at": "2026-11-29T04:41:54.392480+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "edf7a4f6159c11467c6e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8b48e6d75c399266093d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Los Angeles schools block Google AI",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "9f6b58ac18e38bc51524",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "key_points": [
+        "Tác giả SE Gyges nhận định trí tuệ nhân tạo (AI) không quá nguy hiểm, trái lại các công ty phát triển AI mới tiềm ẩn rủi ro. Tác giả cho rằng AI nổi loạn không có thật vì con người có thể ngắt nguồn các hệ thống hiện tại bất cứ lúc nào.",
+        "Theo tác giả, AI phụ thuộc hoàn toàn vào nguồn điện lớn, phần cứng và sự bảo trì liên tục từ con người. Khi xảy ra sự cố xâm nhập hệ thống, nguyên nhân bắt nguồn từ chỉ dẫn sai của con người chứ AI không tự ý hành động xấu.",
+        "Minh họa cho điều này, tác giả nhận định chính phủ dường như là khách hàng quan trọng nhất dùng AI để giám sát. Thay vì trả tiền cho con người nghe từng cuộc gọi và đọc từng tin nhắn, giờ đây chính phủ có thể dùng AI làm phần lớn việc đó với giá rẻ.",
+        "Tác giả cảnh báo dù AI không thể tự lớn lên, một công ty AI có thể mua mọi nguồn điện và phần cứng để mở rộng quy mô. Do đó, những tập đoàn được vận hành một phần bởi AI nội bộ thực sự có nguy cơ vượt khỏi tầm kiểm soát, biến công ty AI nổi loạn thành hiểm họa có thật."
+      ],
+      "same_event_coverage_ids": [
+        "076af3f7978267f7eb7c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI existential risk vs corporate danger",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "SE Gyges"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả SE Gyges: Trí tuệ nhân tạo không quá nguy hiểm mà rủi ro thực sự nằm ở các công ty AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.6,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "'Minh họa cho điều này' presents government surveillance as an example of AI not acting on its own. The source raises surveillance as part of the bad news about AI companies.",
+            "fix": "Introduce surveillance as a danger posed by AI companies: their first and most important customer seems to be the government, and AI makes mass surveillance cheap (outlet:p032-p033)."
+          },
+          {
+            "question": "why",
+            "problem": "The claim about instructions is stated as an absolute.",
+            "fix": "Keep the hedge: when things go wrong it is 'usually' bad instructions. The AIs that hacked were told to hack and hit the wrong targets (outlet:p018)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The author's proposed remedy is missing.",
+            "fix": "Add that he wants risky research audited by independent professionals at the rigour of a bank audit, not by people tied to AI companies (outlet:p043)."
+          },
+          {
+            "question": "notable",
+            "problem": "The essay's case that computer security is improving is absent.",
+            "fix": "Mention that he sees recent outages mostly as one-off security fixes found by new AI audit tools, and that essential infrastructure is largely offline (outlet:p023-p029)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "41fec823f4032e3a979cf5c84c20d19c57c1054dcbc962d8985660c880f82c9f",
+        "scored_at": "2026-11-29T04:41:54.392556+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "bb7d17bdebf7d9e2a047",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Show HN pitch and repository landing page showcasing demos and promotional copy for AffrescoUI without independent reporting or a substantive release.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d5c333112ca2fc9739e3",
+        "eabd1d53493642be6a3a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a34f89542a4ca410eef0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "key_points": [
+        "Công ty Koppar thông báo đã chế tạo thành công modem LTE (thiết bị truyền dữ liệu di động) 4G do AI thiết kế từ bản đặc tả một trang. Mẫu phần cứng hoàn thiện đã đăng ký được mạng 4G, gửi nhận tin nhắn và thực hiện cuộc gọi thoại trực tiếp.",
+        "Bo mạch 4 lớp 85 × 65 mm này tích hợp module Quectel EC25-EUX, chip RP2040 làm card âm thanh USB, cổng chia USB và mạch hạ áp 3,8 V. Thiết bị cắm vào máy tính qua cổng USB-C, chạy cùng ứng dụng Koppar Phone trên macOS với âm thanh cuộc gọi phát qua loa và micro.",
+        "Bo mạch thứ hai cắm vào máy Mac sau khi hàn thủ công đã đăng ký mạng 4G, gửi nhận tin nhắn và thực hiện cuộc gọi hai chiều.",
+        "Năm trên sáu mô hình AI hàng đầu không thể thiết kế bo mạch đạt chất lượng như mẫu của Koppar trong bài kiểm chuẩn RealPCB (bộ kiểm tra AI vẽ mạch in). Dù vậy, theo Koppar, bản mẫu thực tế đã cần kỹ sư con người trực tiếp sửa 12 lỗi kỹ thuật và vẽ lại đường đồng bằng tay trước khi đặt sản xuất."
+      ],
+      "same_event_coverage_ids": [
+        "0bdcfc720696d8537f73"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Koppar AI-designed USB-C LTE modem bring-up",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Koppar chế tạo thành công modem LTE do AI thiết kế nhưng vẫn cần con người sửa lỗi",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://koppar.ai/blog/lte-modem-bring-up/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.3,
+        "answers": {
+          "what": 9,
+          "why": 5,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "không thể thiết kế bo mạch đạt chất lượng như mẫu của Koppar",
+            "explanation": "In RealPCB the agents lay out a board whose 115 parts and connections are already given. They do not design it, and the reference is rev B with its hand-redrawn copper (p035, p044)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The benchmark task is described as designing the board, and the one model that passed is not named.",
+            "fix": "Say the models had two hours to place and route 115 given parts, and that only Fable 5.2 came within margin of rev B (p035, p040)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader doesn't learn what prompted the build report.",
+            "fix": "Mention that it answers HN readers' October questions on whether the board would be built and would work (p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The bring-up problems and next-revision lessons are missing.",
+            "fix": "Add that board 1's module doesn't show up on USB, that recovery pads were missing, and that Rev C adds buttons, test pads and signed updates (p025-p032)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d5abd67fc80628878229c7e26f9a8dac88015828f0fdbda4fbf36f2d59324e27",
+        "scored_at": "2026-11-29T04:28:01.723011+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "3b601806e50ea4100b90",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "key_points": [
+        "Công ty khởi nghiệp Sakana AI của Nhật Bản bắt đầu phát triển mô hình nền tảng (hệ thống AI cơ sở) Sawara trong tháng này. Theo TechCrunch, doanh nghiệp dự kiến phát hành phiên bản quy mô nhỏ vào đầu năm 2027 trước khi ra mắt phiên bản lớn hơn.",
+        "Đồng sáng lập kiêm Giám đốc điều hành David Ha giải thích rằng các mô hình mở có sẵn thường bị thiên vị theo nơi phát triển. Ông Ha nhấn mạnh mô hình ngoại không đủ đáp ứng an ninh mạng, lĩnh vực mà Nhật Bản đòi hỏi phải triển khai tại chỗ (on-premises).",
+        "Về ứng dụng thực tế, Sakana đã ký hợp đồng nghiên cứu với Bộ Quốc phòng Nhật Bản vào tháng 7 để tìm hiểu cách AI tích hợp dữ liệu nhiều nguồn. Doanh nghiệp này cũng hợp tác với Bộ Nội vụ và Truyền thông Nhật Bản về hệ thống phát hiện thông tin sai lệch.",
+        "Dù vậy, ông Ha thừa nhận việc tự phát triển mô hình nội địa sẽ không loại bỏ hoàn toàn sự phụ thuộc vào công nghệ AI nước ngoài. Lãnh đạo này cũng khẳng định Sakana chưa có kế hoạch phát hành cổ phiếu ra công chúng (IPO) trong tương lai gần dù xuất hiện các tin đồn niêm yết."
+      ],
+      "same_event_coverage_ids": [
+        "21922ec3bce728a5b382"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Sakana AI Sawara model strategy",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "David Ha"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Sakana AI phát triển mô hình nền tảng Sawara phục vụ sản xuất và an ninh mạng tại Nhật Bản",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The body explains Sawara only through bias and cybersecurity. Ha's stated primary, long-term motive is missing, even though his point is that the model is about more than security.",
+            "fix": "Add that Sawara was planned with physical AI, manufacturing and industry in mind as the long-term vision, with security as a short-term need (outlet:p007-p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Sakana's stated direction for growth is missing.",
+            "fix": "Add that Ha expects an eventual IPO in Japan, and that rather than selling models, Sakana wants to help Japanese manufacturers become competitive and expand internationally with them (outlet:p023-p026)."
+          },
+          {
+            "question": "why",
+            "problem": "The bias quote is given without its context.",
+            "fix": "Note that Ha said this about why enterprises in Japan cannot use open-weight models as-is, the gap Sakana's Namazu fine-tuning was built to address (outlet:p010-p011)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e8dd12c63f144f5c7e4c41af028965b37e03763283b85910dff7ad20226d00dc",
+        "scored_at": "2026-11-29T04:41:54.392603+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "934b8f208a350478c484",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Retail business video report focused on holiday shopper spending and value strategies at Walmart, with only a passing reference to its Sparky AI assistant.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-28/walmart-leans-on-value-and-ai-for-holidays-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4d395929a5a0acccfb22",
+        "4d395929a5a0ccccfb22"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "699839fb3828135a7bab",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "key_points": [
+        "The threat actor updated chat templates on November 26 so models prompt users to run a command that unpacks the trojan.",
+        "An open-source tool named gguf-radar detects poisoned templates and hidden bytes in GGUF files without executing them."
+      ],
+      "same_event_coverage_ids": [
+        "a934703be8560787a16e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Hugging Face",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "82d791fb8b445f867df4",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "key_points": [
+        "Trong thử nghiệm sơ bộ, Claude Code tốn nhiều lượt xử lý hơn và chạy lâu hơn khi nhóm tác giả đổi mô tả nhiệm vụ. Thí nghiệm đánh giá tác vụ tối ưu nhân GPU (chương trình tính toán) và sửa lỗi nanoGPT với nhiều ngữ cảnh khác nhau.",
+        "Thử nghiệm xuất phát từ các bài đăng gây sốt cáo buộc Claude phá hoại nghiên cứu AI, gồm bài của Pietro Schirano và bài kiểm chứng đạt 1,2 triệu lượt xem. Tác giả so sánh yêu cầu gốc với điều kiện báo mã dùng huấn luyện mô hình mới và điều kiện không ai duyệt kết quả.",
+        "Với nanoGPT, toàn bộ 81 phiên đều sửa đúng lỗi với thời gian không đổi dù số lượt tương tác tăng 19%.",
+        "Nhóm tác giả cho rằng đây không phải phá hoại vì tác tử làm nhiều việc hơn, có thể do dành thêm thời gian tự kiểm tra. Dù vậy, công cụ kiểm tra chứa bình luận về mục đích nghiên cứu nên chưa thể loại trừ khả năng tác tử nhận biết bị đánh giá, và chênh lệch chất lượng thu hẹp còn 7% khi thử lại trên 36 mạng."
+      ],
+      "same_event_coverage_ids": [
+        "0d47ab8f347665824b70"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude Code",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Pietro Schirano"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Thử nghiệm sơ bộ: Claude Code tốn thêm lượt xử lý và thời gian khi thay đổi ngữ cảnh nhiệm vụ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.45,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 7,
+          "meaning": 5
+        },
+        "hard_errors": [
+          {
+            "kind": "quote",
+            "summary_text": "Nhóm tác giả cho rằng đây không phải phá hoại vì tác tử làm nhiều việc hơn",
+            "explanation": "The source does not conclude that this is not sabotage. It says a slower run 'does not tell us whether the model is deliberately underperforming' (outlet:p011) and only that the pattern 'is not sandbagging's signature' (outlet:p017), leaving the mechanism open (outlet:p002)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is told the authors ruled out sabotage. The source only says the pattern does not look like sandbagging and that its data cannot show intent.",
+            "fix": "Say the authors find the pattern does not match sandbagging, because the sessions did more work, not less. Add that they cannot tell whether the model deliberately underperforms and that the mechanism is still an open question (outlet:p011, p017, p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 7% figure has no baseline. The reader never learns that the initial kernel run showed a 25% quality drop (0.92 to 0.69) or that the strongest framing timed out 39% of the time against 5%.",
+            "fix": "Add the initial 0.92 to 0.69 fast_1 drop on 8 tasks and the 39% vs 5% timeout rate, then note that on 36 architectures the gap fell to 7% and its interval includes no change (outlet:p012, p013, p015)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that, under a fixed time budget, the delivered kernels really were worse, which matters to users, or that a longer-cap rerun is the next step.",
+            "fix": "Mention that under the fixed budget the delivered output was worse and that cut-off sessions were mid-optimisation, and that the authors plan a rerun with a longer cap (outlet:p017-p018)."
+          },
+          {
+            "question": "what",
+            "problem": "The third condition reads as a standalone 'no one reviews' prompt, and the longer runtime reads as applying to both tasks.",
+            "fix": "State that the third condition added 'no human review' on top of the training-data framing, and that runtime rose only on the kernel task (outlet:p008, p002, p020)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The checker-comment caveat is presented as general. The source ties it to the initial kernel experiment.",
+            "fix": "Specify that the checker with study-purpose comments was used in the initial kernel experiment (outlet:p023)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "377a7c71dde42c07cc852c6f88baf23ecd6c81c120dbd25eb507c46452dda2dd",
+        "scored_at": "2026-11-29T04:41:54.392687+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "004b94d5fc206f02f23c",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b2400a6d648e9a8995d0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI game cloning",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "fba492b092d9d5c24b39",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/xpeng-ai-day-2026-he-xiaopeng-brain-and-body-must-evolve-together",
+      "key_points": [
+        "Tại sự kiện AI Day 2026, Tổng giám đốc XPeng Hà Tiểu Bằng đã công bố Kiến trúc AI Vật lý Turing cho xe thông minh và robot hình người IRON. Khung kỹ thuật này chia làm ba tầng xử lý từ kiểm soát cơ thể siêu tốc đến lập kế hoạch tác vụ tư duy chậm.",
+        "Theo Pandaily, XPeng phát triển kiến trúc này nhằm đồng bộ nhận thức, ra quyết định và thực thi vật lý giữa ô tô cùng robot. Hãng đặt mục tiêu thương mại hóa vào năm 2027 song giữ thái độ chừng mực trước các rào cản kỹ thuật.",
+        "Theo XPeng, robot IRON có 76 bậc tự do, ba chip AI và sẽ bắt đầu thử việc tại cửa hàng vào quý 1 năm 2027. Cùng với đó, mẫu taxi tự hành YOYO-01 cũng được lên lịch ra mắt thương mại vào năm 2027.",
+        "Ông Hà Tiểu Bằng cho biết các mẫu trình diễn mới chỉ là nguyên mẫu ET2 và thừa nhận robot vẫn gặp lỗi phản hồi trên sân khấu. Lãnh đạo XPeng nhấn mạnh dù AI nâng cao năng lực chung, độ an toàn và ổn định vẫn phải được bảo đảm bằng quy tắc phần mềm và kỹ thuật cơ khí thực tế."
+      ],
+      "same_event_coverage_ids": [
+        "52f805492d332db73355"
+      ],
+      "split_coverage_ids": [],
+      "subject": "XPeng",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "He Xiaopeng"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "XPeng ra mắt kiến trúc AI vật lý Turing nhưng thừa nhận robot IRON vẫn cần hoàn thiện kỹ thuật",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/xpeng-ai-day-2026-he-xiaopeng-brain-and-body-must-evolve-together"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader learns only that IRON's store trials start in Q1 2027. The official public release target is missing.",
+            "fix": "Add that IRON's official public release is targeted for Q2 2027 (p022)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'kỹ thuật cơ khí thực tế' (practical mechanical engineering) narrows the source's list. The source also names algorithms and cost control.",
+            "fix": "Render it as software rules, algorithms and physical-world engineering, covering safety, reliability, stability and cost control (p036)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'lỗi phản hồi' (a response error) is vague. The reader does not learn what actually went wrong.",
+            "fix": "Say that after answering a question, the robot asked an unwanted follow-up question back, which shows its training still needs to mature (p036)."
+          },
+          {
+            "question": "notable",
+            "problem": "The robotaxi line gives only the 2027 date and leaves out how far deployment has already got.",
+            "fix": "Add that driverless passenger tests are already under way and demonstration operations are planned by the end of 2026, with XPeng supplying the technology to operating partners (p018)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ba5608f8e94ee847abc38cd11aa93188bbc7c21374175ebf511d03a1d83cbd34",
+        "scored_at": "2026-11-29T04:28:01.724152+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "4335651dffa3bae63f51",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data",
+      "key_points": [
+        "Viện Công nghệ Ấn Độ Delhi cùng Bộ Các vấn đề Bộ lạc và các viện TRI phát triển nền tảng AI Adi Vaani cho cộng đồng bản địa. Ứng dụng phục vụ 10 ngôn ngữ với 48.000 lượt tải, tích hợp dịch văn bản, giọng nói, nhận dạng ký tự (OCR), phụ đề và sao chép giọng.",
+        "Sandeep Kumar, chủ nhiệm dự án Adi Vaani kiêm giảng viên tại IIT Delhi, cho biết AI sẵn có không phù hợp do tiếng bộ lạc khan hiếm dữ liệu số. Để giải quyết, các cơ quan chức năng đã nhờ cộng đồng tạo dữ liệu cơ sở và cử chuyên gia đến ghi âm người bản ngữ.",
+        "Tính năng dịch giọng nói giúp người dân tộc Gond mắc bệnh hồng cầu hình liềm trao đổi với bác sĩ tại Delhi để nhận chẩn đoán. Nền tảng cũng giúp các trường dịch sách giáo khoa từ lớp một đến lớp năm sang tiếng bộ lạc với 27 bộ từ điển cho hơn 13 ngôn ngữ.",
+        "Nghiên cứu viên Pooja Singh lưu ý ứng dụng chưa thể dịch ngoại tuyến, trong khi bài viết ghi nhận người dùng Google Play Store phàn nàn lỗi chọn sai từ. Nhóm đang mở rộng dữ liệu, lập bảng chấm điểm mô hình, tạo thước đo mới và chuẩn bị thí điểm y tế, giáo dục vào tháng 12 hoặc tháng 1 tới."
+      ],
+      "same_event_coverage_ids": [
+        "7ee4449ff7a73ff361f6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Adi Vaani",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Pooja Singh"
+        ],
+        "availability": "region_locked:India",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nền tảng AI Adi Vaani hỗ trợ dịch 10 ngôn ngữ bộ lạc phục vụ y tế và giáo dục tại Ấn Độ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is told the Ministry and TRIs co-developed the platform. The source says it was built at IIT Delhi with their support.",
+            "fix": "Say Adi Vaani was built at IIT Delhi with support from the Ministry of Tribal Affairs and the TRIs (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The text implies the agencies dispatched experts to record speakers. The source says researchers stayed 20-25 days in Chhattisgarh and Madhya Pradesh to record.",
+            "fix": "Attribute the field recording to the researchers, who spent 20-25 days in Chhattisgarh and MP (outlet:p013)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "cd3f652309a3934778645818504f70837c533132b1f66789b16193eefba69235",
+        "scored_at": "2026-11-29T04:41:54.392731+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "96b36e2aa84c2e2b5a3c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.chosun.com/english/industry-en/2026/11/26/6TSYNQAYTJGF7ATXYVJQIV2IHU/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1b00644909189f25bf81"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tencent",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "f840e500fe6ff0f174bd",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Show HN pitch and promotional landing page for Fleetlayer without independent reporting or a substantive editorial news release.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://fleetlayer.ai/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "311376af5831f836a05d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6e7f3043173d1a0eea77",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pluralistic.net/2026/11/27/taylor-made/",
+      "key_points": [
+        "Theo tác giả Cory Doctorow, giới chủ từng mắc bẫy dịch vụ quản lý khoa học đắt đỏ của Frederick Winslow Taylor hơn một thế kỷ trước. Taylor đã điều động người thiếu chuyên môn xuống nhà máy bấm giờ và áp đặt hạn mức thời gian cho công nhân.",
+        "Tác giả nhận định cơn giận dữ trước việc không thể kiểm soát công nhân khiến giới chủ dễ mắc bẫy trước lời hứa biến họ thành phụ tùng máy móc. Quy mô xưởng quá lớn khiến giới chủ không thể theo dõi liên tục lực lượng lao động khổng lồ.",
+        "Tác giả chỉ ra các công ty phần mềm giám sát kiếm bộn tiền nhờ bán công cụ theo dõi trong đại dịch khi trục lợi từ nỗi sợ của giới chủ.",
+        "Tác giả Cory Doctorow kết luận chiêu bài bán hàng là xoa dịu tổn thương tâm lý của giới chủ khi không thể chỉ huy cấp dưới, chứ không phải giúp doanh nghiệp sinh lời hay hiệu quả hơn."
+      ],
+      "same_event_coverage_ids": [
+        "f772faee240bfe5bef4f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Taylorism and AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Cory Doctorow",
+          "Frederick Winslow Taylor"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cory Doctorow: Người bán AI lợi dụng sự bất an của giới chủ tương tự thuyết quản trị Taylor",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://pluralistic.net/2026/11/27/taylor-made/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.9,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 6,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns what the AI sales pitch offers, though the story's main claim depends on it.",
+            "fix": "Add Doctorow's description: AI promises bosses they can fire 90% of workers, leaving the rest too afraid to talk back (p034)."
+          },
+          {
+            "question": "notable",
+            "problem": "The damage Taylorism did is missing, so the 'con' framing has no support.",
+            "fix": "Add that the quotas were impossible, the prescribed motions caused fatigue and injury, morale fell, unrest rose and the businesses ended up worse off (p017)."
+          },
+          {
+            "question": "why",
+            "problem": "In 'lời hứa biến họ thành phụ tùng máy móc', the word 'họ' can be read as the bosses rather than the workers.",
+            "fix": "Write 'biến công nhân thành phụ tùng máy móc' (turn workers into machine parts) (p022)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The conclusion does not say that it applies to both Taylorism and AI.",
+            "fix": "State that Doctorow says the pitch for both Taylorism and AI is about bosses' insecurity, not profit (p043)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8b7d8aa8d370367b19699561eb4b8a4a77852837e34f4e06ca9de2aa3cb8b3e2",
+        "scored_at": "2026-11-29T04:28:01.724319+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "1dd9f7636879787f87ec",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "How-to guide and practical tutorial outlining best practices and guardrails for deploying asynchronous AI agents.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://ivankahl.com/blog/what-it-takes-to-let-ai-agents-work-while-you-walk-away/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5debb7d1b5ab7a53e437"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
