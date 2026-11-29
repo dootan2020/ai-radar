@@ -145,10 +145,10 @@ class CycleTests(unittest.TestCase):
                 with self.assertRaisesRegex(RuntimeError, "already running"):
                     cycle(**args)
             status = cycle(**{**args, "since_hours": 10000},
-                           now=datetime(2026, 11, 28, 9, tzinfo=timezone.utc))
+                           now=datetime(2026, 12, 5, 9, tzinfo=timezone.utc))
             self.assertEqual((status["state"], status["decided_count"]), ("dry_lane", 0))
             self.assertFalse((base / "decisions.json").exists())
-            self.assertEqual(json.loads((base / "cycles" / "20261128T090000Z" / "status.json").read_bytes())["state"],
+            self.assertEqual(json.loads((base / "cycles" / "20261205T090000Z" / "status.json").read_bytes())["state"],
                              "dry_lane")
 
 

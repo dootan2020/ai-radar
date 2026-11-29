@@ -74,12 +74,14 @@ class GeminiNewsroomTests(unittest.TestCase):
                            articles=FixtureArticles(fixture("articles.json")), since_hours=200,
                            now=datetime(2026, 10, 27, 7, tzinfo=timezone.utc))
             self.assertEqual(status["state"], "decided")
+            self.assertNotIn("same_boat_checker_count", status)
             job = base / "cycles" / "20261027T070000Z" / "job"
             editor = json.loads((job / "editor.json").read_text(encoding="utf-8"))
             checker = json.loads((job / "checker.json").read_text(encoding="utf-8"))
             checked = [row for row in checker.values() if row["provider"] == "gemini-api"]
             self.assertTrue(checked)
             self.assertTrue(all(editor[row["id"]]["boat"] == "codex" for row in checked))
+            self.assertTrue(all("same_boat_checker" not in row for row in checked))
             decisions = json.loads((base / "decisions.json").read_text(encoding="utf-8"))["decisions"]
             self.assertTrue(any(row["decision"] == "publish" for row in decisions))
 
@@ -100,6 +102,8 @@ class GeminiNewsroomTests(unittest.TestCase):
             self.assertTrue(checked)
             self.assertTrue(all(editor[row["id"]]["boat"] == "agy" and row["provider"] == "codex"
                                 for row in checked))
+            self.assertNotIn("same_boat_checker_count", status)
+            self.assertTrue(all("same_boat_checker" not in row for row in checked))
 
     def test_missing_or_exhausted_shared_ledger_disables_paid_checker(self):
         with tempfile.TemporaryDirectory() as directory:
