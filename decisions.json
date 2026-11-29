@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:11:57.365911+00:00",
-  "input_generated_at": "2026-11-29T16:46:46Z",
+  "generated_at": "2026-11-29T19:23:03.449910+00:00",
+  "input_generated_at": "2026-11-29T18:46:50Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -154571,10 +154571,10 @@
       "use_original_title": false,
       "source_url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
       "key_points": [
-        "Trong đơn khiếu nại sửa đổi, các tác giả cáo buộc NVIDIA không tắt chia sẻ sách lậu và phân phối cho bên ngoài qua BitTorrent. Đơn kiện nêu rõ NVIDIA đã dùng công cụ aria2c và put.io để tải sách lậu từ Anna’s Archive và LibGen.",
-        "Theo đơn kiện của các tác giả, NVIDIA chia sẻ sách lậu vì muốn trích xuất dữ liệu từ PDF để tạo mô hình riêng và đưa vào quy trình NeMo. Đổi lại, đơn kiện cho biết Adobe cam kết sử dụng các mô hình của NVIDIA trong một số sản phẩm.",
-        "Các tác giả chỉ rõ NVIDIA chia sẻ sách lậu với Adobe qua dự án trích xuất 250 triệu trang PDF, đồng thời cung cấp cho Cohere và Imbue. Tuy nhiên, TorrentFreak lưu ý cáo buộc NVIDIA tải lên sách của chính các tác giả chỉ dựa trên suy đoán chứ thiếu chứng cứ trực tiếp.",
-        "Thẩm phán Jon Tigar lưu ý việc phân phối tác phẩm cho mục đích thương mại có thể làm suy yếu biện hộ sử dụng hợp lý của NVIDIA. Theo TorrentFreak, số phận các cáo buộc chia sẻ tệp này chưa rõ, trong khi NVIDIA phải nộp phản hồi trước tòa vào tháng 12."
+        "Trong vụ kiện tập thể, các tác giả bổ sung cáo buộc NVIDIA phát tán sách lậu khi không tắt tính năng tải lên của BitTorrent. Đơn kiện nêu sách của tác giả bị tải về, nhưng việc sách có bị tải lên cho bên thứ ba hay không chỉ dựa trên niềm tin.",
+        "Nhóm tác giả phát hiện qua mã nguồn torrent NVIDIA nộp vào tháng 6 rằng hãng không tắt tính năng tải lên của aria2c và put.io. Từ các tài liệu NVIDIA nộp giữa tháng 4 và tháng 7, Thẩm phán Jon Tigar đã cho phép sửa đổi đơn kiện.",
+        "NVIDIA bị cáo buộc chia sẻ 250 triệu trang PDF – thu thập một phần từ Anna’s Archive và LibGen – để Adobe dùng mô hình ngôn ngữ trong một số sản phẩm. Hãng cũng chia sẻ dữ liệu cơ sở và sách lậu cho Cohere cùng Imbue, dù cáo buộc sách của nguyên đơn bị chuyển giao chỉ dựa trên niềm tin.",
+        "Thẩm phán Tigar lưu ý việc phân phối vì mục đích thương mại có thể ảnh hưởng đến lập luận sử dụng hợp lý của NVIDIA, tương tự vụ kiện Meta khi cáo buộc BitTorrent vẫn đứng vững. Chưa rõ các cáo buộc có lặp lại tiền lệ này hay không, trong khi NVIDIA phải nộp phản hồi trước tòa vào tháng 12 tới."
       ],
       "same_event_coverage_ids": [
         "28999e6e0b54620814ac"
@@ -154592,7 +154592,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "NVIDIA bị các tác giả cáo buộc không tắt chia sẻ sách lậu qua BitTorrent và cung cấp cho Adobe",
+      "editorial_headline_vi": "Đơn kiện sửa đổi cáo buộc NVIDIA phát tán sách lậu qua BitTorrent và chia sẻ dữ liệu cho Adobe",
       "summary_sources": [
         {
           "id": "outlet",
@@ -154605,45 +154605,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.85,
+        "value": 8.15,
         "answers": {
-          "what": 8,
-          "why": 8,
+          "what": 9,
+          "why": 7,
           "notable": 8,
-          "meaning": 7
+          "meaning": 8
         },
-        "hard_errors": [
-          {
-            "kind": "name",
-            "summary_text": "TorrentFreak lưu ý ... Theo TorrentFreak",
-            "explanation": "The supplied source never names TorrentFreak; its publisher is listed as hacker-news. The observation that \"information and belief\" means the authors lack direct knowledge (p016) and the remark that the outcome is not yet known (p028) appear in the text unattributed, so crediting them to TorrentFreak is not supported by the source."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader is not told that the new allegations support the existing direct and contributory infringement claims. The reader also misses that BitTorrent claims against Meta survived even after Meta won on fair use, which is why the seeding claims matter.",
-            "fix": "Add that the amended complaint now accuses NVIDIA of distributing the books itself and of helping others infringe (p023), and that in the Meta case the BitTorrent claims outlived a fair use ruling (p025)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader does not learn where the seeding allegation comes from.",
-            "fix": "State that the authors say they found out in June from the torrenting code NVIDIA handed over, which showed NVIDIA did not disable uploading (p014), and that the judge allowed the amendment based on documents NVIDIA produced between April and July (p007)."
-          },
-          {
-            "question": "what",
-            "problem": "The case context is missing. The reader is not told that this is a class action over training AI on pirated books, or who the named authors are. The distinction between uploading during download and seeding afterwards is also flattened.",
-            "fix": "Mention the class action by authors including Abdi Nazemian and Susan Orlean over AI training on pirated books (p002). Note that NVIDIA allegedly uploaded pieces while downloading and also seeded completed files, taking some steps to limit seeding without stopping it (p012)."
-          },
-          {
             "question": "why",
-            "problem": "The Adobe motive is thinner than the source, which ties it to customers using their own PDF content.",
-            "fix": "Render the quote more fully: create differentiated models and add PDF extraction to NeMo \"so that customers can leverage their PDF content\" (p019)."
+            "problem": "The Adobe sharing is framed as being 'to let Adobe use language models'. The complaint's stated motive for NVIDIA was different: to get tokens out of PDFs for differentiated models and to add PDF extraction to its NeMo pipeline. Adobe's commitment to use NVIDIA's models was what NVIDIA got in return.",
+            "fix": "State NVIDIA's stated aim (tokens from PDFs, the NeMo pipeline; outlet:p016). Then say that in return Adobe committed to using NVIDIA's language models (outlet:p017)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Meta comparison leaves out that Meta's AI training was ruled fair use and only the BitTorrent claims survived. That is what makes the precedent relevant.",
+            "fix": "Add that in the Meta case the judge ruled the training was fair use, but the BitTorrent claims outlived that ruling (outlet:p021)."
           },
           {
             "question": "notable",
-            "problem": "The text attributes commentary to TorrentFreak, which the supplied source does not name.",
-            "fix": "Drop the TorrentFreak attribution or credit the article generically. Say the authors make the claims about their own books being uploaded or shared \"on information and belief\", meaning they lack direct knowledge (p016, p022)."
+            "problem": "The reader is not told that NVIDIA took some steps to limit seeding, so the claim reads as total failure to restrict uploads.",
+            "fix": "Say that NVIDIA limited seeding somewhat but did not prevent it altogether, and that it uploaded pieces during downloading (outlet:p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text says NVIDIA shared 250 million PDF pages. The source says pirated books were shared through a 'PDF Extraction Project' that involved 250 million pages, which were acquired in part from shadow libraries.",
+            "fix": "Describe 250 million pages as the size of the PDF Extraction Project, not as the amount handed to Adobe (outlet:p015)."
+          },
+          {
+            "question": "notable",
+            "problem": "The finding that uploading was not disabled is tied specifically to aria2c and put.io. The source says the code showed NVIDIA did not disable uploading, and that whether these tools upload depends on their settings.",
+            "fix": "Say that NVIDIA's torrenting code showed uploading was not disabled, and that upload behavior with these tools depends on settings (outlet:p010, outlet:p012)."
           }
         ],
         "writer_boats": [
@@ -154651,8 +154645,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0ef090a4a8d8fa3141984e959317c08bfddf85ece3eb4890b8b2f1e01d23f133",
-        "scored_at": "2026-11-29T17:07:42.164741+00:00"
+        "prose_sha256": "9da1e2a303b786bec7b9b32d962abbeb5976ba36ee960c0745416e6e3d65f1ef",
+        "scored_at": "2026-11-29T19:23:03.439965+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -154719,6 +154713,98 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "89d5c16403ef429fdc5c",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "63393d1871713f0566bc"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e83e3f33e3f554d7a55a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2611.27425",
+      "key_points": [
+        "Nhóm tác giả đề xuất chiến lược TrojanMaxxing cài cửa sau vào mô hình thị giác - ngôn ngữ bằng lập trình không gian trọng số.",
+        "Nghiên cứu dựa trên phát hiện trước đó rằng mô hình ngôn ngữ lớn có thể đọc và sửa trực tiếp trọng số mạng nơ-ron từ mục tiêu ngôn ngữ tự nhiên. Nhóm tác giả dùng các tác nhân (chương trình AI tự hành) Claude Opus 5.5 và Mythos 5.2 chỉnh sửa trọng số và tạo kích hoạt hình ảnh khó nhận biết.",
+        "TrojanMaxxing đạt tỷ lệ tấn công thành công 93%-100% trên kiểm duyệt nội dung và 78%-100% trên OCR (nhận dạng ký tự) trong khi vẫn duy trì độ chính xác khi dữ liệu sạch trên các bộ chuẩn (benchmark - tập dữ liệu đo lường).",
+        "Theo nhóm tác giả, phát hiện có thể mang lại hệ quả lớn nhất là chứng minh có thể cài cửa sau không cần huấn luyện chỉ bằng cách yêu cầu tác nhân thực hiện."
+      ],
+      "same_event_coverage_ids": [
+        "e1136098de340cf3e580"
+      ],
+      "split_coverage_ids": [],
+      "subject": "TrojanMaxxing",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nghiên cứu dùng tác nhân Claude và Mythos cài cửa sau vào mô hình thị giác - ngôn ngữ với tỷ lệ thành công tới 100%",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://arxiv.org/abs/2611.27425"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.65,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told that the agents need no optimization at all, only that no training is needed. The reader also does not learn that the authors studied the agents' strategies and evaluated the trojaned models on several benchmark datasets.",
+            "fix": "In paragraph 2, add that the agents work without any optimization or training methods, and that the authors analyzed the agents' strategies (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "fff4bad3599cfa0f180cf03e7a99acec5d9b7f71a4a009b08caa1aaa3854fe60",
+        "scored_at": "2026-11-29T19:11:47.164846+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
     }
   ]
 }
