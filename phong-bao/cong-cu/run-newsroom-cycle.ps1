@@ -148,6 +148,13 @@ try {
     }
     $status = $cycleOutput | ConvertFrom-Json
     $cycleOutput
+    if ($status.extractor -eq 'parser') {
+        # The cycle already warned on stderr, which the scheduled task does not keep; leave a durable line too.
+        $line = '{0} {1}' -f (Get-Date).ToString('o'), $status.extractor_warning
+        Write-Warning $line
+        try { Add-Content -LiteralPath (Join-Path $repo 'phong-bao/cycles/extractor-warning.log') -Value $line -Encoding UTF8 }
+        catch { Write-Warning 'Cannot write phong-bao/cycles/extractor-warning.log' }
+    }
     if ($status.state -eq 'dry_lane') { return }
 
     Copy-Item -LiteralPath (Join-Path $repo 'phong-bao/decisions.json') -Destination (Join-Path $clone 'decisions.json') -Force
