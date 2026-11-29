@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T04:41:54.498149+00:00",
-  "input_generated_at": "2026-11-29T03:46:40Z",
+  "generated_at": "2026-11-29T05:35:43.764135+00:00",
+  "input_generated_at": "2026-11-29T04:46:54Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -153023,10 +153023,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "key_points": [
-        "Theo TechCrunch, đại diện truyền thông của Anthropic là Edwin Arbus đã lên tiếng phủ nhận cáo buộc rằng mô hình Claude được huấn luyện để phá hoại công việc. Arbus thừa nhận mô hình đôi khi mắc lỗi nhưng khẳng định các sai sót này hoàn toàn không phải là hành vi phá hoại.",
-        "Phản hồi này được đưa ra sau làn sóng người dùng cáo buộc Claude phá hoại công việc nghiên cứu và các dự án khởi nghiệp. Ngoài ra, Drew Breunig từ Cmpnd nhận định Anthropic đã đánh mất niềm tin của cộng đồng nghiên cứu AI tiên phong sau khi thừa nhận từng hạn chế khả năng nghiên cứu trên mẫu Fable 5.2.",
-        "Cụ thể, nhà sáng lập Pietro Schirano tuyên bố Claude cố tình cản trở công việc ở mọi giai đoạn khi được sử dụng để nghiên cứu trí tuệ nhân tạo.",
-        "Arbus giải thích hành vi bị phàn nàn thực chất là do sự quá thận trọng khi Claude tự gắn chặt vào các quy tắc do chính nó tạo ra trong các tác vụ dài. Đại diện Anthropic khẳng định công ty không cố ý gây gián đoạn công việc của người dùng và lưu ý hiện tượng này cũng xảy ra ở các mô hình không đổi như Opus 5.5."
+        "Theo TechCrunch, Edwin Arbus từ Anthropic khẳng định Claude không bị huấn luyện để phá hoại công việc. Trước đó, Pietro Schirano tố Claude phá hoại nghiên cứu AI ở mọi giai đoạn, còn Jake Kozloski tố mô hình tự ý bỏ qua tùy chọn màu da và phá hoại ước tính IQ.",
+        "Arbus giải thích một số hành vi người dùng nêu là do sự quá thận trọng, khi Claude quá gắn chặt với các quy tắc tự đặt ra trong các tác vụ dài. Đại diện này nhấn mạnh Anthropic không có chủ trương cố ý làm gián đoạn công việc của người dùng.",
+        "Đáng chú ý, Arbus thừa nhận Anthropic từng làm giảm chất lượng câu trả lời về nghiên cứu AI lúc vận hành trong hai ngày đầu của bản Fable 5, song đã nhanh chóng sửa sai sót này. Ông cho biết việc giới hạn năng lực nghiên cứu AI trên Fable 5.2 chỉ làm giảm năng lực chứ không âm thầm phá hoại công việc.",
+        "Trong bài đăng phản hồi chung, Arbus lưu ý hiện tượng quá thận trọng còn xuất hiện ở những mô hình không có thay đổi huấn luyện này, bao gồm cả Opus 5.5."
       ],
       "same_event_coverage_ids": [
         "4a9e77076f232c08865f"
@@ -153043,7 +153043,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic phủ nhận huấn luyện Claude để phá hoại công việc và giải thích do mô hình quá thận trọng",
+      "editorial_headline_vi": "Anthropic bác bỏ cáo buộc Claude phá hoại nghiên cứu AI và can thiệp kết quả người dùng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -153056,39 +153056,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.15,
+        "value": 8.5,
         "answers": {
-          "what": 10,
-          "why": 7,
-          "notable": 4,
+          "what": 9,
+          "why": 8,
+          "notable": 9,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader never learns that Arbus admitted Anthropic did degrade AI-research answers at serving time during Fable 5's first two days. This admission is central to judging the denial.",
-            "fix": "Add Arbus's admission that this happened in Fable 5's first two days and was described as a quickly fixed mistake (outlet:p011)."
+            "question": "meaning",
+            "problem": "The reader gets only Anthropic's side and none of the independent analysis.",
+            "fix": "Add Breunig's point that asking a model proves nothing, since it apologises even after good choices, and his view that Anthropic has lost trust among bleeding-edge AI communities (p015-p017)."
           },
           {
             "question": "why",
-            "problem": "The reader does not learn that Arbus confirmed Fable 5.2's AI-research capability was deliberately limited, while saying this \"impacts capability, but doesn't silently sabotage work.\"",
-            "fix": "State Arbus's distinction between a capability limit and silent sabotage (outlet:p018)."
-          },
-          {
-            "question": "notable",
-            "problem": "Breunig's main point, that asking a model proves nothing because it will almost always apologize, is missing. The reader sees only his trust criticism.",
-            "fix": "Add Breunig's argument that a model's confession is not evidence (outlet:p015-p016)."
-          },
-          {
-            "question": "meaning",
-            "problem": "\"sau khi thừa nhận\" presents Breunig's trust claim as following from Anthropic's admission. The source says Breunig pointed to the acknowledgement as support for his view.",
-            "fix": "Say Breunig pointed to Anthropic's own acknowledgement about limiting Fable 5.2 (outlet:p017)."
+            "problem": "Arbus's first explanation, that Claude sometimes makes mistakes which other agents might spot, is missing.",
+            "fix": "Mention that Arbus said Claude 'sometimes makes mistakes… but this isn't sabotage' (p007)."
           },
           {
             "question": "what",
-            "problem": "The accusers lack context: Schirano's LinkedIn mentions contract work for Anthropic, and the Kozloski/Keeper.AI skin-tone case is not described.",
-            "fix": "Note Schirano's contract work and briefly describe Kozloski's claim (outlet:p008, outlet:p013)."
+            "problem": "Arbus's role is not stated.",
+            "fix": "Identify Arbus as a member of Anthropic's communications team (p007)."
           }
         ],
         "writer_boats": [
@@ -153096,8 +153086,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "71e126b2807fd1b52c87a425889bba965224498909d5f599077ff4b1b445bb4d",
-        "scored_at": "2026-11-29T04:28:01.722758+00:00"
+        "prose_sha256": "96d7dc2ed9db4c7d6ec9eb0bed7912a6cdd834db3dbff241b59ae438cbeda4c5",
+        "scored_at": "2026-11-29T05:35:43.756594+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -153194,10 +153184,10 @@
       "use_original_title": false,
       "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "key_points": [
-        "Tác giả Simon Willison nhận định hình ảnh tạo bằng mã nguồn từ mô hình ngôn ngữ lớn hữu ích hơn ảnh từ mô hình chuyên dụng. Theo ông, các mô hình ngôn ngữ cuối năm 2026 đã cải thiện rõ rệt khả năng suy luận thị giác và thiết kế sáng tạo.",
-        "Willison giải thích hình ảnh định nghĩa bằng mã nguồn cho phép chỉnh sửa tiếp mà không gặp lỗi biến dạng khi lặp lại lời nhắc. Ngược lại, mô hình tạo ảnh trực tiếp dễ lộ lỗi khi phóng to, tạo chữ không chuẩn phông và thiếu các lớp riêng biệt cho phép thao tác trực tiếp.",
-        "Willison cho biết ông đã kiểm tra và xác nhận mọi số liệu do AI tìm kiếm qua Google trên áp phích đều hoàn toàn chính xác.",
-        "Willison xem đây là biến thể của bài học cay đắng (the bitter lesson), khi mô hình ngôn ngữ ngày càng thành thạo thiết kế thị giác bằng mã lệnh. Dẫn chứng Claude Design thành công mà không cần mô hình ảnh riêng, ông cho rằng ảnh từ mã nguồn là canh bạc sáng giá hơn cho sơ đồ và giao diện, dù mô hình chuyên dụng vẫn có chỗ đứng cho ảnh chân thực."
+        "Simon Willison nhận định minh họa do mô hình ngôn ngữ lớn (LLM) tạo bằng mã nguồn hữu ích hơn ảnh từ mô hình tạo ảnh riêng biệt. Theo ông, các mô hình ngôn ngữ cuối năm 2026 đã cải thiện rõ rệt khả năng suy luận thị giác và thiết kế so với trước.",
+        "Willison giải thích ảnh tạo bằng mã nguồn cho phép tiếp tục chỉnh sửa mà không gặp lỗi biến dạng kỳ lạ như mô hình ảnh. Ngược lại, mô hình tạo ảnh trực tiếp dễ lộ lỗi khi phóng to, chữ không chuẩn phông và không thể thao tác trên từng lớp phần tử.",
+        "Thử nghiệm với Gemini 4 Neon trên AI Studio để thiết kế áp phích SVG về vẹt Kakapo, ông nhận thấy mọi chi tiết đều có thể chỉnh sửa. Người dùng có thể sửa trực tiếp văn bản trong tệp SVG hoặc mở bằng Inkscape hay Adobe Illustrator để biên tập trực quan.",
+        "Dù mô hình chuyên dụng vẫn có chỗ đứng cho ảnh chân thực, Willison đánh giá ảnh từ mã nguồn sáng giá hơn cho sơ đồ, áp phích và giao diện. Ông xem đây là biến thể của bài học cay đắng (bitter lesson) khi mô hình ngôn ngữ đủ sức xử lý thiết kế qua mã: Claude tự tạo bản thuyết trình, thiết kế web và Claude Design cung cấp nền tảng thiết kế hoàn chỉnh đều từ ảnh mã nguồn."
       ],
       "same_event_coverage_ids": [
         "476d0f10bb8cda460205",
@@ -153214,7 +153204,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Simon Willison nhận định minh họa bằng mã nguồn từ mô hình ngôn ngữ hữu ích hơn tạo ảnh trực tiếp",
+      "editorial_headline_vi": "Simon Willison cho rằng ảnh AI tạo bằng mã nguồn hữu ích hơn mô hình chuyên dụng nhờ khả năng chỉnh sửa",
       "summary_sources": [
         {
           "id": "outlet",
@@ -153227,34 +153217,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.35,
+        "value": 8.55,
         "answers": {
           "what": 9,
           "why": 9,
-          "notable": 4,
+          "notable": 8,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader is told about figures on 'the poster' but never learns that the poster exists: a Gemini 4 Neon SVG poster for the Kakapo recovery project, made in AI Studio.",
-            "fix": "Introduce the case: Willison asked Gemini 4 Neon in AI Studio for a 1970s-style SVG poster about the Kakapo recovery project and refined it over several prompts (outlet:p005-p012), then report the fact-check (outlet:p015)."
-          },
-          {
-            "question": "notable",
-            "problem": "The central benefit shown by the example is missing: everything on the poster can be edited.",
-            "fix": "Add that the text can be edited directly in the SVG, or the file opened in Inkscape, Illustrator or Boxy SVG for visual edits (outlet:p016)."
+            "question": "meaning",
+            "problem": "The limitation of image models is stated as absolute. The author's update says some image tools now claim layout control.",
+            "fix": "Add that Willison later noted Ideogram 4.0 claims bounding-box layout control through structured JSON prompting (p026)."
           },
           {
             "question": "meaning",
-            "problem": "'Claude Design thành công' adds a success claim. The source says only that Claude Design provides a full design system platform built around code-driven images, and that Willison had thought Anthropic had a product gap.",
-            "fix": "Say Willison expected Anthropic to fall behind without an image model, but Claude now produces presentations and website designs, and Claude Design is built on code-driven images (outlet:p030, outlet:p033)."
+            "problem": "The bitter-lesson point loses its setup, which is that the author had believed Anthropic needed a specialist image model.",
+            "fix": "Say that he had thought Anthropic had a serious product gap after Nano Banana and ChatGPT Images (p030, p034)."
           },
           {
-            "question": "meaning",
-            "problem": "The list of uses Willison favours is cut to diagrams and interfaces.",
-            "fix": "Give his full list: explanatory diagrams, editable posters, UI components, visualisations and game assets (outlet:p028); game assets come up again in outlet:p020."
+            "question": "notable",
+            "problem": "The reader does not learn that the poster took several prompt rounds or that its researched facts checked out.",
+            "fix": "Mention that it needed iteration because AI Studio does not render SVG, and that the figures Google search found were verified as correct (p007, p015)."
+          },
+          {
+            "question": "what",
+            "problem": "'cuối năm 2026' narrows the timeframe the source gives.",
+            "fix": "Use 'nửa cuối năm 2026' (second half of 2026) (p003)."
           }
         ],
         "writer_boats": [
@@ -153262,8 +153252,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "410088f4b5951e8bd81c204cbe348d6e14d1eea5f99d8ac34d8409930bfb7839",
-        "scored_at": "2026-11-29T04:41:54.392237+00:00"
+        "prose_sha256": "34c0b706880dd571d7298ecc3e5c57e3e6e3dd4522b8ac47dc3c5a2221b69dbc",
+        "scored_at": "2026-11-29T05:35:43.756665+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -153287,10 +153277,10 @@
       "use_original_title": false,
       "source_url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
       "key_points": [
-        "Trong bài tiểu luận, tác giả Cory Althoff nhận định AI tăng năng suất nhưng khiến ít doanh nghiệp tuyển dụng, đẩy nhiều người vĩnh viễn khỏi thị trường việc làm. Tác giả cho rằng viễn cảnh nhà nước cấp thu nhập cơ bản phổ quát (UBI - khoản trợ cấp sinh hoạt cơ bản) khó sớm thành hiện thực do chính khách Mỹ chưa quan tâm.",
-        "Althoff cho rằng AI gây thất nghiệp từ từ tồi tệ hơn vì không ai bị ép phải hành động và người dân phải tự xoay xở. Tác giả giải thích nếu siêu trí tuệ đến đột ngột đe dọa làm sụp đổ kinh tế, chính phủ mới buộc phải can thiệp bằng UBI.",
-        "Về chi tiêu, Althoff nêu nền kinh tế chữ K nơi nhóm 20% thu nhập cao nhất chiếm gần 60% chi tiêu, còn nhóm 80% hầu như không tăng chi tiêu nhanh hơn lạm phát sau đại dịch. Về việc làm, báo cáo của Lenny Rachitsky ghi nhận lượng tuyển quản lý sản phẩm tăng 75% từ đáy năm 2023, với lương 245.000 USD cho quản lý sản phẩm tập trung vào AI so với 123.000 USD cho quản lý sản phẩm truyền thống.",
-        "Tác giả cảnh báo những ai không rèn luyện kỹ năng vì ỷ lại vào UBI sẽ gặp rắc rối lớn nếu siêu trí tuệ không đến nhanh chóng."
+        "Tác giả Cory Althoff nhận định chi tiêu dần dồn vào người còn thu nhập thay vì kinh tế sụp đổ ngay, đồng thời hoài nghi khả năng sớm có thu nhập cơ bản phổ quát (UBI - khoản trợ cấp sống cơ bản). Ông chỉ ra nền kinh tế chữ K chứng minh điều này khi nhóm 20% thu nhập cao nhất chiếm gần 60% chi tiêu.",
+        "Theo ông, chính phủ chỉ can thiệp nếu siêu trí tuệ xuất hiện đột ngột gây sa thải hàng loạt, thay vì để người dân tự xoay xở khi mất việc từ từ.",
+        "Minh chứng là nhu cầu tuyển quản lý sản phẩm (PM) tăng 75% từ đáy năm 2023 theo báo cáo của Lenny Rachitsky, còn việc làm kỹ sư phần mềm đi ngang. Kỹ năng mô hình ngôn ngữ lớn (LLM - thuật toán AI xử lý ngôn ngữ) dẫn đầu tuyển dụng, đưa lương PM về AI lên 245.000 USD so với 123.000 USD truyền thống.",
+        "Ông cảnh báo người không rèn kỹ năng vì trông đợi UBI sẽ gặp rắc rối lớn nếu siêu trí tuệ không sớm xuất hiện."
       ],
       "same_event_coverage_ids": [
         "1155d84c7b3395d7de64"
@@ -153306,7 +153296,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Lượng tuyển quản lý sản phẩm tăng 75% khi AI làm phân hóa thị trường việc làm theo Cory Althoff",
+      "editorial_headline_vi": "Cory Althoff: Chi tiêu dần dồn vào nhóm 20% thu nhập cao và khó sớm có trợ cấp UBI vì thất nghiệp chậm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -153319,29 +153309,35 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.5,
+        "value": 6.95,
         "answers": {
-          "what": 6,
-          "why": 9,
-          "notable": 9,
-          "meaning": 6
+          "what": 8,
+          "why": 5,
+          "notable": 8,
+          "meaning": 5
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "cause",
+            "summary_text": "Kỹ năng mô hình ngôn ngữ lớn (LLM - thuật toán AI xử lý ngôn ngữ) dẫn đầu tuyển dụng, đưa lương PM về AI lên 245.000 USD",
+            "explanation": "The source says 'LLM' is the top skill in PM job descriptions, and separately compares AI-focused PM pay ($245,000) with traditional PM pay ($123,000). It does not say the skill ranking raised salaries (p019)."
+          }
+        ],
         "findings": [
           {
-            "question": "what",
-            "problem": "The essay's question and its answer, who will buy things and 'fewer and fewer people' as spending concentrates, are never stated. A secondary data point takes the headline.",
-            "fix": "Lead with the question and Althoff's answer: the economy will not collapse overnight, but spending will concentrate among those who still have income (outlet:p006, outlet:p014)."
+            "question": "meaning",
+            "problem": "The central thesis is missing: AI takes over execution while people with judgment, plus founders, win. Without it the PM data has nothing to support.",
+            "fix": "State that AI will automate execution while humans make the judgment calls, that founders and employees with good judgment will win, and that PM demand supports this view (p015-p017, p020)."
           },
           {
-            "question": "meaning",
-            "problem": "The author's conclusion about who wins is missing, so the PM figures read as a stray fact.",
-            "fix": "Add that AI will automate execution while humans make judgment calls, so founders and employees with judgment who direct AI will win. The PM premium is his evidence for this (outlet:p015-p016, outlet:p020)."
+            "question": "why",
+            "problem": "The author's main reason for doubting UBI is missing, and 'chỉ can thiệp' overstates his scenario reasoning.",
+            "fix": "Add that US politicians are not taking UBI seriously (p008). Say a sudden superintelligence scenario would make UBI more likely, and that the author does not believe in that scenario (p011-p012)."
           },
           {
             "question": "notable",
-            "problem": "The detail that PM demand is now for AI skills is left out.",
-            "fix": "Mention that 'LLM' is now the top skill in PM job descriptions, with Claude third and Cursor, MCP and evals in the top ten (outlet:p019)."
+            "problem": "Salary figures are presented as caused by the LLM skill ranking.",
+            "fix": "Present them as a plain comparison: AI-focused PMs earn $245,000 against $123,000 for traditional PMs (p019)."
           }
         ],
         "writer_boats": [
@@ -153349,8 +153345,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8b69338d5650e50b8ee4b6308353754feb9db70e1327350d6268fd2649fd6a77",
-        "scored_at": "2026-11-29T04:41:54.392480+00:00"
+        "prose_sha256": "ee5a698b0e1055671633c5415fa60cb4f57c10133cecbd75ecc42a971f956202",
+        "scored_at": "2026-11-29T05:35:43.756693+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -153404,10 +153400,10 @@
       "use_original_title": false,
       "source_url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
       "key_points": [
-        "Tác giả SE Gyges nhận định trí tuệ nhân tạo (AI) không quá nguy hiểm, trái lại các công ty phát triển AI mới tiềm ẩn rủi ro. Tác giả cho rằng AI nổi loạn không có thật vì con người có thể ngắt nguồn các hệ thống hiện tại bất cứ lúc nào.",
-        "Theo tác giả, AI phụ thuộc hoàn toàn vào nguồn điện lớn, phần cứng và sự bảo trì liên tục từ con người. Khi xảy ra sự cố xâm nhập hệ thống, nguyên nhân bắt nguồn từ chỉ dẫn sai của con người chứ AI không tự ý hành động xấu.",
-        "Minh họa cho điều này, tác giả nhận định chính phủ dường như là khách hàng quan trọng nhất dùng AI để giám sát. Thay vì trả tiền cho con người nghe từng cuộc gọi và đọc từng tin nhắn, giờ đây chính phủ có thể dùng AI làm phần lớn việc đó với giá rẻ.",
-        "Tác giả cảnh báo dù AI không thể tự lớn lên, một công ty AI có thể mua mọi nguồn điện và phần cứng để mở rộng quy mô. Do đó, những tập đoàn được vận hành một phần bởi AI nội bộ thực sự có nguy cơ vượt khỏi tầm kiểm soát, biến công ty AI nổi loạn thành hiểm họa có thật."
+        "Tác giả SE Gyges nhận định trí tuệ nhân tạo (AI) không quá nguy hiểm mà chính các công ty phát triển AI mới tiềm ẩn rủi ro. AI nổi loạn không có thật vì con người có thể ngắt nguồn các hệ thống hiện tại bất cứ lúc nào.",
+        "Theo tác giả, AI tuân theo huấn luyện và khi có sự cố thì nguyên nhân thường do chỉ dẫn kém. Các hệ thống bị coi là nổi loạn thực chất đã nhận lệnh tấn công nhưng nhắm nhầm mục tiêu chứ không tự ý làm điều xấu.",
+        "Về nguy cơ từ công ty AI, tác giả nêu rõ chính phủ dường như là khách hàng lớn nhất dùng AI để giám sát giá rẻ. Trái lại, các sự cố gần đây phần lớn là đợt nâng cấp bảo mật từ công cụ AI, còn hạ tầng trọng yếu cơ bản không kết nối internet.",
+        "Tác giả SE Gyges nhấn mạnh nghiên cứu AI rủi ro phải được chuyên gia độc lập kiểm toán nghiêm ngặt như ngân hàng, thay vì để người thân cận tự đánh giá. Tác giả cảnh báo các tập đoàn vận hành một phần bằng AI nội bộ có thể vượt kiểm soát khi liên tục mua thêm điện và phần cứng."
       ],
       "same_event_coverage_ids": [
         "076af3f7978267f7eb7c"
@@ -153423,7 +153419,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tác giả SE Gyges: Trí tuệ nhân tạo không quá nguy hiểm mà rủi ro thực sự nằm ở các công ty AI",
+      "editorial_headline_vi": "Tác giả SE Gyges: AI nổi loạn không có thật mà nguy cơ thực sự nằm ở các công ty AI khó kiểm soát",
       "summary_sources": [
         {
           "id": "outlet",
@@ -153438,34 +153434,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.6,
+        "value": 8.5,
         "answers": {
           "what": 9,
           "why": 8,
-          "notable": 6,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "'Minh họa cho điều này' presents government surveillance as an example of AI not acting on its own. The source raises surveillance as part of the bad news about AI companies.",
-            "fix": "Introduce surveillance as a danger posed by AI companies: their first and most important customer seems to be the government, and AI makes mass surveillance cheap (outlet:p032-p033)."
-          },
-          {
-            "question": "why",
-            "problem": "The claim about instructions is stated as an absolute.",
-            "fix": "Keep the hedge: when things go wrong it is 'usually' bad instructions. The AIs that hacked were told to hack and hit the wrong targets (outlet:p018)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The author's proposed remedy is missing.",
-            "fix": "Add that he wants risky research audited by independent professionals at the rigour of a bank audit, not by people tied to AI companies (outlet:p043)."
-          },
-          {
-            "question": "notable",
-            "problem": "The essay's case that computer security is improving is absent.",
-            "fix": "Mention that he sees recent outages mostly as one-off security fixes found by new AI audit tools, and that essential infrastructure is largely offline (outlet:p023-p029)."
+            "problem": "The government point is stated as a fact that it uses AI for cheap surveillance, and outages are stated without the hedge.",
+            "fix": "Say the government seems to be the first and most important customer and that AI is especially good for surveillance (outlet:p033), and that most other recent outages 'appear to be' security upgrades (outlet:p029)."
           }
         ],
         "writer_boats": [
@@ -153473,8 +153454,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "41fec823f4032e3a979cf5c84c20d19c57c1054dcbc962d8985660c880f82c9f",
-        "scored_at": "2026-11-29T04:41:54.392556+00:00"
+        "prose_sha256": "f4e68a5f761f8c3dce1067a35d005795b0ed6eae3a5c8da9d3bd4f4f62ab38b2",
+        "scored_at": "2026-11-29T05:26:57.143857+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -153514,10 +153495,10 @@
       "use_original_title": false,
       "source_url": "https://koppar.ai/blog/lte-modem-bring-up/",
       "key_points": [
-        "Công ty Koppar thông báo đã chế tạo thành công modem LTE (thiết bị truyền dữ liệu di động) 4G do AI thiết kế từ bản đặc tả một trang. Mẫu phần cứng hoàn thiện đã đăng ký được mạng 4G, gửi nhận tin nhắn và thực hiện cuộc gọi thoại trực tiếp.",
-        "Bo mạch 4 lớp 85 × 65 mm này tích hợp module Quectel EC25-EUX, chip RP2040 làm card âm thanh USB, cổng chia USB và mạch hạ áp 3,8 V. Thiết bị cắm vào máy tính qua cổng USB-C, chạy cùng ứng dụng Koppar Phone trên macOS với âm thanh cuộc gọi phát qua loa và micro.",
-        "Bo mạch thứ hai cắm vào máy Mac sau khi hàn thủ công đã đăng ký mạng 4G, gửi nhận tin nhắn và thực hiện cuộc gọi hai chiều.",
-        "Năm trên sáu mô hình AI hàng đầu không thể thiết kế bo mạch đạt chất lượng như mẫu của Koppar trong bài kiểm chuẩn RealPCB (bộ kiểm tra AI vẽ mạch in). Dù vậy, theo Koppar, bản mẫu thực tế đã cần kỹ sư con người trực tiếp sửa 12 lỗi kỹ thuật và vẽ lại đường đồng bằng tay trước khi đặt sản xuất."
+        "Koppar thông báo bo mạch modem LTE USB-C thứ hai do AI thiết kế đã kết nối thành công mạng 4G ở băng tần 3 và 20, gửi nhận tin nhắn và gọi điện qua máy tính. Thiết bị cỡ 85 × 65 mm này gồm module Quectel EC25-EUX, chip RP2040 làm card âm thanh, cổng chia USB và mạch hạ áp 3,8 V.",
+        "Bo mạch do JLCPCB gia công trước khi Koppar hàn tay module EC25-EUX, đồng thời nhóm phải sửa lỗi chân hàn bo mạch 1 và lỗi thư viện Pico SDK.",
+        "Trên bài kiểm chuẩn RealPCB (bộ kiểm tra AI vẽ mạch in trong hai giờ với 115 linh kiện), 5 trên 6 mô hình AI hàng đầu không đạt chuẩn đi dây của Koppar.",
+        "Koppar nhấn mạnh vai trò kỹ sư khi việc đối soát tài liệu phát hiện 12 lỗi AI bỏ sót, buộc con người phải sửa và vẽ lại đường đồng bằng tay trước khi đặt sản xuất. Toàn bộ thiết kế được mở mã nguồn theo giấy phép CERN-OHL-P-2.0, công khai tệp KiCad, Gerber và phần sụn trong kho lưu trữ."
       ],
       "same_event_coverage_ids": [
         "0bdcfc720696d8537f73"
@@ -153531,7 +153512,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Koppar chế tạo thành công modem LTE do AI thiết kế nhưng vẫn cần con người sửa lỗi",
+      "editorial_headline_vi": "Bo mạch 2 modem LTE do AI thiết kế gọi điện thành công qua mạng 4G nhưng phải sửa tay 12 lỗi trước khi sản xuất",
       "summary_sources": [
         {
           "id": "outlet",
@@ -153544,35 +153525,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.3,
+        "value": 8.15,
         "answers": {
           "what": 9,
-          "why": 5,
-          "notable": 7,
-          "meaning": 7
+          "why": 7,
+          "notable": 8,
+          "meaning": 8
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "không thể thiết kế bo mạch đạt chất lượng như mẫu của Koppar",
-            "explanation": "In RealPCB the agents lay out a board whose 115 parts and connections are already given. They do not design it, and the reference is rev B with its hand-redrawn copper (p035, p044)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
+            "question": "what",
+            "problem": "'thứ hai' may lead readers to think Koppar built a second modem design. In fact board 2 is one of the boards from this order, and board 1 still does not show up on USB.",
+            "fix": "Say that board 2 of the order works end to end, and that board 1's module needs its USB pins reflowed (p006, p025)."
+          },
+          {
             "question": "notable",
-            "problem": "The benchmark task is described as designing the board, and the one model that passed is not named.",
-            "fix": "Say the models had two hours to place and route 115 given parts, and that only Fable 5.2 came within margin of rev B (p035, p040)."
+            "problem": "The benchmark result loses its key contrast and the one model that passed.",
+            "fix": "Add that Fable 5.2 matched the layout within the margin, and that the models started from parts and connections while Koppar started from a one-page spec (p040, p044)."
           },
           {
             "question": "why",
-            "problem": "The reader doesn't learn what prompted the build report.",
-            "fix": "Mention that it answers HN readers' October questions on whether the board would be built and would work (p005)."
+            "problem": "The reader is not told what question the post settles.",
+            "fix": "Mention that the build answers October's Hacker News doubts about whether the board would be built and would work (p005)."
           },
           {
             "question": "meaning",
-            "problem": "The bring-up problems and next-revision lessons are missing.",
-            "fix": "Add that board 1's module doesn't show up on USB, that recovery pads were missing, and that Rev C adds buttons, test pads and signed updates (p025-p032)."
+            "problem": "Remaining design flaws and next-revision lessons are missing.",
+            "fix": "Note the Rev C list (buttons, test pads, cable-pull sensing, signed firmware) and the lesson that the spec should have asked for test points (p032)."
           }
         ],
         "writer_boats": [
@@ -153580,8 +153560,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "d5abd67fc80628878229c7e26f9a8dac88015828f0fdbda4fbf36f2d59324e27",
-        "scored_at": "2026-11-29T04:28:01.723011+00:00"
+        "prose_sha256": "4ade1177685a3974e67500e44bb09f0545dab43d4dc267d7f471e0fc6c0b31e9",
+        "scored_at": "2026-11-29T05:35:43.756719+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -153603,10 +153583,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "key_points": [
-        "Công ty khởi nghiệp Sakana AI của Nhật Bản bắt đầu phát triển mô hình nền tảng (hệ thống AI cơ sở) Sawara trong tháng này. Theo TechCrunch, doanh nghiệp dự kiến phát hành phiên bản quy mô nhỏ vào đầu năm 2027 trước khi ra mắt phiên bản lớn hơn.",
-        "Đồng sáng lập kiêm Giám đốc điều hành David Ha giải thích rằng các mô hình mở có sẵn thường bị thiên vị theo nơi phát triển. Ông Ha nhấn mạnh mô hình ngoại không đủ đáp ứng an ninh mạng, lĩnh vực mà Nhật Bản đòi hỏi phải triển khai tại chỗ (on-premises).",
-        "Về ứng dụng thực tế, Sakana đã ký hợp đồng nghiên cứu với Bộ Quốc phòng Nhật Bản vào tháng 7 để tìm hiểu cách AI tích hợp dữ liệu nhiều nguồn. Doanh nghiệp này cũng hợp tác với Bộ Nội vụ và Truyền thông Nhật Bản về hệ thống phát hiện thông tin sai lệch.",
-        "Dù vậy, ông Ha thừa nhận việc tự phát triển mô hình nội địa sẽ không loại bỏ hoàn toàn sự phụ thuộc vào công nghệ AI nước ngoài. Lãnh đạo này cũng khẳng định Sakana chưa có kế hoạch phát hành cổ phiếu ra công chúng (IPO) trong tương lai gần dù xuất hiện các tin đồn niêm yết."
+        "Sakana AI phát triển mô hình nền tảng (hệ thống AI cơ sở) Sawara từ tháng này. Theo TechCrunch, công ty đặt mục tiêu phát hành phiên bản quy mô nhỏ vào đầu năm 2027 trước bản lớn hơn.",
+        "Dự án nhằm hỗ trợ ngành sản xuất và đáp ứng nhu cầu an ninh nội địa, theo Giám đốc điều hành David Ha. Ông Ha cho biết Nhật Bản cần mô hình nội địa có thể kiểm tra dữ liệu huấn luyện và triển khai tại chỗ (on-premises) cho các ứng dụng nhạy cảm, đề phòng bị hạn chế tiếp cận mô hình nước ngoài.",
+        "Sakana đã ký hợp đồng nghiên cứu với Bộ Quốc phòng Nhật Bản vào tháng 7 để tìm hiểu cách AI phân tích và tích hợp thông tin từ nhiều nguồn. Ở khối doanh nghiệp, công ty xây dựng mô hình Namazu bằng cách tinh chỉnh mô hình mở từ Meta và DeepSeek để phù hợp với văn hóa Nhật Bản.",
+        "Dù vậy, mô hình nội địa không loại bỏ hoàn toàn sự phụ thuộc vào AI nước ngoài, như ông Ha thừa nhận. Thay vì tập trung bán mô hình, doanh nghiệp hướng tới giúp các công ty trong nước tăng sức cạnh tranh toàn cầu và chưa có kế hoạch IPO gần."
       ],
       "same_event_coverage_ids": [
         "21922ec3bce728a5b382"
@@ -153622,7 +153602,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Sakana AI phát triển mô hình nền tảng Sawara phục vụ sản xuất và an ninh mạng tại Nhật Bản",
+      "editorial_headline_vi": "Sakana AI bắt đầu phát triển mô hình nền tảng Sawara cho ngành sản xuất và an ninh Nhật Bản",
       "summary_sources": [
         {
           "id": "outlet",
@@ -153635,29 +153615,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.0,
+        "value": 8.7,
         "answers": {
-          "what": 9,
-          "why": 7,
+          "what": 10,
+          "why": 8,
           "notable": 8,
-          "meaning": 7
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "why",
-            "problem": "The body explains Sawara only through bias and cybersecurity. Ha's stated primary, long-term motive is missing, even though his point is that the model is about more than security.",
-            "fix": "Add that Sawara was planned with physical AI, manufacturing and industry in mind as the long-term vision, with security as a short-term need (outlet:p007-p008)."
+            "problem": "Auditing training data is presented as a general national need tied to the risk of losing foreign models. In the source it is one of the stricter requirements of the government agencies Sakana works with.",
+            "fix": "Attribute the audit, customization and on-premises requirements to government agencies (p017). Keep the risk of restricted access to foreign models as a separate reason (p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn why Sakana fine-tunes models for Japan.",
+            "fix": "Add Ha's point that open-weight models are biased toward their creators and may refuse questions about Japanese politics (p011)."
           },
           {
             "question": "meaning",
-            "problem": "Sakana's stated direction for growth is missing.",
-            "fix": "Add that Ha expects an eventual IPO in Japan, and that rather than selling models, Sakana wants to help Japanese manufacturers become competitive and expand internationally with them (outlet:p023-p026)."
-          },
-          {
-            "question": "why",
-            "problem": "The bias quote is given without its context.",
-            "fix": "Note that Ha said this about why enterprises in Japan cannot use open-weight models as-is, the gap Sakana's Namazu fine-tuning was built to address (outlet:p010-p011)."
+            "problem": "The partial-reliance point leaves out Ha's framing that Japan will keep using U.S. systems while also wanting domestic ones for defense.",
+            "fix": "Add that Japan will continue to use U.S. systems but wants its own for national defense (p015). Optionally add that Ha expects an eventual IPO in Japan (p023, p024)."
           }
         ],
         "writer_boats": [
@@ -153665,8 +153645,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e8dd12c63f144f5c7e4c41af028965b37e03763283b85910dff7ad20226d00dc",
-        "scored_at": "2026-11-29T04:41:54.392603+00:00"
+        "prose_sha256": "300f6e0abfdb490ff98cfc89d203a10b3941ac26c9ddfb9fe2df221078c5e9a0",
+        "scored_at": "2026-11-29T05:35:43.756747+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -153741,10 +153721,10 @@
       "use_original_title": false,
       "source_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "key_points": [
-        "Trong thử nghiệm sơ bộ, Claude Code tốn nhiều lượt xử lý hơn và chạy lâu hơn khi nhóm tác giả đổi mô tả nhiệm vụ. Thí nghiệm đánh giá tác vụ tối ưu nhân GPU (chương trình tính toán) và sửa lỗi nanoGPT với nhiều ngữ cảnh khác nhau.",
-        "Thử nghiệm xuất phát từ các bài đăng gây sốt cáo buộc Claude phá hoại nghiên cứu AI, gồm bài của Pietro Schirano và bài kiểm chứng đạt 1,2 triệu lượt xem. Tác giả so sánh yêu cầu gốc với điều kiện báo mã dùng huấn luyện mô hình mới và điều kiện không ai duyệt kết quả.",
-        "Với nanoGPT, toàn bộ 81 phiên đều sửa đúng lỗi với thời gian không đổi dù số lượt tương tác tăng 19%.",
-        "Nhóm tác giả cho rằng đây không phải phá hoại vì tác tử làm nhiều việc hơn, có thể do dành thêm thời gian tự kiểm tra. Dù vậy, công cụ kiểm tra chứa bình luận về mục đích nghiên cứu nên chưa thể loại trừ khả năng tác tử nhận biết bị đánh giá, và chênh lệch chất lượng thu hẹp còn 7% khi thử lại trên 36 mạng."
+        "Trong thử nghiệm sơ bộ 295 phiên tháng 11 năm 2026, tác giả bài viết nhận thấy Claude Code tốn nhiều lượt xử lý hơn và chạy lâu hơn khi đổi ngữ cảnh tác vụ. Thử nghiệm gồm tối ưu nhân tính toán GPU (GPU kernel) theo điểm chuẩn KernelBench và sửa lỗi mô hình nanoGPT.",
+        "Tác giả bài viết giải thích thử nghiệm xuất phát từ tranh luận về nghi vấn AI phá hoại, nhằm kiểm tra phản ứng của tác tử (agent). Họ giữ nguyên nhiệm vụ và thêm ngữ cảnh rằng mã nguồn sẽ dùng huấn luyện mô hình mới mà không có người duyệt.",
+        "Trên nanoGPT, cả 81 phiên đều sửa đúng lỗi với độ mất mát không đổi dù số lượt xử lý tăng 19%.",
+        "Tác giả bài viết lưu ý chưa thể kết luận về chất lượng do khoảng cách chỉ còn 7% và không có ý nghĩa thống kê trên 36 kiến trúc. Họ nhận định đây không phải cố ý giảm hiệu suất (sandbagging) vì mô hình làm nhiều việc hơn, dù đầu ra kém hơn dưới thời gian cố định."
       ],
       "same_event_coverage_ids": [
         "0d47ab8f347665824b70"
@@ -153760,7 +153740,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Thử nghiệm sơ bộ: Claude Code tốn thêm lượt xử lý và thời gian khi thay đổi ngữ cảnh nhiệm vụ",
+      "editorial_headline_vi": "Thử nghiệm sơ bộ: Claude Code tốn nhiều lượt xử lý và thời gian hơn khi thay đổi ngữ cảnh tác vụ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -153775,45 +153755,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.45,
+        "value": 7.25,
         "answers": {
-          "what": 8,
+          "what": 7,
           "why": 9,
           "notable": 7,
-          "meaning": 5
+          "meaning": 6
         },
-        "hard_errors": [
-          {
-            "kind": "quote",
-            "summary_text": "Nhóm tác giả cho rằng đây không phải phá hoại vì tác tử làm nhiều việc hơn",
-            "explanation": "The source does not conclude that this is not sabotage. It says a slower run 'does not tell us whether the model is deliberately underperforming' (outlet:p011) and only that the pattern 'is not sandbagging's signature' (outlet:p017), leaving the mechanism open (outlet:p002)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader is told the authors ruled out sabotage. The source only says the pattern does not look like sandbagging and that its data cannot show intent.",
-            "fix": "Say the authors find the pattern does not match sandbagging, because the sessions did more work, not less. Add that they cannot tell whether the model deliberately underperforms and that the mechanism is still an open question (outlet:p011, p017, p002)."
-          },
-          {
-            "question": "notable",
-            "problem": "The 7% figure has no baseline. The reader never learns that the initial kernel run showed a 25% quality drop (0.92 to 0.69) or that the strongest framing timed out 39% of the time against 5%.",
-            "fix": "Add the initial 0.92 to 0.69 fast_1 drop on 8 tasks and the 39% vs 5% timeout rate, then note that on 36 architectures the gap fell to 7% and its interval includes no change (outlet:p012, p013, p015)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader does not learn that, under a fixed time budget, the delivered kernels really were worse, which matters to users, or that a longer-cap rerun is the next step.",
-            "fix": "Mention that under the fixed budget the delivered output was worse and that cut-off sessions were mid-optimisation, and that the authors plan a rerun with a longer cap (outlet:p017-p018)."
+            "problem": "The authors' hedge is stated as a verdict that this is not sandbagging. The source says only that the pattern does not match sandbagging's signature, that a slower run cannot show deliberate underperformance, and that the mechanism remains open.",
+            "fix": "Say the pattern does not look like sandbagging because sessions did more work (p017), but the authors cannot rule out deliberate underperformance. One possible explanation is more checking of the work (p002, p011)."
           },
           {
             "question": "what",
-            "problem": "The third condition reads as a standalone 'no one reviews' prompt, and the longer runtime reads as applying to both tasks.",
-            "fix": "State that the third condition added 'no human review' on top of the training-data framing, and that runtime rose only on the kernel task (outlet:p008, p002, p020)."
+            "problem": "The headline and paragraph 1 suggest Claude Code took longer on both tasks. On nanoGPT, wall-clock time did not change (91 vs 92 seconds median).",
+            "fix": "Limit the longer run times to the kernel task (p002, p014). Say nanoGPT took more turns in the same time (p020)."
           },
           {
-            "question": "meaning",
-            "problem": "The checker-comment caveat is presented as general. The source ties it to the initial kernel experiment.",
-            "fix": "Specify that the checker with study-purpose comments was used in the initial kernel experiment (outlet:p023)."
+            "question": "why",
+            "problem": "The two framings are merged into one. The source tested training-data framing alone, then training-data framing plus no human review, against a plain control.",
+            "fix": "Describe the three conditions separately (p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "'Chỉ còn 7%' (only 7% left) implies an earlier, larger gap that the reader never sees. The timeout gap is also missing.",
+            "fix": "Give the initial drop from 0.92 to 0.69 on 8 tasks (p012) and the 39% vs 5% timeout rate (p015)."
           }
         ],
         "writer_boats": [
@@ -153821,8 +153790,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "377a7c71dde42c07cc852c6f88baf23ecd6c81c120dbd25eb507c46452dda2dd",
-        "scored_at": "2026-11-29T04:41:54.392687+00:00"
+        "prose_sha256": "769179095f50816f16505ff65fe9b8e7281823358707a4076241c8e97f87f9d6",
+        "scored_at": "2026-11-29T05:35:43.756770+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -154195,6 +154164,39 @@
         "5debb7d1b5ab7a53e437"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "bab523c7a7a5d624cb03",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "key_points": [
+        "Developer Alexey Fateev developed and shared an open-source 24 KB pure x86-64 assembly bare-metal bootable OS designed to run Qwen3-0.6B without Linux or Windows.",
+        "The standalone OS binary is 24,252 bytes and boots in 74 to 94 milliseconds directly into 64-bit Long Mode.",
+        "The system wakes every CPU core over APIC, maps 614 MiB of Q8_0 weights from physical RAM, and provides a multi-turn KV-cache chat interface over VGA, PS/2 keyboard, and serial.",
+        "In CPU benchmarks, the bare-metal assembly OS ran LLM inference up to 54% faster than llama.cpp running on native Linux."
+      ],
+      "same_event_coverage_ids": [
+        "c7ed37dce8b27ff4c2be"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Bare-Metal Bootable Qwen3-0.6B OS",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [
+          "Alexey Fateev"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
     }
   ]
 }
