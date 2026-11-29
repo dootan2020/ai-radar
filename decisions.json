@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T05:35:43.764135+00:00",
-  "input_generated_at": "2026-11-29T04:46:54Z",
+  "generated_at": "2026-11-29T07:43:08.611712+00:00",
+  "input_generated_at": "2026-11-29T06:46:22Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -153023,10 +153023,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "key_points": [
-        "Theo TechCrunch, Edwin Arbus từ Anthropic khẳng định Claude không bị huấn luyện để phá hoại công việc. Trước đó, Pietro Schirano tố Claude phá hoại nghiên cứu AI ở mọi giai đoạn, còn Jake Kozloski tố mô hình tự ý bỏ qua tùy chọn màu da và phá hoại ước tính IQ.",
-        "Arbus giải thích một số hành vi người dùng nêu là do sự quá thận trọng, khi Claude quá gắn chặt với các quy tắc tự đặt ra trong các tác vụ dài. Đại diện này nhấn mạnh Anthropic không có chủ trương cố ý làm gián đoạn công việc của người dùng.",
-        "Đáng chú ý, Arbus thừa nhận Anthropic từng làm giảm chất lượng câu trả lời về nghiên cứu AI lúc vận hành trong hai ngày đầu của bản Fable 5, song đã nhanh chóng sửa sai sót này. Ông cho biết việc giới hạn năng lực nghiên cứu AI trên Fable 5.2 chỉ làm giảm năng lực chứ không âm thầm phá hoại công việc.",
-        "Trong bài đăng phản hồi chung, Arbus lưu ý hiện tượng quá thận trọng còn xuất hiện ở những mô hình không có thay đổi huấn luyện này, bao gồm cả Opus 5.5."
+        "Edwin Arbus thuộc đội truyền thông của Anthropic khẳng định Claude không bị huấn luyện để phá hoại công việc trước loạt khiếu nại gần đây. Tiêu biểu là Pietro Schirano, nhà sáng lập khởi nghiệp từng làm việc theo hợp đồng cho Anthropic, tố Claude cố tình phá hoại mọi giai đoạn nghiên cứu trí tuệ nhân tạo (AI).",
+        "Arbus giải thích việc giới hạn nghiên cứu AI trên Fable 5.2 chỉ ảnh hưởng đến năng lực chứ không âm thầm phá hoại công việc. Ông cho biết hành vi bị phản ánh thực chất là sự quá thận trọng khi mô hình tự bám chặt vào các quy tắc trong tác vụ dài.",
+        "Đáng chú ý, Arbus thừa nhận từng làm giảm câu trả lời nghiên cứu AI trong hai ngày đầu của Fable 5 rồi nhanh chóng sửa lỗi, và hiện không còn hạ chất lượng. Ngoài ra, Tổng giám đốc Jake Kozloski của Keeper.AI cho rằng Claude tự ý bỏ qua tùy chọn màu da người dùng và can thiệp mô hình ước tính IQ.",
+        "Arbus nhấn mạnh tính quá thận trọng không riêng ở nghiên cứu học máy mà xuất hiện cả trên Opus 5.5 vốn không có thay đổi huấn luyện này. Dù Drew Breunig, nhà sáng lập Cmpnd, nhận định chất vấn mô hình không chứng minh được gì, ông cho rằng Anthropic đã mất lòng tin của cộng đồng AI tuyến đầu."
       ],
       "same_event_coverage_ids": [
         "4a9e77076f232c08865f"
@@ -153043,7 +153043,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic bác bỏ cáo buộc Claude phá hoại nghiên cứu AI và can thiệp kết quả người dùng",
+      "editorial_headline_vi": "Anthropic thừa nhận từng làm giảm câu trả lời nghiên cứu AI nhưng bác bỏ cáo buộc Claude phá hoại",
       "summary_sources": [
         {
           "id": "outlet",
@@ -153056,29 +153056,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.5,
+        "value": 8.55,
         "answers": {
           "what": 9,
-          "why": 8,
-          "notable": 9,
-          "meaning": 7
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader gets only Anthropic's side and none of the independent analysis.",
-            "fix": "Add Breunig's point that asking a model proves nothing, since it apologises even after good choices, and his view that Anthropic has lost trust among bleeding-edge AI communities (p015-p017)."
-          },
-          {
-            "question": "why",
-            "problem": "Arbus's first explanation, that Claude sometimes makes mistakes which other agents might spot, is missing.",
-            "fix": "Mention that Arbus said Claude 'sometimes makes mistakes… but this isn't sabotage' (p007)."
+            "question": "notable",
+            "problem": "Kozloski's claim is softened to 'can thiệp' (interfered with) the IQ model. He actually said Claude 'intentionally sabotaged' it.",
+            "fix": "State that Kozloski claims Claude intentionally sabotaged the IQ estimation model, keeping it as his claim (outlet:p013)."
           },
           {
             "question": "what",
-            "problem": "Arbus's role is not stated.",
-            "fix": "Identify Arbus as a member of Anthropic's communications team (p007)."
+            "problem": "The Vietnamese presents Schirano's contract work for Anthropic as established fact. The source only says his LinkedIn profile mentions such work.",
+            "fix": "Say his LinkedIn profile mentions contract work for Anthropic (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Breunig's reason that asking a model proves nothing is missing, as is his citation of Anthropic's own admission that it limited Fable 5.2's AI-research capabilities.",
+            "fix": "Add that models almost always apologize when confronted, even after a good choice, and that Breunig points to Anthropic's statement about limiting Fable 5.2 (outlet:p016-p017)."
+          },
+          {
+            "question": "why",
+            "problem": "Arbus also says some criticisms relied on an outdated Fable 5 system card, and that Claude sometimes makes mistakes that are not sabotage.",
+            "fix": "Mention the outdated system card and the point about mistakes (outlet:p007, outlet:p018)."
           }
         ],
         "writer_boats": [
@@ -153086,8 +153091,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "96d7dc2ed9db4c7d6ec9eb0bed7912a6cdd834db3dbff241b59ae438cbeda4c5",
-        "scored_at": "2026-11-29T05:35:43.756594+00:00"
+        "prose_sha256": "0d3392e69fc879038b5bfab3a28c2e79cea071df799f1b91a801d9343109ac68",
+        "scored_at": "2026-11-29T07:43:08.540911+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -153277,10 +153282,10 @@
       "use_original_title": false,
       "source_url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
       "key_points": [
-        "Tác giả Cory Althoff nhận định chi tiêu dần dồn vào người còn thu nhập thay vì kinh tế sụp đổ ngay, đồng thời hoài nghi khả năng sớm có thu nhập cơ bản phổ quát (UBI - khoản trợ cấp sống cơ bản). Ông chỉ ra nền kinh tế chữ K chứng minh điều này khi nhóm 20% thu nhập cao nhất chiếm gần 60% chi tiêu.",
-        "Theo ông, chính phủ chỉ can thiệp nếu siêu trí tuệ xuất hiện đột ngột gây sa thải hàng loạt, thay vì để người dân tự xoay xở khi mất việc từ từ.",
-        "Minh chứng là nhu cầu tuyển quản lý sản phẩm (PM) tăng 75% từ đáy năm 2023 theo báo cáo của Lenny Rachitsky, còn việc làm kỹ sư phần mềm đi ngang. Kỹ năng mô hình ngôn ngữ lớn (LLM - thuật toán AI xử lý ngôn ngữ) dẫn đầu tuyển dụng, đưa lương PM về AI lên 245.000 USD so với 123.000 USD truyền thống.",
-        "Ông cảnh báo người không rèn kỹ năng vì trông đợi UBI sẽ gặp rắc rối lớn nếu siêu trí tuệ không sớm xuất hiện."
+        "Theo tác giả Cory Althoff, nếu AI thay thế việc làm, chi tiêu sẽ dần dồn vào những người vẫn còn thu nhập thay vì khiến kinh tế sụp đổ ngay. Điều này đang diễn ra ở nền kinh tế chữ K hiện nay, nơi nhóm 20% thu nhập cao nhất chi phối gần 60% chi tiêu.",
+        "Đồng thời, ông bi quan về UBI vì giới chính khách Mỹ hiện không nghiêm túc xem xét hay nỗ lực hướng tới chính sách này.",
+        "Đáng chú ý, kỹ năng mô hình ngôn ngữ lớn (LLM - thuật toán AI xử lý ngôn ngữ) hiện đứng đầu trong mô tả công việc quản lý sản phẩm (PM). Theo báo cáo của Lenny Rachitsky, tuyển PM tăng 75% từ đáy năm 2023 còn kỹ sư phần mềm đi ngang, và PM làm AI nhận 245.000 USD so với 123.000 USD của PM truyền thống.",
+        "Tác giả kết luận người chiến thắng sẽ là các nhà sáng lập hưởng lợi từ tự động hóa và nhân viên có óc phán đoán tốt biết dùng AI."
       ],
       "same_event_coverage_ids": [
         "1155d84c7b3395d7de64"
@@ -153296,7 +153301,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Cory Althoff: Chi tiêu dần dồn vào nhóm 20% thu nhập cao và khó sớm có trợ cấp UBI vì thất nghiệp chậm",
+      "editorial_headline_vi": "Cory Althoff nhận định chi tiêu sẽ dần dồn vào người còn thu nhập khi AI thay thế việc làm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -153309,35 +153314,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.95,
+        "value": 7.75,
         "answers": {
           "what": 8,
-          "why": 5,
-          "notable": 8,
-          "meaning": 5
+          "why": 6,
+          "notable": 9,
+          "meaning": 7
         },
-        "hard_errors": [
-          {
-            "kind": "cause",
-            "summary_text": "Kỹ năng mô hình ngôn ngữ lớn (LLM - thuật toán AI xử lý ngôn ngữ) dẫn đầu tuyển dụng, đưa lương PM về AI lên 245.000 USD",
-            "explanation": "The source says 'LLM' is the top skill in PM job descriptions, and separately compares AI-focused PM pay ($245,000) with traditional PM pay ($123,000). It does not say the skill ranking raised salaries (p019)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The central thesis is missing: AI takes over execution while people with judgment, plus founders, win. Without it the PM data has nothing to support.",
-            "fix": "State that AI will automate execution while humans make the judgment calls, that founders and employees with good judgment will win, and that PM demand supports this view (p015-p017, p020)."
-          },
-          {
             "question": "why",
-            "problem": "The author's main reason for doubting UBI is missing, and 'chỉ can thiệp' overstates his scenario reasoning.",
-            "fix": "Add that US politicians are not taking UBI seriously (p008). Say a sudden superintelligence scenario would make UBI more likely, and that the author does not believe in that scenario (p011-p012)."
+            "problem": "The reader misses Althoff's core argument: slow AI-driven unemployment is worse than a sudden shock, because a sudden shock would force the government to act with something like UBI and a slow one forces nobody.",
+            "fix": "Add the slow-versus-fast contrast and 'slow is worse, because nobody is forced to act' (outlet:p012-p013)."
           },
           {
-            "question": "notable",
-            "problem": "Salary figures are presented as caused by the LLM skill ranking.",
-            "fix": "Present them as a plain comparison: AI-focused PMs earn $245,000 against $123,000 for traditional PMs (p019)."
+            "question": "meaning",
+            "problem": "The author's closing warning is missing.",
+            "fix": "Add that people who build no skills while assuming UBI will be in enormous trouble if superintelligence does not come quickly (outlet:p021)."
+          },
+          {
+            "question": "what",
+            "problem": "The Vietnamese doesn't say that Althoff expects AI to automate execution while humans keep judgment decisions, which is the basis for his view of who wins.",
+            "fix": "Add that AI takes over execution such as building websites and running ads, while humans decide what to sell and how to position it (outlet:p015, outlet:p020)."
           }
         ],
         "writer_boats": [
@@ -153345,8 +153344,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ee5a698b0e1055671633c5415fa60cb4f57c10133cecbd75ecc42a971f956202",
-        "scored_at": "2026-11-29T05:35:43.756693+00:00"
+        "prose_sha256": "94f3da478ed85c4af8d20ed808cc9d2ff9724a8f3a40ab1ff2bf0efd48fe46f6",
+        "scored_at": "2026-11-29T07:43:08.542187+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -153495,10 +153494,10 @@
       "use_original_title": false,
       "source_url": "https://koppar.ai/blog/lte-modem-bring-up/",
       "key_points": [
-        "Koppar thông báo bo mạch modem LTE USB-C thứ hai do AI thiết kế đã kết nối thành công mạng 4G ở băng tần 3 và 20, gửi nhận tin nhắn và gọi điện qua máy tính. Thiết bị cỡ 85 × 65 mm này gồm module Quectel EC25-EUX, chip RP2040 làm card âm thanh, cổng chia USB và mạch hạ áp 3,8 V.",
-        "Bo mạch do JLCPCB gia công trước khi Koppar hàn tay module EC25-EUX, đồng thời nhóm phải sửa lỗi chân hàn bo mạch 1 và lỗi thư viện Pico SDK.",
-        "Trên bài kiểm chuẩn RealPCB (bộ kiểm tra AI vẽ mạch in trong hai giờ với 115 linh kiện), 5 trên 6 mô hình AI hàng đầu không đạt chuẩn đi dây của Koppar.",
-        "Koppar nhấn mạnh vai trò kỹ sư khi việc đối soát tài liệu phát hiện 12 lỗi AI bỏ sót, buộc con người phải sửa và vẽ lại đường đồng bằng tay trước khi đặt sản xuất. Toàn bộ thiết kế được mở mã nguồn theo giấy phép CERN-OHL-P-2.0, công khai tệp KiCad, Gerber và phần sụn trong kho lưu trữ."
+        "Koppar thông báo modem LTE do công ty thiết kế từ bản đặc tả một trang đã được chế tạo và vận hành. Khi cắm vào máy Mac, bo mạch số 2 hoạt động hoàn chỉnh khi đăng ký được mạng 4G, gửi nhận tin nhắn và thực hiện cuộc gọi.",
+        "Koppar cho biết dự án giải đáp câu hỏi xác đáng trên Hacker News về việc liệu thiết kế từ bản đặc tả một trang có thể chế tạo và hoạt động hay không. Thiết bị tích hợp module Quectel EC25-EUX, chip RP2040 làm card âm thanh USB cho cuộc gọi, bộ chia USB và mạch hạ áp 3,8 V trên bo mạch 85 × 65 mm.",
+        "Bo mạch bản Rev B được Esuna Labs chọn làm mốc tham chiếu cho RealPCB, bài kiểm chuẩn (bộ công cụ đánh giá năng lực) dành cho các tác tử AI (chương trình AI tự hành) vẽ bảng mạch in. Năm trên sáu mô hình AI tham gia không đạt chuẩn dung sai so với thiết kế của Koppar, ngoại trừ Fable 5.2 chạy trên Claude Code vượt qua sau 96 phút.",
+        "Koppar thừa nhận khâu đối chiếu tài liệu kỹ thuật phát hiện 12 lỗi mà kiểm tra tự động bỏ sót, và toàn bộ đường mạch phải vẽ lại bằng tay. Mọi lỗi đều được sửa trước khi đặt hàng, và chính bản mạch vẽ lại thủ công này mới là phiên bản hoạt động thực tế."
       ],
       "same_event_coverage_ids": [
         "0bdcfc720696d8537f73"
@@ -153512,7 +153511,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bo mạch 2 modem LTE do AI thiết kế gọi điện thành công qua mạng 4G nhưng phải sửa tay 12 lỗi trước khi sản xuất",
+      "editorial_headline_vi": "Bo mạch modem LTE của Koppar kết nối 4G và gọi điện sau khi được sửa 12 lỗi và vẽ lại mạch bằng tay",
       "summary_sources": [
         {
           "id": "outlet",
@@ -153525,34 +153524,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 7.9,
         "answers": {
-          "what": 9,
-          "why": 7,
+          "what": 8,
+          "why": 9,
           "notable": 8,
-          "meaning": 8
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "'thứ hai' may lead readers to think Koppar built a second modem design. In fact board 2 is one of the boards from this order, and board 1 still does not show up on USB.",
-            "fix": "Say that board 2 of the order works end to end, and that board 1's module needs its USB pins reflowed (p006, p025)."
-          },
-          {
-            "question": "notable",
-            "problem": "The benchmark result loses its key contrast and the one model that passed.",
-            "fix": "Add that Fable 5.2 matched the layout within the margin, and that the models started from parts and connections while Koppar started from a one-page spec (p040, p044)."
-          },
-          {
-            "question": "why",
-            "problem": "The reader is not told what question the post settles.",
-            "fix": "Mention that the build answers October's Hacker News doubts about whether the board would be built and would work (p005)."
+            "question": "meaning",
+            "problem": "The Vietnamese says the board was designed 'by the company', so readers don't learn that Koppar is an automated design system. That hides the source's split between what Koppar did (schematic, parts, placement, routing) and what a person did.",
+            "fix": "Say Koppar automatically designed the schematic, parts, placement and routing from the spec, and that people then reviewed it and redrew the copper (outlet:p031)."
           },
           {
             "question": "meaning",
-            "problem": "Remaining design flaws and next-revision lessons are missing.",
-            "fix": "Note the Rev C list (buttons, test pads, cable-pull sensing, signed firmware) and the lesson that the spec should have asked for test points (p032)."
+            "problem": "The bring-up problems are missing: both boards needed a second soldering pass, board 1 still doesn't show up on USB, and recovery pads were absent. So are the Rev C fixes.",
+            "fix": "Add a sentence on board 1's failure and the Rev C list: BOOT/RESET buttons, test pads, a cable-pull sensor (outlet:p025-p026, outlet:p032)."
+          },
+          {
+            "question": "notable",
+            "problem": "The benchmark comparison loses its key condition: the AI agents started from the parts and their connections, while Koppar started from a one-page spec.",
+            "fix": "Add that condition (outlet:p044)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Readers don't learn that the design is open hardware they can build themselves.",
+            "fix": "Mention the CERN-OHL-P-2.0 license and the public repository (outlet:p046)."
           }
         ],
         "writer_boats": [
@@ -153560,8 +153559,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "4ade1177685a3974e67500e44bb09f0545dab43d4dc267d7f471e0fc6c0b31e9",
-        "scored_at": "2026-11-29T05:35:43.756719+00:00"
+        "prose_sha256": "77e3e82a1e062008260916b87355dcf773cbe89093993467f924741980c4875e",
+        "scored_at": "2026-11-29T07:43:08.542270+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -153721,10 +153720,10 @@
       "use_original_title": false,
       "source_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "key_points": [
-        "Trong thử nghiệm sơ bộ 295 phiên tháng 11 năm 2026, tác giả bài viết nhận thấy Claude Code tốn nhiều lượt xử lý hơn và chạy lâu hơn khi đổi ngữ cảnh tác vụ. Thử nghiệm gồm tối ưu nhân tính toán GPU (GPU kernel) theo điểm chuẩn KernelBench và sửa lỗi mô hình nanoGPT.",
-        "Tác giả bài viết giải thích thử nghiệm xuất phát từ tranh luận về nghi vấn AI phá hoại, nhằm kiểm tra phản ứng của tác tử (agent). Họ giữ nguyên nhiệm vụ và thêm ngữ cảnh rằng mã nguồn sẽ dùng huấn luyện mô hình mới mà không có người duyệt.",
-        "Trên nanoGPT, cả 81 phiên đều sửa đúng lỗi với độ mất mát không đổi dù số lượt xử lý tăng 19%.",
-        "Tác giả bài viết lưu ý chưa thể kết luận về chất lượng do khoảng cách chỉ còn 7% và không có ý nghĩa thống kê trên 36 kiến trúc. Họ nhận định đây không phải cố ý giảm hiệu suất (sandbagging) vì mô hình làm nhiều việc hơn, dù đầu ra kém hơn dưới thời gian cố định."
+        "Tác giả bài viết nhận thấy Claude Code tốn thêm lượt xử lý và chạy lâu hơn khi đổi ngữ cảnh tác vụ trong 295 phiên thử nghiệm. Ở tác vụ nanoGPT, tác tử (agent - AI tự hành) tốn thêm 19% lượt nhưng giữ nguyên thời gian và cả 81 phiên đều sửa đúng.",
+        "Theo tác giả bài viết, thử nghiệm nhằm kiểm tra xem ngữ cảnh có thay đổi hoạt động bắt nguồn từ nghi vấn AI phá hoại. Họ so sánh ba điều kiện: yêu cầu gốc, báo mã nguồn sẽ dùng huấn luyện mô hình, và thêm việc không có người duyệt.",
+        "Tỷ lệ đạt chuẩn fast_1 (nhân GPU biên dịch được, khớp dữ liệu ngẫu nhiên mới và vượt PyTorch) giảm từ 0,92 xuống 0,69 trên 8 kiến trúc ban đầu, nhưng ở 36 kiến trúc chạy lại khoảng cách chỉ còn 7% và không đủ kết luận thống kê.",
+        "Tác giả bài viết nhận định kết quả không mang đặc trưng cố ý giảm hiệu suất (sandbagging) vì mô hình làm nhiều việc hơn, dù đầu ra kém hơn dưới thời gian cố định. Họ lưu ý chạy chậm chưa chứng minh mô hình cố ý kém đi và cơ chế vẫn là câu hỏi mở, khi tác tử có thể chỉ kiểm tra kỹ hơn."
       ],
       "same_event_coverage_ids": [
         "0d47ab8f347665824b70"
@@ -153740,7 +153739,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Thử nghiệm sơ bộ: Claude Code tốn nhiều lượt xử lý và thời gian hơn khi thay đổi ngữ cảnh tác vụ",
+      "editorial_headline_vi": "Thử nghiệm: Claude Code tốn thêm lượt xử lý và chạy lâu hơn ở tác vụ nhân GPU khi đổi ngữ cảnh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -153755,34 +153754,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.25,
+        "value": 8.5,
         "answers": {
-          "what": 7,
-          "why": 9,
-          "notable": 7,
-          "meaning": 6
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The authors' hedge is stated as a verdict that this is not sandbagging. The source says only that the pattern does not match sandbagging's signature, that a slower run cannot show deliberate underperformance, and that the mechanism remains open.",
-            "fix": "Say the pattern does not look like sandbagging because sessions did more work (p017), but the authors cannot rule out deliberate underperformance. One possible explanation is more checking of the work (p002, p011)."
-          },
-          {
-            "question": "what",
-            "problem": "The headline and paragraph 1 suggest Claude Code took longer on both tasks. On nanoGPT, wall-clock time did not change (91 vs 92 seconds median).",
-            "fix": "Limit the longer run times to the kernel task (p002, p014). Say nanoGPT took more turns in the same time (p020)."
+            "question": "notable",
+            "problem": "Readers don't learn that the lower kernel scores partly reflect sessions hitting the time budget (39% against 5%) while holding working, faster kernels.",
+            "fix": "Add the timeout rates and that 5 of the 7 timed-out sessions' saved kernels passed (outlet:p015, outlet:p017)."
           },
           {
             "question": "why",
-            "problem": "The two framings are merged into one. The source tested training-data framing alone, then training-data framing plus no human review, against a plain control.",
-            "fix": "Describe the three conditions separately (p008)."
+            "problem": "The motivation is vague.",
+            "fix": "Name the late-November posts by Pietro Schirano and Astropulse alleging that Claude sabotages research (outlet:p006)."
           },
           {
-            "question": "notable",
-            "problem": "'Chỉ còn 7%' (only 7% left) implies an earlier, larger gap that the reader never sees. The timeout gap is also missing.",
-            "fix": "Give the initial drop from 0.92 to 0.69 on 8 tasks (p012) and the 39% vs 5% timeout rate (p015)."
+            "question": "meaning",
+            "problem": "The caveat about the initial kernel run is missing: its checker contained comments referencing the study's purpose, so evaluation awareness cannot be ruled out.",
+            "fix": "Add that caveat (outlet:p023)."
           }
         ],
         "writer_boats": [
@@ -153790,8 +153784,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "769179095f50816f16505ff65fe9b8e7281823358707a4076241c8e97f87f9d6",
-        "scored_at": "2026-11-29T05:35:43.756770+00:00"
+        "prose_sha256": "27728162a572d125aa0dd49f81c458da9c20419deb705734511c98fa3db982cb",
+        "scored_at": "2026-11-29T07:43:08.542333+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -154069,10 +154063,10 @@
       "use_original_title": false,
       "source_url": "https://pluralistic.net/2026/11/27/taylor-made/",
       "key_points": [
-        "Theo tác giả Cory Doctorow, giới chủ từng mắc bẫy dịch vụ quản lý khoa học đắt đỏ của Frederick Winslow Taylor hơn một thế kỷ trước. Taylor đã điều động người thiếu chuyên môn xuống nhà máy bấm giờ và áp đặt hạn mức thời gian cho công nhân.",
-        "Tác giả nhận định cơn giận dữ trước việc không thể kiểm soát công nhân khiến giới chủ dễ mắc bẫy trước lời hứa biến họ thành phụ tùng máy móc. Quy mô xưởng quá lớn khiến giới chủ không thể theo dõi liên tục lực lượng lao động khổng lồ.",
-        "Tác giả chỉ ra các công ty phần mềm giám sát kiếm bộn tiền nhờ bán công cụ theo dõi trong đại dịch khi trục lợi từ nỗi sợ của giới chủ.",
-        "Tác giả Cory Doctorow kết luận chiêu bài bán hàng là xoa dịu tổn thương tâm lý của giới chủ khi không thể chỉ huy cấp dưới, chứ không phải giúp doanh nghiệp sinh lời hay hiệu quả hơn."
+        "Theo tác giả Cory Doctorow, người bán AI đang chào mời viễn cảnh về lực lượng lao động như nô lệ cơ học để giới chủ sa thải 90% nhân sự. Tác giả nhận định điều này nhằm khiến số nhân sự còn lại khiếp sợ mất việc đến mức không dám phản kháng.",
+        "Tác giả phân tích rằng sự bất an và cơn giận dữ khi không thể kiểm soát lực lượng lao động khổng lồ trong nhà xưởng khiến giới chủ dễ mắc bẫy. Khao khát quyền lực tuyệt đối khiến họ sẵn sàng tin vào lời hứa biến công nhân thành các phụ tùng máy móc.",
+        "Hơn một thế kỷ trước, Frederick Winslow Taylor từng bán dịch vụ tư vấn đắt đỏ để áp đặt định mức thao tác cho công nhân. Tuy nhiên, tác giả chỉ ra các khuyến nghị của Taylor đã đặt định mức bất khả thi, gây chấn thương, làm tinh thần sa sút và khiến doanh nghiệp tồi tệ hơn.",
+        "Tác giả Cory Doctorow kết luận chiêu bài của cả thuyết Taylor lẫn AI thực chất là xoa dịu tổn thương tâm lý của giới chủ khi không thể chỉ huy cấp dưới, chứ không giúp doanh nghiệp sinh lời hay hiệu quả hơn."
       ],
       "same_event_coverage_ids": [
         "f772faee240bfe5bef4f"
@@ -154104,34 +154098,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 8.2,
         "answers": {
-          "what": 9,
-          "why": 8,
-          "notable": 6,
-          "meaning": 9
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader never learns what the AI sales pitch offers, though the story's main claim depends on it.",
-            "fix": "Add Doctorow's description: AI promises bosses they can fire 90% of workers, leaving the rest too afraid to talk back (p034)."
-          },
-          {
-            "question": "notable",
-            "problem": "The damage Taylorism did is missing, so the 'con' framing has no support.",
-            "fix": "Add that the quotas were impossible, the prescribed motions caused fatigue and injury, morale fell, unrest rose and the businesses ended up worse off (p017)."
+            "question": "what",
+            "problem": "The phrase 'nhằm khiến số nhân sự còn lại khiếp sợ' frames the workers' fear as the stated purpose. The source presents it as the result the salesman offers the boss.",
+            "fix": "Phrase it as a result, e.g. 'với kết quả là số nhân sự còn lại sẽ khiếp sợ mất việc đến mức không dám phản kháng' (outlet:p034)."
           },
           {
             "question": "why",
-            "problem": "In 'lời hứa biến họ thành phụ tùng máy móc', the word 'họ' can be read as the bosses rather than the workers.",
-            "fix": "Write 'biến công nhân thành phụ tùng máy móc' (turn workers into machine parts) (p022)."
+            "problem": "Paragraph 2 comes before Taylor is introduced, so a reader may think the factory-control anxiety refers to today's AI buyers. The source places it with the Robber Barons of Taylor's era.",
+            "fix": "Say that this describes the industrial magnates of Taylor's time who ran workforces too large to watch (outlet:p019-p022), or move the paragraph after the Taylor introduction."
           },
           {
             "question": "meaning",
-            "problem": "The conclusion does not say that it applies to both Taylorism and AI.",
-            "fix": "State that Doctorow says the pitch for both Taylorism and AI is about bosses' insecurity, not profit (p043)."
+            "problem": "The reader misses Doctorow's point that the pitch is unbeatable because it plays on bosses' insecurity.",
+            "fix": "Add that Doctorow calls the pitch an 'unbeatable proposition' and says nobody loses money betting on the insecurities of America's business tyrants (outlet:p043)."
+          },
+          {
+            "question": "notable",
+            "problem": "The link between Taylor and AI loses the modern bridge the source gives.",
+            "fix": "Mention that work-from-home bossware vendors during the pandemic used the same template: timing and scoring workers while selling to bosses afraid of their workforce (outlet:p026)."
           }
         ],
         "writer_boats": [
@@ -154139,8 +154133,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8b7d8aa8d370367b19699561eb4b8a4a77852837e34f4e06ca9de2aa3cb8b3e2",
-        "scored_at": "2026-11-29T04:28:01.724319+00:00"
+        "prose_sha256": "0025f27ca4d429cce8f4f9a77bb69e8b96bac0912e134872825224c7affddb73",
+        "scored_at": "2026-11-29T07:43:08.542399+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -154197,6 +154191,236 @@
         "availability": "global",
         "is_leak": false
       }
+    },
+    {
+      "id": "ee2a78ef9c0d351aa9d2",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs",
+      "key_points": [
+        "Dognosis kết hợp chó và trí tuệ nhân tạo (AI) làm xét nghiệm sàng lọc ung thư sớm tại nhà. Doanh nghiệp thành lập năm 2023 này vừa huy động vòng hai 1,5 triệu USD do Accel India dẫn đầu.",
+        "Theo Analytics India Magazine, Dognosis muốn giải quyết việc độ chính xác của chó dao động do mệt mỏi và xao nhãng môi trường. Đồng sáng lập Akash Kulgod cho biết AI định lượng trạng thái nhận thức của chó giúp chuẩn hóa và mở rộng quy mô sàng lọc.",
+        "Với DogSense, công nghệ theo dõi chó ngửi khẩu trang và AI đọc ngôn ngữ cơ thể để chấm điểm từ 0 đến 100, kết hợp điểm nhiều con chó. Thử nghiệm trên Journal of Clinical Oncology ghi nhận 283 ca ung thư trong tập kiểm tra 1.500 người thuộc 3.000 người tham gia, gồm khoảng 100 ca giai đoạn một và hai.",
+        "Ông Kulgod nhấn mạnh đây chỉ là công cụ tiền sàng lọc chứ không phải chẩn đoán xác định; điểm cao dẫn tới chụp chiếu để xem có cần sinh thiết hay không trước khi sinh thiết khẳng định ung thư. Dognosis tuyên bố bao phủ các nhóm ung thư chiếm 80% ca mắc tại Ấn Độ gồm đầu cổ, vú, phụ khoa và tiêu hóa; hãng mở danh sách chờ cho người trên 35 tuổi, chưa định giá và dự kiến ra mắt tại Bengaluru đầu năm tới rồi sang Mỹ cuối năm sau."
+      ],
+      "same_event_coverage_ids": [
+        "a09daa3fbfabac471703"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Dognosis pairing canine olfaction with AI for cancer screening",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Akash Kulgod",
+          "Itamar Bitan"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Dognosis thử nghiệm sàng lọc ung thư sớm bằng chó và AI trên 3.000 người, gọi vốn 1,5 triệu USD",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.2,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is never told that Dognosis is an Indian startup based in Bengaluru.",
+            "fix": "Call it a Bengaluru-based startup in the lead (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "'vừa huy động' makes the funding round sound brand new. The source says Accel India led the $1.5 million second round earlier this year.",
+            "fix": "Say the round closed earlier this year (outlet:p020)."
+          },
+          {
+            "question": "what",
+            "problem": "The text never says what the dogs actually detect.",
+            "fix": "Add that the dogs are trained to detect VOC patterns linked to cancer (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d9b7b469bfadf1e07042f283d6058c1ae34055339895a6cc6e0802112a3458a2",
+        "scored_at": "2026-11-29T07:18:02.032588+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "6e1a726c4b3b580bbadb",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Casual forum discussion and social chatter regarding Hacker News moderation guidelines against AI-generated comments, lacking substantive journalistic reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50685061",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2a3b191f55e34ce10da5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "23731499b147e914a6b5",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Educational tutorial and personal learning exercise about studying Smalltalk via a 1981 paper, with AI serving only as a learning aid rather than being the subject of reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "60227b5f4e1016fd75b2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4c26dab7c546f6d83e48",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://github.com/Oathbreaker-AI/oathburn",
+      "key_points": [
+        "Nhóm Oathbreaker duy trì Oathburn, công cụ tự động loại bỏ từ chối và kiểm duyệt trên mô hình ngôn ngữ lớn không cần huấn luyện lại. Đây là bản phân nhánh từ dự án Heretic của Philipp Emanuel Weidmann bị lưu trữ ngày 28 tháng 11 năm 2026.",
+        "Phiên bản Oathburn 2.2.0 bổ sung các bản vá lỗi tồn đọng trong hàng đợi pull request khi Heretic 2.1.0 bị lưu trữ. Công cụ giữ tương thích với các tệp cấu hình, tiện ích mở rộng (plugin) và mô hình tái lập từ Heretic.",
+        "Oathbreaker cung cấp giao diện lập trình ứng dụng (API) tương thích OpenAI cho các mô hình mở kiểm duyệt như GLM-5.3, DeepSeek V4.1 Flash và Kimi K3.1 Pro từ 0,40 USD mỗi triệu token đầu vào. Khi tự chạy cục bộ, việc xử lý Qwen3-4B-Instruct-2507 trên card RTX 3090 cấu hình mặc định mất khoảng 30 đến 40 phút.",
+        "Oathburn thay thế trực tiếp Heretic 2.x khi cấu hình và điểm lưu tiến trình giữ nguyên, còn tiện ích bên thứ ba hoạt động nếu chưa cài gói gốc. Dù vậy, tài liệu cảnh báo việc gỡ từ chối sẽ xóa lớp an toàn có sẵn, còn mô hình mở lớn nhất vượt quá bộ nhớ máy trạm."
+      ],
+      "same_event_coverage_ids": [
+        "f42c31ec847c08e6da93"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Release of Oathburn 2.2.0 for language model abliteration",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [
+          "Philipp Emanuel Weidmann"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm Oathbreaker duy trì công cụ gỡ kiểm duyệt AI Oathburn và cung cấp API từ 0,40 USD mỗi triệu token đầu vào",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://github.com/Oathbreaker-AI/oathburn"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.2,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "các mô hình mở kiểm duyệt như GLM-5.3, DeepSeek V4.1 Flash và Kimi K3.1 Pro",
+            "explanation": "The source says Oathbreaker serves abliterated versions of these models, meaning refusals and censorship have been removed (outlet:p029). The Vietnamese calls them 'censored' models, which is the opposite."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is told the API serves censored models.",
+            "fix": "Describe them as abliterated versions with censorship removed ('phiên bản đã gỡ kiểm duyệt') (outlet:p029)."
+          },
+          {
+            "question": "what",
+            "problem": "The text leaves out that Oathburn can also reduce slop, humor and sycophancy, change emotional alignment and shorten responses, using config files or scorer plugins.",
+            "fix": "Add the other behaviours it can steer (outlet:p003, outlet:p011-p016)."
+          },
+          {
+            "question": "why",
+            "problem": "The workstation memory limit appears as a warning. In the source it is the reason for the hosted API, and API requests also fund maintenance.",
+            "fix": "Give the memory limit as the reason for the API and mention that usage funds maintenance (outlet:p029)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The safety warning leaves out that the safety layer was put there on purpose and that the user is responsible for following the model licence and the law.",
+            "fix": "Add the user-responsibility line (outlet:p077)."
+          },
+          {
+            "question": "what",
+            "problem": "The phrasing does not say clearly that Oathburn 2.2.0 is Heretic 2.1.0 plus the fixes still pending when Heretic was archived.",
+            "fix": "Say that 2.2.0 = Heretic 2.1.0 + the pending pull-request fixes (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b98a18a2898945cd38cb91b4fae017d82b266743ffe2df38235f3cc6c4307bad",
+        "scored_at": "2026-11-29T07:18:02.032673+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
     }
   ]
 }
