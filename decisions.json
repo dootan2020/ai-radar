@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T09:10:06.770491+00:00",
-  "input_generated_at": "2026-11-29T08:46:57Z",
+  "generated_at": "2026-11-29T11:16:40.636435+00:00",
+  "input_generated_at": "2026-11-29T10:46:53Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -154335,10 +154335,10 @@
       "use_original_title": false,
       "source_url": "https://github.com/Oathbreaker-AI/oathburn",
       "key_points": [
-        "Nhóm Oathbreaker duy trì Oathburn 2.2.0 gồm Heretic 2.1.0 cùng các bản vá lỗi tồn đọng khi Heretic bị lưu trữ ngày 28 tháng 11 năm 2026. Công cụ tự gỡ bỏ kiểm duyệt không cần huấn luyện lại, đồng thời giúp giảm nội dung rác (slop), bớt nịnh bợ hay rút ngắn câu trả lời qua tệp cấu hình và tiện ích mở rộng.",
-        "Theo nhóm Oathbreaker, máy trạm không đủ bộ nhớ GPU cho mô hình lớn và các yêu cầu gọi API giúp gây quỹ duy trì công cụ. Người dùng chỉ cần trả phí nạp trước theo lượng token thay vì tự cài đặt phần cứng.",
-        "Nhóm cung cấp API tương thích OpenAI cho các phiên bản đã gỡ kiểm duyệt của GLM-5.3, DeepSeek V4.1 Flash và Kimi K3.1 Pro từ 0,40 USD mỗi triệu token vào tháng 11 năm 2026. Nếu tự chạy cục bộ, việc xử lý Qwen3-4B-Instruct-2507 trên card RTX 3090 ở cấu hình mặc định mất khoảng 30 đến 40 phút.",
-        "Tài liệu dự án nêu rõ người dùng chịu trách nhiệm tuân thủ giấy phép mô hình và pháp luật khi lớp an toàn cố ý bị gỡ bỏ. Oathbreaker cũng nghiêm cấm việc tạo nội dung khiêu dâm trẻ vị thành niên hoặc các hành vi bất hợp pháp."
+        "Oathburn tự động gỡ từ chối và kiểm duyệt mô hình ngôn ngữ không cần huấn luyện lại trên phần cứng sẵn có, thay thế Heretic bị lưu trữ ngày 28 tháng 11 năm 2026. Ngoài gỡ từ chối, công cụ có thể giảm slop (văn bản rác), bớt hài hước, giảm xu nịnh, đổi cảm xúc hoặc rút ngắn phản hồi.",
+        "Oathburn tự tìm tham số loại bỏ hành vi không mong đợi nhưng thay đổi mô hình ít nhất có thể mà không cần hiểu cấu trúc bên trong. Hệ thống phối hợp bộ điều chỉnh cắm thêm với trình tối ưu TPE của Optuna, hỗ trợ mô hình dense lẫn MoE.",
+        "Oathburn miễn phí trên phần cứng người dùng qua pip với Python 3.10+ và PyTorch 2.6+, xử lý Qwen3-4B-Instruct-2507 mất 30–40 phút trên RTX 3090. Với mô hình vượt bộ nhớ máy trạm, Oathbreaker mở API riêng, tính giá GLM-5.3 Flash 0,40 USD mỗi triệu token đầu vào và 1,20 USD đầu ra.",
+        "Tài liệu lưu ý việc gỡ từ chối loại bỏ lớp an toàn có chủ đích và người dùng phải tự chịu trách nhiệm tuân thủ giấy phép cùng luật sở tại, không tạo nội dung tình dục trẻ vị thành niên hay điều phi pháp. Cấu hình và điểm kiểm tra Heretic vẫn dùng lại được, nhưng tiện ích bên thứ ba đòi hỏi môi trường không cài heretic-llm, và dự án không do Weidmann chứng thực."
       ],
       "same_event_coverage_ids": [
         "f42c31ec847c08e6da93"
@@ -154354,7 +154354,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Oathbreaker ra mắt Oathburn 2.2.0 gỡ kiểm duyệt AI và cung cấp API từ 0,40 USD mỗi triệu token",
+      "editorial_headline_vi": "Oathburn thay thế Heretic để tự động gỡ từ chối trên mô hình AI mà không cần huấn luyện lại",
       "summary_sources": [
         {
           "id": "outlet",
@@ -154369,40 +154369,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.4,
+        "value": 8.3,
         "answers": {
           "what": 8,
           "why": 8,
-          "notable": 7,
-          "meaning": 6
+          "notable": 9,
+          "meaning": 8
         },
-        "hard_errors": [
-          {
-            "kind": "number",
-            "summary_text": "cung cấp API từ 0,40 USD mỗi triệu token",
-            "explanation": "The source prices the API from $0.40 per million input tokens (p007, p032). Output tokens cost from $1.20 per million (p032), so an unqualified 'per million tokens' changes the unit."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The price drops 'input', so readers will think $0.40 covers all tokens.",
-            "fix": "Say 'từ 0,40 USD mỗi triệu token đầu vào' and add that output starts at 1,20 USD (p007, p032–p033)."
+            "question": "what",
+            "problem": "The reader is not told that Oathburn is a fork of Heretic's code, or that Oathbreaker maintains it. 'Thay thế' could suggest an unrelated competing tool.",
+            "fix": "State that Oathburn is a maintained fork of Heretic, maintained by Oathbreaker, and that version 2.2.0 is Heretic 2.1.0 plus the fixes pending at archive time (outlet:p004)."
           },
           {
-            "question": "meaning",
-            "problem": "The reader never learns that Oathburn is a drop-in replacement for Heretic 2.x, which is the practical upshot for existing users.",
-            "fix": "Add that Heretic config files, plugins, HERETIC_ environment variables, reproducible models and checkpoints work unchanged (p004, p047–p052)."
-          },
-          {
-            "question": "meaning",
-            "problem": "'Lớp an toàn cố ý bị gỡ bỏ' moves the intent: the source says model makers added the safety layer on purpose.",
-            "fix": "Rephrase as 'gỡ bỏ lớp an toàn mà nhà phát triển mô hình cố ý đặt vào' (p077)."
+            "question": "why",
+            "problem": "The API is introduced as Oathbreaker's own offering. The reader does not learn that Oathbreaker maintains Oathburn and that API revenue funds it, which is relevant context for the commercial pitch.",
+            "fix": "Say that Oathbreaker, the team maintaining Oathburn, runs the API and that each request helps fund maintenance (outlet:p029)."
           },
           {
             "question": "what",
-            "problem": "The text never says Oathburn is a fork of Heretic or who created Heretic, so the relationship between the two is unclear.",
-            "fix": "State that Oathburn is a maintained fork of Heretic, Philipp Emanuel Weidmann's tool, and is not affiliated with or endorsed by him (p004, p095)."
+            "problem": "'Hỗ trợ mô hình dense lẫn MoE' is slightly broader than the source, which says most dense models and several MoE architectures, plus many multimodal and hybrid models.",
+            "fix": "Qualify it as most dense models and several MoE architectures (outlet:p018)."
           }
         ],
         "writer_boats": [
@@ -154410,8 +154399,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b728e79176bc2ca4c3efacf55cce8ce1cc5429df39e864dba69f93ccc42ed4ab",
-        "scored_at": "2026-11-29T09:06:50.189383+00:00"
+        "prose_sha256": "5497dd1d51f70d847c31dd554eb7445ba3c7ffa258a2f33019074d9a9799fe33",
+        "scored_at": "2026-11-29T11:16:40.631087+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -154435,6 +154424,66 @@
         "d0e0180fd460a9263167"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "42da8744f9a5131a230c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/nixonist/status/2126542374914650114",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "95c0b9cdb8c8352edf11"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic Claude",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      }
+    },
+    {
+      "id": "a7e45986fd543a1a35e7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.bbc.com/news/articles/c6pw47q19kngo",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b1641c13fc4d412186ee"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI mathematics tutoring",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
