@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:40:55.259654+00:00",
-  "input_generated_at": "2026-11-30T00:46:51Z",
+  "generated_at": "2026-11-30T03:44:13.324657+00:00",
+  "input_generated_at": "2026-11-30T02:47:06Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -155299,10 +155299,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
       "key_points": [
-        "Theo TechCrunch dẫn từ The New York Times, một quản lý quỹ tên Kyle đã lén ghi âm hẹn hò để xin AI đánh giá. Anh úp điện thoại xuống bàn giấu việc ghi âm bằng Granola rồi tải lên Claude xin báo cáo phân tích.",
-        "Theo bài viết, anh làm vậy vì bị cắt liên lạc sau một hoặc hai buổi hẹn, do quá ám ảnh tối ưu hóa chuyện tình cảm.",
-        "Về phản hồi từ AI, Claude từng khuyên Kyle không nhắc chuyện chợ xám với phụ nữ làm tuân thủ F.D.A. khi anh nói nhiều về chuỗi axit amin. Dù vậy, đối phương bức xúc vì chưa xin phép và từ chối hẹn hò với ai quá tin AI.",
-        "Sau đó, Kyle bị cấm khỏi Hinge vì lý do không công bố, dù TechCrunch nhận định việc này khó do riêng AI. Dù New York chỉ cần một bên đồng thuận nhưng một số bang khác thì không, và bản thân Kyle thừa nhận hối hận."
+        "Theo The New York Times, quản lý quỹ Kyle đã lén ghi âm các buổi hẹn hò để xin AI đánh giá. Anh giấu việc ghi âm bằng ứng dụng Granola rồi tải lên Claude xin báo cáo phân tích.",
+        "The New York Times cho biết Kyle quá ám ảnh tối ưu hóa chuyện tình cảm và liên tục bị cắt liên lạc sau hẹn hò. Trước đó, anh từng dùng AI chỉnh sửa ảnh trên ứng dụng Hinge để nhận thêm nhiều lượt ghép đôi.",
+        "Claude khuyên tránh nhắc chợ xám và hai phụ nữ bức xúc khi phóng viên báo về việc bị ghi âm lén. Một người phản đối việc ghi âm khi không được cho phép, còn người kia thấy kỳ quặc và từ chối hẹn hò với người quá tin vào AI.",
+        "Theo The New York Times, việc ghi âm hợp pháp nhưng gây phản cảm và dẫn tới việc bị cấm trên hàng loạt ứng dụng hẹn hò. Dù Hinge không công bố lý do, TechCrunch nhận định lệnh cấm khó có thể chỉ do việc dùng AI."
       ],
       "same_event_coverage_ids": [
         "39407e371b9898419d21"
@@ -155318,7 +155318,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Một quản lý quỹ lén ghi âm hẹn hò để xin AI đánh giá và sau đó bị Hinge cấm mà không rõ lý do",
+      "editorial_headline_vi": "Quản lý quỹ lén ghi âm các buổi hẹn hò để xin AI đánh giá và bị cấm trên loạt ứng dụng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -155331,40 +155331,50 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.75,
+        "value": 5.8,
         "answers": {
-          "what": 9,
-          "why": 6,
-          "notable": 5,
-          "meaning": 6
+          "what": 8,
+          "why": 3,
+          "notable": 6,
+          "meaning": 4
         },
         "hard_errors": [
           {
+            "kind": "cause",
+            "summary_text": "việc ghi âm hợp pháp nhưng gây phản cảm và dẫn tới việc bị cấm trên hàng loạt ứng dụng hẹn hò",
+            "explanation": "The source never says the recordings caused the ban. Hinge declined to share the reason, and TechCrunch says only that AI usage alone is unlikely to explain it (p008)."
+          },
+          {
             "kind": "fact",
-            "summary_text": "Dù vậy, đối phương bức xúc vì chưa xin phép và từ chối hẹn hò với ai quá tin AI.",
-            "explanation": "p006 describes two different dates. One was shocked and said recording without permission is not OK. Another called it bizarre and said she could not date someone who trusts AI that much. The Vietnamese merges them into one person and omits that the reporter told them."
+            "summary_text": "Theo The New York Times, việc ghi âm hợp pháp",
+            "explanation": "The legality point is TechCrunch's own analysis, and it is conditional: it holds because New York is a one-party consent state, and other states differ (p005). The Vietnamese credits it to the NYT and drops the condition."
           }
         ],
         "findings": [
           {
-            "question": "notable",
-            "problem": "Two different women's reactions are merged into one date.",
-            "fix": "Say one date was shocked that he recorded without permission and another, more bothered by his reliance on AI, said she could not date someone who trusts AI that much. Both heard about it from the reporter (p006)."
-          },
-          {
             "question": "why",
-            "problem": "'do quá ám ảnh tối ưu hóa' can read as the reason he was ghosted.",
-            "fix": "State the two reasons separately: he was obsessed with optimizing romance (p001), and he kept being ghosted after a date or two (p002)."
+            "problem": "The reader believes the secret recordings got Kyle banned.",
+            "fix": "Say Hinge did not disclose the reason for the ban, and that TechCrunch considers AI use alone an unlikely cause (p008). Do not link the ban to the recordings."
           },
           {
             "question": "meaning",
-            "problem": "The legal point is garbled and the 'legal but creepy' framing is lost.",
-            "fix": "Say that because New York is a one-party consent state his recordings were legal, but the profile notes something can be legal and still creepy (p005-p006)."
+            "problem": "The legality claim has no condition and is credited to the wrong outlet.",
+            "fix": "Say recording was legal because the dates were in New York, a one-party consent state, unlike some other states (p005), and that the profile calls it legal but creepy (p006)."
           },
           {
             "question": "meaning",
-            "problem": "The scope of the ban is missing.",
-            "fix": "Add that the October ban also covers other Match-owned apps such as Tinder and The League (p007)."
+            "problem": "Kyle's regret and the scope of the ban are missing.",
+            "fix": "Add that Kyle said he regretted the recordings, and that the October ban covers Hinge plus other Match-owned apps such as Tinder and The League (p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "Claude's advice loses the context that makes it notable.",
+            "fix": "Give the setting: after Kyle talked about peptides, Claude told him never to mention gray-market anything to a woman working in FDA compliance (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "Both women are described as upset. The second was mostly bothered by how much he trusts AI.",
+            "fix": "Separate the reactions: one was shocked by recording without permission, the other found it bizarre but objected more to his reliance on AI (p006)."
           }
         ],
         "writer_boats": [
@@ -155372,8 +155382,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "dbe1688c8455d8658564718f5a59d7a02d351be3d6d8b1b29eff12236c4ddf2a",
-        "scored_at": "2026-11-30T01:40:55.243008+00:00"
+        "prose_sha256": "df93f7ca72f8a0a7e53efad43edd6e55fa0084bcdf8beb96634b9b1be3883d09",
+        "scored_at": "2026-11-30T03:39:12.027445+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -155427,10 +155437,10 @@
       "use_original_title": false,
       "source_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "key_points": [
-        "Tác giả bài viết cùng mô hình Claude phát hiện một ứng viên hành tinh lùn từ dữ liệu năm 2025 của Đài thiên văn Rubin. Đây là vật thể lớn thứ khoảng 50 trong toàn bộ hệ Mặt Trời.",
-        "Khi vật thể không xuất hiện ở các khảo sát cũ, mô hình Fable 5.2 đã chỉ ra một lỗi trong mã quỹ đạo. Sau khi sửa mã, tác giả thử nghiệm 50 tỷ quỹ đạo và tìm thấy một kết quả trùng khớp.",
-        "Tác giả tìm thấy thiên thể trong 13 ảnh lưu trữ từ năm 2013 đến 2019 của Camera Năng lượng Tối cùng Kính viễn vọng Canada-France-Hawaii.",
-        "Tác giả nhận định kích thước lớn đưa thiên thể vào diện ứng viên ranh giới cho vị thế hành tinh lùn, dù chưa rõ hình dạng. Bề rộng ước tính của vật thể là khoảng 590 km, dao động từ 462 km đến 707 km dựa trên suất phản chiếu đo được."
+        "Tác giả cùng Claude phát hiện ứng viên hành tinh lùn lớn thứ khoảng 50 trong hệ Mặt Trời từ dữ liệu năm 2025 của Đài Rubin. Vật thể sau đó được tìm thấy trong 13 ảnh lưu trữ suốt 12 năm từ các kính viễn vọng công khai.",
+        "Tìm kiếm chỉ thành công khi mô hình Fable 5.2 phát hiện lỗi mã quỹ đạo vốn khiến thiên thể vắng bóng ở các khảo sát cũ. Sau khi sửa mã, nhóm đã đối chiếu thành công 50 tỷ quỹ đạo với kho ảnh viễn vọng công khai.",
+        "Vật thể có quỹ đạo lệch tâm từ 32 đến 79 au quanh Mặt Trời với chu kỳ 410 năm Trái Đất.",
+        "Tác giả xem đây là ứng viên ranh giới hành tinh lùn dù chưa rõ hình dạng, và nhà thiên văn Mario Juric thuộc nhóm Đài Rubin đã xác minh phát hiện. Thiên thể đã được nộp lên Trung tâm Tiểu hành tinh, nơi việc tìm kiếm mặt trăng sẽ giúp tính khối lượng cùng mật độ."
       ],
       "same_event_coverage_ids": [
         "164d24ef57059d66cebc"
@@ -155444,7 +155454,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Ứng viên hành tinh lùn lớn thứ khoảng 50 trong hệ Mặt Trời được phát hiện cùng mô hình Claude",
+      "editorial_headline_vi": "Ứng viên hành tinh lùn rộng khoảng 590 km được phát hiện nhờ mô hình Claude sửa mã quỹ đạo",
       "summary_sources": [
         {
           "id": "outlet",
@@ -155457,39 +155467,50 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.8,
+        "value": 7.1,
         "answers": {
-          "what": 9,
-          "why": 9,
+          "what": 8,
+          "why": 8,
           "notable": 6,
-          "meaning": 7
+          "meaning": 6
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "number",
+            "summary_text": "Vật thể sau đó được tìm thấy trong 13 ảnh lưu trữ suốt 12 năm",
+            "explanation": "The 13 archival images span 2013 to 2019 (outlet:p006). The 12-year track only comes from adding Rubin's 2025 sightings, so the images themselves do not span 12 years."
+          },
+          {
+            "kind": "fact",
+            "summary_text": "nhóm đã đối chiếu thành công 50 tỷ quỹ đạo với kho ảnh viễn vọng công khai",
+            "explanation": "The source says 50 billion orbits were tested against old public images and only one hit (outlet:p004). The Vietnamese suggests the 50 billion orbits were matched successfully."
+          },
+          {
+            "kind": "fact",
+            "summary_text": "nơi việc tìm kiếm mặt trăng sẽ giúp tính khối lượng cùng mật độ",
+            "explanation": "The source names a moon search as one of the team's future goals, not something done at or by the Minor Planet Center. The source only says the object is filed with the MPC (outlet:p010)."
+          }
+        ],
         "findings": [
           {
             "question": "notable",
-            "problem": "The size range is attributed to 'suất phản chiếu đo được' (measured albedo), which reads as if this object's own albedo was measured. The 'may reach above 1000 km' caveat is also missing.",
-            "fix": "Say the 462-707 km range uses albedos measured on trans-Neptunian objects of similar brightness, and that the object may exceed 1000 km (outlet:p007)."
+            "problem": "The reader thinks 50 billion orbits were all matched successfully and misses that only one of them hit.",
+            "fix": "Say the team tested 50 billion orbits against old public images and got exactly one hit (outlet:p004)."
           },
           {
-            "question": "notable",
-            "problem": "The reader gets none of the orbit details that show how unusual the object is.",
-            "fix": "Add that it is currently twice as far out as Pluto, on an eccentric 32-79 au orbit tilted 12°, with a 410-year period (outlet:p009)."
+            "question": "what",
+            "problem": "The 13 archival images are said to span 12 years, but they cover 2013 to 2019.",
+            "fix": "Say the object appears in 13 archival images from 2013 to 2019, and that with Rubin's 2025 sightings this makes a 12-year track (outlet:p006)."
           },
           {
             "question": "meaning",
-            "problem": "The status and next steps are missing, so the reader cannot tell how confirmed the find is.",
-            "fix": "Mention that the object is filed with the Minor Planet Center and has no name yet, that Rubin astronomer Mario Juric verified it, and that the next steps are an official designation, occultation or ALMA measurements and a moon search (outlet:p010, outlet:p012)."
+            "problem": "The moon search is credited to the Minor Planet Center, and the planned next steps are missing.",
+            "fix": "Say the object is filed with the MPC and has no name yet. The team's next goals are an official designation, size and shape measurements (occultation or ALMA), and a moon search that could give mass and density (outlet:p010)."
           },
           {
             "question": "notable",
-            "problem": "The strength of the evidence is missing: the 12-year track and the single orbit that fits every position.",
-            "fix": "Add that, together with Rubin's 2025 sightings, the archival detections give a 12-year track that one orbit fits within 0.08 arcseconds (outlet:p006)."
-          },
-          {
-            "question": "why",
-            "problem": "The Vietnamese does not say what the 50 billion orbits were tested against.",
-            "fix": "Say that they were tested against old public telescope images (outlet:p004)."
+            "problem": "The size uncertainty and the distance comparison are missing.",
+            "fix": "Add that the likely range is 462 to 707 km and could be above 1000 km, and that the object is currently twice as far out as Pluto (outlet:p007, p009)."
           }
         ],
         "writer_boats": [
@@ -155497,8 +155518,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "905c3539a6a1f5a71d795b725f54a66f9e44cb854e022107e644063ff4b4e128",
-        "scored_at": "2026-11-30T01:16:01.449353+00:00"
+        "prose_sha256": "4ce2a5487aa480dc549622d0cfad7e289d18f65de49f535c13bf64bf711fe5e1",
+        "scored_at": "2026-11-30T03:44:13.268262+00:00"
       },
       "writer_models": [
         "gemini-3.8-flash-high"
@@ -155530,6 +155551,460 @@
       "subject": "OpenAI and Anthropic weekly updates",
       "video_labels": {
         "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b3754e1b5bba76d5e32e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bare GitHub repository link without an editorial announcement, release documentation, or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/flagstoneharvest/onetrainer-portable-x64",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3ace2adb7e6f9f9f6f75"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a130e4979c59bb404d6f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/internlm-sage-med-preview-medical-multimodal-model",
+      "key_points": [
+        "Nhóm InternLM thuộc Phòng thí nghiệm Trí tuệ Nhân tạo Thượng Hải đã công bố trọng số thử nghiệm Sage-Med-Preview trên Hugging Face, nhưng đây chỉ là bản xem trước chứ chưa phải sản phẩm hoàn thiện. Mô hình y tế này gồm 35 tỷ tham số với 3 tỷ tham số hoạt động, được xây dựng trên nền tảng Intern-S2-Preview.",
+        "Theo bài báo, quy trình huấn luyện bắt đầu bằng khâu chọn lọc dữ liệu từ 322,7 triệu hồ sơ, tiếp đến là tiền huấn luyện y khoa, tinh chỉnh có giám sát và học tăng cường thích ứng.",
+        "Nhóm tác giả báo cáo mô hình đạt điểm trung bình 58,26 trên 31 bài đo chuẩn y tế, vượt mức 50,99 của Hulu-Med-235B-A22B, song Pandaily nhấn mạnh đây là kết quả tự công bố chứ chưa qua kiểm thử độc lập.",
+        "Nhóm tác giả nhận định vẫn còn nhiều thách thức trong suy luận y khoa phức tạp, đồng thời trang Pandaily lưu ý bản báo cáo không đồng nghĩa với việc mô hình đã sẵn sàng cho chăm sóc lâm sàng. Trang tin này cũng nhấn mạnh bản thử nghiệm chưa được cấp phép thương mại và cần có chuyên gia thẩm định trước khi ứng dụng vào thực tế."
+      ],
+      "same_event_coverage_ids": [
+        "a255edef645e8671cc7f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "InternLM",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "InternLM công bố trọng số thử nghiệm mô hình y tế Sage-Med-Preview nhưng chưa sẵn sàng dùng lâm sàng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/internlm-sage-med-preview-medical-multimodal-model"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The comparison with the base model Intern-S2-Preview (52.24) is missing. That figure shows how much the medical training added over the base.",
+            "fix": "Add that Intern-S2-Preview scored 52.24 on the same benchmarks (outlet:p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The statement that clinical use needs professional review and validation in the intended setting is credited to Pandaily, but it comes from the model card, which also says the model is meant to assist researchers and healthcare professionals.",
+            "fix": "Attribute it to the Hugging Face model card (outlet:p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'chưa được cấp phép thương mại' blurs the actual fact, which is that no license is listed and no license file exists.",
+            "fix": "Say that the model card lists no license and the repository has no license file, so the preview should not be treated as cleared for commercial use (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told what the model is for.",
+            "fix": "Add the intended uses: medical question answering, image understanding, report generation and visual grounding (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b18834fb54a6ba6803ce0528494605dffbebb96acfe8708864d299a55bb56b56",
+        "scored_at": "2026-11-30T03:25:47.018282+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "14bf1408f153d72d148b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bare repository page without formal release notes, announcement documentation, or independent news reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/washer46/deepseek-r1-local-fp8-x64",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "bed2ecb145c2d50071c4"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9236484d3dd23e671f45",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261130004200320",
+      "key_points": [
+        "Hãng điện tử Samsung Electronics thông báo sẽ ra mắt giải pháp chẩn đoán hình ảnh y tế ứng dụng trí tuệ nhân tạo tại một hội nghị chuyên ngành ở Mỹ.",
+        "Thiết lập tiêu chuẩn chẩn đoán đáng tin cậy trên các môi trường lâm sàng toàn cầu sẽ được Samsung thực hiện bằng cách kết hợp AI nâng cao tính khách quan với các cải tiến phần cứng hướng đến người dùng, theo Giám đốc điều hành Ryu Kyu-tae.",
+        "Danh mục trưng bày kết hợp công nghệ hình ảnh giảm nhiễu, ghi nhận chi tiết sắc nét với các công cụ hỗ trợ chẩn đoán bằng AI.",
+        "Với chủ đề Every Image, Consistent Clarity, Samsung khẳng định mục tiêu của hãng là cung cấp hình ảnh rõ nét nhất quán trong nhiều điều kiện thăm khám khác nhau."
+      ],
+      "same_event_coverage_ids": [
+        "2881e501ff2f5b65595e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Samsung Electronics",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Ryu Kyu-tae"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Samsung cùng Medison ra mắt giải pháp chẩn đoán hình ảnh tích hợp trí tuệ nhân tạo tại Mỹ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261130004200320"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.15,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The conference is not named, so the reader does not know where or what the venue is.",
+            "fix": "Name the annual meeting of the Radiological Society of North America (RSNA) in Chicago (outlet:p002)."
+          },
+          {
+            "question": "what",
+            "problem": "Samsung Medison appears only in the headline, and its role as Samsung's medical equipment unit is never explained in the body.",
+            "fix": "State in the body that the solutions will be shown together with Samsung Medison, the company's medical equipment unit (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "57e0969f8fe1143759f92ff82ff718ce92ac21995dc27d82208a2267daae8f9b",
+        "scored_at": "2026-11-30T03:25:47.019079+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "736bcfb92a8cdfb02ddc",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2611.33896",
+      "key_points": [
+        "Nhóm nghiên cứu giới thiệu phương pháp Floodgates giúp tăng tốc suy luận cho mô hình ngôn ngữ dạng lặp bằng cơ chế tự suy đoán (self-speculative decoding). Kỹ thuật này gắn khối token mặt nạ làm hậu tố để dự đoán song song các token tiếp theo qua thích ứng hạng thấp.",
+        "Theo các tác giả, các vòng lặp nông có khả năng dự đoán trước nhiều token tương lai để tăng tốc quá trình xử lý, thay vì chỉ tạo từng token trước khi chuyển cho vòng sâu xác thực.",
+        "Qua thử nghiệm trên 7 mô hình và 5 bài đo chuẩn, Floodgates là giải pháp giải mã không suy hao nhanh nhất trong phần lớn trường hợp, đạt mức tăng tốc suy luận lên tới 7,5 lần.",
+        "Nhóm nghiên cứu nhấn mạnh mức tăng tốc này đến từ việc huấn luyện mô hình ở mọi độ sâu, giúp các vòng lặp nông tận dụng được bộ nhớ đệm sâu trong quá trình xác thực."
+      ],
+      "same_event_coverage_ids": [
+        "2277d1ccc25a6b31aad4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Floodgates",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Phương pháp Floodgates giúp tăng tốc suy luận mô hình AI dạng lặp lên tới 7,5 lần mà không suy hao",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://arxiv.org/abs/2611.33896"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.15,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The result's conditions are thinner than the source states.",
+            "fix": "Add that the tests also covered a range of batch sizes and both greedy and sampled decoding (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told why looped models suit self-speculation.",
+            "fix": "Explain that looped models adjust compute by changing the loop count without adding parameters, and that shallow-loop drafts still use the full parameters (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "agy"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "be5c3413b77f9c20a1c5ade1ee90868c37d0dec883edb414f144bd3c504c9d91",
+        "scored_at": "2026-11-30T03:25:47.019161+00:00"
+      },
+      "writer_models": [
+        "gemini-3.8-flash-high"
+      ]
+    },
+    {
+      "id": "91464efd36640cc8916c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Market reporting focused primarily on consumer gaming GPU supply cuts rather than AI technologies or enterprise AI hardware.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7aed4d1eba7ade19c854"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a5e8ecd6a2e0c64ef334",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://niyikiza.com/posts/eves-revenge/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8f0d1c722cb8dacf1206",
+        "b49144cd7fb2fd80d76f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI cryptography",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "4222f76d665825d5d0a5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://sakana.ai/sakana-defense/",
+      "key_points": [
+        "Sakana AI announced the establishment of Sakana Defense, a dedicated subsidiary focused on the defense and intelligence sector, on November 27.",
+        "Sakana AI co-founder Ren Ito serves as CEO of Sakana Defense, while defense head Motoki Sato was appointed COO."
+      ],
+      "same_event_coverage_ids": [
+        "48bb80953e04075974bf"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Sakana AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Ren Ito",
+          "Motoki Sato"
+        ],
+        "availability": "region_locked:Japan",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "831066cf7fa3fb734493",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Static repository page for a Python SDK without a release announcement or editorial news reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/whitecircle/whitecircle-python",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f849940a809904027d9b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f9a713fb9a5a6d5671cb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://x.com/i/trending/2126384772712648849",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c3614e3a9d7b5c700f04"
+      ],
+      "split_coverage_ids": [],
+      "subject": "The New York Times",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "83e5132f2a34690facbc",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "476d0f10bb8cda460205",
+        "904f3e9d362909625fe8",
+        "9b7b7f9b515f4ba89b09"
+      ],
+      "split_coverage_ids": [
+        "c8f06cff2ff97439cec6"
+      ],
+      "subject": "AI illustrations",
+      "video_labels": {
+        "video_hook": "other",
         "named_people": [],
         "availability": "unknown",
         "is_leak": false
