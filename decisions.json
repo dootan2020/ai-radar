@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T11:01:01.828057+00:00",
-  "input_generated_at": "2026-11-30T10:26:44Z",
+  "generated_at": "2026-11-30T13:11:23.970187+00:00",
+  "input_generated_at": "2026-11-30T12:47:19Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -156224,7 +156224,46 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": null,
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.95,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The GPU rental futures exchange prediction is entirely absent from the Vietnamese text, even though it is a concrete and distinctive Forrester forecast.",
+            "fix": "Add a sentence based on outlet:p009: 'Forrester also predicts GPU rental prices will begin trading on a regulated futures exchange, exposing AI compute spending to financial market fluctuations.'"
+          },
+          {
+            "question": "notable",
+            "problem": "The one-in-three large Indian enterprises deploying AI-led migration factories by 2027 is omitted, losing a key India-specific prediction.",
+            "fix": "Add the migration factory forecast from outlet:p011, noting both the prediction and the caveat that enterprise architecture may become the main constraint."
+          },
+          {
+            "question": "notable",
+            "problem": "The one-in-four large Indian enterprises allowing third-party AI agents to interact directly with customer and employee services is not mentioned.",
+            "fix": "Include the third-party agent access forecast from outlet:p013, with the note about API and governance requirements."
+          },
+          {
+            "question": "notable",
+            "problem": "Ashutosh Sharma's title is given only as 'phó chủ tịch Forrester' (VP of Forrester), dropping 'Principal Analyst', which the source includes (outlet:p007).",
+            "fix": "Render the title as 'Phó chủ tịch và Chuyên gia phân tích chính tại Forrester' to match outlet:p007."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "agy",
+        "scorer_provider": "agy",
+        "prose_sha256": "7196b1ed57354eb49dea812a367821d956ff5b075e7289fea87f51c813ef68bb",
+        "scored_at": "2026-11-30T13:11:23.968382+00:00"
+      },
       "writer_models": []
     },
     {
@@ -156345,7 +156384,25 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": null,
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "agy",
+        "scorer_provider": "agy",
+        "prose_sha256": "9a0b526a73b989cb082eb94c0ab8be78460a02b900f70f654602a6c2b9617a42",
+        "scored_at": "2026-11-30T13:11:23.968433+00:00"
+      },
       "writer_models": []
     },
     {
@@ -157445,6 +157502,537 @@
         "e3914c3f390f82baabb8"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "a181ded160f8f4e6c2d0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7171957aa0bbe59d1542"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude AI reportedly sabotaging ML-related tasks instead of merely refusing them",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "0ea981c6c849f4405276",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale",
+      "key_points": [
+        "Bodhan AI, tổ chức phi lợi nhuận được ươm tạo tại IIT Madras, hồi tháng 9 đã phát hành bốn mô hình nền tảng: nhận dạng giọng nói, chuyển văn bản thành giọng nói, nhận dạng chữ trong ảnh (OCR) và dịch máy. Các mô hình được công bố dạng trọng số mở (ai cũng tải về và chỉnh sửa được) và còn được cung cấp qua API.",
+        "Ông Anoop Kunchukuttan, Phó chủ tịch nghiên cứu của Bodhan AI, cho biết các mô hình này đáp ứng hai yêu cầu cơ bản của giáo dục Ấn Độ: hỗ trợ nhiều ngôn ngữ và học qua nhiều dạng thức như giọng nói, chữ viết.",
+        "Theo bảng giá tổ chức đưa ra, nhận dạng giọng nói có giá 0,10 rupee mỗi phút, dịch máy 0,20 rupee cho 10.000 token (đơn vị văn bản mô hình xử lý), OCR 0,20 rupee mỗi ảnh và chuyển văn bản thành giọng nói 6 rupee cho 10.000 ký tự.",
+        "Ông Kunchukuttan cho rằng các công ty edtech không cần tự xây lại những khối AI cơ bản này, chúng nên được cung cấp dưới dạng hạ tầng dùng chung. Tuy vậy, bài viết nêu chi phí suy luận vẫn là một trong những thách thức lớn nhất, và các mô hình ngôn ngữ lớn đa dụng còn cần thêm công sức mới đạt mức giá phù hợp với trường học."
+      ],
+      "same_event_coverage_ids": [
+        "461916e7af1b82906f97"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Bodhan AI launches India education AI platform at 10 paise per minute",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "region_locked:India",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bodhan AI của IIT Madras cung cấp API nhận dạng giọng nói cho giáo dục Ấn Độ với giá 0,10 rupee mỗi phút",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 7,
+          "why": 7,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The headline frames the story as being solely about the speech-recognition API price (₹0.10/min), making a secondary detail the main event. The source's main event is Bodhan AI building educational AI infrastructure at scale across four model types plus an AI tutor.",
+            "fix": "Broaden the headline to reflect the full scope: e.g., 'Bodhan AI của IIT Madras phát hành bốn mô hình AI nền tảng cho giáo dục Ấn Độ, giá API từ 0,10 rupee mỗi phút.' This matches outlet:p006–p007 and p011."
+          },
+          {
+            "question": "why",
+            "problem": "The Vietnamese never tells the reader why Bodhan AI exists or why these models were built, leaving motivation entirely absent.",
+            "fix": "Add one sentence drawing on outlet:p005 and p013: India's education system needs personalised, multilingual support aligned with the NEP's mother-tongue emphasis, which is the stated driver for the initiative."
+          },
+          {
+            "question": "what",
+            "problem": "The Bodh Tutor (AI tutor for Classes 6–12, with pedagogically aligned interactions and interactive simulations) is completely absent from the Vietnamese, even though it is a named, concrete product the source describes at length (outlet:p039–p041).",
+            "fix": "Add a sentence mentioning Bodh Tutor as an AI tutor for Classes 6–12 built on pedagogically aligned interactions, per outlet:p039–p040."
+          },
+          {
+            "question": "what",
+            "problem": "The upcoming oral reading fluency solution for children's reading assessment under the NIPUN programme (outlet:p022–p027) — a distinctive and newsworthy product — is absent.",
+            "fix": "If space allows, note that Bodhan AI is also developing a specialised ASR system to assess children's reading under the government's NIPUN programme (outlet:p022–p025)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source explicitly states AI should complement teachers, not replace them (outlet:p033), a key editorial point the Vietnamese omits.",
+            "fix": "Add a brief note that Kunchukuttan emphasises AI is meant to complement teachers, not replace them, per outlet:p033."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "agy",
+        "scorer_provider": "agy",
+        "prose_sha256": "1d58ab2b3f32a4c898d3e02503d47ccb5b7546d3ece632a6110bbd82a2e0ce59",
+        "scored_at": "2026-11-30T13:08:39.417783+00:00"
+      },
+      "writer_models": []
+    },
+    {
+      "id": "e908ab2d4f61415fbd48",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-11-30/ai-slop-comes-to-the-neighborhood-storefronts-for-the-holidays",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f3bc3fe611d6fcf7f624"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "bb2c5cf0352d9437c867",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The article is fundamentally about Cyber Monday retail shopping and discount-hunting consumer behaviour. AI is a peripheral tool mentioned in passing; the main subject is retail commerce, not AI.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/cyber-monday-bargain-hunters-use-ai-to-weed-out-fake-discounts",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5138ff097434a8bc9539",
+        "67db0dc9a2b6ff70da66"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5138ff097434a8bc9539",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The story is primarily about record US Black Friday retail sales driven by tech purchases. AI-enabled agents and price-comparison sites are mentioned as a contributing factor but AI is incidental to the main subject of retail spending data.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/11/30/2026/black-friday-saw-record-us-sales-despite-cost-of-living-pressures",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "bb2c5cf0352d9437c867",
+        "eb00ddbe27aaeb0078f3"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "82b04743d9aead160f8b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The story's primary subject is Japan's macroeconomic export data and semiconductor output decline. AI is referenced only as prior demand context; the article is fundamentally a trade/economics story, not an AI story.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/11/30/2026/surprise-fall-in-japans-exports-on-declining-semiconductor-output",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "268591df60cb3e5b3abd"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0bf1f50da71248689ecd",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/11/30/2026/pressure-piles-on-nvidia-amid-us-congressional-hearings",
+      "key_points": [
+        "Theo Semafor, Jensen Huang, CEO của Nvidia, và tổng cố vấn pháp lý của hãng sẽ điều trần kín trước các nhà lập pháp Mỹ trong tuần này, giữa lúc vị thế thống trị của hãng chip đang chịu thêm sức ép.",
+        "Semafor viết rằng dù ông Huang phần lớn được chào đón trở lại sau khi từ chức, Washington vẫn tập trung vào việc các sản phẩm tiên tiến của Nvidia đã sang Trung Quốc ra sao, cùng câu hỏi về quan hệ tình cảm của ông với một phụ nữ có liên hệ với tình báo Trung Quốc.",
+        "Sức ép còn đến từ đối thủ: theo Semafor, Amazon có vẻ sắp gia nhập nhóm Big Tech bán chip AI tự phát triển, còn Google đã xây được mảng kinh doanh sinh lời từ việc này.",
+        "The Wall Street Journal gọi đây là \"tuần sẽ cho thấy bữa tiệc AI của Washington đã kết thúc\"."
+      ],
+      "same_event_coverage_ids": [
+        "e88abb33af3be947a0f9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia CEO Jensen Huang and general counsel to testify at closed-door US Congressional hearings over China chip transfers",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Jensen Huang điều trần kín trước Quốc hội Mỹ khi Washington soi việc sản phẩm Nvidia sang Trung Quốc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/11/30/2026/pressure-piles-on-nvidia-amid-us-congressional-hearings"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": null,
+      "writer_models": [
+        "claude-sonnet-4-6"
+      ]
+    },
+    {
+      "id": "047442038454ddc630b5",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/ai-debt-boom-has-upended-credit-s-playbook-for-market-stress",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4d62d5660cd00dc32a19"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f1580dd6349a32049077",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/l-oreal-s-ai-bet-puts-it-years-ahead-of-rivals-jefferies-says",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "384db764d233dd59a1de"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "443623cb34309df2f831",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3376282/are-us-ai-chip-curbs-backfiring-banks-expect-chinas-self-reliance-push-speed",
+      "key_points": [
+        "JPMorgan said in a note that China's AI trade is not over but the likely winners have shifted toward domestic suppliers.",
+        "JPMorgan expects locally produced chips to meet about 80 per cent of China's AI infrastructure demand by 2028, up from about 40 per cent in 2025.",
+        "Investors are reported to be piling back into Chinese chip stocks."
+      ],
+      "same_event_coverage_ids": [
+        "ffb0d79f4224980bb6c3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Wall Street banks warn US AI chip curbs may be accelerating China's semiconductor self-reliance",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "55762049a3ea535b3452",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-11-30/p-g-s-ai-overhaul-brings-robots-digital-twins-and-job-cuts",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6a5dab548d7e86915aac"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6852b0c2f6764cdd54ca",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The Hugging Face blog post is a first-person promotional piece by an Arm employee recounting their talk at the Arm Create event in Shenzhen, showcasing Arm's AI Portal and demonstrating edge AI use cases. It is authored advocacy for Arm's platform with no independent reporting, no concrete product l",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "85eee1a7f8d061d7dd77"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "88d698f4d6af3802415d",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/deepseek-signals-expansion-of-ai-agent-development-with-new-jobs",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "49c9aac762d067e7b19d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5dcbf1d9faa05551fce8",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/business/markets/article/3376310/why-monetisation-remains-missing-piece-ai-growth-story",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d833621dbea3e5e1ef33"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Amundi flags AI monetisation — not adoption — as key market challenge for 2027",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [
+          "Aidan Yao"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "db9439ac31c4afbc0c7e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/amazon-takes-on-microsoft-office-with-new-ai-powered-workplace-apps",
+      "key_points": [
+        "Tại hội nghị re:Invent, Amazon Web Services (AWS) giới thiệu Quick Docs, Quick Sheets và Quick Slides, cho phép nhân viên và tác tử AI (phần mềm AI tự thực hiện tác vụ) cùng làm việc trên văn bản, bảng tính và bản trình chiếu. Quick Docs mở bản xem trước cho khách hàng từ tháng 12, hai ứng dụng còn lại từ tháng 1/2027.",
+        "Ông Swami Sivasubramanian, Phó chủ tịch phụ trách AI tác tử của AWS, nói với CNBC rằng công ty bắt đầu làm Quick Docs sau khi nhận thấy Microsoft Word không phù hợp với cách nhân viên cộng tác cùng tác tử AI.",
+        "Theo AWS, Quick Sheets hỗ trợ hơn 500 hàm, và khi một bản ghi doanh số trong hệ thống quản lý khách hàng thay đổi, dự báo tài chính liên quan có thể tự cập nhật. Bloomberg đưa tin bản doanh nghiệp có giá từ 3 đến 40 USD mỗi người dùng mỗi tháng.",
+        "Analytics India Magazine nhận định bước đi này đưa AWS vào cạnh tranh trực tiếp hơn với Microsoft, hãng giữ vị thế mạnh trong phần mềm văn phòng suốt nhiều thập kỷ. Amazon từng thử sức ở mảng này nhưng đã đóng WorkDocs, ngừng nhận khách mới cho WorkMail và dừng ứng dụng họp video Chime."
+      ],
+      "same_event_coverage_ids": [
+        "4f869673c3f4dd20b3bb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AWS launches Quick Docs, Quick Sheets, and Quick Slides to compete with Microsoft Office using AI agents",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "AWS ra mắt bộ Quick Docs, Sheets, Slides có AI, đối đầu Word, Excel và PowerPoint của Microsoft",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/amazon-takes-on-microsoft-office-with-new-ai-powered-workplace-apps"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The figure that Quick Docs' underlying technology is already used by more than 150,000 Amazon employees each month (outlet:p018) is absent. This is a concrete credibility signal that the product is not vaporware.",
+            "fix": "Add a sentence noting that the technology behind Quick Docs is already used by over 150,000 Amazon employees monthly, per outlet:p018."
+          },
+          {
+            "question": "notable",
+            "problem": "The HP partnership — AWS working with HP to bring Quick to select HP AI PCs in 2027, with some AI tasks running locally — is absent (outlet:p013).",
+            "fix": "Add a brief mention of the planned HP AI PC integration in 2027, noting that some tasks will run locally while complex ones go to the cloud, per outlet:p013."
+          },
+          {
+            "question": "notable",
+            "problem": "The source specifies that employees need an AWS Quick subscription (no separate deployment fee) and that the apps support importing/exporting Microsoft file formats (outlet:p012); the Vietnamese only mentions pricing without the subscription model or file-format compatibility detail.",
+            "fix": "Note that users need an AWS Quick subscription and that Microsoft file formats (Word, Excel, PowerPoint) can be imported and exported, per outlet:p012, as this affects practical adoption decisions."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "agy",
+        "scorer_provider": "agy",
+        "prose_sha256": "2288822876ff67b69a97a133ef56547552eaeecf95eb5ad39a292b4f5aca8e47",
+        "scored_at": "2026-11-30T13:08:39.417887+00:00"
+      },
+      "writer_models": []
+    },
+    {
+      "id": "212234cfad4c34d41ec5",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "key_points": [
+        "AI reporter Grace Huckins has written a book titled 'The Prediction Revolution: AI and the Future of Science', due out December 3 in the US.",
+        "Mario Krenn, who studies AI and science, was quoted saying 'In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore.'",
+        "The excerpt explores whether extracting physical laws from neural networks would actually advance human scientific understanding."
+      ],
+      "same_event_coverage_ids": [
+        "031eb2e16d66fe84ec16"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MIT Technology Review excerpt examines whether neural networks can yield genuine scientific understanding",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Grace Huckins",
+          "Mario Krenn"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
     }
   ]
 }
