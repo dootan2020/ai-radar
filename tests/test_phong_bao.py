@@ -206,7 +206,7 @@ class NewsroomTests(unittest.TestCase):
         envelope = json.dumps({"response": json.dumps({"stories": [{"id": "a"}]})})
         self.assertEqual(_json_response(envelope)["stories"], [{"id": "a"}])
         agy = next(tool for tool in self.tools if tool["id"] == "agy")
-        self.assertIn("gemini-3.8-flash-high", agy["argv"])
+        self.assertIn("claude-sonnet-4-6", agy["argv"])
         self.assertEqual(agy["argv"][-2:], ["--output-format", "json"])
 
     def test_cli_admission_guards_ignore_echoed_prompt_for_codex_and_agy(self):
