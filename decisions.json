@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:44:13.324657+00:00",
-  "input_generated_at": "2026-11-30T02:47:06Z",
+  "generated_at": "2026-11-30T05:20:13.007197+00:00",
+  "input_generated_at": "2026-11-30T04:46:21Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -155437,10 +155437,10 @@
       "use_original_title": false,
       "source_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "key_points": [
-        "Tác giả cùng Claude phát hiện ứng viên hành tinh lùn lớn thứ khoảng 50 trong hệ Mặt Trời từ dữ liệu năm 2025 của Đài Rubin. Vật thể sau đó được tìm thấy trong 13 ảnh lưu trữ suốt 12 năm từ các kính viễn vọng công khai.",
-        "Tìm kiếm chỉ thành công khi mô hình Fable 5.2 phát hiện lỗi mã quỹ đạo vốn khiến thiên thể vắng bóng ở các khảo sát cũ. Sau khi sửa mã, nhóm đã đối chiếu thành công 50 tỷ quỹ đạo với kho ảnh viễn vọng công khai.",
-        "Vật thể có quỹ đạo lệch tâm từ 32 đến 79 au quanh Mặt Trời với chu kỳ 410 năm Trái Đất.",
-        "Tác giả xem đây là ứng viên ranh giới hành tinh lùn dù chưa rõ hình dạng, và nhà thiên văn Mario Juric thuộc nhóm Đài Rubin đã xác minh phát hiện. Thiên thể đã được nộp lên Trung tâm Tiểu hành tinh, nơi việc tìm kiếm mặt trăng sẽ giúp tính khối lượng cùng mật độ."
+        "Tác giả bài viết cho biết đã cùng Claude tìm ra một ứng viên hành tinh lùn (thiên thể đủ lớn để tự hút mình thành hình tròn), xếp khoảng thứ 50 về kích thước trong các vật thể đã biết của Hệ Mặt Trời. Dấu vết của vật thể nằm trong dữ liệu năm 2025 của Đài quan sát Rubin ở Chile.",
+        "Theo tác giả, suốt một tuần nhóm không tìm thêm được bằng chứng, rồi Fable 5.2, một mô hình Claude ra mắt trong lúc phân tích, phát hiện lỗi trong mã tính quỹ đạo.",
+        "Sau khi sửa mã, nhóm thử 50 tỷ quỹ đạo trên ảnh kính thiên văn công khai cũ và chỉ một quỹ đạo khớp. Vật thể có mặt trong 13 ảnh lưu trữ từ 2013 đến 2019, cùng dữ liệu Rubin năm 2025 tạo thành quãng theo dõi 12 năm.",
+        "Tác giả cho rằng kích thước lớn khiến đây là ứng viên ở ranh giới cho danh hiệu hành tinh lùn, dù chưa thể chắc chắn về hình dạng của nó. Theo ước tính tốt nhất của tác giả, vật thể rộng khoảng 590 km, khoảng khả dĩ từ 462 đến 707 km và có thể vượt 1000 km."
       ],
       "same_event_coverage_ids": [
         "164d24ef57059d66cebc"
@@ -155454,7 +155454,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Ứng viên hành tinh lùn rộng khoảng 590 km được phát hiện nhờ mô hình Claude sửa mã quỹ đạo",
+      "editorial_headline_vi": "Tác giả cùng Claude tìm ra ứng viên hành tinh lùn rộng khoảng 590 km, có mặt trong ảnh lưu trữ từ 2013",
       "summary_sources": [
         {
           "id": "outlet",
@@ -155465,62 +155465,7 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": {
-        "version": "cham-4-cau-1",
-        "value": 7.1,
-        "answers": {
-          "what": 8,
-          "why": 8,
-          "notable": 6,
-          "meaning": 6
-        },
-        "hard_errors": [
-          {
-            "kind": "number",
-            "summary_text": "Vật thể sau đó được tìm thấy trong 13 ảnh lưu trữ suốt 12 năm",
-            "explanation": "The 13 archival images span 2013 to 2019 (outlet:p006). The 12-year track only comes from adding Rubin's 2025 sightings, so the images themselves do not span 12 years."
-          },
-          {
-            "kind": "fact",
-            "summary_text": "nhóm đã đối chiếu thành công 50 tỷ quỹ đạo với kho ảnh viễn vọng công khai",
-            "explanation": "The source says 50 billion orbits were tested against old public images and only one hit (outlet:p004). The Vietnamese suggests the 50 billion orbits were matched successfully."
-          },
-          {
-            "kind": "fact",
-            "summary_text": "nơi việc tìm kiếm mặt trăng sẽ giúp tính khối lượng cùng mật độ",
-            "explanation": "The source names a moon search as one of the team's future goals, not something done at or by the Minor Planet Center. The source only says the object is filed with the MPC (outlet:p010)."
-          }
-        ],
-        "findings": [
-          {
-            "question": "notable",
-            "problem": "The reader thinks 50 billion orbits were all matched successfully and misses that only one of them hit.",
-            "fix": "Say the team tested 50 billion orbits against old public images and got exactly one hit (outlet:p004)."
-          },
-          {
-            "question": "what",
-            "problem": "The 13 archival images are said to span 12 years, but they cover 2013 to 2019.",
-            "fix": "Say the object appears in 13 archival images from 2013 to 2019, and that with Rubin's 2025 sightings this makes a 12-year track (outlet:p006)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The moon search is credited to the Minor Planet Center, and the planned next steps are missing.",
-            "fix": "Say the object is filed with the MPC and has no name yet. The team's next goals are an official designation, size and shape measurements (occultation or ALMA), and a moon search that could give mass and density (outlet:p010)."
-          },
-          {
-            "question": "notable",
-            "problem": "The size uncertainty and the distance comparison are missing.",
-            "fix": "Add that the likely range is 462 to 707 km and could be above 1000 km, and that the object is currently twice as far out as Pluto (outlet:p007, p009)."
-          }
-        ],
-        "writer_boats": [
-          "agy"
-        ],
-        "scorer_boat": "claude",
-        "scorer_provider": "claude-code",
-        "prose_sha256": "4ce2a5487aa480dc549622d0cfad7e289d18f65de49f535c13bf64bf711fe5e1",
-        "scored_at": "2026-11-30T03:44:13.268262+00:00"
-      },
+      "score": null,
       "writer_models": [
         "gemini-3.8-flash-high"
       ]
@@ -156009,6 +155954,399 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "5ac260592ad0931522cf",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/rocket-new-to-shut-down-ai-vibe-coding-platform-after-funding-setback",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "14e2bcf4bb56a0d3b953"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Rocket New shuts down its AI vibe-coding platform",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e5a9cbf64cb8b92d1c94",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/elon-musk-weighs-in-on-ai-cryptography-breakthrough-rumours-as-21-cryptographers-form-review-group",
+      "key_points": [
+        "Elon Musk replied to a post by app developer Franz Bruckhoff on November 29 saying \"I've heard this from a few people\" about reports that a leading AI lab had cracked RSA-2048.",
+        "Musk did not name the laboratory or give evidence for the claim.",
+        "AI commentator Andrew Curran published what he described as evidence of a possible breakthrough at Anthropic.",
+        "Curran pointed to an invitation-only Lattice Frontier Workshop held at MIT CSAIL on November 16 and 17.",
+        "A Cryptography Incident Review Group has been formed to evaluate the implications.",
+        "No concrete evidence has been provided to confirm the encryption-breakthrough claims."
+      ],
+      "same_event_coverage_ids": [
+        "15532e48a46a1bc8f055"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Rumours that an AI lab cracked RSA-2048 prompt a cryptographers' review group",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Elon Musk",
+          "Franz Bruckhoff",
+          "Andrew Curran"
+        ],
+        "availability": "global",
+        "is_leak": true
+      }
+    },
+    {
+      "id": "8884495699e37bde2a47",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Templated repackaging repo page with boilerplate features and no announcement or independent reporting; it belongs to a batch of near-identical repos.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/shepherdcypress/langflow-local-ai",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ff61011170acea7c9e04"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "559a6559571f3e268a3d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Templated repackaging repo page with no release announcement or reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/mays69426/oobabooga-webui",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e58ffee0718519d94682"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e13daa2ac72cb32b05e6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Templated repackaging repo page with no release announcement or reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/closure5573/facefusion-fp8",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2272859f838240e2d32f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "cb9998bcb13b684cffe5",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Templated repackaging repo page with no release announcement or reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/screedelta61/uvr5-local-ai",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b84daa92b6ab92161778"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "67e6127e71de6c869f87",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Templated repackaging repo page with no release announcement or reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/protobufrafters13/fooocus-fp8",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "39abdc7960cf396bdc1a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "81cfe782968639401258",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Templated repackaging repo page with no release announcement or reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/kiln-port/gpt4all-portable",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "df30752bcf60253b5389"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f0cd153034a3aaef1690",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Templated repackaging repo page with no release announcement or reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/covejuniper595/flux-local-ai",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "86248b6442aba4db2949"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fccc8d8c9d8a29f0df57",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Templated repackaging repo page with no release announcement or reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/erikbhat76/qwen-fp8",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "985d9b1540e94b4c545b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c3ab084b97179ebe85c4",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/embargo-mon-9am-more-than-half-of-cios-to-miss-ai-roi-targets-in-2027-forrester",
+      "key_points": [
+        "Theo dự báo mới nhất của hãng nghiên cứu Forrester, hơn một nửa giám đốc công nghệ thông tin (CIO) sẽ không đạt mục tiêu lợi nhuận trên vốn đầu tư (ROI) cho AI trong năm 2027.",
+        "Forrester dự báo CIO sẽ đòi bằng chứng lợi nhuận tài chính trước khi duyệt thêm khoản đầu tư AI. Hãng cũng cho rằng mô hình tiên phong sẽ xử lý dưới một phần tư số token doanh nghiệp mua, khi việc thường ngày chuyển sang mô hình rẻ hơn.",
+        "Tại Ấn Độ, báo cáo của Splunk cho thấy 43% tổ chức khó kiểm soát chi phí AI và 46% khó đo các chỉ số khối lượng công việc AI. Một nghiên cứu của TCS ghi nhận 84% lãnh đạo thấy năng suất tăng từ đầu tư AI, nhưng chỉ 10% doanh nghiệp cho agent (phần mềm AI tự thực hiện tác vụ) tự ra quyết định.",
+        "Ashutosh Sharma, phó chủ tịch Forrester, nói năm 2027 câu chuyện AI sẽ chuyển từ thử nghiệm sang kiểm soát, trách nhiệm và giá trị đo được. Forrester dự báo hạn chế về quản trị sẽ làm đổ vỡ các dự án AI chủ lực ở ít nhất ba doanh nghiệp lớn."
+      ],
+      "same_event_coverage_ids": [
+        "afc0b7c322cc741ccaf2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Forrester predicts most CIOs will miss AI ROI targets in 2027",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [
+          "Ashutosh Sharma"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Forrester dự báo hơn nửa CIO sẽ trượt mục tiêu ROI cho AI năm 2027, việc thường ngày chuyển sang mô hình rẻ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/embargo-mon-9am-more-than-half-of-cios-to-miss-ai-roi-targets-in-2027-forrester"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": null,
+      "writer_models": []
+    },
+    {
+      "id": "b35edda7b0628b965a74",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261130006300320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "bde6ed463b7e61836232"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Shield AI expands autonomous flight partnerships in South Korea",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Eugene Choi"
+        ],
+        "availability": "region_locked:South Korea",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "43effa78661cb37af7b0",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "fa1218a6e452062b80c5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tim Bray argues that ethical generative AI is not currently achievable",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Tim Bray"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "42344dbfb7f81c84237b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
+      "key_points": [
+        "Elon Musk tuyên bố một phòng thí nghiệm AI hàng đầu có thể đã phá được RSA-2048, chuẩn mã hóa phổ biến bảo vệ dữ liệu tài chính, nhưng ông chỉ nói đã nghe vài người kể mà không nêu nguồn hay bằng chứng.",
+        "Theo bài viết, tin đồn lan rộng sau bình luận công khai của nhà khoa học máy tính Scott Aaronson về việc dùng AI phân tích thừa số và sau khi Google Research công bố các bài báo về mật mã do AI tạo, dù các bài này chưa được giới chuyên môn thẩm định (bình duyệt) và không chứa cách thực tế nào để phá RSA-2048.",
+        "Chưa tổ chức hay nhà nghiên cứu nào công bố phương pháp hoặc đưa ra khóa RSA-2048 đã được phân tích thừa số, còn các bài toán thử thách chính thức của RSA Laboratories vẫn chưa có lời giải.",
+        "Các nhà mật mã hàng đầu nói họ hiện không tin nhóm nào đã phá RSA-2048 nhờ AI, và giới cố vấn bảo mật cho rằng người dùng không cần hoảng loạn hay chuyển tiền chỉ vì suy đoán này."
+      ],
+      "same_event_coverage_ids": [
+        "0933637f6ff28f01d1c3",
+        "cb36cf3dc703ecb005a7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Elon Musk's unproven claim that an AI lab cracked RSA-2048 encryption",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Elon Musk",
+          "Scott Aaronson"
+        ],
+        "availability": "global",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Musk nói phòng thí nghiệm AI có thể đã phá RSA-2048, nhưng chưa có bằng chứng và giới mật mã không tin",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": null,
+      "writer_models": []
     }
   ]
 }
