@@ -2907,7 +2907,12 @@ function newestStories() {
   if (pool.length < NEWEST.min) { pool = young(NEWEST.maxHours); hours = NEWEST.maxHours; }
   // The unread arrived batch is guaranteed a place in the tile (its newest FRESH_TILE_ROWS), then the tile fills with the
   // newest of the rest; the rows themselves read in arrival order, so a pinned older story never jumps above a newer one.
-  const pinned = freshIds.filter(id => !read.has(id)).map(id => STORY_ANY.get(id)).filter(Boolean).sort(byPub).slice(0, FRESH_TILE_ROWS);
+  // One exception to the front filter (owner, 30/11: "Có, sửa đi"): the story that reached Halcyon last leads the tile even when
+  // the carousel or "Chuyện lớn" shows it, so the first row always tells when the site last heard news. Only that one story,
+  // and only inside the tile's age window; a tie on the arrival clock picks the first in allStories order.
+  const newest = allStories.reduce((a, st) => !a || byPub(st, a) < 0 ? st : a, null);
+  const again = newest && FRONT_IDS.has(newest.id) && GEN - (ms(newest.appeared_at) || ms(newest.published_at)) <= hours * 36e5 ? [newest] : [];
+  const pinned = [...new Set([...freshIds.filter(id => !read.has(id)).map(id => STORY_ANY.get(id)).filter(Boolean), ...again])].sort(byPub).slice(0, FRESH_TILE_ROWS);
   const rest = pool.slice().sort(byPub).filter(st => !pinned.includes(st));
   const tile = [...pinned, ...rest.slice(0, FRESH_TILE_ROWS - pinned.length)].sort(byPub);
   return { list: [...tile, ...rest.slice(FRESH_TILE_ROWS - pinned.length)].slice(0, NEWEST.cap), hours };
