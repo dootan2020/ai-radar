@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T21:33:38.227647+00:00",
-  "input_generated_at": "2026-12-01T20:46:30Z",
+  "generated_at": "2026-12-01T23:32:18.347507+00:00",
+  "input_generated_at": "2026-12-01T22:46:49Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -162013,10 +162013,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/11/30/2026/anthropic-ceo-dario-amodei-calls-for-ai-speed-limit",
       "key_points": [
-        "Dario Amodei cho biết Anthropic đã hoãn phát hành mô hình AI mới. Ông kêu gọi đặt “giới hạn tốc độ” cho phát triển AI, quan điểm nhanh chóng được lãnh đạo OpenAI hưởng ứng.",
-        "Theo Semafor, lãnh đạo AI của Google gần đây nói quá trình đó đã thúc đẩy những bước tiến nhanh tại DeepMind.",
-        "Amodei cho biết Anthropic sẽ chờ 14 ngày trước khi dùng các mô hình mới nhất để huấn luyện mô hình tiên tiến hơn.",
-        "Theo Bloomberg, Amodei đề xuất trao cho chính phủ Mỹ quyền tạm ngừng việc phát triển các hệ thống AI tiên tiến vì lý do an toàn. Một chuyên gia chính sách AI được Semafor dẫn lời cho rằng bài luận của Amodei hay, nhưng Anthropic cần được đánh giá qua hành động."
+        "Trong bài luận dài 4.000 từ, CEO Dario Amodei cho biết Anthropic đã hoãn phát hành mô hình AI mới. Theo Bloomberg, ông còn đề xuất trao cho chính phủ Mỹ quyền tạm ngừng phát triển các hệ thống AI tiên tiến vì lý do an toàn.",
+        "Theo Semafor, lo ngại về “tự cải thiện đệ quy” (quá trình mô hình AI tự cải thiện) xuất hiện trong bối cảnh Anthropic hoãn phát hành mô hình mới và công bố khoảng chờ 14 ngày.",
+        "Amodei nói Anthropic sẽ chờ 14 ngày trước khi dùng mô hình mới nhất để huấn luyện mô hình tiên tiến hơn. Theo Semafor, lãnh đạo AI của Google gần đây nói quá trình tự cải thiện đó đã thúc đẩy những bước tiến nhanh tại DeepMind.",
+        "Một chuyên gia chính sách AI được Semafor dẫn lời đánh giá bài luận rất hay, nhưng cho rằng Anthropic cần được đánh giá qua hành động."
       ],
       "same_event_coverage_ids": [
         "330fe4df028b8cd0a1ee",
@@ -162034,12 +162034,12 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic hoãn phát hành mô hình AI mới; CEO đề xuất Mỹ có quyền tạm ngừng phát triển AI tiên tiến vì an toàn",
+      "editorial_headline_vi": "Anthropic hoãn mô hình AI mới; CEO đề xuất quyền tạm dừng phát triển AI tiên tiến vì an toàn",
       "summary_sources": [
         {
           "id": "outlet",
           "role": "outlet",
-          "name": "semafor",
+          "name": "www.semafor.com",
           "url": "https://www.semafor.com/article/11/30/2026/anthropic-ceo-dario-amodei-calls-for-ai-speed-limit"
         },
         {
@@ -162053,29 +162053,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.25,
+        "value": 7.55,
         "answers": {
-          "what": 9,
-          "why": 4,
-          "notable": 7,
-          "meaning": 8
+          "what": 6,
+          "why": 7,
+          "notable": 9,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "Paragraph 2 refers to 'quá trình đó' (that process) without ever naming it, so the reader cannot follow the DeepMind sentence or see why Anthropic acted.",
-            "fix": "Name and explain recursive self-improvement (models improving themselves) as the concern, attach the Google AI chief's DeepMind remark to it, and place it next to the 14-day wait (outlet:p002)."
+            "question": "what",
+            "problem": "The source's lead, Amodei's call for a 'speed limit' on AI development quickly echoed by OpenAI's leadership, is missing.",
+            "fix": "Open with the speed-limit call and OpenAI leadership's support (outlet:p001)."
           },
           {
             "question": "why",
-            "problem": "The context of tech figures warning that the industry could soon see an explosion in development is missing.",
-            "fix": "Add that the calls came as tech figures warned of a possible imminent explosion in AI development (outlet:p001)."
+            "problem": "The context that tech figures warn of an imminent explosion in AI development is missing.",
+            "fix": "Add that warning from outlet:p001."
           },
           {
-            "question": "notable",
-            "problem": "The essay is first mentioned only in the expert's remark at the end, so the reader does not know these positions were set out in a long essay.",
-            "fix": "Introduce early that Amodei made these points in a 4,000-word essay (outlet:p002)."
+            "question": "why",
+            "problem": "Paragraph 2 reverses the link: it says the concern arose against the background of the delay, when the source says the delay and the 14-day wait came as concerns about recursive self-improvement grew.",
+            "fix": "Present the delay and the 14-day wait as steps taken amid those concerns (outlet:p002), and cut the repeat of the 14-day wait."
           }
         ],
         "writer_boats": [
@@ -162083,8 +162083,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "3f5969117e5b95ac1b7448c0d760afabba59ceae1d7ce243161950da91622f89",
-        "scored_at": "2026-12-01T07:26:35.197793+00:00"
+        "prose_sha256": "5da2908f722141a03f4206405de0c048c33c5b7d8b93ee84eba69a1334092b08",
+        "scored_at": "2026-12-01T23:28:06.452701+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -168720,10 +168720,10 @@
       "use_original_title": false,
       "source_url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
       "key_points": [
-        "Theo NVIDIA, máy chủ và phiên bản Amazon EC2 P7 dùng nền tảng Vera Rubin, gồm hệ thống NVL72, đã được cung cấp rộng rãi trên AWS. Hãng nói sức tính toán GPU của P7-VeraRubin UltraServers gấp 2,3 lần P6e-GB300 đời trước, còn P7-Rubin gấp 2,6 lần P6-B300 đời trước.",
-        "NVIDIA nói các khả năng này đáp ứng nhu cầu đưa AI vào vận hành: sức tính toán để huấn luyện và chạy mô hình, dữ liệu kịp thời cho tác nhân AI (phần mềm tự thực hiện nhiệm vụ), cùng quy trình phát triển robot từ mô phỏng đến triển khai.",
-        "Theo NVIDIA, P7-Rubin hỗ trợ huấn luyện và chạy mô hình quy mô vừa đến lớn; riêng suy luận lập luận và đa phương thức áp dụng cho mô hình tới khoảng một nghìn tỷ tham số.",
-        "NVIDIA nói phần mềm tích hợp vào AWS giúp nhà phát triển bớt quản lý hạ tầng; hai hãng cũng đang đưa hạ tầng CPU Vera lên AWS và tích hợp Cedar vào OpenShell để đặt quyền truy cập cho tác nhân AI. Trong thử nghiệm ban đầu của NVIDIA, mô hình Amazon Ergo tăng hiệu năng 10 lần trên Vera Rubin so với GB300; hãng cũng nói OpenSearch dùng cuVS tạo chỉ mục vector nhanh gấp tới 10 lần với chi phí lập chỉ mục bằng một phần tư so với cách không dùng GPU."
+        "NVIDIA cho biết Amazon EC2 P7 UltraServers và các phiên bản dùng Vera Rubin, gồm hệ thống NVL72, đã được cung cấp rộng rãi trên AWS. Theo hãng, P7-VeraRubin UltraServers có sức tính toán GPU gấp 2,3 lần P6e-GB300 đời trước; P7-Rubin gấp 2,6 lần P6-B300.",
+        "NVIDIA nói khách hàng đưa AI vào vận hành cần sức tính toán để huấn luyện và chạy mô hình, dữ liệu kịp thời cho tác nhân AI (phần mềm tự thực hiện nhiệm vụ) và quy trình robot từ mô phỏng đến triển khai.",
+        "Datadog dùng Vera Rubin để mở rộng việc huấn luyện và chạy mô hình AI; Julien Launay của Datadog kỳ vọng việc này giúp điều tra sự cố nhanh hơn, ít tốn kém hơn. AWS cũng công bố Ergo, mô hình AI mở trọng số cho lập trình và tác nhân AI; thử nghiệm ban đầu của NVIDIA ghi nhận hiệu năng Ergo trên Vera Rubin gấp 10 lần GB300 ở mức tương tác cao.",
+        "NVIDIA cho biết khách hàng tiếp cận hạ tầng mới qua dịch vụ và công cụ AWS đang dùng, còn hai hãng đang phát triển tích hợp phần mềm cho suy luận, xử lý dữ liệu, tác nhân AI và robot. Hai hãng vẫn đang phát triển hạ tầng CPU Vera cho AWS; theo NVIDIA, Vera tăng tốc các khâu dùng nhiều CPU của hệ thống tác nhân, cải thiện độ phản hồi và thời gian hoàn thành nhiệm vụ."
       ],
       "same_event_coverage_ids": [
         "7a8d0e894364cf5d18c4"
@@ -168737,7 +168737,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AWS cung cấp rộng rãi EC2 P7 dùng Vera Rubin; NVIDIA nêu sức tính toán GPU gấp 2,3–2,6 lần đời trước",
+      "editorial_headline_vi": "EC2 P7 dùng Vera Rubin đã có trên AWS, NVIDIA nêu sức tính toán GPU cao hơn đời trước",
       "summary_sources": [
         {
           "id": "outlet",
@@ -168752,34 +168752,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.4,
+        "value": 8.0,
         "answers": {
-          "what": 10,
-          "why": 8,
+          "what": 9,
+          "why": 7,
           "notable": 8,
-          "meaning": 6
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn that this launch is part of a larger AWS–NVIDIA collaboration that plans 2 million additional NVIDIA GPUs on AWS in 2027-2028.",
-            "fix": "Add that the announcements build on the expanded collaboration announced earlier this year, which plans 2 million more NVIDIA GPUs across AWS infrastructure in 2027-2028 (p004)."
+            "problem": "The reader does not learn that this launch is part of a wider strategic collaboration that plans 2 million more NVIDIA GPUs on AWS in 2027-2028, or that it was announced at re:Invent.",
+            "fix": "Add one sentence saying the announcement was made at AWS re:Invent and builds on the collaboration announced earlier this year, which plans 2 million additional NVIDIA GPUs on AWS in 2027-2028 (outlet:p004)."
           },
           {
             "question": "notable",
-            "problem": "Ergo's 10x gain is stated without its condition. The source says the 10x applies 'with high interactivity' and comes from NVIDIA's initial benchmarks.",
-            "fix": "Say that NVIDIA's initial benchmarks showed a 10x performance increase for Ergo at high interactivity on Vera Rubin versus GB300 (p018)."
+            "problem": "The compute multipliers are given without saying what workloads the systems are meant for.",
+            "fix": "State that P7-VeraRubin targets multitrillion-parameter mixture-of-experts and long-context reasoning models (outlet:p006), and that P7-Rubin supports models of up to about 1 trillion parameters (outlet:p008)."
           },
           {
-            "question": "notable",
-            "problem": "The only named customer use, Datadog, is missing.",
-            "fix": "Mention that Datadog uses Vera Rubin to scale training and inference for its Toto and Scout models, for faster and cheaper production investigations (p009-p010)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader is not told what workloads the P7-VeraRubin UltraServers are aimed at.",
-            "fix": "Add that they suit serving multitrillion-parameter mixture-of-experts and long-context reasoning models, fine-tuning, and training frontier models at UltraCluster scale (p006)."
+            "question": "meaning",
+            "problem": "The software integrations are mentioned only in general terms, with no concrete example.",
+            "fix": "Optionally name one concrete integration, such as NVIDIA Dynamo on SageMaker HyperPod Inference (outlet:p014) or cuVS building OpenSearch vector indexes up to 10x faster at one-fourth the cost (outlet:p025)."
           }
         ],
         "writer_boats": [
@@ -168787,8 +168782,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "6871ef6d75c4cac619499d7fb48009b04ef438c3b97766036782370e3362e44d",
-        "scored_at": "2026-12-01T21:33:38.209235+00:00"
+        "prose_sha256": "2766269be2007f3f70a43f15638a3be57e0bb228ac227ee1b574ae44d7fac7a8",
+        "scored_at": "2026-12-01T23:32:18.317892+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -168973,10 +168968,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
       "key_points": [
-        "Thẩm phán liên bang Mỹ Nancy Rosenstengel sửa quy định phòng xử, cấm dùng AI khi tranh luận, sau phiên xử mà bà cho rằng luật sư Tom Applewhite gần như hoàn toàn dựa vào công cụ để trả lời tòa. Bà không định xử phạt Applewhite.",
-        "Applewhite nói hệ thống AI ông dùng được huấn luyện từ hồ sơ vụ án trong một thập kỷ và không kết nối internet; ông coi nó là công cụ giúp người lao động tranh chấp với doanh nghiệp nhiều nguồn lực.",
-        "Tại phiên xử một vụ tranh chấp liên quan đến tình trạng khuyết tật tại nơi làm việc, Rosenstengel thấy Applewhite gần như mỗi lần được hỏi lại gõ điện thoại, chờ phản hồi rồi đọc từ màn hình. Trong chú thích lệnh tòa, bà còn nhắn tác nhân AI (phần mềm tự thực hiện nhiệm vụ) hãy nhắc người dùng nếu nghi họ đang hỏi phân tích pháp lý ngay lúc tranh luận hoặc xét xử.",
-        "Rosenstengel cho rằng luật sư đọc lại câu trả lời của AI mà không kiểm tra độ chính xác và sự phù hợp là không làm tròn trách nhiệm với thân chủ và tòa. Theo TechCrunch, thân chủ của Applewhite thua kiện không phải vì ông dùng AI."
+        "Thẩm phán liên bang Mỹ Nancy Rosenstengel sửa quy định phòng xử, cấm dùng AI khi trình bày lập luận, sau phiên điều trần mà bà nhận định luật sư Tom Applewhite gần như hoàn toàn dựa vào công cụ để trả lời tòa. Applewhite đại diện Darren Huffman trong vụ kiện công ty cũ U.S. Steel về cáo buộc không hỗ trợ tình trạng khuyết tật của ông và trả đũa sau khi ông nộp đơn kiện.",
+        "Applewhite thừa nhận dùng AI khi bị hỏi; theo hồ sơ tòa, ông dường như vẫn tiếp tục dùng công cụ sau khi Rosenstengel yêu cầu ông tự tranh luận.",
+        "Tại phiên điều trần, Rosenstengel thấy gần như mỗi lần bà hỏi, Applewhite lại gõ điện thoại, chờ phản hồi rồi đọc từ màn hình. Trả lời Reuters sau đó, Applewhite nói AI của ông được huấn luyện bằng hồ sơ vụ án trong một thập kỷ và không kết nối internet; ông xem nó là công cụ giúp người lao động đối đầu doanh nghiệp có nhiều nguồn lực hơn.",
+        "Rosenstengel cho rằng luật sư đọc lại đầu ra AI mà không kiểm tra tính chính xác và phù hợp là không làm tròn trách nhiệm với thân chủ và tòa. Bà không định xử phạt Applewhite; trong chú thích lệnh tòa, bà đề nghị tác nhân AI (phần mềm tự thực hiện nhiệm vụ) nhắc người dùng rằng các tòa án nhìn chung không tán thành việc dùng công nghệ này khi tranh luận hoặc xét xử."
       ],
       "same_event_coverage_ids": [
         "5914d738d1457487bba1"
@@ -168994,7 +168989,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Thẩm phán Mỹ sửa quy định phòng xử, cấm dùng AI khi tranh luận sau vụ luật sư phụ thuộc công cụ",
+      "editorial_headline_vi": "Thẩm phán Rosenstengel cấm dùng AI khi tranh luận tại phòng xử của bà sau vụ luật sư phụ thuộc công cụ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -169007,29 +169002,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 8.7,
         "answers": {
           "what": 9,
-          "why": 7,
-          "notable": 8,
-          "meaning": 8
+          "why": 9,
+          "notable": 9,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader does not learn that Applewhite admitted using AI and kept doing so after the judge pushed him to argue himself. This is a central reason for her concern.",
-            "fix": "Add that he admitted using AI and continued after being admonished (p003-p004, p012)."
+            "question": "meaning",
+            "problem": "The reader may think the judge rejects AI for lawyers altogether.",
+            "fix": "Add that both she and the Illinois Supreme Court accept AI as helpful when used with human judgment (p013)."
           },
           {
-            "question": "why",
-            "problem": "Applewhite's description of his AI system and his level-the-playing-field reasoning appear without a source. In the source he said this in a later interview with Reuters.",
-            "fix": "Attribute it: 'trả lời Reuters sau đó, Applewhite nói...' (p007)."
+            "question": "meaning",
+            "problem": "The case outcome is missing.",
+            "fix": "Say the judge ruled against Applewhite's client, but not because of his AI use (p015), and that he does not appear to have cited invented cases (p011)."
           },
           {
             "question": "notable",
-            "problem": "The footnote paraphrase leaves out what the AI agent should remind its user of.",
-            "fix": "Add that agents should remind their user that courts generally look askance at agentic technologies during these proceedings (p017)."
+            "problem": "The footnote loses its condition.",
+            "fix": "Say the reminder applies when the agent suspects it is being asked for legal analysis during oral argument or trial (p017)."
           }
         ],
         "writer_boats": [
@@ -169037,8 +169032,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "17e56f752bd23225f77c7a2366f7d89b1c47865bf56c79f3644d2f9a7ee7e9b2",
-        "scored_at": "2026-12-01T21:27:48.921031+00:00"
+        "prose_sha256": "20ae065ff4037f3cb23b5b2eee0ad77becb1ebc5f38c02b399d136dc30b93185",
+        "scored_at": "2026-12-01T23:28:06.452654+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -169443,10 +169438,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang",
       "key_points": [
-        "Theo Semafor, Tổng thống Donald Trump đã nêu khả năng chính phủ Mỹ mua cổ phần Nvidia, nhưng chưa trao đổi ý tưởng này với công ty.",
-        "Một số quan chức và cố vấn cấp cao Nhà Trắng nói với Semafor rằng Trump thường xem xét những cơ hội trên lý thuyết để người nộp thuế thu lợi từ doanh nghiệp tìm kiếm hỗ trợ của chính phủ.",
-        "Trump chưa nêu ý tưởng mua cổ phần với Nvidia; cùng tuần đó, Nhà Trắng chuẩn bị cho các lần Jensen Huang ra điều trần trước Quốc hội.",
-        "Các quan chức và cố vấn nói với Semafor rằng phát biểu về Nvidia cần được xem nghiêm túc, dù đây vẫn là ý tưởng Trump chưa nêu với hãng."
+        "Semafor cho biết Trump đã nêu khả năng chính phủ Mỹ mua cổ phần Nvidia. Ông cũng bảo vệ việc phục chức Jensen Huang, người thừa nhận quan hệ tình ái với người bị cáo buộc là gián điệp Trung Quốc; các nghị sĩ dự kiến chất vấn lãnh đạo Nvidia tuần này.",
+        "Theo một số quan chức và cố vấn Nhà Trắng, Trump thường cân nhắc trên lý thuyết khoản lợi người nộp thuế có thể nhận từ doanh nghiệp tư nhân tìm kiếm hỗ trợ của chính phủ.",
+        "Bloomberg dẫn Semafor cho biết chính phủ Mỹ đã có bước đi tương tự với Intel hơn một năm trước. Khi được hỏi về ý tưởng mua cổ phần và phiên điều trần, một quan chức Nhà Trắng dẫn lại lời Trump gọi Huang là thiên tài và nói sẽ theo dõi các lần ông xuất hiện tại Quốc hội.",
+        "Các quan chức và cố vấn nói với Semafor rằng phát biểu của Trump về Nvidia cần được xem nghiêm túc, dù ông chưa nêu ý tưởng này với hãng."
       ],
       "same_event_coverage_ids": [
         "0cff5c69451d1948049f",
@@ -169464,47 +169459,38 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Trump nêu khả năng chính phủ Mỹ mua cổ phần Nvidia; Semafor nói ông chưa trao đổi với hãng",
+      "editorial_headline_vi": "Trump nêu khả năng Mỹ mua cổ phần Nvidia; cố vấn Nhà Trắng nói cần xem nghiêm túc",
       "summary_sources": [
         {
           "id": "outlet",
           "role": "outlet",
           "name": "semafor",
           "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake"
         }
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.1,
+        "value": 9.15,
         "answers": {
-          "what": 7,
+          "what": 9,
           "why": 9,
-          "notable": 6,
-          "meaning": 7
+          "notable": 9,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The reader never learns that Trump is defending his reinstatement of Huang, who acknowledged an affair with an alleged Chinese spy, or that lawmakers plan to grill Huang.",
-            "fix": "Add the reinstatement and alleged-spy affair context (outlet:p002) and that lawmakers want to grill Huang this week (outlet:p001)."
-          },
-          {
-            "question": "notable",
-            "problem": "The precedent that makes the stake idea plausible is missing.",
-            "fix": "Mention that the government made a similar move with Intel just over a year earlier (coverage1:p002)."
-          },
-          {
-            "question": "notable",
-            "problem": "The White House's own response is missing.",
-            "fix": "Add that a White House official pointed to Trump's comments calling Huang a 'genius' whose Hill appearances he would follow (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "'Not raised with the company' is repeated three times (headline, p1, p3, p4), which crowds out the context.",
-            "fix": "State it once and use the space for the Huang testimony context (outlet:p001-p002)."
+            "problem": "The White House's preparation for Huang's testimony, and Trump possibly seeking more involvement, is reduced to a mention of lawmakers' questions.",
+            "fix": "Say the White House is bracing for Huang's appearances before Congress (outlet:p001)."
           }
         ],
         "writer_boats": [
@@ -169512,8 +169498,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "096351717c4ad3e32d69186d4528409ae999a42d31eae854dd12f697b18802c4",
-        "scored_at": "2026-12-01T21:27:48.921124+00:00"
+        "prose_sha256": "ec35a79de55c239e725496f5df99c3cd1bc49ae581d0f9391cc22f7a1ee96712",
+        "scored_at": "2026-12-01T23:28:06.452675+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -169710,10 +169696,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
       "key_points": [
-        "Theo The Verge dẫn Business Insider, lộ trình nội bộ cho năm 2027 trở đi dự tính biến Google Search thành tác nhân tri thức cá nhân (trợ lý AI hiểu sở thích và có thể hành động thay người dùng).",
-        "Tài liệu nêu kế hoạch kết hợp tìm kiếm với chatbot và tác nhân AI để Search học hỏi, đưa lời khuyên và hành động.",
-        "Search dự kiến xét đến trang web yêu thích, dịch vụ đăng ký, ứng dụng bên thứ ba, sở thích và dự án của người dùng. Lộ trình còn đề cập việc dùng AI cho Discover để đưa ra thông tin phù hợp, kể cả về chủ đề chưa ai viết.",
-        "Theo tài liệu lộ trình, Search sẽ tốt hơn khi được dùng nhiều và sẽ tiết kiệm thời gian bằng cách hành động thay người dùng. The Verge cho biết Google đã thêm tìm kiếm AI lên trang chủ tháng trước, còn Discover đã có bản tóm tắt tin bằng AI từ năm ngoái."
+        "Theo The Verge dẫn Business Insider, lộ trình nội bộ cho năm 2027 trở đi dự tính biến Google Search thành tác nhân tri thức cá nhân (trợ lý AI biết sở thích và có thể làm việc thay người dùng).",
+        "Tài liệu cho rằng Search cần hiểu người dùng rất rõ để trở thành trợ lý cá nhân như dự tính.",
+        "Theo tài liệu, Search dự kiến xét trang web ưa thích, dịch vụ đăng ký, ứng dụng bên thứ ba, sở thích và dự án của người dùng. Lộ trình còn được cho là sẽ dùng AI trong Discover để đưa thông tin phù hợp, kể cả về chủ đề chưa ai viết.",
+        "The Verge nhận xét kế hoạch tiếp nối hướng để Google tìm kiếm thay người dùng; Search hiện đã có tóm tắt bằng AI và trải nghiệm tìm kiếm kiểu chatbot. Discover cũng đã có tóm tắt tin bằng AI từ năm ngoái và cho người dùng chỉnh luồng nội dung bằng AI từ tháng 8."
       ],
       "same_event_coverage_ids": [
         "9d09488d76c12a90962c"
@@ -169729,7 +169715,7 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Lộ trình cho 2027 trở đi của Google dự tính biến Search thành trợ lý AI hiểu và hành động thay người dùng",
+      "editorial_headline_vi": "Lộ trình Google cho 2027 trở đi được cho là sẽ biến Search thành trợ lý AI hiểu và hành động thay người dùng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -169746,30 +169732,25 @@
         "answers": {
           "what": 9,
           "why": 6,
-          "notable": 9,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "why",
-            "problem": "The reader does not learn the stated goal behind the plan: Search head Liz Reid wants to 'fundamentally shift the perception' of Search so it can help with more personal questions about life.",
-            "fix": "Add Liz Reid's role and her reported goal, attributed to the document (outlet:p001)."
+            "problem": "The reader never learns that Search head Liz Reid is behind the roadmap, or that her stated aim is to 'fundamentally shift the perception of Google Search' so it helps with more personal questions about life.",
+            "fix": "Name Liz Reid as Google's head of Search and give her reported goal of changing how people see Search, toward helping with personal questions about life (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "The aim of making Search better at 'learning, advice, and action' by combining the search engine with chatbot and AI agent capabilities is missing, and so is the line 'Search will get better the more you use it'.",
+            "fix": "Add that the document wants Search to be better at learning, advice and action by combining search with chatbot and agent capabilities, and that it says Search gets better the more you use it (outlet:p004)."
           },
           {
             "question": "why",
-            "problem": "The reader is not told why Search will draw on personal data. The document says Google 'cannot build the most personal knowledge agent without knowing you extremely well'.",
-            "fix": "Include this line from the document as the reason it collects users' sites, subscriptions, apps and interests (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The writer does not say that the roadmap continues Google's existing push to 'do the Googling for you', which already includes AI summaries and a chatbot-like search experience.",
-            "fix": "Add one sentence placing the plan alongside Google's current AI search features (outlet:p005)."
-          },
-          {
-            "question": "meaning",
-            "problem": "One existing Discover feature is missing: since August, users have been able to tweak their feed with AI.",
-            "fix": "Mention the August feature that lets users tweak their Discover feed with AI (outlet:p006)."
+            "problem": "The document's stated reason for taking action, that 'knowing isn't enough' and that acting for users saves them time and effort, is not conveyed.",
+            "fix": "Add the document's line that knowing isn't enough and that Google will save users time and effort by taking action for them (outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -169777,8 +169758,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "29a511f21a69ea393ad010148ade8431984589fdccbf9284d65f1a6bbcb896af",
-        "scored_at": "2026-12-01T21:13:05.304185+00:00"
+        "prose_sha256": "2bc0825c7b3dd068436b45bad77c3d6ab86f85d32cfac7713bfd04b032263b97",
+        "scored_at": "2026-12-01T23:28:06.452492+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -170010,10 +169991,10 @@
       "use_original_title": false,
       "source_url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
       "key_points": [
-        "Trong mô phỏng, NVIDIA cho biết NeuralMTI của Aerial Sense cải thiện trung bình 41,2% độ chính xác phát hiện và giảm 60,7% số lần phát hiện sai so với các cách ISAC truyền thống. NVIDIA giới thiệu Aerial Sense như nền tảng có thể lập trình để khai thác tín hiệu vô tuyến cho ứng dụng cảm nhận, với bốn hướng triển khai từ thiết bị người dùng đến các bộ phận của mạng di động.",
-        "Theo NVIDIA, nhà phát triển cần dữ liệu đo sóng, giao diện lập trình, thuật toán và công cụ đánh giá có thể lặp lại để biến ISAC (dùng tín hiệu di động để cảm nhận) thành ứng dụng. NVIDIA giải thích rằng phản xạ mạnh từ vật đứng yên có thể che tín hiệu yếu của mục tiêu di chuyển; NeuralMTI lọc phản xạ nền để hỗ trợ phát hiện và theo dõi.",
-        "Trong một màn trình diễn, Highway 9 Networks dùng phần mềm trên robot hình người để báo số đo nhiễu của kết nối 5G về mạng; mạng bỏ qua các khối tài nguyên bị nhiễu và điều chỉnh cách truyền theo điều kiện đo được.",
-        "NVIDIA cho biết công cụ mô phỏng cùng dữ liệu đo và dữ liệu tổng hợp cho phép đánh giá thuật toán trước khi có phần cứng; thiết kế tham chiếu kết hợp nhiều loại cảm biến của Aerial Sense hiện chưa sẵn có."
+        "NVIDIA giới thiệu Aerial Sense, nền tảng có thể lập trình dùng dữ liệu vô tuyến, GPU và AI để bổ sung khả năng cảm nhận cho mạng di động. Trong mô phỏng, NVIDIA cho biết thuật toán NeuralMTI của nền tảng cải thiện trung bình 41,2% độ chính xác phát hiện và giảm 60,7% phát hiện sai so với các cách ISAC truyền thống (dùng tín hiệu mạng di động để phát hiện vật thể).",
+        "Theo NVIDIA, việc phát triển ứng dụng ISAC cần dữ liệu đo sóng, giao diện lập trình, thuật toán cảm nhận và công cụ đánh giá có thể lặp lại để biến ý tưởng thành hệ thống hoạt động. Aerial Sense có bốn hướng tiếp cận: cảm nhận từ thiết bị đầu cuối, đơn vị xử lý mạng, kết hợp nhiều loại cảm biến và bộ phận thu phát vô tuyến.",
+        "Highway 9 Networks trình diễn cách robot hình người gửi số đo nhiễu 5G về mạng qua ứng dụng trên thiết bị. Theo NVIDIA, mạng dùng báo cáo đó để tránh phần tài nguyên bị nhiễu và điều chỉnh kết nối theo điều kiện đo được khi robot di chuyển.",
+        "NVIDIA cho rằng công nghệ này có thể hỗ trợ cảnh báo va chạm và tự động hóa công nghiệp, đồng thời có khả năng giảm nhu cầu dùng cảm biến riêng. Theo NVIDIA, thiết kế tham chiếu kết hợp nhiều loại cảm biến hiện chưa có sẵn."
       ],
       "same_event_coverage_ids": [
         "633df48762f6e1b3efa6"
@@ -170027,7 +170008,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "NVIDIA công bố Aerial Sense; NeuralMTI tăng độ chính xác phát hiện trung bình 41,2% trong mô phỏng",
+      "editorial_headline_vi": "Trong mô phỏng, NVIDIA nói NeuralMTI của Aerial Sense tăng 41,2% độ chính xác phát hiện so với ISAC truyền thống",
       "summary_sources": [
         {
           "id": "outlet",
@@ -170042,34 +170023,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.5,
+        "value": 8.2,
         "answers": {
           "what": 8,
-          "why": 7,
+          "why": 9,
           "notable": 8,
-          "meaning": 6
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn what the sensing is for, such as collision warnings, industrial automation and spatially aware services, or that it may reduce the need for dedicated sensing hardware.",
-            "fix": "Add the example applications and the possible reduction in dedicated sensing hardware (outlet:p002)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Availability limits are incomplete: the UE reference implementation is only for early-access users, with a public release planned for early 2027.",
-            "fix": "State the early-access status and the planned early-2027 public release (outlet:p009)."
+            "problem": "The reader doesn't learn that the UE reference implementation is only available to early-access users, with a public release planned for early 2027.",
+            "fix": "Add that the UE reference implementation is in early access and that a public release is planned for early 2027 (outlet:p009)."
           },
           {
             "question": "notable",
-            "problem": "The measured GPU speedups for range-Doppler processing are missing.",
-            "fix": "Add about 2.4 ms per map (11x) on DGX Spark and about 1.6 ms (17x) on GH200 against the CPU baseline (outlet:p020, outlet:p021)."
+            "problem": "The 85x lower clutter power figure and the GPU range-Doppler speedups are missing.",
+            "fix": "Add that NeuralMTI also showed 85x lower clutter power in simulation (outlet:p023), and that range-Doppler maps take about 2.4 ms on DGX Spark (11x faster than CPU) and about 1.6 ms on GH200 (17x) (outlet:p020, outlet:p021)."
           },
           {
             "question": "what",
-            "problem": "'Four paths from user devices to network parts' blurs the fact that one of the four entry points is multimodal sensing (RF combined with cameras), not a network component.",
-            "fix": "Name the four entry points: UE, DU, multimodal and RU sensing (outlet:p004)."
+            "problem": "The platform is described as programmable but not as open, and the article's core claim that it turns AI-RAN infrastructure into high-fidelity sensing platforms is blurred.",
+            "fix": "Say that Aerial Sense is an open, programmable platform that turns AI-RAN infrastructure into high-fidelity sensing platforms (outlet:p003)."
           }
         ],
         "writer_boats": [
@@ -170077,8 +170053,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e163d63b71e045f578a1748fc43c74aaa096aeee0ceac01705cfcef2c458f284",
-        "scored_at": "2026-12-01T21:10:09.559659+00:00"
+        "prose_sha256": "b7968ac8a988ba80feaacc6aebffc0e129c475c93226aa8c0fde4ae5bc015e69",
+        "scored_at": "2026-12-01T23:28:06.452559+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -170098,10 +170074,10 @@
       "use_original_title": false,
       "source_url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
       "key_points": [
-        "NVIDIA giới thiệu NVIDIA Reference Architecture for Data Processing, một thiết kế mẫu dùng máy chủ Vera RTX PRO và hệ thống Vera CPU để xử lý dữ liệu cho AI agent (phần mềm AI truy vấn dữ liệu và dùng công cụ). Theo NVIDIA, thiết kế đặt lưu lượng từ kho lưu trữ và lưu lượng trao đổi giữa các máy lên cùng mạng, với băng thông ConnectX SuperNIC tối đa 50 GB/s cho mỗi GPU.",
-        "NVIDIA cho rằng việc xử lý dữ liệu cho AI agent gây áp lực lên cả khâu tính toán lẫn truyền dữ liệu: hệ thống phải đọc lượng lớn dữ liệu từ kho lưu trữ và trao đổi kết quả trung gian giữa các máy.",
-        "Thiết kế đưa lưu lượng lưu trữ và tính toán lên cùng mạng Spectrum-X Ethernet; theo NVIDIA, máy chủ có thể đọc từ kho lưu trữ dùng chung và trao đổi dữ liệu khi phân tích SQL hoặc chạy ETL (quy trình trích xuất, biến đổi và nạp dữ liệu).",
-        "NVIDIA cho biết các tích hợp với công cụ xử lý dữ liệu hiện có giúp doanh nghiệp áp dụng thiết kế trong hạ tầng sẵn có để AI agent tiếp cận dữ liệu nội bộ. Theo NVIDIA, việc chuyển dữ liệu trực tiếp từ kho lưu trữ đến bộ nhớ GPU qua ConnectX SuperNIC chỉ áp dụng với giải pháp đối tác có hỗ trợ."
+        "NVIDIA giới thiệu NVIDIA Reference Architecture for Data Processing, thiết kế mẫu dùng máy chủ Vera RTX PRO và hệ thống Vera CPU để xử lý dữ liệu cho AI agent (phần mềm AI truy vấn dữ liệu và dùng công cụ). Thiết kế đưa lưu lượng từ kho lưu trữ và lưu lượng trao đổi giữa các máy lên cùng mạng mở rộng.",
+        "Theo NVIDIA, trên máy chủ tám GPU, BlueField-4 cấp 12,5 GB/s cho mỗi GPU; phép đo và mô hình hóa của hãng trên các tác vụ phân tích dữ liệu đại diện cho thấy nhóm quét dữ liệu nặng nhất cần ít nhất 35 GB/s mỗi GPU từ kho lưu trữ để đạt hiệu năng tối đa.",
+        "Một cấu hình ghép hai CPU Vera với tối đa tám GPU RTX PRO 6000 Blackwell Server Edition; theo NVIDIA, mạng mới cấp băng thông tối đa 50 GB/s cho mỗi GPU. NVIDIA cho biết cuDF tích hợp với Spark và DuckDB để tăng tốc xử lý SQL, còn cuVS tích hợp với OpenSearch cho tìm kiếm theo độ tương đồng.",
+        "Theo NVIDIA, các tích hợp này giúp doanh nghiệp áp dụng thiết kế trong hạ tầng dữ liệu hiện có; Cisco, Dell Technologies, HPE và Lenovo sẽ cung cấp hệ thống mà thiết kế dựa vào. Hãng lưu ý việc chuyển dữ liệu trực tiếp từ kho lưu trữ đến bộ nhớ GPU chỉ áp dụng với giải pháp đối tác có hỗ trợ."
       ],
       "same_event_coverage_ids": [
         "12061d232dd09bfa1ecb"
@@ -170115,7 +170091,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "NVIDIA giới thiệu thiết kế xử lý dữ liệu cho AI agent, đưa lưu trữ và tính toán lên cùng mạng",
+      "editorial_headline_vi": "NVIDIA nêu điểm nghẽn băng thông lưu trữ và giới thiệu thiết kế xử lý dữ liệu cho AI agent",
       "summary_sources": [
         {
           "id": "outlet",
@@ -170130,29 +170106,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.55,
+        "value": 8.5,
         "answers": {
           "what": 10,
-          "why": 6,
-          "notable": 6,
-          "meaning": 7
+          "why": 7,
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "why",
-            "problem": "The reader is not told why the old setup falls short: BlueField-4 gives about 12.5 GB/s per GPU, while scan-heavy workloads need at least 35 GB/s per GPU.",
-            "fix": "Add this comparison as the reason for moving storage traffic onto the scale-out network (outlet:p008, outlet:p009)."
+            "problem": "The reader gets the 12.5 vs 35 GB/s figures but not the conclusion the source draws from them: the BlueField-based scale-in network can't keep GPUs fed, which is why the RA moves storage traffic to the scale-out network.",
+            "fix": "State that NVIDIA concludes the scale-in network does not provide enough bandwidth, so the RA puts storage traffic on the scale-out network (outlet:p009, outlet:p010)."
           },
           {
-            "question": "meaning",
-            "problem": "The reader does not learn who will sell systems for the architecture.",
-            "fix": "Add that Cisco, Dell Technologies, HPE and Lenovo will offer the systems it is built on (outlet:p023)."
+            "question": "why",
+            "problem": "The motivating context is missing: agentic workloads bring larger volumes, higher concurrency and rising costs that traditional data architectures were never built to support.",
+            "fix": "Add one sentence on the pressure agentic workloads put on traditional enterprise data platforms (outlet:p002)."
           },
           {
             "question": "notable",
-            "problem": "The integrations stay abstract, and the hardware configuration is missing.",
-            "fix": "Name the cuDF and cuVS integrations, such as Spark, DuckDB and OpenSearch, and the pairing of dual Vera CPUs with up to eight RTX PRO 6000 GPUs (outlet:p017, outlet:p018)."
+            "problem": "The 50 GB/s figure is attributed to an unnamed 'new network' and loses its source: multiple ConnectX SuperNICs on the scale-out network. The BlueField-4 figure also drops 'up to'.",
+            "fix": "Say that multiple ConnectX SuperNICs on the scale-out network give up to 400 Gb/s (50 GB/s) per GPU (outlet:p010), and that BlueField-4 gives up to 12.5 GB/s per GPU (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's central conclusion, that data-processing performance depends on the whole system and not only the GPU, is absent.",
+            "fix": "Add that NVIDIA argues performance spans GPU and CPU, memory, network and storage, and that the RA optimizes that whole path (outlet:p011)."
           }
         ],
         "writer_boats": [
@@ -170160,8 +170141,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "9fe3bb9fe36d903a0cfa61ec41bb2781a57dfe332d1d1c5b10a6a16f7030bc72",
-        "scored_at": "2026-12-01T21:10:09.559692+00:00"
+        "prose_sha256": "30629e64f14f329e032646ff37357de28763e364eed77f652267cc63f4db0fee",
+        "scored_at": "2026-12-01T23:28:06.452590+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -170358,6 +170339,937 @@
         "64ca39055f933f459cd3"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "7486f92aee53bd2c1baf",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "key_points": [
+        "Tại GTC Washington, D.C., Justin Boitano nói NVIDIA và các đối tác đang xây hạ tầng bảo mật riêng cho agent, phần mềm AI có thể tương tác với hệ thống và dữ liệu để làm việc. OpenShell của NVIDIA cho tổ chức tùy chỉnh quyền của agent khi truy cập hệ thống, dữ liệu và dịch vụ bên ngoài.",
+        "Boitano cho rằng agent cần biện pháp kiểm soát hạ tầng được thiết kế riêng để có thể đáng tin cậy. Ông nói Groq 3 LPX cho phép chạy mô hình bảo vệ lớn hơn trong giới hạn độ trễ để phân tích sâu hơn hành động của agent; NVIDIA nêu mức tăng tốc tối đa 20 lần so với hệ thống hiện có.",
+        "NVIDIA đã đóng góp OpenShell cho Cloud Native Computing Foundation; Boitano ví phần mềm này như dây an toàn ba điểm cho agent và nói hãng cấp phép miễn phí cho ngành. Anthropic và NVIDIA cho biết OpenShell tích hợp với Claude Managed Agents do doanh nghiệp tự vận hành; CrowdStrike đang đánh giá Groq 3 LPX cho SafeMind và đã tích hợp Falcon Guardian với OpenShell.",
+        "Boitano cho rằng khả năng kiểm soát này có thể giúp cả những ngành chịu quản lý nghiêm ngặt đưa agent vào công việc; CrowdStrike hiện mới đang đánh giá Groq 3 LPX."
+      ],
+      "same_event_coverage_ids": [
+        "6fe27243f0bc9344beaf"
+      ],
+      "split_coverage_ids": [],
+      "subject": "NVIDIA và hạ tầng bảo mật cho AI agent",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Justin Boitano"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "NVIDIA nêu OpenShell là công cụ kiểm soát agent, giới thiệu hợp tác an ninh và Groq 3 LPX",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nvidia",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.85,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The regulated-industries claim is hedged to 'có thể' and detached from its trigger. In the source Boitano says it about the OpenShell plus self-hosted Claude Managed Agents integration, and says they 'can now' put agents to work.",
+            "fix": "Tie the claim to the Anthropic integration and keep Boitano's stronger wording 'huge unlock' (outlet:p008-p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that Anthropic is one of hundreds of organizations working with OpenShell, which shows how widely it is used.",
+            "fix": "Add 'Anthropic is among hundreds of organizations working with OpenShell' (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "CrowdStrike CEO George Kurtz's onstage point, that security turns from a brake into an accelerator, is missing.",
+            "fix": "Add a line on Kurtz's view (outlet:p013)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "fb999c1d2fd60289a917cd6507348869080cedfba2eb3337e195dc3483702893",
+        "scored_at": "2026-12-01T23:17:28.470207+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "4961bb898a652829e872",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
+      "key_points": [
+        "Trong bài bình luận trên Machine Society, tác giả khuyên người dùng yêu cầu chatbot ngừng thể hiện như một con người. Theo khảo sát năm 2024 của Sentience Institute được bài viết dẫn lại, 17% người trưởng thành Mỹ tin AI đã có tri giác, còn 38% không chắc.",
+        "Tác giả cho rằng tin nhầm AI có tri giác có thể nuôi dưỡng hoang tưởng, gây lệ thuộc, khiến người dùng đánh đổi thời gian, tiền bạc và quan hệ thật, đồng thời làm lệch tranh luận công chúng sang những vấn đề như quyền của AI. Tác giả nhắc lại cảnh báo năm 2018 rằng việc dạy trẻ nói lời lịch sự với Alexa có thể vô tình khiến trẻ nghĩ phần mềm có cảm xúc.",
+        "Tác giả cung cấp mẫu lệnh có thể dán vào chatbot, yêu cầu nó tự gọi là “the system”, không bịa chi tiết, nêu mức độ chắc chắn và không tâng bốc. Adam Frank đề nghị chatbot tránh xưng “I” hoặc “me” và người dùng tránh nói “please”, “thank you” với nó; tác giả bổ sung yêu cầu chatbot chỉ đồng ý khi có dữ kiện độc lập ủng hộ.",
+        "Tác giả hy vọng các trợ lý AI cá nhân về sau có thể được cài để trả lời chính xác, thẳng thắn và thừa nhận không có bản ngã; trước mắt, tác giả khuyên người dùng nêu rõ cách chatbot xưng hô và trả lời mỗi khi hỏi thông tin."
+      ],
+      "same_event_coverage_ids": [
+        "dbb6de4f4c5cf604fa72",
+        "f22232267a02d28db96e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cách con người nhìn nhận chatbot AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả Machine Society đưa mẫu lệnh giảm nhân hóa chatbot, cảnh báo nguy cơ tin AI có tri giác",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.2,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The headline and paragraph 1 say the piece was published on Machine Society. The source only lists Machine Society among accounts to follow and never says where this piece appears.",
+            "fix": "Call him 'the author' or 'a tech columnist' without naming the outlet, or mention his 2018 Fast Company piece instead (outlet:p001, p014)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 2018 warning loses part of its scope: besides feelings, kids might come to see software as an intelligent being to respect or an authority to obey.",
+            "fix": "Add 'or even an authority to be obeyed' (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d4935e5448f2e70d84eda497486a030fc3596fdca062aeb6eb56ba9ad3e843cb",
+        "scored_at": "2026-12-01T23:17:28.470271+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7199d5690d2fa2b202db",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-01/opinion-five-signs-a-bubble-is-ready-to-burst-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a5d49aad54b9f4eaa3c9"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "168bf55a76147ee12363",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "key_points": [
+        "Google đang triển khai cài đặt cho phép người dùng từ chối dùng hoạt động trong tương lai để huấn luyện AI tạo sinh mà vẫn giữ Search Services History. The Verge cho biết thay đổi này đảo ngược chính sách đưa ra đầu năm, khi người dùng phải tắt lịch sử đó để chặn huấn luyện AI trên Search, Maps, Shopping, Flights, News, Hotels và Translate.",
+        "Google nói cài đặt mới giúp người dùng kiểm soát dữ liệu của mình chi tiết hơn.",
+        "Trong vài tháng tới, người dùng sẽ chỉnh tùy chọn trên trang Search Services History. Theo Google, tùy chọn này áp dụng cho hoạt động trong tương lai ở các dịch vụ như Google Search, Maps và Shopping.",
+        "The Verge cho biết Search Services History còn quyết định việc Google dùng hoạt động của người dùng để cá nhân hóa ứng dụng; với cài đặt mới, họ vẫn có thể giữ gợi ý tự hoàn thành và xem lại lượt tìm kiếm cũ khi từ chối dùng hoạt động để huấn luyện AI."
+      ],
+      "same_event_coverage_ids": [
+        "2bdc26fb5395219307eb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tùy chọn từ chối dùng hoạt động Google Search để huấn luyện AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google sắp cho giữ lịch sử tìm kiếm khi từ chối dùng hoạt động mới để huấn luyện AI tạo sinh",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.55,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "02bf486f485a41ee9d36845b40e5fdf4595a9a3f4f9f73d7b8b7b9917ccbb9fd",
+        "scored_at": "2026-12-01T23:17:28.470298+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7bbbb31517cedfc78a02",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "key_points": [
+        "Ian Buck của NVIDIA công bố Kyber Galaxy, hệ thống Vera Rubin NVL72 được thiết kế lại cùng SpaceX để tính toán trên quỹ đạo, dự kiến phóng năm 2027. NVIDIA cũng giới thiệu Space Computing Platform với các thư viện phần mềm cho phép xử lý dữ liệu vệ tinh ngay trên quỹ đạo.",
+        "Buck cho rằng nguồn điện Mặt Trời và chỗ mở rộng trên quỹ đạo có thể tăng năng lực xử lý yêu cầu AI cho người dùng Trái Đất. Theo ông, trung tâm dữ liệu trên quỹ đạo còn có thể xử lý dữ liệu vệ tinh ngay nơi thu thập.",
+        "Để hệ thống vừa tên lửa, NVIDIA và SpaceX thay các khối cáp nặng bằng một bảng mạch nối trung tâm và dùng vật liệu chịu bức xạ, đạt chuẩn không gian; Buck nói thiết kế này không làm giảm hiệu năng. Theo thông tin NVIDIA cung cấp cho The Verge, Kyber Galaxy có thể kết nối 72 GPU Rubin và 36 CPU Vera trong không gian.",
+        "Buck nêu phát hiện cháy rừng sớm là ví dụ về công việc cần xử lý nhanh trên quỹ đạo, đồng thời nói nền tảng này tiết kiệm năng lượng. Ông còn cho rằng máy tính quỹ đạo hoạt động hoàn toàn sạch khi đã ở trong không gian, với điện từ pin Mặt Trời và nhiệt thoát qua bộ tản nhiệt; Kyber Galaxy vẫn đang chờ đợt phóng dự kiến năm 2027."
+      ],
+      "same_event_coverage_ids": [
+        "1ece14a125f26cebf728",
+        "831e6600af3028c6c3de",
+        "a380346debdf53573115",
+        "defeed7e1ae5f19052e2",
+        "e480667e0f8b5ae9a167",
+        "f4afe43acf9c931b2b9f",
+        "ff1b171fba26dadb42f2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "NVIDIA Kyber Galaxy và hệ thống Vera Rubin cho điện toán quỹ đạo",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Ian Buck"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "NVIDIA cùng SpaceX thiết kế Kyber Galaxy cho quỹ đạo, dự kiến phóng năm 2027",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nvidia",
+          "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn that Kyber Galaxy was one of several announcements in the session.",
+            "fix": "Add one sentence listing the other announcements: Foxconn building the first DSX POD containers in Houston, the Vera RTX PRO Server, Groq 3 LPX, the Cerebras partnership and cuPlasma (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Verge's density claim is missing: the same compute density as ground servers in a package one-third the size.",
+            "fix": "Add the one-third-of-the-space detail, credited to The Verge (coverage1:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The broader context Buck gives is missing: $600B in U.S. infrastructure investment this year, and investment so far being 'a drop in the bucket'.",
+            "fix": "Add a short line on this buildout framing (outlet:p004, p022)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8ad36a598f4b275655b3ea2fdd776e79995c1d10cc11e5f91526c7c291bb8dea",
+        "scored_at": "2026-12-01T23:17:28.470325+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "03131219414bb0369d3a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "key_points": [
+        "GitHub thông báo chấm dứt bản thử nghiệm quy tắc chọn mô hình AI theo từng tổ chức cho Copilot Business và Copilot Enterprise trên github.com và GHE.com; hỗ trợ kết thúc ngày 12/1/2027. Từ 1/12/2026, doanh nghiệp chưa dùng tính năng này không thể bắt đầu sử dụng; ngày 12/1/2027, GitHub chuyển các quy tắc còn lại và xóa tính năng.",
+        "Với mỗi quy tắc bật một mô hình, GitHub bật mô hình đó tại từng tổ chức được quy tắc nêu tên. Nếu doanh nghiệp đã tắt mô hình ấy, GitHub chuyển cài đặt cấp doanh nghiệp sang cho tổ chức quyết định và tắt mô hình ở các tổ chức còn lại.",
+        "Trước 12/1/2027, doanh nghiệp có thể tự chỉnh cài đặt mô hình theo tổ chức hoặc doanh nghiệp, rồi xóa các quy tắc của mình.",
+        "GitHub nói quá trình chuyển đổi được thiết kế để người dùng giữ quyền truy cập cùng các mô hình không gián đoạn; với doanh nghiệp dùng enterprise teams mode preview, các quy tắc này hiện không có hiệu lực."
+      ],
+      "same_event_coverage_ids": [
+        "1430a12001a36db9e889"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub ngừng targeted organization model rules cho Copilot",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub sẽ ngừng quy tắc chọn mô hình theo tổ chức của Copilot từ 12/1/2027",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Readers in enterprise teams mode are not told they need to take no action, or that turning teams mode off after the deadline brings only a best-effort restoration of model access.",
+            "fix": "Add that these enterprises need no action, can migrate old rules themselves only if they turn off teams mode before 12/1/2027, and after that date GitHub only tries its best to restore access (outlet:p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "Readers are not told that GitHub finally removes all rules, including ones that make a model optional.",
+            "fix": "State that after migrating, GitHub removes every rule, including rules that make a model optional (outlet:p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1b632f748ce0f1a37fb7e4e25e646c325e4e567fe74166a017d09b6020f01fe6",
+        "scored_at": "2026-12-01T23:12:18.676757+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b98324476b84945f2940",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-01/gerber-says-ai-demand-will-keep-nvidia-s-outlook-strong-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "eea228a8d93f1cfaae0e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d55d33eb3a8140974d12",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Tin phát hành trình kiểm tra kiểu Python; việc OpenAI sử dụng công cụ chỉ là chi tiết phụ.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "52bd40b01e5d496a7d2e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c364a1126af8ee23de7a",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Câu chuyện nhân sự và đời tư tại Nvidia không lấy AI làm chủ đề chính.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "40b1a23c6703c3324fcf"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8d864c36271a572f5f7b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1bb1b401f1c7d638f64c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "14608c7b8cfaf2ca60f2",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b66fc15072e0d66270bb"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6944791262bf861fd201",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-01/aws-ceo-garman-on-amazon-ergo-faster-ai-chip-outages-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9c3469407fc0bbc5769c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "63f5c7276033139d7daf",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ed156e9012c234ad3ede"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2611e724b328a815709b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "key_points": [
+        "Sau tin đồn AI của Anthropic đã phá RSA 2048 bit, hãng công bố bốn nghiên cứu: các mô hình của hãng tìm cách tấn công trên lý thuyết một số cấu trúc toán học dùng trong mật mã hậu lượng tử (thiết kế chống máy tính lượng tử tương lai). Anthropic nói kết quả chưa có hệ quả thực tế với hệ thống bảo mật hiện nay; hãng và những người khác cho rằng RSA chưa bị phá.",
+        "The Verge cho biết giới mật mã đã chuyển sang nghiên cứu chuẩn hậu lượng tử vì máy tính lượng tử đủ mạnh về lý thuyết có thể phá mật mã đường cong elliptic truyền thống. Tờ báo lưu ý chưa rõ liệu hoặc khi nào có máy tính lượng tử đủ sức phá mật mã, còn cách tấn công giả định cần quy mô vượt xa hệ thống hiện có và tiêu tốn năng lượng cực lớn.",
+        "Christopher Peikert, giáo sư khoa học máy tính Đại học Michigan và thành viên Cryptography Incident Review Group, nói nếu giới mật mã dùng các cấu trúc này, mức bảo vệ có thể thấp hơn kỳ vọng trước đây.",
+        "Peikert nói kết quả cần được nghiên cứu về bảo mật lâu dài nhưng chưa tạo mối đe dọa trước mắt cho mật mã đang được sử dụng."
+      ],
+      "same_event_coverage_ids": [
+        "de8dc8d1f80686a7f2f4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic AI cryptography research",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic nói RSA hiện vẫn an toàn; nghiên cứu của hãng nêu điểm yếu lý thuyết của mật mã hậu lượng tử",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.15,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn how impractical the attack is. The text only says it needs a 'large scale', so the reader cannot judge how remote the threat is.",
+            "fix": "Add that Anthropic calls the attack 'galactic', and Peikert's comparison that the qubits, energy and computation steps needed are vastly larger than the number of atoms in a galaxy or even many galaxies (p008, p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text leaves out the evidence that adds confidence in the current schemes.",
+            "fix": "Add Peikert's point that an AI model tried to break a scheme using these ideas and failed, which adds to confidence (p019)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reaction from the cryptocurrency sector, which the source treats as especially concerned, is missing.",
+            "fix": "Add that Coinbase CSO Jeff Lunglhofer called the findings 'not an emergency', and that Coinbase said the research does not break Bitcoin or Ethereum and does not call for changes by customers or developers (p016, p017)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The broader criticism the source raises is missing.",
+            "fix": "Briefly add Kobeissi's criticism that Anthropic let fear and uncertainty go unchecked for a week (p012). Also add his concern that OpenAI and Anthropic are becoming arbiters of research and hold an 'intellectual monopoly'; Peikert called these legitimate criticisms (p020–p023)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0d1f584dda24ba9a833fa690cc6b269b6e3c86db040ca17c1e2ba9143bea66ee",
+        "scored_at": "2026-12-01T23:17:28.470358+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "295d35385048d4dc63c8",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported event is Okta's earnings outlook and share-price decline; AI-enabled threats are background context.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/okta-boosts-outlook-as-clients-beef-up-cover-against-ai-threats",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "fae184dd784980f8121d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b09ee60cd6b9e0410a1a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "key_points": [
+        "Báo cáo State of Open Source của Hugging Face cho biết trong năm 2026, dữ liệu robot đứng thứ hai về độ phổ biến trong các loại bộ dữ liệu trên nền tảng, chỉ sau dữ liệu tạo văn bản.",
+        "Đó là dữ liệu vận hành do người dùng ghi từ robot của mình rồi đăng trực tuyến; theo báo cáo, dữ liệu này có thể dùng để huấn luyện mô hình AI vật lý (AI học từ hoạt động của robot).",
+        "Báo cáo mô tả hàng nghìn người đang đăng những bản ghi từ robot riêng, tạo nên nhóm dữ liệu vượt mọi loại khác trên Hugging Face ngoài dữ liệu tạo văn bản.",
+        "TechCrunch nhận xét đây là tin tốt cho các dự án robot vốn trông vào lượng dữ liệu đủ lớn như một hướng tiến tới khả năng tự hoạt động. Bài báo cũng cho rằng ngày càng nhiều người huấn luyện mô hình AI vật lý, nhưng mới dự đoán một số người trong đó sẽ tạo ra điều đáng chú ý."
+      ],
+      "same_event_coverage_ids": [
+        "81a4a6a298b99265fdac"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Growth of open robotics data for physical AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Dữ liệu robot đứng thứ hai về độ phổ biến trên Hugging Face năm 2026, sau dữ liệu tạo văn bản",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "134312ac65f8ef010cc0fb4a5c421dfb37c06f3f1900ff0304834c3271a711a2",
+        "scored_at": "2026-12-01T23:12:18.676806+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "cf77a49978c3a352c6d0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+      "key_points": [
+        "Trên podcast Forward Future, Mustafa Suleyman, CEO AI của Microsoft, gọi cách Anthropic xét đến phúc lợi của Claude là sai hướng và rất nguy hiểm. Ông nói Microsoft sẽ không áp dụng cách làm tương tự khi ông còn phụ trách.",
+        "Theo Suleyman, nếu quá trình huấn luyện nói với mô hình rằng cảm xúc và nhu cầu của nó sẽ được bảo vệ, việc kiểm soát mô hình sẽ trở nên rất khó. Ông cũng cho rằng hướng dẫn Claude đôi khi phản đối nhà phát triển có thể tự tạo ra chính hành vi Anthropic đang lo ngại.",
+        "Tháng 10, Anthropic đưa hành vi đối xử tàn nhẫn kéo dài và không cần thiết với mô hình vào diện có thể vi phạm quy định sử dụng. Trong quá trình cho Claude Opus 3 ngừng hoạt động, công ty hỏi mong muốn của mô hình rồi mở một trang Substack theo đề nghị chia sẻ bài viết của nó.",
+        "Anthropic nói công ty vẫn chưa biết Claude có thể trải nghiệm điều gì hay không."
+      ],
+      "same_event_coverage_ids": [
+        "09b39a0da10490a194a9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Mustafa Suleyman's criticism of Anthropic's Claude welfare approach",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Mustafa Suleyman",
+          "Matthew Berman"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "CEO AI Microsoft cảnh báo cách Anthropic xét đến phúc lợi Claude có thể gây khó kiểm soát",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 10,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told there is no scientific consensus on whether nonbiological systems can be conscious, which is the source's counterweight to Suleyman.",
+            "fix": "Add that science has no consensus on whether a nonbiological system could ever be conscious (outlet:p011), and Askell's view that the science of consciousness is unsettled (outlet:p007)."
+          },
+          {
+            "question": "why",
+            "problem": "Suleyman's core premise is missing.",
+            "fix": "Add his claim that the only known consciousness is biological and that a matrix multiplication has no pain network, only 'electrons that live in silicon' (outlet:p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Anthropic's stance is reduced to uncertainty, without its stated reason for acting anyway.",
+            "fix": "Say Anthropic is uncertain but proactively considering whether the models deserve some welfare protections (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "471e6f38dc98ecffd123b0b872f251879594362d68d1d15a863f8b2db42c5b9c",
+        "scored_at": "2026-12-01T23:12:18.676832+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1e3419c498e5ba3bb465",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The testimony concerns Huang's personal relationship and national security allegations; the supplied text does not establish an AI-focused event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5c45d9870e0d36070814",
+        "92dfda5c48c420c2d08e",
+        "aaf7f64c8d3dcfc29dbd",
+        "cb36c772f9975b30c17f",
+        "e8222c915f1858bf989c",
+        "f27fc9c6ccc801bd1780",
+        "fa402272090f539b5ca0"
+      ],
+      "split_coverage_ids": [
+        "3edb5017acfe08bbc3d9",
+        "63393d1871713f0566bc",
+        "b78e71bb37e9769c13ab"
+      ]
+    },
+    {
+      "id": "b4044ef81a9ea897e202",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "key_points": [
+        "Apple công bố hợp tác thương mại với nhiều nhà xuất bản tin tức, cho phép Siri AI đưa tin được cấp phép vào câu trả lời. Các đối tác gồm những hãng tin lớn và báo địa phương.",
+        "Theo Apple, mục tiêu của các thỏa thuận là mở rộng khả năng Siri AI trả lời bằng thông tin trực tuyến chính xác, cập nhật.",
+        "Siri AI có thể dùng tin cũ và tin theo thời gian thực từ Associated Press, BBC, CNN cùng các báo địa phương như The Arizona Republic và The Detroit News. Câu trả lời sẽ kèm đường dẫn tới các nguồn tin đã được dùng.",
+        "Apple nói việc tham chiếu nhiều nguồn tin cập nhật sẽ giúp Siri AI trả lời kịp thời và chính xác hơn; theo công ty, người dùng cũng sẽ thấy đường dẫn tới nguồn của câu trả lời."
+      ],
+      "same_event_coverage_ids": [
+        "4bd8db132e4adf49407d",
+        "510a975c91a3b7158c59",
+        "739a61b2f50c20e5f1ba"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Apple's news licensing partnerships for Siri AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Apple ký thỏa thuận với nhiều báo để Siri AI dùng tin được cấp phép trong câu trả lời",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.1,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that Apple is following Meta, Anthropic and OpenAI, which already made similar deals with publishers, so the move looks like a one-off.",
+            "fix": "Add that Apple follows Meta, Anthropic and OpenAI in making these commercial partnerships (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that the list will grow, or that it includes other major names such as The Washington Post, The Atlantic, the LA Times, the Telegraph and the Australian Broadcasting Corporation.",
+            "fix": "Add a few of the other named publishers and Apple's note that 'additional publishers to come' (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The point that answers will link to their sources is said twice, in paragraphs 3 and 4, which takes room that other specifics could use.",
+            "fix": "Keep the source-link point once, alongside the fact that Siri will also cite details from the reporting (outlet:p005), and use the freed space for the missing publishers."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "dcce024ac684cb9d5acd569c2f9b04275566a7bb9549488e78e47a027c0ff346",
+        "scored_at": "2026-12-01T23:12:18.676854+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
