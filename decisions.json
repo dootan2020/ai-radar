@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T17:51:50.352674+00:00",
-  "input_generated_at": "2026-12-01T16:46:43Z",
+  "generated_at": "2026-12-01T19:46:17.235220+00:00",
+  "input_generated_at": "2026-12-01T18:47:02Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -162838,10 +162838,10 @@
       "use_original_title": true,
       "source_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
       "key_points": [
-        "Chính phủ Ấn Độ dẫn đầu vòng vốn hạt giống 27 triệu USD cho Soket AI ở Bengaluru; khoảng 21 triệu USD là hỗ trợ nhà nước, chủ yếu bằng tài nguyên tính toán và lưu trữ, còn 6 triệu USD là vốn tư nhân.",
-        "TechCrunch cho biết IndiaAI Mission trợ một phần chi phí tính toán cho nhà phát triển trong nước, giữa lúc nhiều nước tìm cách giảm phụ thuộc vào mô hình AI của Mỹ và Trung Quốc. CEO Abhishek Upperwal nói Soket từng mất hai năm thuyết phục nhà đầu tư tư nhân về việc xây mô hình nền tảng tại Ấn Độ; họ quan tâm hơn đến ứng dụng dùng mô hình sẵn có.",
-        "Upperwal cho biết Eka-1 ưu tiên 22 ngôn ngữ Ấn Độ và khoảng 20 ngôn ngữ khác ở Nam bán cầu, có thể chạy cục bộ trên MacBook M3; lần huấn luyện cuối tốn 2–3 triệu USD, còn toàn bộ nghiên cứu và phát triển tốn 10–12 triệu USD.",
-        "TechCrunch nhận xét cách Ấn Độ trợ giá năng lực tính toán khác Silicon Valley, nơi quỹ mạo hiểm và các tập đoàn công nghệ rót hàng tỷ USD vào nhà phát triển mô hình."
+        "Chính phủ Ấn Độ dẫn vòng vốn hạt giống 27 triệu USD cho Soket AI: khoảng 21 triệu USD là hỗ trợ nhà nước, chủ yếu bằng tài nguyên tính toán và lưu trữ, cùng 6 triệu USD vốn tư nhân. CEO Abhishek Upperwal nói Soket được phân bổ quyền dùng khoảng 1.536 GPU (bộ xử lý đồ họa) Nvidia H100 qua Yotta trong một năm.",
+        "TechCrunch đặt vòng vốn trong cuộc đua phát triển mô hình AI nội địa để giảm phụ thuộc vào mô hình Mỹ và Trung Quốc; IndiaAI Mission hỗ trợ năng lực AI trong nước. Upperwal nói Soket mất hai năm thuyết phục nhà đầu tư về mô hình nền tảng (AI làm nền cho nhiều ứng dụng), nhưng họ quan tâm hơn tới ứng dụng dùng mô hình sẵn có.",
+        "Upperwal nói lần huấn luyện cuối tốn 2–3 triệu USD, còn toàn bộ nghiên cứu và phát triển, kể cả các thử nghiệm trước đó, tốn 10–12 triệu USD.",
+        "Upperwal nói Soket đang làm việc với các tổ chức trong quốc phòng, ngân hàng, fintech và vũ trụ nhưng chưa ký được khách hàng trả phí."
       ],
       "same_event_coverage_ids": [
         "c9c12e7fdb910a3516d2"
@@ -162855,7 +162855,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Ấn Độ dẫn đầu vòng vốn 27 triệu USD cho Soket AI, công ty đã phát hành trọng số Eka-1",
+      "editorial_headline_vi": "Ấn Độ dẫn vòng 27 triệu USD cho Soket AI; hãng công bố Eka-1, theo CEO chưa có khách trả phí",
       "summary_sources": [
         {
           "id": "outlet",
@@ -162868,34 +162868,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 7.3,
         "answers": {
-          "what": 8,
-          "why": 9,
-          "notable": 8,
-          "meaning": 6
+          "what": 9,
+          "why": 8,
+          "notable": 6,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader never learns that Soket has no paying customer yet, is targeting defense, banking and cybersecurity, or is seeking more than $200M.",
-            "fix": "Add that Soket targets sectors where foreign models pose security risks but has not signed a paying customer (outlet:p015), and that it is in talks to raise more than $200M within four to six months (outlet:p016)."
-          },
-          {
-            "question": "what",
-            "problem": "Eka-1 appears only in the headline and is never introduced, so the reader does not know its size, its open licence or what it is for.",
-            "fix": "State that Eka-1 is a 26.3-billion-parameter model (about 3B active per token) released on Hugging Face under Apache 2.0, built for math, coding, reasoning and agentic tasks (outlet:p011, p012)."
+            "question": "notable",
+            "problem": "The headline names Eka-1, but the body never says what it is, so the reader learns nothing about the product the round produced.",
+            "fix": "Add that Eka-1 is a 26.3B-parameter model, unveiled by New Delhi, with weights released by Soket under Apache 2.0. Add that it activates about 3B parameters per token, prioritizes 22 Indian and about 20 Global South languages, and runs on an M3 MacBook (outlet:p011, outlet:p012)."
           },
           {
             "question": "meaning",
-            "problem": "Upperwal's own stated limit is missing.",
-            "fix": "Add that he says competing directly with OpenAI and Anthropic is not viable at this stage (outlet:p020, p021)."
+            "problem": "The reader does not learn where Soket goes next or what limit it admits.",
+            "fix": "Add the talks to raise more than $200M within 4–6 months, the 120B model planned for Q1 2027, and the trillion-parameter goal that needs more funding (outlet:p016, outlet:p017). Add Upperwal's view that competing directly with OpenAI and Anthropic is not viable yet (outlet:p020, outlet:p021)."
           },
           {
             "question": "notable",
-            "problem": "The structure of the government money is not shown.",
-            "fix": "Mention that 60% converts to equity at a 30% discount to the next priced round and 40% is a grant, and that Soket got access to about 1,536 H100 GPUs for a year (outlet:p004, p005)."
+            "problem": "The structure of the government money is missing, so 'state support' reads as an outright gift.",
+            "fix": "State that 60% converts to equity at a 30% discount to the next priced round and 40% is a grant. Add that the cash is paid out in proportion to GPU use, with about $152,000 received so far (outlet:p004, outlet:p005)."
+          },
+          {
+            "question": "why",
+            "problem": "The reason Soket targets its sectors is left out.",
+            "fix": "Add that Soket targets defense, banking and cybersecurity because relying on foreign AI models there could pose security risks (outlet:p015)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline's 'hãng công bố Eka-1' credits the unveiling to Soket, but the source says New Delhi unveiled the model and Soket released the weights.",
+            "fix": "Say Soket released Eka-1's weights on Hugging Face, or that the model was unveiled by the government (outlet:p011)."
           }
         ],
         "writer_boats": [
@@ -162903,8 +162908,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "378ffcac685d72f318dad98e01dfd15f1068408faed1c8e47b12535c904031fc",
-        "scored_at": "2026-12-01T11:56:44.567200+00:00"
+        "prose_sha256": "622db3bba177c6111f477a9efb35f26de1731f91d2253a6929f34d39e0aa3337",
+        "scored_at": "2026-12-01T19:46:17.196216+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -165807,10 +165812,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-news/nvidia-creates-three-senior-security-roles",
       "key_points": [
-        "NVIDIA lập ba vị trí lãnh đạo cấp cao phụ trách tuân thủ, an ninh và tình báo liên quan an ninh quốc gia. Các chức danh gồm giám đốc tuân thủ, giám đốc an ninh và phó chủ tịch phụ trách tình báo toàn cầu, an ninh quốc gia.",
-        "Giám đốc tuân thủ sẽ báo cáo cho Jensen Huang và hội đồng quản trị, đồng thời giám sát việc tuân thủ trong toàn công ty, gồm kiểm soát thương mại và xuất khẩu. Nhóm tình báo mới sẽ làm việc với các cơ quan tình báo, an ninh quốc gia và đánh giá rủi ro liên quan sản phẩm, dịch vụ cùng khách hàng của NVIDIA.",
-        "NVIDIA cũng sẽ bắt buộc các nhà cung cấp đám mây mới ngoài Mỹ dùng Fleet Intelligence. Phần mềm này cho phép khách hàng xác minh danh tính và vị trí địa lý của GPU NVIDIA phục vụ kiểm toán của cơ quan quản lý Mỹ; theo bài báo, nó hiện bao phủ hơn 100.000 GPU trong trung tâm dữ liệu.",
-        "Analytics India Magazine cho biết các thông báo diễn ra giữa lúc vai trò lãnh đạo của Huang và hoạt động kinh doanh của NVIDIA tại Trung Quốc bị soi xét ngày càng nhiều. Riêng cáo buộc liên quan Alice Huang, bài báo dẫn Reuters cho biết FBI đánh giá thông tin tình báo hiện có chưa xác lập bà là người của tình báo Trung Quốc."
+        "NVIDIA lập ba chức danh cấp cao: giám đốc tuân thủ (CCO), giám đốc an ninh (CSO) và phó chủ tịch tình báo toàn cầu, an ninh quốc gia (GINS). CCO sẽ báo cáo Jensen Huang và hội đồng quản trị; CSO cùng người đứng đầu GINS sẽ báo cáo trực tiếp Huang.",
+        "Theo Analytics India Magazine, NVIDIA mở rộng kiểm soát xuất khẩu giữa cáo buộc chip AI của hãng bị chuyển sang Trung Quốc. Mỹ đã điều tra Megaspeed về cáo buộc giúp chuyển chip bị hạn chế cho khách Trung Quốc; Megaspeed khẳng định hoạt động của mình tuân thủ luật và quy định xuất khẩu.",
+        "NVIDIA bắt buộc các nhà cung cấp neocloud ngoài Mỹ (dịch vụ đám mây chuyên về GPU) dùng Fleet Intelligence; phần mềm giúp xác minh danh tính và vị trí GPU phục vụ kiểm toán của cơ quan Mỹ. Theo bài báo, phần mềm hiện bao phủ hơn 100.000 GPU trung tâm dữ liệu; NVIDIA còn tiếp tục kiểm tra tại khách hàng sau giao hàng và áp dụng quy định mới của Bộ Thương mại Mỹ về truy cập từ xa.",
+        "Theo bài báo, Huang dự kiến bị ba ủy ban Hạ viện chất vấn kín ngày 1/12, rồi điều trần công khai tại Ủy ban Ngân hàng Thượng viện ngày 3/12; việc tuân thủ xuất khẩu và kinh doanh liên quan Trung Quốc dự kiến bị xem xét."
       ],
       "same_event_coverage_ids": [
         "b63278353b7f3aa53335"
@@ -165826,7 +165831,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "NVIDIA lập ba vị trí an ninh cấp cao, bắt buộc xác minh GPU với nhà cung cấp đám mây mới ngoài Mỹ",
+      "editorial_headline_vi": "NVIDIA lập ba chức danh tuân thủ, an ninh và tình báo giữa cáo buộc chuyển chip AI sang Trung Quốc",
       "summary_sources": [
         {
           "id": "outlet",
@@ -165839,40 +165844,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.7,
+        "value": 8.0,
         "answers": {
-          "what": 8,
+          "what": 10,
           "why": 6,
-          "notable": 7,
-          "meaning": 4
+          "notable": 8,
+          "meaning": 6
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "nhà cung cấp đám mây mới ngoài Mỹ",
-            "explanation": "The source says 'non-US neocloud providers' (outlet:p013), a category of GPU-cloud providers, not newly established cloud providers. The translation narrows and changes who the mandate covers."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "Alice Huang appears without context, so the reader cannot tell what allegation the FBI assessment answers. The leadership saga and the hearings are missing.",
-            "fix": "Explain that she is a former Megaspeed executive with whom Huang had a relationship, and that US agencies examined her alleged MSS links. Add Huang's resignation and unanimous reinstatement, and the December 1 House and December 3 Senate Banking hearings (outlet:p017, p019, p022, p023, p025)."
+            "question": "why",
+            "problem": "The reader is not told that the move also comes amid questions about Huang's relationship with a former Megaspeed executive.",
+            "fix": "Add that context, and add that Huang resigned and was then reinstated by the board (outlet:p009, outlet:p017, outlet:p022, outlet:p023)."
           },
           {
-            "question": "why",
-            "problem": "The China-diversion context is missing.",
-            "fix": "State that NVIDIA is expanding export-control safeguards amid allegations its AI processors were diverted to China, including the Megaspeed investigation (outlet:p009, p024)."
+            "question": "meaning",
+            "problem": "The espionage concern and its contested status are missing.",
+            "fix": "Note that US agencies examined Alice Huang's possible links to China's MSS, but the FBI found the intelligence did not establish she was an officer or asset, the CIA found no clear evidence of transfers, and Beijing denies the allegations (outlet:p019 to outlet:p021)."
           },
           {
             "question": "notable",
-            "problem": "'Neocloud' is mistranslated as 'new cloud'.",
-            "fix": "Translate it as a neocloud / GPU-specialist cloud provider outside the US (outlet:p013)."
+            "problem": "The GINS team's role is not explained.",
+            "fix": "Say that the team, made up of people with government experience, will work with intelligence and national security agencies to assess product and customer risks (outlet:p012)."
           },
           {
-            "question": "what",
-            "problem": "The reporting lines of the CSO and the GINS head, and the other safeguards, are omitted.",
-            "fix": "Add that the CSO and GINS head report directly to Huang, and that NVIDIA will continue post-shipment inspections and apply the new Commerce remote-access rules (outlet:p010, p015)."
+            "question": "why",
+            "problem": "The Megaspeed investigation is thin.",
+            "fix": "Add that Commerce put Megaspeed on a no-sale list in June 2025 and that the Justice Department took over the criminal probe (outlet:p024)."
           }
         ],
         "writer_boats": [
@@ -165880,8 +165879,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "f5a65cc915a0d061a7ab90eabf930c2bf1a8b16426015d9d4607a2d6a9e60de7",
-        "scored_at": "2026-12-01T11:30:12.302482+00:00"
+        "prose_sha256": "7c2032e55106d608801b205e30a6b0d9b9542689cffdb8917bbbd378e91e7b70",
+        "scored_at": "2026-12-01T19:36:59.834408+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -165903,10 +165902,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-news/openai-is-struggling-to-close-a-20-billion-funding-round-report",
       "key_points": [
-        "OpenAI chưa huy động đủ để hoàn tất vòng gọi vốn 20 tỷ USD và đã kéo dài thời gian nhận cam kết, theo Analytics India Magazine dẫn báo cáo Financial Times.",
-        "Analytics India Magazine cho biết nhà đầu tư đặt câu hỏi về mức định giá 1,25 nghìn tỷ USD và nhu cầu tiền mặt ngày càng lớn của OpenAI. Theo bài báo, quy mô chi phí hạ tầng cần thiết để duy trì hoạt động cũng khiến các dự báo doanh thu chưa hoàn toàn trấn an nhà đầu tư.",
-        "Vòng gọi vốn có SoftBank, MGX và Sequoia Capital tham gia.",
-        "Analytics India Magazine nhận xét dự báo doanh thu của OpenAI chưa hoàn toàn trấn an nhà đầu tư trước quy mô chi phí hạ tầng cần để duy trì hoạt động. Theo báo cáo được bài viết dẫn, nhà đầu tư đối chiếu khoản lỗ hoạt động theo quý ước tính khoảng 13,5 tỷ USD của OpenAI với khoản lỗ 567 triệu USD của Anthropic trong quý III/2026, dù hai công ty hạch toán doanh thu qua đối tác đám mây khác nhau."
+        "Analytics India Magazine cho biết OpenAI chưa thu hút đủ cam kết bổ sung để đạt mục tiêu gọi vốn 20 tỷ USD và đã kéo dài thời gian gọi vốn.",
+        "Analytics India Magazine cho biết nhà đầu tư nghi ngại mức định giá 1,25 nghìn tỷ USD và nhu cầu tiền mặt tăng của OpenAI. Bài báo nhận xét chi phí hạ tầng lớn khiến dự báo doanh thu chưa hoàn toàn trấn an nhà đầu tư.",
+        "Theo báo cáo được dẫn, OpenAI dự kiến doanh thu khoảng 35 tỷ USD năm 2026 và 105 tỷ USD năm 2027; công ty còn báo cáo tốc độ doanh thu quy đổi theo năm tăng 70% và khoảng 1,2 tỷ người dùng mỗi tuần. Báo cáo cho biết nhà đầu tư đối chiếu khoản lỗ hoạt động theo quý ước tính khoảng 13,5 tỷ USD của OpenAI với mức lỗ 567 triệu USD của Anthropic trong quý III/2026.",
+        "Analytics India Magazine nhận xét số liệu Anthropic, công ty mới lên sàn ở định giá khoảng 1,5 nghìn tỷ USD, đã thành thước đo để nhà đầu tư xem xét OpenAI; riêng doanh thu qua đối tác đám mây, OpenAI không ghi nhận còn Anthropic tính gộp."
       ],
       "same_event_coverage_ids": [
         "a82915617667a421f8e2"
@@ -165920,7 +165919,7 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI kéo dài vòng gọi vốn 20 tỷ USD sau khi chốt khoảng 11 tỷ USD, nhà đầu tư còn lo chi phí",
+      "editorial_headline_vi": "OpenAI hạ mục tiêu gọi vốn còn 20 tỷ USD và kéo dài thời hạn khi nhà đầu tư lo ngại định giá",
       "summary_sources": [
         {
           "id": "outlet",
@@ -165933,39 +165932,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.85,
+        "value": 8.2,
         "answers": {
           "what": 7,
           "why": 10,
-          "notable": 6,
-          "meaning": 4
+          "notable": 9,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The text twice says the revenue forecasts did not reassure investors but never gives them.",
-            "fix": "State the projected ~$35B revenue in 2026 and $105B in 2027, the 70% run-rate increase and ~1.2B weekly users (outlet:p013, p014). Drop the repeated sentence in paragraph 4."
+            "question": "what",
+            "problem": "The body never says what was cut or how much has been raised, so the headline's 'cut to $20B' has no context.",
+            "fix": "State that the target was cut from $30B, the valuation expectation fell from $1.4T to $1.25T, and about $11B was secured in the November initial close (outlet:p008, outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The SoftBank context is missing.",
+            "fix": "Add that SoftBank has invested $64.6B for about 13%, and that its five-year CDS rose to 534.6bp, a four-year high, raising doubts about its ability to finance its AI commitments (outlet:p024 to outlet:p027)."
           },
           {
             "question": "what",
-            "problem": "The reader does not learn that OpenAI already scaled back the round and its valuation.",
-            "fix": "Add that the target was cut from $30B to $20B and the valuation expectation from $1.4T to $1.25T, with ~$11B secured at the November initial close (outlet:p008, p009)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The SoftBank context, a key risk to the round, is missing.",
-            "fix": "Add that SoftBank (cumulative $64.6B, ~13% stake) faces scrutiny over its debt, with CDS at a four-year high of 534.6bp (outlet:p023–p027)."
+            "problem": "The underlying source is unclear: the account comes from a Financial Times report, but the Vietnamese attributes it to AIM.",
+            "fix": "Credit the Financial Times report that AIM cites (outlet:p008)."
           },
           {
             "question": "notable",
-            "problem": "The accounting caveat is attached to the loss comparison, but the source describes a difference in revenue treatment for cloud-partner sales.",
-            "fix": "Say that OpenAI excludes partner-cloud revenue while Anthropic books it gross (outlet:p021), and keep it separate from the loss comparison or explain that it affects revenue figures."
-          },
-          {
-            "question": "meaning",
-            "problem": "Why Anthropic is the yardstick is not explained.",
-            "fix": "Note that Anthropic's disclosures after its listing at ~$1.5T have become investors' benchmark for OpenAI (outlet:p022)."
+            "problem": "The investors in the round are not named.",
+            "fix": "Optionally list SoftBank, MGX, Sequoia, Founders Fund, Coatue, a16z and T. Rowe Price (outlet:p011)."
           }
         ],
         "writer_boats": [
@@ -165973,8 +165967,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "a283f3f991e610b0cfa5577e906cba2c5ea2eb3465c6c60714a71e3e08369ed1",
-        "scored_at": "2026-12-01T11:30:12.302513+00:00"
+        "prose_sha256": "b46a9cb866f674b4868a525eec3e1b7c3ccb7ff86a866ff506d09fdf12f0a33a",
+        "scored_at": "2026-12-01T19:36:59.834439+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -165997,10 +165991,10 @@
       "use_original_title": true,
       "source_url": "https://flaviocopes.com/google-ai-account-bans/",
       "key_points": [
-        "Ngày 1/12/2026, Google sửa điều khoản Antigravity: vi phạm có thể bị đình chỉ quyền dùng dịch vụ và được kháng nghị, nhưng không ảnh hưởng phần còn lại của tài khoản Google. FAQ mới cũng cho phép gọi chương trình Antigravity nguyên bản từ công cụ khác, kể cả chế độ không giao diện agy -p.",
-        "Theo tác giả, điều khoản cũ viết rộng khiến nhà phát triển lo ngay cả giao diện bọc hợp lệ cũng có thể đặt cả tài khoản Google, gồm Gmail, Drive và ảnh, vào rủi ro.",
-        "Điều khoản mới cho phép gọi Antigravity nguyên bản như một agent phụ (chương trình AI thực hiện tác vụ), nhưng vẫn cấm dùng thông tin OAuth trực tiếp ngoài chương trình chính thức hoặc biến nó thành cổng gọi mô hình thô.",
-        "Theo điều khoản, đình chỉ vì vi phạm Antigravity chỉ ảnh hưởng dịch vụ này; hệ thống bảo mật Google vẫn có thể tạm khóa cả tài khoản khi nghi bị chiếm đoạt hoặc gian lận nhiều tài khoản. Tác giả cho biết khóa tạm không xóa thư, ảnh, tệp; người dùng lấy lại quyền truy cập sau khi xác minh hoặc kháng nghị, và Google đang mở rộng tự mở khóa bằng SMS."
+        "Ngày 1/12/2026, Google sửa điều khoản và FAQ Antigravity: vi phạm có thể bị đình chỉ quyền dùng dịch vụ và được kháng nghị, nhưng không ảnh hưởng phần còn lại của tài khoản Google. Quy định mới cho phép chạy Antigravity nguyên bản qua giao diện khác, gọi như agent phụ (chương trình AI thực hiện tác vụ) hoặc dùng chế độ không giao diện agy -p.",
+        "Theo tác giả, điều khoản cũ viết quá rộng khiến nhà phát triển lo rằng dùng giao diện bọc hoặc agent phụ có thể làm mất cả tài khoản Google, gồm Gmail, Drive và ảnh. Google vẫn cấm dùng thông tin OAuth ngoài chương trình chính thức, biến Antigravity thành cổng gọi mô hình thô và chia sẻ quyền sử dụng.",
+        "Tài khoản Google của Noah từng bị khóa tạm thời; ngày 29/11 anh báo đã được khôi phục và vụ khóa không do Antigravity. Theo tác giả, tài khoản lâu không dùng rồi kích hoạt gói dùng thử được tặng đã chạm tín hiệu chống gian lận; Google nói hãng thường cảnh báo trước khi khóa riêng dịch vụ vi phạm.",
+        "Theo tác giả, hệ thống bảo mật riêng vẫn có thể tạm khóa cả tài khoản Google khi nghi bị chiếm đoạt hoặc gian lận nhiều tài khoản, dù điều khoản mới giới hạn việc đình chỉ vì vi phạm Antigravity ở dịch vụ này."
       ],
       "same_event_coverage_ids": [
         "327201fe8eb51206f4bc"
@@ -166016,7 +166010,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google sửa điều khoản Antigravity: vi phạm có thể bị đình chỉ dịch vụ, không ảnh hưởng tài khoản Google",
+      "editorial_headline_vi": "Google sửa điều khoản Antigravity: vi phạm chỉ ảnh hưởng dịch vụ, tài khoản vẫn có thể bị khóa bảo mật",
       "summary_sources": [
         {
           "id": "outlet",
@@ -166031,34 +166025,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.95,
+        "value": 8.45,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 9,
-          "notable": 6,
-          "meaning": 8
+          "notable": 7,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "meaning",
+            "problem": "The reader is not told that running or switching several consumer accounts on one machine still risks automated suspension, which is the main live risk left.",
+            "fix": "Add Google support's November 16 statement that multi-account concurrency on one host looks like pooling or rotation and risks suspension, and that users report false positives after switching accounts (outlet:p103-p105)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The partial remedy for security locks is missing.",
+            "fix": "Mention that Google is expanding SMS self-unlock for automated security lockouts, and that a temporary lock does not delete emails, photos or files (outlet:p025, p059)."
+          },
+          {
             "question": "notable",
-            "problem": "The reader never learns that the ban which set off the worry, Noah's, was restored and was caused by inactivity plus a trial activation tripping fraud signals, not by using Antigravity.",
-            "fix": "Add one sentence saying the widely discussed ban was reversed and Google confirmed it came from automated security signals, not Antigravity use (p014, p015, p029)."
+            "problem": "The Orca multi-account vault and switcher warning, a concrete tool-level risk, is absent.",
+            "fix": "Note the advice to stick to one Google account in Orca and skip its multi-account switcher (outlet:p095-p096)."
           },
           {
-            "question": "meaning",
-            "problem": "The text leaves out that running or switching between several consumer accounts on one machine is still risky and can be treated as pooling.",
-            "fix": "Mention that Google support says multi-account concurrency on one host looks like account pooling to its anti-abuse systems and risks suspension (p103, p104)."
-          },
-          {
-            "question": "what",
-            "problem": "The list of what stays banned leaves out sharing, pooling or reselling entitlements across users.",
-            "fix": "Add account sharing, pooling and reselling to the banned patterns (p043(c), p003)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Getting access back is described as happening 'after verification or an appeal', but the source says after verifying the account or winning an appeal.",
-            "fix": "Say access returns once the account is verified or the appeal is won (p025)."
+            "question": "notable",
+            "problem": "Practical risk-reduction guidance is omitted.",
+            "fix": "Briefly add the advice: avoid OAuth shims, proxies and account rotators; consider a separate Google account; and avoid single points of failure in Gmail (outlet:p127-p130)."
           }
         ],
         "writer_boats": [
@@ -166066,8 +166060,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b6fcb64892d12933bb4ec38d90c93104bb35ad821587528f51ce0978b7235fd5",
-        "scored_at": "2026-12-01T11:45:42.028295+00:00"
+        "prose_sha256": "93dc83791213b9cd2e86d4a750cc999b2641551e7a5e45993bf2fe18c237ec56",
+        "scored_at": "2026-12-01T19:46:17.196175+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -166709,10 +166703,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace",
       "key_points": [
-        "Tám mô hình OpenAI và 18 Gemini không còn được niêm yết trên phiên bản quốc tế của sàn AI Baidu vào thứ Hai, sau khi Semafor hỏi ba hãng về chúng.",
-        "Theo Baidu, sàn chuyển yêu cầu sang nhà cung cấp thứ ba; nhà phát triển có thể truy cập nhiều mô hình bằng một tài khoản. Theo Semafor, điều khoản của sàn chịu luật Trung Quốc và yêu cầu nội dung người dùng đưa vào, nhận về hoặc tạo ra tôn trọng các giá trị xã hội chủ nghĩa cốt lõi.",
-        "OpenAI xác nhận việc niêm yết mô hình của hãng không được cho phép; một người am hiểu sự việc nói sàn cũng không được phép bán lại Gemini. Baidu nói mỗi mô hình phải qua nhiều bước kiểm tra trước khi niêm yết, nhưng chưa trả lời Semafor cách các mô hình Mỹ được duyệt hoặc danh tính hai bên trung gian.",
-        "Semafor đặt vụ việc trong cuộc đấu tranh chống chưng cất mô hình (huấn luyện một mô hình bằng đầu ra của mô hình khác), nhưng nói không có bằng chứng các niêm yết này được dùng theo cách đó. Theo Semafor, việc bán lại trái phép mô hình Mỹ ở Trung Quốc thường qua trang trung gian chợ xám; lần này các mô hình xuất hiện trên sàn công khai của Baidu."
+        "Theo Semafor, các mô hình OpenAI và Google biến mất khỏi sàn AI mới của Baidu sau khi báo này hỏi chúng được đưa lên bằng cách nào. OpenAI xác nhận các niêm yết của mình không được phép; một người am hiểu vấn đề nói sàn không được phép bán lại Gemini.",
+        "Theo Baidu, sàn chuyển yêu cầu tới nhà cung cấp thứ ba; nhà phát triển có thể truy cập nhiều mô hình bằng một tài khoản. Baidu nói các mô hình phải qua kiểm tra, nhưng chưa trả lời Semafor cách mô hình Mỹ được duyệt.",
+        "Sàn từng niêm yết tám mô hình OpenAI và 18 mô hình Gemini trên phiên bản quốc tế, qua hai nhà cung cấp ít tên tuổi. Điều khoản sàn áp dụng luật Trung Quốc và yêu cầu nội dung người dùng nhập hoặc tạo ra tuân thủ “các giá trị xã hội chủ nghĩa cốt lõi”.",
+        "Semafor đặt vụ việc trong tranh chấp quyền truy cập và bán lại AI Mỹ tiên tiến; các cơ quan an ninh Mỹ và doanh nghiệp như Anthropic cáo buộc phòng thí nghiệm Trung Quốc dùng trung gian che người dùng cuối để chưng cất mô hình (huấn luyện bằng đầu ra của mô hình khác). Semafor nói không có bằng chứng các niêm yết của Baidu được dùng theo cách đó; việc bán lại trái phép thường qua trang trung gian chợ xám, còn lần này xuất hiện trên sàn công khai của Baidu."
       ],
       "same_event_coverage_ids": [
         "1fac2bbdfeb7af07f262"
@@ -166739,29 +166733,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.2,
+        "value": 8.7,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 8,
           "notable": 8,
-          "meaning": 7
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader is not told that this is part of a wider fight over who may access and resell advanced US AI. They also don't learn that US agencies and companies such as Anthropic accuse Chinese labs of distilling models through resellers that hide the end user.",
-            "fix": "Add the access and resale framing (outlet:p001) and the accusation about routing requests through intermediaries (outlet:p008)."
+            "problem": "The reader does not learn about OpenAI's new rule tightening control over third-party resellers.",
+            "fix": "Add that OpenAI now requires third-party platforms to get approval before reselling its models (outlet:p010)."
           },
           {
             "question": "notable",
-            "problem": "The reader doesn't learn why these listings stand out: OpenAI and Google do not offer their models in mainland China.",
-            "fix": "Add the parenthetical from outlet:p003."
+            "problem": "The reader is not told why a Chinese listing of these models stands out.",
+            "fix": "Note that OpenAI and Google do not offer their models in mainland China (outlet:p003)."
           },
           {
-            "question": "meaning",
-            "problem": "OpenAI's new rule requiring third-party platforms to get approval before reselling its models is missing.",
-            "fix": "Mention the rule from outlet:p010, and the spokesperson's statement on acting against unauthorized resellers from outlet:p005."
+            "question": "why",
+            "problem": "Google's side is thinner than the source.",
+            "fix": "Add that Google investigated the listings after Semafor raised them, and add OpenAI's statement that it takes action against unauthorized resellers (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader gets no timeline for the marketplace.",
+            "fix": "Mention that the domestic exchange launched on 12 Nov and the international version went live on 24 Nov (outlet:p002, outlet:p003)."
           }
         ],
         "writer_boats": [
@@ -166769,8 +166768,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "35a2fcee2e0cd76fda0fd2521ab6af9eb613affc2aa24a895bc16176cd7c6f64",
-        "scored_at": "2026-12-01T17:51:50.317699+00:00"
+        "prose_sha256": "529e6cd05c041fbd3b0c3efc8c57d1d78c6ad613bac233c3dd52ebbcf2429676",
+        "scored_at": "2026-12-01T19:36:59.834315+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -166871,10 +166870,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-news/nites-seeks-national-rules-for-ai-linked-job-cuts-in-indian-it",
       "key_points": [
-        "NITES đề nghị chính phủ Ấn Độ ban hành quy định toàn quốc buộc doanh nghiệp công bố số việc làm mất đi liên quan AI. Tổ chức đã gửi kiến nghị tới Bộ Lao động và Việc làm cùng Bộ Điện tử và Công nghệ thông tin (MeitY), trước mắt muốn áp dụng cho doanh nghiệp IT và dịch vụ hỗ trợ bằng công nghệ thông tin (ITeS).",
-        "Chủ tịch NITES Harpreet Singh Saluja nói đề xuất nhằm tăng minh bạch và trách nhiệm giải trình khi công nghệ ảnh hưởng sinh kế người lao động, chứ không nhằm ngăn doanh nghiệp dùng AI.",
-        "NITES muốn ghi riêng vị trí bị AI hoặc tự động hóa xóa bỏ hay tác động đáng kể, cùng số nhân viên được điều chuyển hoặc có cơ hội đào tạo lại. Saluja nói dữ liệu nên báo định kỳ cho cơ quan nhà nước, ưu tiên Bộ Lao động; đề xuất còn yêu cầu báo trước, trợ cấp thôi việc công bằng và xem xét đào tạo hoặc điều chuyển trước khi cho nghỉ việc.",
-        "Analytics India Magazine nhận xét khó tách số việc làm mất đi do AI khỏi các trường hợp tái cơ cấu, giảm chi phí hoặc thay đổi nhu cầu kinh doanh. Theo bài báo, số liệu nhân sự hiện được công bố vẫn chưa cho biết có bao nhiêu vị trí bị cắt giảm hoặc thay đổi trực tiếp do AI."
+        "NITES đề nghị chính phủ Ấn Độ lập khung quy định toàn quốc buộc doanh nghiệp công bố việc làm mất liên quan AI; tổ chức đã gửi kiến nghị riêng tới hai bộ phụ trách lao động và công nghệ thông tin. NITES muốn áp dụng trước cho doanh nghiệp IT và ITeS (dịch vụ hỗ trợ bằng công nghệ thông tin), rồi có thể mở sang ngành khác.",
+        "Chủ tịch NITES Harpreet Singh Saluja nói mục tiêu của đề xuất là minh bạch và trách nhiệm giải trình khi công nghệ ảnh hưởng sinh kế người lao động.",
+        "NITES muốn doanh nghiệp ghi riêng vị trí bị AI hoặc tự động hóa xóa bỏ hay ảnh hưởng đáng kể, số người được điều chuyển hoặc có cơ hội đào tạo lại, rồi báo cáo định kỳ cho cơ quan nhà nước, ưu tiên Bộ Lao động.",
+        "Analytics India Magazine lưu ý số liệu doanh nghiệp chưa cho biết bao nhiêu vị trí bị AI trực tiếp cắt giảm hoặc thay đổi, trong khi Agarwal, người được bài báo dẫn lời, cảnh báo một khung chung có thể gây khó cho doanh nghiệp nhỏ và startup. NITES đang tìm kiếm tham vấn rộng hơn; Saluja cho biết tổ chức sẽ chia sẻ phản hồi của hai bộ khi có."
       ],
       "same_event_coverage_ids": [
         "24df945cd81b8b7c5d52"
@@ -166890,7 +166889,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "NITES đề xuất Ấn Độ buộc công ty IT báo định kỳ số việc làm bị AI tác động",
+      "editorial_headline_vi": "NITES đề nghị Ấn Độ buộc hãng IT công bố việc làm mất liên quan AI và cơ hội đào tạo lại",
       "summary_sources": [
         {
           "id": "outlet",
@@ -166903,29 +166902,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.75,
+        "value": 8.4,
         "answers": {
           "what": 10,
-          "why": 9,
-          "notable": 8,
-          "meaning": 7
+          "why": 8,
+          "notable": 7,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn that the proposal is still at consultation stage, with no ministry response yet, or that a generic framework is said to risk burdening smaller firms and startups.",
-            "fix": "Add that NITES seeks wider consultations and will share the ministries' responses when available (outlet:p019), and the caution about smaller and start-up enterprises (outlet:p018)."
-          },
-          {
             "question": "notable",
-            "problem": "The attribution challenge is stated without the numbers that illustrate it.",
-            "fix": "Add the top-five IT firms' net drop of 6,981 in FY26 and 19,398 net additions in H1 FY27 (outlet:p014), and possibly Wipro's 20,000-employee productivity equivalent (outlet:p016)."
+            "problem": "The reader does not learn that the proposal also asks for advance notice, fair severance, and retraining or internal redeployment before redundancy.",
+            "fix": "Add the advance notice, fair severance, and retrain/redeploy-before-redundancy demands (outlet:p011)."
+          },
+          {
+            "question": "why",
+            "problem": "Saluja's explicit statement that the goal is not to discourage AI adoption is missing.",
+            "fix": "Add that the objective is not to discourage companies from adopting AI (outlet:p012)."
           },
           {
             "question": "meaning",
-            "problem": "The possibility of extending the framework beyond IT is missing.",
-            "fix": "Note that NITES may seek to extend it to other industries adopting AI (outlet:p013)."
+            "problem": "The difficulty of separating AI job losses from restructuring or cost cuts is only hinted at, with no figures.",
+            "fix": "Mention that the top five IT firms had a net headcount drop of 6,981 in FY26, then 19,398 net additions in H1 FY27, yet disclosures do not show AI's direct share (outlet:p014)."
           }
         ],
         "writer_boats": [
@@ -166933,8 +166932,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e1a549a2c5721d24403725a5fbda9e5b93b0043f138c9b4d79ab0c9df502a3ee",
-        "scored_at": "2026-12-01T17:42:43.190648+00:00"
+        "prose_sha256": "8bc6f6ecbf0c8a53d76d3ec0ba05e73a8e820ea2a6345dab18a8d568fa7af8dc",
+        "scored_at": "2026-12-01T19:46:17.196141+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -167320,10 +167319,10 @@
       "use_original_title": true,
       "source_url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
       "key_points": [
-        "David Fincher xác nhận dùng AI trong hậu kỳ phim The Further Mis-Adventures of Cliff Booth để chỉnh tóc giả, hướng nhìn và lời thoại của diễn viên. Ông cho biết các diễn viên được quét toàn thân; Brad Pitt và Scott Caan được ghép kỹ thuật số vào cảnh biển vì họ không thể quay tại đó.",
-        "Fincher nói công nghệ giúp điện ảnh làm những điều mới nhanh, dễ hơn và chấp nhận nhiều rủi ro hơn.",
-        "Morissette xin 25 điều để nói với con trai 15 tuổi, rồi xin phiên bản cho con sáu tuổi; danh hài Lane Moore cáo buộc những lời ấy lấy từ các nhà văn đáng được trả công. Atwood đưa vào bài Substack ảnh AI vẽ bà thành Radagast; năm 2023, bà cùng hơn 15.000 tác giả ký thư kêu gọi ngành AI xin phép, ghi công và trả thù lao khi dùng tác phẩm để huấn luyện mô hình.",
-        "WIRED nhận xét lời biện hộ của các nghệ sĩ ngày càng ít tác dụng, dù nhiều người vẫn có ấn tượng tốt về phim của Fincher nhưng băn khoăn về cách phim được làm ra. Bài viết cho rằng có thể đã quá muộn để các nghệ sĩ nghe cảnh báo từ những người từng ủng hộ họ."
+        "David Fincher xác nhận dùng AI hậu kỳ The Further Mis-Adventures of Cliff Booth để chỉnh tóc giả, hướng nhìn và lời thoại; WIRED ghi nhận phản ứng thất vọng từ người xem. Làn sóng chỉ trích cũng chạm tới Martin Scorsese, người ủng hộ một startup tạo ảnh và video bằng AI, cùng Ben Affleck, người bán công ty AI cho Netflix với giá khoảng 587 triệu USD.",
+        "WIRED cho rằng người hâm mộ kỳ vọng cao hơn ở nghệ sĩ từng sáng tạo không cần AI; người chỉ trích Morissette và Atwood còn cáo buộc AI dùng tác phẩm của nhà văn mà thiếu ghi công, trả tiền. Fincher nói công nghệ giúp làm điều mới nhanh và dễ hơn; Atwood đáp rằng AI đã ở khắp internet, tránh nó gần như phải tắt mọi thứ.",
+        "Atwood đăng chân dung AI của mình thành phù thủy Radagast lên mạng xã hội và dùng ảnh AI trong bài Substack, dù từng ký thư năm 2023 kêu gọi hãng AI xin phép, ghi công và trả tiền tác giả.",
+        "WIRED nhận xét lời biện hộ của các nghệ sĩ ngày càng kém thuyết phục với khán giả mệt mỏi vì nội dung AI, dù nhiều người vẫn có ấn tượng tốt về phim của Fincher. Fincher gợi ý Booth có thể là phim cuối của mình; WIRED cho rằng có thể đã quá muộn để các nghệ sĩ nghe cảnh báo từ người từng ủng hộ họ."
       ],
       "same_event_coverage_ids": [
         "4188fde5157f514c437f"
@@ -167343,7 +167342,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Fincher xác nhận dùng AI hậu kỳ, ghép Pitt và Caan vào cảnh biển; người hâm mộ phản đối",
+      "editorial_headline_vi": "Fincher xác nhận dùng AI hậu kỳ phim; Morissette và Atwood cũng vấp phản ứng từ người hâm mộ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -167356,34 +167355,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.75,
+        "value": 7.4,
         "answers": {
-          "what": 6,
-          "why": 6,
-          "notable": 8,
-          "meaning": 7
+          "what": 7,
+          "why": 9,
+          "notable": 6,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "Readers are not told that Morissette's 25 things came from ChatGPT, so the AI link in her case is only implied.",
-            "fix": "State that Morissette asked ChatGPT for the lists for her sons, as she told The New York Times while promoting her Christmas album (p011, p013)."
+            "problem": "The headline says Morissette faced backlash, but the reader never learns why. Her case, using ChatGPT to get words to comfort her children at Christmas, is missing.",
+            "fix": "Add that Morissette told The New York Times she asked ChatGPT for 25 things to say to her 15-year-old empath son, plus a version for her 6-year-old, after the family lost its home in the Palisades Fire, and that fans reacted with horrified disbelief (outlet:p11-p14)."
           },
           {
-            "question": "what",
-            "problem": "Morissette and Atwood appear without introduction, and the piece never explains that the story is about acclaimed artists facing backlash for using AI.",
-            "fix": "Add a framing sentence that even acclaimed creatives are taking AI shortcuts and fans strongly oppose it (p002). Identify Morissette as a rock singer and Atwood as the author of The Handmaid's Tale (p011, p015)."
+            "question": "notable",
+            "problem": "The text leaves out the most visible use of AI in Fincher's film.",
+            "fix": "Mention the full-body scans and that Brad Pitt and Scott Caan were digitally placed on a beach background because they could not shoot there (outlet:p07)."
           },
           {
-            "question": "why",
-            "problem": "The source's explanation of the backlash is missing.",
-            "fix": "Report that audiences tired of AI slop expect more from leading artists who have already shown what they can do without AI (p019)."
-          },
-          {
-            "question": "what",
-            "problem": "Atwood's backlash and her defense are missing.",
-            "fix": "Add the harsh comments, such as the charge that she warned of dystopia and now celebrates it (p017), and her 'Ai Termite Menace' reply that AI cannot be avoided (p018)."
+            "question": "notable",
+            "problem": "The reader does not learn the setting of Atwood's AI images.",
+            "fix": "Say the images showed people in a defamation lawsuit as Lord of the Rings characters, in a Substack post, and that her son Matthew Gibson made the portrait (outlet:p15-p16)."
           }
         ],
         "writer_boats": [
@@ -167391,8 +167385,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0009d26c1f1f6718ad7bfbb52c958bed358a852b5ca9a02f537678abc6b8c8c9",
-        "scored_at": "2026-12-01T17:27:41.863793+00:00"
+        "prose_sha256": "451aa72475be213ff03fe3491ef17fb87bbf3d777756db2141f1f38ba7a3c81d",
+        "scored_at": "2026-12-01T19:46:17.196042+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -167503,10 +167497,10 @@
       "use_original_title": false,
       "source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
       "key_points": [
-        "Nhóm CUGA cho biết CUGA dùng GPT-OSS-120B vượt agent LangGraph ReAct dùng cùng model ở cả bốn năng lực trên VAKRA, bộ bài kiểm tra agent doanh nghiệp. Agent là hệ AI dùng công cụ để làm việc; nhóm cải thiện cách hệ chọn công cụ, xử lý nhiều bước và đưa ra câu trả lời mà không đổi model.",
-        "Theo nhóm CUGA, ở tác vụ nhiều bước, cách viết sẵn cả chuỗi lệnh thường dùng sai dữ liệu vì bước sau cần kết quả của bước trước. Nhóm thêm chế độ xem kết quả sau từng lần gọi công cụ, bước lọc danh mục công cụ và quy trình chuẩn hóa câu trả lời dưới dạng các tùy chọn cấu hình.",
-        "Nhóm báo tỷ lệ thành công ở tác vụ nhiều bước tăng từ 19% ở mẫu tác vụ ban đầu lên 52,8%; con số này đo phần tác vụ được giải thành công. Trên bộ bài test VAKRA, ở năng lực xử lý nhiều bước, nhiều nguồn và có quy tắc, CUGA đạt 33,4% so với 18,7% của agent tham chiếu dùng cùng GPT-OSS-120B.",
-        "Chính nhóm nhận định khoảng cách với model hàng đầu đã thu hẹp chứ chưa biến mất: GPT-5.5 dùng ReAct vẫn đạt điểm cao hơn ở ba năng lực đầu, còn điểm của mọi hệ ở năng lực thứ tư đều thấp."
+        "Nhóm CUGA cho biết đã cải thiện cách agent (hệ AI dùng công cụ thực hiện tác vụ) chọn công cụ, xử lý nhiều bước và trả lời mà không đổi GPT-OSS-120B. Trên VAKRA, bộ bài kiểm tra agent, CUGA vượt LangGraph ReAct dùng cùng mô hình ở cả bốn năng lực.",
+        "Nhóm nhận thấy ở bài nhiều bước, chuỗi lệnh viết sẵn dễ dùng sai dữ liệu khi mỗi bước phụ thuộc kết quả bước trước.",
+        "Theo nhóm CUGA, tỷ lệ giải thành công bài nhiều bước trên VAKRA tăng từ 19% ở lần chạy đầu trên một mẫu tác vụ lên 52,8% sau cải tiến. Trên tập kiểm tra VAKRA, điểm bài nhiều bước qua nhiều nguồn kèm quy tắc của CUGA là 33,4%, so với 18,7% của agent tham chiếu dùng cùng GPT-OSS-120B.",
+        "Theo nhóm CUGA, các cách sửa đã thành tùy chọn cấu hình dùng lại, nên nhóm triển khai có thể chọn cách xử lý từng luồng công việc mà không phải viết bộ vận hành agent mới. Nhóm lưu ý kết quả chỉ từ một bộ kiểm tra với một mô hình: GPT-5.5 vẫn đạt điểm cao hơn ở ba năng lực đầu, còn điểm năng lực thứ tư đều thấp, nên khoảng cách với mô hình tiên tiến chỉ thu hẹp chứ chưa biến mất."
       ],
       "same_event_coverage_ids": [
         "d0194667c734951d4e2e"
@@ -167520,7 +167514,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nhóm CUGA báo vượt agent dùng cùng GPT-OSS-120B ở cả bốn năng lực trên VAKRA",
+      "editorial_headline_vi": "Không đổi GPT-OSS-120B, CUGA vượt LangGraph ReAct cùng mô hình ở cả bốn năng lực VAKRA",
       "summary_sources": [
         {
           "id": "outlet",
@@ -167535,34 +167529,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.65,
+        "value": 7.5,
         "answers": {
-          "what": 10,
-          "why": 7,
-          "notable": 9,
-          "meaning": 7
+          "what": 9,
+          "why": 6,
+          "notable": 6,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader never learns the one comparison where the harness work overtook a frontier model.",
-            "fix": "Add that on capability 4, CUGA on GPT-OSS-120B scored 33.4% against 28.8% for GPT-5.5 with a ReAct agent (p033, p046)."
+            "question": "notable",
+            "problem": "The reader does not learn what the three changes were.",
+            "fix": "Name native function calling (one tool call at a time, checking each result), the configurable tool shortlister and the final-answer pipeline. Add the estimated 45/30/20% split of the gain (outlet:p11-p13, p25)."
           },
           {
-            "question": "meaning",
-            "problem": "The source's own limits are missing, so the results read as more general and more precise than the source claims.",
-            "fix": "State that the results come from one benchmark and one model, and that the first-run scores for capabilities 1 and 4 and the split of the gain are estimates (p045, p047)."
+            "question": "notable",
+            "problem": "The most striking comparison is missing: on capability 4, CUGA on the open-weight model beat GPT-5.5 with ReAct.",
+            "fix": "Add 33.4% vs 28.8% on capability 4 against GPT-5.5 (outlet:p33, p46)."
           },
           {
             "question": "why",
-            "problem": "Only the multihop failure is explained. The reasons for the tool filter and the answer pipeline are absent.",
-            "fix": "Add that hundreds of similarly named tools led the model to pick the wrong tool or make up arguments (p006), and that runs gave wrongly formatted or empty answers (p009)."
+            "problem": "The reader does not learn why the harness matters or the main failure causes beyond the multihop one.",
+            "fix": "Add that open-weight ~100B models, which many enterprises must use for cost, privacy or on-premises reasons, forgive a weak harness less. Add that hundreds of near-identical APIs led to wrong tool choices (outlet:p02, p06)."
           },
           {
             "question": "meaning",
-            "problem": "The reader does not learn why the changes being configuration settings matters.",
-            "fix": "Mention that the fixes are reusable settings, so teams can mix code-first and function-calling modes without writing a new harness for each workflow (p034, p050)."
+            "problem": "The text drops the caveat that some figures are estimates.",
+            "fix": "Note that the first-run scores for capabilities 1 and 4, and the split of the gain, are estimates (outlet:p47)."
           }
         ],
         "writer_boats": [
@@ -167570,8 +167564,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "65bcbb89e5cbcdbf7bac1be98db847dd6a98500c525098f0dce73055b57397ba",
-        "scored_at": "2026-12-01T17:19:36.651504+00:00"
+        "prose_sha256": "7000a0163feaeef754b228fe8bda782260fc64cd6b59a3b76ec46fe370d0c588",
+        "scored_at": "2026-12-01T19:46:17.196111+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -168024,10 +168018,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-news/google-expands-ai-manufacturing-logistics-and-energy-investments-in-andhra-pradesh",
       "key_points": [
-        "Google công bố cùng chính quyền Andhra Pradesh loạt sáng kiến sản xuất, logistics, năng lượng và ứng dụng AI để mở rộng AI Hub dự kiến tại Visakhapatnam. Hãng dự kiến lập cơ sở tích hợp hệ thống AI theo từng tủ máy; Kananam Logistics Hub được đề xuất làm nơi lưu trữ thiết bị và phân phối trong vùng cho hoạt động của Google.",
-        "Preeti Lobana, lãnh đạo Google India, nói hãng mở rộng hợp tác với bang để công nghệ từ AI Hub đóng góp nhiều hơn cho kinh tế và cộng đồng. Theo Google, cơ sở tích hợp sẽ kết hợp bộ tăng tốc, công nghệ làm mát tiên tiến và thiết bị mạng cho hệ thống tính toán AI.",
-        "Hãng còn nêu các khóa đào tạo về điện mặt trời và pin, dự án điện mặt trời mái nhà và tưới tiêu để giảm chi phí điện cho hộ dân, nông dân, trường học; các ứng dụng AI gồm nền tảng tiếng Telugu cho doanh nghiệp nhỏ, đào tạo giáo viên và chứng chỉ cho nhân viên King George Hospital.",
-        "Analytics India Magazine nhận xét các sáng kiến nối tiếp kế hoạch đầu tư hạ tầng AI của Google tại Visakhapatnam, khi hãng tìm cách mở rộng tác động của dự án qua tích hợp phần cứng tại chỗ, hạ tầng năng lượng và ứng dụng AI trong nhiều lĩnh vực."
+        "Google công bố cùng chính quyền Andhra Pradesh mở rộng AI Hub dự kiến tại Visakhapatnam bằng các sáng kiến sản xuất, logistics, năng lượng và ứng dụng AI. Hãng dự kiến lập cơ sở tích hợp hệ thống AI theo tủ máy; trong giáo dục, Google hợp tác với AI Living Labs Foundation đưa chương trình AI Research Foundations của Google DeepMind tới các trường nhóm 2, 3, đồng thời đưa Google Workspace và Chromebook vào lớp học.",
+        "Preeti Lobana, lãnh đạo Google India, nói hãng mở rộng hợp tác với bang để công nghệ từ AI Hub đóng góp nhiều hơn cho kinh tế và cộng đồng. Chương trình Energy Impact Programme kéo dài ba năm, tập trung cải thiện độ tin cậy của lưới điện và khả năng chi trả năng lượng tại Andhra Pradesh.",
+        "Chương trình năng lượng sẽ tài trợ triển khai hệ thống pin lưu trữ cùng APEPDCL và CoEET tại Visakhapatnam. Google cũng hợp tác với EcoBox Industrials Asset IV phát triển Kananam Logistics Hub; theo hãng, khu công nghiệp được đề xuất này sẽ phục vụ hoạt động của Google và các doanh nghiệp thương mại điện tử, logistics, ô tô, hàng tiêu dùng, sản xuất nhẹ.",
+        "Analytics India Magazine nhận xét các sáng kiến nối tiếp kế hoạch đầu tư hạ tầng AI của Google tại Visakhapatnam, khi hãng tìm cách mở rộng tác động qua tích hợp phần cứng tại chỗ, hạ tầng năng lượng và ứng dụng AI trong nhiều lĩnh vực."
       ],
       "same_event_coverage_ids": [
         "79fe802c5bf1f4b6784f"
@@ -168045,7 +168039,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google mở rộng AI Hub dự kiến tại Visakhapatnam với cơ sở tích hợp hệ thống AI và chương trình năng lượng ba năm",
+      "editorial_headline_vi": "Google mở rộng AI Hub dự kiến ở Visakhapatnam với cơ sở tích hợp AI và chương trình năng lượng ba năm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -168058,34 +168052,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 8.9,
         "answers": {
-          "what": 8,
+          "what": 10,
           "why": 9,
           "notable": 7,
-          "meaning": 9
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The headline mentions a three-year energy programme, but the body never says what it does. The reader misses that it funds battery energy storage systems with APEPDCL and CoEET to improve grid reliability and affordability.",
-            "fix": "Add one sentence on the Energy Impact Programme: battery energy storage deployment with APEPDCL and CoEET, aimed at grid reliability and energy affordability (p009-p010)."
-          },
-          {
-            "question": "what",
-            "problem": "The Kananam Logistics Hub appears without the partner developing it.",
-            "fix": "State that Google is developing it with EcoBox Industrials Asset IV as a proposed Grade-A industrial campus (p013)."
+            "problem": "The reader does not learn about the AP MSME AI Platform, which uses conversational AI in Telugu to help small businesses and supports the state's 'One Family, One Entrepreneur' vision.",
+            "fix": "Add one sentence on the MSME platform built with the state's MSME department (outlet:p016)."
           },
           {
             "question": "notable",
-            "problem": "The logistics hub is shown only as serving Google. The source says it will also serve e-commerce, third-party logistics, automotive, consumer goods and light manufacturing businesses.",
-            "fix": "Mention the other sectors the hub will serve (p014)."
+            "problem": "The healthcare piece is missing: the AI for Healthcare Professionals Certificate for clinicians and staff at King George Hospital.",
+            "fix": "Mention the certificate and its focus on administrative tasks, discharge communication and hospital workflows (outlet:p018)."
           },
           {
             "question": "notable",
-            "problem": "The education part is reduced to teacher training. The DeepMind AI Research Foundations curriculum at tier 2 and tier 3 campuses and the Workspace and Chromebook rollout are missing.",
-            "fix": "Briefly add the DeepMind curriculum with the AI Living Labs Foundation and the Workspace and Chromebooks rollout in classrooms (p017)."
+            "problem": "The energy programme is reduced to battery storage. The reader misses that it also funds solar and battery training and rooftop and irrigation solar projects meant to cut electricity costs for households, farmers and schools.",
+            "fix": "Add the training and solar projects described in outlet:p011."
           }
         ],
         "writer_boats": [
@@ -168093,8 +168082,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "c30c528c54699c2c328a72f15a1244715b9e17f53f140d752703d37197745053",
-        "scored_at": "2026-12-01T17:27:41.863919+00:00"
+        "prose_sha256": "9e78cdd0b05e843a16049ea68f7b093033cb5d231e7fcafd92851329e1199479",
+        "scored_at": "2026-12-01T19:36:59.834215+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -168199,10 +168188,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/01/2026/huang-tells-congress-nvidia-followed-export-national-security-laws",
       "key_points": [
-        "Jensen Huang nói ông không tin mình đã cung cấp thông tin nhạy cảm hoặc mật cho Alice Huang, người bị cáo buộc là đặc vụ Trung Quốc. Trong bản phát biểu chuẩn bị cho cuộc chất vấn trước các nghị sĩ Mỹ, ông nói Nvidia đã tuân thủ luật hiện hành và không bán chip bị hạn chế cho bên chuyển chúng sang Trung Quốc.",
+        "Jensen Huang nói ông không tin mình đã cung cấp thông tin nhạy cảm hoặc mật cho Alice Huang, người bị cáo buộc là đặc vụ Trung Quốc. Trong phát biểu chuẩn bị gửi lãnh đạo hai ủy ban Hạ viện, ông khẳng định Nvidia tuân thủ luật hiện hành và không bán chip bị hạn chế cho bên chuyển chúng sang Trung Quốc.",
         "Theo Semafor, tin về các lô chip Nvidia tiên tiến do Megaspeed chuyển đi đã thúc đẩy lời kêu gọi siết kiểm soát xuất khẩu chip sang Trung Quốc.",
-        "Alice Huang từng là lãnh đạo Megaspeed và từng có quan hệ tình cảm với Jensen Huang; ông nói công ty này không chuyển chip sang Trung Quốc trong phạm vi hiểu biết của mình. Huang còn nói ông không tin Alice Huang là người của tình báo Trung Quốc và chưa từng được chính phủ Mỹ cảnh báo về bà.",
-        "Semafor nhận xét bản phát biểu nhấn mạnh những điều Huang không biết, qua đó đẩy trách nhiệm cho người khác nếu có sai phạm. Trong khi đó, Semafor cho biết các lô hàng Megaspeed được báo cáo vẫn đang thúc đẩy lời kêu gọi siết kiểm soát xuất khẩu chip sang Trung Quốc."
+        "Alice Huang từng có quan hệ tình cảm với Jensen Huang và là cựu lãnh đạo Megaspeed; ông nói trong phạm vi hiểu biết của mình, công ty này không chuyển chip sang Trung Quốc. Sau một ngày chất vấn Huang, các nghị sĩ dự kiến phỏng vấn kín cố vấn pháp lý Nvidia vào thứ Tư và nghe CEO điều trần công khai trước Thượng viện vào thứ Năm.",
+        "Theo Semafor, các nghị sĩ đang chuẩn bị biện pháp kiểm soát xuất khẩu lưỡng đảng trong dự luật quốc phòng thường niên, phần lớn do vụ Nvidia từng buộc Huang từ chức 11 ngày. Semafor nhận xét bản phát biểu nhấn mạnh những điều Huang không biết, qua đó đẩy trách nhiệm cho người khác nếu có sai phạm."
       ],
       "same_event_coverage_ids": [
         "5c45d9870e0d36070814",
@@ -168230,46 +168219,35 @@
           "role": "outlet",
           "name": "semafor",
           "url": "https://www.semafor.com/article/12/01/2026/huang-tells-congress-nvidia-followed-export-national-security-laws"
-        },
-        {
-          "id": "coverage1",
-          "role": "coverage",
-          "name": "bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning"
         }
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.45,
+        "value": 8.75,
         "answers": {
-          "what": 8,
-          "why": 9,
-          "notable": 7,
-          "meaning": 5
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader learns only of general 'calls' to tighten controls. They do not learn that lawmakers are preparing bipartisan export-control measures in the annual defense bill, largely because of this scandal.",
-            "fix": "Replace the repeated export-control sentence in the last paragraph with the bipartisan measures planned for the defense bill (outlet:p008)."
+            "question": "notable",
+            "problem": "The reader does not learn that Huang said he did not believe Alice Huang was a Chinese intelligence asset and never received a defensive intelligence briefing about her from the US government.",
+            "fix": "Add that part of his statement (outlet:p004)."
           },
           {
             "question": "meaning",
-            "problem": "The scandal's weight is lost: the reader never learns that it forced Huang into an 11-day resignation.",
-            "fix": "Add that the scandal forced Huang into an 11-day resignation (outlet:p008)."
+            "problem": "Huang's own framing is missing: the US government sets policy, national security comes first, and Nvidia's obligation to comply is unconditional.",
+            "fix": "Add a short paraphrase of outlet:p011."
           },
           {
             "question": "notable",
-            "problem": "The schedule is missing: a day of questioning, Wednesday's closed-door interview with Nvidia's general counsel and Thursday's public Senate testimony.",
-            "fix": "Add the schedule from outlet:p006."
-          },
-          {
-            "question": "what",
-            "problem": "The reader does not learn that the statement was addressed to the House Foreign Affairs Committee and the select committee on China, or that Huang says compliance with US export-control law is 'unconditional'.",
-            "fix": "Name the two committees (outlet:p003) and add the unconditional-compliance quote (outlet:p007)."
+            "problem": "The political context is missing: Trump pushed to get Huang reinstated and called him a 'great gentleman', and the House intelligence chair withdrew his committee from the proceedings.",
+            "fix": "Mention Trump's role (outlet:p008) and the intelligence panel's withdrawal (outlet:p006)."
           }
         ],
         "writer_boats": [
@@ -168277,8 +168255,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "cf44ad4f4adfb9e89602192bd09f8fe7553bd99d0af6db666f7ccb161b32a58d",
-        "scored_at": "2026-12-01T17:19:36.651677+00:00"
+        "prose_sha256": "08ae0e28368687deff5d3686cd9121bcf7de6f0d0eaca25bfce2586427ca0c65",
+        "scored_at": "2026-12-01T19:36:59.834256+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -168640,6 +168618,1066 @@
         "1cb48fbcd97dd2d03c07"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "d4025e01daaddb9b181d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/salesforce-debuts-platform-allow-agencies-build-ai-models-they-control/417478/",
+      "key_points": [
+        "Salesforce ra mắt Missionforce Foundry, nền tảng cho phép cơ quan công quyền tự xây tác nhân AI (phần mềm tự xử lý công việc), mô hình và ứng dụng bằng dữ liệu do họ kiểm soát.",
+        "Salesforce nói các công cụ mới có thể biến thông tin chuyên biệt, nhạy cảm nằm ở nhiều hệ thống thành thông tin hữu ích cho công việc của cơ quan.",
+        "Salesforce cho biết trong thử nghiệm nội bộ, mô hình NVIDIA Nemotron 3 Nano Omni được tinh chỉnh bằng ảnh vệ tinh nguồn mở đã nâng tỷ lệ phát hiện cháy rừng từ 26% lên 88,4% mà không tăng số trường hợp phát hiện sai. Công ty EMBERPOINT hiện mới tìm hiểu việc dùng Missionforce để kết hợp các tín hiệu như sét đánh trong ứng phó cháy rừng.",
+        "Theo Salesforce, Foundry còn có thể kết nối dữ liệu về nhân sự, tài sản và hoạt động mà không cần di chuyển dữ liệu giữa các hệ thống với chi phí tốn kém. Hãng chỉ nêu việc xác định mối đe dọa theo thời gian thực để điều động máy bay hoặc bố trí đội chữa cháy như một tình huống tích hợp này có thể hỗ trợ."
+      ],
+      "same_event_coverage_ids": [
+        "4ad369b54d6399e2efb4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Salesforce Missionforce Foundry",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Kendall Collins"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Salesforce ra mắt Missionforce Foundry, công bố tỷ lệ phát hiện cháy rừng đạt 88,4% trong thử nghiệm nội bộ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nextgov",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/salesforce-debuts-platform-allow-agencies-build-ai-models-they-control/417478/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "'Tình huống tích hợp này' refers to an integration the Vietnamese never names, so the reader cannot tell what is integrated.",
+            "fix": "Say the integration is with NVIDIA Nemotron open models and CUDA-X libraries for text, audio and image workloads, and that the example was a state emergency management agency (outlet:p006-p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told who the platform targets or what Salesforce says it changes.",
+            "fix": "Add that Missionforce is a unit serving defense, intelligence and aerospace agencies (outlet:p011), and give Collins's point about tuning models to operational needs, from citizen services to national security (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The paragraph merges two capabilities: a unified model of people, assets and operations, and connecting data across systems without migration.",
+            "fix": "Keep them separate as in outlet:p004, and mention that agencies can build secure open-weight models."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d01f7d6b3171b62ba99c490ea399fe7a792cd674c42a86912fefd068c135cf97",
+        "scored_at": "2026-12-01T19:15:59.976908+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ebd0cfe65adb5a4c4138",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "key_points": [
+        "NVIDIA thông báo các máy chủ Amazon EC2 P7 dùng nền tảng Vera Rubin, gồm hệ thống NVL72, đã được cung cấp rộng rãi trên AWS cho việc huấn luyện và chạy mô hình AI.",
+        "Theo NVIDIA, khách hàng đưa AI vào vận hành cần năng lực tính toán để huấn luyện và chạy mô hình, dữ liệu kịp thời cho tác nhân AI (phần mềm tự thực hiện công việc), cùng quy trình phát triển robot từ mô phỏng đến triển khai. Các máy chủ P7 được cung cấp qua những dịch vụ và công cụ AWS mà khách hàng đang dùng, theo NVIDIA.",
+        "NVIDIA cho biết P7-VeraRubin UltraServers có năng lực tính toán của bộ xử lý đồ họa (GPU) gấp 2,3 lần P6e-GB300 UltraServers thế hệ trước. Datadog đang dùng Vera Rubin để mở rộng việc huấn luyện và chạy mô hình; lãnh đạo Datadog kỳ vọng công việc điều tra sự cố bằng AI sẽ nhanh hơn và ít tốn kém hơn.",
+        "NVIDIA cho rằng việc tích hợp phần mềm của hãng vào dịch vụ AWS có thể giúp nhà phát triển triển khai mô hình và ứng dụng dùng GPU với ít công việc quản lý hạ tầng hơn. Một phần hợp tác khác vẫn đang được phát triển: NVIDIA và AWS đang tìm cách tích hợp Cedar vào OpenShell để nhà phát triển quy định tác nhân AI được truy cập và làm gì."
+      ],
+      "same_event_coverage_ids": [
+        "7a8d0e894364cf5d18c4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "NVIDIA Vera Rubin on Amazon EC2",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Amazon EC2 P7-VeraRubin được cung cấp rộng rãi; NVIDIA nói năng lực GPU gấp 2,3 lần P6e-GB300",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nvidia",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.45,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn the wider collaboration this launch builds on.",
+            "fix": "Add the plan for 2 million additional NVIDIA GPUs on AWS in 2027-2028, announced earlier this year, and that the news came at re:Invent (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "Only the UltraServer comparison is given, which leaves out the second product line.",
+            "fix": "Add that P7-Rubin instances deliver 2.6x the GPU compute of P6-B300 instances, for models of up to about 1 trillion parameters (outlet:p007-p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The software integration is described only in general terms.",
+            "fix": "Name one concrete integration, such as NVIDIA Dynamo in SageMaker HyperPod Inference (outlet:p014-p015), or the work to bring Vera CPUs for agent workloads to AWS (outlet:p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "'Lãnh đạo Datadog' is vague.",
+            "fix": "Identify Julien Launay as senior director of cognitive systems at Datadog (outlet:p010)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c75e06d16598053a12d1d907c81887ffb614be9872673bf1eedfa7cdc0a66bde",
+        "scored_at": "2026-12-01T19:15:59.976997+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7a44c8a6048e0b1b81b1",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-01/tdk-s-635-million-ai-bet-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3dae072f7499ec44fbe6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "26b6a1d268d925a2be1a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "be105d81e0bb74817c28"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "103b4a95c3039314a8ba",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/amazon-to-deploy-faster-ai-chip-that-competes-with-cerebras",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c46e69b626aece8bba9f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4b5de2f99be8a10b423b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "840916e99657b6113425"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "acb52b5e195fd2403cdd",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "key_points": [
+        "Meta công bố Muse Charm giá 299 USD, cho đặt mua ngay bằng cách hỏi tác nhân AI Muse (phần mềm AI nhận và xử lý yêu cầu); Bloomberg cho biết thiết bị cũng được bán qua ứng dụng Muse. Theo Bloomberg, Muse Charm sẽ lên kệ tại cửa hàng Meta vào thứ Năm.",
+        "Theo The Verge, ý tưởng của thiết bị nhỏ có màn hình này là trò chuyện với Muse mà không cần rút điện thoại, gõ vào ứng dụng hay trình duyệt, hoặc dùng kính thông minh.",
+        "Muse Charm tương thích iPhone và Android, có camera trước và sau, pin tối đa 24 giờ cùng chuẩn IP54 chống bụi và nước bắn. Theo The Verge, thiết bị đi kèm 12 tháng Verizon 5G không tính thêm phí, cho phép dùng khi xa điện thoại hoặc không có Wi-Fi.",
+        "Bloomberg nhận định Muse Charm có thể cạnh tranh với smartphone. The Verge cho biết Meta trước đó đã cho phép người dùng tự làm Muse Gadgets bằng phần cứng mã nguồn mở."
+      ],
+      "same_event_coverage_ids": [
+        "7d5f1ec28b7f13cf4ddd",
+        "8b93c40b3287c6a177a2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Meta Muse Charm",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Sean Hollister"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Meta mở bán Muse Charm giá 299 USD qua Muse, đưa thiết bị lên kệ vào thứ Năm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.55,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not get a clear picture of what the gadget looks like.",
+            "fix": "Add the source's description of a tiny screen gadget resembling an AI-focused Tamagotchi (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "38e6e9830d280b094e9ba30c972ab9b09336c4a336cdf07e713feb62cffe5333",
+        "scored_at": "2026-12-01T19:22:34.019505+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3943613949082ac19f4f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "key_points": [
+        "Tại phiên điều trần về tranh chấp lao động ở Illinois, thẩm phán liên bang Nancy Rosenstengel yêu cầu luật sư Tom Applewhite tự tranh luận thay vì dựa vào câu trả lời của AI. Theo Rosenstengel, Applewhite gần như hoàn toàn phụ thuộc vào AI để trả lời tòa, dù bà đã nhắc ông về việc dùng công cụ này.",
+        "Thẩm phán Nancy Rosenstengel nói bà không thấy luật sư dừng lại kiểm tra câu trả lời của AI có chính xác hay lập luận có phục vụ lợi ích thân chủ hay không; ông vẫn dùng AI sau khi bị nhắc.",
+        "Theo TechCrunch, gần như mỗi lần thẩm phán đặt câu hỏi, Applewhite lại gõ điện thoại, chờ phản hồi rồi đọc từ màn hình. Ông đại diện Darren Huffman trong vụ kiện U.S. Steel về cáo buộc không hỗ trợ tình trạng khuyết tật và trả đũa sau khi khởi kiện.",
+        "Rosenstengel không định xử phạt Applewhite, nhưng sau vụ việc đã sửa quy định phòng xử án của mình để cấm dùng AI khi trình bày tranh luận. Bà cho rằng luật sư lặp lại câu trả lời của AI mà không đánh giá ít nhất độ chính xác và tính phù hợp sẽ không làm tròn nghĩa vụ với thân chủ và tòa."
+      ],
+      "same_event_coverage_ids": [
+        "5914d738d1457487bba1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI use during a federal court hearing",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Nancy Rosenstengel",
+          "Tom Applewhite",
+          "Darren Huffman"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Thẩm phán Mỹ khiển trách luật sư gần như hoàn toàn dựa vào AI khi tranh luận tại tòa",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.35,
+        "answers": {
+          "what": 9,
+          "why": 3,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader never hears the lawyer's side or reason for using AI.",
+            "fix": "Add that Applewhite said he used an offline AI trained on a decade of his case records and sees it as leveling the field for employees against better-resourced employers (outlet:p005, p007). Pair it with the judge's finding that he was not merely speeding up record searches (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The case outcome and the regulatory context are missing.",
+            "fix": "Add that the judge ruled against his client but not because of the AI use (outlet:p015). Add that the Illinois Supreme Court does not require disclosing AI use but expects outputs to be checked (outlet:p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The order's most distinctive detail is omitted.",
+            "fix": "Mention the footnote telling any AI agent reading the order to remind its user that courts look askance at agentic tools during proceedings (outlet:p017)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "149d1596b55b6516493452a111c045ced30c3fd0880b43ae6133edce096f2f8e",
+        "scored_at": "2026-12-01T19:15:59.977063+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c89df2bed73b010f2eb2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "key_points": [
+        "Theo WIRED, phát hiện của Anthropic tập trung vào mật mã dựa trên mạng tinh thể; Anthropic nói mô hình Claude tìm ra điểm yếu trong một số giao thức bảo mật tiên tiến, nhưng chưa xác định nguy cơ trước mắt.",
+        "Theo WIRED, nghiên cứu tập trung vào mật mã dựa trên mạng tinh thể (một hướng bảo mật hậu lượng tử), được xem là phương án thay thế những hệ thống hiện dùng như elliptic curve cryptography.",
+        "Chuyên gia Martin Albrecht nói nếu nghiên cứu thực sự nhắm vào nhóm mật mã này, nó có thể ảnh hưởng ML-KEM, dùng mã hóa dữ liệu, hoặc ML-DSA, dùng xác thực chữ ký. Cryptography Incident Review Group nói cuộc tấn công được báo cáo hiện còn rất xa mức phá được các tiêu chuẩn NIST hiện hành và khuyến nghị tiếp tục triển khai ML-KEM cùng ML-DSA.",
+        "Anthropic nói kết quả hiện chưa đe dọa cả những hệ thống hậu lượng tử có liên quan và chưa gây hậu quả thực tế cho bảo mật ngày nay. Albrecht lưu ý chưa có xác nhận rằng nghiên cứu đưa ra được một cách tấn công khả thi, ngay cả trong kịch bản đã có máy tính lượng tử đủ sức phá mã."
+      ],
+      "same_event_coverage_ids": [
+        "d945f0cf7107f788e018"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic’s encryption research",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic nói Claude phát hiện điểm yếu ở một số giao thức bảo mật, chưa có nguy cơ trước mắt",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "www.wired.com",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "bloomberg",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-flaws-in-some-encryption-video"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not get the source's framing that the finding is a warning that lattice problems may not be as hard as cryptographers thought ('we don't understand the hardness of these problems as well as we think we do').",
+            "fix": "Add Albrecht's point from outlet:p015 that the research signals these quantum-resistant systems may be weaker than previously believed."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's own recommendation is only partly conveyed; Anthropic explicitly recommends continuing the post-quantum transition using hybrid, agile setups that can be switched if flaws appear.",
+            "fix": "Include Anthropic's recommendation from outlet:p021 to continue transitioning to post-quantum cryptography with hybrid and agile systems."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "affc70b4c1f658457a8531e4e06c0aeb998a0b0c7ed1d3446969fcde6755f697",
+        "scored_at": "2026-12-01T19:15:59.977094+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a65a484546ff728e74a1",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "key_points": [
+        "Trong phòng lab, thuốc CellGemma ưu tiên giúp CAR T loại bỏ dòng tế bào ung thư tuyến giáp có ít hoặc không phát hiện GPNMB; CAR T đơn lẻ không làm được. CAR T là tế bào miễn dịch được chỉnh sửa để tấn công ung thư; CellGemma là mô hình mở dự đoán phản ứng của tế bào với thuốc.",
+        "Google DeepMind giải thích rằng một thuốc có thể tác động nhiều quá trình trong tế bào, còn phản ứng phụ thuộc vào loại tế bào, nên khó chọn thuốc hoặc gene để thử. Theo hãng, việc thử trực tiếp trong phòng lab chậm và tốn kém, khiến chỉ một phần nhỏ các hướng điều trị có thể được kiểm tra.",
+        "Google DeepMind cho biết CellGemma chạy hơn một triệu lượt mô phỏng, sàng lọc gần 20.000 gene người và 15.000 thuốc để tìm cách tăng GPNMB, dấu hiệu trên tế bào u mà CAR T nhắm tới. Trong thử nghiệm trên các dòng tế bào ung thư tuyến giáp, một số thuốc được mô hình ưu tiên đã làm tăng protein GPNMB trên tế bào u.",
+        "Google DeepMind xem đây là bằng chứng bước đầu trong phòng lab cho thấy CellGemma có thể hỗ trợ nghiên cứu mô hình bệnh và tìm hướng điều trị mới. Hãng phát hành mô hình theo giấy phép mở Apache 2.0 để giới nghiên cứu chạy sàng lọc ảo tại chỗ và chọn ứng viên đưa vào thử nghiệm."
+      ],
+      "same_event_coverage_ids": [
+        "4521ff75a3d154014921"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google DeepMind CellGemma",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trong phòng lab, CellGemma giúp tìm thuốc để CAR T loại bỏ tế bào ung thư tuyến giáp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "google",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.65,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The story leads with the lab application rather than the source's main event, the launch of CellGemma itself; the announcement framing is present but secondary.",
+            "fix": "Foreground that DeepMind is introducing CellGemma as a next-generation open model for predicting cellular responses (outlet:p002), then present the lab result as the demonstration."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader misses CellGemma's distinguishing accessibility angle — a lightweight model that runs on a single workstation GPU and was trained on 564 million cell states.",
+            "fix": "Add the single-GPU footprint and the 564-million cell-state training figure from outlet:p008 and outlet:p009."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0ea96bdc8016e8425b039a6458ac8073569cc137fc42788345811e6e18e14e7b",
+        "scored_at": "2026-12-01T19:15:59.977122+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8a3a6b050a30c2ccbf1c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "key_points": [
+        "Google đưa Dataset Curator và Citation Checker vào plugin Scientific Literature trên Antigravity, không gian nghiên cứu có tác nhân AI (phần mềm AI xử lý tác vụ). Hai công cụ hiện đã có trong bộ kỹ năng và công cụ trực quan để làm việc với bài báo, bản thảo nghiên cứu.",
+        "Theo Google, hàng triệu bài báo xuất bản mỗi năm khiến việc đọc và kiểm chứng tài liệu tốn thời gian, có thể thành nút thắt trong nghiên cứu. Hãng nói số đo quan trọng có thể nằm trong phần chữ, hình hoặc bảng bổ sung, còn đối chiếu từng nhận định và trích dẫn với nguồn gốc rất mất công.",
+        "Google cho biết Dataset Curator gom dữ liệu định lượng và định tính từ PDF, hình và tài liệu bổ sung, gắn từng điểm dữ liệu với nguồn; hãng nói công việc lập bảng thủ công kéo dài nhiều tuần được rút xuống vài giờ.",
+        "Google nói hai công cụ chú trọng khả năng lần ngược nguồn và nhằm hỗ trợ nhà khoa học phối hợp với tác nhân AI. Hãng nhận định với các mẫu AI và tùy chỉnh mới trong Antigravity, việc gom dữ liệu bằng Gemini chính xác hơn, xử lý được quy mô lớn hơn và đáng tin cậy hơn trước."
+      ],
+      "same_event_coverage_ids": [
+        "e1dc2297fcba03c85222"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google Antigravity Scientific Literature customizations",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google bổ sung công cụ gom dữ liệu và kiểm chứng trích dẫn khoa học cho Antigravity",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "google",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.3,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 6,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Citation Checker is named but never described, so the reader does not learn what it does.",
+            "fix": "Add that it checks bibliography entries against authoritative databases, checks whether the cited text supports each in-text claim, and helps catch potentially hallucinated references (outlet:p006)."
+          },
+          {
+            "question": "what",
+            "problem": "The improved Paper Finder retrieval capability is left out.",
+            "fix": "Mention that the Paper Finder skill retrieves open-access PDFs, XMLs, figures and supplements from open repositories while respecting rate limits (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a5a765741b0cb5074c5ef91a7f2d6359e84680345b7ed02e8bb94f5a76d60a7d",
+        "scored_at": "2026-12-01T19:22:34.019549+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d7fc64141297a4b7c29d",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "key_points": [
+        "Trong dữ liệu 30 ngày từ Claude Code, OpenCode, Codex, Pi và Kilo, nhóm tác giả ghi nhận việc tạo lại bộ nhớ đệm câu lệnh sau lúc người dùng nghỉ chiếm 23,1% tổng hóa đơn Claude, so với 9,3% ở GPT.",
+        "Theo nhóm tác giả, chênh lệch đến từ thời hạn lưu mặc định của bộ nhớ đệm: 5 phút với Claude và tối thiểu 30 phút với GPT.",
+        "Ở giá niêm yết Anthropic, nghỉ 8 phút trong phiên Claude Opus 5.5 có 210.000 token biến lượt đọc bộ nhớ đệm giá 0,04 USD thành lượt ghi giá 1,05 USD; nhóm tác giả ghi nhận tình huống này ở 81% lần tạm dừng Opus 5.5 trong kỳ khảo sát. Khoảng nghỉ 5–10 phút chiếm 8,0% hóa đơn Claude trong dữ liệu này, so với 0,9% ở khoảng nghỉ quá 24 giờ.",
+        "Theo phép phát lại của nhóm tác giả, giới hạn số lượt gọi duy trì bộ nhớ đệm theo độ dài hội thoại giảm ròng khoảng 8–9% hóa đơn Claude, thu hẹp hơn nửa chênh lệch 14 điểm với GPT. Cách này đòi hỏi công cụ lưu yêu cầu gần nhất tới khoảng 30 phút và không dùng được với một số thiết lập như bật suy luận hoặc buộc chọn công cụ; trong phép phát lại, 43–52% phiên dài tốn phí duy trì nhiều hơn phần tiết kiệm của chính phiên đó."
+      ],
+      "same_event_coverage_ids": [
+        "22ede1704b0b0ad04d0e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Prompt-cache expiry costs in AI coding agents",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Dữ liệu 30 ngày: tạo lại bộ nhớ đệm chiếm 23,1% hóa đơn Claude, so với 9,3% ở GPT",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.15,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is not told that the source rules out other explanations: both providers charge identical cache multipliers, and pauses over 5 minutes happen at the same rate on both families.",
+            "fix": "Add that both labs bill 1.25x to write and 0.05x to read, and that pause rates per session are the same for Claude and GPT (outlet:p003, p006-p007, p020-p026)."
+          },
+          {
+            "question": "notable",
+            "problem": "The core split behind the gap is missing: 5-30 minute pauses cost Claude 15.2% of the bill versus 0.8% for GPT.",
+            "fix": "State the 15.2% versus 0.8% figure for 5-30 minute breaks and that breaks over 30 minutes cost both families about the same (outlet:p002)."
+          },
+          {
+            "question": "why",
+            "problem": "The TTL comparison speaks of generic 'Claude' and 'GPT', but the table compares specific models.",
+            "fix": "Name Claude Opus 5.5/Sonnet 5.5 versus GPT-6.1 Sol for the 5-minute versus 30-minute-minimum TTLs (outlet:p004-p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2b01d42faa59342a418b34b3f93109bb159e6083f9e7e64b42ed00968f8b90c7",
+        "scored_at": "2026-12-01T19:22:34.019580+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5a58f374ca9a59c01e31",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The available card is an unsupported forum claim with no accessible reporting or documented release to establish a news event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "046035883adf26386caa"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "90d01c48af2c3c627a0c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2cc92ad2249a58aba6bf"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic model access suspended for an AI support company",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "858d3efd9555460da539",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang",
+      "key_points": [
+        "Theo Semafor, Tổng thống Donald Trump đã nêu khả năng chính phủ Mỹ mua cổ phần Nvidia.",
+        "Một số quan chức và cố vấn cấp cao Nhà Trắng nói với Semafor rằng phát biểu của Trump về Nvidia cần được xem nghiêm túc. Trump vẫn chưa nêu ý tưởng này với Nvidia, theo Semafor.",
+        "Jensen Huang, người đứng đầu Nvidia, dự kiến xuất hiện trước Quốc hội trong tuần này; theo Semafor, các nghị sĩ muốn chất vấn ông.",
+        "Các quan chức và cố vấn nói với Semafor rằng phát biểu của Trump đáng được xem nghiêm túc, nhưng ông chưa trao đổi ý tưởng mua cổ phần với Nvidia."
+      ],
+      "same_event_coverage_ids": [
+        "0cff5c69451d1948049f",
+        "a76167ab840f9aa54c5c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Trump considers a US government stake in Nvidia",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Donald Trump",
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Semafor: Trump nêu khả năng chính phủ Mỹ mua cổ phần Nvidia nhưng chưa trao đổi với hãng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.3,
+        "answers": {
+          "what": 9,
+          "why": 6,
+          "notable": 3,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told why lawmakers want to grill Huang or why Trump is defending him.",
+            "fix": "Add that Huang acknowledged an affair with an alleged Chinese spy and that Trump defends his reinstatement (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The 'take seriously' point loses its hedge, and paragraph 4 repeats paragraph 2.",
+            "fix": "Replace the repeated paragraph with the officials' caveat that Trump often looks for theoretical opportunities to get taxpayer returns from businesses seeking government support (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The precedent is missing.",
+            "fix": "Mention that Trump made a similar move with Intel a little over a year ago (coverage1:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The White House response is missing.",
+            "fix": "Add that a White House official pointed to Trump calling Huang a 'genius' whose Hill appearances he would track (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "abb36cb1a95a68b6a246b4f1396c76f3a61f2d3674c7e98e901dafc07b718496",
+        "scored_at": "2026-12-01T19:15:59.977234+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "bf3a42422129d9e12bfa",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+      "key_points": [
+        "GitHub cho biết từ ngày 30/11/2026, Claude Opus 4.8 (fast) không còn được hỗ trợ trong các trải nghiệm Copilot, gồm Copilot Chat, sửa mã trực tiếp và gợi ý hoàn thành mã.",
+        "Theo GitHub, thay đổi này diễn ra sau quyết định của Anthropic chấm dứt quyền truy cập mô hình. Claude Opus 4.8 (fast) cũng không còn trong danh sách chọn mô hình của Copilot.",
+        "GitHub đề xuất người dùng chuyển quy trình và tích hợp sang mẫu Claude Opus mới nhất còn được hỗ trợ.",
+        "Với khách hàng Copilot Enterprise và Business dùng chế độ bật mô hình mặc định, mẫu thay thế được bật tự động, trừ khi quản trị viên đã tắt chế độ mặc định chung hoặc tắt riêng mô hình đó. GitHub cho biết người dùng sẽ thấy mẫu thay thế trong bộ chọn của Copilot Chat sau khi mẫu được bật."
+      ],
+      "same_event_coverage_ids": [
+        "60dd00b56e810670a834",
+        "f1cc6ed7636a2497cf70"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude Opus 4.8 (fast) deprecated in GitHub Copilot",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub ngừng hỗ trợ Claude Opus 4.8 (fast) trên Copilot từ 30/11, gợi ý mẫu Opus mới",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.35,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Admins who turned off the global default are not told how to enable the alternative.",
+            "fix": "Add that they can enable it through the model's policy in Copilot settings and that no action is needed to remove the deprecated model (outlet:p007-p008)."
+          },
+          {
+            "question": "what",
+            "problem": "Ask and agent modes are missing from the list of affected experiences.",
+            "fix": "Include ask and agent modes (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a96abd85046d5a8c46c66b73fe619b831f249202f4347a857de8f7f39c8700b8",
+        "scored_at": "2026-12-01T19:15:59.977257+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8a901234fcd146b9737a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+      "key_points": [
+        "GitHub cập nhật Copilot cho JetBrains với tác vụ tự động chạy định kỳ, thêm lựa chọn mô hình và mở rộng phần xem lại thay đổi. Trang cài đặt cũng được sắp xếp lại, còn phiên trò chuyện được cải thiện độ ổn định.",
+        "Trong Copilot agent (trợ lý AI thực hiện tác vụ), người dùng có thể thiết lập mô hình Microsoft Foundry hoặc Azure OpenAI và chọn mức độ suy luận. Agent tùy chỉnh tự dùng mô hình khả dụng đầu tiên trong danh sách ưu tiên của nó.",
+        "GitHub cho biết bản cập nhật sửa các lỗi có thể xóa lịch sử chat đã lưu, làm phiên lớn bị treo khi tiếp tục hoặc chặn đăng nhập qua proxy HTTPS. Khi người dùng mở một phiên từ ứng dụng Copilot, IntelliJ IDEA đưa họ thẳng tới phiên đó để tiếp tục công việc.",
+        "GitHub ngừng hỗ trợ Copilot trên JetBrains IDE 2025.2; người dùng phiên bản này cần nâng lên 2025.3 hoặc mới hơn để tiếp tục nhận cập nhật. GitHub cũng cho biết tích hợp máy chủ JetBrains MCP (thành phần kết nối trong IDE) đã được phát hành rộng rãi trên JetBrains IDE 2026.1 trở lên."
+      ],
+      "same_event_coverage_ids": [
+        "14e10308b6bd677ff55b",
+        "c3c3534a5b5b84705682"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub Copilot for JetBrains adds scheduled automation",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub Copilot cho JetBrains thêm tác vụ chạy định kỳ, sửa lỗi có thể xóa lịch sử chat",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.55,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Readers are not told that automatic vulnerability checks for Maven projects work again and send dependency coordinates to the GitHub Advisory Database.",
+            "fix": "Add one clause saying that opening or importing a Maven project once again runs automatic vulnerability checks against the GitHub Advisory Database (outlet:p013)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Readers are not told how to get the new features.",
+            "fix": "Mention that users need to install or update to the latest version of the GitHub Copilot plugin (outlet:p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b93859843edf6f5079b99b67fcdc9adfcffdf83d26b7d867b2abdc64cd790227",
+        "scored_at": "2026-12-01T19:22:34.019607+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
