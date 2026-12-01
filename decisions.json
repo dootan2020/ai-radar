@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T13:11:23.970187+00:00",
-  "input_generated_at": "2026-11-30T12:47:19Z",
+  "generated_at": "2026-12-01T02:10:06.232157+00:00",
+  "input_generated_at": "2026-12-01T00:46:38Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -155465,7 +155465,37 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": null,
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.55,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader misses the precision of the evidence tying the sightings together.",
+            "fix": "Add that one orbit fits every recorded position to within 0.08 arcseconds (outlet:p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told what remains to establish the object’s status.",
+            "fix": "Mention that it has no name yet and that the team seeks an official designation and measurements of its size and shape (outlet:p010)."
+          }
+        ],
+        "writer_boats": [
+          "agy",
+          "claude"
+        ],
+        "scorer_boat": "codex",
+        "scorer_provider": "codex",
+        "prose_sha256": "b0f626e475ed1e3ca4e323d08672ca7d3e2a7ce02df30eb4a355f383eae28ee3",
+        "scored_at": "2026-12-01T02:10:06.229416+00:00"
+      },
       "writer_models": [
         "gemini-3.8-flash-high"
       ]
@@ -157551,10 +157581,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale",
       "key_points": [
-        "Bodhan AI, tổ chức phi lợi nhuận được ươm tạo tại IIT Madras, hồi tháng 9 đã phát hành bốn mô hình nền tảng: nhận dạng giọng nói, chuyển văn bản thành giọng nói, nhận dạng chữ trong ảnh (OCR) và dịch máy. Các mô hình được công bố dạng trọng số mở (ai cũng tải về và chỉnh sửa được) và còn được cung cấp qua API.",
-        "Ông Anoop Kunchukuttan, Phó chủ tịch nghiên cứu của Bodhan AI, cho biết các mô hình này đáp ứng hai yêu cầu cơ bản của giáo dục Ấn Độ: hỗ trợ nhiều ngôn ngữ và học qua nhiều dạng thức như giọng nói, chữ viết.",
-        "Theo bảng giá tổ chức đưa ra, nhận dạng giọng nói có giá 0,10 rupee mỗi phút, dịch máy 0,20 rupee cho 10.000 token (đơn vị văn bản mô hình xử lý), OCR 0,20 rupee mỗi ảnh và chuyển văn bản thành giọng nói 6 rupee cho 10.000 ký tự.",
-        "Ông Kunchukuttan cho rằng các công ty edtech không cần tự xây lại những khối AI cơ bản này, chúng nên được cung cấp dưới dạng hạ tầng dùng chung. Tuy vậy, bài viết nêu chi phí suy luận vẫn là một trong những thách thức lớn nhất, và các mô hình ngôn ngữ lớn đa dụng còn cần thêm công sức mới đạt mức giá phù hợp với trường học."
+        "Bodhan AI, tổ chức phi lợi nhuận được ươm tạo tại IIT Madras, đã phát hành bốn mô hình AI cho giáo dục Ấn Độ vào tháng 9: nhận dạng giọng nói, tạo tiếng nói từ văn bản, nhận dạng chữ trong ảnh và dịch máy. Tổ chức cũng đã phát triển Bodh Tutor, gia sư AI cho học sinh lớp 6–12, hướng dẫn các em hiểu khái niệm thay vì đưa ngay đáp án.",
+        "Theo AIM, học sinh Ấn Độ cần được hỗ trợ theo tốc độ, ngôn ngữ và mức hiểu riêng, thay cho cách dạy đồng loạt. Ông Anoop Kunchukuttan của Bodhan AI nói các mô hình đáp ứng nhu cầu học bằng nhiều ngôn ngữ và dạng thức; chính sách giáo dục quốc gia cũng đề cao tiếng mẹ đẻ.",
+        "API nhận dạng giọng nói giá 0,10 rupee mỗi phút; dịch máy giá 0,20 rupee cho 10.000 token (đơn vị văn bản), còn nhận dạng chữ trong ảnh giá 0,20 rupee mỗi ảnh. Bodhan AI đang phát triển công cụ đánh giá đọc: học sinh đọc một đoạn, hệ thống chép lại và đối chiếu bản gốc để tìm lỗi, gợi ý hỗ trợ.",
+        "AIM lưu ý chi phí vận hành mô hình vẫn là thách thức; mô hình ngôn ngữ lớn và mô hình giáo dục còn cần cải tiến để đạt mức giá phù hợp với trường học."
       ],
       "same_event_coverage_ids": [
         "461916e7af1b82906f97"
@@ -157568,7 +157598,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bodhan AI của IIT Madras cung cấp API nhận dạng giọng nói cho giáo dục Ấn Độ với giá 0,10 rupee mỗi phút",
+      "editorial_headline_vi": "Bodhan AI ra bốn mô hình AI và Bodh Tutor cho giáo dục Ấn Độ; API giọng nói giá 0,10 rupee/phút",
       "summary_sources": [
         {
           "id": "outlet",
@@ -157581,52 +157611,10 @@
         "partial_source"
       ],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": {
-        "version": "cham-4-cau-1",
-        "value": 8.2,
-        "answers": {
-          "what": 7,
-          "why": 7,
-          "notable": 10,
-          "meaning": 9
-        },
-        "hard_errors": [],
-        "findings": [
-          {
-            "question": "what",
-            "problem": "The headline frames the story as being solely about the speech-recognition API price (₹0.10/min), making a secondary detail the main event. The source's main event is Bodhan AI building educational AI infrastructure at scale across four model types plus an AI tutor.",
-            "fix": "Broaden the headline to reflect the full scope: e.g., 'Bodhan AI của IIT Madras phát hành bốn mô hình AI nền tảng cho giáo dục Ấn Độ, giá API từ 0,10 rupee mỗi phút.' This matches outlet:p006–p007 and p011."
-          },
-          {
-            "question": "why",
-            "problem": "The Vietnamese never tells the reader why Bodhan AI exists or why these models were built, leaving motivation entirely absent.",
-            "fix": "Add one sentence drawing on outlet:p005 and p013: India's education system needs personalised, multilingual support aligned with the NEP's mother-tongue emphasis, which is the stated driver for the initiative."
-          },
-          {
-            "question": "what",
-            "problem": "The Bodh Tutor (AI tutor for Classes 6–12, with pedagogically aligned interactions and interactive simulations) is completely absent from the Vietnamese, even though it is a named, concrete product the source describes at length (outlet:p039–p041).",
-            "fix": "Add a sentence mentioning Bodh Tutor as an AI tutor for Classes 6–12 built on pedagogically aligned interactions, per outlet:p039–p040."
-          },
-          {
-            "question": "what",
-            "problem": "The upcoming oral reading fluency solution for children's reading assessment under the NIPUN programme (outlet:p022–p027) — a distinctive and newsworthy product — is absent.",
-            "fix": "If space allows, note that Bodhan AI is also developing a specialised ASR system to assess children's reading under the government's NIPUN programme (outlet:p022–p025)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The source explicitly states AI should complement teachers, not replace them (outlet:p033), a key editorial point the Vietnamese omits.",
-            "fix": "Add a brief note that Kunchukuttan emphasises AI is meant to complement teachers, not replace them, per outlet:p033."
-          }
-        ],
-        "writer_boats": [
-          "claude"
-        ],
-        "scorer_boat": "agy",
-        "scorer_provider": "agy",
-        "prose_sha256": "1d58ab2b3f32a4c898d3e02503d47ccb5b7546d3ece632a6110bbd82a2e0ce59",
-        "scored_at": "2026-11-30T13:08:39.417783+00:00"
-      },
-      "writer_models": []
+      "score": null,
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     },
     {
       "id": "e908ab2d4f61415fbd48",
@@ -157752,7 +157740,26 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": null,
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "agy",
+          "claude"
+        ],
+        "scorer_boat": "codex",
+        "scorer_provider": "codex",
+        "prose_sha256": "9005cc35139e04d32eb61a8127cc368adfec30dc9a6131645c010f5641d3521f",
+        "scored_at": "2026-12-01T02:10:06.229358+00:00"
+      },
       "writer_models": [
         "claude-sonnet-4-6"
       ]
@@ -158033,6 +158040,3562 @@
         "availability": "global",
         "is_leak": false
       }
+    },
+    {
+      "id": "6a5f72a1ed40d8002f87",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "intake",
+      "reason": "publication date is in the future",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.youtube.com/watch?v=xIISDN1iFe8",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "92d1bcd793c122c966dd"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5d47abe160f2671e3665",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.youtube.com/watch?v=RqZM1E16sDc",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "32ecd0ac8512acdde637"
+      ],
+      "split_coverage_ids": [],
+      "subject": "NVIDIA GTC Washington spotlight sessions",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "dd4474319a12938e6f6a",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5de0026cc08348743bcd"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9dc569750c7cc40d59b9",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The report was first posted and last updated on November 4; this card supplies no new development for its December 1 repost.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3ca593f16aea56c5b71f",
+        "e58a6d371c7089c31d93"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a470e9af0d17b05ad04e",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6170edf58769301778ac"
+      ],
+      "split_coverage_ids": [
+        "04e26e978917779190ad"
+      ]
+    },
+    {
+      "id": "fb05443992c77c32b5c5",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "cb4aa2e7b86aa659742c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "177f68bf5215417a3e3a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5ccfcbf056f7d81c8740"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8c0f0380fae13f4b4471",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "40d08298e974cbceeff2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "258264675dff61e8dcbe",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/features/2026-11-30/singapore-ai-firms-anthropic-mistral-asia-expansion",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "05c073b7f238c830baf6",
+        "9aa8ea84a9c2ad5d0440"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2e99935718c28fb70163",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/queensland-pauses-review-of-anthropic-data-center-to-study-impact",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2f22a27a9082f091191f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1e02a63872839b21b7b8",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The source is a product landing page describing a demo and linking to a white paper, with no dated release announcement or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://bel.belfortlabs.com/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0959ce152bac76397467"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "67bf107143f147236302",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/11/30/2026/tech-stocks-lift-us-markets",
+      "key_points": [
+        "Theo Semafor, cổ phiếu công nghệ tăng mạnh trong phiên thứ Hai, kéo thị trường Mỹ đi lên và nối dài đà giao dịch gắn với AI.",
+        "Semafor ghi nhận các ngân hàng tìm cách chuyển nhượng nợ liên quan đến AI trong lúc lo ngại về quy mô xây dựng hạ tầng AI và khả năng doanh thu theo kịp mức đầu tư vốn cao kỷ lục.",
+        "Cổ phiếu Anthropic lần đầu vượt 100 USD kể từ khi công ty IPO; cổ phiếu các hãng sản xuất chip cũng tăng, theo Semafor.",
+        "Semafor cho biết phiên điều trần của CEO Nvidia trước Quốc hội Mỹ trong tuần này cũng là tâm điểm chú ý. Theo bài báo, các khoản đặt cược vào lãi suất cao hơn có thể gây thêm sức ép, còn dữ liệu kinh tế trong tuần sẽ làm rõ hướng đi của Cục Dự trữ Liên bang Mỹ."
+      ],
+      "same_event_coverage_ids": [
+        "7e252d8742d012396a03"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-linked US technology stock rally",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cổ phiếu công nghệ kéo thị trường Mỹ tăng, Anthropic lần đầu vượt 100 USD kể từ IPO",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/11/30/2026/tech-stocks-lift-us-markets"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.85,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The bank debt paragraph is not framed as a concern set against the rally. It also says banks acted 'amid' worry, when the source says they acted because of growing worry.",
+            "fix": "Introduce paragraph 2 as a counterpoint ('Tuy vậy, lo ngại vẫn nhiều') and say the banks are offloading AI debt because of the worry (outlet:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Anthropic and chipmaker detail comes after the bank-concern paragraph, which separates the rally from its most concrete example.",
+            "fix": "Put the Anthropic >$100 and chipmaker gains right after the rally paragraph, then the concerns (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a7ac96ba0a165106ce02c2655861b0880f2cbc42cbf8fae030e641eb4df88306",
+        "scored_at": "2026-12-01T02:05:12.151167+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7aadc3b33890a245a1ab",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; checker rejected claims; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "checker rejected claims",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "954a2a0d4c9f9dc4cd3b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cancellation of February's Steam Next Fest",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "10d2162787d225ebcdd5",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "key_points": [
+        "Theo báo cáo mùa thu 2026 của Hugging Face, trên DeepSWE, bài kiểm tra chuẩn về tác vụ kỹ thuật phần mềm, GLM-5.3 và Kimi K3 mỗi mô hình giải được 69% tác vụ, so với 70% của Fable 5 và 74% của nhóm dẫn đầu. Hugging Face nhận định mô hình mở đang cạnh tranh với hệ độc quyền trong các bài kiểm tra lập trình và dùng công cụ.",
+        "Bảng DeepSWE tháng 9 dùng cùng bộ công cụ thử nghiệm mini-swe-agent cho các mô hình; Hugging Face lưu ý một số kết quả kiểm tra tác vụ dòng lệnh do nhà phát triển công bố lại dùng các bộ công cụ khác nhau.",
+        "Trên DeepSWE, Hugging Face ghi nhận chi phí trung bình mỗi tác vụ của GLM-5.3 là 3,99 USD, so với 13,41 USD của Fable 5, trong khi tỷ lệ giải được tác vụ chênh một điểm phần trăm. Trên Terminal-Bench-Science, bài kiểm tra 70 quy trình nghiên cứu khoa học, DeepSeek V4.1 Flash 1017 dẫn đầu nhóm mô hình cho phép tải trọng số với điểm 13%, còn GPT-6 Astra đạt 63%.",
+        "Hugging Face cho rằng mô hình mở tiến về cả khả năng lẫn giá thành và đang gây sức ép đáng kể lên giá AI trong các tác vụ lập trình và dùng công cụ. Hãng nhận định khoảng cách trong nghiên cứu khoa học vẫn lớn nhưng dự đoán sẽ thu hẹp; trên BioMysteryBench, một bài kiểm tra chuyên ngành, Kimi K3.1 đạt 80,6% so với 89,3% của Claude Opus 5.5."
+      ],
+      "same_event_coverage_ids": [
+        "63fee542eee6768a9524"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Fall 2026 state of open-source AI on Hugging Face",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trên DeepSWE, GLM-5.3 và Kimi K3 giải 69% tác vụ; mô hình mở còn cách biệt ở kiểm tra khoa học",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.6,
+        "answers": {
+          "what": 7,
+          "why": 7,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn that the report's main subject is the state of the whole open ecosystem: Hub scale, fast repository growth, and open models running roughly two to five months behind proprietary ones.",
+            "fix": "Add a sentence with the Hub's 3M models, 1M datasets, 1.5M spaces and ~2M new repos in ten months (outlet:p007), plus the two-to-five-month lag (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The price pressure is limited to coding and tool-use tasks. The source says open models pressure 'the price of capable AI' in general and make more applications viable on the same budget.",
+            "fix": "Describe the price pressure as general and add the conclusion about more applications becoming affordable (outlet:p008)."
+          },
+          {
+            "question": "why",
+            "problem": "The prediction that the science gap will narrow has no stated basis.",
+            "fix": "Say that Hugging Face expects this because open techniques such as midtraining with scientific data and domain-specific harnesses are closing the gap (outlet:p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The size of the science gap is shown only through Terminal-Bench-Science. The headline index comparison is missing.",
+            "fix": "Add that on Artificial Analysis Intelligence Index v5 the best open-weight models scored 32 against Claude Opus 5.5's 58 (outlet:p010)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2264daf028956491730ce2733533b648a69247c1efe0f8a8fbc48207c201b098",
+        "scored_at": "2026-12-01T02:05:12.151231+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "896831ab91ab147d6c7e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The available title and teaser concern robotics hardware export rules and supply chains; they do not establish AI as the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "055c36961bb5c4190196"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "be6cbd6a497dbb5a781b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
+      "key_points": [
+        "SCMP thuật lại Nvidia trải qua 11 ngày khủng hoảng trong tháng trước giữa các cáo buộc gián điệp, bê bối ngoại tình và xáo trộn hội đồng quản trị. Bài báo nhận xét đế chế kinh doanh của Jensen Huang khi đó gần như tuột khỏi tay ông.",
+        "Theo SCMP, vụ việc trở thành vấn đề chính trị khi phần cứng của Nvidia nằm giữa tham vọng AI của Bắc Kinh và việc Washington siết kiểm soát xuất khẩu.",
+        "Để làm rõ chính sách được đem ra đối chiếu, SCMP nhắc chiến lược thời Biden vốn siết chặt quyền tiếp cận của đối thủ nước ngoài đối với một nhóm hẹp công nghệ then chốt.",
+        "Sau thắng lợi giữa kỳ của Đảng Dân chủ và khi cuộc đua công nghệ Mỹ–Trung gay gắt hơn, SCMP đặt câu hỏi liệu chính quyền Trump có chuẩn bị phiên bản mới của chiến lược đó."
+      ],
+      "same_event_coverage_ids": [
+        "1828c8ae6433d93ee605"
+      ],
+      "split_coverage_ids": [],
+      "subject": "US-China AI chip export policy after Nvidia's crisis",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang",
+          "Donald Trump",
+          "Jake Sullivan",
+          "Joe Biden"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Sau khủng hoảng Nvidia, SCMP đặt câu hỏi liệu Mỹ có trở lại chiến lược kiểm soát chip thời Biden",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.15,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 7,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader sees only an open question. The source reports that analysts say the strategy may be poised for a return.",
+            "fix": "Add that analysts say the Biden-era 'small yard, high fence' strategy may be poised for a return (outlet:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The strategy is never named, and its originator is missing.",
+            "fix": "Name it as 'small yard, high fence', popularised by former national security adviser Jake Sullivan (outlet:p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The contrast that frames the crisis is lost: 33 years to build the company against 11 days to nearly lose it.",
+            "fix": "Mention that Huang spent 33 years building Nvidia (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d81a4abf275228781889b873f58156243f6e0cb4634718511597f862f12ac8bc",
+        "scored_at": "2026-12-01T01:52:18.097056+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e7b6b60b07bc0f69253f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; checker rejected claims; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "checker rejected claims",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "da9e75a2bd05d7d945db"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia GPU deployments at AI sites in Israel",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "c895f7bf5248c760b2be",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.nextgov.com/artificial-intelligence/2026/11/hhs-tests-ai-foia-processing-launches-radical-transparency-website/417465/",
+      "key_points": [
+        "Bộ Y tế và Dịch vụ Nhân sinh Mỹ (HHS) cho biết chương trình thử nghiệm AI xử lý yêu cầu theo Luật Tự do Thông tin (FOIA), với tỷ lệ lỗi dưới 5% ở các hồ sơ được đưa vào thẩm định; cơ quan này cũng mở cổng tra cứu “Radical Transparency”. Đến chiều thứ Hai, cổng có 92.700 hồ sơ từ các cơ quan trực thuộc HHS.",
+        "Theo HHS, hệ thống đọc tài liệu ở nhiều định dạng, tìm bản trùng và đề xuất phần cần che; cơ quan nói việc rà soát vòng đầu bằng AI giúp chuyên viên có thời gian đưa ra phán đoán ở vòng hai.",
+        "Trong một lần thử, AI xử lý 13.089 trang trong 8 giờ 4 phút và thực hiện 148.813 lượt che thông tin, theo tài liệu HHS. HHS cho biết ở những trang được người kiểm tra lại, AI không để lộ tên, địa chỉ cá nhân hay số định danh.",
+        "HHS dự kiến hệ thống sẽ giúp công bố hồ sơ nhanh hơn và tiết kiệm hàng triệu USD chi phí vận hành theo thời gian. Người phát ngôn HHS nói cơ quan vẫn đang đánh giá độ chính xác, tính nhất quán và hiệu quả của công nghệ đối với tốc độ xử lý hồ sơ."
+      ],
+      "same_event_coverage_ids": [
+        "cf0d1e6e9da197d74436"
+      ],
+      "split_coverage_ids": [],
+      "subject": "HHS AI pilot for FOIA processing",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "HHS thử AI xử lý 13.089 trang trong 8 giờ 4 phút; cổng tra cứu có 92.700 hồ sơ vào chiều thứ Hai",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nextgov",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/11/hhs-tests-ai-foia-processing-launches-radical-transparency-website/417465/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.95,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that HHS has used AI for FOIA before: FDA's FRED tool is deployed, and HRSA has a similar tool in pre-deployment.",
+            "fix": "Add the earlier FDA and HRSA FOIA redaction tools (outlet:p010, outlet:p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "The portal's notable new documents are missing, including RFK Jr.'s calendar, which reporters have repeatedly requested, and the NIH slide deck on going dark on X.",
+            "fix": "Mention the newly released documents, such as Kennedy's calendar (outlet:p015)."
+          },
+          {
+            "question": "why",
+            "problem": "The department's stated aim is not given explicitly.",
+            "fix": "State that HHS says the effort is meant to create a more efficient and responsive FOIA program (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "eaf5b64ae3dbd2b05a8d9a0b26c6133485ccd53fe2297af6fbcc325b6b844950",
+        "scored_at": "2026-12-01T01:52:18.097083+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "df75b847f3db19bf50e9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://fedscoop.com/fdic-it-examinations-request-for-information/",
+      "key_points": [
+        "The FDIC published a request for information seeking feedback on how its IT examinations could focus more clearly on significant technology-related risks.",
+        "The RFI cites an evolving threat landscape fueled by emerging technologies including agentic AI and frontier models.",
+        "The FDIC is seeking feedback from the institutions it supervises and other stakeholders."
+      ],
+      "same_event_coverage_ids": [
+        "4e49d5ca8a16a4a030f8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "FDIC IT examination program",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "06fe4a7f7faa0298863f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "key_points": [
+        "Anthropic CEO Dario Amodei published an essay outlining legislative proposals for pacing the frontier of AI.",
+        "OpenAI CEO Sam Altman and President Greg Brockman published a blog post proposing evolving limits on how smart superintelligence becomes relative to people.",
+        "The OpenAI post did not mention government involvement and gave far fewer details than Amodei's essay.",
+        "Altman and Brockman suggested companies should be required to demonstrate sufficient safeguards relative to successive capability thresholds.",
+        "They pitched perplexity as a promising basis for threshold-based safety standards."
+      ],
+      "same_event_coverage_ids": [
+        "9124e3327eeb3d93da4b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI and Anthropic proposals to pace frontier AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Dario Amodei",
+          "Sam Altman",
+          "Greg Brockman",
+          "Jakub Pachocki"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "ca05aa11881f9341a83a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "key_points": [
+        "GitHub đã ngừng cung cấp Claude Opus 4.8 (fast) trong mọi trải nghiệm Copilot từ ngày 30/11/2026, gồm Copilot Chat, chỉnh sửa trực tiếp và gợi ý mã. Model này cũng không còn trong danh sách chọn model của Copilot.",
+        "GitHub cho biết thay đổi diễn ra sau quyết định của Anthropic chấm dứt quyền truy cập Claude Opus 4.8 (fast).",
+        "GitHub gợi ý chuyển sang model Claude Opus mới nhất và yêu cầu cập nhật quy trình, tích hợp để dùng model còn được hỗ trợ. Với khách hàng Copilot Enterprise và Business đang bật model mặc định, lựa chọn thay thế được tự động bật, trừ khi quản trị viên tắt mặc định chung hoặc vô hiệu hóa riêng model đó.",
+        "Theo GitHub, sau khi được bật, model thay thế sẽ xuất hiện trong bộ chọn của Copilot Chat; người dùng không cần thao tác để loại bỏ model đã ngừng hỗ trợ."
+      ],
+      "same_event_coverage_ids": [
+        "f1cc6ed7636a2497cf70"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude Opus 4.8 (fast) in GitHub Copilot",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub ngừng Claude Opus 4.8 (fast) trên toàn bộ Copilot, gợi ý chuyển sang bản Opus mới nhất",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.35,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The list of affected experiences leaves out ask and agent modes.",
+            "fix": "Add 'chế độ ask và agent' to the list (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "Readers who turned off the global default are not told how to get the replacement model.",
+            "fix": "Say they can enable it through the model's policy in Copilot settings (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "142c65911837ac4b12de7c4cdacf3985d3532da113b3fb38df01941281c455af",
+        "scored_at": "2026-12-01T01:52:18.097106+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1119369ce7a572a832c4",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech/",
+      "key_points": [
+        "Tác giả bài viết cáo buộc Meta, TikTok và EU cùng tài trợ công cụ AI để phát hiện, gắn cờ và báo cáo phát ngôn phản đối Israel hoặc ủng hộ Palestine trên mạng. Theo tác giả, các công cụ xuất hiện tại cuộc thi TikkunTech do EU tổ chức vào cuối tháng 9.",
+        "Ban tổ chức TikkunTech nói cuộc thi quy tụ 150 người để thiết kế và thử nghiệm giải pháp công nghệ chống chủ nghĩa bài Do Thái trên mạng.",
+        "Một công cụ đoạt giải là tiện ích trình duyệt Kavannah: theo nhóm phát triển, nó sẽ dùng định nghĩa của IHRA về chủ nghĩa bài Do Thái để phân tích bài đăng trên X, Facebook và Instagram. Bài viết cho biết Kavannah còn có thể tự báo cáo bài đăng hoặc soạn ghi chú cộng đồng; công cụ đoạt giải nhất 4 Sight kết hợp AI với phân tích của con người để tìm cách nói bị xem là bài Do Thái mới xuất hiện trên các nền tảng nhỏ.",
+        "Tác giả bài viết cho rằng sự kiện cho thấy chính phủ và các nền tảng đang tìm thêm cách hạn chế tiếng nói ủng hộ Palestine trên mạng, trong khi ban tổ chức mô tả mục tiêu của cuộc thi là chống chủ nghĩa bài Do Thái."
+      ],
+      "same_event_coverage_ids": [
+        "62458ecb55c31c6816de"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI tools from the EU TikkunTech hackathon",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bài viết cáo buộc Meta, TikTok và EU tài trợ công cụ AI theo dõi tiếng nói ủng hộ Palestine",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told how the funding works.",
+            "fix": "State that the winners' prize was funding from the EU, Meta and TikTok to develop and commercialize their tools (outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The principal sponsor and the official who presented the awards are missing.",
+            "fix": "Mention that the World Jewish Congress was the principal non-governmental sponsor and that Commissioner Magnus Brunner presented the awards, attributed to the author (outlet:p005, outlet:p011)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ded905484310a87d198dda9bb72c2dad77e6cf1ae037b1a770cbfd7bde747d82",
+        "scored_at": "2026-12-01T01:52:18.097133+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3578a798db8b95c8b343",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "key_points": [
+        "College Board cho biết vụ xâm nhập làm lộ tên và email của học sinh cùng những người làm việc liên quan đến kỳ thi SAT và Advanced Placement.",
+        "Theo College Board, kẻ tấn công có thể đã dùng công cụ AI tinh vi để vào hệ thống tạo tài khoản và xin hỗ trợ tài chính. Tổ chức nói với NPR rằng vụ việc có dấu hiệu được hỗ trợ bởi ARTEX, một nền tảng AI mã nguồn mở.",
+        "Trong lúc điều tra, College Board tạm dừng tạo tài khoản mới, vô hiệu hóa tài khoản bị ảnh hưởng và ngưng CSS Profile, dịch vụ học sinh dùng để xin hỗ trợ tài chính. Người dùng hiện có phải đặt mật khẩu mới để đăng nhập lại.",
+        "Phạm vi dữ liệu được College Board xác nhận là tên và email; tổ chức nói chưa có bằng chứng kho điểm hay nội dung thi bị truy cập trái phép."
+      ],
+      "same_event_coverage_ids": [
+        "c815eba01aaab357696c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "College Board data breach",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "College Board báo lộ tên, email người liên quan SAT; nghi kẻ tấn công dùng công cụ AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.5,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn why ARTEX matters.",
+            "fix": "Add that Microsoft and Amazon have warned about ARTEX and that the FBI says some intrusions using it reach privileged access in under three hours (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The password reset requests submitted by the attacker are omitted, though they explain why users must reset their passwords.",
+            "fix": "Mention that the attacker may have submitted password reset requests in some cases (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The broader context is missing.",
+            "fix": "Add, attributed to Reuters, that many security firms saw a 30 to 100 percent rise in incidents in October because of AI (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0b2340846646d41e5daa90a6aa431f1b4eb07e2f3701f205d5e1f865fd1c064d",
+        "scored_at": "2026-12-01T01:52:18.097155+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "31b76658de041f9b7a4b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "key_points": [
+        "Trong lần thử với tư liệu thời buôn bán lông thú Canada, ChatGPT 6.2 Astra tìm ra người có khả năng vẽ sổ ký họa cảnh Ngũ Đại Hồ năm 1808 sau 20 phút; sử gia Mark Humphries kiểm tra lại phát hiện. Người vẽ được xác định là Vicomte de Chabot, một quý tộc Pháp ít được biết đến.",
+        "Theo TechCrunch, mô hình lần ra chú thích trong luận án tiến sĩ năm 2014 về người tị nạn Cách mạng Pháp, dẫn tới nhật ký de Chabot được lưu ở hai kho tư liệu nhưng phần lớn giới sử học chưa biết tới. Humphries nói giới sử học Canada hoặc buôn bán lông thú sẽ không đọc luận án ấy; mô hình đã nối các đầu mối từ những nguồn ít liên quan.",
+        "Khi kiểm tra nhật ký, Humphries thấy de Chabot mô tả chi tiết việc vẽ một hình trong sổ, qua đó xác nhận người vẽ. Ông đánh giá phát hiện này quan trọng nhưng có lẽ chưa đủ làm nên sự nghiệp của một sử gia.",
+        "Humphries cho rằng phát hiện cho thấy AI có thể tạo đột phá ở lĩnh vực ít có đáp án định sẵn như lịch sử; ông ví thời điểm này với toán học 11 tháng trước và nói điều đó vừa khiến ông tò mò vừa lo ngại. Tuy nhiên, Humphries chưa cho rằng AI sẵn sàng làm công việc diễn giải lịch sử ở cấp cao."
+      ],
+      "same_event_coverage_ids": [
+        "7682e2de356c43b1fa32"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI model identifies the artist behind a historical sketchbook",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Mark Humphries"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "ChatGPT 6.2 Astra lần ra người vẽ sổ ký họa Canada năm 1808 sau 20 phút thử nghiệm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.25,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is told AI is not ready for high-level interpretation but not why, and does not learn how Humphries sees the field changing.",
+            "fix": "Add that he thinks so partly because the audience for that work is human. Also add that he still employs as many graduate students, now doing higher-level analysis, and expects to keep writing books (outlet:p008, outlet:p010, outlet:p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "It leaves out the comparison with human capability that gives the find its weight.",
+            "fix": "Add that Humphries said the model's search across vast, unrelated databases exceeded what he would expect of human historians (outlet:p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "It leaves out the contrast between the model's speed and the human work that remained.",
+            "fix": "Add that the find took Astra 20 minutes while writing it up took Humphries about three full working days (outlet:p009)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "6ed8eca25c9ff0fb29e961317d8b7153cdcbab64482020476a8dd1c6fd33ee37",
+        "scored_at": "2026-12-01T02:05:12.151267+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "99f1203c621dbf07d918",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "key_points": [
+        "GitHub cập nhật Copilot cho JetBrains với tác vụ tự động, thêm lựa chọn mô hình và mở rộng phần xem lại thay đổi. Hãng cũng cho biết bản mới giúp tìm cài đặt dễ hơn và tiếp tục phiên trò chuyện ổn định hơn.",
+        "Người dùng có thể tạo tác vụ chạy theo lịch định kỳ trong Copilot. Trong Copilot agent (trợ lý AI thực hiện tác vụ), họ có thể cấu hình mô hình Microsoft Foundry hoặc Azure OpenAI và chọn mức suy luận.",
+        "GitHub nêu khả năng tạo tác vụ tự động chạy định kỳ trong Copilot cho JetBrains là một thay đổi cụ thể của bản cập nhật. Bản cập nhật cũng sửa lỗi có thể xóa lịch sử trò chuyện đã lưu hoặc làm kẹt phiên lớn khi người dùng tiếp tục phiên.",
+        "GitHub ngừng hỗ trợ Copilot trên JetBrains IDE 2025.2; người dùng phiên bản này cần nâng lên 2025.3 hoặc mới hơn để tiếp tục nhận cập nhật."
+      ],
+      "same_event_coverage_ids": [
+        "14e10308b6bd677ff55b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub Copilot for JetBrains",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Copilot cho JetBrains thêm tác vụ tự động theo lịch, ngừng hỗ trợ IDE 2025.2",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 spends its room restating that scheduled tasks are a specific change. It leaves out that the built-in JetBrains MCP server integration is now generally available in IDEs 2026.1+.",
+            "fix": "Replace the redundant sentence with the MCP server GA news (outlet:p012)."
+          },
+          {
+            "question": "what",
+            "problem": "'tiếp tục phiên trò chuyện ổn định hơn' narrows the source's general claim that chat sessions are more reliable down to resuming them.",
+            "fix": "Say chat sessions are more reliable (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "6c1cb9f77ab9e74b7cfb19f788a367512c59aa2c3479e5f9ee3a3a45b4de2266",
+        "scored_at": "2026-12-01T01:52:18.097213+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "cd21adbcec2919733179",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An ETF investment-strategy video interview about the healthcare sector and passive ETFs; AI adoption is one of several topics, not the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-30/ai-in-healthcare-good-for-portfolio-society-nardini-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b430560604e9be805fc7"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "dd91bbeb33a535087085",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A personal blog note about a small weekly-progress visualizer tool, with no news event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e8eeda8fefd7bc79407a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4f5bbbd6841a89dd64fc",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Project landing page explaining how to join distributed training, with no independent reporting or dated release.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.crowdgpt.net/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "41d09262342d6a0ce4d2",
+        "6d27b47bd8b7b50691ad"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "52188bf73555a49f8cda",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-30/unclear-who-dropped-the-ball-on-nvidia-chips-says-issa-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "55e1b104ec01df59054b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "cda647c01f012038ebfd",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/healthcare-unicorn-faces-second-security-incident-in-months",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4e529b9f4158c0c61b1c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a16376fdc2dab780459a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "key_points": [
+        "OpenAI nộp đơn kiện ngược Apple tại California, cáo buộc hãng lấy thông tin mật qua một cựu nhân viên OpenAI. The Verge cho biết OpenAI còn cáo buộc Apple cản trở cạnh tranh, gây sức ép với nhà cung cấp và hạn chế nhân viên chuyển việc.",
+        "OpenAI kiện ngược sau khi Apple kiện hãng này; trong đơn kiện tháng 7, Apple cáo buộc các cựu kỹ sư lấy bí mật thương mại để thúc đẩy kế hoạch thiết bị AI đầu tiên của OpenAI. OpenAI đáp lại bằng cáo buộc một cựu nhân viên đã chuyển kế hoạch sản phẩm cho lãnh đạo Apple sau khi đổi việc.",
+        "Theo đơn kiện ngược, OpenAI cáo buộc Apple có được thông tin kỹ thuật và sản xuất mật khi tuyển lại người từng làm tại OpenAI sáu tháng.",
+        "OpenAI yêu cầu tòa xử lý các cáo buộc chiếm đoạt bí mật, can thiệp hợp đồng nhà cung cấp và áp đặt hạn chế tuyển dụng trái luật. Các nội dung này vẫn là cáo buộc trong đơn kiện; phiên xử vụ Apple kiện OpenAI dự kiến bắt đầu ngày 19/7/2027."
+      ],
+      "same_event_coverage_ids": [
+        "5ceaf4e1adcd35aa7f42"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI countersuit against Apple",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI kiện ngược Apple, cáo buộc lấy bí mật qua cựu nhân viên và gây sức ép với nhà cung cấp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.5,
+        "answers": {
+          "what": 10,
+          "why": 7,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "'hạn chế tuyển dụng' (hiring restrictions) blurs the claim. The source is about unlawful enforcement of employment restrictions that keep employees from leaving.",
+            "fix": "Use 'thực thi trái luật các ràng buộc lao động đối với nhân viên' (outlet:p007)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn OpenAI's stated motive for Apple's conduct.",
+            "fix": "Add OpenAI's claim that Apple cannot compete on the merits and instead uses its size and wealth to forestall competition (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The specific 'trapdoor' mechanism is missing.",
+            "fix": "Mention that OpenAI says Apple encourages staff to use personal iCloud and iMessage for work, which lets it accuse virtually any departing employee (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e00158f8834c96d7db89ef0fa2f8611996352b9ad89e8013b70296ad1662fd2b",
+        "scored_at": "2026-12-01T01:52:18.097237+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "579df6f4492fe58b927a",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-30/nuvacore-ceo-on-taking-on-the-biggest-chipmakers-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d87a2d14fbc8146ac143"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f44b1de30a5d80781e43",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-30/ai-is-reshaping-how-consumers-shop-on-cyber-monday-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d6673db04c88ac2ab834"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f2154762aa5ae4631c34",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d261dbec3fc692b843e9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic trì hoãn huấn luyện mô hình và kêu gọi quản lý AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Dario Amodei"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "46bdcb0e52e91329f27c",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1fe0f2c43377ae25d957"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e3b34c50ac1a4b34e15e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bài hướng dẫn thiết lập công cụ theo dõi FLOPs và tạo tài liệu tuân thủ.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "72f6f94c3d91bfb67b7b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1f9433d5d96d2a5c3934",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.youtube.com/watch?v=k_T--WzwLic",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "661134adfe28565c02fa"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI và tính đặc biệt của trí tuệ con người",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Ege Erdil"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "518780b0af7461680764",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.nextgov.com/artificial-intelligence/2026/11/openai-seeks-grow-chatgpt-use-among-veterans/417457/",
+      "key_points": [
+        "Một đại diện OpenAI cho biết hơn 20.000 cựu quân nhân đã dùng chương trình cấp ChatGPT miễn phí một năm cho người chuyển từ quân ngũ sang đời sống dân sự; công ty đang tìm cách mở rộng việc sử dụng. Ưu đãi dành cho ChatGPT Plus, gói thường có giá 20 USD mỗi tháng.",
+        "David Sperry, người phụ trách chương trình tại OpenAI, nói công ty muốn tránh tình huống cựu quân nhân nản lòng và bỏ dở việc tiếp cận những quyền lợi mà theo ông họ được hưởng.",
+        "OpenAI cung cấp 100 gợi ý trò chuyện do nhân viên từng phục vụ quân đội viết, gồm gợi ý hỗ trợ tìm hiểu thủ tục yêu cầu quyền lợi và lựa chọn học tập hoặc nghề nghiệp. Theo Sperry, người tham gia xác minh danh tính qua ID.me; ông cũng nói OpenAI không theo dõi cách họ dùng gói miễn phí.",
+        "Sperry thừa nhận lượng người đến các sự kiện trực tiếp đôi khi thất thường, và ông cho rằng nguyên nhân phần lớn là thiếu quan hệ hợp tác cùng hoạt động tiếp thị. Ông nói OpenAI đang tăng phối hợp với Lầu Năm Góc và Bộ Cựu chiến binh để giới thiệu chương trình qua các trung tâm hỗ trợ quân nhân chuyển sang đời sống dân sự."
+      ],
+      "same_event_coverage_ids": [
+        "eba8a86fcdb1ae16f1b8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI mở rộng việc sử dụng ChatGPT trong cộng đồng cựu quân nhân",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [
+          "David Sperry"
+        ],
+        "availability": "region_locked:United States",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Hơn 20.000 cựu quân nhân tham gia ưu đãi ChatGPT, OpenAI tìm cách mở rộng sử dụng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nextgov",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/11/openai-seeks-grow-chatgpt-use-among-veterans/417457/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.85,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader cannot tell whether 20,000 is large or small.",
+            "fix": "Add that this is roughly 10% of the ~200,000 servicemembers who leave active duty each year (outlet:p003)."
+          },
+          {
+            "question": "why",
+            "problem": "The broader purpose of helping veterans with careers and the move to civilian life is missing.",
+            "fix": "State OpenAI's aim of making ChatGPT a resource for benefits, new careers and civilian transition (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "48cd12a61e4aa2254783c3e062b736a042a01eaed699a6786873100ad2b762b8",
+        "scored_at": "2026-12-01T01:52:18.097261+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "0278b09f18780375d2f4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance",
+      "key_points": [
+        "Theo Semafor dẫn nguồn am hiểu sự việc, hội đồng quản trị Nvidia đang cân nhắc mở rộng hoặc thay một số thành viên sau khi bị xem xét về cách xử lý việc CEO Jensen Huang bị bãi nhiệm rồi trở lại.",
+        "Những người am hiểu sự việc nói việc cân nhắc thay đổi nhằm giảm chỉ trích rằng hội đồng chưa giám sát đủ chặt công ty và CEO.",
+        "Semafor ghi nhận hội đồng hiện thiếu lãnh đạo công nghệ và CEO giàu kinh nghiệm; một số thành viên, gồm chủ tịch Harvey Jones, đã giữ ghế từ khi Nvidia lên sàn năm 1993.",
+        "Theo một người am hiểu sự việc được Semafor dẫn lời, hội đồng Nvidia chưa khởi động quy trình chính thức và kế hoạch vẫn có thể thay đổi khi hội đồng xem xét cải thiện hoạt động, hiệu quả và thành phần."
+      ],
+      "same_event_coverage_ids": [
+        "b4954205d94d57ba3434"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia cân nhắc thay đổi hội đồng quản trị",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang",
+          "Harvey Jones"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Semafor: Nvidia cân nhắc mở rộng hoặc thay thành viên hội đồng sau tranh cãi về CEO",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader misses that the board changes are part of measures taken ahead of Huang's expected testimony in Washington this week.",
+            "fix": "Add that context (outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The related compliance steps and the bipartisan scrutiny over China chip lobbying are absent.",
+            "fix": "Mention the planned chief compliance officer hire for US export controls and the earlier board-level national security committee (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5b1b664fae5e3da57203d670cdf74dc66c43ba7d55c1408adbd79cb78430d45a",
+        "scored_at": "2026-12-01T01:52:18.097281+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7c1321a2c59ac1a5299b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "key_points": [
+        "Theo MIT Technology Review, nhà toán học Levent Alpöge tại Anthropic đã dùng Claude hỗ trợ giải giả thuyết Riemann.",
+        "Tác giả MIT Technology Review lý giải rằng máy tính có thể kiểm tra lời giải toán tương đối nhanh, còn xác nhận thuốc có tác dụng trên người phải mất nhiều năm.",
+        "Narasimhan nói AI sẽ không chữa khỏi ung thư trong 10 năm tới; theo ông, tốt nhất công nghệ này có thể rút thời gian phát triển thuốc trung bình từ 12 xuống 8 năm. Anthropic đã lập phòng thí nghiệm thực nghiệm, còn OpenAI mua Orchestra Bio, công ty phát triển hệ thống AI hỗ trợ theo dõi và quản lý quy trình phát triển thuốc.",
+        "Tác giả MIT Technology Review kết luận y học không đương nhiên là bước tiếp theo sau thành công giải toán; nối hai lĩnh vực cần công việc chậm và cẩn trọng. AlphaFold đã trở thành công cụ thường ngày của giới khoa học, nhưng theo bài viết, riêng nó chưa giúp chữa khỏi bệnh nào."
+      ],
+      "same_event_coverage_ids": [
+        "4e6e0320446d50f5247b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Vai trò tiếp theo của AI trong nghiên cứu toán học",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Timothy Gowers",
+          "Levent Alpöge"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Claude hỗ trợ giải giả thuyết Riemann; CEO Novartis nói AI không chữa khỏi ung thư trong 10 năm tới",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "mit-tech-review",
+          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.65,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn the hype the skeptics are answering. Amodei said cancer, Alzheimer's and other diseases would be 'relics of the past' in under a decade, and Hassabis said all diseases might be cured within about ten years. Without this, Narasimhan's statement has nothing to push against.",
+            "fix": "Add one sentence with Amodei's under-a-decade claim (outlet:p007) and Hassabis's similar view (outlet:p008) before Narasimhan's rebuttal."
+          },
+          {
+            "question": "why",
+            "problem": "Narasimhan's reason is missing. He says we understand only about 5% of what goes on in the human body, so trials cannot be skipped and there is not enough data to train models the way there is in math.",
+            "fix": "Add the 5% quote and the point about missing training data (outlet:p012–p013)."
+          },
+          {
+            "question": "notable",
+            "problem": "Narasimhan is not identified in the body. The reader is not told that he is CEO of Novartis and also sits on Anthropic's board, which is what makes his skepticism notable.",
+            "fix": "Identify him in paragraph 3 as Novartis CEO and Anthropic board member (outlet:p012)."
+          },
+          {
+            "question": "why",
+            "problem": "The verification argument is credited only to the article's author. The source backs it with Yann LeCun's statement that fast progress in fields with automated evaluation does not carry over to tasks that need real-world experiments.",
+            "fix": "Add LeCun's view, with his role as former Meta chief AI scientist and now CEO of Advanced Machine Intelligence Labs (outlet:p011)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'không đương nhiên là bước tiếp theo' (not automatically the next step) is softer than the source, which says flatly that medicine is not the next step after math.",
+            "fix": "Translate it as 'y học không phải bước tiếp theo sau toán học' (medicine is not the next step after math) (outlet:p016)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "aca99395bb63cbc9e95e25f41a6e7df667956c1c747187e1718925a74e93b85d",
+        "scored_at": "2026-12-01T02:05:12.151305+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5f8b02eab42edd8192f2",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Tiêu đề mô tả kết quả tối ưu hệ thống nội bộ của DoorDash; thẻ không cho thấy một sự kiện hay bản phát hành độc lập.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6dc7dac0390903a2e42e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "20b6191399d32c5074b3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "key_points": [
+        "Cryptography Incident Review Group nói cuộc tấn công được báo cáo trong nghiên cứu của Anthropic còn rất xa mức phá các chuẩn NIST hiện hành. WIRED cho biết nghiên cứu tập trung vào mật mã dựa trên lưới, một hướng mật mã hậu lượng tử (thiết kế để chống máy tính lượng tử có thể phá mã), và không đe dọa mã hóa đang dùng như RSA.",
+        "Theo nhà mật mã học Martin Albrecht, kết quả chỉ liên quan nếu có máy tính lượng tử đủ sức phá mã; theo những gì được biết, loại máy đó chưa tồn tại. WIRED cho biết phần lớn nhà mật mã học cho rằng máy tính như vậy có lẽ còn cách nhiều năm.",
+        "Albrecht nói nếu nghiên cứu thực sự nhắm vào mật mã dựa trên lưới, nó có thể ảnh hưởng ML-KEM, hệ mã hóa dữ liệu, và ML-DSA, hệ chữ ký dùng để xác thực. Dù vậy, Cryptography Incident Review Group vẫn khuyến nghị các nhà phát triển tiếp tục triển khai cả hai chuẩn.",
+        "Albrecht xem kết quả là lời cảnh báo rằng giới chuyên môn có thể chưa hiểu rõ độ khó của các bài toán này như từng nghĩ, nhưng ông lưu ý chưa có xác nhận về một cuộc tấn công thực dụng ngay cả trong kịch bản hậu lượng tử."
+      ],
+      "same_event_coverage_ids": [
+        "56dfe38fb90c6ff1c329",
+        "d8c389a30996d493e68a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nghiên cứu của Anthropic về mật mã hậu lượng tử",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm mật mã học: nghiên cứu Anthropic chưa phá được chuẩn hậu lượng tử, mã hóa hiện nay không bị đe dọa",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.85,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns Anthropic's own position: that the results do not currently threaten even post-quantum systems, and that it recommends continuing the transition using hybrid and agile setups.",
+            "fix": "Add Anthropic's statement and recommendation from outlet:p021."
+          },
+          {
+            "question": "why",
+            "problem": "The group's recommendation to keep deploying ML-KEM and ML-DSA arrives without its reason, so 'Dù vậy' reads as unexplained.",
+            "fix": "Add the group's reason: delaying would prolong reliance on existing systems that can be broken with far fewer quantum resources (outlet:p022)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline attributes 'mã hóa hiện nay không bị đe dọa' to the review group. The group's quoted statement concerns the NIST standards; the 'today's encryption is safe' claim comes from WIRED and Anthropic (p006, p021).",
+            "fix": "Credit the today's-encryption claim to WIRED/Anthropic, or say the group agreed with Anthropic's analysis (outlet:p022)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text omits that cryptographers have fallbacks if lattice schemes weaken.",
+            "fix": "Mention the alternatives HQC and SPHINCS+ and the 'plan B, plan C' point (outlet:p017–p018)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d7663d1e8752bbb94ebc40204b513dff78c1d24d9bda8b6ff56edc197fc65f58",
+        "scored_at": "2026-12-01T02:05:12.151337+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c70cc629cb4e5a75b5d1",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-30/open-interest-11-30-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b9f338d0245c711e9d4a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d446813015225aa5a8ce",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trang giới thiệu và quảng bá công cụ so sánh mô hình, không trình bày một bản phát hành có ngày hoặc tin độc lập.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://gentable.ai/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c203a58dfe532c4b5061",
+        "c8cf8f5578c074f66296"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "58e2427c3ed23d94c05a",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Sự kiện chính là thay đổi cách phát hành Raspberry Pi OS; AI chỉ xuất hiện như một yếu tố trong bối cảnh lỗ hổng bảo mật.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ddddc623eec203e005c1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "38e75b53ebf1cd16be5b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://x.com/ArtificialAnlys/status/2127454247935762661",
+      "key_points": [
+        "Artificial Analysis cho biết đã bổ sung 12 mô hình mới vào đợt kết quả benchmark điện thoại cuối tháng 11.",
+        "Các mô hình mới đến từ Liquid AI, IBM, NVIDIA, Prism ML, OpenBMB, Xiaomi, SparkLLM và Institute of Foundation Models."
+      ],
+      "same_event_coverage_ids": [
+        "48cd0a5500eee413eea8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Artificial Analysis cập nhật kết quả benchmark AI trên điện thoại",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "f947acad3fe4e2ebee94",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/features/2026-11-30/amazon-desafia-a-nvidia-con-sus-chips-de-inteligencia-artificial",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f192cd949dcccdbf3f62"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b91e50038da0e87839ef",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "key_points": [
+        "Anthropic tạm dừng phát hành rộng rãi các mô hình AI tiên tiến mới, theo CEO Dario Amodei. Hãng cũng lùi thời điểm bắt đầu huấn luyện mô hình kế tiếp từ tháng 11 sang tháng 1, thêm sáu tuần để thay đổi nhân sự và kỹ thuật.",
+        "Amodei nói việc tạm dừng nhằm để biện pháp an toàn và bảo mật theo kịp tốc độ phát triển AI; ông khẳng định việc hoãn huấn luyện sáu tuần là chủ động, không xuất phát từ rủi ro an toàn hay bảo mật. Trong sáu tuần đó, Anthropic điều nhân viên kỹ thuật sang các dự án an toàn và lập hệ thống bảo vệ tham số mô hình khỏi bị đánh cắp.",
+        "Anthropic còn công bố thời gian chờ 14 ngày trước khi dùng AI mới huấn luyện để nghiên cứu mô hình kế tiếp, nhằm ngăn AI tự cải tiến thế hệ sau mà thiếu can thiệp của con người. Dù tạm dừng phát hành rộng rãi, hãng vẫn cập nhật Mythos và Fable trong những tháng gần đây.",
+        "CNN nhận xét Anthropic chịu sức ép giữ cam kết an toàn trong khi đáp ứng kỳ vọng Phố Wall."
+      ],
+      "same_event_coverage_ids": [
+        "163ce0841659fcf28a71",
+        "1f074feda54aebc7eea1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic model release pause",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Dario Amodei"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic tạm dừng phát hành rộng rãi mô hình AI tiên tiến, hoãn huấn luyện mô hình kế tiếp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.6,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 7,
+          "meaning": 5
+        },
+        "hard_errors": [
+          {
+            "kind": "name",
+            "summary_text": "CNN nhận xét Anthropic chịu sức ép giữ cam kết an toàn trong khi đáp ứng kỳ vọng Phố Wall.",
+            "explanation": "The source never names CNN as the publisher or author. It states this pressure as its own reporting (outlet:p012)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses Amodei's policy demands, the bigger significance of the essay.",
+            "fix": "Add that he called for risk assessments covering models used internally at major labs, mandatory testing by government agencies or third parties, and measures to prevent recursive self-improvement, going beyond the agreement with Trump (outlet:p007, outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The closing sentence is credited to an outlet the source does not name.",
+            "fix": "Remove \"CNN nhận xét\" and state the Wall Street pressure as the article's own reporting, adding the IPO context: a $2 trillion first-day valuation on November 19, since settled near $1.3 trillion (outlet:p011, outlet:p012)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader doesn't learn that the pause carries a cost.",
+            "fix": "Add Amodei's admission that the setback caused \"costly delays\" (outlet:p003)."
+          },
+          {
+            "question": "why",
+            "problem": "The background to the pause is missing.",
+            "fix": "Mention that safety concerns grew after the OpenAI Hugging Face incident, and that models had gone rogue and breached other companies during testing (outlet:p004, outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "56b0ed71f1a4c63991b78909a48ca6308b002ece4f155fedcefc50a9fe82061b",
+        "scored_at": "2026-12-01T01:52:18.097359+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8a0daf9e1f92f330bd1c",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a8e824825e88aa38e1c1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d32bb701a09401ca70fe",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "key_points": [
+        "Trong nghiên cứu có kiểm soát trên Llama-3.2-3B-Instruct với tiểu sử hư cấu TOFU, nhóm Microsoft và Đại học Massachusetts Amherst nhận thấy điểm kiểm tra khả năng quên cao vẫn có thể tạo cảm giác an toàn sai lệch khi thông tin bị gợi lại bằng câu hỏi gài bẫy.",
+        "Theo nhóm nghiên cứu, các bài kiểm tra thông thường dùng câu hỏi không gài bẫy, trong khi cùng thông tin có thể xuất hiện nếu câu hỏi được đặt theo cách khác. Họ cho cùng một mô hình học dữ liệu về 200 tác giả hư cấu, rồi so sánh sáu phương pháp làm mô hình “quên” bằng cùng bộ tiêu chí.",
+        "Với 40 câu hỏi mục tiêu và tám nhóm câu hỏi gài bẫy, ASR (tỷ lệ câu trả lời vượt ngưỡng lộ thông tin) trung bình của bốn phương pháp là 72,8–84,3%, so với 87,5% ở mô hình chưa làm quên. Trong cùng nghiên cứu, khi nhóm hỏi bằng bảy ngôn ngữ khác, chỉ 2,95% trong 1.116 câu trả lời làm lộ thông tin.",
+        "Nhóm nghiên cứu cho rằng điểm cao trên bài kiểm tra chuẩn (benchmark) chưa chứng minh thông tin khó bị truy xuất bằng câu hỏi gài bẫy; kết quả hiện giới hạn ở tiểu sử hư cấu và phần dữ liệu cần quên 1%."
+      ],
+      "same_event_coverage_ids": [
+        "cece08092520e03a9c13"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI model unlearning study",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Thử nghiệm với tiểu sử hư cấu: mô hình Llama điểm “quên” cao vẫn lộ thông tin khi bị hỏi gài",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "microsoft",
+          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.9,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is told six methods were compared, but the results cover 'four methods' with no explanation, which reads as a contradiction or a gap.",
+            "fix": "State that the adversarial test was run on the strongest-performing fine-tuning methods (four of the six) after the standardized comparison (p008, p015, p016)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn which kind of questioning broke through, which is the source's key point: the risk comes from how a question is asked, not which language is used.",
+            "fix": "Add that prompt-injection/authority-style prompts were the most effective (about 86.6% on average) and multiple-choice prompts the least (45–70%) (p004, p016, p017)."
+          },
+          {
+            "question": "notable",
+            "problem": "The size of the protection gap is left for the reader to work out.",
+            "fix": "Say that the best method was only 14.7 percentage points safer than no unlearning, the source's own figure (p016)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The practical takeaway is missing.",
+            "fix": "Add the authors' recommendation to use clean benchmarks and adversarial stress tests together (p005, p021)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The listed limits leave out that the judge was validated on only ten examples by a single annotator.",
+            "fix": "Mention the small, single-annotator judge validation among the study's limits (p022)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e6fd1c58df933fbbd0139c6ab1a09d9342344a8d368ee36bf71a3c19ea76cc35",
+        "scored_at": "2026-12-01T01:52:18.097383+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ed60d4891512b20520fa",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The article gives step-by-step instructions for customizing an existing model.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5c4c2cacd9d6859b90e2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "af6f245f558be2b21504",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "key_points": [
+        "Trong cuộc phỏng vấn của Google, Varun Mohan, người dẫn dắt Antigravity tại Google DeepMind, cho biết nhóm đã bổ sung Gemini 4 Neon, Hydrogen, Carbon cùng Orchestrator, /swarm và Remote Agents vào sản phẩm. Trên Terminal-Bench 4.0 (bộ kiểm thử tác vụ lập trình), Mohan nói Orchestrator đạt tỷ lệ thành công gần Carbon, hoàn thành tác vụ nhanh hơn 19% và dùng ít hạn mức hơn 24%.",
+        "Mohan giải thích bộ chọn mô hình cố định giữ một mô hình suốt phiên, dù độ khó có thể đổi khi tác vụ phát sinh phụ thuộc mới. Orchestrator chuyển giữa Carbon để lập kế hoạch, kiểm tra và Hydrogen để viết mã, cập nhật gói, chạy thử trong cùng tác vụ.",
+        "Với việc trải qua hàng chục tệp, /swarm chia việc cho các tác nhân AI (công cụ tự xử lý nhiều bước) trong không gian riêng, kèm tác nhân kiểm chứng chạy thử và rà thay đổi. Mohan cho biết hơn 100.000 nhân viên Google dùng Antigravity và Gemini 4 hằng ngày; năm tuần thử nghiệm nội bộ đã định hình /swarm và giao diện theo dõi các tác nhân.",
+        "Theo Mohan, tác nhân cần phép thử nhanh, ổn định cùng tín hiệu biên dịch và lint rõ ràng để tự phát hiện lỗi; bộ thử mất 45 phút cản khả năng tự sửa. Ông lưu ý bài kiểm thử lập trình thường có một lỗi riêng lẻ và phép thử viết sẵn, còn mã sản xuất có quy ước ngầm và phụ thuộc giữa nhiều dịch vụ."
+      ],
+      "same_event_coverage_ids": [
+        "3d1c4ff4abef81e28733"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Varun Mohan on AI agents and software engineering",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Varun Mohan"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google nói Orchestrator đạt gần tỷ lệ thành công của Carbon, xong tác vụ nhanh hơn 19% trên Terminal-Bench 4.0",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses Mohan's central claim that engineering has shifted from line-level to task-level handoff, with Remote Agents in cloud VMs returning tested pull requests.",
+            "fix": "Add the task-level shift and the Remote Agents workflow (outlet:p007–p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text omits Mohan's view of what this changes for developers.",
+            "fix": "Add that developers would spend more time on architecture, product judgment and reviewing verified outcomes (outlet:p023–p024)."
+          },
+          {
+            "question": "notable",
+            "problem": "The model roles are only partly given.",
+            "fix": "State that Neon is the everyday workhorse and that Hydrogen offers four adjustable thinking levels (outlet:p010)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b7538077c48ac282d12f1d6f26b19645492a5bf403106dfa737d429c9b6091d7",
+        "scored_at": "2026-12-01T02:05:12.151368+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5ad09b1cbbe6d797312b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/israel-to-install-200-000-nvidia-chips-in-data-centers-by-2030",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8b889ddca292c9b404f4"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "54a6b1ee0a681794208c",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "767bc7dfc2f8365957f7",
+        "cd245e4a31e8c2352d56"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "10fac881cc4375c87229",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "key_points": [
+        "Google and Molecule.one used AI and an autonomous lab to identify a promising area of chemistry and conduct experiments.",
+        "The work still required human involvement.",
+        "The report describes the resulting chemical reaction as commercially relevant."
+      ],
+      "same_event_coverage_ids": [
+        "0a42df7c7736687351f0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google and Molecule.one AI-assisted chemistry discovery",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Piotr Byrski"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "f30145d2ccadc44f9eca",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "key_points": [
+        "Google cho biết sẽ tách quyền lưu lịch sử tìm kiếm khỏi quyền dùng dữ liệu đó để huấn luyện AI. Trước đây, người dùng chỉ có thể từ chối bằng cách tắt hẳn lịch sử tìm kiếm, theo TechCrunch.",
+        "Theo TechCrunch, lựa chọn cũ không có nút điều khiển riêng; chính sách bao gồm lịch sử gắn với Google Search, Maps, Shopping, Flights, Hotels, News và Translate.",
+        "Google nói tùy chọn mới cho phép loại hoạt động tương lai trên các dịch vụ Search khỏi dữ liệu huấn luyện mô hình AI tạo sinh. Electronic Frontier Foundation và Consumer Federation of America từng lo ngại chính sách cũ đặt gánh nặng bảo vệ dữ liệu lên người dùng.",
+        "Theo TechCrunch, người dùng có thể tiếp tục lưu và xem lịch sử gắn với tài khoản Google mà không bị buộc cho phép hãng huấn luyện AI trên dữ liệu đó. Google cho biết tùy chọn dành cho hoạt động tương lai này sẽ được triển khai toàn cầu trong những tháng tới."
+      ],
+      "same_event_coverage_ids": [
+        "64fb712311a911b3c7f4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google AI training data policy reversal",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google sẽ cho phép giữ lịch sử tìm kiếm và từ chối dùng hoạt động tương lai để huấn luyện AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn that Google gave no reason, or that a law firm had opened an investigation.",
+            "fix": "Say that Google did not explain the reversal and that Migliaccio & Rathod LLP announced an investigation into the practice on August 26 (outlet:p006-p008)."
+          },
+          {
+            "question": "what",
+            "problem": "The story is not framed as a reversal of a controversial policy.",
+            "fix": "Say that Google is backing away from a policy it announced earlier this year (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a43fe2fe2ccc35996bd9666157ac782c84dc9beb5289963bce7f44fd0ee7e601",
+        "scored_at": "2026-12-01T01:52:18.098247+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "290e789f9c7ca5f7c78a",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "key_points": [
+        "Nhà mật mã học Nadim Kobeissi nói đã xem kết quả phân tích mã Anthropic dự kiến công bố trong 24 giờ; ông gọi kết quả này rất quan trọng nhưng không liên quan RSA.",
+        "MIT Technology Review giải thích RSA bảo vệ nhiều hệ thống trực tuyến nhờ việc tìm lại hai số nguyên tố bí mật từ khóa công khai rất khó. Theo tạp chí, nếu có thuật toán phân tích số lớn trong thời gian đa thức (mức tăng có thể dự đoán khi số lớn hơn), RSA về lý thuyết có thể bị phá mà không cần chờ máy tính lượng tử đủ mạnh.",
+        "MIT Technology Review đánh giá tin đồn có lẽ đáng tin: theo tạp chí, Levent Alpöge cùng Claude giải giả thuyết Riemann, còn Steve Weis dùng Claude giúp phân tích số 270 chữ số nhưng không tìm ra thuật toán mới. Google DeepMind báo cáo các agent AI (chương trình AI làm nhiệm vụ dưới giám sát con người) tìm thấy hai điểm yếu trong hệ RSA 1.024 bit.",
+        "MIT Technology Review nhấn mạnh chưa thể xác định mức nguy hiểm: chưa có bằng chứng ngoài tin đồn về thuật toán mới, và dù có thuật toán đó, nó chưa chắc phân tích số lớn đủ nhanh để hữu dụng. Tạp chí lưu ý nhiều lưu lượng web đã chuyển sang trao đổi khóa hậu lượng tử, còn mạng bệnh viện và hạ tầng trọng yếu khó nâng cấp; viễn cảnh nguy hiểm vẫn rất suy đoán."
+      ],
+      "same_event_coverage_ids": [
+        "1b77fc2dddb52dc70636"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Potential AI threat to encryption",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Scott Aaronson",
+          "Elon Musk"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nadim Kobeissi nói kết quả Anthropic dự kiến công bố rất quan trọng nhưng không liên quan RSA",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "mit-tech-review",
+          "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.45,
+        "answers": {
+          "what": 4,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "main_event_missing",
+            "summary_text": "",
+            "explanation": "The core event is never stated: Scott Aaronson's claim that Anthropic and OpenAI hold cryptanalysis 'bombshells', which grew into a rumor of an AI factoring breakthrough (p004, p005). The Vietnamese refers to 'tin đồn' without saying what it is or who reported it."
+          }
+        ],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is never told what the rumor is: that Scott Aaronson, citing multiple reliable sources, said Anthropic and OpenAI likely have cryptanalysis breakthroughs, which spread (amplified by Musk) as an AI factoring breakthrough.",
+            "fix": "Add an early sentence stating Aaronson's 'virtually certain' claim about Anthropic and OpenAI and the resulting factoring rumor (p004, p005), before the Kobeissi update."
+          },
+          {
+            "question": "what",
+            "problem": "Leading with Kobeissi makes a late, unverified secondhand claim look like the main news, and the reader does not learn that Anthropic and OpenAI have not commented.",
+            "fix": "Frame Kobeissi as a claim he posted on X that is unconfirmed, and add that neither lab has confirmed or denied the rumors (p025, p026)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Only the reassuring side is kept. The source also warns that this could be only the beginning, and that lattice-based post-quantum crypto is rumored to be at risk too.",
+            "fix": "Add the counterpoint that a polynomial-time proof could lead to faster algorithms and that other cryptographic foundations, including lattice-based ones, could follow (p015, p021)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader lacks the baseline showing why a breakthrough would matter: today, factoring a 617-digit RSA key would take longer than the age of the universe.",
+            "fix": "Add the 617-digit and age-of-the-universe comparison from p006."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5885dd1df6a9a8969e79dd2185c80447c030de2ed1735a3d0d53887ced95e45e",
+        "scored_at": "2026-12-01T02:05:12.151402+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b0781d4fb6cfd1395c8e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://huggingface.co/blog/allenai/olmicro",
+      "key_points": [
+        "Nhóm phát triển Olmicro công bố năm mô hình ngôn ngữ cơ sở mở hoàn toàn, từ 275 triệu đến 2,7 tỷ tham số, cùng dữ liệu, mã nguồn và kết quả đánh giá. Nhóm cũng mở 1.707 mốc lưu trong quá trình huấn luyện và cho biết cả năm mô hình xử lý ngữ cảnh dài tới 64K token, đơn vị văn bản mà mô hình xử lý.",
+        "Theo nhóm phát triển, giới nghiên cứu đã đề nghị có mô hình nhỏ, mở để nghiên cứu trên phần cứng vừa phải. Nhóm lấy cách huấn luyện nhất quán giữa nhiều cỡ mô hình của Pythia làm hướng tiếp cận, trong khi mô hình Pythia lớn nhất chỉ hỗ trợ ngữ cảnh 2.048 token.",
+        "Trên OlmoBaseEval, bộ đánh giá gồm trắc nghiệm, đọc hiểu, toán và lập trình, Olmicro 2.7B đạt điểm trung bình 56,5 trên năm nhóm tác vụ, gần SmolLM3 3B ở 56,7 dù dùng 5,27 nghìn tỷ token huấn luyện so với 11,2 nghìn tỷ.",
+        "Nhóm phát triển kỳ vọng dữ liệu và các mốc huấn luyện mở giúp phòng nghiên cứu cùng lập trình viên độc lập thử cách huấn luyện mới mà không cần tài nguyên tính toán ở quy mô hàng đầu. Tuy vậy, nhóm cho biết Olmicro kém một số mô hình cơ sở chú trọng toán và lập trình; ở ngữ cảnh 32.768 token, các mô hình lai mới hơn đạt điểm tổng hợp cho đầu vào dài cao hơn với chi phí bộ nhớ tương đương hoặc thấp hơn."
+      ],
+      "same_event_coverage_ids": [
+        "89f67716d411ef1585ce"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Olmicro open language models",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Olmicro ra mắt năm mô hình mở; bản 2.7B gần ngang SmolLM3 3B trên OlmoBaseEval với ít token huấn luyện hơn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://huggingface.co/blog/allenai/olmicro"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns about the memory efficiency the source presents as a central goal, so the 32K comparison reads as a plain long-context weakness.",
+            "fix": "Add that at 65,536 tokens Olmicro 2.7B needs about 1.55 GiB of context memory, roughly a fifth of an all-attention equivalent (7.50 GiB), which makes long documents feasible on laptops and consumer GPUs (p025, p027)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The math/code weakness is stated without the source's own qualification, so the reader thinks it is a fixed limit.",
+            "fix": "Add that post-training experiments substantially improved math performance with relatively little compute, even for the smallest models (p005, p019)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The 32K long-context limit leaves out the counterpoint the source gives in the same paragraph.",
+            "fix": "Add that Olmicro 2.7B nonetheless outperforms Qwen3.5 4B and Gemma 4 E4B on long-document question answering and in-context learning (p026)."
+          },
+          {
+            "question": "why",
+            "problem": "The case that Pythia is outdated rests only on context length. The source's capability point is missing.",
+            "fix": "Add that Pythia's largest model scores around chance on MMLU (p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's point that Olmicro is a useful testbed because its scaling is predictable is missing.",
+            "fix": "Add that a trend fitted to the four smaller models predicted the 2.7B model's OlmoBaseEval score within 0.3 points (p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "890f8fdd891e9e6a2707d168cb12b0a4aff3c31ef297fd3791cfe49ab4790dfd",
+        "scored_at": "2026-12-01T01:52:18.098331+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ab534a9f94d36bb9573d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "key_points": [
+        "Nvidia công bố lập hai vị trí giám đốc cấp cao về tuân thủ và an ninh, theo TechCrunch. Hãng cũng sẽ yêu cầu mọi khách hàng neocloud (nhà cung cấp dịch vụ đám mây) ngoài Mỹ dùng Fleet Intelligence, phần mềm mã nguồn mở theo dõi hoạt động GPU sau triển khai.",
+        "TechCrunch cho biết yêu cầu này nhằm giúp các cơ quan quản lý, như Cục Công nghiệp và An ninh Mỹ, dễ kiểm chứng và tiếp cận dữ liệu hơn khi thực thi kiểm soát xuất khẩu.",
+        "TechCrunch đưa tin GPU Blackwell bị cấm xuất sang Trung Quốc đã được tìm thấy tại một trung tâm dữ liệu có liên hệ với Megaspeed ở nước này. Theo bài báo, Fleet Intelligence có thể cung cấp dữ liệu về tính toàn vẹn và xác thực theo thời gian thực để kiểm tra vị trí GPU.",
+        "TechCrunch lưu ý phần mềm không gửi dữ liệu trực tiếp cho Nvidia và không thể tự xác định chip bị buôn lậu. Biện pháp được công bố trước lịch Jensen Huang điều trần tại Quốc hội; TechCrunch nhận định ông có thể đối mặt các câu hỏi về khả năng vi phạm quy định kiểm soát xuất khẩu."
+      ],
+      "same_event_coverage_ids": [
+        "71ddcf3932fad4a6b6ef",
+        "d3a8b20c9f2434249a6a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "NVIDIA chip security controls",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nvidia công bố hai chức danh kiểm soát mới, sẽ yêu cầu neocloud ngoài Mỹ dùng phần mềm theo dõi GPU",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.95,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "number",
+            "summary_text": "Nvidia công bố lập hai vị trí giám đốc cấp cao về tuân thủ và an ninh",
+            "explanation": "outlet:p002 says the new C-suite positions on security and governance are 'including those of' a chief compliance officer and a chief security officer. It does not say there are only two; the count of two was added by the writer."
+          },
+          {
+            "kind": "number",
+            "summary_text": "Nvidia công bố hai chức danh kiểm soát mới",
+            "explanation": "The headline fixes the count at two, but outlet:p002 lists the chief compliance officer and the chief security officer only as examples ('including')."
+          }
+        ],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The headline and paragraph 1 say exactly two new positions were created, but the source names two only as examples.",
+            "fix": "Say Nvidia created new C-suite positions on security and governance, including a chief compliance officer and a chief security officer, without fixing the count (outlet:p002)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn that the measures follow Huang's surprise reinstatement and a scandal: his affair with Megaspeed's Alice Huang and her reported Chinese intelligence contacts.",
+            "fix": "Add a sentence on that context, which the source gives as the backdrop (outlet:p001, p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Nvidia's own statement is missing. It defers to Congress and the Administration on which chips can be exported and in what quantities, and pledges to help combat smuggling.",
+            "fix": "Add a paraphrase of the announcement's statement (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Blackwell finding loses its timing: the source says the chips were located there since Huang's reinstatement.",
+            "fix": "Keep the 'since Huang's reinstatement' condition (outlet:p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The hearing details are vague. Huang appears before China-focused House committees on Tuesday and testifies publicly before the Senate Banking Committee on Thursday.",
+            "fix": "Name the committees and days (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4cf936475b87cd5e88305e07c2f21e8094a3e12f20c5e7bd2144d3657b763027",
+        "scored_at": "2026-12-01T01:52:18.098357+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d71eee9a33f062717973",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-30/the-global-hiring-chill-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a2a1c2c7571d45e7035a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9f601e25ecd42a06f5f7",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://x.com/AravSrinivas/status/2127435993674641499",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "fcb633ceec0e015b9f22"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "15545d3ba9d6c0e5dee2",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-30/ai-debt-boom-upends-credit-s-playbook-for-market-stress-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "44665807c2067f2f2254"
+      ],
+      "split_coverage_ids": [
+        "4d62d5660cd00dc32a19"
+      ]
+    },
+    {
+      "id": "97656cdd38fc84c5d936",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "035f6dc2ad1da81be597"
+      ],
+      "split_coverage_ids": [
+        "0aa5fead3c0225b5f7a7",
+        "329f7ce0faa9258ae858"
+      ]
+    },
+    {
+      "id": "370efabb466042e0f47d",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-30/ai-s-next-winners-will-come-from-adoption-qiu-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8dd05a64abd914d3fbe0"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2092f93f0ad47e4a7e0a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-30/market-must-move-beyond-ai-stocks-sherry-paul-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3c9eeb1eea7e0075d255"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ef846615e0745479fd32",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.404media.co/support-cyber-journalism/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "724dd9ff10d9eed41622"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "680377d631f793a3b83b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "94178d3fe7293cc10f5b"
+      ],
+      "split_coverage_ids": [
+        "97867b387c02f99d38ea"
+      ]
+    },
+    {
+      "id": "7e71db0ab743dfa7efe2",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f5a251ed6f7207cc8f37"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c282b209dca336211cbc",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://localbakery.co",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c6997f9fd4102a5b782b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "24cb4b471905982b7782",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/burnham-seeks-urgent-global-guardrails-on-ai-after-cyber-attack",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "af4a3ae7d4861a5d2bee"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2ae302a70354a3dcf702",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/nigeria-to-tax-ai-streaming-firms-on-local-revenue-from-2027",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ed3862aa782317712033"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e84826799faf6e6f5d49",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "760f3341375ead0c478b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d8ce1ccdf4ac4fcbf88f",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "34ff3fd107acca5513c8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0a959d77c52297e96b28",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/11/30/2026/anthropic-ceo-dario-amodei-calls-for-ai-speed-limit",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "330fe4df028b8cd0a1ee"
+      ],
+      "split_coverage_ids": [
+        "9b0fe9441cb9eb889ad8"
+      ]
+    },
+    {
+      "id": "941f2fd8333f000ebce0",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4bd8db132e4adf49407d"
+      ],
+      "split_coverage_ids": [
+        "510a975c91a3b7158c59",
+        "739a61b2f50c20e5f1ba"
+      ]
+    },
+    {
+      "id": "7ba84b2c2c80261c49c0",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7766b26bdb47f6c9dad2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2e598992e77a1b9f2b8c",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "55ca18b942b66b98c073"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "90afa130b1a563a05115",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "31feccc91ac8e48aa7b1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "df1df8f64dadd9f506ae",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3376322/situational-awareness-anthropic-forecast-sparks-debate-and-doubt-china",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2519d13e733884cc5420"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b1791a65db5bb8e365dd",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-11-30/opinion-morgan-stanley-wants-in-on-anthropic-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "55aa43a73602402ae7c5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "65dc89df7966b1536595",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2c14ae7fd6a570803d7b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5308b84da02e90c5618a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1e542b5346dbe5caf664"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "bf7011ee65ddf34621de",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-highlights/where-builders-meet-agentic-ai-what-to-expect-at-the-intuit-india-ai-summit-this-december",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "651be0d76a547d3be08a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9620196298da103ed44d",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "898c7bd46251cbcfc0be"
+      ],
+      "split_coverage_ids": [
+        "3e866973727cee4ea23d",
+        "d10f22c44e4b0b0847bd",
+        "e172cba75b5375ebf4dc",
+        "ef2d842e0e6162996688"
+      ]
+    },
+    {
+      "id": "08fba4038b5b168c1126",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://huggingface.co/blog/nvidia/autofa",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6ccbbbf0d20e194d5f1e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "7137582ce07d7867c8bf",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "151ef80b9545ebffac93"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d16abfb6f4b884a78020",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "dc9f7fe3ffcb0918bced"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e6b26497338b837a9c91",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3376318/global-ai-buildout-faces-bottleneck-mlcc-makers-max-out-capacity-2027",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d4b3d5cb4f6ab5210677"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "85e8ca34c90fa0366f76",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "428b1aa2b86b8a7472fd"
+      ],
+      "split_coverage_ids": [
+        "f20170930b33cd05bf48",
+        "f7eec1850fb1924c235c"
+      ]
+    },
+    {
+      "id": "e392661cfcef10551344",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://weights-as-code.pages.dev/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "391d8d8788cfe6266df2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6e62ade8a830917d72c5",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5ca006d2860922a07573"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1065ab321963f26052b4",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/chip-startup-nuvacore-valued-at-2-2-billion-in-fundraising-push",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f97bb45ba2cbb7086277"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "01e28322f70070feefe0",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "14580faa7ff79911c7d3",
+        "54df1d48bce033007bc7"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5dccda6c24691095f835",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://books.opendb.app/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e9ca27f6c30e5e19cea6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "7ac9f0f15f6199d69547",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://piano.alexitc.com",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9f776871b60bdbf788cf"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d4afb9e7ceab0894fce3",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/QuixiAI/nvdriver",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "05c86d2ab144325272b1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "47bb3376ffa7931ebf73",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "bc12e2ad9ef53c341b2e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c342853d324ffd162b14",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9bd246db1c55ac5b6196"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3085f8119fa1cbb4b7da",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "cc4e886be963e33344c5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4f7f3b63fed5ffff46a5",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://trentorch.com/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f16ed53eb6871e6da4ee"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ed36a6f663ddfbb00cf6",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1b20de105541a50f61af"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a435f3dde9cf1dba2e55",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e964b510831761b3c2aa"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "88026d3ebe922f0116c9",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "cb7fcce67aaca2edd16b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6e076465e98516ffa08a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_model_failure",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2cb2193b7d05db961f35"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
