@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T13:36:08.877181+00:00",
-  "input_generated_at": "2026-12-01T12:46:28Z",
+  "generated_at": "2026-12-01T17:51:50.352674+00:00",
+  "input_generated_at": "2026-12-01T16:46:43Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -164504,10 +164504,10 @@
       "use_original_title": false,
       "source_url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
       "key_points": [
-        "NVIDIA giới thiệu cuPlasma, thư viện CUDA-X mô phỏng phản ứng của plasma trước từ trường và bức xạ, đang được phát triển cùng các công ty và phòng thí nghiệm nghiên cứu nhiệt hạch. Công ty đặt công việc này trong đóng góp của mình cho Genesis Mission thuộc Bộ Năng lượng Mỹ.",
-        "Theo NVIDIA, nghiên cứu nhiệt hạch đòi hỏi nhà khoa học hiểu và kiểm soát nhiệt độ, áp suất cực cao; từ trường thường được dùng để giữ plasma nóng. Mô phỏng cho phép họ khảo sát các điều kiện này và chỉnh thiết kế thí nghiệm trước khi thử nghiệm.",
-        "NVIDIA báo cáo cuPlasma rút thời gian tính một mô phỏng plasma 3D gồm hơn 2,2 tỷ ô từ bốn tháng xuống còn hơn bốn ngày. Đó là mức tăng tốc 30 lần trong phép so sánh dùng 60 GPU NVIDIA Rubin với 60 hệ thống dùng CPU.",
-        "Theo NVIDIA, tính toán mô phỏng nhanh hơn có thể hỗ trợ việc tìm hiểu điều kiện nhiệt hạch và chỉnh thiết kế thí nghiệm trước khi thử nghiệm thực tế; kết quả được nêu là tốc độ mô phỏng, chưa phải khả năng tạo điện nhiệt hạch."
+        "NVIDIA giới thiệu cuPlasma, thư viện CUDA-X mô phỏng cách plasma (vật chất nóng trong nghiên cứu nhiệt hạch) tương tác với từ trường và bức xạ. Theo hãng, cuPlasma rút thời gian tính một mô phỏng plasma 3D hơn 2,2 tỷ ô từ bốn tháng xuống hơn bốn ngày, nhanh gấp 30 lần khi dùng 60 GPU NVIDIA Rubin so với 60 hệ thống dùng CPU.",
+        "NVIDIA cho rằng nghiên cứu nhiệt hạch đòi hỏi hiểu và kiểm soát những điều kiện cực đoan, nên hãng giới thiệu cuPlasma để tăng tốc các phép tính phục vụ nghiên cứu.",
+        "NVIDIA còn báo cáo cuPlasma đạt mức tăng tốc tối đa 60 lần trong mô phỏng 2D trên một GPU. Hãng cũng đang cùng Lawrence Livermore National Laboratory nghiên cứu tính toán đường truyền laser tại NIF; theo NVIDIA, nếu đạt mức tăng tốc đáng kể, công việc này có thể cho phép mô phỏng chi tiết hơn và xác định dạng xung laser chính xác hơn.",
+        "Ian Buck, phó chủ tịch NVIDIA, cho rằng cuPlasma sẽ đẩy nhanh nghiên cứu và sự xuất hiện của năng lượng nhiệt hạch; những mức tăng tốc hãng công bố là kết quả từ các phép mô phỏng plasma."
       ],
       "same_event_coverage_ids": [
         "ac3b99cd90779b90807c"
@@ -164523,7 +164523,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "NVIDIA giới thiệu cuPlasma, báo cáo mô phỏng plasma 3D nhanh hơn 30 lần trong phép so sánh",
+      "editorial_headline_vi": "NVIDIA: cuPlasma rút thời gian tính mô phỏng 3D từ bốn tháng còn hơn bốn ngày với 60 GPU Rubin so với 60 hệ CPU",
       "summary_sources": [
         {
           "id": "outlet",
@@ -164536,34 +164536,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.35,
+        "value": 8.15,
         "answers": {
-          "what": 9,
-          "why": 8,
-          "notable": 9,
+          "what": 7,
+          "why": 9,
+          "notable": 10,
           "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader never learns what the speedup will be used for in practice.",
-            "fix": "Add the partner uses: NIF laser-propagation calculations with LLNL that would allow higher-resolution simulations and more precise laser pulse shapes (p012), plus PPPL instability work and SRNL fuel-cycle modeling (p013)."
-          },
-          {
             "question": "what",
-            "problem": "The development partners are left as anonymous 'companies and labs'.",
-            "fix": "Name Pacific Fusion, Inertia Enterprises, Lawrence Livermore, Savannah River and Princeton Plasma Physics Laboratory (p002)."
+            "problem": "The reader does not learn that cuPlasma is being developed with Pacific Fusion, Inertia Enterprises, LLNL, SRNL and PPPL.",
+            "fix": "Name the co-developers from outlet:p002."
           },
           {
-            "question": "notable",
-            "problem": "Some of the performance claims are missing.",
-            "fix": "Add the up-to-60x speedup for 2D simulations on a single GPU (p009) and the up-to-95% multi-GPU scaling efficiency (p010)."
+            "question": "meaning",
+            "problem": "The DOE Genesis Mission context and NVIDIA's $1 billion, five-year commitment to US science are missing.",
+            "fix": "Add the Genesis Mission framing and the commitment from outlet:p003."
           },
           {
-            "question": "why",
-            "problem": "The library's stated purpose is only implied.",
-            "fix": "State that NVIDIA built cuPlasma to accelerate the calculations behind fusion research (p002)."
+            "question": "meaning",
+            "problem": "Ian Buck's title is reduced to a generic 'phó chủ tịch NVIDIA'.",
+            "fix": "Give his title as vice president of hyperscale and high-performance computing (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -164571,8 +164566,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e7a8bc2fd1c7df89e1d3ee78e8c15c3d8c7619f3f23bddf2d3eb5eacef397eaa",
-        "scored_at": "2026-12-01T11:30:12.301882+00:00"
+        "prose_sha256": "73c0e7f7c56dbb1b5d15134b55449ccc7fa25f20e677a68c70a393fb0b9ada1f",
+        "scored_at": "2026-12-01T17:51:50.317745+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -165005,10 +165000,10 @@
       "use_original_title": false,
       "source_url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
       "key_points": [
-        "Theo NVIDIA, hãng và các đối tác dự kiến sản xuất tới 500 tỷ USD hạ tầng điện toán tiên tiến tại Mỹ khi mở rộng sản xuất hệ thống và linh kiện.",
-        "NVIDIA cho biết việc xây dựng hạ tầng điện toán tại Mỹ đang tạo nhu cầu nhân lực xây dựng, vận hành và bảo trì hệ thống. Theo hãng, trung tâm dữ liệu làm mát bằng chất lỏng đang thay đổi cách cấp điện và làm mát từng giá máy; hãng ra mắt hai chứng chỉ về điện, làm mát và lắp đặt giá máy.",
-        "Theo NVIDIA, Micron đã công bố đầu tư hơn 250 tỷ USD vào sản xuất và nghiên cứu bộ nhớ bán dẫn tại Idaho, New York và Virginia, hỗ trợ hơn 90.000 việc làm ở Mỹ. NVIDIA và IBEW Local 26 dự kiến thí điểm đào tạo chuyên sâu về trung tâm dữ liệu cho khoảng 6.000 thợ điện có tay nghề, còn khoảng 2.400 người học nghề nhận kiến thức điện toán nền tảng trong năm đầu.",
-        "Theo NVIDIA, sáu trường, gồm Miami Dade College và North Carolina Agricultural and Technical State University, dự kiến thí điểm giáo trình của hãng, tiếp nối các chương trình đã tiếp cận gần 250.000 người tại Mỹ. Theo NVIDIA, đầu tư trung tâm dữ liệu dự kiến tại Mỹ trong năm 2026 có thể hỗ trợ hơn 300.000 việc làm sản xuất."
+        "NVIDIA cho biết hãng và các đối tác dự kiến sản xuất tới 500 tỷ USD hạ tầng điện toán tiên tiến tại Mỹ. Theo NVIDIA, đầu tư trung tâm dữ liệu tại Mỹ dự kiến trong năm 2026 có thể hỗ trợ hơn 300.000 việc làm trong ngành sản xuất.",
+        "NVIDIA cho rằng làn sóng xây dựng hạ tầng điện toán tại Mỹ đang làm tăng nhu cầu nhân lực xây dựng, vận hành và bảo trì các hệ thống này. Hãng công bố hai chứng chỉ về hệ thống điện, làm mát, lắp đặt tủ máy và cáp; chương trình thí điểm với IBEW Local 26 hướng tới khoảng 6.000 thợ điện lành nghề và 2.400 người học nghề trong năm đầu.",
+        "Theo NVIDIA, Foxconn dự kiến là đơn vị đầu tiên sản xuất container theo thiết kế NVIDIA DSX POD tại Houston; sản phẩm được dự kiến ra mắt đầu năm 2027 và có thể triển khai tại địa điểm đã chuẩn bị trong ít nhất 14 ngày. Ở khâu chip, Micron đã công bố đầu tư hơn 250 tỷ USD vào sản xuất và nghiên cứu bộ nhớ tại Idaho, New York và Virginia, hỗ trợ hơn 90.000 việc làm tại Mỹ.",
+        "NVIDIA cho biết cơ sở Colosseum 2.0 dự kiến tạo nơi cho sinh viên và kỹ sư phát triển công nghệ 6G bằng mô phỏng và thử nghiệm trên mạng không dây đang hoạt động."
       ],
       "same_event_coverage_ids": [
         "472e65ba8bd124c210ab"
@@ -165022,7 +165017,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "NVIDIA và đối tác dự kiến sản xuất tới 500 tỷ USD hạ tầng điện toán ở Mỹ; Micron công bố đầu tư hơn 250 tỷ USD",
+      "editorial_headline_vi": "NVIDIA và đối tác dự kiến sản xuất tới 500 tỷ USD hạ tầng điện toán tại Mỹ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -165037,29 +165032,45 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.6,
+        "value": 7.1,
         "answers": {
-          "what": 9,
-          "why": 10,
-          "notable": 8,
+          "what": 7,
+          "why": 9,
+          "notable": 6,
           "meaning": 7
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "number",
+            "summary_text": "có thể triển khai tại địa điểm đã chuẩn bị trong ít nhất 14 ngày",
+            "explanation": "The source says deployment at a prepared site in 'as little as 14 days', meaning 14 days is the fastest case (outlet:p014). 'Ít nhất' means 'at least', which turns the fastest case into a minimum."
+          }
+        ],
         "findings": [
           {
+            "question": "notable",
+            "problem": "The reader is told DSX POD deployment takes at least 14 days, when the source gives 14 days as the fastest case.",
+            "fix": "Replace 'ít nhất 14 ngày' with 'chỉ trong 14 ngày' or 'nhanh nhất 14 ngày' (outlet:p014)."
+          },
+          {
+            "question": "what",
+            "problem": "The college coursework pilots, a headline item of the announcement, are missing.",
+            "fix": "Add that Alcorn State, Delaware State, Houston City College, Miami Dade College, Miles College and NC A&T plan to pilot NVIDIA coursework, building on programs that have reached nearly 250,000 people (outlet:p018)."
+          },
+          {
+            "question": "what",
+            "problem": "Colosseum 2.0 appears without its partner or the fact that it is a joint investment.",
+            "fix": "Say that NVIDIA and Northeastern University are investing to build Colosseum 2.0, an AI-native 6G testbed for thousands of researchers (outlet:p005, p007)."
+          },
+          {
             "question": "meaning",
-            "problem": "The reader does not learn about the NVIDIA and Northeastern University investment in Colosseum 2.0, a 6G testbed, which the summary lists as a headline item.",
-            "fix": "Add one sentence on Colosseum 2.0 letting thousands of researchers develop and test 6G on live wireless networks (outlet:p005, p007)."
+            "problem": "The announcement's stated purpose, preparing American workers through colleges and trade unions, is not conveyed.",
+            "fix": "Add Nick Parker's (NVIDIA chief commercial officer) statement that NVIDIA works with colleges and trade unions to give more Americans the skills to build and operate advanced computing systems (outlet:p008)."
           },
           {
-            "question": "notable",
-            "problem": "The headline gives Micron equal billing, and 'công bố' can read as a new announcement made today. The source says Micron 'has announced' this investment, and it is one of several partner commitments.",
-            "fix": "Make clear in the headline that Micron's investment was announced earlier, or present it as one example among partners such as TI ($60 billion or more) and TSMC (6,000 jobs) (outlet:p011)."
-          },
-          {
-            "question": "notable",
-            "problem": "Foxconn's plan to be the first to build DSX POD containers in Houston, deployable in as little as 14 days and expected in early 2027, is missing.",
-            "fix": "Add the Foxconn DSX POD detail (outlet:p014)."
+            "question": "what",
+            "problem": "Adaptive Construction Solutions' apprenticeship integration is missing.",
+            "fix": "Mention that Adaptive Construction Solutions is adding the courses to registered apprenticeships so workers earn credentials on the job (outlet:p020)."
           }
         ],
         "writer_boats": [
@@ -165067,8 +165078,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e2fa071780f8d4ee0ca4665bb181b321122de092d4900c0fea8a72f7d475ab49",
-        "scored_at": "2026-12-01T13:31:31.847313+00:00"
+        "prose_sha256": "7fc373488a747968298831cc035e9092738661f12c0a7249c6df17381c314f8b",
+        "scored_at": "2026-12-01T17:42:43.190749+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -165091,10 +165102,10 @@
       "use_original_title": false,
       "source_url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
       "key_points": [
-        "Tại GTC Washington, D.C., NVIDIA công bố loạt mô hình AI mở cho doanh nghiệp, y tế, robot và xe tự hành; Nemotron 4 Super dự kiến mở màn dòng Nemotron 4 đầu năm 2027.",
-        "Theo hãng, Nemotron 4 phục vụ agent (hệ thống AI xử lý tác vụ) về lập trình và công việc tri thức kéo dài; bản Super đạt thông lượng cao hơn tới 5 lần trong các bài kiểm tra chuẩn về lập trình, toán và đa ngôn ngữ.",
-        "Theo NVIDIA, GR00T 2 là mô hình robot mở dựa trên NVIDIA Cosmos, học kỹ năng từ thao tác mẫu của con người. Trong đánh giá NVIDIA nêu, robot dùng thêm agent suy luận lắp từng mẫu của ba đồ chơi thành công ở ít nhất 97% lượt thử, so với 71–84% khi không có agent này.",
-        "Theo NVIDIA, chạy các mô hình tại chỗ có thể hỗ trợ bảo vệ dữ liệu nhạy cảm của tổ chức. Hãng giới thiệu Model Risk Bench để các tổ chức đánh giá một số rủi ro an toàn mô hình, gồm an ninh mạng, bảo vệ dữ liệu và thiên lệch."
+        "NVIDIA công bố loạt mô hình AI mở tại GTC Washington, D.C.; Nemotron 4 Super dự kiến ra mắt đầu năm 2027, với thông lượng theo hãng cao hơn tới 5 lần trên các bài kiểm tra chuẩn (benchmark) về lập trình, toán và đa ngôn ngữ. Loạt công bố còn có Nemotron 3.5 Decision cho quyết định của ứng dụng, Kumo cho dự đoán từ dữ liệu bảng, GR00T 2 cho robot, Alpamayo 2 Edge cho xe tự hành công nghiệp và CodonFM 5B cho sinh học số.",
+        "Kari Briski, phó chủ tịch phụ trách mô hình mở và phần mềm của hãng, cho rằng mô hình mở cho phép nhà phát triển dùng dữ liệu riêng và tùy biến công nghệ theo nhu cầu.",
+        "Trong các lượt đánh giá GR00T 2 kết hợp tác nhân suy luận (AI chia công việc thành các bước), NVIDIA cho biết robot lắp thành công từng mẫu trong ba món đồ chơi ở ít nhất 97% lượt thử, so với 71–84% khi không có tác nhân này.",
+        "Theo NVIDIA, chạy các mô hình tại chỗ có thể hỗ trợ bảo mật dữ liệu nhạy cảm. Hãng cũng giới thiệu Model Risk Bench để tổ chức đánh giá một số rủi ro an toàn của mô hình, gồm an ninh mạng, bảo vệ dữ liệu và thiên lệch, rồi cân nhắc biện pháp giảm thiểu."
       ],
       "same_event_coverage_ids": [
         "ef907c04aa173798f96e"
@@ -165108,7 +165119,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "NVIDIA công bố loạt mô hình AI mở; Nemotron 4 Super dự kiến ra mắt đầu năm 2027",
+      "editorial_headline_vi": "NVIDIA công bố loạt AI mở; hãng nói Nemotron 4 Super đạt thông lượng cao hơn tới 5 lần trong bài kiểm tra chuẩn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -165123,34 +165134,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.2,
+        "value": 8.05,
         "answers": {
           "what": 9,
-          "why": 3,
-          "notable": 8,
-          "meaning": 7
+          "why": 5,
+          "notable": 10,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "why",
-            "problem": "The reader is not told why NVIDIA says it released these models.",
-            "fix": "State that NVIDIA presents the models as a way to advance U.S. technology leadership (p009). Add Kari Briski's point that open models let developers build with their own data and tailor the technology to their needs (p014)."
+            "problem": "The reader misses NVIDIA's stated purpose, advancing US technology leadership, and the core of Briski's quote that open models are essential to American leadership.",
+            "fix": "Add the stated aim from outlet:p009 and the opening of the quote from outlet:p014."
           },
           {
             "question": "meaning",
-            "problem": "The reader misses that organizations can post-train the open models on their own private data, and the partner results that show what this achieves.",
-            "fix": "Add that organizations can post-train the models while keeping their data private (p016). Add that CrowdStrike, Microsoft, Rockwell Automation and Salesforce reported accuracy gains of up to 60% and up to 3x faster inference by doing so (p018)."
+            "problem": "The practical payoff that enterprises can post-train these models on private data, with partners reporting gains, is missing.",
+            "fix": "Add that CrowdStrike, Microsoft, Rockwell Automation and Salesforce reported up to 60% accuracy gains and up to 3x faster inference from post-training (outlet:p018)."
           },
           {
             "question": "what",
-            "problem": "Several of the announced models and the financial-services sector are not mentioned, so the reader gets a narrower picture of the announcement.",
-            "fix": "Briefly name Nemotron 3.5 Decision, a compact 8B decision model (p025), CodonFM 5B for digital biology (p031), Kumo for tabular predictions such as fraud detection (p006, p035) and Alpamayo 2 Edge (p008). Include financial services in the list of sectors (p009)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The Model Risk Bench is described without saying who contributed to it.",
-            "fix": "Note that the bench draws on contributions from Microsoft, members of the Open Secure AI Alliance and other partners (p013, p028)."
+            "problem": "The Nemotron Coalition, including the new cybersecurity partners, and Microsoft's contribution to Model Risk Bench are not mentioned.",
+            "fix": "Briefly add the coalition and partners (outlet:p010, outlet:p020) and the Model Risk Bench contributors (outlet:p013)."
           }
         ],
         "writer_boats": [
@@ -165158,8 +165164,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "882d96147d07b53ebab991c22a8eddc5394d8e0e23a52390890a2c01352a0a3c",
-        "scored_at": "2026-12-01T13:36:08.866493+00:00"
+        "prose_sha256": "1491152df8c4c8b9a539abc19f524bbb177ce9e2c8a0f7c5de3f27a3731a0b8c",
+        "scored_at": "2026-12-01T17:51:50.317776+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -165182,10 +165188,10 @@
       "use_original_title": false,
       "source_url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
       "key_points": [
-        "Theo NVIDIA, Nscale, nhà phát triển hạ tầng AI, giảm 25% mức tiêu thụ điện GPU sau tín hiệu từ lưới trong thử nghiệm ban đầu với DSX. Tại GTC Washington, D.C., NVIDIA công bố công nghệ cho năng lượng, robot, mạng không dây, y tế, nhiệt hạch và điện toán lượng tử.",
-        "NVIDIA nêu rằng các cơ sở AI cần điện ổn định, còn đơn vị điện lực cần giảm áp lực lưới lúc nhu cầu đạt đỉnh. DSX cho phép tạm giảm tốc hoặc dừng tác vụ có thể chờ theo tín hiệu lưới; Constellation Energy hợp tác với NVIDIA về khả năng điều chỉnh nhu cầu điện.",
-        "Agility tích hợp Halos và IGX Thor vào hệ thống phát hiện người của Digit; GXO báo cáo robot này đã chuyển hơn 100.000 thùng chứa tái sử dụng tại cơ sở ở Georgia.",
-        "Theo NVIDIA, kết quả sửa lỗi lượng tử với Groq 3 LPX hỗ trợ mục tiêu điện toán lượng tử chịu lỗi năm 2028 của Bộ Năng lượng Mỹ (DOE). NVIDIA công bố kết quả sửa lỗi lượng tử có độ chính xác cao hơn tới 5 lần, giải mã nhanh hơn 14 lần và cần ít hơn khoảng 20% qubit để chạy ứng dụng ở quy mô thực tế."
+        "Tại GTC Washington, D.C., NVIDIA công bố nền tảng và phần mềm cho quản lý điện, mạng không dây, robot, nghiên cứu nhiệt hạch, y tế và điện toán lượng tử tại Mỹ. Thư viện mô phỏng nhiệt hạch cuPlasma vẫn đang phát triển, với Pacific Fusion, Inertia Enterprises và các phòng thí nghiệm Lawrence Livermore, Princeton Plasma Physics, Savannah River tham gia.",
+        "Theo NVIDIA, công nghiệp Mỹ cần hạ tầng tính toán biến đầu tư thành năng suất; nền tảng DSX cho phép cơ sở AI tạm giảm tốc hoặc dừng tác vụ có thể chờ theo tín hiệu lưới điện.",
+        "Trong thử nghiệm ban đầu với DSX, Nscale giảm 25% điện năng GPU sau tín hiệu lưới; Highway 9 Networks kết nối robot di động tự hành qua mạng 5G riêng tại một nhà máy ô tô lớn ở Mỹ. IGX Thor được TÜV Rheinland chứng nhận phù hợp IEC 61508, còn Agility đang tích hợp chip này và Halos vào hệ thống phát hiện người của robot Digit; NVIDIA cũng cho biết OpenShell sẽ kiểm soát hoạt động của agent nghiên cứu (chương trình AI tự thực hiện tác vụ) trên Verily Pre.",
+        "NVIDIA cho rằng kết quả lượng tử hỗ trợ mục tiêu điện toán chịu lỗi năm 2028 của Bộ Năng lượng Mỹ; mức giảm điện năng của Nscale vẫn là kết quả thử nghiệm ban đầu."
       ],
       "same_event_coverage_ids": [
         "9b6ebfa7eacd5db3552b"
@@ -165199,7 +165205,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nscale giảm 25% mức tiêu thụ điện GPU trong thử nghiệm DSX; NVIDIA nêu kết quả sửa lỗi lượng tử",
+      "editorial_headline_vi": "Nscale giảm 25% điện năng GPU sau tín hiệu lưới trong thử nghiệm ban đầu với NVIDIA DSX",
       "summary_sources": [
         {
           "id": "outlet",
@@ -165214,39 +165220,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.6,
+        "value": 7.15,
         "answers": {
-          "what": 6,
-          "why": 6,
+          "what": 7,
+          "why": 7,
           "notable": 8,
           "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "meaning",
+            "problem": "'kết quả lượng tử' ('the quantum result') is never introduced. The reader does not learn that it is a quantum error-correction result run on NVIDIA Groq 3 LPX, or what it showed.",
+            "fix": "Say that NVIDIA Groq 3 LPX produced quantum error-correction results with up to 5x higher accuracy and 14x faster decoding, letting quantum computers use roughly 20% fewer qubits, and that this supports DOE's 2028 target (p006, p014, p042)."
+          },
+          {
             "question": "what",
-            "problem": "The headline and lead make Nscale's power-saving test the main story. The actual main event, NVIDIA's broad GTC Washington announcement across six fields, appears only as a secondary sentence.",
-            "fix": "Lead with NVIDIA's GTC Washington, D.C. announcement that its platforms and software are expanding U.S. productivity and research across energy, robotics, wireless sensing, fusion, healthcare and quantum (p007), and use Nscale as a supporting figure (p020)."
+            "problem": "The headline foregrounds one partner's early-test figure. The main event is NVIDIA's broad GTC D.C. announcement across energy, robotics, wireless, fusion, healthcare and quantum.",
+            "fix": "Make the headline about the multi-sector announcement (p007), and mention the Nscale 25% early-test result as one example (p019)."
           },
           {
             "question": "why",
-            "problem": "The reader is not told the source's stated rationale for the whole announcement.",
-            "fix": "Add that American industries need computing infrastructure that turns investment into productivity, and quote Ian Buck (NVIDIA VP of hyperscale and HPC) calling computing infrastructure 'an engine of American productivity' (p008, p009)."
+            "problem": "The reader is not told why grid flexibility matters: utilities need to ease pressure on the grid when demand peaks. The reader also does not learn that utilities and grid operators are involved.",
+            "fix": "Add that AI factories need reliable power and utilities need ways to ease peak-demand pressure, and name Constellation Energy, ENGIE and Silicon Valley Power as collaborators (p016, p017)."
           },
           {
             "question": "what",
-            "problem": "Several announced items are missing entirely: the cuPlasma fusion library and its lab partners, Aerial Sense and the 5G/AI-RAN deployments, and the healthcare items (OpenShell with Verily Pre, the ARPA-H collaboration on Isaac for Healthcare).",
-            "fix": "Add one short sentence each for cuPlasma with Pacific Fusion, Inertia and national labs (p021-p022), Aerial Sense turning 5G/6G signals into sensing (p027), and OpenShell/Verily Pre plus ARPA-H (p014, p038)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The source's stated takeaway, strengthening the U.S. economy and technology leadership, is absent.",
-            "fix": "State that NVIDIA frames the work as giving science and industry the computing tools to advance breakthroughs that strengthen the U.S. economy (p009, p010)."
+            "problem": "The healthcare part leaves out the new ARPA-H collaboration, which brings Isaac for Healthcare to teams developing autonomous medical robots.",
+            "fix": "Mention the ARPA-H collaboration on autonomous medical robotics using NVIDIA Isaac for Healthcare (p005, p013)."
           },
           {
             "question": "notable",
-            "problem": "Constellation Energy is the only grid partner named, and the GE Vernova simulated test is left out.",
-            "fix": "Mention that Constellation, ENGIE and Silicon Valley Power are collaborating (p018) and that GE Vernova completed a simulated signal-exchange test with DSX (p019)."
+            "problem": "The fusion section names cuPlasma's partners but leaves out the Commonwealth Fusion Systems SPARC digital twin under the DOE Genesis Mission and NVIDIA's $1 billion, five-year commitment to U.S. science.",
+            "fix": "Add the SPARC digital twin through DOE's Genesis Mission and the $1 billion, five-year commitment (p022)."
           }
         ],
         "writer_boats": [
@@ -165254,8 +165260,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "a364f379ba0849ee7b33531e75a8ae4a93943af8a68573a054e946182aa36e11",
-        "scored_at": "2026-12-01T11:45:42.028162+00:00"
+        "prose_sha256": "57c0b4904622003d362800bd657d454f662c6da56c0d6037d5456c993c7cbd46",
+        "scored_at": "2026-12-01T17:51:50.317805+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -165590,10 +165596,10 @@
       "use_original_title": false,
       "source_url": "https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html",
       "key_points": [
-        "Trong bài blog mới, tác giả làm rõ quan điểm về an toàn AI: điều ông lo là con người dùng công nghệ này để đàn áp nhau, thay vì AI tự mất kiểm soát. Ông cho rằng năng lực AI cần được phân bố rộng và tương đối đồng đều, vì một nhóm tin mình có lợi thế áp đảo có thể tấn công nhóm khác trước.",
-        "Tác giả cho biết bài viết trước thu hút nhiều chú ý nên ông viết bài này để làm rõ quan điểm. Ông cũng bác cách hiểu rằng mình đã bỏ cuộc: theo ông, thừa nhận AI thông minh hơn mình là điều cần thiết để hoạch định đúng.",
-        "Một đề xuất cụ thể của tác giả là bắt buộc công bố dữ liệu, phần cứng, thời gian và kỹ thuật dùng để huấn luyện mô hình AI; ông phản đối việc ép công khai trọng số mô hình (các giá trị mô hình đã học). Ông còn ủng hộ bỏ kiểm soát xuất khẩu và hạn chế bán GPU, với lập luận rằng các biện pháp này làm tăng căng thẳng địa chính trị và về lâu dài bất lợi cho Mỹ.",
-        "Về hướng đi, tác giả cho rằng không nên ép AI phát triển chậm lại, dù từng phòng nghiên cứu tuyến đầu có thể tự giảm tốc. Ông cũng thừa nhận chưa biết nút thắt tiếp theo sau trí tuệ sẽ là gì và những dự đoán của mình có thể sai."
+        "Trong bài làm rõ sau khi bài trước thu hút chú ý, tác giả ủng hộ bỏ kiểm soát xuất khẩu và hạn chế bán GPU, đồng thời buộc công khai cách huấn luyện AI. Ông đáp lại người viện dẫn bài trước cho quan điểm riêng và người nói ông đã bỏ cuộc.",
+        "Tác giả lo con người dùng AI đàn áp nhau; ông muốn năng lực được phổ biến tương đối đồng đều để tránh một nhóm tin mình đủ ưu thế tấn công phủ đầu. Ông cho rằng kiểm soát xuất khẩu GPU làm tăng căng thẳng địa chính trị vô ích; Trung Quốc vẫn sẽ bắt kịp, còn muốn giữ lợi thế thì phải dẫn đầu về sản lượng chế tạo.",
+        "Ông muốn công khai dữ liệu, phần cứng, thời gian và kỹ thuật huấn luyện vì tin việc này cải thiện an toàn, nhưng phản đối ép mở trọng số vì cho là hại thị trường và tiến bộ. Ông nêu NVIDIA và Huawei làm ví dụ: muốn thế giới dùng NVIDIA thì cần giúp người mua dễ mua GPU của hãng này.",
+        "Tác giả nói AI thông minh hơn ông và chưa sớm dừng lại, nhưng thừa nhận thực tế đó giúp ông lên kế hoạch để thắng, chứ không phải bỏ cuộc. Ông không tin AI tự cải thiện vô hạn, muốn phổ biến năng lực này sau giai đoạn tăng trưởng chữ S và phản đối ép giảm tốc, dù phòng thí nghiệm hàng đầu có thể tự giảm tốc."
       ],
       "same_event_coverage_ids": [
         "91853d299d7f7c34c2e2",
@@ -165608,7 +165614,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tác giả blog kêu gọi công khai cách huấn luyện AI và bỏ kiểm soát xuất khẩu GPU",
+      "editorial_headline_vi": "Tác giả blog kêu gọi bỏ kiểm soát xuất khẩu GPU, công khai cách huấn luyện AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -165621,34 +165627,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 8.4,
         "answers": {
           "what": 9,
-          "why": 8,
-          "notable": 7,
+          "why": 9,
+          "notable": 8,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader gets the export-control position without its core strategic argument.",
-            "fix": "Add that he expects China to catch up, that the US stays ahead by being the largest-volume manufacturer, and that he would rather the world run on NVIDIA than Huawei (p007)."
+            "question": "meaning",
+            "problem": "The reader never learns that the author admits he mispredicted the top of an S-curve and says 'the Change isn't real'. That admission is the core of his correction of the earlier post.",
+            "fix": "Add that he admits he mispredicted the top of the S-curve but still believes the world moves in S-curves, and that he says 'the Change isn't real' (outlet:p012)."
           },
           {
             "question": "meaning",
-            "problem": "The S-curve framing and his admitted misprediction are missing.",
-            "fix": "Mention that he sees recursive self-improvement as bounded and part of an S-curve, and that he mispredicted its top (p004, p012)."
+            "problem": "His view that the next bottleneck after intelligence is still unknown, and that his own ideas about it may be wrong, is missing.",
+            "fix": "Add one sentence: when one bottleneck is removed the next one appears, and nobody knows yet what it will be (outlet:p011)."
           },
           {
             "question": "notable",
-            "problem": "The reason he opposes forced open weights is dropped.",
-            "fix": "State that he thinks forcing open weights is bad for the market and progress, while forced transparency improves safety (p006)."
+            "problem": "The line that best sums up his position, the answer to a bad actor with an LLM being a good actor with an LLM, is missing.",
+            "fix": "Quote or paraphrase 'The solution to a bad guy with an LLM is a good guy with an LLM' next to the point about spreading capability (outlet:p003)."
           },
           {
-            "question": "why",
-            "problem": "One stated motive for the clarification is missing.",
-            "fix": "Add that some people were using his earlier post to justify their own causes (p005)."
+            "question": "notable",
+            "problem": "The reader does not learn that the third 'regulation' (banning fearmongering and restricting cryptography to 40 bits) was a joke the author used to defend free speech.",
+            "fix": "Briefly mention that he ironically proposed a third rule, then retracted it to say free speech matters more than ever (outlet:p008, outlet:p009)."
           }
         ],
         "writer_boats": [
@@ -165656,8 +165662,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "85c26d3f40159d4e5ee2599279bdc5cab28eb786d7df497216b5275740e104cf",
-        "scored_at": "2026-12-01T13:31:31.847404+00:00"
+        "prose_sha256": "81ddba8175290ea88ce39a815e1d74695550a338f19cdc1e96376ada5ba26a2f",
+        "scored_at": "2026-12-01T17:51:50.317856+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -166386,10 +166392,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-news/nvidia-partners-with-spacex-to-take-ai-data-centres-into-orbit",
       "key_points": [
-        "NVIDIA và SpaceX hợp tác phát triển trung tâm dữ liệu trên quỹ đạo dùng hệ thống tính toán của NVIDIA. Nền tảng NVIDIA Space Computing được giới thiệu với mục tiêu xử lý dữ liệu vệ tinh ngay trên quỹ đạo, phục vụ các ứng dụng như ứng phó thảm họa và theo dõi khí hậu.",
-        "NVIDIA nói lượng dữ liệu vệ tinh ngày càng lớn cùng nhu cầu tính toán AI đang thúc đẩy sự quan tâm tới trung tâm dữ liệu trên quỹ đạo. Theo công ty, vệ tinh ngày càng thu thập nhiều thông tin hơn khả năng tự phân tích trên thiết bị; trung tâm dữ liệu dùng điện mặt trời và tỏa nhiệt ra không gian có thể đáp ứng nhu cầu đó.",
-        "Trong thiết kế được công bố, Kyber Galaxy dự kiến kết nối 72 bộ xử lý đồ họa NVIDIA Rubin (GPU) và 36 bộ xử lý trung tâm NVIDIA Vera (CPU) thành một hệ thống.",
-        "Chưa có lịch triển khai hoặc công suất vận hành dự kiến cho các trung tâm dữ liệu trên quỹ đạo, theo Analytics India Magazine. NVIDIA lưu ý một số sản phẩm và tính năng vẫn đang phát triển; thời điểm ra mắt còn phụ thuộc vào quá trình này."
+        "NVIDIA và SpaceX hợp tác phát triển trung tâm dữ liệu trên quỹ đạo, giới thiệu NVIDIA Space Computing với hạ tầng AI Kyber Galaxy nhằm xử lý dữ liệu vệ tinh ngay trên quỹ đạo. Theo thiết kế được công bố, Kyber Galaxy sẽ dùng NVLink nối 72 GPU NVIDIA Rubin và 36 CPU NVIDIA Vera trên quỹ đạo thấp của Trái Đất.",
+        "NVIDIA nói lượng dữ liệu vệ tinh tăng cùng nhu cầu tính toán AI đang thúc đẩy sự quan tâm tới trung tâm dữ liệu trên quỹ đạo; vệ tinh thu thập nhiều thông tin hơn khả năng tự phân tích. Elon Musk cho rằng hạ tầng tính toán trong không gian có thể ngày càng thuận lợi về kinh tế, còn khả năng tái sử dụng hoàn toàn Starship sẽ cho phép SpaceX triển khai vệ tinh Starmind ở quy mô lớn.",
+        "Kyber Galaxy sẽ nối 72 GPU NVIDIA Rubin và 36 CPU NVIDIA Vera thành một hệ thống tính toán duy nhất. Theo NVIDIA, thiết kế cho không gian sẽ đạt mật độ tính toán ngang bản trên mặt đất trong kích thước chỉ bằng một phần ba.",
+        "Theo Analytics India Magazine, hợp tác này sẽ tạo kiến trúc tham chiếu cho hệ thống NVIDIA phù hợp với môi trường không gian, cho phép doanh nghiệp, nhà nghiên cứu và startup phát triển hạ tầng tính toán trên quỹ đạo."
       ],
       "same_event_coverage_ids": [
         "0ce26e6ddf2cc9867301"
@@ -166405,7 +166411,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "NVIDIA và SpaceX hợp tác phát triển trung tâm dữ liệu trên quỹ đạo, chưa công bố lịch triển khai",
+      "editorial_headline_vi": "NVIDIA và SpaceX phát triển trung tâm dữ liệu trên quỹ đạo, chưa công bố lịch triển khai",
       "summary_sources": [
         {
           "id": "outlet",
@@ -166414,40 +166420,38 @@
           "url": "https://analyticsindiamag.com/ai-news/nvidia-partners-with-spacex-to-take-ai-data-centres-into-orbit"
         }
       ],
-      "summary_limitations": [
-        "source_conflict"
-      ],
+      "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.8,
+        "value": 8.65,
         "answers": {
           "what": 9,
-          "why": 9,
-          "notable": 6,
-          "meaning": 7
+          "why": 8,
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn that the collaboration sets a reference architecture that lets other companies, researchers and startups build orbital computing, or that it aims to cut satellite data processing time.",
-            "fix": "Add that it establishes a reference architecture for space-qualified NVIDIA systems open to companies, researchers and startups (outlet:p009, p013), and that it aims to process data closer to where satellites collect it (outlet:p010)."
-          },
-          {
-            "question": "notable",
-            "problem": "Key specifics are missing: the system matches terrestrial compute density in one-third the size and is radiation-hardened, and it runs on fully solar-powered SpaceX satellites.",
-            "fix": "Add the one-third-size claim and the radiation-hardened design (outlet:p014), and the fully solar-powered SpaceX satellites with radiators (outlet:p015)."
-          },
-          {
-            "question": "why",
-            "problem": "SpaceX's side is absent: Musk's view that space will be the most economically compelling place for compute, and his point that Starship reusability enables Starmind satellites at scale.",
-            "fix": "Add the Musk quote and the Starship/Starmind point, attributed to him (outlet:p017, p018)."
+            "problem": "The reader is not told that the operational capacity is also undisclosed or that several of the products described are still under development, with availability depending on further development.",
+            "fix": "Add the limit stated in outlet:p019: no capacity figure, and the products remain under development."
           },
           {
             "question": "what",
-            "problem": "Kyber Galaxy appears in paragraph 3 without being identified as the platform's AI infrastructure or placed in low-Earth orbit.",
-            "fix": "State that NVIDIA Space Computing is built on Kyber Galaxy, which will link the processors over NVLink in low-Earth orbit (outlet:p008, p009)."
+            "problem": "The purpose of in-orbit processing is left abstract.",
+            "fix": "Name the example applications from outlet:p008: disaster response, climate monitoring and geospatial research."
+          },
+          {
+            "question": "notable",
+            "problem": "The 72 GPU / 36 CPU configuration appears twice (paragraphs 1 and 3), while the solar power and cooling details are missing.",
+            "fix": "Replace the repeated sentence with the fact that the satellites run entirely on solar energy and use liquid cooling with deployable radiators (outlet:p015)."
+          },
+          {
+            "question": "why",
+            "problem": "The aim of cutting processing time by computing close to where data is collected is missing.",
+            "fix": "Add the goal stated in outlet:p010."
           }
         ],
         "writer_boats": [
@@ -166455,8 +166459,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "02bd0391b24564632f07dd2d075cf6d3693d628996a33f8e9e526d210eac52e8",
-        "scored_at": "2026-12-01T13:12:31.964070+00:00"
+        "prose_sha256": "f035f32d9f38b3aed09cbeacc5eae6e5b4576c7286c027b3c98c570ee265ad06",
+        "scored_at": "2026-12-01T17:42:43.190512+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -166705,10 +166709,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace",
       "key_points": [
-        "Semafor ghi nhận các mô hình AI cao cấp của OpenAI và Google biến mất khỏi chợ AI mới của Baidu sau khi tờ báo hỏi ba công ty về việc chúng được niêm yết. OpenAI xác nhận việc niêm yết mô hình của hãng không được cho phép; một người am hiểu sự việc nói trang này cũng không được phép bán lại mô hình Gemini.",
-        "Baidu mô tả Token Exchange là chợ kết nối mô hình với người dùng, chuyển yêu cầu của họ tới nhà cung cấp bên thứ ba. Cách hoạt động được giới thiệu cho phép nhà phát triển dùng một tài khoản để truy cập nhiều mô hình, thay cho việc đăng ký riêng với từng nhà cung cấp.",
-        "Baidu chưa trả lời Semafor về cách các mô hình Mỹ được duyệt hoặc danh tính hai bên trung gian, dù thông báo của hãng nói mỗi mô hình sẽ trải qua nhiều bước kiểm tra trước khi niêm yết.",
-        "Semafor nhấn mạnh chưa có bằng chứng ai đã dùng danh sách trên Baidu để chưng cất mô hình, tức huấn luyện một mô hình bằng đầu ra của mô hình khác. Theo Semafor, điểm đáng chú ý là mô hình Mỹ xuất hiện trên chợ được một công ty công nghệ lớn của Trung Quốc công khai ra mắt, thay cho các trang trung gian ít tên tuổi thường thấy trong việc bán lại trái phép."
+        "Tám mô hình OpenAI và 18 Gemini không còn được niêm yết trên phiên bản quốc tế của sàn AI Baidu vào thứ Hai, sau khi Semafor hỏi ba hãng về chúng.",
+        "Theo Baidu, sàn chuyển yêu cầu sang nhà cung cấp thứ ba; nhà phát triển có thể truy cập nhiều mô hình bằng một tài khoản. Theo Semafor, điều khoản của sàn chịu luật Trung Quốc và yêu cầu nội dung người dùng đưa vào, nhận về hoặc tạo ra tôn trọng các giá trị xã hội chủ nghĩa cốt lõi.",
+        "OpenAI xác nhận việc niêm yết mô hình của hãng không được cho phép; một người am hiểu sự việc nói sàn cũng không được phép bán lại Gemini. Baidu nói mỗi mô hình phải qua nhiều bước kiểm tra trước khi niêm yết, nhưng chưa trả lời Semafor cách các mô hình Mỹ được duyệt hoặc danh tính hai bên trung gian.",
+        "Semafor đặt vụ việc trong cuộc đấu tranh chống chưng cất mô hình (huấn luyện một mô hình bằng đầu ra của mô hình khác), nhưng nói không có bằng chứng các niêm yết này được dùng theo cách đó. Theo Semafor, việc bán lại trái phép mô hình Mỹ ở Trung Quốc thường qua trang trung gian chợ xám; lần này các mô hình xuất hiện trên sàn công khai của Baidu."
       ],
       "same_event_coverage_ids": [
         "1fac2bbdfeb7af07f262"
@@ -166722,7 +166726,7 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Sau câu hỏi của Semafor, mô hình OpenAI và Google biến mất khỏi chợ AI quốc tế của Baidu",
+      "editorial_headline_vi": "Sau câu hỏi của Semafor, tám mô hình OpenAI và 18 Gemini biến mất khỏi sàn AI quốc tế của Baidu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -166735,34 +166739,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.65,
+        "value": 8.2,
         "answers": {
-          "what": 10,
+          "what": 9,
           "why": 8,
-          "notable": 6,
-          "meaning": 5
+          "notable": 8,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader is not told why this matters: US companies and security agencies, including Anthropic, accuse Chinese labs of distilling US models through reselling intermediaries. The distillation disclaimer appears without that context.",
-            "fix": "Add the broader fight over access and resale, and the accusations by US agencies and Anthropic (outlet:p001, p008)."
+            "problem": "The reader is not told that this is part of a wider fight over who may access and resell advanced US AI. They also don't learn that US agencies and companies such as Anthropic accuse Chinese labs of distilling models through resellers that hide the end user.",
+            "fix": "Add the access and resale framing (outlet:p001) and the accusation about routing requests through intermediaries (outlet:p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader doesn't learn why these listings stand out: OpenAI and Google do not offer their models in mainland China.",
+            "fix": "Add the parenthetical from outlet:p003."
           },
           {
             "question": "meaning",
             "problem": "OpenAI's new rule requiring third-party platforms to get approval before reselling its models is missing.",
-            "fix": "Add the new OpenAI approval requirement (outlet:p010)."
-          },
-          {
-            "question": "notable",
-            "problem": "The scale and setting are missing: 8 OpenAI and 18 Gemini models on the international version launched Nov. 24, offered through two little-known providers under terms governed by Chinese law, while neither company offers its models in mainland China.",
-            "fix": "Add these specifics from outlet:p003."
-          },
-          {
-            "question": "why",
-            "problem": "Google's investigation and OpenAI's enforcement statement are omitted.",
-            "fix": "Add that Google investigated the listings after Semafor flagged them, and OpenAI's statement that it acts against unauthorized resellers (outlet:p005)."
+            "fix": "Mention the rule from outlet:p010, and the spokesperson's statement on acting against unauthorized resellers from outlet:p005."
           }
         ],
         "writer_boats": [
@@ -166770,8 +166769,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "19034b9629a89373ad77361954cc151b3f845c7c98e7fc5b25fc370e32bc1d48",
-        "scored_at": "2026-12-01T13:12:31.964159+00:00"
+        "prose_sha256": "35a2fcee2e0cd76fda0fd2521ab6af9eb613affc2aa24a895bc16176cd7c6f64",
+        "scored_at": "2026-12-01T17:51:50.317699+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -166872,10 +166871,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-news/nites-seeks-national-rules-for-ai-linked-job-cuts-in-indian-it",
       "key_points": [
-        "Tổ chức đại diện nhân viên công nghệ thông tin Ấn Độ NITES đề nghị chính phủ ban hành quy định toàn quốc buộc doanh nghiệp công bố số việc làm mất đi liên quan đến AI. NITES đã gửi kiến nghị tới hai bộ và trước mắt muốn áp dụng quy định cho doanh nghiệp IT và dịch vụ ứng dụng công nghệ thông tin.",
-        "Chủ tịch NITES Harpreet Singh Saluja nói đề xuất nhằm tăng tính minh bạch và trách nhiệm giải trình khi công nghệ ảnh hưởng đến sinh kế người lao động.",
-        "NITES muốn doanh nghiệp ghi riêng những vị trí bị AI hoặc tự động hóa xóa bỏ hay tác động đáng kể, cùng số nhân viên được điều chuyển hoặc có cơ hội học kỹ năng mới. Đề xuất còn yêu cầu báo trước, trả trợ cấp thôi việc công bằng và xem xét đào tạo lại hoặc điều chuyển nội bộ trước khi cho nhân viên nghỉ việc.",
-        "Analytics India Magazine nhận xét công bố hiện tại của doanh nghiệp chưa xác định được bao nhiêu vị trí bị AI trực tiếp cắt giảm hoặc thay đổi, trong khi biến động nhân sự còn liên quan đến nhiều yếu tố khác. Agarwal cảnh báo một khung quy định áp dụng giống nhau có thể gây khó cho doanh nghiệp nhỏ và doanh nghiệp khởi nghiệp."
+        "NITES đề nghị chính phủ Ấn Độ ban hành quy định toàn quốc buộc doanh nghiệp công bố số việc làm mất đi liên quan AI. Tổ chức đã gửi kiến nghị tới Bộ Lao động và Việc làm cùng Bộ Điện tử và Công nghệ thông tin (MeitY), trước mắt muốn áp dụng cho doanh nghiệp IT và dịch vụ hỗ trợ bằng công nghệ thông tin (ITeS).",
+        "Chủ tịch NITES Harpreet Singh Saluja nói đề xuất nhằm tăng minh bạch và trách nhiệm giải trình khi công nghệ ảnh hưởng sinh kế người lao động, chứ không nhằm ngăn doanh nghiệp dùng AI.",
+        "NITES muốn ghi riêng vị trí bị AI hoặc tự động hóa xóa bỏ hay tác động đáng kể, cùng số nhân viên được điều chuyển hoặc có cơ hội đào tạo lại. Saluja nói dữ liệu nên báo định kỳ cho cơ quan nhà nước, ưu tiên Bộ Lao động; đề xuất còn yêu cầu báo trước, trợ cấp thôi việc công bằng và xem xét đào tạo hoặc điều chuyển trước khi cho nghỉ việc.",
+        "Analytics India Magazine nhận xét khó tách số việc làm mất đi do AI khỏi các trường hợp tái cơ cấu, giảm chi phí hoặc thay đổi nhu cầu kinh doanh. Theo bài báo, số liệu nhân sự hiện được công bố vẫn chưa cho biết có bao nhiêu vị trí bị cắt giảm hoặc thay đổi trực tiếp do AI."
       ],
       "same_event_coverage_ids": [
         "24df945cd81b8b7c5d52"
@@ -166891,7 +166890,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "NITES đề nghị Ấn Độ buộc doanh nghiệp IT công bố số việc làm mất đi liên quan AI",
+      "editorial_headline_vi": "NITES đề xuất Ấn Độ buộc công ty IT báo định kỳ số việc làm bị AI tác động",
       "summary_sources": [
         {
           "id": "outlet",
@@ -166904,34 +166903,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 8.75,
         "answers": {
-          "what": 9,
-          "why": 8,
-          "notable": 7,
-          "meaning": 8
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader does not learn that NITES wants the data reported periodically to a government authority, preferably the Labour Ministry.",
-            "fix": "Add Saluja's point that the information should be reported periodically to the Labour Ministry (outlet:p010)."
-          },
-          {
-            "question": "why",
-            "problem": "The reader misses Saluja's statement that the goal is not to discourage AI adoption.",
-            "fix": "Add that NITES says it is not trying to discourage companies from adopting AI (outlet:p012)."
+            "question": "meaning",
+            "problem": "The reader does not learn that the proposal is still at consultation stage, with no ministry response yet, or that a generic framework is said to risk burdening smaller firms and startups.",
+            "fix": "Add that NITES seeks wider consultations and will share the ministries' responses when available (outlet:p019), and the caution about smaller and start-up enterprises (outlet:p018)."
           },
           {
             "question": "notable",
-            "problem": "No figure shows the scale of the issue.",
-            "fix": "Mention the top five IT firms' net drop of 6,981 jobs in FY26 and their 19,398 net additions in H1 FY27 (outlet:p014), or Wipro's AI productivity equal to 20,000 employees, which it redeployed (outlet:p016)."
+            "problem": "The attribution challenge is stated without the numbers that illustrate it.",
+            "fix": "Add the top-five IT firms' net drop of 6,981 in FY26 and 19,398 net additions in H1 FY27 (outlet:p014), and possibly Wipro's 20,000-employee productivity equivalent (outlet:p016)."
           },
           {
-            "question": "what",
-            "problem": "The two ministries are not named.",
-            "fix": "Name the Ministry of Labour and Employment and MeitY (outlet:p007)."
+            "question": "meaning",
+            "problem": "The possibility of extending the framework beyond IT is missing.",
+            "fix": "Note that NITES may seek to extend it to other industries adopting AI (outlet:p013)."
           }
         ],
         "writer_boats": [
@@ -166939,8 +166933,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "fe8a2a56b1d47322e2e10b55e8fc599c4d6ff0f1003c359732bca6808cf02ec2",
-        "scored_at": "2026-12-01T13:12:31.964214+00:00"
+        "prose_sha256": "e1a549a2c5721d24403725a5fbda9e5b93b0043f138c9b4d79ab0c9df502a3ee",
+        "scored_at": "2026-12-01T17:42:43.190648+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -167011,10 +167005,10 @@
       "use_original_title": false,
       "source_url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
       "key_points": [
-        "NVIDIA cho biết hãng dự tính cùng đối tác sản xuất tới 500 tỷ USD hạ tầng điện toán tiên tiến tại Mỹ. Hãng nói đầu tư trung tâm dữ liệu tại Mỹ năm 2026 được dự báo có thể hỗ trợ hơn 300.000 việc làm sản xuất.",
-        "Theo NVIDIA, hãng và đối tác đang mở rộng năng lực sản xuất tại Mỹ để đáp ứng nhu cầu điện toán tăng tốc (xử lý bằng phần cứng chuyên dụng). Các hãng phần mềm như Cadence, Rockwell Automation và Siemens cũng hợp tác với NVIDIA đưa tác tử AI (phần mềm tự thực hiện công việc) và mô phỏng vật lý vào thiết kế, vận hành nhà máy.",
-        "Theo NVIDIA, Applied Materials dùng CUDA-X giúp nền tảng mô phỏng vật liệu Ginestra tính toán nhanh tới 10 lần so với mô phỏng chỉ dùng CPU, trước các thử nghiệm vật lý tốn kém. Tại Texas, Wistron kiểm tra bố trí dây chuyền bằng bản sao số; theo NVIDIA, quy trình nghiên cứu kiểm soát chất lượng dùng PhysicsNeMo và Cadence rút thời gian từ 15 giờ xuống vài giây.",
-        "NVIDIA cho rằng các khoản đầu tư này đang tạo việc làm trong xây dựng, kỹ thuật và sản xuất, đồng thời hỗ trợ nhà cung cấp địa phương. Mốc hơn 300.000 việc làm vẫn là dự báo gắn với đầu tư trung tâm dữ liệu tại Mỹ năm 2026, theo hãng."
+        "NVIDIA cho biết hãng dự tính cùng đối tác sản xuất tới 500 tỷ USD hạ tầng điện toán tiên tiến tại Mỹ. Theo hãng, đầu tư trung tâm dữ liệu tại Mỹ năm 2026 được dự báo có thể hỗ trợ hơn 300.000 việc làm sản xuất.",
+        "NVIDIA nói hãng và đối tác đang mở rộng năng lực sản xuất tại Mỹ để đáp ứng nhu cầu điện toán tăng tốc (xử lý bằng phần cứng chuyên dụng). Cadence, Rockwell Automation và Siemens cũng hợp tác với NVIDIA đưa tác tử AI (phần mềm xử lý nhiệm vụ), mô phỏng vật lý và điện toán tăng tốc vào công cụ thiết kế, vận hành nhà máy.",
+        "Tại Fort Worth, Texas, Wistron dùng bản sao số dựng bằng thư viện NVIDIA Omniverse để kiểm tra bố trí dây chuyền; quy trình nghiên cứu kiểm soát chất lượng của hãng rút từ 15 giờ xuống vài giây. Theo NVIDIA, mô phỏng vật liệu của Applied Materials tính toán nhanh tới 10 lần so với mô phỏng chỉ dùng CPU; Micron đầu tư hơn 250 tỷ USD vào sản xuất bộ nhớ và R&D tại Mỹ đến năm 2035, dự kiến tạo hơn 90.000 việc làm.",
+        "NVIDIA cho rằng các khoản đầu tư đang tạo việc làm trong xây dựng, kỹ thuật và sản xuất, đồng thời hỗ trợ nhà cung cấp địa phương. Con số hơn 300.000 việc làm vẫn là dự báo có điều kiện gắn với đầu tư trung tâm dữ liệu tại Mỹ năm 2026, theo NVIDIA."
       ],
       "same_event_coverage_ids": [
         "58a720772789a5ec27c0"
@@ -167045,24 +167039,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.6,
+        "value": 8.55,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 10,
-          "notable": 7,
+          "notable": 8,
           "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader gets no partner-level commitments behind the $500 billion and job claims.",
-            "fix": "Add one or two concrete commitments, for example Micron's $250B+ investment and 90,000+ jobs, TSMC's 6,000 Arizona jobs, or Wistron's 500+ jobs at its $700M Texas factory (outlet:p013, outlet:p016)."
+            "problem": "The 15-hours-to-seconds cut in quality-control studies is not credited to the tools that produced it, so it reads as a general Wistron gain.",
+            "fix": "Say that the studies use the NVIDIA PhysicsNeMo framework and Cadence simulation (outlet:p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "Micron is the only partner whose job figures are given, so readers miss how widely the jobs are spread across the supply chain.",
+            "fix": "Add one or two more figures, such as TSMC's 6,000 direct jobs in Arizona or Texas Instruments' 60,000+ jobs (outlet:p013)."
           },
           {
             "question": "what",
-            "problem": "The Wistron example does not say the plant is in Fort Worth or that the digital twins were built on Omniverse.",
-            "fix": "Specify Fort Worth, Texas, and the digital twins built on NVIDIA Omniverse libraries (outlet:p007)."
+            "problem": "The list of industrial software partners leaves out Roboflow and Synopsys, and the factory-floor uses go unmentioned.",
+            "fix": "Optionally mention Corning piloting Rockwell's Nemotron-powered FactoryTalk Conductor, or Caterpillar's digital twins (outlet:p005, p008, p009)."
           }
         ],
         "writer_boats": [
@@ -167070,8 +167069,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8ce188b23c1e00cd6749d47779c080e3b00098071afd33f4f9813706d5a92db2",
-        "scored_at": "2026-12-01T13:12:31.964246+00:00"
+        "prose_sha256": "f47225b227520685afed5b01b46bcd67dc75e1e24fb0584410f5fd5a78c3c3f4",
+        "scored_at": "2026-12-01T17:42:43.190715+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -167231,6 +167230,1416 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "0578a492dd719d534746",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "key_points": [
+        "OpenAI và AWS mở rộng hợp tác để hỗ trợ doanh nghiệp triển khai AI và tăng cường phòng thủ an ninh mạng.",
+        "Khách hàng AWS đủ điều kiện có thể dùng GPT‑6 Cyber qua Daybreak Red và GPT‑6 Sol, GPT‑6 Luna qua Daybreak Blue.",
+        "Amazon Bedrock Managed Agents for OpenAI đang ở giai đoạn public preview."
+      ],
+      "same_event_coverage_ids": [
+        "13e8d186b3c1febbed22"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI và AWS",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "87711101c58b0bb11dea",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-01/apollo-s-grewal-stresses-no-walls-approach-to-ai-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "fc8b7de821080d40adbe"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "40767f2242060206ad4d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trang chỉ đăng lại một câu nói đùa, không có tường thuật hay thông tin đáng kể.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3e854ef977d2ef29a7b1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1057f7b108061517e82f",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "key_points": [
+        "David Fincher xác nhận dùng AI trong hậu kỳ phim The Further Mis-Adventures of Cliff Booth để chỉnh tóc giả, hướng nhìn và lời thoại của diễn viên. Ông cho biết các diễn viên được quét toàn thân; Brad Pitt và Scott Caan được ghép kỹ thuật số vào cảnh biển vì họ không thể quay tại đó.",
+        "Fincher nói công nghệ giúp điện ảnh làm những điều mới nhanh, dễ hơn và chấp nhận nhiều rủi ro hơn.",
+        "Morissette xin 25 điều để nói với con trai 15 tuổi, rồi xin phiên bản cho con sáu tuổi; danh hài Lane Moore cáo buộc những lời ấy lấy từ các nhà văn đáng được trả công. Atwood đưa vào bài Substack ảnh AI vẽ bà thành Radagast; năm 2023, bà cùng hơn 15.000 tác giả ký thư kêu gọi ngành AI xin phép, ghi công và trả thù lao khi dùng tác phẩm để huấn luyện mô hình.",
+        "WIRED nhận xét lời biện hộ của các nghệ sĩ ngày càng ít tác dụng, dù nhiều người vẫn có ấn tượng tốt về phim của Fincher nhưng băn khoăn về cách phim được làm ra. Bài viết cho rằng có thể đã quá muộn để các nghệ sĩ nghe cảnh báo từ những người từng ủng hộ họ."
+      ],
+      "same_event_coverage_ids": [
+        "4188fde5157f514c437f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nghệ sĩ dùng AI và phản ứng của người hâm mộ",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "David Fincher",
+          "Alanis Morissette",
+          "Margaret Atwood",
+          "Martin Scorsese",
+          "Ben Affleck"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Fincher xác nhận dùng AI hậu kỳ, ghép Pitt và Caan vào cảnh biển; người hâm mộ phản đối",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.75,
+        "answers": {
+          "what": 6,
+          "why": 6,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "Readers are not told that Morissette's 25 things came from ChatGPT, so the AI link in her case is only implied.",
+            "fix": "State that Morissette asked ChatGPT for the lists for her sons, as she told The New York Times while promoting her Christmas album (p011, p013)."
+          },
+          {
+            "question": "what",
+            "problem": "Morissette and Atwood appear without introduction, and the piece never explains that the story is about acclaimed artists facing backlash for using AI.",
+            "fix": "Add a framing sentence that even acclaimed creatives are taking AI shortcuts and fans strongly oppose it (p002). Identify Morissette as a rock singer and Atwood as the author of The Handmaid's Tale (p011, p015)."
+          },
+          {
+            "question": "why",
+            "problem": "The source's explanation of the backlash is missing.",
+            "fix": "Report that audiences tired of AI slop expect more from leading artists who have already shown what they can do without AI (p019)."
+          },
+          {
+            "question": "what",
+            "problem": "Atwood's backlash and her defense are missing.",
+            "fix": "Add the harsh comments, such as the charge that she warned of dystopia and now celebrates it (p017), and her 'Ai Termite Menace' reply that AI cannot be avoided (p018)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0009d26c1f1f6718ad7bfbb52c958bed358a852b5ca9a02f537678abc6b8c8c9",
+        "scored_at": "2026-12-01T17:27:41.863793+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "4429878c784dc5cc2cd1",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "key_points": [
+        "Theo nhóm phát triển, DR-Tulu2-4B có 4 tỷ tham số, không qua chưng cất, dẫn đầu các agent nghiên cứu sâu mở ở 9/10 benchmark (bài kiểm tra chuẩn) họ đánh giá. Agent nghiên cứu sâu là hệ AI tìm, đọc và tổng hợp tài liệu qua nhiều lượt; nhóm công bố DR Tulu 2 cùng DR-Anything, cũng như trọng số model, phương pháp, hạ tầng và môi trường huấn luyện.",
+        "Theo nhóm, API tìm kiếm web thương mại khiến việc huấn luyện tốn kém, vướng giới hạn tốc độ và lệ thuộc bên thứ ba; họ xây DR-Anything để tự tạo tác vụ và môi trường tìm kiếm mô phỏng.",
+        "Trong thử nghiệm của nhóm, phí API tìm kiếm là 17,52 USD ở mô phỏng so với 4.548 USD trên web trực tiếp; thời gian chờ tìm kiếm trung bình lần lượt là 0,8 và 186 giây. Trên 10 benchmark, nhóm báo cáo DR-Tulu2-4B hơn Tongyi DeepResearch có bộ tóm tắt trang 9,7 điểm trung bình và hơn agent dùng Nemotron 3 Super 120B-A12B trên 8 điểm trung bình; DR-Tulu2-4B đọc trang trực tiếp, không dùng model tóm tắt riêng.",
+        "Nhóm nói kết quả huấn luyện mô phỏng chuyển sang tìm kiếm web trực tiếp mà họ không ghi nhận khoảng cách hiệu năng; chín benchmark dùng web trực tiếp, còn BrowseComp-Plus dùng bộ tài liệu cố định. Ngoại lệ là BrowseComp-Plus: Tongyi có bộ tóm tắt trang đạt 53,6 điểm, còn DR-Tulu2-4B đạt 53,1 điểm."
+      ],
+      "same_event_coverage_ids": [
+        "1d2886176c9f79e3754b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DR Tulu 2 và DR-Anything",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo nhóm, DR-Tulu2-4B 4 tỷ tham số dẫn đầu hệ nghiên cứu sâu mở ở 9/10 bài kiểm tra",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.5,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Readers miss that training on specialized tasks carried over to other domains.",
+            "fix": "Add that Finance-stage training improved all ten benchmarks and raised the average from 30.8 to 49.3 across the stages (p033)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Readers miss how little data the framework needs.",
+            "fix": "Mention that as few as 100 questions improved performance on a new deep research task (p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "Readers miss the longer-horizon training that local search made possible.",
+            "fix": "Note the 128,000-token context window and up to 150 tool calls per attempt, against 16k-64k tokens for prior open agents (p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "63e57c641f5fb38014c11c3fa57a4279334826c147531b39023ff1835d4d415c",
+        "scored_at": "2026-12-01T17:27:41.863836+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "167cc122864d48b1c744",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "key_points": [
+        "Nhóm CUGA cho biết CUGA dùng GPT-OSS-120B vượt agent LangGraph ReAct dùng cùng model ở cả bốn năng lực trên VAKRA, bộ bài kiểm tra agent doanh nghiệp. Agent là hệ AI dùng công cụ để làm việc; nhóm cải thiện cách hệ chọn công cụ, xử lý nhiều bước và đưa ra câu trả lời mà không đổi model.",
+        "Theo nhóm CUGA, ở tác vụ nhiều bước, cách viết sẵn cả chuỗi lệnh thường dùng sai dữ liệu vì bước sau cần kết quả của bước trước. Nhóm thêm chế độ xem kết quả sau từng lần gọi công cụ, bước lọc danh mục công cụ và quy trình chuẩn hóa câu trả lời dưới dạng các tùy chọn cấu hình.",
+        "Nhóm báo tỷ lệ thành công ở tác vụ nhiều bước tăng từ 19% ở mẫu tác vụ ban đầu lên 52,8%; con số này đo phần tác vụ được giải thành công. Trên bộ bài test VAKRA, ở năng lực xử lý nhiều bước, nhiều nguồn và có quy tắc, CUGA đạt 33,4% so với 18,7% của agent tham chiếu dùng cùng GPT-OSS-120B.",
+        "Chính nhóm nhận định khoảng cách với model hàng đầu đã thu hẹp chứ chưa biến mất: GPT-5.5 dùng ReAct vẫn đạt điểm cao hơn ở ba năng lực đầu, còn điểm của mọi hệ ở năng lực thứ tư đều thấp."
+      ],
+      "same_event_coverage_ids": [
+        "d0194667c734951d4e2e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cải tiến tác nhân CUGA trên benchmark VAKRA",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm CUGA báo vượt agent dùng cùng GPT-OSS-120B ở cả bốn năng lực trên VAKRA",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.65,
+        "answers": {
+          "what": 10,
+          "why": 7,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns the one comparison where the harness work overtook a frontier model.",
+            "fix": "Add that on capability 4, CUGA on GPT-OSS-120B scored 33.4% against 28.8% for GPT-5.5 with a ReAct agent (p033, p046)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's own limits are missing, so the results read as more general and more precise than the source claims.",
+            "fix": "State that the results come from one benchmark and one model, and that the first-run scores for capabilities 1 and 4 and the split of the gain are estimates (p045, p047)."
+          },
+          {
+            "question": "why",
+            "problem": "Only the multihop failure is explained. The reasons for the tool filter and the answer pipeline are absent.",
+            "fix": "Add that hundreds of similarly named tools led the model to pick the wrong tool or make up arguments (p006), and that runs gave wrongly formatted or empty answers (p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn why the changes being configuration settings matters.",
+            "fix": "Mention that the fixes are reusable settings, so teams can mix code-first and function-calling modes without writing a new harness for each workflow (p034, p050)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "65bcbb89e5cbcdbf7bac1be98db847dd6a98500c525098f0dce73055b57397ba",
+        "scored_at": "2026-12-01T17:19:36.651504+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "db7c808d0e8d23aeee6b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-cfo-says-company-momentum-intact-after-jensen-drama",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f19799000fbd2c427159"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4bb78e151bf7b02c6d33",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4b1c6f7464d243cccc5e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1c8a7979f7d76820afc0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "key_points": [
+        "Nvidia cho biết đã cùng SpaceX thiết kế Kyber Galaxy, hệ thống máy chủ AI cho vệ tinh kết nối 72 GPU Rubin và 36 CPU Vera. Hệ thống thuộc Starmind, kế hoạch của SpaceX về chòm tối đa một triệu vệ tinh trung tâm dữ liệu AI đã được cơ quan quản lý viễn thông Mỹ chấp thuận để tiếp tục.",
+        "Theo The Verge, Starmind hướng tới dùng năng lượng Mặt Trời trong không gian để cung cấp năng lực AI trên Trái Đất.",
+        "Hệ thống kết nối 72 GPU Rubin và 36 CPU Vera; Nvidia nói thiết kế này đạt mật độ tính toán tương đương máy chủ trên mặt đất trong gói thiết bị chiếm một phần ba không gian.",
+        "Nvidia và SpaceX dự kiến phóng hệ thống Kyber Galaxy đầu tiên năm tới, theo CNBC được The Verge dẫn lại. Hiệp hội Thiên văn Mỹ cho rằng độ phản chiếu của vệ tinh Starmind có thể ảnh hưởng việc quan sát bầu trời đêm và nghiên cứu thiên văn."
+      ],
+      "same_event_coverage_ids": [
+        "831e6600af3028c6c3de"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Máy chủ AI Kyber Galaxy cho vệ tinh SpaceX",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nvidia và SpaceX thiết kế máy chủ AI cho vệ tinh, theo CNBC dự kiến phóng hệ thống đầu tiên năm tới",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.1,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn what makes the hardware space-specific.",
+            "fix": "Add that it is cableless and radiation-tolerant, and that liquid-cooling loops and deployable radiators release heat into the vacuum of space (p001, p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The context of concerns and competitors is partial.",
+            "fix": "Mention the concern that more satellites crowd Earth's orbit, and that Google's Project Suncatcher has already deployed one AI server satellite (p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c7f76fca7f49b8e24c77814c826c61efc89350e6c2b2786aed079f35ce01361e",
+        "scored_at": "2026-12-01T17:19:36.651538+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "549b171f64b859f9b069",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-01/pimco-s-karoui-sees-ai-driving-ig-credit-divide-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0e29115078b9abb44557"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b3921273fb74c97cd023",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Show HN dẫn tới trang giới thiệu sản phẩm với tính năng và lời chào dùng thử; không nêu bản phát hành mới có nội dung đáng kể.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://gomodel.enterpilot.io/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "87a4fc63a8aef1749053"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b51f727795eab5ee9e15",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6e5d124bc1a3dc18ed13"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "bab3956b9eac9e73aa43",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-jensen-huang-addresses-alice-huang-relationship-read-his-statement",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "07bc0225f59ed37efcf6"
+      ],
+      "split_coverage_ids": [
+        "cb36c772f9975b30c17f"
+      ]
+    },
+    {
+      "id": "bc1f0b5d34d292512097",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Clip chỉ ghi lại cảnh Jensen Huang tới tòa nhà Quốc hội, không có thông tin đáng kể về phiên điều trần.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9aff702b499e1bc15cf3"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9d92c78bfc088a89ebd0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "49a39944096ca367c508"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude triển khai tại chỗ qua AWS AI Factories",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "96d1bd943170e056a963",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Tin gọi vốn chủ yếu nói về thiết bị xét nghiệm hơi thở và mở rộng hoạt động y tế; AI chỉ được nhắc như một phần kế hoạch phát triển.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b9928658be4b1fd96365"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "64b7fe58d76266f6c2b9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "key_points": [
+        "YouTube ra mắt Recap cá nhân lần thứ hai cho người dùng toàn cầu, dùng AI tạo sinh để tóm lược lịch sử xem của từng người. Khác YouTube Rewind từng tổng kết xu hướng xem chung, Recap mới tìm những khoảnh khắc riêng trong dữ liệu người dùng, theo trưởng bộ phận thiết kế Jonathan Terleski.",
+        "Quản lý sản phẩm Karen Scruggs nói AI tạo sinh giúp nắm sắc thái lịch sử xem và kể thành câu chuyện, thay vì chỉ nêu số giờ xem. Theo Wired, Recap được thiết kế để đăng lên Instagram Stories hoặc mạng xã hội khác; YouTube hỏi người thử nghiệm liệu họ có muốn chia sẻ kết quả với bạn bè không.",
+        "Recap của quản lý sản phẩm Manthra Panchapakesan gọi giai đoạn cô xem nhiều video về kem giàu protein là một “thời kỳ” theo mùa. Trước khi ra mắt, nhóm phát triển dùng phản hồi của con người để chỉnh một loạt bản tóm tắt do AI tạo và kiểm tra độ chính xác.",
+        "Tác giả Wired thích Recap cá nhân, nhưng việc so sánh dữ liệu năm 2026 với các năm trước khiến họ khó chịu: AI có thể gợi lại chủ đề cũ, làm bản tổng kết giống một hồ sơ kéo dài nhiều năm. YouTube nói người thử nghiệm thích phép so sánh ấy, còn Scruggs cho biết người dùng có thể tắt lịch sử xem để tránh Recap."
+      ],
+      "same_event_coverage_ids": [
+        "b4da844adb064a032d8a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "YouTube Recap",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Manthra Panchapakesan"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "YouTube ra mắt Recap cá nhân dùng AI toàn cầu; so sánh dữ liệu nhiều năm khiến tác giả Wired khó chịu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.1,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told how YouTube handles sensitive content, which is a main part of the privacy and 'creepiness' discussion.",
+            "fix": "Add that, according to Scruggs, YouTube avoids calling out specific videos or sensitive topics that could bring up bad memories (p012)."
+          },
+          {
+            "question": "notable",
+            "problem": "The interactive Two Truths and a Lie quiz card and the AI-built prototypes are left out.",
+            "fix": "Mention that the team vibe-coded prototypes from their own watch histories and made one card a quiz about the user's own viewing habits (p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The year labels that make the 'permanent record' point concrete are missing.",
+            "fix": "Give the author's example: 2025 was labelled the 'year of aesthetics and chilling' and 2023 the 'year of food and adventure' (p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "cf22cd5aec691f2d49f8a978ad561c0aea2963d038f6461e75fe72799017e281",
+        "scored_at": "2026-12-01T17:27:41.863867+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "db0cf8e75cd6248adf1a",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-features/anthropic-tie-up-ai-cops-and-ai-ministers-inside-indias-govtech-push-in-2026",
+      "key_points": [
+        "Analytics India Magazine nhận xét việc chính quyền trung ương và các bang Ấn Độ áp dụng AI năm 2026 vẫn tiến triển ít, dù nước này đăng cai AI Impact Summit tháng 2. Tháng 7, Jitin Prasada, Bộ trưởng Quốc vụ phụ trách Điện tử và Công nghệ thông tin, nói trước Lok Sabha rằng IndiaAI Mission đã xác định 762 trường hợp ứng dụng AI tại 62 bộ, cơ quan; trung ương phê duyệt thành lập 58 trung tâm xuất sắc và 543 phòng thí nghiệm dữ liệu, AI.",
+        "Tại Gujarat, cảnh sát tổ chức cuộc thi tìm giải pháp cho hệ thống dự kiến kết nối khoảng 80.000 camera CCTV; cuộc thi nhận khoảng 1.000 giải pháp nhưng, theo bài viết, chưa phải hợp đồng mua sắm cho toàn mạng.",
+        "Maharashtra cấp quyền truy cập Indus Cowork của Sarvam AI cho 2.500 công chức theo gói hai năm trị giá ₹11,26 crore; nền tảng cho phép soạn ghi chú và đối chiếu hồ sơ thầu bằng 22 ngôn ngữ. Đến tháng 8, hệ thống cảnh báo sâu bệnh quốc gia có gần 2,5 lakh người dùng và đã phát hơn 36.000 khuyến cáo, song Bộ Nông nghiệp nói chưa đánh giá toàn diện tác động của các công nghệ AI của mình.",
+        "Analytics India Magazine đánh giá mức triển khai không đồng đều: một số dự án đã có người dùng, trong khi số khác vẫn ở giai đoạn trình diễn, mua sắm hoặc đề xuất."
+      ],
+      "same_event_coverage_ids": [
+        "2c998699bdf9a92dc3b7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "India's government AI adoption",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jitin Prasada"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "IndiaAI Mission xác định 762 trường hợp ứng dụng AI; triển khai trong chính phủ vẫn hạn chế",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/anthropic-tie-up-ai-cops-and-ai-ministers-inside-indias-govtech-push-in-2026"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.55,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn that the slow uptake is 'not for lack of want', meaning governments are willing.",
+            "fix": "Add that, according to the magazine, the slow progress is not because governments lack interest (p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The wider set of state efforts is missing: new AI ministers, state AI policies and the UP AI Stack tender that has not yet been awarded.",
+            "fix": "Briefly add that Kerala and Tamil Nadu created AI portfolios and that Maharashtra, Goa and others adopted AI policies, while Jharkhand's policy is still a draft and the UP contract is not yet awarded (p038-p039, p044-p046, p050)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "67b6f793feada1fde44f59d8c66bf2e53510f47bfc6be77a4412e84e61240b2b",
+        "scored_at": "2026-12-01T17:27:41.863893+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "74ace4c56453726725c3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/google-expands-ai-manufacturing-logistics-and-energy-investments-in-andhra-pradesh",
+      "key_points": [
+        "Google công bố cùng chính quyền Andhra Pradesh loạt sáng kiến sản xuất, logistics, năng lượng và ứng dụng AI để mở rộng AI Hub dự kiến tại Visakhapatnam. Hãng dự kiến lập cơ sở tích hợp hệ thống AI theo từng tủ máy; Kananam Logistics Hub được đề xuất làm nơi lưu trữ thiết bị và phân phối trong vùng cho hoạt động của Google.",
+        "Preeti Lobana, lãnh đạo Google India, nói hãng mở rộng hợp tác với bang để công nghệ từ AI Hub đóng góp nhiều hơn cho kinh tế và cộng đồng. Theo Google, cơ sở tích hợp sẽ kết hợp bộ tăng tốc, công nghệ làm mát tiên tiến và thiết bị mạng cho hệ thống tính toán AI.",
+        "Hãng còn nêu các khóa đào tạo về điện mặt trời và pin, dự án điện mặt trời mái nhà và tưới tiêu để giảm chi phí điện cho hộ dân, nông dân, trường học; các ứng dụng AI gồm nền tảng tiếng Telugu cho doanh nghiệp nhỏ, đào tạo giáo viên và chứng chỉ cho nhân viên King George Hospital.",
+        "Analytics India Magazine nhận xét các sáng kiến nối tiếp kế hoạch đầu tư hạ tầng AI của Google tại Visakhapatnam, khi hãng tìm cách mở rộng tác động của dự án qua tích hợp phần cứng tại chỗ, hạ tầng năng lượng và ứng dụng AI trong nhiều lĩnh vực."
+      ],
+      "same_event_coverage_ids": [
+        "79fe802c5bf1f4b6784f"
+      ],
+      "split_coverage_ids": [
+        "56ee9ccd4535aa988691"
+      ],
+      "subject": "Google's Andhra Pradesh AI Hub expansion",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Preeti Lobana"
+        ],
+        "availability": "region_locked:Andhra Pradesh",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google mở rộng AI Hub dự kiến tại Visakhapatnam với cơ sở tích hợp hệ thống AI và chương trình năng lượng ba năm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/google-expands-ai-manufacturing-logistics-and-energy-investments-in-andhra-pradesh"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The headline mentions a three-year energy programme, but the body never says what it does. The reader misses that it funds battery energy storage systems with APEPDCL and CoEET to improve grid reliability and affordability.",
+            "fix": "Add one sentence on the Energy Impact Programme: battery energy storage deployment with APEPDCL and CoEET, aimed at grid reliability and energy affordability (p009-p010)."
+          },
+          {
+            "question": "what",
+            "problem": "The Kananam Logistics Hub appears without the partner developing it.",
+            "fix": "State that Google is developing it with EcoBox Industrials Asset IV as a proposed Grade-A industrial campus (p013)."
+          },
+          {
+            "question": "notable",
+            "problem": "The logistics hub is shown only as serving Google. The source says it will also serve e-commerce, third-party logistics, automotive, consumer goods and light manufacturing businesses.",
+            "fix": "Mention the other sectors the hub will serve (p014)."
+          },
+          {
+            "question": "notable",
+            "problem": "The education part is reduced to teacher training. The DeepMind AI Research Foundations curriculum at tier 2 and tier 3 campuses and the Workspace and Chromebook rollout are missing.",
+            "fix": "Briefly add the DeepMind curriculum with the AI Living Labs Foundation and the Workspace and Chromebooks rollout in classrooms (p017)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c30c528c54699c2c328a72f15a1244715b9e17f53f140d752703d37197745053",
+        "scored_at": "2026-12-01T17:27:41.863919+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d6e321c160bfa5f91771",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/01/2026/openai-is-on-a-hiring-spree-in-the-gulf-to-meet-ai-demand",
+      "key_points": [
+        "OpenAI vừa bổ nhiệm lãnh đạo bán hàng và đối tác tại Trung Đông và Bắc Phi, sau các thỏa thuận gần đây với tập đoàn dầu khí ADNOC và quỹ đầu tư Mubadala ở Abu Dhabi.",
+        "Theo Semafor, OpenAI tăng tuyển dụng để đáp ứng nhu cầu AI rất lớn trong khu vực.",
+        "Phó chủ tịch bán hàng Robert Standing viết rằng ông đang tuyển đợt nhân sự đầu tiên; hồ sơ LinkedIn của ông ghi địa điểm làm việc là Dubai. Qatar cũng vừa được Bộ Thương mại Mỹ chấp thuận đặt hàng tối đa 300.000 chip tiên tiến, trong đó hai phần ba dành cho các trung tâm dữ liệu tại Qatar do công ty Mỹ vận hành.",
+        "Semafor đặt đợt mở rộng này giữa triển vọng có thêm các thỏa thuận về năng lực tính toán, trong khi giới chủ trương cứng rắn ở Washington muốn siết quyền tiếp cận phần cứng AI của Mỹ."
+      ],
+      "same_event_coverage_ids": [
+        "98fe6027892734bfe680"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI's Gulf hiring expansion",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [
+          "Robert Standing",
+          "Jensen Huang"
+        ],
+        "availability": "region_locked:Middle East and North Africa",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI tuyển lãnh đạo tại Trung Đông và Bắc Phi giữa nhu cầu AI tăng và khả năng Mỹ siết tiếp cận chip",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/01/2026/openai-is-on-a-hiring-spree-in-the-gulf-to-meet-ai-demand"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that Nvidia CEO Jensen Huang is being questioned behind closed doors on Capitol Hill about Chinese access to Nvidia chips. That detail is the concrete sign of the Washington tightening the story describes.",
+            "fix": "Add one sentence saying Jensen Huang sits for closed-door interviews on Capitol Hill today, where he is expected to be grilled over Chinese access to Nvidia's chips (outlet:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "Standing's post is softened to 'the first wave of staff', so the reader loses his own words about recruiting top talent.",
+            "fix": "Quote his phrase as 'tuyển đợt nhân sự giỏi nhất đầu tiên' ('hiring our first wave of A-players') and say it was posted on LinkedIn (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "06f9e5c47c55245a7b1709e055e6ca3f9bf4c01d3aa46c405ad2915038f14272",
+        "scored_at": "2026-12-01T17:19:36.651650+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a36d929656a53d413331",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/01/2026/huang-tells-congress-nvidia-followed-export-national-security-laws",
+      "key_points": [
+        "Jensen Huang nói ông không tin mình đã cung cấp thông tin nhạy cảm hoặc mật cho Alice Huang, người bị cáo buộc là đặc vụ Trung Quốc. Trong bản phát biểu chuẩn bị cho cuộc chất vấn trước các nghị sĩ Mỹ, ông nói Nvidia đã tuân thủ luật hiện hành và không bán chip bị hạn chế cho bên chuyển chúng sang Trung Quốc.",
+        "Theo Semafor, tin về các lô chip Nvidia tiên tiến do Megaspeed chuyển đi đã thúc đẩy lời kêu gọi siết kiểm soát xuất khẩu chip sang Trung Quốc.",
+        "Alice Huang từng là lãnh đạo Megaspeed và từng có quan hệ tình cảm với Jensen Huang; ông nói công ty này không chuyển chip sang Trung Quốc trong phạm vi hiểu biết của mình. Huang còn nói ông không tin Alice Huang là người của tình báo Trung Quốc và chưa từng được chính phủ Mỹ cảnh báo về bà.",
+        "Semafor nhận xét bản phát biểu nhấn mạnh những điều Huang không biết, qua đó đẩy trách nhiệm cho người khác nếu có sai phạm. Trong khi đó, Semafor cho biết các lô hàng Megaspeed được báo cáo vẫn đang thúc đẩy lời kêu gọi siết kiểm soát xuất khẩu chip sang Trung Quốc."
+      ],
+      "same_event_coverage_ids": [
+        "5c45d9870e0d36070814",
+        "aaf7f64c8d3dcfc29dbd",
+        "e8222c915f1858bf989c"
+      ],
+      "split_coverage_ids": [
+        "63393d1871713f0566bc"
+      ],
+      "subject": "Jensen Huang's congressional testimony",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang",
+          "Alice Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trước nghị sĩ Mỹ, Jensen Huang nói không tin mình đã đưa thông tin nhạy cảm cho Alice Huang",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/01/2026/huang-tells-congress-nvidia-followed-export-national-security-laws"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.45,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 7,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader learns only of general 'calls' to tighten controls. They do not learn that lawmakers are preparing bipartisan export-control measures in the annual defense bill, largely because of this scandal.",
+            "fix": "Replace the repeated export-control sentence in the last paragraph with the bipartisan measures planned for the defense bill (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The scandal's weight is lost: the reader never learns that it forced Huang into an 11-day resignation.",
+            "fix": "Add that the scandal forced Huang into an 11-day resignation (outlet:p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The schedule is missing: a day of questioning, Wednesday's closed-door interview with Nvidia's general counsel and Thursday's public Senate testimony.",
+            "fix": "Add the schedule from outlet:p006."
+          },
+          {
+            "question": "what",
+            "problem": "The reader does not learn that the statement was addressed to the House Foreign Affairs Committee and the select committee on China, or that Huang says compliance with US export-control law is 'unconditional'.",
+            "fix": "Name the two committees (outlet:p003) and add the unconditional-compliance quote (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "cf44ad4f4adfb9e89602192bd09f8fe7553bd99d0af6db666f7ccb161b32a58d",
+        "scored_at": "2026-12-01T17:19:36.651677+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a84ed1ee22c574f22ec1",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-01/facebook-co-founder-no-ai-regulation-is-not-an-option-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9a672af3ce22dd3c2c38"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "24384e3c2691ff38c4da",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/01/2026/south-korean-exports-grow-to-1-trillion-driven-by-semiconductors",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "79bb578a2e4e5fe51957"
+      ],
+      "split_coverage_ids": [],
+      "subject": "South Korean exports driven by AI chip demand",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "840739fc1836e1c2428e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/01/2026/nvidia-ceo-testifies-before-congress",
+      "key_points": [
+        "Semafor dự báo việc chuyển chip Nvidia sang Trung Quốc có thể chi phối phiên điều trần của CEO Jensen Huang tại Hạ viện Mỹ. Theo Semafor, ông cũng dự kiến bị hỏi về quan hệ với một phụ nữ có liên hệ với tình báo Trung Quốc, trước vòng chất vấn tiếp theo tại Thượng viện vào thứ Năm.",
+        "Semafor đặt dự báo về chip trong bối cảnh Washington ngày càng cứng rắn với Bắc Kinh.",
+        "Một ngày trước phiên điều trần, Mỹ cảnh báo doanh nghiệp nước này rằng môi trường đầu tư tại Trung Quốc đã xấu đi đáng kể, theo Semafor.",
+        "Theo Semafor, phiên điều trần diễn ra khi Washington siết quyền tiếp cận chip tiên tiến của công ty Trung Quốc, chưa đầy hai tuần trước cuộc gặp thượng đỉnh giữa lãnh đạo hai nước. Semafor cho biết Nvidia đã công bố các biện pháp mới về an ninh quốc gia và tuân thủ quy định, đồng thời đang cân nhắc thay đổi hội đồng quản trị."
+      ],
+      "same_event_coverage_ids": [
+        "0cbb6b4c7172011123a0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jensen Huang's congressional testimony",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Jensen Huang dự kiến bị hỏi về chip Nvidia sang Trung Quốc khi Washington siết kiểm soát",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/01/2026/nvidia-ceo-testifies-before-congress"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.65,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The source calls it an 'affair'. 'Quan hệ' is vague and could read as a business or professional connection, which weakens what the source says.",
+            "fix": "Render it as 'quan hệ tình cảm' or 'ngoại tình' to match 'his affair with a woman tied to Chinese intelligence' (p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "44d872a897386ecee6ecc9e5e8361fc18c701d43e5268a1aa5d7ef42712594c8",
+        "scored_at": "2026-12-01T17:27:41.863949+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "065698bd51cd41768dce",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/01/2026/anthropic-warns-of-high-level-encryption-vulnerabilities",
+      "key_points": [
+        "Anthropic said its models found vulnerabilities in advanced cryptography standards.",
+        "The reported findings do not threaten modern encryption but concern systems planned for future deployment."
+      ],
+      "same_event_coverage_ids": [
+        "838ed478ae5ca93f28a7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic's cryptography vulnerability findings",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "24020cfb18c1da364616",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The piece is sponsored by CrowdStrike and promotes an enterprise security approach.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "878f2ecfc1a6c4ca22ad"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "90ace31e4224762339d2",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/richemont-billionaire-rupert-takes-aim-at-tech-titans-over-out-of-control-ai",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "32ab7cd25dddce9da3c8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f4a660aad11ca908181d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+      "key_points": [
+        "Mistral presented Voxtral Transcribe 3 and Voxtral Transcribe Realtime 3 as speech recognition models.",
+        "Mistral said it open-sourced a multilingual normalizer."
+      ],
+      "same_event_coverage_ids": [
+        "26c04d411bb241f630e8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Voxtral Transcribe 3",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "3e979e828ae9f1f2d57f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.reuters.com/legal/litigation/us-judge-balks-lawyer-using-ai-answer-questions-court-2026-11-30",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7ce27a31b5b25f981a13"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Lawyer using AI to answer questions in court",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "c0a78095bfb3d9c25e70",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "78fb23277d8f544ea43c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cyber firms' capacity amid AI-powered attacks",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b1ad2761f9964938161c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "56dfe38fb90c6ff1c329"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic và mã hóa kháng lượng tử",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "60a8488c210a82d24b5c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bài viết chủ yếu hướng dẫn tìm và sửa lỗi rò rỉ bộ nhớ Android; AI chỉ là một phần của quy trình.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "62eec4e7ec18aabaab33",
+        "b6d9774284906d59605f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "796c3723dfa3b4b364e1",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A bare Hugging Face Space listing with no supported announcement or substantive release details.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1cb48fbcd97dd2d03c07"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
