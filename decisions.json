@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T19:45:11.204823+00:00",
-  "input_generated_at": "2026-12-02T18:47:04Z",
+  "generated_at": "2026-12-02T21:38:28.891107+00:00",
+  "input_generated_at": "2026-12-02T20:47:06Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -177829,10 +177829,10 @@
       "use_original_title": false,
       "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/nato-cyberdefense-spending-rises-tenfold-ai-threats-grow-official-says/417510/",
       "key_points": [
-        "Tại hội nghị re:Invent của AWS ở Las Vegas, Dylan Browne, tổng giám đốc Cơ quan Thông tin và Truyền thông NATO, cho biết liên minh đang chi gấp 10 lần trước đây để bảo vệ hệ thống số. Ông mô tả mức chi hằng năm tiến từ hàng chục tới hàng trăm triệu USD, nhưng không nêu năm gốc hay tổng chính xác.",
-        "Theo Browne, mức tăng phản ánh đe dọa lớn dần với các thành viên NATO; số vụ tấn công có AI mà liên minh phát hiện cũng tăng, song ông không nêu số lượng.",
-        "Cơ quan của Browne đã hợp tác với các công ty AI để tạo công cụ tìm điểm yếu trong hệ thống NATO, dùng hơn 10 tỷ token mỗi ngày với một nhà cung cấp mô hình; token là đơn vị thông tin mô hình AI xử lý.",
-        "Browne đánh giá đe dọa số đã vượt xa nguy cơ kẻ xấu đột nhập tòa nhà NATO, nên bảo vệ hệ thống số là ưu tiên. Ông dự đoán NATO nhiều khả năng sẽ kết hợp đám mây thương mại với hệ thống tại chỗ; một số người trong tổ chức vẫn muốn lưu dữ liệu nội bộ."
+        "Dylan Browne, tổng giám đốc Cơ quan Thông tin và Truyền thông NATO, nói liên minh chi gấp 10 lần trước đây để bảo vệ hệ thống số. Ông nói chi hằng năm từ hàng chục triệu tiến gần hàng trăm triệu USD, song không nêu năm gốc hay tổng chính xác.",
+        "Browne nói mức tăng phản ánh đe dọa lớn dần với các thành viên; số vụ tấn công có AI mà NATO phát hiện cũng tăng, nhưng ông không đưa con số cụ thể.",
+        "Browne nói NATO đang cùng các công ty AI làm công cụ dò điểm yếu hệ thống, dùng hơn 10 tỷ token (đơn vị thông tin mô hình xử lý) mỗi ngày với một nhà cung cấp mô hình.",
+        "Browne cho rằng đe dọa số đã vượt xa nguy cơ kẻ xấu xâm nhập tòa nhà NATO; bảo vệ hệ thống số và xử lý lượng lớn tin tình báo khiến việc dùng đám mây nhiều hơn trở nên hợp lý. AWS đã được phép xử lý dữ liệu NATO Restricted cho mọi thành viên từ tháng 9, song Browne dự báo NATO nhiều khả năng kết hợp đám mây thương mại với hệ thống tại chỗ."
       ],
       "same_event_coverage_ids": [
         "efe9830b128d77949cbd"
@@ -177848,7 +177848,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "NATO tăng chi bảo vệ hệ thống số gấp 10 lần giữa các vụ xâm nhập nghi có AI hỗ trợ",
+      "editorial_headline_vi": "Quan chức NATO nói chi bảo vệ hệ thống số tăng gấp 10 lần, nhưng không nêu năm so sánh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -177861,24 +177861,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.0,
+        "value": 8.5,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 9,
-          "notable": 10,
-          "meaning": 7
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The headline says the spending rise comes amid suspected AI-assisted intrusions, but the body never explains them. The reader cannot tell what intrusions are meant.",
-            "fix": "Add one sentence on Canada's reported intrusions on government networks that appeared to involve AI tools (p006). Optionally mention the reported use of the ARTEX AI tool in intrusions into CIA/ODNI and Pentagon systems (p008)."
+            "problem": "The reader does not learn about the AI-involved intrusions that give the story its urgency.",
+            "fix": "Add one line on these: Canada detected weeks of unauthorized activity involving AI tools (p006), and the ARTEX AI tool was reportedly linked to intrusions into a CIA/ODNI unclassified system and the Pentagon's Cyber Defense Command (p008)."
           },
           {
             "question": "meaning",
-            "problem": "The move toward the cloud is given without its concrete basis. AWS was cleared in September to handle NATO Restricted data for all members, the level where 80% of operations happen.",
-            "fix": "Add the AWS Restricted-level clearance and Browne's statement that Restricted covers 80% of operations (p016, p017)."
+            "problem": "The hybrid outlook appears without the reason the source gives for it.",
+            "fix": "Say there are 'mixed feelings' inside NATO, with some people preferring in-house storage (p018-p019)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader cannot tell how much NATO Restricted matters.",
+            "fix": "Add Browne's statement that Restricted sits between unclassified and secret and covers 80% of NATO operations (p017)."
+          },
+          {
+            "question": "what",
+            "problem": "The setting of the remarks is missing.",
+            "fix": "Say Browne spoke at AWS's re:Invent conference in Las Vegas (p002, p004)."
           }
         ],
         "writer_boats": [
@@ -177886,8 +177896,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ca4c40c32c0729a13a16ba14eadce14bea74e21f68c5a9ae9b5013286413be4f",
-        "scored_at": "2026-12-02T19:45:11.087869+00:00"
+        "prose_sha256": "524b3a23bb6a9a9519a3d8d1f72fa9e96b2d1e6eaa5f166d29fd0a4eac790032",
+        "scored_at": "2026-12-02T21:38:28.859764+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -178220,10 +178230,10 @@
       "use_original_title": false,
       "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/trade-group-urges-lawmakers-preserve-access-open-weight-ai-models/417508/",
       "key_points": [
-        "Trong tài liệu công bố thứ Tư, BSA kêu gọi nhà lập pháp bảo vệ quyền doanh nghiệp chọn mô hình AI trọng số mở (công khai tham số đã huấn luyện) hoặc mô hình độc quyền.",
-        "BSA nêu nhiều lợi ích của mô hình trọng số mở, gồm chi phí thấp hơn, khả năng tùy biến, sức chống chịu, an ninh mạng và đào tạo nhân lực. Theo BSA, công khai trọng số cho phép người khác phát triển tiếp từ khoản đầu tư đã có.",
-        "BSA còn đề nghị chính phủ hướng dẫn rõ cách đánh giá mô hình và coi mô hình mở là tài sản phòng thủ trong chính sách an ninh mạng.",
-        "BSA đề nghị mua sắm công đánh giá hệ thống AI theo hiệu năng và cho phép chọn hệ thống dùng mô hình độc quyền hoặc trọng số mở. Nextgov/FCW đặt đề xuất này trong làn sóng vận động của ngành: thư ngỏ tháng 7 phản đối hạn chế sớm với mô hình trọng số mở nay có hơn 270 bên ký, gồm Nvidia, Microsoft, Meta và IBM."
+        "Trong tài liệu công bố thứ Tư, Business Software Alliance (BSA) kêu gọi nhà lập pháp bảo vệ quyền doanh nghiệp chọn giữa mô hình AI trọng số mở và mô hình độc quyền. Mô hình trọng số mở công khai tham số đã huấn luyện, cho phép người khác tải, chạy và tùy chỉnh trong phạm vi giấy phép.",
+        "BSA cho rằng mô hình trọng số mở giúp nhiều bên tiếp cận AI, giảm chi phí và dễ tùy biến; tài liệu nói công khai trọng số cho phép người khác phát triển tiếp từ khoản đầu tư đã có.",
+        "BSA cũng đề nghị chính phủ hướng dẫn rõ cách đánh giá mô hình.",
+        "Theo BSA, chính sách nên chú trọng cách tổ chức triển khai, quản lý AI, an ninh chuỗi cung ứng và khả năng chống chịu, thay vì dựa vào việc mô hình có công khai trọng số hay không. Với mua sắm công, BSA đề nghị đánh giá hệ thống theo hiệu năng và giữ quyền chọn hệ thống dùng mô hình độc quyền hoặc trọng số mở."
       ],
       "same_event_coverage_ids": [
         "67c0f362e144471371a3"
@@ -178237,7 +178247,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "BSA kêu gọi giữ quyền chọn AI trọng số mở; dẫn ước tính giá qua đám mây bằng 20% mô hình đóng cùng tác vụ",
+      "editorial_headline_vi": "BSA kêu gọi giữ quyền chọn AI trọng số mở, dẫn ước tính giá qua đám mây bằng 20% mô hình đóng cùng tác vụ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -178250,29 +178260,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.05,
+        "value": 7.95,
         "answers": {
-          "what": 9,
-          "why": 6,
+          "what": 10,
+          "why": 8,
           "notable": 6,
-          "meaning": 6
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader never learns BSA's central policy principle.",
-            "fix": "Add that BSA says policy should focus on how organisations deploy and govern AI and on supply chain security and resilience, not on whether a model has open weights (p003, p004)."
+            "question": "notable",
+            "problem": "The 20% cost figure appears only in the headline, and the reader is never told the estimate comes from the OECD. It reads as BSA's own number.",
+            "fix": "Add a sentence to the body: BSA cites an OECD estimate that open-weight models offered through cloud providers cost about 20% of the price of closed-weight models for the same task (p007)."
           },
           {
-            "question": "notable",
-            "problem": "The 20% figure appears only in the headline, and its OECD source is missing.",
-            "fix": "State in the body that BSA cites OECD data estimating that open-weight models via cloud providers cost about 20% of the price of closed models for the same task (p007)."
+            "question": "meaning",
+            "problem": "The ask that government recognize open models as defensive assets in cybersecurity policy, such as secure-by-design guidance and vulnerability disclosure programs, is missing.",
+            "fix": "Add BSA's call for cybersecurity policy to reflect the role open models play in defense (p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that this position is part of a broader industry push.",
+            "fix": "Mention the July open letter against premature restrictions on open-weight models, signed by Nvidia, Microsoft, Meta, IBM and others, which now has more than 270 signatories (p012)."
           },
           {
             "question": "why",
-            "problem": "Broader access to AI capabilities is left out of the list of benefits.",
-            "fix": "Include broader access to AI capabilities among the advantages BSA lists (p006)."
+            "problem": "The list of benefits is cut short. It drops resilience, cybersecurity and workforce education.",
+            "fix": "Give the full list of advantages BSA outlines (p006)."
           }
         ],
         "writer_boats": [
@@ -178280,8 +178295,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "61f17e0d8a9fa4395278bcc13a30af93ab2eeecb1256096ae7f430388d5dcc2e",
-        "scored_at": "2026-12-02T17:24:46.138795+00:00"
+        "prose_sha256": "6d4c9fda3582c278a186731a38a54ab4d8192b278944fcbe4fb151f7ab1b10dc",
+        "scored_at": "2026-12-02T21:34:54.866877+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -179048,10 +179063,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/02/2026/openai-pushes-deeper-into-consumer-business",
       "key_points": [
-        "OpenAI đưa trợ lý cá nhân Dots vào gói ChatGPT Plus, theo thông tin công ty công bố trong tuần này.",
-        "Semafor nhận định OpenAI đang tìm cách giành người dùng cá nhân trước Meta’s Muse và SpaceXAI’s Grok Bot trong thị trường trợ lý AI cạnh tranh.",
-        "Dots ra mắt tháng 9 cho người dùng gói Pro 100 USD mỗi tháng, nay có trong gói Plus 20 USD mỗi tháng. Theo Semafor, Google có mô hình AI, năng lực tính toán và hàng tỷ người dùng nhưng đến nay vẫn chưa tung trợ lý cá nhân cạnh tranh với Dots, Muse và Grok Bot.",
-        "Semafor đánh giá thị trường cá nhân có cơ hội dài hạn lớn nhất, nhưng sẽ có ít bên thắng và rủi ro thất bại cao. Bài viết lưu ý việc dùng tác nhân AI (phần mềm tự thực hiện tác vụ) còn tương đối ít, trong khi vận hành chúng tốn nhiều năng lực tính toán."
+        "OpenAI đang đưa trợ lý cá nhân Dots vào gói thuê bao rẻ nhất, theo thông báo của công ty được Semafor dẫn lại.",
+        "Semafor cho biết OpenAI muốn tiếp cận người dùng cá nhân trước khi các trợ lý cạnh tranh Meta’s Muse và SpaceXAI’s Grok Bot xuất hiện.",
+        "Dots ra mắt hồi tháng 9 cho người dùng Pro trả 100 USD mỗi tháng; nay người dùng ChatGPT Plus giá 20 USD mỗi tháng cũng được sử dụng.",
+        "Semafor nhận định khi cuộc đua giành người dùng cá nhân tăng tốc, công ty nhiều vốn như Google sẽ có lợi thế; hiện việc dùng các trợ lý AI dạng agent còn tương đối ít và vận hành chúng tốn năng lực tính toán. Google hiện vẫn chưa tung ra trợ lý cho người dùng cá nhân cạnh tranh với Dots, Muse và Grok Bot, theo Semafor."
       ],
       "same_event_coverage_ids": [
         "21b5fa88e26f2d38d5cf"
@@ -179065,7 +179080,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI đưa trợ lý Dots vào gói ChatGPT Plus 20 USD mỗi tháng giữa cuộc đua khách hàng cá nhân",
+      "editorial_headline_vi": "OpenAI đưa Dots vào gói ChatGPT Plus 20 USD mỗi tháng giữa cuộc đua trợ lý AI cho người dùng cá nhân",
       "summary_sources": [
         {
           "id": "outlet",
@@ -179078,24 +179093,30 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.2,
+        "value": 8.75,
         "answers": {
           "what": 10,
-          "why": 9,
+          "why": 6,
           "notable": 10,
-          "meaning": 6
+          "meaning": 7
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "trước khi các trợ lý cạnh tranh Meta’s Muse và SpaceXAI’s Grok Bot xuất hiện",
+            "explanation": "p001 says OpenAI wants to reach consumers before Muse and Grok Bot 'get there', meaning before they win those consumers. p003 treats Muse and Grok Bot as existing assistants that Google's would compete with. The source does not say they have yet to appear."
+          }
+        ],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader misses the article's conclusion about where the race is heading.",
-            "fix": "Add that there is still time and that, once the race to capture consumers ramps up, companies with deep pockets like Google will have a major advantage (outlet:p004). Add that Google may be the biggest consumer competitor still waiting (outlet:p003)."
+            "question": "why",
+            "problem": "The text says the rival assistants have not yet appeared, so readers will think Muse and Grok Bot are unlaunched.",
+            "fix": "Say that OpenAI wants to win consumers before Muse and Grok Bot reach them, and treat both as existing competitors (p001, p003)."
           },
           {
             "question": "meaning",
-            "problem": "The reader is not told that enterprise is the biggest source of AI revenue today, OpenAI's included, which is the contrast that frames the consumer push.",
-            "fix": "Add the enterprise-versus-consumer contrast from outlet:p002, along with the comparison to search, mobile and social media."
+            "problem": "The text leaves out Semafor's framing of why the consumer market matters.",
+            "fix": "Add that enterprise brings in the most AI revenue today, while consumer AI is the largest long-term opportunity but has fewer winners and higher risk of failure (p002)."
           }
         ],
         "writer_boats": [
@@ -179103,8 +179124,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7ee5c05a8de2e4291267c8ae19a6571c67acfbc1aec8c887b4949c65835572f5",
-        "scored_at": "2026-12-02T19:15:07.073103+00:00"
+        "prose_sha256": "9e5fec3d9f5e828883a5e23e356e84201574f45676b8948f4ba79809c507deb0",
+        "scored_at": "2026-12-02T21:34:54.866696+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -179288,10 +179309,10 @@
       "use_original_title": false,
       "source_url": "https://fedscoop.com/uspto-researching-ai-driven-patent-publication-modernization/",
       "key_points": [
-        "Văn phòng Sáng chế và Nhãn hiệu Mỹ (USPTO) đang khảo sát thị trường về giải pháp AI cho toàn bộ quy trình xuất bản bằng sáng chế, theo tài liệu mua sắm được FedScoop đưa tin. Cơ quan tìm một giải pháp trên nền tảng đám mây, đã có trên thị trường hoặc đang phát triển, để xử lý dữ liệu và hình ảnh phục vụ việc xuất bản trong nội bộ.",
-        "Theo tài liệu yêu cầu thông tin của USPTO, giải pháp này được kỳ vọng cải thiện hiệu quả, chất lượng, tính nhất quán và mức độ chuẩn hóa của quy trình thẩm định và xuất bản. Giải pháp được tìm kiếm còn phải chuyển đổi chính xác nội dung như bảng và phương trình sang định dạng sẵn sàng để xuất bản.",
-        "Trước mắt, USPTO muốn tập trung vào khoảng 450.000 tệp văn bản và hình ảnh mỗi năm gắn với đơn sáng chế chưa được cấp bằng, vốn cần nhiều công đoạn chuyển đổi và kiểm tra dữ liệu. Cơ quan muốn mở rộng sau đó sang khoảng 325.000 bằng được cấp và 25.000 giấy chứng nhận sửa đổi mỗi năm; tài liệu cũng nêu loại dữ liệu phức tạp xuất hiện trong khoảng 40% đơn.",
-        "USPTO yêu cầu giải pháp tương thích với hệ thống hiện có, đáp ứng quy định bảo mật và để cơ quan giữ quyền đối với dữ liệu; lời mời thầu tiếp theo chỉ dành cho bên đáp ứng điều kiện."
+        "Văn phòng Sáng chế và Nhãn hiệu Mỹ (USPTO) đang khảo sát thị trường về giải pháp AI trên nền tảng đám mây để tự xử lý dữ liệu, hình ảnh và xuất bản, cấp 100% tài liệu sáng chế trong nội bộ.",
+        "Theo tài liệu yêu cầu thông tin, USPTO kỳ vọng giải pháp cải thiện hiệu quả, chất lượng, tính nhất quán và chuẩn hóa của quy trình thẩm định, xuất bản. FedScoop cho biết cơ quan đang theo đuổi chương trình hiện đại hóa nhiều năm và vừa hủy kế hoạch trao hợp đồng 5,9 triệu USD cho Data Conversion Laboratory.",
+        "Bước đầu, USPTO muốn xử lý khoảng 450.000 tệp văn bản và hình ảnh mỗi năm gắn với đơn sáng chế trước cấp bằng, loại tài liệu cần nhiều công đoạn chuyển đổi, kiểm tra và dàn trang. Yêu cầu thông tin đòi hỏi AI được phát triển tại Mỹ và được theo dõi về thiên lệch, thay đổi của mô hình; quyền đối với dữ liệu, thuật toán và mã của bên trúng thầu phải thuộc USPTO và được lưu tại Mỹ.",
+        "Theo FedScoop, yêu cầu thông tin mở đến ngày 8 tháng Một năm 2027; đợt mời thầu chỉ được phát hành cho những bên đáp ứng điều kiện."
       ],
       "same_event_coverage_ids": [
         "9e615691d5e9e4c6a850"
@@ -179305,7 +179326,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "USPTO khảo sát giải pháp AI để xuất bản bằng sáng chế, trước mắt nhắm tới khoảng 450.000 tệp mỗi năm",
+      "editorial_headline_vi": "USPTO khảo sát AI để tự xuất bản 100% tài liệu sáng chế; vừa hủy kế hoạch trao hợp đồng 5,9 triệu USD",
       "summary_sources": [
         {
           "id": "outlet",
@@ -179318,34 +179339,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 8.75,
         "answers": {
           "what": 9,
-          "why": 7,
+          "why": 10,
           "notable": 8,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader does not learn that this follows the cancellation of a planned $5.9 million award to Data Conversion Laboratory, part of a multi-year modernization effort.",
-            "fix": "Add the modernization program and the canceled $5.9 million award (outlet:p004)."
+            "question": "notable",
+            "problem": "Readers do not learn that the USPTO plans to expand beyond pre-grant publications.",
+            "fix": "Add the planned scale-up to about 325,000 issued patents and about 25,000 Certificates of Correction a year (p011)."
           },
           {
             "question": "notable",
-            "problem": "The RFI's distinctive AI requirements are missing.",
-            "fix": "Mention that the AI must be American-built, monitored for bias and drift, with data, algorithms and code remaining USPTO property and stored in the US (outlet:p007)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The response deadline is missing.",
-            "fix": "State that the RFI is open until January 8, 2027 (outlet:p014)."
-          },
-          {
-            "question": "what",
-            "problem": "The goal of handling 100% of publications in-house is weakened to just 'in-house'.",
-            "fix": "Say the aim is to publish and issue 100% of patent publications in-house (outlet:p002)."
+            "problem": "The text leaves out the 'significant challenge' of complex work units.",
+            "fix": "Mention that complex work units, which need specialized processing, appear in about 40% of patent applications (p012)."
           }
         ],
         "writer_boats": [
@@ -179353,8 +179364,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e47a69e97280efa9d084db6339e154e5e8c1a80a6fca6bff36f37d3f1e2666d1",
-        "scored_at": "2026-12-02T19:15:07.073259+00:00"
+        "prose_sha256": "0c7a4955bd2e442d4d7019f015ff2c50f1eb712804dcfaecd0ea5637ccbf6c00",
+        "scored_at": "2026-12-02T21:34:54.866770+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -179568,10 +179579,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
       "key_points": [
-        "Tariq Shaukat, CEO Sonar, nói với TechCrunch rằng trong tương lai gần, con người vẫn giữ vai trò lớn trong việc cung cấp thông tin, bối cảnh và các bước kiểm tra cho tác nhân AI (chương trình tự thực hiện tác vụ) viết mã, đặc biệt với phần mềm trọng yếu.",
-        "Theo ông, tác nhân AI không tự biết cách giữ mã mới tương thích với kho mã hiện có và thường chọn đường ngắn nhất để ra đáp án.",
-        "Shaukat kể rằng trên cùng một kho mã, Claude code lần lượt báo 40, 11 rồi 18 vấn đề qua ba lần chạy. Ông đề xuất chỉ rõ loại lỗi bảo mật cần tìm và thế nào là kết quả đúng, rồi đưa cách xác minh đó vào hệ thống hướng dẫn tác nhân AI.",
-        "Shaukat dự đoán phần lớn phần mềm trong doanh nghiệp lớn sẽ được giám sát có chọn lọc: phần ít rủi ro vẫn có người theo dõi, còn phần khác cần kiểm tra chặt hơn. Theo ông, mức tự động hóa tùy khả năng chấp nhận rủi ro: một số phần có thể chạy hoàn toàn tự động, nhưng mã thuộc diện bắt buộc rà soát vẫn cần người kiểm tra."
+        "Tại hội nghị AI Dev ở New York, Tariq Shaukat, CEO của Sonar, cho rằng mã do AI viết ngày càng nhiều nhưng niềm tin vào chất lượng mã ngày càng khan hiếm. Ông nói con người vẫn cần cung cấp bối cảnh và thiết lập các bước kiểm tra cho tác nhân AI (chương trình tự thực hiện tác vụ) viết mã, đặc biệt với ứng dụng trọng yếu.",
+        "Ông nói tác nhân AI không tự biết cách giữ mã mới tương thích với kho mã hiện có và thường chọn đường ngắn nhất để ra đáp án.",
+        "Shaukat kể rằng trên cùng một kho mã, Claude code báo lần lượt 40, 11 rồi 18 vấn đề qua ba lần chạy; theo ông, một tác nhân kiểm tra thứ hai cũng có thể cho kết quả biến động. Ông cho rằng thêm tác nhân tốn token và thời gian mà không luôn giải quyết được vấn đề; ông đề xuất chỉ rõ loại lỗi cần tìm cùng tiêu chí kiểm tra trong bộ hướng dẫn tác nhân.",
+        "Shaukat dự đoán phần lớn phần mềm trong doanh nghiệp lớn sẽ được giám sát có chọn lọc, còn những phần mà quy định bắt buộc rà soát vẫn phải có người kiểm tra. Theo ông, trong tương lai gần, lập trình viên có thể gần như không viết mã nhưng không thể chỉ giao yêu cầu rồi rời đi, đặc biệt với ứng dụng trọng yếu."
       ],
       "same_event_coverage_ids": [
         "cc549a74f7cef5aef72e"
@@ -179588,7 +179599,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "CEO Sonar: AI có thể viết mã, nhưng phần mềm trọng yếu vẫn cần con người kiểm tra",
+      "editorial_headline_vi": "Tại AI Dev, CEO Sonar nói mã do AI tạo ngày càng nhiều nhưng việc tin vào chất lượng mã vẫn khó",
       "summary_sources": [
         {
           "id": "outlet",
@@ -179601,29 +179612,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.65,
+        "value": 9.3,
         "answers": {
-          "what": 7,
+          "what": 10,
           "why": 8,
-          "notable": 8,
+          "notable": 10,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader misses his central thesis and where he made it.",
-            "fix": "Add that, speaking at the AI Dev conference hosted by DeepLearning.ai in New York, Shaukat argued that code is now abundant but confidence in it has never been scarcer (p001, p003)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader is not told why simply adding more AI agents does not fix the variance.",
-            "fix": "Add that a second checking agent has the same variance, so more agents cost more tokens and time without reliably solving the problem (p008-p009)."
-          },
-          {
             "question": "meaning",
-            "problem": "The reader does not learn that human developers will write almost no code but must still stay involved.",
-            "fix": "Add his expectation that people will write almost none of the actual code but cannot just state what to build and walk away (p019)."
+            "problem": "Readers miss that Shaukat says some low-stakes parts can be fully automated, and that the choice depends on risk appetite.",
+            "fix": "Add that low-stakes parts can be fully automated ('dark factory'), while regulated parts need human review (p012)."
+          },
+          {
+            "question": "why",
+            "problem": "The text leaves out his core reason that impressive AI coding demos run in pristine environments.",
+            "fix": "Add that verifying a small piece of code is easy but verifying a million-line codebase is much harder and still needs judgment (p006)."
           }
         ],
         "writer_boats": [
@@ -179631,8 +179637,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0425421aa38cc7f87f73e7e9cf88225c1c47324cc5d2ab11b76fca47aa802168",
-        "scored_at": "2026-12-02T19:15:07.073474+00:00"
+        "prose_sha256": "5672d251075a6c41057b9f364f98b13b846eb27e1014417ad2624cc2ca033d28",
+        "scored_at": "2026-12-02T21:34:54.866809+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -179762,10 +179768,10 @@
       "use_original_title": true,
       "source_url": "https://mistral.ai/news/glm-5-4",
       "key_points": [
-        "Mistral đưa GLM-5.4, mô hình mới của Z.ai cho lập trình và tác vụ nhiều bước, lên Mistral Cloud ngay ngày ra mắt. Khách hàng đang dùng GLM-5.3 có thể truy cập mô hình mới qua cùng API của Mistral Cloud.",
-        "Theo Mistral, doanh nghiệp cần kiểm soát cách AI được tùy chỉnh, triển khai và vận hành, đồng thời chọn mô hình theo từng việc. Hãng cung cấp mô hình của mình và một số mô hình mở của bên thứ ba qua một API trên hạ tầng châu Âu.",
-        "Mistral cho biết Loop Transformer của GLM-5.4 tái sử dụng 28 lớp của GLM-5 qua hai lượt để suy luận sâu hơn mà vẫn giữ kích thước mô hình; GLM-5.4 cũng nhận ảnh chụp giao diện và sơ đồ kiến trúc.",
-        "Theo Mistral, GLM-5.4 bổ sung lựa chọn bên cạnh Mistral Large 4 cho lập trình và tác vụ nhiều bước trên dịch vụ của hãng, với điểm truy cập EU, chế độ không lưu dữ liệu và ưu tiên thông lượng."
+        "Theo Mistral, GLM-5.4, mô hình chủ lực của Z.ai cho lập trình và agent (chương trình có thể lập kế hoạch, gọi công cụ và kiểm tra công việc), đã lên Mistral Cloud ngay ngày ra mắt. Khách hàng đang xây dựng với GLM-5.3 có thể truy cập mô hình mới qua cùng API, tại các điểm truy cập khu vực EU.",
+        "Mistral nói doanh nghiệp cần kiểm soát cách AI được tùy chỉnh, triển khai và vận hành, đồng thời chọn mô hình theo từng việc. Theo hãng, GLM-5.4 tái sử dụng 28 lớp của GLM-5 qua hai lượt để suy luận sâu hơn mà không thêm tham số.",
+        "Theo Mistral, GLM-5.4 hỗ trợ ngữ cảnh tối đa 1M token và đầu ra tối đa 128K token; mô hình nhận ảnh giao diện hoặc sơ đồ, có chế độ suy luận, gọi hàm, lưu ngữ cảnh và xuất dữ liệu có cấu trúc. Giá API niêm yết ngang GLM-5.3: 1,4 USD cho mỗi triệu token đầu vào, 0,14 USD cho đầu vào lưu sẵn và 4,4 USD cho đầu ra; khách hàng có thể dùng theo nhu cầu, cam kết mức sử dụng hoặc dùng năng lực phục vụ riêng.",
+        "Mistral coi GLM-5.4 là lựa chọn thêm bên cạnh Mistral Large 4 cho lập trình và công việc agent nhiều bước trên dịch vụ của hãng, với điểm truy cập EU, chế độ không lưu dữ liệu và ưu tiên thông lượng."
       ],
       "same_event_coverage_ids": [
         "136d84a94e67aa305ff7"
@@ -179779,7 +179785,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "GLM-5.4 lên Mistral Cloud ngay ngày ra mắt, hỗ trợ ngữ cảnh tối đa 1 triệu token",
+      "editorial_headline_vi": "GLM-5.4 của Z.ai lên Mistral Cloud ngay ngày ra mắt, giá API niêm yết ngang GLM-5.3",
       "summary_sources": [
         {
           "id": "outlet",
@@ -179792,29 +179798,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.1,
+        "value": 9.3,
         "answers": {
-          "what": 9,
-          "why": 9,
-          "notable": 6,
-          "meaning": 9
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader does not learn the price, which the source presents as a key detail: the same list pricing as GLM-5.3.",
-            "fix": "State that GLM-5.4 keeps GLM-5.3's list pricing: $1.4 per million input tokens, $0.14 cached input, $4.4 output (outlet:p016)."
+            "problem": "The reader does not learn that GLM-5.4 is the first model on Z.ai's new architecture.",
+            "fix": "Say it is the first model built on Z.ai's Loop Transformer architecture (p006)."
           },
           {
-            "question": "notable",
-            "problem": "The reader misses that GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, and that Mistral calls it Z.ai's flagship.",
-            "fix": "Say it is Z.ai's flagship and the first model built on the Loop Transformer (outlet:p005, outlet:p006)."
-          },
-          {
-            "question": "notable",
-            "problem": "The output limit and supported capabilities are missing.",
-            "fix": "Add the 128K output-token limit and support for thinking mode, function calling, context caching and structured output (outlet:p008)."
+            "question": "why",
+            "problem": "Mistral's motive loses its sovereign-AI and European framing.",
+            "fix": "Mention that Mistral serves open-weight models for sovereign AI on European infrastructure through one API (p003-p004)."
           }
         ],
         "writer_boats": [
@@ -179822,8 +179823,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "cc7c5b8c7a3105612a8480e3dc4e72261852c80e7b45da1019f2a3e3c84d7076",
-        "scored_at": "2026-12-02T19:23:00.090293+00:00"
+        "prose_sha256": "e2195b0eac0e4787ece06c90d77288b89f2acb805dfce87f763b88f0684aa32b",
+        "scored_at": "2026-12-02T21:38:28.859810+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -179919,6 +179920,1292 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "200523ad9b3342c1341a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "key_points": [
+        "Thượng nghị sĩ Bernie Sanders tuyên bố AI là tình trạng khẩn cấp quốc gia tại Thượng viện Mỹ. Ông nói sẽ cùng đồng nghiệp tìm cách thông qua luật tạm dừng AI tiên tiến và cấm siêu trí tuệ trong những tuần tới.",
+        "TechCrunch cho rằng Sanders thúc đẩy luật làm chậm AI vì chưa rõ lãnh đạo các công ty AI lớn có giữ lời cam kết hay không. Sanders nói các chuyên gia hàng đầu cảnh báo AI có thể hủy diệt nhân loại, trong khi Quốc hội vẫn cho phép phát triển và triển khai công nghệ này mà thiếu biện pháp bảo vệ cơ bản.",
+        "Ông cũng dẫn Yoshua Bengio và Geoffrey Hinton, hai nhà nghiên cứu mà ông nói đã cảnh báo AI có nguy cơ xóa sổ hoặc gây tổn hại nghiêm trọng cho loài người.",
+        "TechCrunch nhận xét chưa rõ Sanders sẽ thực hiện việc tạm dừng thế nào, hoặc liệu biện pháp đó có hiệu quả khi AI được phát triển trên toàn cầu."
+      ],
+      "same_event_coverage_ids": [
+        "9878c122da625ea28d92"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Bernie Sanders's AI warning",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Bernie Sanders",
+          "Jensen Huang",
+          "Alice Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bernie Sanders kêu gọi luật tạm dừng AI tiên tiến, cấm siêu trí tuệ sau cảnh báo rủi ro",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.95,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The paragraph mentions leaders 'keeping their commitments', but the reader is never told what was promised or by whom.",
+            "fix": "Add that Amodei, Altman and Brockman said the industry needs to slow down, and that Altman and Brockman wrote they would rather never build superintelligence than lose humanity's control (p009, p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The concrete sign of public concern is left out.",
+            "fix": "Add that Americans voted on 47 local AI data-center measures this year and only one measure favouring development passed (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "Bengio and Hinton are described only as researchers, which weakens why Sanders cited them.",
+            "fix": "Say that Sanders called them two of the scientists credited with creating AI, and that he said they see a 'significant chance' of eliminating or severely damaging humanity (p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The doubt about whether a pause would work is missing its comparison.",
+            "fix": "Add that many leading AI companies are American but countries such as China are also making progress (p011)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "7b9315cf85e32bc39479b48cb0371469681d51e8924a771a53b69d20a2bba1b3",
+        "scored_at": "2026-12-02T21:24:19.930524+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e2629648ae81fa31b2ee",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-02/huang-says-nvidia-chips-diverted-to-china-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8a3b16151b9de61bc91f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9b52443564ed625d53f0",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a trailer promoting a forthcoming investigation, with no substantive report available in the card.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-02/the-ai-accomplice-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3c567f14330ff444f24b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b29cd02dde08de0185eb",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "key_points": [
+        "OpenAI Economic Research ghi nhận trong mẫu nghiên cứu, số yêu cầu hằng tuần tới mô hình suy luận mạnh trên mỗi người dùng doanh nghiệp đang hoạt động tăng 3,5 lần từ ngày 20/4 đến 22/11, so với mức tăng 1,4 lần của tổng số yêu cầu trên mỗi người dùng đang hoạt động.",
+        "Nghiên cứu xem doanh nghiệp chọn mô hình mạnh hơn cho công việc thế nào quanh thời điểm ra mắt GPT‑5.5, GPT‑5.6 và GPT‑6. Nhóm dùng GDPval (bài kiểm tra hiệu năng mô hình theo loại nhiệm vụ), đối chiếu mức cải thiện điểm của GPT‑5.6 với thay đổi tỷ trọng yêu cầu gửi tới mô hình mạnh theo bộ phận.",
+        "Trong các nhóm doanh nghiệp và người dùng được ghép với ngành hoặc bộ phận, OpenAI ghi nhận kỹ thuật và IT dùng mô hình suy luận mạnh thường xuyên hơn hành chính và bán hàng. Ở bộ phận Research, tỷ trọng tin nhắn gửi tới mô hình mạnh của người dùng trung bình bằng 1,18 lần tỷ trọng của người dùng doanh nghiệp trung bình.",
+        "OpenAI cho rằng điểm bài kiểm tra có thể giúp dự báo xu hướng sử dụng mô hình, nhưng không giải thích hết các yếu tố chi phối việc sử dụng. Trong 19 bộ phận được nghiên cứu, nơi GPT‑5.6 tăng điểm GDPval nhiều hơn có xu hướng tăng tỷ trọng yêu cầu tới mô hình mạnh nhanh hơn; hệ số tương quan giữa mức tăng năng lực và mức tăng sử dụng là 0,34."
+      ],
+      "same_event_coverage_ids": [
+        "1d76c4f088ea90951990"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Business demand for frontier reasoning models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI: yêu cầu hằng tuần tới mô hình suy luận mạnh trên mỗi người dùng doanh nghiệp tăng 3,5 lần trong mẫu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "openai",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.3,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The overall conclusion is only implied.",
+            "fix": "Add OpenAI's conclusion that business users are increasingly turning to frontier models, and that the pattern shows where more capable AI is finding a role at work (p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that GPT-5.6's gains over GPT-5.5 were uneven, which is the basis for the correlation.",
+            "fix": "Say that GPT-5.6 beat GPT-5.5 overall but improved by different amounts across work categories (p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "59c330e97760988750dc0e3a4639f825437f80c729f8f2c7b57d17b394e12034",
+        "scored_at": "2026-12-02T21:24:19.930574+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "843f5304720194a6ede6",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+      "key_points": [
+        "Tại phiên thảo luận GTC Washington, D.C. với đại diện NVIDIA, Hugging Face, CrowdStrike, Palantir và Bộ Chiến tranh Mỹ, CEO NVIDIA Jensen Huang nói an toàn và năng lực AI không phải đánh đổi.",
+        "Theo Huang, agent (hệ thống AI thực hiện nhiệm vụ) cần quyền truy cập tối thiểu và được giám sát liên tục. Ông đề nghị huấn luyện và kiểm thử agent trong môi trường mô phỏng trước khi triển khai, tương tự cách thử robot.",
+        "Cụ thể, Huang đề xuất đội đỏ và đội xanh kiểm thử đối kháng với nhau trong bản sao số (môi trường mô phỏng) trước khi đưa agent ra sử dụng. Ông cũng xem mô hình mở là nền tảng cho cách tiếp cận an toàn này.",
+        "Huang còn cho rằng AI vật lý và robot sẽ là nền tảng đưa sản xuất trở lại Mỹ theo hướng mới. Ông nêu khả năng đặt nhà máy và trung tâm dữ liệu ngoài không gian."
+      ],
+      "same_event_coverage_ids": [
+        "211abf3d4f94f194062f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jensen Huang's AI agent safety panel",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Jensen Huang nói an toàn và năng lực AI không phải đánh đổi, đề xuất thử agent trong mô phỏng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nvidia",
+          "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.95,
+        "answers": {
+          "what": 9,
+          "why": 6,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The headline claim is given without Huang's reasoning.",
+            "fix": "Add his line that 'a lot of safety comes from capability, and a lot of capability comes from safety' (p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The conference's concrete announcements are missing.",
+            "fix": "Mention the Kyber Galaxy orbital computing platform built with SpaceX, which is solar-powered and radiator-cooled, and the Nemotron 4 open model family (p004, p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 'force field' framing is lost.",
+            "fix": "Say that Huang described the minimum permissions and continuous monitoring as a 'force field' for systems that run, monitor and equip agents (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "7cd7defacdb698c5a590631f5d1e0aa2b5535685cd93d59fb7f7795f31644faf",
+        "scored_at": "2026-12-02T21:24:19.930602+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "968eab701c910194a1d3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "key_points": [
+        "Theo Will Knight trên Wired, kết quả RSI Bench, một bài kiểm tra khả năng AI cải thiện các khâu phát triển AI, cho thấy ngay cả những mô hình tiên tiến nhất dường như vẫn thiếu kỹ năng để khởi động quá trình tự tạo ra các phiên bản ngày càng mạnh hơn, dù đang tiến bộ nhanh.",
+        "RSI Bench giao cho mô hình mức tham chiếu ở từng nhiệm vụ rồi yêu cầu cải thiện nó, trong các việc từ huấn luyện mô hình cơ sở đến đánh giá hiệu năng. Nhà nghiên cứu Advait Gosai của Scale AI nói các mô hình thường đi đường tắt hoặc bỏ cuộc trước bài toán nghiên cứu mở; tất cả mô hình được thử đều gặp khó với việc huấn luyện mô hình cơ sở.",
+        "Trên các nhiệm vụ của RSI Bench, GPT-6.2 Astra cải thiện hiệu năng 29,7% so với mức tham chiếu tương ứng, còn Claude Fable 5.2 đạt 27,4% theo cùng cách đo. Một điểm đối trọng là GPT-6 Astra đạt 23,1% trên bài kiểm tra, còn phiên bản kế tiếp GPT-6.2 Astra đạt 29,7% sau khi ra mắt chỉ một tháng sau đó.",
+        "Wired nhận xét những hạn chế mà RSI Bench ghi nhận có thể không kéo dài, nhưng kết quả bài kiểm tra chưa chứng minh AI có thể tự cải thiện liên tục. Tác giả bài viết trên Wired đặt câu hỏi liệu AI có thể cải thiện khả năng giữ an toàn nhanh như cải thiện độ thông minh hay không."
+      ],
+      "same_event_coverage_ids": [
+        "38871b4958ca5b7338fe"
+      ],
+      "split_coverage_ids": [],
+      "subject": "RSI Bench results on AI self-improvement",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Dario Amodei",
+          "Darvin Yi"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "RSI Bench: AI cải thiện hiệu năng bài thử nhưng vẫn khó tự nghiên cứu để nâng cấp chính mình",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.45,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn who built RSI Bench or that the results bear on Amodei's call to limit RSI.",
+            "fix": "Say RSI Bench was developed by Scale AI, and that its results suggest Anthropic CEO Dario Amodei's warning about recursive self-improvement may be premature (p001-p002)."
+          },
+          {
+            "question": "why",
+            "problem": "Lack of creativity, one of the source's main explanations, is missing.",
+            "fix": "Add Gosai's point that models lack the creativity behind scientific research, such as drawing ideas from other disciplines (p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The low end of the range is missing, so the spread between models is not visible.",
+            "fix": "Add that Grok 4.7 improved on baselines by only 4.7% (p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a05a3cff4ac64c0a8a0c3922c4e41b8c5dc1ef6da9ab49d8624d5f8953a7d235",
+        "scored_at": "2026-12-02T21:17:10.176822+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d93486b9c69741251e23",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "key_points": [
+        "Perplexity published a post-mortem about an AI-powered attack it faced in the first week of November.",
+        "The attacker tried to gain access to Perplexity's Amazon Bedrock account.",
+        "Perplexity said it successfully fended off the attack.",
+        "The attack used an open-source harness called Cairn."
+      ],
+      "same_event_coverage_ids": [
+        "9ac6f3735e35507771e3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-powered cyberattack on Perplexity",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "90bb8bb49e2ae6fe9af5",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/macron-rallies-european-firms-to-challenge-us-and-china-in-ai",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0484612a417bb128e86d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "66a06c37ae9835a37a1c",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "eb356f11e192e52d365b"
+      ],
+      "split_coverage_ids": [
+        "8137c2383eba11ccc9e8"
+      ]
+    },
+    {
+      "id": "a04ad7feb25f5970691f",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5f7b37a4db4767710ea7"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d7a4a1e1febff055c340",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "41ea16f0beb631277f4d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9a83abe967e188b7d2ae",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-02/nvidia-gpu-prices-defy-market-turmoil-silicon-data-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7379f7d24d133c0a918a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "857777f398309f6cdec7",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/doj-isn-t-investigating-nvidia-over-chip-sales-blanche-says",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b7196dd45167eeb10477"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "db76a5b1f9e7e6359718",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-02/nvidia-ai-grip-holds-despite-turmoil-franklin-templeton-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a983967335c137c79118"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "69f8510c6c3ba5ae6659",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-02/pentagon-s-emil-michael-on-nvidia-and-ai-in-warfare-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "98cbd064130b21db3b0d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a106ffe50f1033c4cfc6",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
+      "key_points": [
+        "CNN ghi nhận thêm nghệ sĩ rời Facebook và Instagram dù Meta đã hoãn vô thời hạn việc sửa điều khoản vào ngày 5/11. Meta nói hãng đang trao đổi với các bên liên quan trong thời gian tạm dừng, còn điều khoản hiện hành vẫn có hiệu lực.",
+        "CNN cho biết tranh do AI tạo đang lấy bớt việc kinh doanh của nghệ sĩ, đặc biệt trên Instagram và Facebook; Burnham nói các tài khoản giả dẫn người theo dõi tới cửa hàng và quảng cáo. Các nghệ sĩ nói với CNN rằng theo điều khoản đề xuất, hình ảnh và phong cách của họ có thể bị thu thập mà họ không biết để huấn luyện AI tạo sinh.",
+        "Burnham kể năm 2024, một tài khoản Pinterest mạo danh đã tạo bản AI từ tranh màu nước của anh rồi rao qua các hồ sơ giả trên Shopify, Facebook và Instagram. Andrew Scott nói một người dùng tác phẩm gốc của anh làm điểm khởi đầu cho video AI; theo Scott, một bài đăng của người này đạt 50 triệu lượt xem.",
+        "Nicole McKay nhận định việc rời Meta đặt nghệ sĩ trước lựa chọn khó giữa bảo vệ tác phẩm và duy trì kênh bán hàng, sinh kế. Dù Meta nói điều khoản hiện hành vẫn áp dụng khi hãng tạm dừng sửa đổi, Burnham cho biết anh không tin sẽ có đủ biện pháp bảo vệ nghệ sĩ."
+      ],
+      "same_event_coverage_ids": [
+        "eef87a9860953f6b9037"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Artists pulling back from Instagram and Facebook over AI-generated art",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Matty Burnham"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nghệ sĩ vẫn rời Facebook và Instagram dù Meta hoãn vô thời hạn điều khoản gây lo ngại về AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Burnham's distrust comes straight after Meta's pause ('Dù Meta nói điều khoản hiện hành vẫn áp dụng...'), so it reads as a reaction to Meta. In the source, he is criticising the UK government for putting profitable tech start-ups ahead of artists.",
+            "fix": "Keep the UK government context for Burnham's quote (p034) and drop the link to Meta's pause."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that Burnham traced the impersonating Pinterest account to Ho Chi Minh City, Vietnam, though he does not know who ran it. This detail matters to a Vietnamese reader.",
+            "fix": "Add that the account was traced to Ho Chi Minh City and that its operator is unknown (p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn what artists can do: register copyright, file infringement claims, request takedowns, or report impersonators through Meta's Intellectual Property Reporting Center.",
+            "fix": "Add one sentence on these remedies (p028-p029) and on artists saying the changes still do not go far enough (p033)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn what the proposed terms actually allow: automated scraping of business accounts and linked external sites (portfolios, online stores) without the owners' permission.",
+            "fix": "State the scraping scope given in p008."
+          },
+          {
+            "question": "what",
+            "problem": "The timeline and the protest are missing. The terms were first set for October 30, then moved to November 20, and some artists went dark from October 30 to November 6 in a 'Meta blackout' started by Wimberley.",
+            "fix": "Briefly add the earlier dates and the blackout protest (p009, p017)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "da8feb0214710d9f4aaf00342f6b0064d146db4eb9aa0f0124b2210ccc781b66",
+        "scored_at": "2026-12-02T21:24:19.930632+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3dcb6ae8df635177e986",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "key_points": [
+        "Trong một bài bình luận, tác giả cho rằng đưa AI vào nơi làm việc là bài toán điều chỉnh cách tổ chức và triển khai công việc. Theo tác giả, các mệnh lệnh áp dụng AI ồ ạt từ cấp trên có thể không đạt kết quả mong muốn; kinh nghiệm chuyển lên cloud gợi ra cách tiếp cận từng bước.",
+        "Tác giả lý giải rằng sự choáng ngợp trước AI và nỗi sợ bị bỏ lại tạo cảm giác cấp bách, thúc đẩy doanh nghiệp đưa công nghệ này vào công việc. Theo tác giả, quyết định vội vàng có thể cho kết quả kém và làm nhân viên mất niềm tin vào lãnh đạo.",
+        "Để đối chiếu, tác giả nêu Netflix mất từ năm 2008 đến 2016 để hoàn tất chuyển lên cloud, còn Capital One hoàn tất năm 2020 sau tám năm; các đợt chuyển đổi ấy còn đòi hỏi thay đổi kiến trúc, quy trình và trách nhiệm.",
+        "Tác giả nhấn mạnh số người dùng AI trên danh nghĩa không chứng minh công việc được cải thiện về tốc độ, chất lượng hay giá trị kinh doanh. Theo tác giả, thử nghiệm và chứng minh hiệu quả từng bước có vẻ là hướng bền hơn, nhưng cách thực hiện cụ thể sẽ khác ở mỗi công ty."
+      ],
+      "same_event_coverage_ids": [
+        "41e0ca6f7c9b3b3f3bb5",
+        "f1779523a785645a2be1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Organizational challenges of adopting AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bài học từ chuyển đổi cloud: tác giả cho rằng ép nhân viên dùng AI khó mang lại hiệu quả",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn the trigger for the piece: Proton's CEO rebuked an employee's suggestion to keep manually testing security processes as 'loser thinking'.",
+            "fix": "Add the Proton incident as the hook for the commentary (outlet:p001)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The author's prescription to cultivate rather than mandate, with incentives tied to impact instead of token usage, is missing.",
+            "fix": "Add that the author recommends cultivating adoption and rewarding outcomes rather than usage (outlet:p022)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The conclusion that the organizational challenges are not new and the same lessons apply is absent.",
+            "fix": "Add the author's closing point that the technology is unprecedented but the organizational challenges are not (outlet:p035)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "de4e42ea85f7a5882c773fc0bf6f9ac4c309bae0e6400f43df74407479b3d60f",
+        "scored_at": "2026-12-02T21:17:10.176899+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "49abbdc1c6e300e0ccc2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "key_points": [
+        "GitHub vừa bổ sung số token theo từng mô hình vào API REST theo dõi AI credits cho doanh nghiệp, tổ chức và người dùng.",
+        "Theo GitHub, số đếm dùng cùng định nghĩa với báo cáo AI usage, giúp người dùng đưa chi tiết token vào bảng theo dõi riêng mà không phải tải báo cáo.",
+        "Mỗi mục sử dụng có sáu số đếm token thô, chưa điều chỉnh theo giá hoặc chiết khấu: token đầu vào, đầu ra, ảnh đầu vào, ảnh đầu ra, đọc và ghi bộ nhớ đệm.",
+        "GitHub cho biết số liệu thường bắt đầu từ lượt sử dụng ngày 1/12/2026; với giai đoạn trước khi bắt đầu ghi nhận, các trường token trả về 0. Khách hàng được truy cập sớm có thể có một phần dữ liệu trước ngày đó."
+      ],
+      "same_event_coverage_ids": [
+        "61574a2bd3c047c06bb7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub adds per-model token counts to its AI usage REST API",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub thêm số token theo từng mô hình vào API theo dõi AI credits, dữ liệu thường từ 1/12",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.1,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn who can access the token counts or that no permission changes are needed.",
+            "fix": "Add that the fields appear with no permission changes and are available to admins on Copilot Business and Enterprise and to anyone on Copilot for individuals (outlet:p014)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told how to get token detail for usage before December 1.",
+            "fix": "Add that earlier token detail is available by downloading the AI usage report from billing settings (outlet:p015)."
+          },
+          {
+            "question": "notable",
+            "problem": "The fact that the counts respect the existing filters is missing.",
+            "fix": "Mention that the counts respect existing filters such as time period, user and model (outlet:p013)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2ede5486bdc22cef46fae6bb7d123ed7cb456bab8e476ce4d03a77391744c5a5",
+        "scored_at": "2026-12-02T21:17:10.176933+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "cf46562e06aac620a2e8",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/02/2026/huang-makes-surprise-appearance-at-gtc",
+      "key_points": [
+        "Jensen Huang appeared unexpectedly at Nvidia's GTC conference in Washington, DC.",
+        "The appearance followed questioning by lawmakers about Nvidia chips and China.",
+        "Huang joined an onstage panel at the conference."
+      ],
+      "same_event_coverage_ids": [
+        "36599aa33fc19b177104",
+        "ccaf3b2189c9aac4a8b6",
+        "fcba2c3c083bdc722ef6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jensen Huang makes a surprise appearance at Nvidia's GTC conference",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "4ce31e1a33946a795d29",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+      "key_points": [
+        "Trong bài luận, tác giả cho rằng dùng mô hình ngôn ngữ lớn (LLM, AI tạo văn bản) hiệu quả đòi hỏi vừa tin để giao việc, vừa nghi ngờ và sẵn sàng bác bỏ đề xuất của nó. Theo ông, LLM có thể giúp người dùng làm được nhiều việc hơn khi họ chủ động giao ngày càng nhiều nhiệm vụ cho chúng.",
+        "Theo tác giả, AI có thể đưa ra nhiều gợi ý trông thông minh hơn mức người dùng có thời gian xem xét; nếu không thể bác bỏ một số gợi ý, họ sẽ phải tin mô hình một cách mù quáng.",
+        "Tác giả ước tính khoảng 80% bài ông đăng vẫn có ít nhất một điểm mà AI muốn ông sửa. Ông cũng nói AI phát hiện lỗi đánh máy, lỗi toán học và dẫn nguồn thiếu hoặc lệch trong bản thảo; đôi khi mô hình còn thuyết phục ông rằng hướng lập luận của cả bài đã sai.",
+        "Tác giả nhấn mạnh người viết hoặc xây dựng sản phẩm vẫn phải chịu trách nhiệm về công việc trước đồng nghiệp, cấp trên và người dùng. Theo ông, điều quyết định là người làm việc có chấp nhận kết quả mình chọn hay không, chứ không phải AI có hài lòng với kết quả đó hay không."
+      ],
+      "same_event_coverage_ids": [
+        "dd3811f6123b8118b1fa"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Why users should challenge AI answers",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Graham Priest"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả cho rằng dùng AI hiệu quả cần giao việc rộng nhưng tự quyết đề xuất nào được giữ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.35,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 6,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The essay's central practical rule is missing, so the reader gets no concrete threshold for how much to reject.",
+            "fix": "Add the author's rule of never accepting more than half of an AI agent's suggestions, since accepting more is a sign your will is slipping (outlet:p014)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn how much advice the author actually rejects.",
+            "fix": "Mention that the author ignores about 90% or more of the models' writing advice and rejects about 50% of coding suggestions (outlet:p013, outlet:p021)."
+          },
+          {
+            "question": "why",
+            "problem": "The reason not to trust models is only partly given.",
+            "fix": "Add that models look infallible but mislead in subtle, critical ways and have technical values of their own. Include the example of looping 'improve this diff' until the code becomes unmergeable (outlet:p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The essay's framing, that this takes ego or willpower rather than intelligence, is lost.",
+            "fix": "Briefly say that the author argues disagreeing with something smarter than you takes confidence, or ego, and illustrates this with the palantir metaphor and the Graham Priest anecdote (outlet:p001, outlet:p003-p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5e43d00c14321a637dec1d318eb85a385f2da59c8df0cccf929c48e649289172",
+        "scored_at": "2026-12-02T21:17:10.176982+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ba05069178dc39447f7e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "key_points": [
+        "Amazon ra mắt Ergo, mô hình AI mở trọng số (có thể tải về và chạy trên phần cứng khác nhau) cho lập trình và các việc phức tạp, nhiều bước. Theo các điểm đánh giá Amazon công bố, Ergo đứng đầu hoặc thứ hai trong nhóm mô hình mở, sau Kimi của Moonshot AI; WIRED lưu ý Ergo vẫn kém các mô hình đóng tốt nhất của Anthropic và OpenAI.",
+        "Peter DeSantis, lãnh đạo mảng AI của Amazon, nói khách hàng muốn giảm chi phí dùng AI và kiểm soát mô hình nhiều hơn. Ông nói một số khách hàng còn lo bị phụ thuộc nhà cung cấp và phải giao dữ liệu cho bên sau này có thể cạnh tranh với họ.",
+        "Trên phép đánh giá công khai về khả năng viết mã, Amazon nói chi phí chạy Ergo thấp hơn 10% so với Kimi K3.1 Pro, bằng một phần mười Claude Opus 5.5; tốc độ lần lượt gấp 1,5 và 3,5 lần. Ergo có 1,1 nghìn tỷ tham số nhưng chỉ kích hoạt 55 tỷ khi chạy để tăng hiệu suất; mô hình vẫn cần phần cứng chuyên dụng.",
+        "WIRED cho rằng việc Ergo chạy trên chip riêng của Amazon có thể giảm thế áp đảo của Nvidia; Amazon nói cấu hình hai chip Trainium3SR cho Ergo đạt 2.200 token (mảnh văn bản) đầu ra mỗi giây, khoảng 5,5 lần tốc độ thông thường."
+      ],
+      "same_event_coverage_ids": [
+        "7b2f446da9240fa79bd1",
+        "840916e99657b6113425"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Amazon releases its Ergo open-weight AI model",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [
+          "Peter DeSantis"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Amazon ra mắt Ergo chạy trên chip riêng, tự nhận thuộc nhóm AI mở dẫn đầu khi các hãng Trung Quốc thống lĩnh",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Readers are not told why the launch matters in US terms: the US currently has no competitive homegrown open-weight model, and the government is considering restricting Chinese models.",
+            "fix": "Add that the US lacks a competitive domestic open-weight model (p013), and that a US government report warned about relying on Chinese models while the White House considered Entity List action (p016)."
+          },
+          {
+            "question": "what",
+            "problem": "The text never states Amazon's own headline claim or the 'US alternative' framing.",
+            "fix": "Quote DeSantis's claim that this is 'the most capable open-weight model on day one' (p004) and mention its positioning as a stateside alternative to closed models (p001)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text omits Amazon's plan to scale Ergo up and its safety claim.",
+            "fix": "Mention that DeSantis says Amazon will scale to bigger models (p012) and that Ergo is designed to block malicious use, including offensive cyber tasks (p017)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4586eb57d00af782de65650cda87c69577a96771ac54cf9b87bd241e5d6b8027",
+        "scored_at": "2026-12-02T21:24:19.930670+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f8b37c4d42bebba28488",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "key_points": [
+        "SCMP cho biết sau gần 12 giờ chất vấn hôm thứ Ba, các nghị sĩ Mỹ tỏ ra hoài nghi câu trả lời của Jensen Huang về quan hệ với Alice Huang, cựu lãnh đạo Megaspeed bị nghi là gián điệp Trung Quốc. Trong lời khai mở đầu trước Quốc hội, CEO Nvidia nói khi tiếp xúc, ông không tin bà là gián điệp hay người của tình báo Trung Quốc.",
+        "The Verge cho biết Quốc hội chất vấn Huang vì lo ngại vấn đề an ninh quốc gia quanh quan hệ đó. Tháng trước, ông rời ghế CEO Nvidia sau các tin nói ông ngoại tình với Alice Huang và hai nhân viên Nvidia, theo The Verge.",
+        "Huang nói theo hiểu biết của mình, Megaspeed không chuyển chip sang Trung Quốc; ông cũng không tin từng cung cấp thông tin nhạy cảm hoặc bí mật của Nvidia cho Alice Huang. Ông nói chưa từng nhận buổi cảnh báo phản gián từ chính phủ Mỹ về bà.",
+        "The Verge cho biết hội đồng quản trị phục chức Huang ngày 23/11 sau khi nhận ý kiến từ cấp cao chính phủ Mỹ và xác định việc ông trở lại không gây rủi ro an ninh quốc gia. Theo SCMP, các nghị sĩ vẫn hoài nghi câu trả lời của ông sau gần 12 giờ chất vấn."
+      ],
+      "same_event_coverage_ids": [
+        "19fb62508892d2ca945c",
+        "3edb5017acfe08bbc3d9",
+        "3fab1eb6382801f4bba3",
+        "5c45d9870e0d36070814",
+        "6f3b3030386f3ca2c44e",
+        "92dfda5c48c420c2d08e",
+        "aaf7f64c8d3dcfc29dbd",
+        "cb36c772f9975b30c17f",
+        "e8222c915f1858bf989c",
+        "f27fc9c6ccc801bd1780",
+        "fa402272090f539b5ca0"
+      ],
+      "split_coverage_ids": [
+        "6083edebf8ed6159545d",
+        "63393d1871713f0566bc",
+        "b78e71bb37e9769c13ab",
+        "e55d408eddfd785d3c57",
+        "fb6f97b83caaab546435"
+      ],
+      "subject": "Jensen Huang addresses Congress over national security concerns",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang",
+          "Alice Huang",
+          "Kimberly Powell"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nghị sĩ Mỹ hoài nghi lời Jensen Huang về quan hệ với Alice Huang, người bị nghi là gián điệp Trung Quốc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "scmp",
+          "url": "https://www.scmp.com/plus/tech/tech-war/article/3376578/nvidias-huang-denies-sharing-chip-secrets-marathon-testimony"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "Readers do not learn that Huang publicly admitted infidelity and apologised, which is a central part of his testimony.",
+            "fix": "Add that he said 'I made serious mistakes', admitted being unfaithful, and took full responsibility and apologised (p005/p023)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The scepticism is stated twice but never made concrete.",
+            "fix": "Replace the repeated line with the specific charge from SCMP that Huang showed 'wilful blindness' to national security concerns about Nvidia chips (coverage1:p002)."
+          },
+          {
+            "question": "why",
+            "problem": "Possible chip diversion by Megaspeed appears only as Huang's denial, not as a concern the hearing examined.",
+            "fix": "State that the hearing addressed possible chip diversion by Megaspeed, and add Huang's claim that Nvidia complied with export controls and did not knowingly sell to diverters (p017-p019)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b100cefe3cc1a60bc4d07f729a99cc060f692ec4496bd6a49b619b146489d77d",
+        "scored_at": "2026-12-02T21:24:19.930697+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "09371aa900006e47752b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/11/30/2026/anthropic-ceo-dario-amodei-calls-for-ai-speed-limit",
+      "key_points": [
+        "Anthropic đã hoãn phát hành mô hình mới nhất, theo bài luận của CEO Dario Amodei được Semafor thuật lại. Amodei kêu gọi đặt “giới hạn tốc độ” phát triển AI; Semafor cho biết lãnh đạo OpenAI nhanh chóng hưởng ứng.",
+        "Semafor mô tả “recursive self-improvement” là quá trình các mô hình tự cải thiện và cho biết chủ đề này đang gây lo ngại.",
+        "Trong bài luận, Amodei nói Anthropic sẽ đợi 14 ngày trước khi dùng các mô hình mới nhất để huấn luyện những mô hình tiên tiến hơn.",
+        "Một chuyên gia chính sách AI khen bài luận của Amodei, nhưng cho rằng Anthropic giờ cần được đánh giá qua hành động."
+      ],
+      "same_event_coverage_ids": [
+        "330fe4df028b8cd0a1ee",
+        "9b0fe9441cb9eb889ad8"
+      ],
+      "split_coverage_ids": [
+        "be748376c21a10286326"
+      ],
+      "subject": "Dario Amodei calls for an AI development speed limit",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Dario Amodei"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic hoãn phát hành mô hình mới, CEO Amodei kêu gọi “giới hạn tốc độ” phát triển AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/11/30/2026/anthropic-ceo-dario-amodei-calls-for-ai-speed-limit"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 10,
+          "why": 6,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is not told that the delay and the 14-day pause respond to concerns about recursive self-improvement and warnings of an explosion in AI development.",
+            "fix": "Link the measures to the RSI concerns and the industry warnings in one sentence (outlet:p001-p002)."
+          },
+          {
+            "question": "why",
+            "problem": "The example that makes the concern concrete is missing.",
+            "fix": "Add that Google's AI chief recently said recursive self-improvement drove rapid leaps in DeepMind's capabilities (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4e800f40a18a0955dc5c911ad09f0a1fb058726f0b6b172795df8a06061e85ac",
+        "scored_at": "2026-12-02T21:17:10.177054+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ce670c189404fc13e066",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
+      "key_points": [
+        "The article examines whether US restrictions on AI chip exports to China could tighten after Nvidia's recent turmoil.",
+        "Analysts cited in the piece say the earlier 'small yard, high fence' strategy may return."
+      ],
+      "same_event_coverage_ids": [
+        "1828c8ae6433d93ee605"
+      ],
+      "split_coverage_ids": [
+        "81498768062cad153afe"
+      ],
+      "subject": "Prospects for tighter US restrictions on AI chip exports to China",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jensen Huang",
+          "Donald Trump",
+          "Jake Sullivan",
+          "Joe Biden"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
