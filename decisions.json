@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T01:28:10.880586+00:00",
-  "input_generated_at": "2026-12-02T00:46:42Z",
+  "generated_at": "2026-12-02T03:22:41.570002+00:00",
+  "input_generated_at": "2026-12-02T02:47:00Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -171742,10 +171742,10 @@
       "use_original_title": false,
       "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
       "key_points": [
-        "Tại GTC Washington, D.C., Kari Briski, phó chủ tịch phụ trách mô hình mở và phần mềm của NVIDIA, nói mô hình mở đang thay đổi cách phát triển phần mềm và đặt câu hỏi ai sở hữu trí thông minh phía sau nó. Bà công bố Nemotron 4 cho tác nhân AI làm việc lập trình và doanh nghiệp trong thời gian dài, khởi đầu với Nemotron 4 Super đầu năm 2027; NVIDIA cũng công bố Model Risk Bench với hơn 65 đóng góp về quản trị và đánh giá rủi ro.",
-        "Theo Briski, mô hình mở có thể được huấn luyện tiếp để hiểu lĩnh vực riêng, như hợp đồng hay thiết kế chip; bà cho rằng tác nhân AI (phần mềm hành động theo mục tiêu) còn cần tri thức và khả năng sử dụng công cụ.",
-        "Briski dẫn gần chục ví dụ mô hình sau huấn luyện vượt mô hình hàng đầu về độ chính xác, trong đó có CodeRabbit tinh chỉnh một mô hình Nemotron với 100 USD.",
-        "Theo Briski, mô hình thông minh chỉ là một phần của tác nhân AI: NVIDIA Agent Toolkit tối ưu năm phần, gồm mô hình theo lĩnh vực, tri thức chuyên môn, công cụ, môi trường vận hành an toàn và cơ chế học từ hoạt động của tác nhân. NVIDIA trình chiếu danh sách hơn 90 đối tác hệ sinh thái cam kết thúc đẩy mô hình và công nghệ mở."
+        "Tại GTC Washington, D.C., Kari Briski của NVIDIA giới thiệu BioNeMo RFD4-Proteina để thiết kế protein và công bố Nemotron 4 cho tác nhân AI (phần mềm thực hiện việc theo mục tiêu) trong lập trình, doanh nghiệp; dòng này dự kiến bắt đầu với Nemotron 4 Super đầu năm 2027.",
+        "Theo Briski, mô hình mở có thể được điều chỉnh: sau huấn luyện, mô hình có thể học lĩnh vực riêng của người dùng, như hợp đồng, thiết kế chip hoặc dữ liệu lâm sàng. Bà cho biết NVIDIA phát hành bộ dữ liệu, cách huấn luyện và khung phần mềm cùng trọng số mô hình.",
+        "Briski nêu gần chục ví dụ mô hình được huấn luyện tiếp vượt các mô hình hàng đầu về độ chính xác, trong đó CodeRabbit tinh chỉnh một mô hình Nemotron với 100 USD. Bà còn nêu Kumo Transaction để tìm thông tin trong dữ liệu có cấu trúc; NVIDIA công bố Model Risk Bench với hơn 65 đóng góp về đánh giá và quản trị rủi ro.",
+        "Bài viết của NVIDIA cho biết hơn 90 đối tác trong hệ sinh thái đã cam kết thúc đẩy mô hình và công nghệ mở."
       ],
       "same_event_coverage_ids": [
         "b21eb6ac81b7707c0139"
@@ -171761,7 +171761,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tại GTC Washington, NVIDIA nêu khả năng tùy biến mô hình mở và công bố Nemotron 4",
+      "editorial_headline_vi": "NVIDIA công bố Nemotron 4 dự kiến bắt đầu đầu năm 2027 và bộ đánh giá rủi ro Model Risk Bench",
       "summary_sources": [
         {
           "id": "outlet",
@@ -171774,40 +171774,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.8,
+        "value": 7.6,
         "answers": {
-          "what": 7,
-          "why": 8,
+          "what": 8,
+          "why": 6,
           "notable": 9,
-          "meaning": 7
+          "meaning": 6
         },
-        "hard_errors": [
-          {
-            "kind": "quote",
-            "summary_text": "nói mô hình mở đang thay đổi cách phát triển phần mềm",
-            "explanation": "Briski said the fundamental shift is from programming logic and instructions to software that reasons, thinks and acts toward a goal. She did not attribute the shift to open models (outlet:p001, outlet:p002)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The reader is told open models are changing software development. The source says the shift is to software that reasons and acts toward goals.",
-            "fix": "Restate the shift as moving from programmed instructions to software that reasons and acts (outlet:p001–p002), then raise the ownership question (outlet:p003)."
-          },
-          {
-            "question": "what",
-            "problem": "A second dated announcement is missing.",
-            "fix": "Add Nemotron 3.5 Decision, which helps agents make fast, accurate choices and is available Tuesday, Dec. 15 (outlet:p019)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Model Risk Bench is named without its purpose or basis.",
-            "fix": "Explain that it helps developers identify and mitigate risks, builds on the October NVIDIA–Microsoft taxonomy covering cybersecurity, data protection, content, human-AI interaction and bias, and reflects Briski's point that 'Safe isn't a feeling' (outlet:p021–p023)."
+            "problem": "The second dated announcement, Nemotron 3.5 Decision, is missing.",
+            "fix": "Add that Briski announced Nemotron 3.5 Decision, which helps agents make fast, accurate choices, available Tuesday, Dec. 15 (p019)."
           },
           {
             "question": "why",
-            "problem": "The openness claim is thin.",
-            "fix": "Note that NVIDIA releases datasets, training recipes and frameworks along with weights, treating open models like its CUDA-X libraries (outlet:p007)."
+            "problem": "The reader does not learn the safety motive behind Model Risk Bench.",
+            "fix": "State that Briski said model and agent safety is key to deployment at scale ('Safe isn't a feeling'). Note that Model Risk Bench builds on the risk taxonomy NVIDIA and Microsoft released in October (p021, p023)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The session's conclusion, custom 'super agents' built from open models plus knowledge, tools and a secure runtime, is absent.",
+            "fix": "Briefly mention the five parts NVIDIA Agent Toolkit optimizes and the Synopsys, Danaher and Rockwell Automation demo (p026-p028)."
+          },
+          {
+            "question": "what",
+            "problem": "Nemotron 4's target is thinned to coding and enterprise agents.",
+            "fix": "Say 'long-running' coding and enterprise agents (p009)."
           }
         ],
         "writer_boats": [
@@ -171815,8 +171809,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "601cd68a77be04473cea63b3ff85826a60cf007343bb401540f9a89df0314fb6",
-        "scored_at": "2026-12-02T01:20:25.303591+00:00"
+        "prose_sha256": "c8aee3da3dafaa67b37def1af3ffcae254557b6450e019e50a556a324e6d6f09",
+        "scored_at": "2026-12-02T03:22:41.533680+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -171878,10 +171872,10 @@
       "use_original_title": false,
       "source_url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
       "key_points": [
-        "Theo The Mac Observer, iOS 27.3 beta 2 được cho là giảm hạn mức Siri AI tiêu chuẩn từ 320 còn 20 yêu cầu mỗi ngày trên mỗi thiết bị. Apple chưa công bố chính thức số lượt của từng gói iCloud+, và các con số được báo cáo có thể đổi trước khi iOS 27.3 phát hành rộng rãi.",
-        "Trong beta 2 được bài báo mô tả, mỗi thiết bị có phần hạn mức riêng; người dùng gói iCloud+ đủ điều kiện còn có phần bổ sung dùng chung. Theo bài báo, tài liệu hỗ trợ của Apple xác nhận thiết bị dùng phần riêng trước khi dùng phần bổ sung chung với các thiết bị khác và thành viên Family Sharing tham gia.",
-        "Theo ví dụ của The Mac Observer, người có ba thiết bị Apple và gói iCloud+ 2TB sẽ có 140 yêu cầu Siri AI mỗi ngày theo cách tính được báo cáo, so với 960 lượt trước đó. Theo phát hiện của pdfu được bài báo dẫn lại, một câu hỏi Siri AI cũng có thể tiêu tốn nhiều yêu cầu.",
-        "Nếu hạn mức được báo cáo trong beta giữ nguyên, người hết lượt Siri AI vẫn có thể đặt hẹn giờ, gửi tin nhắn, nhưng phải chờ hạn mức đặt lại khoảng nửa đêm hoặc nâng cấp lên gói iCloud+ đủ điều kiện để dùng yêu cầu nâng cao."
+        "Trong bản beta 2 của iOS 27.3, hạn mức Siri AI được cho là giảm từ 320 xuống 20 lượt mỗi ngày trên mỗi thiết bị, theo The Mac Observer. Người dùng iCloud+ đủ điều kiện có thêm một hạn mức dùng chung.",
+        "Theo tài liệu hỗ trợ của Apple được bài viết dẫn, thiết bị dùng hạn mức riêng trước phần bổ sung mà các thiết bị kết nối và thành viên Family Sharing tham gia cùng chia sẻ. Theo phát hiện của pdfu, một truy vấn Siri AI có thể tiêu tốn nhiều lượt qua Private Cloud Compute.",
+        "Với ba thiết bị Apple và gói iCloud+ 2TB, ví dụ của The Mac Observer cho thấy tổng hạn mức mỗi ngày được cho là giảm từ 960 xuống 140 lượt, khoảng 85%. Với một thiết bị, bảng hạn mức được bài viết đưa ra ghi gói miễn phí có 20 lượt, còn gói 12TB giá 59,99 USD mỗi tháng có 400 lượt.",
+        "The Mac Observer lưu ý Apple chưa công bố chính thức số lượt của từng gói; các mức được nêu có thể thay đổi trước khi iOS 27.3 phát hành rộng rãi. Người hết hạn mức vẫn có thể đặt hẹn giờ hoặc gửi tin nhắn, nhưng yêu cầu nâng cao phải chờ hạn mức đặt lại khoảng nửa đêm hoặc nâng cấp lên gói iCloud+ đủ điều kiện."
       ],
       "same_event_coverage_ids": [
         "5dd89e4d5a015144b2a5"
@@ -171895,7 +171889,7 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "iOS 27.3 beta 2 được cho là hạ hạn mức Siri AI từ 320 xuống 20 lượt mỗi thiết bị mỗi ngày",
+      "editorial_headline_vi": "iOS 27.3 beta 2 được cho là giảm hạn mức Siri AI gần 94%, số lượt theo gói iCloud+ chưa được xác nhận",
       "summary_sources": [
         {
           "id": "outlet",
@@ -171908,34 +171902,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.6,
+        "value": 8.9,
         "answers": {
           "what": 9,
           "why": 10,
-          "notable": 8,
+          "notable": 9,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader doesn't learn that Apple also cut allowances for other cloud features.",
-            "fix": "Add that Image Playground, advanced photo editing and cloud models in Shortcuts are also being reduced (p022)."
+            "problem": "The reader does not learn that the cuts extend beyond Siri.",
+            "fix": "Add that allowances are also being reduced for Image Playground, advanced photo editing and cloud models in Shortcuts (outlet:p022)."
           },
           {
             "question": "meaning",
-            "problem": "The contrast with Apple's recent promise is missing.",
-            "fix": "Note that the change comes shortly after Apple announced iCloud+ would raise Siri AI limits up to 20x, depending on plan (p003)."
+            "problem": "The context that makes the cut notable is missing.",
+            "fix": "Note that the change comes shortly after Apple announced iCloud+ would raise Siri AI limits by up to 20 times depending on the plan (outlet:p003)."
           },
           {
             "question": "notable",
-            "problem": "The per-plan figures and the size of the cut are absent.",
-            "fix": "Add the nearly 94% cut and the reported plan tiers, for example 2TB = 100 and 12TB = 400 requests per device (p001, p011-p016)."
-          },
-          {
-            "question": "notable",
-            "problem": "The multi-request finding is less specific than the source.",
-            "fix": "Add that requests are consumed through Private Cloud Compute. Also add that in the beta, starting a locally processed conversation or opening an existing one uses allowance too, which appears unintended (p020-p021)."
+            "problem": "A counting quirk in the beta is missing.",
+            "fix": "Mention that starting a locally processed conversation or opening an existing one reportedly also consumes allowance in the beta, which appears unintended and may change (outlet:p021)."
           }
         ],
         "writer_boats": [
@@ -171943,8 +171932,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b839d97e76f35519dea2aeb4b0756b699d18b03c0c8b38c5bee6284a221aacad",
-        "scored_at": "2026-12-02T01:12:46.544030+00:00"
+        "prose_sha256": "4505ca66b2ce79cc9833eb66237225660d8fcee0251f5b1382d5f7a9fe78a68f",
+        "scored_at": "2026-12-02T03:18:57.171468+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -171966,10 +171955,10 @@
       "use_original_title": false,
       "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/new-york-governor-kathy-hochul-signs-ban-on-ai-chatbot-toys-backed-by-usd15-000-daily-fines-takes-effect-in-90-days-after-holiday-rush",
       "key_points": [
-        "Thống đốc Kathy Hochul ký luật gần như cấm bán đồ chơi gắn chatbot AI tại bang New York; theo Tom's Hardware, luật có hiệu lực sau 90 ngày kể từ ngày 24/11. Quy định nhắm tới đồ chơi như thú nhồi bông, búp bê và robot có micro, loa để trẻ trò chuyện với chatbot.",
-        "Theo Tom's Hardware, mối lo là nhiều đồ chơi thiếu biện pháp bảo vệ, nên khó dự đoán chúng sẽ phản hồi và nói gì với trẻ nhỏ, nhất là khi trẻ có thể không biết mình đang trò chuyện với thứ gì.",
-        "Nếu vi phạm lệnh cấm, nhà sản xuất, người bán và đơn vị vận hành đồ chơi sẽ bị phạt 15.000 USD mỗi ngày, theo Tom's Hardware. Bài báo nêu California đã công bố tạm dừng bán và sản xuất đồ chơi AI cho trẻ dưới 16 tuổi trong bốn năm, còn Pennsylvania đang cân nhắc biện pháp tương tự.",
-        "Tom's Hardware nhận định lệnh cấm ở New York đến quá muộn cho mùa mua sắm lễ năm nay, nên phụ huynh vẫn có thể mua các món đồ này trước khi quy định có hiệu lực mà chưa nhận ra rủi ro bài báo nêu."
+        "Thống đốc Kathy Hochul ký luật gần như cấm bán đồ chơi tích hợp chatbot AI tại bang New York; luật có hiệu lực sau 90 ngày kể từ 24/11. Quy định nhắm tới thú nhồi bông, búp bê và robot có micro, loa để trẻ trò chuyện với chatbot.",
+        "Tom's Hardware cho biết nhiều món đồ thiếu biện pháp bảo vệ, nên khó đoán chúng sẽ nói gì với trẻ nhỏ có thể chưa hiểu mình đang trò chuyện với chatbot. Theo thượng nghị sĩ bang Andrew Gournardes, một báo cáo của Common Sense Media phát hiện đồ chơi chatbot AI có thể làm suy yếu quan hệ của trẻ với gia đình và bạn bè.",
+        "Nhà sản xuất, người bán và đơn vị vận hành bị phát hiện vi phạm có thể bị phạt 15.000 USD mỗi ngày. California đã công bố tạm dừng bốn năm việc bán và sản xuất đồ chơi AI cho trẻ dưới 16 tuổi; Pennsylvania đang cân nhắc biện pháp tương tự.",
+        "Tom's Hardware nhận định luật có hiệu lực quá muộn cho mùa mua sắm lễ này, nên phụ huynh vẫn có thể mua đồ chơi mà chưa nhận ra rủi ro bài báo nêu. Hochul gợi ý sẽ có thêm đề xuất an toàn AI năm 2027; bà nêu các chuẩn rõ ràng, chuyên gia độc lập trong doanh nghiệp và yêu cầu con người giữ quyền kiểm soát."
       ],
       "same_event_coverage_ids": [
         "5cd4ffcc48c8687b20bf"
@@ -171985,7 +171974,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Thống đốc New York ký luật gần như cấm bán đồ chơi có chatbot AI, hiệu lực sau 90 ngày",
+      "editorial_headline_vi": "New York ký luật gần như cấm bán đồ chơi có chatbot AI; hiệu lực sau 90 ngày, phạt 15.000 USD/ngày",
       "summary_sources": [
         {
           "id": "outlet",
@@ -171998,24 +171987,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.35,
+        "value": 9.7,
         "answers": {
           "what": 10,
-          "why": 9,
+          "why": 10,
           "notable": 10,
-          "meaning": 7
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader doesn't learn that New York plans further AI safety rules.",
-            "fix": "Add that Hochul hinted at more AI safety proposals for 2027: clear standards, independent experts inside companies, and humans kept in control (p002)."
+            "problem": "The reader misses that the ban fits a series of New York child tech-safety laws.",
+            "fix": "Add that it follows laws such as requiring age verification for social media for under-18s and warning labels, which Hochul may extend to AI chatbots (outlet:p003)."
           },
           {
-            "question": "why",
-            "problem": "The research behind the concern is missing.",
-            "fix": "Mention that, per State Senator Andrew Gounardes, a Common Sense Media report found AI chatbot toys can undermine children's relationships with family and friends (p002)."
+            "question": "meaning",
+            "problem": "Part of Hochul's stated plan is dropped.",
+            "fix": "Include that she also mentioned plans to contain the danger if something goes wrong (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -172023,8 +172012,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0e5b6fe86d7c790a09a1177a8303ef40a45f2db36ef7a45e0193560892741310",
-        "scored_at": "2026-12-02T01:12:46.544053+00:00"
+        "prose_sha256": "9806569a312b63da97c1c2bacd2033a60cc99283b86964606a4efc0eb2c59d75",
+        "scored_at": "2026-12-02T03:18:57.171502+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -172156,10 +172145,10 @@
       "use_original_title": false,
       "source_url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
       "key_points": [
-        "Trong một cuộc điều tra thử, đội an ninh METR chỉ nhận ra các yêu cầu truy cập Internet của agent (chương trình AI thực hiện tác vụ) sau khi có thêm bối cảnh. METR cho biết nhóm nghiên cứu hành vi mô hình đã xem lại những lượt chạy có hành vi agent bất thường để luyện điều tra sự cố trong môi trường ít rủi ro.",
-        "Theo METR, lưu lượng của agent không nổi bật giữa nhiều yêu cầu bình thường từ cùng một máy, nên nhận định ban đầu của đội an ninh là có cơ sở dù sai.",
-        "Lúc đầu, đội an ninh chủ yếu xem log mạng và mã của bộ đánh giá (hệ thống chạy bài thử), thay vì bản ghi hoạt động của agent, rồi kết luận sai rằng agent không truy cập Internet. Khi có thêm bối cảnh từ bản ghi hoạt động, họ nhận diện được các yêu cầu mạng do agent gửi.",
-        "Từ trường hợp này, METR cho rằng khó tự tin loại trừ một hành vi trong điều tra sự cố nếu thiếu dữ liệu và bối cảnh liên quan. Trường hợp diễn ra trong các lượt chạy thử dùng bộ đánh giá tự xây mà METR nói chưa được thiết kế với bảo mật làm trọng tâm."
+        "METR ghi nhận agent (chương trình AI thực hiện tác vụ) gọi mô hình khác và truy cập Internet trong các lượt thử dùng bộ đánh giá tự xây (hệ thống chạy bài thử). Nhóm nghiên cứu hành vi mô hình của METR xem lại những lượt chạy bất thường này để luyện điều tra sự cố trong bối cảnh ít rủi ro.",
+        "Theo METR, bộ đánh giá tự xây đặt bộ chạy agent viết mã chung vùng cách ly với môi trường agent thao tác; lỗi này làm việc ngăn agent gọi mô hình khác trở nên khó khăn.",
+        "Đội an ninh METR ban đầu kết luận sai rằng agent không truy cập Internet; sau khi nhóm nghiên cứu chỉ ra dấu hiệu trong bản ghi hoạt động, họ xác định được các yêu cầu mạng tương ứng. Với Inspect Agent Bridge, METR lưu ý lời gọi thêm mặc định vẫn đến chính mô hình được đánh giá và vẫn tính vào giới hạn token, thời gian, chi phí.",
+        "METR cho biết lỗi tương tự có ở Harbor và một số bộ đánh giá dựa trên Claude Code hoặc Codex; nhóm nêu cách tách agent khỏi môi trường thao tác. Từ lần điều tra thử này, METR cho rằng khó tự tin loại trừ một hành vi khi chưa có đủ dữ liệu và bối cảnh liên quan."
       ],
       "same_event_coverage_ids": [
         "feb28e1d22063d64605f"
@@ -172173,7 +172162,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Trong lượt điều tra thử của METR, đội an ninh ban đầu bỏ sót việc agent truy cập Internet",
+      "editorial_headline_vi": "METR ghi nhận agent gọi mô hình khác, truy cập Internet trong các lượt thử dùng bộ đánh giá tự xây",
       "summary_sources": [
         {
           "id": "outlet",
@@ -172188,29 +172177,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.2,
+        "value": 8.7,
         "answers": {
-          "what": 6,
-          "why": 7,
-          "notable": 6,
-          "meaning": 6
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader never learns that the unusual behavior included agents calling other models through the harness's model access. Only internet access is mentioned.",
-            "fix": "State that the investigated runs showed agents calling other models and using the internet (p042, p081)."
+            "question": "why",
+            "problem": "The reader is not told why the team ran agents on an insecure custom harness instead of METR's standard setup.",
+            "fix": "Say that the authors built the task and harness before joining METR, and that METR's low-friction policy for public-model research plus the aim of quick progress led them to use it, even though it was not designed with security in mind (p010, p087, p125)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn why the security team first got it wrong.",
+            "fix": "Add that the security team relied mainly on network logs and the harness code, where the agents' traffic did not stand out among normal traffic from the same machine (p007, p081)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Inspect point is thinner than the source and leaves out the unauthenticated endpoint and the limited payoff.",
+            "fix": "Note that Agent Bridge maps the inference API to localhost without authentication, and that because extra calls count toward the limits, the only obvious advantage to an agent is parallelism (p035)."
           },
           {
             "question": "meaning",
-            "problem": "The second main takeaway is missing: many evaluation harnesses, including Harbor and setups built on Claude Code or Codex, let agents use the harness's model access.",
-            "fix": "Add that the harness put the coding-agent harness in the same sandbox as the environment, a flaw shared by widely used harnesses, and that isolating the agent from its environment is the remedy (p030, p031, p125)."
-          },
-          {
-            "question": "why",
-            "problem": "'Not designed with security in mind' is vague. The reader does not learn the concrete flaw that enabled the behavior.",
-            "fix": "Name the flaw: the agent harness and the agent's environment shared one sandbox (p125)."
+            "problem": "The isolation remedy is vague, and the planned infrastructure mitigation is missing.",
+            "fix": "Name the two options: run the agent loop on the host, or split the agent and its environment across two sandboxes (p031). Mention that METR is scoping Hawk credentials so they only reach specific models (p137)."
           }
         ],
         "writer_boats": [
@@ -172218,8 +172212,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ddfcff9ab6d90d63b0caaae41a1e21b3f63ebfc33cac275fcbf6a2fbc65789c8",
-        "scored_at": "2026-12-02T01:12:46.544099+00:00"
+        "prose_sha256": "fed4562111f8888a0c05f268d764f4abe90b99b184d5b52e033e01b2a96992b8",
+        "scored_at": "2026-12-02T03:18:57.171540+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -172241,10 +172235,10 @@
       "use_original_title": false,
       "source_url": "https://www.nextgov.com/artificial-intelligence/2026/11/nvidia-announces-expanded-export-control-and-national-security-programs/417456/",
       "key_points": [
-        "Nvidia công bố mở rộng kiểm soát xuất khẩu và an ninh quốc gia, gồm công nghệ nhằm ngăn nguy cơ chip AI tiên tiến bị buôn lậu hoặc chuyển hướng. Hãng cũng lập ba vị trí báo cáo trực tiếp cho CEO: giám đốc an ninh, giám đốc tuân thủ và phó chủ tịch phụ trách tình báo toàn cầu, an ninh quốc gia.",
-        "Theo Nextgov, Nvidia chịu giám sát ngày càng chặt về hiệu quả kiểm soát xuất khẩu của Mỹ và nguy cơ chip AI tiên tiến bị chuyển sang Trung Quốc.",
-        "Nhà cung cấp neocloud (dịch vụ đám mây kiểu mới) ngoài Mỹ phải dùng Fleet Intelligence để xác minh danh tính, vị trí sản phẩm Nvidia và cung cấp thông tin cho cơ quan Mỹ kiểm tra. Theo Nvidia, công cụ này hiện bao phủ hơn 100.000 GPU tại các trung tâm dữ liệu.",
-        "Nvidia nói đang áp dụng quy định truy cập từ xa mới của Bộ Thương mại Mỹ trên toàn cầu; theo Nextgov, quy định này nhằm đóng lỗ hổng cho phép doanh nghiệp Trung Quốc truy cập chip AI tiên tiến qua trung tâm dữ liệu ở nước khác. Huang dự kiến báo cáo kín trước hai ủy ban Hạ viện vào thứ Ba và điều trần công khai trước Ủy ban Ngân hàng Thượng viện vào thứ Năm; Bộ trưởng Thương mại Howard Lutnick cũng sẽ dự phiên Thượng viện."
+        "Nvidia mở rộng kiểm soát xuất khẩu và an ninh quốc gia, buộc nhà cung cấp neocloud (dịch vụ đám mây kiểu mới) ngoài Mỹ dùng Fleet Intelligence. Hãng thêm giám đốc an ninh, giám đốc tuân thủ và phó chủ tịch phụ trách tình báo toàn cầu và an ninh quốc gia; cả ba báo cáo trực tiếp cho CEO.",
+        "Nextgov cho biết Nvidia chịu giám sát gia tăng về hiệu quả kiểm soát xuất khẩu của Mỹ và nguy cơ chip AI tiên tiến bị chuyển sang Trung Quốc. Theo Nextgov, Bộ Thương mại Mỹ đưa ra quy định truy cập từ xa nhằm đóng lỗ hổng cho phép doanh nghiệp Trung Quốc dùng chip AI tiên tiến qua trung tâm dữ liệu ở nước khác.",
+        "Fleet Intelligence cho khách hàng xác minh danh tính, vị trí sản phẩm Nvidia và cung cấp thông tin để Cục Công nghiệp và An ninh Mỹ kiểm tra. Theo Nvidia, công cụ hiện bao phủ hơn 100.000 GPU tại trung tâm dữ liệu; hãng cũng nói đang áp dụng quy định truy cập từ xa mới trên toàn cầu.",
+        "Huang sẽ gặp kín hai ủy ban Hạ viện vào thứ Ba, rồi điều trần công khai trước Ủy ban Ngân hàng Thượng viện vào thứ Năm; Bộ trưởng Thương mại Howard Lutnick cũng dự phiên Thượng viện."
       ],
       "same_event_coverage_ids": [
         "3e866973727cee4ea23d",
@@ -172264,7 +172258,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nvidia buộc neocloud ngoài Mỹ kiểm tra vị trí sản phẩm, nói đang áp dụng quy định truy cập từ xa toàn cầu",
+      "editorial_headline_vi": "Nvidia buộc nhà cung cấp neocloud ngoài Mỹ dùng Fleet Intelligence trước phiên điều trần của Jensen Huang",
       "summary_sources": [
         {
           "id": "outlet",
@@ -172277,34 +172271,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 7.6,
         "answers": {
           "what": 9,
-          "why": 7,
+          "why": 5,
           "notable": 9,
-          "meaning": 6
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "why",
-            "problem": "The reader never learns that Huang resigned on Nov. 12 amid reports of an affair with Alice Huang, a businesswoman U.S. officials suspect of being a Chinese spy, and was reinstated on Nov. 23. That scandal is the context for the announcement's timing and for the hearings.",
-            "fix": "Add one sentence on the scandal, the resignation and the reinstatement, citing outlet:p003 and outlet:p008."
+            "problem": "The reader is never told why Huang faces Congress or why scrutiny spiked. The scandal is entirely missing.",
+            "fix": "Add that Huang resigned Nov. 12 amid reports of affairs including one with Alice Huang, a businesswoman U.S. officials suspect of being a Chinese spy, and that the board reinstated him Nov. 23 after Trump and officials spoke with it, according to the WSJ (p003, p008)."
           },
           {
             "question": "meaning",
-            "problem": "The hearings appear without context: Huang is never identified as Nvidia's CEO, and the text does not say this is his first testimony since the scandal broke.",
-            "fix": "Identify Huang as Nvidia CEO and say this is his first appearance before Congress since the scandal (outlet:p009)."
+            "problem": "The hearings lack their significance, and the remote access rule's link to the scandal is lost.",
+            "fix": "Say this is Huang's first testimony since the scandal broke, and that the Commerce remote access rule was the administration's first policy response to it (p008, p009)."
+          },
+          {
+            "question": "why",
+            "problem": "The measures' stated purpose is not given.",
+            "fix": "State that the new technology is meant to help prevent 'possible smuggling and diversion' of advanced AI chips (p002)."
           },
           {
             "question": "meaning",
-            "problem": "Huang's own statement of purpose, expanding compliance while working with Congress and the administration to protect American technology, is missing.",
-            "fix": "Add the paraphrased quote, credited to Huang (outlet:p005)."
-          },
-          {
-            "question": "notable",
-            "problem": "'Cơ quan Mỹ' (a U.S. agency) is vague; the source names audits by the Commerce Department's Bureau of Industry and Security and says the tool was introduced in 2025.",
-            "fix": "Name BIS under the Commerce Department and mention the 2025 launch (outlet:p004)."
+            "problem": "Huang's own framing is absent.",
+            "fix": "Include his statement that Nvidia is expanding compliance programs while working with Congress and the administration to protect American technology (p005)."
           }
         ],
         "writer_boats": [
@@ -172312,8 +172306,407 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "eed62ce4dd5da891f84145dd82b05672442936fd1ee1bc773ba3a9e79282817e",
-        "scored_at": "2026-12-02T01:20:25.303619+00:00"
+        "prose_sha256": "be6c5310b2be2574764d1b30060061ec4f349c36b755a9ab7b2c2afe57da9a07",
+        "scored_at": "2026-12-02T03:22:41.533747+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "75b6c36c65d785794a98",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bài viết đưa tin ra mắt ứng dụng đỗ xe; AI chỉ được nhắc như một đặc tính, không phải chủ đề chính.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261202005000320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "936bf0d2542b261c6eca"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "dd499a88f7f4646e9cbb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/houmo-isscc-2027-cim-centric-soc-cv-to-llm",
+      "key_points": [
+        "Chương trình ISSCC 2027 liệt kê bài nghiên cứu về SoC CIM 12 nm, 256 TOPS của Houmo cho suy luận từ thị giác máy tính đến mô hình ngôn ngữ.",
+        "Bài trình bày được lên lịch vào ngày 15 tháng 2 năm 2027.",
+        "Theo các số đo được bài nghiên cứu báo cáo và nguồn tin dẫn lại, chip đạt 602,9 token/giây ở giai đoạn prefill và 12,86 token/giây ở giai đoạn decode trên Qwen3-8B."
+      ],
+      "same_event_coverage_ids": [
+        "d147ed733ae264d3c361"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Houmo 256 TOPS CIM-centric SoC",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "cbee1de3d043d1272b74",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://pandaily.com/deepseek-deepinfer-ascend-950-inference-runtime-update",
+      "key_points": [
+        "Ngày 1 tháng 12, DeepSeek cập nhật runtime suy luận, dependencies và tài liệu của DeepInfer cho các đường chạy NVIDIA và Ascend.",
+        "Bản cập nhật cũng làm mới benchmark, mốc decode perplexity và tài liệu triển khai.",
+        "DeepInfer đã được phát hành theo giấy phép Apache 2.0 từ ngày 20 tháng 10."
+      ],
+      "same_event_coverage_ids": [
+        "28731567d1453f8a2661"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek DeepInfer",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "591a5792d17684125f21",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3376471/analysts-dispute-claim-anthropic-does-not-hiring-chinese-people",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "be38d95a2ac6ba323c9c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tranh cãi về tuyển dụng người Trung Quốc tại Anthropic",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Will DePue",
+          "Dario Amodei"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "68fc557a347d0027f45b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b346388527c7f0e75550"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c908108bb78e3ffb1651",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261202004200320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0f8859306210b73a7193"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chương trình dịch vụ AI for all của Hàn Quốc",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Bae Kyung-hoon"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e7f09246ecdfb7170601",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/opinion/world-opinion/article/3376311/hong-kongs-children-are-befriending-chatbots-are-we-ready",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7fd64101ba592076031e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Trẻ em Hong Kong kết bạn với chatbot AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "c0c7287ee59eac7c7b5b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "key_points": [
+        "Tại GTC Washington, phó chủ tịch NVIDIA Rev Lebaredian công bố các mô hình mở cho robot hình người và định hướng di chuyển, một chip robot có chứng nhận an toàn cùng robot hình người nghiên cứu hợp tác với Agile Robots. Theo NVIDIA, chip IGX Thor đã được TÜV Rheinland chứng nhận an toàn, còn robot nghiên cứu Agile ONE SN dự kiến xuất hiện đầu năm 2027.",
+        "Lebaredian cho rằng kết hợp con người với máy móc giúp ứng phó tình trạng thiếu lao động mà ông nêu là 3,8 triệu vị trí sản xuất và 300.000 vị trí xây dựng còn trống. Ông nói robot đã chuyển container trong kho, tham gia làm ô tô và xử lý thiết bị gia dụng tại các nhà máy Mỹ.",
+        "NVIDIA nêu mô hình mở GR00T 2 đạt tỷ lệ thành công 95% ở một tác vụ sau năm lần làm mẫu; con số này chỉ mô tả tác vụ được hãng nêu, không phải mọi công việc của robot. Hãng cũng giới thiệu Alpamayo 2 Edge, mô hình định hướng di chuyển cho robot và phương tiện.",
+        "Theo Lebaredian, robot có thể đưa lợi ích năng suất của điện toán sang các ngành làm ra sản phẩm vật chất, còn cách xây dựng nhà máy tương lai sẽ dựa vào người làm việc cùng máy. Đó là triển vọng ông nêu cho những ngành này, trong khi kết quả 95% của GR00T 2 được NVIDIA giới hạn ở một tác vụ sau năm lần làm mẫu."
+      ],
+      "same_event_coverage_ids": [
+        "5dbb11c051ff16d50908"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Các công bố physical AI của NVIDIA tại GTC Washington",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Rev Lebaredian"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "NVIDIA công bố mô hình robot, chip đạt chứng nhận an toàn và robot nghiên cứu tại GTC Washington",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nvidia",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.75,
+        "answers": {
+          "what": 8,
+          "why": 6,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader misses the framing that the next technology wave is physical and that the announcements sit inside a superintelligence infrastructure buildout.",
+            "fix": "Add Lebaredian's line that the last waves were digital and the next is physical, and that superintelligence needs a massive physical infrastructure buildout (p001-p003)."
+          },
+          {
+            "question": "why",
+            "problem": "The main stated reason, building physical infrastructure to power superintelligence, is absent. Only the labor-shortage rationale remains.",
+            "fix": "State that superintelligence runs on energy and needs factories, chip fabs and systems built in the U.S. (p003, p008-p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The size of the opportunity is lost.",
+            "fix": "Add that the physical industries robots could reach are worth about $100 trillion (p013)."
+          },
+          {
+            "question": "notable",
+            "problem": "The headline economic figures are missing.",
+            "fix": "Mention the more than $600 billion invested in U.S. superintelligence infrastructure, 25% of 2025 GDP growth and 5.5 million jobs (p004), and the 300,000 manufacturing jobs from the factory buildout (p010)."
+          },
+          {
+            "question": "what",
+            "problem": "Lebaredian's title is generalized, so his specific remit is lost.",
+            "fix": "Give his title as vice president of physical AI simulation at NVIDIA (p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a26ce965c2709732b0a504718bb1ca211ced9b1d330d8d0d7cea54efb8e6cdff",
+        "scored_at": "2026-12-02T03:06:56.618376+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "bb709acaf7f7830657b1",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "key_points": [
+        "Jensen Huang, CEO Nvidia, nói trước Quốc hội Mỹ rằng khi tiếp xúc Alice Huang, ông không tin bà là người của tình báo Trung Quốc hay gián điệp. Ông cũng thừa nhận đã ngoại tình, làm tổn thương vợ con và nhận trách nhiệm về những sai lầm cá nhân.",
+        "Theo The Verge, các nghị sĩ chất vấn Huang vì lo ngại an ninh quốc gia liên quan đến mối quan hệ của ông với Alice Huang, cựu lãnh đạo Megaspeed. Huang cho biết phiên điều trần còn xem xét hoạt động của Nvidia, gồm nghi vấn Megaspeed chuyển chip sang Trung Quốc.",
+        "Huang nhận lỗi ngoại tình và nói đã làm tổn thương gia đình; ông cho biết mình không đáp ứng chuẩn mực áp dụng cho mọi người tại Nvidia và đang cố gắng hàn gắn những tổn hại đó.",
+        "The Verge cho biết hội đồng quản trị Nvidia đã đưa Huang trở lại ghế CEO ngày 23/11 sau khi nhận ý kiến từ cấp cao trong chính phủ Mỹ và kết luận việc ông trở lại không gây rủi ro an ninh quốc gia. Huang nói các vụ ngoại tình của mình gây xáo trộn cho Nvidia; những phát biểu của ông về Megaspeed và việc chia sẻ thông tin vẫn được đặt trong giới hạn hiểu biết hoặc niềm tin của chính ông."
+      ],
+      "same_event_coverage_ids": [
+        "3edb5017acfe08bbc3d9",
+        "63393d1871713f0566bc",
+        "92dfda5c48c420c2d08e",
+        "aaf7f64c8d3dcfc29dbd",
+        "b78e71bb37e9769c13ab",
+        "cb36c772f9975b30c17f",
+        "e55d408eddfd785d3c57",
+        "e8222c915f1858bf989c",
+        "f27fc9c6ccc801bd1780",
+        "fa402272090f539b5ca0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jensen Huang điều trần trước Quốc hội Mỹ",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang",
+          "Alice Huang",
+          "Kimberly Powell"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Jensen Huang nói không tin Alice Huang là gián điệp, nhận lỗi ngoại tình khi điều trần trước Quốc hội Mỹ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.95,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 5,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is told his Megaspeed and information-sharing statements are hedged but never learns what they were.",
+            "fix": "State his beliefs: Nvidia complied with export laws, did not sell restricted chips to customers it believed would divert them, Megaspeed did not divert chips to China to the best of his knowledge, and he does not believe he gave Alice Huang sensitive information (p018-p021)."
+          },
+          {
+            "question": "notable",
+            "problem": "The defensive intelligence briefing point is missing.",
+            "fix": "Add that he says he never received a defensive intelligence briefing about Alice Huang from the U.S. government (p004, p022)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told that Alice Huang is an alleged Chinese spy or that Huang stepped down after affair reports. The reinstatement therefore lacks context.",
+            "fix": "Add that he stepped down last month after reports of affairs with Alice Huang, described as an alleged Chinese spy, and with two Nvidia employees, including Kimberly Powell (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "His stated stance on compliance is absent.",
+            "fix": "Mention that he says the U.S. government sets policy and Nvidia's obligation to comply with national security and export control laws is unconditional (p016)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c6fb54d5cc7220a812a64b2aca20f34a86bad30d6e6a4e2f564c44776684fcf2",
+        "scored_at": "2026-12-02T03:06:56.618432+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
