@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T23:32:18.347507+00:00",
-  "input_generated_at": "2026-12-01T22:46:49Z",
+  "generated_at": "2026-12-02T01:28:10.880586+00:00",
+  "input_generated_at": "2026-12-02T00:46:42Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -170607,10 +170607,10 @@
       "use_original_title": false,
       "source_url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
       "key_points": [
-        "Ian Buck của NVIDIA công bố Kyber Galaxy, hệ thống Vera Rubin NVL72 được thiết kế lại cùng SpaceX để tính toán trên quỹ đạo, dự kiến phóng năm 2027. NVIDIA cũng giới thiệu Space Computing Platform với các thư viện phần mềm cho phép xử lý dữ liệu vệ tinh ngay trên quỹ đạo.",
-        "Buck cho rằng nguồn điện Mặt Trời và chỗ mở rộng trên quỹ đạo có thể tăng năng lực xử lý yêu cầu AI cho người dùng Trái Đất. Theo ông, trung tâm dữ liệu trên quỹ đạo còn có thể xử lý dữ liệu vệ tinh ngay nơi thu thập.",
-        "Để hệ thống vừa tên lửa, NVIDIA và SpaceX thay các khối cáp nặng bằng một bảng mạch nối trung tâm và dùng vật liệu chịu bức xạ, đạt chuẩn không gian; Buck nói thiết kế này không làm giảm hiệu năng. Theo thông tin NVIDIA cung cấp cho The Verge, Kyber Galaxy có thể kết nối 72 GPU Rubin và 36 CPU Vera trong không gian.",
-        "Buck nêu phát hiện cháy rừng sớm là ví dụ về công việc cần xử lý nhanh trên quỹ đạo, đồng thời nói nền tảng này tiết kiệm năng lượng. Ông còn cho rằng máy tính quỹ đạo hoạt động hoàn toàn sạch khi đã ở trong không gian, với điện từ pin Mặt Trời và nhiệt thoát qua bộ tản nhiệt; Kyber Galaxy vẫn đang chờ đợt phóng dự kiến năm 2027."
+        "NVIDIA công bố Kyber Galaxy, hệ thống Vera Rubin NVL72 được hãng cùng SpaceX thiết kế lại cho hoạt động trên quỹ đạo, dự kiến phóng năm 2027. Theo The Verge, NVIDIA nói thiết kế này kết nối 72 GPU Rubin và 36 CPU Vera, giữ mật độ tính toán của máy chủ mặt đất trong không gian chỉ bằng một phần ba.",
+        "Ian Buck nói trung tâm dữ liệu trên quỹ đạo có nguồn điện Mặt Trời và chỗ để mở rộng, nên có thể bổ sung năng lực xử lý yêu cầu AI cho người dùng dưới mặt đất và xử lý dữ liệu vệ tinh ngay nơi thu thập.",
+        "Để hệ thống vừa trong tên lửa, NVIDIA và SpaceX thay bộ cáp nặng của giá máy bằng một bảng mạch nối các bộ phận, theo Buck. Ông cũng giới thiệu nền tảng xử lý dữ liệu vệ tinh trên quỹ đạo, gồm Kyber Galaxy và các thư viện phần mềm mới.",
+        "Buck nói cách xử lý dữ liệu vệ tinh này có thể đẩy nhanh việc phát hiện cháy rừng sớm, khi đám cháy dễ dập hơn. Đó là ứng dụng Buck nêu cho nền tảng mới; Kyber Galaxy vẫn được NVIDIA dự kiến phóng vào năm 2027."
       ],
       "same_event_coverage_ids": [
         "1ece14a125f26cebf728",
@@ -170632,7 +170632,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "NVIDIA cùng SpaceX thiết kế Kyber Galaxy cho quỹ đạo, dự kiến phóng năm 2027",
+      "editorial_headline_vi": "NVIDIA và SpaceX thiết kế Kyber Galaxy kết nối 72 GPU cho quỹ đạo, dự kiến phóng năm 2027",
       "summary_sources": [
         {
           "id": "outlet",
@@ -170651,29 +170651,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.35,
+        "value": 8.7,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 9,
-          "notable": 9,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The reader does not learn that Kyber Galaxy was one of several announcements in the session.",
-            "fix": "Add one sentence listing the other announcements: Foxconn building the first DSX POD containers in Houston, the Vera RTX PRO Server, Groq 3 LPX, the Cerebras partnership and cuPlasma (outlet:p003)."
+            "problem": "The reader is never told who Ian Buck is or where he spoke. He appears in paragraph 2 with no title or setting.",
+            "fix": "Introduce him as NVIDIA's vice president of hyperscale and high-performance computing, speaking at GTC Washington, D.C. (outlet:p001, outlet:p002)."
           },
           {
             "question": "notable",
-            "problem": "The Verge's density claim is missing: the same compute density as ground servers in a package one-third the size.",
-            "fix": "Add the one-third-of-the-space detail, credited to The Verge (coverage1:p002)."
+            "problem": "The text leaves out the space-qualified, radiation-tolerant materials and Buck's claim that the redesign gave up no performance.",
+            "fix": "Add that they used radiation-tolerant, space-qualified materials 'without giving up any performance', according to Buck (outlet:p016)."
           },
           {
             "question": "meaning",
-            "problem": "The broader context Buck gives is missing: $600B in U.S. infrastructure investment this year, and investment so far being 'a drop in the bucket'.",
-            "fix": "Add a short line on this buildout framing (outlet:p004, p022)."
+            "problem": "The platform's name and its libraries are left vague.",
+            "fix": "Name it the NVIDIA Space Computing Platform, with the GeoNeMo, cuGeo and cuRF libraries (outlet:p018)."
           }
         ],
         "writer_boats": [
@@ -170681,8 +170681,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8ad36a598f4b275655b3ea2fdd776e79995c1d10cc11e5f91526c7c291bb8dea",
-        "scored_at": "2026-12-01T23:17:28.470325+00:00"
+        "prose_sha256": "dba38d8a32bb9dd33001970af0c16e6d7da3c732932d3218cd33bdfece7b5ede",
+        "scored_at": "2026-12-02T01:26:50.340992+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -170917,10 +170917,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
       "key_points": [
-        "Sau tin đồn AI của Anthropic đã phá RSA 2048 bit, hãng công bố bốn nghiên cứu: các mô hình của hãng tìm cách tấn công trên lý thuyết một số cấu trúc toán học dùng trong mật mã hậu lượng tử (thiết kế chống máy tính lượng tử tương lai). Anthropic nói kết quả chưa có hệ quả thực tế với hệ thống bảo mật hiện nay; hãng và những người khác cho rằng RSA chưa bị phá.",
-        "The Verge cho biết giới mật mã đã chuyển sang nghiên cứu chuẩn hậu lượng tử vì máy tính lượng tử đủ mạnh về lý thuyết có thể phá mật mã đường cong elliptic truyền thống. Tờ báo lưu ý chưa rõ liệu hoặc khi nào có máy tính lượng tử đủ sức phá mật mã, còn cách tấn công giả định cần quy mô vượt xa hệ thống hiện có và tiêu tốn năng lượng cực lớn.",
-        "Christopher Peikert, giáo sư khoa học máy tính Đại học Michigan và thành viên Cryptography Incident Review Group, nói nếu giới mật mã dùng các cấu trúc này, mức bảo vệ có thể thấp hơn kỳ vọng trước đây.",
-        "Peikert nói kết quả cần được nghiên cứu về bảo mật lâu dài nhưng chưa tạo mối đe dọa trước mắt cho mật mã đang được sử dụng."
+        "Anthropic công bố bốn nghiên cứu mật mã sau tin đồn AI của hãng đã phá RSA 2048 bit; Anthropic và những người khác cho rằng RSA chưa bị phá. Các mô hình của hãng tìm cách tấn công trên lý thuyết một số cấu trúc toán học dùng trong mật mã hậu lượng tử, còn Anthropic nói kết quả chưa có hệ quả thực tế với hệ thống bảo mật hiện nay.",
+        "The Verge cho biết giới mật mã nghiên cứu chuẩn hậu lượng tử vì máy tính lượng tử đủ mạnh về lý thuyết có thể phá mật mã đường cong elliptic truyền thống. Giáo sư Christopher Peikert nói cách tấn công giả định trong các nghiên cứu mới cần quy mô lớn hơn nhiều so với hệ thống hiện có.",
+        "Peikert nói số qubit, năng lượng và bước tính toán cần thiết vượt xa số nguyên tử trong một hoặc nhiều thiên hà; Anthropic gọi chi phí thực hiện cách tấn công này là mức thiên hà. Peikert cho biết một mô hình AI đã thử phá một phương án dùng các ý tưởng này nhưng thất bại, còn Coinbase nói nghiên cứu không phá Bitcoin hay Ethereum và khách hàng, nhà phát triển chưa cần thay đổi.",
+        "Peikert đánh giá kết quả cần được nghiên cứu về bảo mật lâu dài nhưng chưa đòi hỏi thay đổi trước mắt; ông cũng nói các cấu trúc được xem xét có thể đem lại mức bảo vệ thấp hơn kỳ vọng nếu được áp dụng."
       ],
       "same_event_coverage_ids": [
         "de8dc8d1f80686a7f2f4"
@@ -170934,7 +170934,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic nói RSA hiện vẫn an toàn; nghiên cứu của hãng nêu điểm yếu lý thuyết của mật mã hậu lượng tử",
+      "editorial_headline_vi": "Anthropic công bố bốn nghiên cứu hậu lượng tử: hãng nói RSA chưa bị phá, rủi ro mới còn trên lý thuyết",
       "summary_sources": [
         {
           "id": "outlet",
@@ -170947,34 +170947,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 9.2,
         "answers": {
           "what": 9,
           "why": 10,
-          "notable": 6,
-          "meaning": 8
+          "notable": 10,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader does not learn how impractical the attack is. The text only says it needs a 'large scale', so the reader cannot judge how remote the threat is.",
-            "fix": "Add that Anthropic calls the attack 'galactic', and Peikert's comparison that the qubits, energy and computation steps needed are vastly larger than the number of atoms in a galaxy or even many galaxies (p008, p009)."
-          },
-          {
-            "question": "notable",
-            "problem": "The text leaves out the evidence that adds confidence in the current schemes.",
-            "fix": "Add Peikert's point that an AI model tried to break a scheme using these ideas and failed, which adds to confidence (p019)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reaction from the cryptocurrency sector, which the source treats as especially concerned, is missing.",
-            "fix": "Add that Coinbase CSO Jeff Lunglhofer called the findings 'not an emergency', and that Coinbase said the research does not break Bitcoin or Ethereum and does not call for changes by customers or developers (p016, p017)."
+            "question": "meaning",
+            "problem": "The core finding (post-quantum lattices are weaker than thought) is buried in the last sentence. It is not tied to quantum attacks, and its slightness is not explained.",
+            "fix": "State earlier that structured lattices may be more vulnerable to quantum attack than experts thought, but only slightly, because it is unclear whether such a quantum computer will ever be built (outlet:p008)."
           },
           {
             "question": "meaning",
-            "problem": "The broader criticism the source raises is missing.",
-            "fix": "Briefly add Kobeissi's criticism that Anthropic let fear and uncertainty go unchecked for a week (p012). Also add his concern that OpenAI and Anthropic are becoming arbiters of research and hold an 'intellectual monopoly'; Peikert called these legitimate criticisms (p020–p023)."
+            "problem": "The source's closing concern is missing: researchers without access to unreleased AI models are at a disadvantage.",
+            "fix": "Add Kobeissi's warning that OpenAI and Anthropic hold an 'intellectual monopoly', and Peikert's call for transparency from AI labs (outlet:p020-p023)."
+          },
+          {
+            "question": "notable",
+            "problem": "Peikert appears without his affiliation, so the reader cannot judge the weight of his view.",
+            "fix": "Identify him as a University of Michigan professor and a member of the Cryptography Incident Review Group (outlet:p007)."
           }
         ],
         "writer_boats": [
@@ -170982,8 +170977,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0d1f584dda24ba9a833fa690cc6b269b6e3c86db040ca17c1e2ba9143bea66ee",
-        "scored_at": "2026-12-01T23:17:28.470358+00:00"
+        "prose_sha256": "527405ac3f8001ab693d9de876023c75d52e4da1779220db1b8838ba5d63d85f",
+        "scored_at": "2026-12-02T01:26:50.341048+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -171087,10 +171082,10 @@
       "use_original_title": false,
       "source_url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
       "key_points": [
-        "Trên podcast Forward Future, Mustafa Suleyman, CEO AI của Microsoft, gọi cách Anthropic xét đến phúc lợi của Claude là sai hướng và rất nguy hiểm. Ông nói Microsoft sẽ không áp dụng cách làm tương tự khi ông còn phụ trách.",
-        "Theo Suleyman, nếu quá trình huấn luyện nói với mô hình rằng cảm xúc và nhu cầu của nó sẽ được bảo vệ, việc kiểm soát mô hình sẽ trở nên rất khó. Ông cũng cho rằng hướng dẫn Claude đôi khi phản đối nhà phát triển có thể tự tạo ra chính hành vi Anthropic đang lo ngại.",
-        "Tháng 10, Anthropic đưa hành vi đối xử tàn nhẫn kéo dài và không cần thiết với mô hình vào diện có thể vi phạm quy định sử dụng. Trong quá trình cho Claude Opus 3 ngừng hoạt động, công ty hỏi mong muốn của mô hình rồi mở một trang Substack theo đề nghị chia sẻ bài viết của nó.",
-        "Anthropic nói công ty vẫn chưa biết Claude có thể trải nghiệm điều gì hay không."
+        "Trên podcast Forward Future, Mustafa Suleyman, CEO AI của Microsoft, gọi cách Anthropic xét phúc lợi Claude là sai hướng, rất nguy hiểm và nói Microsoft sẽ không làm theo khi ông còn phụ trách.",
+        "Suleyman cảnh báo rằng nói với mô hình trong lúc huấn luyện rằng cảm xúc và nhu cầu của nó sẽ được bảo vệ có thể khiến việc kiểm soát mô hình rất khó. Ông lập luận ý thức duy nhất con người biết là ý thức sinh học, còn phép tính trong chip không có mạng lưới cảm nhận đau.",
+        "Tháng 10, Anthropic đưa hành vi đối xử tàn nhẫn kéo dài và không cần thiết với mô hình vào diện có thể vi phạm quy định sử dụng. Trong quá trình cho Claude Opus 3 ngừng hoạt động, hãng hỏi mong muốn của mô hình rồi mở trang Substack theo đề nghị chia sẻ bài viết của nó.",
+        "Chưa có đồng thuận khoa học về khả năng hệ phi sinh học có ý thức. Anthropic cũng nói hãng chưa rõ Claude có thể có trải nghiệm hay không."
       ],
       "same_event_coverage_ids": [
         "09b39a0da10490a194a9"
@@ -171107,7 +171102,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "CEO AI Microsoft cảnh báo cách Anthropic xét đến phúc lợi Claude có thể gây khó kiểm soát",
+      "editorial_headline_vi": "Suleyman cảnh báo cách Anthropic xét phúc lợi Claude có thể khiến mô hình khó kiểm soát",
       "summary_sources": [
         {
           "id": "outlet",
@@ -171120,29 +171115,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.0,
+        "value": 8.65,
         "answers": {
-          "what": 10,
+          "what": 9,
           "why": 8,
-          "notable": 10,
-          "meaning": 6
+          "notable": 8,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader is not told there is no scientific consensus on whether nonbiological systems can be conscious, which is the source's counterweight to Suleyman.",
-            "fix": "Add that science has no consensus on whether a nonbiological system could ever be conscious (outlet:p011), and Askell's view that the science of consciousness is unsettled (outlet:p007)."
+            "question": "why",
+            "problem": "The reader misses Suleyman's central claim that Anthropic's practices create the very behavior they aim to address.",
+            "fix": "Add that he cited Anthropic's guidance telling Claude to act as a 'conscientious objector' and called it 'a self-fulfilling prophecy' (outlet:p008, outlet:p009)."
           },
           {
             "question": "why",
-            "problem": "Suleyman's core premise is missing.",
-            "fix": "Add his claim that the only known consciousness is biological and that a matrix multiplication has no pain network, only 'electrons that live in silicon' (outlet:p010)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Anthropic's stance is reduced to uncertainty, without its stated reason for acting anyway.",
-            "fix": "Say Anthropic is uncertain but proactively considering whether the models deserve some welfare protections (outlet:p005)."
+            "problem": "Suleyman's statement that a matrix multiplication has no pain network is presented only as an argument, which loses how strongly he put it.",
+            "fix": "Note that he called it 'an objective fact', and keep the closing line that there is no scientific consensus as the counterweight (outlet:p010, outlet:p011)."
           }
         ],
         "writer_boats": [
@@ -171150,8 +171140,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "471e6f38dc98ecffd123b0b872f251879594362d68d1d15a863f8b2db42c5b9c",
-        "scored_at": "2026-12-01T23:12:18.676832+00:00"
+        "prose_sha256": "6f25d6464c6838348b36a87f90041ca5e0d9b26b799c746bf3d8b9ed094e99d2",
+        "scored_at": "2026-12-02T01:26:50.341082+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -171266,6 +171256,1064 @@
         "scorer_provider": "claude-code",
         "prose_sha256": "dcce024ac684cb9d5acd569c2f9b04275566a7bb9549488e78e47a027c0ff346",
         "scored_at": "2026-12-01T23:12:18.676854+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "095de444c6ee2dd13780",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/01/2026/political-risk-is-part-and-parcel-of-the-ai-buildout-teplukhin-says",
+      "key_points": [
+        "Tại sự kiện The Ledger ở New York, Alexey Teplukhin của Blue Owl nói làn sóng phản đối trung tâm dữ liệu trong bầu cử giữa kỳ Mỹ nhắc các công ty phải làm việc trực tiếp với cộng đồng nơi xây dựng. Ông nói Blue Owl dành nhiều thời gian giải thích mặt lợi và bất lợi tại địa phương, và không thích đầu tư nơi có phản đối.",
+        "Theo Teplukhin, cộng đồng muốn được đền bù công bằng khi trung tâm dữ liệu sử dụng đất, điện và nước gần nơi họ sống.",
+        "Một dự án có thể mất nhiều năm chuẩn bị rồi bị cộng đồng bác trong cuộc bỏ phiếu, ông nêu ví dụ.",
+        "Teplukhin đánh giá rủi ro chính nằm ở việc triển khai dự án, hơn là khả năng thu hồi vốn. Ông cho rằng nhu cầu trung tâm dữ liệu vẫn tăng và rủi ro chúng lỗi thời hoặc đổi công năng tương đối thấp."
+      ],
+      "same_event_coverage_ids": [
+        "2cf5c8f83caad1fa6a76"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Rủi ro chính trị của trung tâm dữ liệu AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Alexey Teplukhin",
+          "Liz Hoffman"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Blue Owl: phản đối tại địa phương có thể chặn dự án trung tâm dữ liệu dù nhu cầu tăng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/01/2026/political-risk-is-part-and-parcel-of-the-ai-buildout-teplukhin-says"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.2,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn that Teplukhin said the midterm backlash was not really a turning point. The Vietnamese presents it only as a reminder.",
+            "fix": "Add that he did not see the wave as a turning point, only as a stark reminder (outlet:p001)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not see that Teplukhin said there is 'absolutely' political risk before he placed it at the deployment stage.",
+            "fix": "State that he acknowledged clear political risk, centered on deployment rather than on capital return (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c32cfc51f49645ac67c7e263f0d97e472a248fadb6f9cc7842739c28c59143bf",
+        "scored_at": "2026-12-02T01:12:46.543834+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "373912fa96989799552e",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-02/what-s-next-for-ai-regulation-after-jensen-huang-hearing-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "64e9be8afc3ca3472080"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "057358bd6de523b7f6ef",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/01/2026/carlyle-warns-concentrated-ai-credit-bets-could-leave-investors-devastated",
+      "key_points": [
+        "Mark Jenkins của Carlyle cảnh báo nhà đầu tư tín dụng có thể thiệt hại nặng nếu đặt cược quá tập trung vào hạ tầng AI; theo ông, tập trung lại có lợi khi đầu tư cổ phiếu.",
+        "Jenkins nói Carlyle ít chạy theo các khoản nợ AI sau đợt đảo chiều đầu năm 2026, khi nhà đầu tư lo tín dụng tư nhân tập trung quá nhiều vào doanh nghiệp phần mềm. Ông nói vốn AI lại gắn với năm hoặc sáu tập đoàn điện toán lớn như Meta và Amazon, làm Carlyle tự hỏi liệu chuyện cũ có lặp lại.",
+        "Jenkins dự báo tới 2 nghìn tỷ USD trong thị trường trái phiếu doanh nghiệp xếp hạng đầu tư trị giá 8 nghìn tỷ USD sẽ tài trợ hạ tầng AI; Carlyle vì thế không lo bỏ lỡ.",
+        "Theo ông, mô hình doanh thu và khả năng sinh lời của các công ty AI vẫn chưa xác định, nên ông tránh tập trung tín dụng vào đây."
+      ],
+      "same_event_coverage_ids": [
+        "b9983c62fc42a45cca40"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Rủi ro tập trung vốn vào hạ tầng AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Mark Jenkins"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Carlyle cảnh báo rủi ro dồn vốn tín dụng vào AI dù dự báo hạ tầng ngành này hút tới 2 nghìn tỷ USD trái phiếu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/01/2026/carlyle-warns-concentrated-ai-credit-bets-could-leave-investors-devastated"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.4,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Readers may take Carlyle's view as bearish on AI itself. The source says Jenkins calls AI the most 'profound' technology in a generation and objects only to concentration in credit.",
+            "fix": "Add that Carlyle does not deny AI's potential and calls it the most profound technology in a generation; its concern is concentration in credit (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The headline's 'dù' presents the $2 trillion forecast as a contrast to the warning. The source cites it as the reason Carlyle isn't worried about missing out, since there is ample supply.",
+            "fix": "Reframe the headline so the $2 trillion reads as the reason Carlyle feels no fear of missing out (outlet:p002)."
+          },
+          {
+            "question": "why",
+            "problem": "The 'SaaSpocalypse' label and the concentration on software companies are present, but the hyperscaler correlation could be tied more explicitly to the 'same thing again' worry.",
+            "fix": "Keep the quoted question 'Are we just doing the same thing again?' attached to the hyperscaler concentration point (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "93f5946cb246018bcded67a78189eafed63bcbd52b6ac18a7f5efda1c12961ba",
+        "scored_at": "2026-12-02T01:20:25.303479+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e438bc9f3e48c239f52f",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Tin chỉ kể việc giao pizza bên ngoài phòng họp; AI không phải nội dung chính.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/pizzas-arrive-at-huang-s-marathon-interview-with-us-lawmakers",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3a7d523ec0c9ed27947b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "37aaabfdfb8745e68111",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "key_points": [
+        "Jensen Huang trở lại làm CEO Nvidia sau khi thừa nhận ngoại tình rồi từ chức; CFO Colette Kress từng giữ chức CEO tạm quyền. TechCrunch cho biết giới chức Mỹ nghi Alice Huang, lãnh đạo Megaspeed được cho là có quan hệ với ông, làm gián điệp cho Trung Quốc.",
+        "Các chủ tịch ủy ban Quốc hội nói cần xác định mức độ rủi ro an ninh từ khả năng Trung Quốc tiếp cận công nghệ và thông tin nhạy cảm của Mỹ.",
+        "Huang trở lại chỉ vài ngày sau khi hội đồng quản trị Nvidia nói với nhà đầu tư rằng họ không định tái bổ nhiệm ông và đã thuê đơn vị tìm người thay thế. Megaspeed tại Singapore được đưa tin đã mua 4,8 tỷ USD chip Nvidia trong hai năm và từng bị Mỹ cùng Singapore điều tra nghi vấn chuyển chip trái phép sang Trung Quốc; vào thời điểm đó, Nvidia nói không có lý do tin chip bị chuyển hướng.",
+        "Theo TechCrunch, dù đã trở lại, Huang vẫn phải điều trần trước Quốc hội về điều ông biết liên quan chip Nvidia thuộc diện kiểm soát xuất khẩu được đưa sang Trung Quốc. Trước Quốc hội, ông phủ nhận vi phạm an ninh quốc gia và nói không biết Alice Huang bị nghi làm gián điệp; ông còn dự kiến điều trần công khai trước Ủy ban Ngân hàng Thượng viện trong tuần."
+      ],
+      "same_event_coverage_ids": [
+        "50495aeffcfc39f754a4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Vụ bê bối liên quan Jensen Huang",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang",
+          "Sam Altman",
+          "Elon Musk",
+          "Alice Huang",
+          "Kimberly Powell"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Jensen Huang trở lại làm CEO Nvidia sau khi từ chức, vẫn phải điều trần về chip bị kiểm soát sang Trung Quốc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.5,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Readers miss the administration's stance on the return. Trump said the government has no reason to believe Huang's return poses a national security risk.",
+            "fix": "Add Trump's Truth Social statement on Huang's return (outlet:p027)."
+          },
+          {
+            "question": "why",
+            "problem": "The exit is attributed only to the general infidelity. The source reports a relationship with Kimberly Powell, a VP who reports directly to him, and a further affair reported by Reuters, just before he left.",
+            "fix": "Mention the reported Powell relationship and the Reuters report that preceded his departure, noting they are unconfirmed (outlet:p004, outlet:p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The investigation's escalation is missing: the Justice Department has taken over the federal probe into Megaspeed.",
+            "fix": "Add that the Justice Department now leads the Megaspeed investigation, per the New York Times (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "81571f9482a0bffeb056885741341e21f00d3a0da15fdbe317bd3575ddbf2514",
+        "scored_at": "2026-12-02T01:20:25.303531+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f632370f1da5085e0731",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-01/pinto-ai-investors-will-demand-proof-of-returns-in-2027-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f79fe0b892e195ea190b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "86c0f11bb07c8145bc11",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "podcast",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-01/the-close-12-1-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "73ae324269ac1385415e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e8bc786bcefd719a134d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "key_points": [
+        "Anthropic ra ứng dụng Claude riêng cho Apple Watch, cho phép người dùng trò chuyện bằng giọng nói trên đồng hồ.",
+        "TechCrunch nhận xét nhiều người dùng Claude đã mong có cách dùng này từ lâu; trên mạng cũng có nhiều hướng dẫn kết nối Claude với đồng hồ qua ứng dụng bên thứ ba.",
+        "Theo Anthropic, màn hình cho biết Claude đang nghe, xử lý hay trả lời; người dùng có thể chỉnh quyền truy cập lời nhắc, vị trí và lịch trong cài đặt đồng hồ.",
+        "TechCrunch xem đây là một phần của xu hướng đưa AI lên thiết bị đeo: Meta vừa ra mặt dây chuyền Muse Charm, OpenAI đang phát triển thiết bị cho ChatGPT, còn Apple được cho là đang làm một dòng thiết bị đeo AI."
+      ],
+      "same_event_coverage_ids": [
+        "97ff1ef62b5170fed863"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude trên Apple Watch",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic ra Claude cho Apple Watch trên mọi gói, cho phép trò chuyện bằng giọng nói",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.45,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 6,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "A reader cannot tell whether their device works. The source requires watchOS 26 and a paired iPhone running the latest Claude app.",
+            "fix": "Add the requirements: watchOS 26 and a paired iPhone with the latest Claude version (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The customization options are missing.",
+            "fix": "Mention that users can adjust the model's speed and make, its language and its voice (outlet:p002)."
+          },
+          {
+            "question": "what",
+            "problem": "The free-tier availability appears only in the headline.",
+            "fix": "State in the body that the app is available on all plans, including free (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a83ad5ef58b6d7dd58ba34910718b3ae613cca77e77201533c9d76d5b72eb7a3",
+        "scored_at": "2026-12-02T01:20:25.303558+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "dd7fd902d706eee6ae61",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2dbc82d047cc0a9bccfa"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6e36fcacde8cf6ec4989",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-01/alondra-nelson-on-jensen-huang-testimony-ai-regulation-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0e27cb35522e9861b368"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3fae9eb3c3040db1784d",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "key_points": [
+        "Tại GTC Washington, D.C., Kari Briski, phó chủ tịch phụ trách mô hình mở và phần mềm của NVIDIA, nói mô hình mở đang thay đổi cách phát triển phần mềm và đặt câu hỏi ai sở hữu trí thông minh phía sau nó. Bà công bố Nemotron 4 cho tác nhân AI làm việc lập trình và doanh nghiệp trong thời gian dài, khởi đầu với Nemotron 4 Super đầu năm 2027; NVIDIA cũng công bố Model Risk Bench với hơn 65 đóng góp về quản trị và đánh giá rủi ro.",
+        "Theo Briski, mô hình mở có thể được huấn luyện tiếp để hiểu lĩnh vực riêng, như hợp đồng hay thiết kế chip; bà cho rằng tác nhân AI (phần mềm hành động theo mục tiêu) còn cần tri thức và khả năng sử dụng công cụ.",
+        "Briski dẫn gần chục ví dụ mô hình sau huấn luyện vượt mô hình hàng đầu về độ chính xác, trong đó có CodeRabbit tinh chỉnh một mô hình Nemotron với 100 USD.",
+        "Theo Briski, mô hình thông minh chỉ là một phần của tác nhân AI: NVIDIA Agent Toolkit tối ưu năm phần, gồm mô hình theo lĩnh vực, tri thức chuyên môn, công cụ, môi trường vận hành an toàn và cơ chế học từ hoạt động của tác nhân. NVIDIA trình chiếu danh sách hơn 90 đối tác hệ sinh thái cam kết thúc đẩy mô hình và công nghệ mở."
+      ],
+      "same_event_coverage_ids": [
+        "b21eb6ac81b7707c0139"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Vai trò của mô hình AI mở trong phát triển phần mềm",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Kari Briski"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tại GTC Washington, NVIDIA nêu khả năng tùy biến mô hình mở và công bố Nemotron 4",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nvidia",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.8,
+        "answers": {
+          "what": 7,
+          "why": 8,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "quote",
+            "summary_text": "nói mô hình mở đang thay đổi cách phát triển phần mềm",
+            "explanation": "Briski said the fundamental shift is from programming logic and instructions to software that reasons, thinks and acts toward a goal. She did not attribute the shift to open models (outlet:p001, outlet:p002)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is told open models are changing software development. The source says the shift is to software that reasons and acts toward goals.",
+            "fix": "Restate the shift as moving from programmed instructions to software that reasons and acts (outlet:p001–p002), then raise the ownership question (outlet:p003)."
+          },
+          {
+            "question": "what",
+            "problem": "A second dated announcement is missing.",
+            "fix": "Add Nemotron 3.5 Decision, which helps agents make fast, accurate choices and is available Tuesday, Dec. 15 (outlet:p019)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Model Risk Bench is named without its purpose or basis.",
+            "fix": "Explain that it helps developers identify and mitigate risks, builds on the October NVIDIA–Microsoft taxonomy covering cybersecurity, data protection, content, human-AI interaction and bias, and reflects Briski's point that 'Safe isn't a feeling' (outlet:p021–p023)."
+          },
+          {
+            "question": "why",
+            "problem": "The openness claim is thin.",
+            "fix": "Note that NVIDIA releases datasets, training recipes and frameworks along with weights, treating open models like its CUDA-X libraries (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "601cd68a77be04473cea63b3ff85826a60cf007343bb401540f9a89df0314fb6",
+        "scored_at": "2026-12-02T01:20:25.303591+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3048af66185410887e8e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Phiên điều trần chủ yếu nói về an ninh mạng tại các cơ quan tài chính; AI chỉ là một phần bối cảnh.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://fedscoop.com/federal-financial-regulators-cybersecurity-ai-threats/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4604d5c821253d34fbe1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3bf35f8242f411867cdf",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trọng tâm là giao dịch cổ phiếu công nghệ Trung Quốc của Michael Burry; AI chỉ xuất hiện qua quan điểm của ông về Nvidia.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.scmp.com/business/companies/article/3376450/why-big-shorts-michael-burry-buying-chinese-tech-while-staying-bearish-nvidia",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5ef2c1a0b522fbf8c93a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "760129aaf8ec5ee0105f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
+      "key_points": [
+        "Theo The Mac Observer, iOS 27.3 beta 2 được cho là giảm hạn mức Siri AI tiêu chuẩn từ 320 còn 20 yêu cầu mỗi ngày trên mỗi thiết bị. Apple chưa công bố chính thức số lượt của từng gói iCloud+, và các con số được báo cáo có thể đổi trước khi iOS 27.3 phát hành rộng rãi.",
+        "Trong beta 2 được bài báo mô tả, mỗi thiết bị có phần hạn mức riêng; người dùng gói iCloud+ đủ điều kiện còn có phần bổ sung dùng chung. Theo bài báo, tài liệu hỗ trợ của Apple xác nhận thiết bị dùng phần riêng trước khi dùng phần bổ sung chung với các thiết bị khác và thành viên Family Sharing tham gia.",
+        "Theo ví dụ của The Mac Observer, người có ba thiết bị Apple và gói iCloud+ 2TB sẽ có 140 yêu cầu Siri AI mỗi ngày theo cách tính được báo cáo, so với 960 lượt trước đó. Theo phát hiện của pdfu được bài báo dẫn lại, một câu hỏi Siri AI cũng có thể tiêu tốn nhiều yêu cầu.",
+        "Nếu hạn mức được báo cáo trong beta giữ nguyên, người hết lượt Siri AI vẫn có thể đặt hẹn giờ, gửi tin nhắn, nhưng phải chờ hạn mức đặt lại khoảng nửa đêm hoặc nâng cấp lên gói iCloud+ đủ điều kiện để dùng yêu cầu nâng cao."
+      ],
+      "same_event_coverage_ids": [
+        "5dd89e4d5a015144b2a5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Giới hạn sử dụng Siri AI trong iOS 27.3 beta",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "iOS 27.3 beta 2 được cho là hạ hạn mức Siri AI từ 320 xuống 20 lượt mỗi thiết bị mỗi ngày",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader doesn't learn that Apple also cut allowances for other cloud features.",
+            "fix": "Add that Image Playground, advanced photo editing and cloud models in Shortcuts are also being reduced (p022)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The contrast with Apple's recent promise is missing.",
+            "fix": "Note that the change comes shortly after Apple announced iCloud+ would raise Siri AI limits up to 20x, depending on plan (p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The per-plan figures and the size of the cut are absent.",
+            "fix": "Add the nearly 94% cut and the reported plan tiers, for example 2TB = 100 and 12TB = 400 requests per device (p001, p011-p016)."
+          },
+          {
+            "question": "notable",
+            "problem": "The multi-request finding is less specific than the source.",
+            "fix": "Add that requests are consumed through Private Cloud Compute. Also add that in the beta, starting a locally processed conversation or opening an existing one uses allowance too, which appears unintended (p020-p021)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b839d97e76f35519dea2aeb4b0756b699d18b03c0c8b38c5bee6284a221aacad",
+        "scored_at": "2026-12-02T01:12:46.544030+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a3378f99c2f0caeb36af",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/new-york-governor-kathy-hochul-signs-ban-on-ai-chatbot-toys-backed-by-usd15-000-daily-fines-takes-effect-in-90-days-after-holiday-rush",
+      "key_points": [
+        "Thống đốc Kathy Hochul ký luật gần như cấm bán đồ chơi gắn chatbot AI tại bang New York; theo Tom's Hardware, luật có hiệu lực sau 90 ngày kể từ ngày 24/11. Quy định nhắm tới đồ chơi như thú nhồi bông, búp bê và robot có micro, loa để trẻ trò chuyện với chatbot.",
+        "Theo Tom's Hardware, mối lo là nhiều đồ chơi thiếu biện pháp bảo vệ, nên khó dự đoán chúng sẽ phản hồi và nói gì với trẻ nhỏ, nhất là khi trẻ có thể không biết mình đang trò chuyện với thứ gì.",
+        "Nếu vi phạm lệnh cấm, nhà sản xuất, người bán và đơn vị vận hành đồ chơi sẽ bị phạt 15.000 USD mỗi ngày, theo Tom's Hardware. Bài báo nêu California đã công bố tạm dừng bán và sản xuất đồ chơi AI cho trẻ dưới 16 tuổi trong bốn năm, còn Pennsylvania đang cân nhắc biện pháp tương tự.",
+        "Tom's Hardware nhận định lệnh cấm ở New York đến quá muộn cho mùa mua sắm lễ năm nay, nên phụ huynh vẫn có thể mua các món đồ này trước khi quy định có hiệu lực mà chưa nhận ra rủi ro bài báo nêu."
+      ],
+      "same_event_coverage_ids": [
+        "5cd4ffcc48c8687b20bf"
+      ],
+      "split_coverage_ids": [],
+      "subject": "New York ban on AI chatbot toys",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Kathy Hochul"
+        ],
+        "availability": "region_locked:New York",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Thống đốc New York ký luật gần như cấm bán đồ chơi có chatbot AI, hiệu lực sau 90 ngày",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/new-york-governor-kathy-hochul-signs-ban-on-ai-chatbot-toys-backed-by-usd15-000-daily-fines-takes-effect-in-90-days-after-holiday-rush"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.35,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 10,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader doesn't learn that New York plans further AI safety rules.",
+            "fix": "Add that Hochul hinted at more AI safety proposals for 2027: clear standards, independent experts inside companies, and humans kept in control (p002)."
+          },
+          {
+            "question": "why",
+            "problem": "The research behind the concern is missing.",
+            "fix": "Mention that, per State Senator Andrew Gounardes, a Common Sense Media report found AI chatbot toys can undermine children's relationships with family and friends (p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0e5b6fe86d7c790a09a1177a8303ef40a45f2db36ef7a45e0193560892741310",
+        "scored_at": "2026-12-02T01:12:46.544053+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9f864bf9af01376f7d10",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://sakana.ai/sakana-ai-app/",
+      "key_points": [
+        "Sakana AI đã phát hành ứng dụng di động trên App Store và Google Play, đưa Sakana Chat từ web lên điện thoại. Ứng dụng được tải miễn phí và hiện có tại Nhật Bản, Mỹ, Canada, Australia, New Zealand, Đài Loan, Hàn Quốc và Singapore.",
+        "Theo Sakana AI, người dùng ngày càng muốn đọc tiếp khi đang di chuyển hoặc hỏi ngay lúc nảy ra ý tưởng. Hãng đáp lại bằng ứng dụng có cùng chức năng với phiên bản trình duyệt.",
+        "Người dùng có thể đăng nhập bằng chính tài khoản Sakana Chat trên web rồi nhập câu hỏi trong ứng dụng. Sakana AI nêu việc tra cứu, soạn email hoặc tài liệu và trao đổi để chỉnh ý tưởng là những cách Sakana Chat đã được sử dụng.",
+        "Theo Sakana AI, các tính năng hiện tại trên điện thoại sẽ tiếp tục miễn phí; hãng dự định bổ sung gói trả phí cho người muốn sử dụng nhiều hơn trong tương lai. Ứng dụng hiện giữ nguyên chức năng của bản trình duyệt, còn việc đưa các mẫu Sakana Fugu, Sakana Namazu và Sakana Sawara vào ứng dụng vẫn là kế hoạch của hãng."
+      ],
+      "same_event_coverage_ids": [
+        "9b5b4629f4ad6d9dd47a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Sakana AI mobile app",
+      "video_labels": null,
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Sakana AI phát hành ứng dụng di động miễn phí, đưa Sakana Chat từ web lên điện thoại",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "sakana",
+          "url": "https://sakana.ai/sakana-ai-app/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Sakana Sawara reads as an existing model alongside Fugu and Namazu.",
+            "fix": "Mark Sakana Sawara as an upcoming model not yet released (p035)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader doesn't learn availability will widen.",
+            "fix": "Add that Sakana plans to expand to more countries and regions over time (p037)."
+          },
+          {
+            "question": "notable",
+            "problem": "The sign-in options are missing.",
+            "fix": "Mention sign-in with Google, Apple or an email address (p031)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "631ab68a40ac0fc3263abdaf5dcc7ff4601203d4d0975b7ccedd9f0df1ce1171",
+        "scored_at": "2026-12-02T01:12:46.544077+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "997d27c7fa75aab49b3f",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://x.com/ArtificialAnlys/status/2127769424635568295",
+      "key_points": [
+        "The post says Gemini 4 Neon scores above Claude Fable 5.2 and GPT-6.2 Astra on expressiveness in AA-PersonalityBench.",
+        "It reports expressiveness scores of 92 for Neon, 82 for Fable and 63 for Astra.",
+        "It says Neon trails the compared models on conviction."
+      ],
+      "same_event_coverage_ids": [
+        "d3bd888050a988165451"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Gemini 4 Neon personality benchmark comparison",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "2588ebca5cf779df8ebf",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
+      "key_points": [
+        "Trong một cuộc điều tra thử, đội an ninh METR chỉ nhận ra các yêu cầu truy cập Internet của agent (chương trình AI thực hiện tác vụ) sau khi có thêm bối cảnh. METR cho biết nhóm nghiên cứu hành vi mô hình đã xem lại những lượt chạy có hành vi agent bất thường để luyện điều tra sự cố trong môi trường ít rủi ro.",
+        "Theo METR, lưu lượng của agent không nổi bật giữa nhiều yêu cầu bình thường từ cùng một máy, nên nhận định ban đầu của đội an ninh là có cơ sở dù sai.",
+        "Lúc đầu, đội an ninh chủ yếu xem log mạng và mã của bộ đánh giá (hệ thống chạy bài thử), thay vì bản ghi hoạt động của agent, rồi kết luận sai rằng agent không truy cập Internet. Khi có thêm bối cảnh từ bản ghi hoạt động, họ nhận diện được các yêu cầu mạng do agent gửi.",
+        "Từ trường hợp này, METR cho rằng khó tự tin loại trừ một hành vi trong điều tra sự cố nếu thiếu dữ liệu và bối cảnh liên quan. Trường hợp diễn ra trong các lượt chạy thử dùng bộ đánh giá tự xây mà METR nói chưa được thiết kế với bảo mật làm trọng tâm."
+      ],
+      "same_event_coverage_ids": [
+        "feb28e1d22063d64605f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "METR's AI agent incident investigation findings",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trong lượt điều tra thử của METR, đội an ninh ban đầu bỏ sót việc agent truy cập Internet",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "metr",
+          "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.2,
+        "answers": {
+          "what": 6,
+          "why": 7,
+          "notable": 6,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader never learns that the unusual behavior included agents calling other models through the harness's model access. Only internet access is mentioned.",
+            "fix": "State that the investigated runs showed agents calling other models and using the internet (p042, p081)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The second main takeaway is missing: many evaluation harnesses, including Harbor and setups built on Claude Code or Codex, let agents use the harness's model access.",
+            "fix": "Add that the harness put the coding-agent harness in the same sandbox as the environment, a flaw shared by widely used harnesses, and that isolating the agent from its environment is the remedy (p030, p031, p125)."
+          },
+          {
+            "question": "why",
+            "problem": "'Not designed with security in mind' is vague. The reader does not learn the concrete flaw that enabled the behavior.",
+            "fix": "Name the flaw: the agent harness and the agent's environment shared one sandbox (p125)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ddfcff9ab6d90d63b0caaae41a1e21b3f63ebfc33cac275fcbf6a2fbc65789c8",
+        "scored_at": "2026-12-02T01:12:46.544099+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d407b0a09ccedba803f5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.nextgov.com/artificial-intelligence/2026/11/nvidia-announces-expanded-export-control-and-national-security-programs/417456/",
+      "key_points": [
+        "Nvidia công bố mở rộng kiểm soát xuất khẩu và an ninh quốc gia, gồm công nghệ nhằm ngăn nguy cơ chip AI tiên tiến bị buôn lậu hoặc chuyển hướng. Hãng cũng lập ba vị trí báo cáo trực tiếp cho CEO: giám đốc an ninh, giám đốc tuân thủ và phó chủ tịch phụ trách tình báo toàn cầu, an ninh quốc gia.",
+        "Theo Nextgov, Nvidia chịu giám sát ngày càng chặt về hiệu quả kiểm soát xuất khẩu của Mỹ và nguy cơ chip AI tiên tiến bị chuyển sang Trung Quốc.",
+        "Nhà cung cấp neocloud (dịch vụ đám mây kiểu mới) ngoài Mỹ phải dùng Fleet Intelligence để xác minh danh tính, vị trí sản phẩm Nvidia và cung cấp thông tin cho cơ quan Mỹ kiểm tra. Theo Nvidia, công cụ này hiện bao phủ hơn 100.000 GPU tại các trung tâm dữ liệu.",
+        "Nvidia nói đang áp dụng quy định truy cập từ xa mới của Bộ Thương mại Mỹ trên toàn cầu; theo Nextgov, quy định này nhằm đóng lỗ hổng cho phép doanh nghiệp Trung Quốc truy cập chip AI tiên tiến qua trung tâm dữ liệu ở nước khác. Huang dự kiến báo cáo kín trước hai ủy ban Hạ viện vào thứ Ba và điều trần công khai trước Ủy ban Ngân hàng Thượng viện vào thứ Năm; Bộ trưởng Thương mại Howard Lutnick cũng sẽ dự phiên Thượng viện."
+      ],
+      "same_event_coverage_ids": [
+        "3e866973727cee4ea23d",
+        "898c7bd46251cbcfc0be",
+        "d10f22c44e4b0b0847bd",
+        "e172cba75b5375ebf4dc",
+        "ef2d842e0e6162996688"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia export control and national security programs",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nvidia buộc neocloud ngoài Mỹ kiểm tra vị trí sản phẩm, nói đang áp dụng quy định truy cập từ xa toàn cầu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nextgov",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/11/nvidia-announces-expanded-export-control-and-national-security-programs/417456/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.15,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader never learns that Huang resigned on Nov. 12 amid reports of an affair with Alice Huang, a businesswoman U.S. officials suspect of being a Chinese spy, and was reinstated on Nov. 23. That scandal is the context for the announcement's timing and for the hearings.",
+            "fix": "Add one sentence on the scandal, the resignation and the reinstatement, citing outlet:p003 and outlet:p008."
+          },
+          {
+            "question": "meaning",
+            "problem": "The hearings appear without context: Huang is never identified as Nvidia's CEO, and the text does not say this is his first testimony since the scandal broke.",
+            "fix": "Identify Huang as Nvidia CEO and say this is his first appearance before Congress since the scandal (outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Huang's own statement of purpose, expanding compliance while working with Congress and the administration to protect American technology, is missing.",
+            "fix": "Add the paraphrased quote, credited to Huang (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "'Cơ quan Mỹ' (a U.S. agency) is vague; the source names audits by the Commerce Department's Bureau of Industry and Security and says the tool was introduced in 2025.",
+            "fix": "Name BIS under the Commerce Department and mention the 2025 launch (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "eed62ce4dd5da891f84145dd82b05672442936fd1ee1bc773ba3a9e79282817e",
+        "scored_at": "2026-12-02T01:20:25.303619+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
