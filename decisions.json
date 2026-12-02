@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T13:48:36.719431+00:00",
-  "input_generated_at": "2026-12-02T12:46:21Z",
+  "generated_at": "2026-12-02T15:40:00.432341+00:00",
+  "input_generated_at": "2026-12-02T14:46:59Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -174317,10 +174317,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.00985",
       "key_points": [
-        "Nhóm tác giả báo cáo Manina-4B-HD-1.0 xác định đúng vị trí cần bấm trong 485/501 trường hợp, tương ứng 96,81%, ở phần di động của bài kiểm tra ScreenSpot-v2. Mô hình xử lý mỗi màn hình trong một lượt, với giới hạn 1.280 token hình ảnh và không phóng to ảnh qua nhiều lượt.",
+        "Nhóm tác giả báo cáo Manina-4B-HD-1.0, mô hình 4 tỷ tham số xây trên Qwen/Qwen3.5-4B, xác định đúng chỗ bấm trong 485/501 trường hợp di động của ScreenSpot-v2, đạt 96,81%. Mỗi màn hình được xử lý một lượt với tối đa 1.280 token hình ảnh, không phóng to qua nhiều lượt hoặc kết hợp nhiều lần chạy khi kiểm tra.",
         "Theo nhóm tác giả, cách để mô hình sinh tọa độ từng bước làm tăng độ trễ và thường sai ở biểu tượng di động không có nhãn hoặc hàng thao tác rộng.",
-        "Với cùng giới hạn token hình ảnh, nhóm tác giả báo cáo số lỗi xác định vị trí biểu tượng di động của Manina-4B-HD-1.0 giảm 36,4% so với mô hình gốc Qwen/Qwen3.5-4B. Ở bài kiểm tra toàn bộ 133 tác vụ iOSWorld chỉ quan sát qua hình ảnh, hệ thống ghép Manina-4B-HD-1.0 với gpt-4o-2024-11-20 hoàn thành trọn vẹn 26,3% tác vụ.",
-        "Các kết quả của nhóm tác giả cho thấy khả năng xác định chỗ bấm tốt hơn trong ScreenSpot-v2 không đồng nghĩa với việc hệ thống ghép đôi hoàn thành mọi tác vụ iOSWorld: tỷ lệ hoàn thành trọn vẹn được báo cáo là 26,3%."
+        "Trên phần di động của ScreenSpot-v2, Manina đạt 96,81%, cao hơn mức 96,6% của UI-Venus-1.5-8B; với cùng giới hạn token hình ảnh, lỗi định vị biểu tượng giảm 36,4% so với mô hình gốc Qwen/Qwen3.5-4B. Trên toàn bộ ScreenSpot-v2, độ chính xác đạt 94,18% với support_kl và 94,34% với support_kl_iou.",
+        "Trong 133 tác vụ iOSWorld chỉ quan sát qua hình ảnh, hệ thống ghép Manina với gpt-4o-2024-11-20 hoàn thành trọn vẹn 26,3% tác vụ và đạt 65,5% tiêu chí chấm; tỷ lệ hoàn thành bằng Claude Opus 4.6 và cao hơn mức 20,3% của GPT-5.4. Nhóm tác giả cũng công bố trọng số nghiên cứu và mã để chạy lại phần đánh giá."
       ],
       "same_event_coverage_ids": [
         "ed30a11b407d885cf3d6"
@@ -174334,7 +174334,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Manina-4B-HD-1.0 đạt 96,81% trên phần di động của ScreenSpot-v2 với giới hạn 1.280 token hình ảnh",
+      "editorial_headline_vi": "Manina-4B-HD-1.0 đạt 96,81% trên ScreenSpot-v2 di động với tối đa 1.280 token hình ảnh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -174347,45 +174347,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.85,
+        "value": 9.65,
         "answers": {
-          "what": 8,
+          "what": 10,
           "why": 9,
-          "notable": 6,
-          "meaning": 3
+          "notable": 10,
+          "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "Các kết quả của nhóm tác giả cho thấy khả năng xác định chỗ bấm tốt hơn trong ScreenSpot-v2 không đồng nghĩa với việc hệ thống ghép đôi hoàn thành mọi tác vụ iOSWorld",
-            "explanation": "The source draws no such conclusion. It presents the 26.3% iOSWorld pass rate as a positive result that matches Claude Opus 4.6 (26.3%) and surpasses GPT-5.4 (20.3%) (outlet:p004)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The closing paragraph invents a limiting conclusion and frames 26.3% as a shortfall, while the source frames it as matching Claude Opus 4.6 and beating GPT-5.4.",
-            "fix": "Replace it with the source's comparison: 26.3% equals Claude Opus 4.6 and exceeds GPT-5.4's 20.3% under vision-only observation (outlet:p004)."
-          },
-          {
             "question": "notable",
-            "problem": "The reader misses that the 4B model outperforms the 8B UI-Venus-1.5-8B (96.6%).",
-            "fix": "Add the comparison to UI-Venus-1.5-8B at 96.6% (outlet:p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "Only the mobile subset score is given; the full ScreenSpot-v2 result and the 65.5% rubric satisfaction rate are missing.",
-            "fix": "Add the 94.18%/94.34% full-benchmark scores and the 65.5% rubric criterion satisfaction (outlet:p004)."
-          },
-          {
-            "question": "what",
-            "problem": "The model's 4B size and Qwen3.5-4B base are not stated up front, so the reader cannot judge the 'small model' point.",
-            "fix": "Describe it early as a 4-billion-parameter model built on Qwen3.5-4B (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader is not told that the weights and evaluation code are openly released.",
-            "fix": "Mention the open research weights and reproducible evaluation code (outlet:p004)."
+            "problem": "The reader may not realise that UI-Venus-1.5-8B is a model twice the size, which is the point of the comparison.",
+            "fix": "Note that Manina, at 4B, outperforms 8B-scale baselines such as UI-Venus-1.5-8B (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -174393,8 +174367,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0b1059667f6dd32dbd2bb7c7b8b11cddf5a67a281d28a793beae9578ceaa74f1",
-        "scored_at": "2026-12-02T07:16:04.015456+00:00"
+        "prose_sha256": "b9dea34f702140843e857d7b2d74af829b188840fbce05e264b650f242e456ac",
+        "scored_at": "2026-12-02T15:36:18.618611+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -174551,9 +174525,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/02/2026/trump-administration-divided-on-nvidia",
       "key_points": [
-        "Theo Semafor, cuộc chất vấn giám đốc điều hành Nvidia tại Quốc hội Mỹ bộc lộ một số bất đồng trong chính quyền Trump về việc hãng tuân thủ quy định kiểm soát xuất khẩu. Tổng thống Donald Trump nói ông thấy phát biểu mở đầu của Jensen Huang rất trung thực và cho rằng ông có thể trở lại công việc sau vài ngày trả lời các nhà lập pháp.",
-        "Ngoại trưởng Marco Rubio thận trọng hơn: ông nói vấn đề cốt lõi là liệu chip có bị chuyển hướng theo cách gây hại cho Mỹ hay không. Semafor nhận xét phát biểu này dường như tách Rubio khỏi việc Huang được phục chức.",
-        "Một quan chức chính quyền nói với Semafor rằng họ thất vọng khi có người xem nhẹ những vấn đề mà họ coi là nghiêm trọng."
+        "Theo Semafor, cuộc chất vấn CEO Jensen Huang của Nvidia tại Quốc hội Mỹ bộc lộ một số khác biệt trong chính quyền Trump về Nvidia và việc hãng tuân thủ chính sách kiểm soát xuất khẩu của Mỹ. Tổng thống Donald Trump xem nhẹ tranh cãi, nói ông thấy phát biểu mở đầu của Huang rất trung thực và Huang sẽ được trở lại công việc sau vài ngày trả lời các nhà lập pháp.",
+        "Semafor mô tả Ngoại trưởng Marco Rubio thận trọng và ít phát biểu hơn giữa tranh cãi, đồng thời nhận xét ông dường như giữ khoảng cách với việc Huang được phục chức.",
+        "Một quan chức chính quyền nói với Semafor rằng họ thất vọng khi có người xem nhẹ những vấn đề mà họ coi là nghiêm trọng; người này đang nhắc tới phản ứng của các thành viên nội các về việc Huang được phục chức.",
+        "Theo Rubio, vấn đề cốt lõi vẫn là liệu chip có bị chuyển hướng theo cách gây hại cho Mỹ hay không."
       ],
       "same_event_coverage_ids": [
         "c693fce5dd2e3c904123"
@@ -174571,7 +174546,7 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Cuộc chất vấn CEO Nvidia cho thấy các quan chức chính quyền Trump bất đồng về kiểm soát xuất khẩu",
+      "editorial_headline_vi": "Chất vấn CEO Nvidia bộc lộ khác biệt trong chính quyền Trump về việc hãng tuân thủ kiểm soát xuất khẩu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -174584,29 +174559,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.3,
+        "value": 9.55,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
-          "notable": 7,
-          "meaning": 7
+          "notable": 9,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader does not learn whom the official was criticizing.",
-            "fix": "State that the official was referring to Cabinet members' reactions to Huang's reinstatement (outlet:p004)."
-          },
-          {
-            "question": "what",
-            "problem": "The headline says the officials disagree about export controls, but the source says they disagree over Nvidia and its compliance with export-control policy.",
-            "fix": "Rephrase the headline around Nvidia's compliance with export controls (outlet:p001)."
-          },
-          {
-            "question": "notable",
-            "problem": "The source characterizes Trump as downplaying the drama and Rubio as quieter, and both points are thinned out.",
-            "fix": "Add that Trump downplayed the controversy (outlet:p002) and that Rubio was more measured and quiet (outlet:p003)."
+            "question": "meaning",
+            "problem": "Rubio's 'core issue' remark is separated from the observation that he appeared to distance himself, so the reader misses that it was the distancing remark.",
+            "fix": "Put the quote right after the distancing sentence: he appeared to distance himself by telling reporters the core issue is whether chips were diverted in a way that harms the US (outlet:p003)."
           }
         ],
         "writer_boats": [
@@ -174614,8 +174579,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8ee69e372ec1c36bd7db27eeb46b1d6b4fc5f039e1f1a787fc0d31d41f5191aa",
-        "scored_at": "2026-12-02T11:20:40.144332+00:00"
+        "prose_sha256": "1b2f440049ee41efd1ec80cecdbdb22eec7115bc2cd9e9739e615bf7b30a290d",
+        "scored_at": "2026-12-02T15:36:18.618539+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -175109,10 +175074,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
       "key_points": [
-        "Bloomberg đưa tin CEO Jensen Huang thừa nhận khi tuyên thệ rằng chip AI của Nvidia đã bị chuyển vào Trung Quốc. Trong bản khai công bố ít phút trước phiên điều trần kín, ông nói Nvidia tuân thủ luật kiểm soát xuất khẩu và an ninh quốc gia, đồng thời phủ nhận Megaspeed chuyển chip sang Trung Quốc theo hiểu biết của mình.",
-        "Huang lập luận việc hạn chế nhà cung cấp Mỹ có thể tạo thị trường nội địa được bảo vệ cho Huawei, giúp hãng mở rộng quy mô và phát triển công nghệ cạnh tranh. Ông cho rằng bán chip cho Trung Quốc trong giới hạn an ninh là cách tốt nhất để Mỹ giữ vị thế dẫn đầu về hạ tầng AI.",
-        "Hai ủy ban Hạ viện dự kiến hỏi Huang về cáo buộc Megaspeed chuyển chip bị hạn chế qua Đông Nam Á và quan hệ với Alice Huang, cựu lãnh đạo Megaspeed bị quan chức Mỹ nghi làm gián điệp cho Bắc Kinh. Huang nói ông không tin Alice là gián điệp và không nghĩ mình từng chia sẻ thông tin mật với cô.",
-        "Bloomberg nhận định lời thừa nhận khi tuyên thệ trên thực tế đảo ngược nhiều năm phủ nhận việc chip Nvidia bị chuyển vào Trung Quốc. Huang nói an ninh quốc gia phải đặt giới hạn cho công nghệ tiên tiến; trong giới hạn đó, ông tin doanh nghiệp Mỹ nên cạnh tranh và Mỹ phải được tiếp cận chip tiên tiến nhất trước."
+        "Bloomberg đưa tin Jensen Huang thừa nhận dưới lời thề rằng chip AI của Nvidia đã bị chuyển vào Trung Quốc. Trước đó, CEO Nvidia nói theo hiểu biết của ông, Megaspeed không chuyển chip sang Trung Quốc và hãng đã tuân thủ luật kiểm soát xuất khẩu, an ninh quốc gia.",
+        "Huang bảo vệ việc bán chip cho Trung Quốc trong giới hạn, lập luận rằng hạn chế nhà cung cấp Mỹ có thể tạo thị trường được bảo hộ cho Huawei phát triển công nghệ cạnh tranh.",
+        "Phiên điều trần kín dự kiến hỏi về cáo buộc Megaspeed chuyển chip bị hạn chế qua Đông Nam Á và quan hệ của Huang với Alice Huang, cựu lãnh đạo Megaspeed bị quan chức Mỹ nghi làm gián điệp. Huang nói ông không tin Alice là gián điệp, không nghĩ mình từng đưa cô thông tin nhạy cảm và chưa nhận cảnh báo tình báo, dù Marco Rubio được đưa tin đã cảnh báo quan chức Mỹ; Nvidia cũng vừa bổ sung yêu cầu theo dõi chip.",
+        "Bloomberg nhận định lời thừa nhận đảo ngược nhiều năm Nvidia phủ nhận những vụ chuyển chip như vậy. Về chính sách, Huang thừa nhận không phải mọi thương vụ chip đều nên được phép và nói an ninh quốc gia phải đặt giới hạn cho việc tiếp cận công nghệ tiên tiến."
       ],
       "same_event_coverage_ids": [
         "4b1c6f7464d243cccc5e",
@@ -175132,7 +175097,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bloomberg: Huang thừa nhận chip Nvidia bị chuyển vào Trung Quốc; bản khai trước đó bác nghi vấn Megaspeed",
+      "editorial_headline_vi": "Bloomberg: Huang thừa nhận chip AI Nvidia bị chuyển vào Trung Quốc, đảo ngược nhiều năm phủ nhận",
       "summary_sources": [
         {
           "id": "outlet",
@@ -175147,38 +175112,35 @@
           "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
         }
       ],
-      "summary_limitations": [],
+      "summary_limitations": [
+        "source_conflict"
+      ],
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.85,
+        "value": 8.3,
         "answers": {
           "what": 8,
           "why": 8,
-          "notable": 7,
-          "meaning": 9
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader misses that Huang said he never got a defensive intelligence briefing about Alice Huang, and that Rubio reportedly warned senior officials about the relationship.",
-            "fix": "Add the no-briefing statement and the reported Rubio warning (outlet:p007-p008)."
-          },
-          {
-            "question": "notable",
-            "problem": "Huang's belief about Alice Huang reads as a present-tense view. The source limits it to the time of their interactions.",
-            "fix": "Render it as 'during their interactions he did not believe she was a Chinese intelligence asset or spy' (outlet:p007)."
-          },
-          {
             "question": "what",
-            "problem": "The denial is thinner than the source: it leaves out that Nvidia says it sold no restricted chips to any customer it believed was diverting or would divert them, and that Nvidia added new tracking controls this week.",
-            "fix": "Add the customer-belief qualifier and the new chip controls with tracking requirements (outlet:p004-p005)."
+            "problem": "'Trước đó' presents the written Megaspeed denial and the Bloomberg acknowledgement as a settled timeline. The sources do not reconcile the two, and Bloomberg does not tie the acknowledgement to Megaspeed.",
+            "fix": "Say the written statement, submitted minutes before the closed hearing (p003), denied Megaspeed diversion to the best of his knowledge (p004), while Bloomberg reports a broader under-oath acknowledgement of diversion (coverage2:p002), without implying the two are about the same shipments."
+          },
+          {
+            "question": "meaning",
+            "problem": "Huang's condition that the US should always get the most advanced chips first is missing from his policy position.",
+            "fix": "Add, per p010, that he said the US should always have access to the most advanced chips first and that America is stronger when US companies compete and win within security limits."
           },
           {
             "question": "why",
-            "problem": "Huang's longer-running argument is cut short.",
-            "fix": "Add that restrictions would also spread Chinese influence, and that sales would make China dependent on the US (outlet:p002, p009)."
+            "problem": "His rationale is narrowed to Huawei's protected market.",
+            "fix": "Add that restrictions let China develop competing standards and expand its influence (p002), and that he has long argued sales keep China dependent on the US (p009)."
           }
         ],
         "writer_boats": [
@@ -175186,8 +175148,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8ba2d8efb7c9e75998df2890d49c177321baf6e48b6eb16ef0c61dbb0c9a18bd",
-        "scored_at": "2026-12-02T11:29:49.885336+00:00"
+        "prose_sha256": "80a7355bb6eda2adf93e68d434c4ffb853ac5ff08441f6086aa84f632d77ab3c",
+        "scored_at": "2026-12-02T15:40:00.407634+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -176490,10 +176452,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-startups/rocketnews-fall-exposes-how-ai-startups-mistake-a-good-month-for-a-trajectory",
       "key_points": [
-        "Rocket.new gửi email thông báo đóng cửa vĩnh viễn; người dùng sẽ không thể truy cập dữ liệu sau ngày 31/12, theo Analytics India Magazine (AIM). AIM cho biết startup này đã huy động tổng cộng 25 triệu USD và từng tự nhận có 1,5 triệu người dùng tại 180 quốc gia ở đỉnh điểm.",
-        "AIM gắn sự sụp đổ với vấn đề quản trị quanh ARR, tức doanh thu định kỳ quy đổi theo năm. Bài viết cũng nêu CEO mắc bệnh đe dọa tính mạng và kế hoạch gọi vốn thất bại trước đợt thẩm định tài chính.",
-        "Theo AIM, Rocket.new từng công bố ARR đạt 4,5 triệu USD sau ba tháng, rồi đặt mục tiêu 20–25 triệu USD vào cuối năm đó và 60–70 triệu USD vào tháng 6 tiếp theo. AIM dẫn tin Moneycontrol rằng cuộc thẩm định của EY vào tháng 11 cho thấy ARR ở mức một chữ số triệu USD; Rocket.new bác bỏ các cáo buộc.",
-        "AIM cho rằng startup AI thu phí theo mức sử dụng cần minh bạch cách tính ARR; bài viết dẫn khuyến nghị nhà đầu tư đối chiếu số liệu với hợp đồng, mức dùng thực tế, hóa đơn và thanh toán. Sanjay Mehta còn khuyên xem NRR (doanh thu giữ lại tính cả phần tăng thêm) và GRR (doanh thu định kỳ còn lại sau sụt giảm), vì khách hàng có thể giữ hợp đồng nhưng gần như không dùng sản phẩm AI."
+        "Theo AIM, Rocket.new đã gửi email báo đóng cửa vĩnh viễn; người dùng sẽ không thể truy cập dữ liệu sau ngày 31/12. Công ty từng huy động tổng cộng 25 triệu USD và tự nhận có 1,5 triệu người dùng tại 180 quốc gia lúc cao điểm; AIM dẫn ET rằng Deloitte có thể tiếp nhận một phần nhân sự.",
+        "AIM nêu CEO Vishal Virani lâm bệnh nguy hiểm, kế hoạch gọi vốn đổ vỡ, rồi công ty trải qua thẩm định tài chính. Virani từng tuyên bố ARR (doanh thu định kỳ quy đổi theo năm) đạt 4,5 triệu USD sau ba tháng và đặt mục tiêu 60–70 triệu USD vào tháng 6; AIM dẫn Moneycontrol rằng EY thẩm định tháng 11, thấy ARR thực ở mức triệu USD một chữ số, song Rocket.new bác bỏ cáo buộc.",
+        "AIM nêu ví dụ một sản phẩm AI hỗ trợ khách hàng có ARR 600.000 USD từ khoản thu định kỳ, nhưng con số báo cáo thành 936.000 USD nếu cộng mức dùng thêm, khoản thử nghiệm trả phí và phí triển khai một lần. Nhà đầu tư Sanjay Mehta gọi khoảng chênh trong ví dụ này là sự nới rộng định nghĩa ARR.",
+        "AIM nhận xét việc quy đổi một tháng dùng AI tăng đột biến thành ARR có thể khiến nhà đầu tư đánh giá quá cao doanh thu định kỳ, bởi mức dùng có thể giảm sau giai đoạn đầu."
       ],
       "same_event_coverage_ids": [
         "1261fc05ac5c3259b184"
@@ -176507,7 +176469,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Rocket.new thông báo đóng cửa; AIM dẫn tin Moneycontrol về ARR ở mức một chữ số triệu USD",
+      "editorial_headline_vi": "Rocket.new từng huy động 25 triệu USD rồi báo đóng cửa vĩnh viễn; hãng bác bỏ cáo buộc về ARR",
       "summary_sources": [
         {
           "id": "outlet",
@@ -176517,35 +176479,39 @@
         }
       ],
       "summary_limitations": [
-        "source_conflict",
         "partial_source"
       ],
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.5,
+        "value": 7.7,
         "answers": {
           "what": 9,
-          "why": 8,
-          "notable": 9,
-          "meaning": 7
+          "why": 7,
+          "notable": 8,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn that Rocket.new is part of a wider pattern of inflated ARR claims in AI startups, or how the figure gets inflated.",
-            "fix": "Add that 11x.ai and Builder.ai have faced similar accusations (outlet:p018). Add a line on definition creep: annualising one good month, or counting pilots, one-time fees and unsigned deals (p022-p025)."
+            "problem": "The reader does not learn what the article concludes: investors should verify ARR independently, check NRR/GRR, and AI companies should be transparent about how they calculate ARR.",
+            "fix": "Add that, per p037-p038 and p044, investors should check NRR and GRR and verify ARR against contracts, invoices, payments and usage records, and that AI firms need to disclose how they compute ARR."
           },
           {
-            "question": "notable",
-            "problem": "The scale of early backing that made the fall striking is missing.",
-            "fix": "Mention the $15 million seed round with Salesforce Ventures, Accel and Together Fund, and the 10,000 paid subscribers within three months of the beta (outlet:p010)."
+            "question": "meaning",
+            "problem": "Rocket.new reads as an isolated case; the source places it in a pattern of inflated ARR at AI startups.",
+            "fix": "Mention that 11x.ai and Builder.ai were also accused of inflating run rate (p018)."
           },
           {
             "question": "why",
-            "problem": "The industry context the source opens with is absent.",
-            "fix": "Note briefly that early-stage AI startups are struggling as frontier models absorb their features and Big Tech poaches their teams (outlet:p007)."
+            "problem": "The causes are listed as a sequence; the source's framing that the fall came down to one number, ARR, and to governance issues around it is not stated.",
+            "fix": "State that, per p011 and p017, the collapse came down to ARR and governance issues around that single number."
+          },
+          {
+            "question": "notable",
+            "problem": "The year-end target of $20-25M and the startup's early traction are dropped, which weakens the sense of how large the claims were.",
+            "fix": "Add the $20-25M year-end target (p013), plus the $15M seed round from Salesforce Ventures and Accel and the 10,000 paid subscribers in three months (p010)."
           }
         ],
         "writer_boats": [
@@ -176553,8 +176519,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7d5aab084f7527da46533a8f2b874abe3d7352f075dcfe170ff4dfeadb1891e9",
-        "scored_at": "2026-12-02T13:18:32.072210+00:00"
+        "prose_sha256": "d7275e8e76309eca577d5eb7ff8efd191268a262741bf586a983a30ba2a7b46e",
+        "scored_at": "2026-12-02T15:40:00.407580+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -176781,6 +176747,982 @@
       ],
       "split_coverage_ids": [
         "f0d172909a67e15f9b48"
+      ]
+    },
+    {
+      "id": "2fef130b6e6e88b05555",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.404media.co/dataset-farmers-market-bushwick/",
+      "key_points": [
+        "Ở Bushwick, Brooklyn, Small Batch Dataset Farmers’ Market đã tới kỳ thứ ba; người bán mang tới USB trang trí, dữ liệu giấu trong các vật dụng và những bộ sưu tập cá nhân.",
+        "Người tổ chức Claire Hentschker kể rằng ý tưởng khởi đầu như một trò đùa: cô hỏi các nghệ sĩ về bộ dữ liệu quý nhất của họ, rồi nhận được nhiều phản hồi đến mức đăng lời mời bán dữ liệu lên Instagram. Những thứ họ nhắc đến gồm thư mục ảnh chụp màn hình riêng, tin nhắn từ người lạ và các bộ sưu tập không có công dụng cụ thể.",
+        "Nghệ sĩ Jackie Liu bán các email gửi nhầm cho người cùng tên và chuyển tiếp từng email đã bán tới đúng người nhận; cô nói mỗi cuộc gặp gỡ như vậy kể một câu chuyện khác nhau. Viola He bán những mảnh giấy ký tên, đánh số, ghi lại tin nhắn họ gửi từ năm 2016; phóng viên 404 Media mua một mảnh với giá một USD.",
+        "Theo 404 Media, giá trị của phiên chợ còn nằm ở cộng đồng gặp trực tiếp khi mọi người trao đổi dữ liệu, qua đó gắn họ với nghệ thuật và với nhau. Hentschker thừa nhận AI không có lợi cho nghệ sĩ, nhưng cho rằng dữ liệu cá nhân hoặc chưa số hóa vẫn đáng được chú ý."
+      ],
+      "same_event_coverage_ids": [
+        "8d2a4ad84e1f7d77648c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Dataset Farmers' Market in Bushwick",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Aarushi Bapna",
+          "Viola He"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Chợ dữ liệu thủ công ở Bushwick đến kỳ thứ ba với email gửi nhầm và tin nhắn cá nhân",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "404-media",
+          "url": "https://www.404media.co/dataset-farmers-market-bushwick/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader misses the core joke premise: once AI has scraped everything online, offline and personal data becomes the most valuable thing. That premise is what makes the market a response to AI.",
+            "fix": "Add Hentschker's line that the idea started as 'what if AI is the best thing that ever happened to artists', because offline data becomes most valuable after AI hoovers up the web (p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The future of the event is missing.",
+            "fix": "Mention that Hentschker plans to keep hosting the markets, with the next one in Berlin in early 2027 (p015)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The stated contrast with extractive data use is absent.",
+            "fix": "Add Liu's point that such events remind people data can be made by and for humans, not only extracted from them (p013, p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "42e467530c00c798f460a7d58c3b22b9ab6ed6d273f954a7f13de65cb288d2cd",
+        "scored_at": "2026-12-02T15:14:45.271331+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "0cf6ad0d8f69882f8727",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://eugenrochko.com/robots",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0b6d3d51b80bdc24c5f4",
+        "ea77d286e938fe03d421"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Objections to large language models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "d0f803352d4b5c46ae6a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "604b96a317951b5f9dbd"
+      ],
+      "split_coverage_ids": [
+        "6d077587453bd57232f5"
+      ]
+    },
+    {
+      "id": "056fa1be8b007179adb8",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "aa787c80aaf66e5318ed"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0acb62ef32b1d6320354",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-02/anthropic-expands-aws-partnership-with-new-ai-tools-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6a5d5f59ab61cd838054"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "cc35b3bd293e8c0cfd9f",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/aws-brings-claude-site-customer-facilities-marking-potential-boost-federal-clients/417460/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7fdc2c5d6cb676c4ddf1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8808231aa85923f28602",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The acquisition and environment-variable security tooling are the main subject; AI workflows are a secondary use case.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "97bb6ed513da0f96e416"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5bd43c558369b919cd02",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-features/the-ai-graveyard-startups-that-shut-down-and-big-tech-products-that-fell-short-in-2026",
+      "key_points": [
+        "Character.AI bước vào thủ tục phá sản Chapter 11; Rocket New báo với người dùng rằng nền tảng sẽ đóng ngày 31/12, theo email được chia sẻ trên mạng xã hội mà Analytics India Magazine dẫn lại. Bài tổng hợp của tạp chí ghi nhận nhiều startup AI đóng cửa năm 2026 tại Mỹ và Ấn Độ, trong đó có Yupp, ClimateAi, NeuroPixel.AI và JiviAI.",
+        "Analytics India Magazine nhận xét các startup AI nhỏ ở Ấn Độ gặp khó về phân phối, kiếm tiền, chi phí hạ tầng và duy trì mô hình kinh doanh.",
+        "Người dùng Rocket New có thể xuất dự án đến 31/12 và được hứa hoàn tiền phần thuê bao chưa sử dụng sau 5/12; startup này từng huy động 25,2 triệu USD. Kintsugi phát hành mã nguồn mở các mô hình và phương pháp nghiên cứu sau khi không được FDA cấp phép; đồng sáng lập Prateek Agarwal nói Alle chưa tìm được mô hình kinh doanh bền vững sau sáu lần đổi hướng.",
+        "Analytics India Magazine phân biệt dừng sản phẩm với đóng cửa công ty: Krutrim vẫn hoạt động dù đã dừng trợ lý Kruti và chuyển trọng tâm sang hạ tầng cloud cùng dịch vụ doanh nghiệp sau cắt giảm nhân sự. Với Character.AI, giao dịch tài sản trị giá 20 triệu USD liên quan Disney mới là đề xuất, còn phải qua đấu giá cạnh tranh và được tòa phê duyệt; đây không phải thương vụ mua toàn bộ công ty."
+      ],
+      "same_event_coverage_ids": [
+        "f8ae4e91be3b58d4210c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI startup closures in 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Character.AI vào Chapter 11, Rocket New báo đóng nền tảng giữa nhiều vụ rút lui khỏi AI năm 2026",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/the-ai-graveyard-startups-that-shut-down-and-big-tech-products-that-fell-short-in-2026"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.45,
+        "answers": {
+          "what": 8,
+          "why": 6,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn why Character.AI went into Chapter 11, even though it is the headline event.",
+            "fix": "Add that Character.AI faced high computing costs, legal scrutiny and safety questions about interactions with younger users (outlet:p045)."
+          },
+          {
+            "question": "why",
+            "problem": "The reasons behind Rocket New's shutdown, which the headline features, are missing.",
+            "fix": "Say that reports linked it to a collapsed $40–50M fundraise over due-diligence concerns, which the company disputed, citing limited runway and CEO Vishal Virani's health (outlet:p034)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The overall conclusion that 2026's closures show how hard the sector's economics are, while funding flows to a few large ventures, is only partly carried.",
+            "fix": "Add the framing from outlet:p002 and outlet:p024: funding continued to flow to a handful of large AI ventures while smaller ones struggled."
+          },
+          {
+            "question": "notable",
+            "problem": "The Character.AI sale process is thinner than the source.",
+            "fix": "Mention the $10M Smirks and Pangs stalking-horse bid for the consumer platform and user data, and the 1 December auction with a sale hearing on 3–4 December (outlet:p042, outlet:p044). Also note that the Disney deal is a non-exclusive perpetual IP licence (outlet:p041)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5fda7b1a4a0078989f62005d2c1110ff39e038f1721e47a3f22531cb78e12818",
+        "scored_at": "2026-12-02T15:21:56.638584+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2932bd5887bfa4b5a4fa",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6bdd4a32b980d3fd3148"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d84b3c28e775a6afa63a",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The report concerns EDP's renewable-energy expansion and grid constraints; AI is cited as a source of power demand.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/edp-eyes-european-growth-but-warns-about-grid-bottleneck-threat",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c68bbe11d3dc5960e151"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c9b434df94ae9c5c1036",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-02/td-securities-warns-of-ai-growth-shock-impacting-dollar-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e995f7e120ca291854fa"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8d3ef52e32eb442e59e8",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "key_points": [
+        "Jio Platforms thuộc Reliance Industries và Accenture công bố kế hoạch lập liên doanh 480 triệu USD để phát triển sản phẩm AI tự động hóa vận hành cho doanh nghiệp ở Mỹ và châu Âu. Mỗi bên sẽ góp 240 triệu USD; theo tuyên bố chung, liên doanh dự kiến bắt đầu hoạt động từ giữa đến cuối năm 2027.",
+        "Mukesh Ambani nói kinh nghiệm vận hành các doanh nghiệp lớn của Reliance sẽ định hướng phát triển sản phẩm; hai bên dự tính thử trong mảng viễn thông, bán lẻ và năng lượng của tập đoàn trước khi điều chỉnh cho khách hàng khác. Accenture mang đến quan hệ với hơn 9.000 khách hàng toàn cầu và hiểu biết ngành; hai bên cũng sẽ cấp phép công nghệ của mình cho liên doanh.",
+        "Trong viễn thông, hai bên dự tính tự động hóa quản lý mạng và chăm sóc khách hàng; ở bán lẻ, sản phẩm dự kiến bao quát tìm nguồn hàng, chuỗi cung ứng, cửa hàng và thương mại trực tuyến.",
+        "TechCrunch cho biết giá, khách hàng ngoài Reliance và mô hình AI sử dụng vẫn chưa được công bố; Reliance trước đó đã lập liên doanh AI 100 triệu USD với Meta và hợp tác về cloud với Google."
+      ],
+      "same_event_coverage_ids": [
+        "5bafc3e5ba1caacedd3a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jio and Accenture enterprise AI joint venture",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Mukesh Ambani"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Jio và Accenture công bố liên doanh AI 480 triệu USD, dự kiến vận hành từ giữa đến cuối năm 2027",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.1,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn who leads the venture or how it will sell.",
+            "fix": "Add that former Accenture chief offerings and products officer Senthil Ramani will lead it and that it will commit to specific business outcomes for customers upfront (outlet:p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The stated limit on how much automation is involved, and the human-oversight framing, are missing.",
+            "fix": "Add Julie Sweet's remark that the products would 'earn autonomy in stages and keep humans in the lead,' and note that the companies did not say how much of a customer's operations would be automated (outlet:p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "How the products will be deployed is left out.",
+            "fix": "Mention that they run on top of customers' existing software, with venture engineers integrating and testing them alongside customer teams (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "788e6c738f971075132a7a1645da0e157ac5a67565495fa247d4e5b33499cc4d",
+        "scored_at": "2026-12-02T15:21:56.638650+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5cd4b3634d7c0d0429b6",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3376587/nvidia-servers-hit-us3m-chinas-grey-market-us-closes-loopholes",
+      "key_points": [
+        "Theo ba đại lý chip Nvidia tại Trung Quốc, giá máy chủ AI gắn tám chip B300 giữ ở mức khoảng 22 triệu nhân dân tệ (3 triệu USD) trong vài tuần gần đây.",
+        "SCMP viết rằng các nhà phát triển mô hình AI trong nước khó rời hệ sinh thái Nvidia dù Mỹ đang siết kiểm soát xuất khẩu.",
+        "Tại Mỹ, theo bảng giá bên thứ ba mà SCMP dẫn, máy chủ tương tự thường có giá từ 770.000 USD đến 1,2 triệu USD, tùy đối tác phần cứng.",
+        "Các mức giá được SCMP dẫn cho thấy máy chủ tương tự được báo giá cao hơn tại Trung Quốc, nhưng số liệu ở đây lần lượt đến từ ba đại lý và bảng giá bên thứ ba tại Mỹ."
+      ],
+      "same_event_coverage_ids": [
+        "6e4587d730e4b1c7a56d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia B300 server prices in China's grey market",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Ba đại lý tại Trung Quốc báo giá máy chủ Nvidia tám chip B300 khoảng 3 triệu USD trong vài tuần gần đây",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3376587/nvidia-servers-hit-us3m-chinas-grey-market-us-closes-loopholes"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.55,
+        "answers": {
+          "what": 7,
+          "why": 7,
+          "notable": 6,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader misses the nearly 50% rise from about 15 million yuan a few months earlier, and that these are grey-market prices.",
+            "fix": "Add that the price rose nearly 50% from about 15 million yuan a few months earlier (p004), and describe the sales as China's grey market as the U.S. closes loopholes (p001)."
+          },
+          {
+            "question": "why",
+            "problem": "Developers' dependence on Nvidia is stated but not tied to why buyers pay these prices.",
+            "fix": "State that buyers are paying steep prices because domestic model developers struggle to pivot away from Nvidia's ecosystem (p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "'Higher' understates the size of the gap the source reports.",
+            "fix": "Say the Chinese price is more than double the U.S. price (p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "cf07de0c92c4ab6b80e24dd6913caa74eac7926df243c2962f85f2c23f4fadb5",
+        "scored_at": "2026-12-02T15:14:45.271498+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "37d9db18320a2c0f2b4f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "key_points": [
+        "Ora ra mắt với 75 triệu USD vốn đầu tư từ các nhà đầu tư gồm Sequoia Capital, Index Ventures và Bessemer Venture Partners, hướng tới việc giúp website phục vụ tác nhân AI (phần mềm thao tác thay người dùng). Đồng sáng lập kiêm CEO Assaf Elovic cho biết công ty được định giá 435 triệu USD sau khoản đầu tư.",
+        "TechCrunch giải thích rằng tác nhân AI thường phải mở trình duyệt, bấm nút và đi qua các trang vốn được thiết kế cho người, làm những việc đơn giản trở nên chậm, tốn kém và kém ổn định. Dẫn nghiên cứu nội bộ, Elovic nói tác nhân dùng website thiết kế cho người có thể tiêu thụ lượng token, tức đơn vị dữ liệu mô hình xử lý, gấp 45 lần khi dùng website được tối ưu cho tác nhân.",
+        "Elovic nêu kết quả của MongoDB: từ khi hợp tác với Ora, công ty này được tác nhân AI đề xuất nhiều hơn 25%, còn số lượt chuyển từ tác nhân AI sang đăng ký và sử dụng sản phẩm tăng 270%, theo lời ông.",
+        "TechCrunch mô tả Ora là cách để doanh nghiệp điều chỉnh dịch vụ hiện có cho tác nhân AI mà không phải xây lại website. Elovic cho rằng vai trò của Ora là bổ sung cho các công ty giúp doanh nghiệp được AI tìm thấy: Ora tập trung vào việc xảy ra sau khi tác nhân đã tới website."
+      ],
+      "same_event_coverage_ids": [
+        "eafc2a11307ee009a57e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Ora",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Andrew Ng",
+          "Marc Benioff",
+          "Dharmesh Shah",
+          "Aravind Srinivas",
+          "Guillermo Rauch",
+          "Assaf Elovic"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Ora ra mắt với 75 triệu USD từ Sequoia, Index và Bessemer, hướng tới website cho tác nhân AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.4,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn how Ora works in practice or how far it has spread.",
+            "fix": "Say that businesses enter their URL into Ora's tool to get an agent-usability score and feedback, and that more than 160,000 businesses have used it (outlet:p007, outlet:p011)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The time limit on the complementary role is lost, and so is Elovic's view of where the field is heading.",
+            "fix": "Keep 'for now' and add Elovic's claim that AEO will be 'dead over the next few years' (outlet:p015-p017)."
+          },
+          {
+            "question": "what",
+            "problem": "The funding structure is flattened into a single round.",
+            "fix": "Say the money came from a seed round led by Sequoia and Index plus a Series A led by Bessemer (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "578318a952917d8955074b72f872c16bd50eedd34bb7c2cc8cfe13c88e54b73e",
+        "scored_at": "2026-12-02T15:14:45.271529+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "731707b9a398e77ef103",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The main update is a unified website Favorites feature across Google Search and Discover; its presence in AI search features is secondary.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "553a1f780ffd490c4058"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ec5f5e52f3dab25a3a45",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "key_points": [
+        "Theo TechCrunch, AWS lần đầu đưa Claude vào trung tâm dữ liệu của khách hàng; Anthropic cho biết dịch vụ Claude qua AWS AI Factories hiện khả dụng trên hạ tầng riêng do AWS xây dựng và vận hành. Khách hàng cung cấp mặt bằng, điện và hệ thống làm mát; Claude được phục vụ qua Amazon Bedrock, còn quá trình xử lý yêu cầu diễn ra trong trung tâm dữ liệu của họ.",
+        "Anthropic cho biết một số khách hàng cần năng lực tính toán riêng hoặc phải giữ dữ liệu tại chỗ theo quy định ngành và chủ quyền dữ liệu. Theo công ty, tự dựng hạ tầng AI như vậy đòi hỏi chuyên môn đặc thù, nhiều năm triển khai và công sức vận hành liên tục.",
+        "Akbank nói các quy định tại Türkiye kiểm soát nơi đặt hệ thống và dữ liệu của ngân hàng; họ nhìn thấy tiềm năng sử dụng Claude chạy qua AWS trong trung tâm dữ liệu của mình. Forlex cho biết nhiều hãng luật tại Brazil cần giữ dữ liệu nhạy cảm của khách hàng trong trung tâm dữ liệu riêng vì nghĩa vụ bảo mật nghề nghiệp và quy định bảo vệ dữ liệu.",
+        "Theo Anthropic, cách triển khai này giữ yêu cầu và câu trả lời tại trung tâm dữ liệu khách hàng, nhưng Claude qua AWS AI Factories chỉ khả dụng ở những khu vực được phê duyệt."
+      ],
+      "same_event_coverage_ids": [
+        "49a39944096ca367c508",
+        "4c58664888e3852f6cb5",
+        "8fd68caf15bb5f69a62c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude via AWS AI Factories",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo TechCrunch, Claude lần đầu có mặt tại trung tâm dữ liệu khách hàng qua AWS AI Factories",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "anthropic",
+          "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.45,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn which Claude models can run on premises.",
+            "fix": "Say that Opus, Sonnet and Haiku are available, that Fable access varies by geography, and that new models arrive when they launch in AWS Regions (outlet:p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The operating guarantees are missing.",
+            "fix": "Add that AWS holds the deployment to the same security and operational standards as an AWS Region, and that the customer and AWS jointly agree on operator nationality and security clearance (outlet:p001, outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0cac976d40766597bdfd4100982505c91242e3e446779525db39cad9d6428c10",
+        "scored_at": "2026-12-02T15:14:45.271557+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "486c3b4a4df1226c8407",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+      "key_points": [
+        "Anthropic công bố hai cách dùng Claude trên AWS: Claude Managed Agents for Amazon Bedrock, dịch vụ chạy tác nhân AI (chương trình tự xử lý công việc), và Claude via AWS AI Factories, đưa Claude vào trung tâm dữ liệu của khách hàng. Managed Agents đang được xem trước công khai; với AI Factories, việc xử lý diễn ra tại chỗ và đầu vào, đầu ra được giữ tại đó theo mặc định.",
+        "Theo Anthropic, tác nhân chạy nhiều giờ thường cần môi trường hoạt động và nơi lưu tiến độ; AWS đảm nhiệm hai phần này trong Managed Agents. Hãng nói các quy định buộc một số tổ chức giữ dữ liệu nhạy cảm trong trung tâm dữ liệu riêng, nơi Claude trước đây chưa có mặt.",
+        "Theo ví dụ của Anthropic, một hãng sản xuất có thể dùng tác nhân chuyển hệ thống đã tồn tại hàng chục năm sang ngôn ngữ hiện đại, trong khi kỹ sư kiểm tra các thay đổi. Hãng cũng nêu trường hợp ngân hàng ở nước buộc lưu hồ sơ tài khoản tại chỗ có thể dùng Claude để phát hiện gian lận hoặc điều tra rửa tiền.",
+        "Theo Anthropic, khách hàng có thể chọn hoặc kết hợp các cách dùng Claude tùy người sử dụng và bên vận hành dịch vụ. Hãng cho biết Enterprise Frontier Safeguards đang ở giai đoạn beta công khai cho khách hàng đủ điều kiện và hiện chưa bao phủ các phiên Managed Agents."
+      ],
+      "same_event_coverage_ids": [
+        "2f318bb167fcb9437130"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude on AWS",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic công bố hai cách dùng Claude trên AWS: tác nhân chạy nhiều giờ và triển khai tại chỗ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "anthropic",
+          "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Enterprise Frontier Safeguards is named without saying what it is, so the reader cannot tell why its gap matters.",
+            "fix": "Explain that it detects sophisticated misuse while staying compatible with zero data retention, that neither Anthropic nor AWS retains the data, and that it will be available in AI Factories (outlet:p012-p013)."
+          },
+          {
+            "question": "notable",
+            "problem": "The governance fit of Managed Agents is missing.",
+            "fix": "Add that teams can use their existing AWS controls, IAM for agent access and CloudTrail for activity logs (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The models available on premises are not stated.",
+            "fix": "Say that Opus, Sonnet and Haiku are available and that Fable access varies by geography (outlet:p009)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "df391d1c76fde005e58bce35e93d2bc06571478bf08bc561b9b42c0948bfc648",
+        "scored_at": "2026-12-02T15:14:45.271584+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "306779937977416c22a4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "key_points": [
+        "Anthropic công bố Claude Managed Agents for Amazon Bedrock ở bản thử nghiệm công khai: khách hàng Bedrock có thể tạo agent (phần mềm AI tự thực hiện công việc) trên hạ tầng và hệ thống xử lý dữ liệu do AWS quản lý.",
+        "Theo Anthropic, AWS vận hành dịch vụ; lời nhắc, kết quả, bộ nhớ và lịch sử phiên của agent nằm trong AWS, còn công cụ chạy mã nằm trong tài khoản AWS của khách hàng. Agent có thể dùng tệp từ Amazon S3 và truy cập hệ thống nội bộ qua AgentCore Gateway; cổng này giữ thông tin đăng nhập và áp dụng quyền IAM do khách hàng đặt.",
+        "Ripple cho biết họ chuyển từ thử nghiệm sang chạy các agent phụ trách phát hành theo lịch và đánh giá sau triển khai trong vài ngày. Anthropic nói dịch vụ không thu thêm phí riêng; khách hàng trả phí dùng Claude theo giá Bedrock hiện hành và phí tài nguyên AWS mà agent sử dụng.",
+        "Theo Anthropic, bản Bedrock đang thử nghiệm công khai phù hợp với doanh nghiệp cần AWS xử lý dữ liệu hoặc giữ quá trình suy luận của mô hình trong khu vực được hỗ trợ; với Claude Platform on AWS, Anthropic vận hành dịch vụ và xử lý dữ liệu."
+      ],
+      "same_event_coverage_ids": [
+        "54d4e9c262375963bdf5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude Managed Agents for Amazon Bedrock",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic đưa Claude Managed Agents lên Amazon Bedrock ở bản thử nghiệm công khai, AWS vận hành dịch vụ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "anthropic",
+          "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.65,
+        "answers": {
+          "what": 10,
+          "why": 7,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is not told the stated point of the release: teams can govern agents through their existing Bedrock reviews and policies, with encryption at rest, IAM and CloudTrail included.",
+            "fix": "Add that security and compliance teams can govern agents through their usual Bedrock reviews and policies, and that encryption at rest, IAM policies and CloudTrail are included (outlet:p004, outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "Only Ripple is named. The reader misses the other early access customers and the strongest quantified result.",
+            "fix": "Name the early access customers: Above Security, Ripple, Nomura Research Institute and KnowBe4 (outlet:p019). Then add that one customer moved a demanding agent over in a few days and matched its accuracy at 41% lower model cost (outlet:p020), without naming that customer, because the source does not."
+          },
+          {
+            "question": "meaning",
+            "problem": "The contrast with Claude Platform on AWS leaves out why a team might pick it instead.",
+            "fix": "Add that on Claude Platform on AWS new features are typically available on launch day, and that access and billing run through the customer's AWS account and count toward AWS commitments (outlet:p027)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c66482d08bf368771530e851f0bfa5c047ccebb163bbb76b15e2c537ba18f129",
+        "scored_at": "2026-12-02T15:14:45.271610+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "04a2dac8f7340def8a2e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "key_points": [
+        "Google sắp bổ sung cài đặt cho phép giữ Search Services History (lịch sử dịch vụ tìm kiếm), đồng thời từ chối dùng hoạt động về sau trên các dịch vụ này để huấn luyện AI tạo sinh. Theo The Verge, chính sách áp dụng đầu năm nay từng buộc người dùng tắt lịch sử này để chặn huấn luyện AI trên các dịch vụ Google.",
+        "Google nói cài đặt mới cho người dùng kiểm soát dữ liệu chi tiết hơn.",
+        "Khi cài đặt ra mắt trong vài tháng tới, người dùng có thể đổi lựa chọn tại trang Search Services History. Google nêu Search, Maps và Shopping là các dịch vụ có hoạt động về sau thuộc phạm vi lựa chọn này.",
+        "Theo The Verge, khi cài đặt ra mắt, người dùng có thể giữ tính năng tự động hoàn thành và xem lại tìm kiếm cũ mà không phải cho phép dùng hoạt động về sau trên các dịch vụ tìm kiếm để huấn luyện AI."
+      ],
+      "same_event_coverage_ids": [
+        "2bdc26fb5395219307eb",
+        "83ffb1c437bff86eb798"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google AI training opt-out",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google sắp cho giữ lịch sử dịch vụ tìm kiếm và từ chối dùng hoạt động về sau để huấn luyện AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told plainly that this reverses the policy Google introduced earlier this year. The contrast is only implied.",
+            "fix": "State that the new setting reverses the earlier policy that required turning off Search Services History to block AI training (outlet:p001, p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that Search Services History also controls personalization of Google's apps. That context explains what users kept losing under the old policy.",
+            "fix": "Add that, besides AI training, the Search Services History setting decides whether Google uses activity to personalize its apps (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "33f73dae98347755345afad57b5c23e2c9c41a463ca0c81220af38ddfe0f5544",
+        "scored_at": "2026-12-02T15:14:45.271633+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
       ]
     }
   ]
