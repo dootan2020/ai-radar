@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:27:33.423510+00:00",
-  "input_generated_at": "2026-12-02T22:46:27Z",
+  "generated_at": "2026-12-03T01:13:17.062303+00:00",
+  "input_generated_at": "2026-12-03T00:47:07Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -180132,10 +180132,10 @@
       "use_original_title": false,
       "source_url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
       "key_points": [
-        "Tại GTC Washington, D.C., CEO NVIDIA Jensen Huang cho rằng an toàn và năng lực AI không phải đánh đổi cho nhau. Ông đưa ra nhận định trong phiên thảo luận về an toàn agent (hệ thống AI thực hiện nhiệm vụ), cùng đại diện Hugging Face, CrowdStrike, Palantir và Bộ Chiến tranh Mỹ.",
-        "Huang cho rằng một phần an toàn đến từ năng lực và một phần năng lực đến từ an toàn. Ông nói các hệ thống chạy và giám sát agent (hệ thống AI thực hiện nhiệm vụ) cần “lá chắn” gồm quyền hạn tối thiểu và giám sát liên tục.",
-        "Huang đề xuất quyền hạn tối thiểu và giám sát liên tục cho agent trong các hệ thống vận hành mới. Ông còn đề nghị huấn luyện và thử agent trong môi trường mô phỏng trước khi triển khai, với nhóm kiểm thử tấn công và nhóm phòng thủ đối kháng nhau.",
-        "Huang xem mô hình mở là nền tảng cho cách tiếp cận an toàn này. Ông kêu gọi hợp tác với chính phủ và luôn chú trọng an ninh quốc gia, an toàn và bảo mật."
+        "Tại GTC Washington, D.C., CEO NVIDIA Jensen Huang lập luận rằng an toàn và năng lực của agent (hệ thống AI tự thực hiện nhiệm vụ) không đối nghịch. Ông nêu quan điểm tại phiên thảo luận cùng đại diện Hugging Face, CrowdStrike, Palantir và Bộ Chiến tranh Mỹ.",
+        "Theo Huang, năng lực góp phần tạo an toàn và an toàn góp phần nâng năng lực; ông đề nghị cấp cho agent quyền tối thiểu và giám sát liên tục. Ông xem mô hình mở là nền tảng cho an toàn; trước đó, NVIDIA công bố dòng mô hình mở NVIDIA Nemotron 4 cùng công cụ và quan hệ hợp tác về an toàn agent.",
+        "Huang đề nghị huấn luyện và thử agent trong bản sao số (môi trường mô phỏng) trước khi triển khai, tương tự cách thử robot. Theo ông, nhóm kiểm thử tấn công và nhóm phòng thủ cần đối đầu trong môi trường đó trước khi agent được đưa vào sử dụng.",
+        "Kết lại, Huang kêu gọi hợp tác với chính phủ và luôn lưu ý an ninh quốc gia, an toàn, bảo mật khi cùng xây dựng tương lai mà ông mô tả."
       ],
       "same_event_coverage_ids": [
         "211abf3d4f94f194062f"
@@ -180151,7 +180151,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Jensen Huang nói an toàn và năng lực AI bổ trợ nhau, đề nghị thử agent trong mô phỏng",
+      "editorial_headline_vi": "Jensen Huang nói an toàn và năng lực của agent hỗ trợ nhau, đề nghị thử trong bản sao số",
       "summary_sources": [
         {
           "id": "outlet",
@@ -180164,29 +180164,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 8.75,
         "answers": {
           "what": 9,
-          "why": 9,
-          "notable": 7,
+          "why": 10,
+          "notable": 8,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "Paragraph 3 repeats the minimum-permissions point, while the announcements Huang walked through are missing.",
-            "fix": "Replace the repetition with the space-bound, solar-powered Kyber Galaxy supercomputer built with SpaceX and the Nemotron 4 open model family (outlet:p004, outlet:p010)."
+            "problem": "The reader never learns about the week's headline announcement: NVIDIA Kyber Galaxy, a solar-powered, radiator-cooled supercomputer meant to go to space and built with SpaceX.",
+            "fix": "Add one sentence on Kyber Galaxy as an orbital computing platform built with SpaceX (outlet:p004, p010)."
           },
           {
             "question": "meaning",
-            "problem": "The reader does not learn Huang's claims that physical AI and robotics will underpin US reshoring of manufacturing, and that factories and data centers could go to space.",
-            "fix": "Add one sentence on reshoring and industrializing space (outlet:p008, outlet:p009)."
+            "problem": "Huang's broader points are missing: physical AI and robotics as the foundation for bringing manufacturing back to the US, and the chance to put factories and data centers in space.",
+            "fix": "Briefly mention his manufacturing and space-industrialization remarks (outlet:p008, p009)."
           },
           {
-            "question": "why",
-            "problem": "Huang's reason for backing open models is dropped.",
-            "fix": "Add his line that open models are 'the ultimate democracy of technology' (outlet:p007)."
+            "question": "what",
+            "problem": "The panel list leaves out NVIDIA's own leaders, and the panel's title on safety and security in the age of agents is not given.",
+            "fix": "Note that the panel 'Advancing Safety and Security in the Age of Agents' also included NVIDIA leaders (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -180194,8 +180194,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0e42bfbe92dab4d3f35a43664ce21b1142ea5661143cbed0eca41d2e1c4e174b",
-        "scored_at": "2026-12-02T23:22:30.770154+00:00"
+        "prose_sha256": "479009f4a3a18716cc9c51061bc596b6124d835eeac2c350f67bdad64aa7d84d",
+        "scored_at": "2026-12-03T01:13:17.055326+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -180493,10 +180493,10 @@
       "use_original_title": true,
       "source_url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
       "key_points": [
-        "CNN ghi nhận thêm nghệ sĩ rời Facebook và Instagram dù Meta đã hoãn vô thời hạn việc sửa điều khoản vào ngày 5/11. Meta nói hãng đang trao đổi với các bên liên quan trong thời gian tạm dừng, còn điều khoản hiện hành vẫn có hiệu lực.",
-        "CNN cho biết tranh do AI tạo đang lấy bớt việc kinh doanh của nghệ sĩ, đặc biệt trên Instagram và Facebook; Burnham nói các tài khoản giả dẫn người theo dõi tới cửa hàng và quảng cáo. Các nghệ sĩ nói với CNN rằng theo điều khoản đề xuất, hình ảnh và phong cách của họ có thể bị thu thập mà họ không biết để huấn luyện AI tạo sinh.",
-        "Burnham kể năm 2024, một tài khoản Pinterest mạo danh đã tạo bản AI từ tranh màu nước của anh rồi rao qua các hồ sơ giả trên Shopify, Facebook và Instagram. Andrew Scott nói một người dùng tác phẩm gốc của anh làm điểm khởi đầu cho video AI; theo Scott, một bài đăng của người này đạt 50 triệu lượt xem.",
-        "Nicole McKay nhận định việc rời Meta đặt nghệ sĩ trước lựa chọn khó giữa bảo vệ tác phẩm và duy trì kênh bán hàng, sinh kế. Dù Meta nói điều khoản hiện hành vẫn áp dụng khi hãng tạm dừng sửa đổi, Burnham cho biết anh không tin sẽ có đủ biện pháp bảo vệ nghệ sĩ."
+        "CNN cho biết một số nghệ sĩ tiếp tục rời các nền tảng Meta dù công ty đã hoãn vô thời hạn thay đổi điều khoản vào ngày 5/11. Meta nói điều khoản hiện hành vẫn có hiệu lực.",
+        "Theo CNN, tranh tạo bằng AI đang lấy mất việc kinh doanh của người sáng tạo; dự thảo điều khoản của Meta khiến một số nghệ sĩ độc lập giảm dùng các nền tảng này. Các nghệ sĩ lo hình ảnh và phong cách của họ có thể bị thu thập để huấn luyện AI mà họ không biết; dự thảo còn cho phép phần mềm lấy dữ liệu từ website bên ngoài khi chủ tài khoản doanh nghiệp chưa cho phép.",
+        "Họa sĩ Matty Burnham kể với CNN rằng năm 2024, một tài khoản mạo danh đã tạo phiên bản AI từ tranh màu nước của anh rồi rao trên các hồ sơ giả qua Shopify, Facebook và Instagram. Samantha Waldron cho biết cô đã xóa các trang Facebook cá nhân và doanh nghiệp, đồng thời chuyển tài khoản Instagram kinh doanh sang tài khoản cá nhân.",
+        "Nicole McKay, giám đốc quan hệ nghệ sĩ tại The Guild of Artists and Artisans, nhận định người dùng Meta để giới thiệu và bán tác phẩm phải lựa chọn khó khăn giữa bảo vệ tác phẩm và duy trì sinh kế. Nghệ sĩ gốm Nancy Chen dè chừng việc đăng ảnh tác phẩm hoàn thiện lên Meta nhưng chưa quyết định rời đi."
       ],
       "same_event_coverage_ids": [
         "eef87a9860953f6b9037"
@@ -180527,39 +180527,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 8.1,
         "answers": {
           "what": 9,
-          "why": 8,
-          "notable": 8,
-          "meaning": 6
+          "why": 9,
+          "notable": 7,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "Burnham's distrust comes straight after Meta's pause ('Dù Meta nói điều khoản hiện hành vẫn áp dụng...'), so it reads as a reaction to Meta. In the source, he is criticising the UK government for putting profitable tech start-ups ahead of artists.",
-            "fix": "Keep the UK government context for Burnham's quote (p034) and drop the link to Meta's pause."
+            "problem": "The reader does not learn what recourse exists or that artists consider it insufficient.",
+            "fix": "Add that artists can register copyright and file takedowns, including through Meta's IP Reporting Center, but say these changes do not go far enough (outlet:p028-p029, p033)."
           },
           {
             "question": "notable",
-            "problem": "The reader does not learn that Burnham traced the impersonating Pinterest account to Ho Chi Minh City, Vietnam, though he does not know who ran it. This detail matters to a Vietnamese reader.",
-            "fix": "Add that the account was traced to Ho Chi Minh City and that its operator is unknown (p002)."
+            "problem": "The most striking figures and actions are missing.",
+            "fix": "Add Scott's case of an impersonator's AI knockoff reaching 50 million views (outlet:p023), and the 'Meta blackout' protest from October 30 to November 6 (outlet:p017)."
           },
           {
-            "question": "meaning",
-            "problem": "The reader does not learn what artists can do: register copyright, file infringement claims, request takedowns, or report impersonators through Meta's Intellectual Property Reporting Center.",
-            "fix": "Add one sentence on these remedies (p028-p029) and on artists saying the changes still do not go far enough (p033)."
-          },
-          {
-            "question": "why",
-            "problem": "The reader does not learn what the proposed terms actually allow: automated scraping of business accounts and linked external sites (portfolios, online stores) without the owners' permission.",
-            "fix": "State the scraping scope given in p008."
-          },
-          {
-            "question": "what",
-            "problem": "The timeline and the protest are missing. The terms were first set for October 30, then moved to November 20, and some artists went dark from October 30 to November 6 in a 'Meta blackout' started by Wimberley.",
-            "fix": "Briefly add the earlier dates and the blackout protest (p009, p017)."
+            "question": "notable",
+            "problem": "The Burnham case loses its specifics.",
+            "fix": "Say the impersonator was a Pinterest account that Burnham traced to Ho Chi Minh City, Vietnam, though he does not know who ran it (outlet:p001-p002)."
           }
         ],
         "writer_boats": [
@@ -180567,8 +180557,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "da8feb0214710d9f4aaf00342f6b0064d146db4eb9aa0f0124b2210ccc781b66",
-        "scored_at": "2026-12-02T21:24:19.930632+00:00"
+        "prose_sha256": "28b92d9d619271fc2a0d0d06dda88c232d81db643d81452caf613fd4b513428d",
+        "scored_at": "2026-12-03T01:08:44.961420+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -181307,10 +181297,10 @@
       "use_original_title": true,
       "source_url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
       "key_points": [
-        "Theo NVIDIA, trong năm đầu tiên Genesis Mission của Bộ Năng lượng Mỹ (DOE) đã khởi động hàng trăm dự án, từ năng lượng nhiệt hạch đến vật liệu thiết yếu. Chương trình chọn các dự án từ hơn 5.000 đề xuất; ông Darío Gil gọi đây là đợt hưởng ứng lớn nhất trong lịch sử DOE.",
-        "Gil nói Genesis đặt trên nhận định rằng cuộc cách mạng điện toán sẽ thay đổi cách Mỹ làm khoa học và kỹ thuật. Theo ông, các phòng thí nghiệm sẽ tùy chỉnh mô hình AI bằng chuyên môn và dữ liệu riêng, thay vì tự xây những mô hình tiên tiến nhất.",
-        "Ian Buck nêu một dự án tác nhân AI (phần mềm phối hợp nhiều bước công việc) giai đoạn đầu tại Argonne National Laboratory: việc mô phỏng vật liệu, thu thập dữ liệu và viết báo cáo rút từ vài tuần xuống vài ngày. Một dự án giai đoạn hai đang xây bản sao số của lò nhiệt hạch SPARC để mô phỏng lò trước khi vận hành; lò đặt mục tiêu chứng minh tạo ra năng lượng nhiều hơn mức tiêu thụ vào năm 2028.",
-        "Gil cho rằng công nghệ cần giải quyết những vấn đề thực sự quan trọng với con người và được sử dụng an toàn; theo ông, năng lực của nó không còn là điều phải bàn cãi."
+        "Theo NVIDIA, trong năm đầu, Genesis Mission do Bộ Năng lượng Mỹ (DOE) dẫn dắt đã khởi động hàng trăm dự án từ hơn 5.000 đề xuất, gồm nghiên cứu nhiệt hạch và vật liệu thiết yếu. Tại GTC Washington, D.C., Thứ trưởng phụ trách khoa học DOE Darío Gil và Phó chủ tịch phụ trách điện toán hiệu năng cao NVIDIA Ian Buck điểm lại tiến độ chương trình.",
+        "Gil nói Genesis dựa trên nhận định điện toán sẽ thay đổi cách làm khoa học và kỹ thuật ở Mỹ; theo ông, các phòng thí nghiệm sẽ tùy chỉnh mô hình AI bằng chuyên môn và dữ liệu riêng.",
+        "Liên minh 70 đối tác, gồm NVIDIA, cam kết 2,5 tỷ USD dưới dạng năng lực tính toán, quyền dùng mô hình và các nguồn lực khác. Buck nêu một dự án tác nhân AI (phần mềm phối hợp nhiều bước công việc) với Argonne National Laboratory: mô phỏng vật liệu, thu thập dữ liệu và báo cáo rút từ vài tuần xuống vài ngày.",
+        "Theo NVIDIA, bản sao số SPARC đang được xây dựng sẽ hướng dẫn thí nghiệm khi lò vận hành, với mục tiêu chứng minh mức năng lượng thu được lớn hơn mức tiêu thụ trong vài tuần hoặc vài tháng; Gil đối chiếu với gần 20 năm tại Lawrence Livermore. Gil gọi triển vọng đó là sự tăng tốc; ông cho biết năm sau 15 cơ quan liên bang sẽ đưa kinh phí và cộng đồng nghiên cứu vào nền tảng chung của chương trình."
       ],
       "same_event_coverage_ids": [
         "b7fcbc8be917668301fd"
@@ -181327,7 +181317,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Genesis Mission khởi động hàng trăm dự án từ hơn 5.000 đề xuất trong năm đầu",
+      "editorial_headline_vi": "Genesis Mission có hàng trăm dự án từ hơn 5.000 đề xuất, 70 đối tác cam kết 2,5 tỷ USD",
       "summary_sources": [
         {
           "id": "outlet",
@@ -181340,10 +181330,10 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.3,
+        "value": 7.9,
         "answers": {
           "what": 9,
-          "why": 10,
+          "why": 8,
           "notable": 7,
           "meaning": 7
         },
@@ -181351,23 +181341,23 @@
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader never learns the scale of resources behind the mission.",
-            "fix": "Add that a consortium of 70 partners, including NVIDIA, committed $2.5 billion in compute, model access and other resources (outlet:p005)."
+            "problem": "SPARC appears without any explanation, so a reader cannot tell that it is a fusion reactor or who is building its twin.",
+            "fix": "Say that SPARC is a fusion reactor aiming to demonstrate energy gain by 2028, and that the digital twin is a phase two project with Commonwealth Fusion Systems, MIT, NVIDIA and others (outlet:p012)."
           },
           {
             "question": "meaning",
-            "problem": "The source's central acceleration point is missing.",
-            "fix": "Add that fusion gain took almost 20 years to reach at Lawrence Livermore, while the SPARC digital twin aims to help show gain within weeks or months of switch-on, which Gil called 'compression' and 'acceleration' (outlet:p013, outlet:p014)."
+            "problem": "The comparison with nearly 20 years at Lawrence Livermore loses its point because the reader is not told this was the only time fusion produced energy gain.",
+            "fix": "Add that Livermore is the only place fusion has produced energy gain, and that it took almost 20 years to get there (outlet:p013)."
           },
           {
-            "question": "what",
-            "problem": "The speakers appear without roles or setting, so the reader cannot tell who Gil and Buck are or that NVIDIA is the publisher and a participant.",
-            "fix": "Identify Gil as DOE under secretary for science and Buck as NVIDIA vice president of hyperscale and HPC, speaking at GTC Washington, D.C. (outlet:p002)."
+            "question": "notable",
+            "problem": "NVIDIA's own role in the mission is missing.",
+            "fix": "Add that NVIDIA is in more than 170 phase one projects and all 14 phase two grand challenges, building on $1B committed in July over five years (outlet:p006)."
           },
           {
-            "question": "meaning",
-            "problem": "The next step for the mission is missing.",
-            "fix": "Add that next year 15 federal agencies will bring their own funding and research communities onto the shared platform (outlet:p017)."
+            "question": "why",
+            "problem": "Open models are central to the effort, but the reason is missing.",
+            "fix": "Add Gil's estimate that about 75% of the tokens used by the labs' 40,000 scientists and engineers will need to come from open models to keep costs in check (outlet:p007-p008)."
           }
         ],
         "writer_boats": [
@@ -181375,8 +181365,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b0dfd39e96e65979ae3dbc7a0415b62c07e9c6a7ba1b3475ce8630c053477cd9",
-        "scored_at": "2026-12-02T23:08:27.057571+00:00"
+        "prose_sha256": "fd32e734c5c2f2fcf002b4af686fbe44b9314efd08f433b1f15bdb2700298cd3",
+        "scored_at": "2026-12-03T01:08:44.961322+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -181559,10 +181549,10 @@
       "use_original_title": false,
       "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
       "key_points": [
-        "OpenAI và Salesforce mở rộng hợp tác; plugin Salesforce nâng cấp đang ở bản beta trong ChatGPT, bổ sung quy trình từ Marketing Cloud, Revenue Cloud và kỹ năng Sales Cloud mới. Salesforce cũng sẽ cung cấp ChatGPT Enterprise và Codex cho toàn bộ lập trình viên và nhân viên làm công việc tri thức của mình.",
-        "Theo OpenAI, thỏa thuận mở rộng đưa thêm quy trình bán hàng, tiếp thị và vận hành doanh thu vào ChatGPT; mô hình của hãng cũng sẽ được dùng trong thêm sản phẩm Salesforce.",
-        "Với Revenue Cloud, nhóm vận hành doanh thu có thể dùng dữ liệu sản phẩm và giá để lập hoặc sửa báo giá, rồi chuyển qua quy trình phê duyệt của Salesforce. OpenAI cũng nêu tình huống một nhân viên bán hàng nhờ dot, tác nhân AI được giao việc theo dõi, cập nhật tài liệu họp khi vấn đề hỗ trợ khách hàng leo thang.",
-        "Theo OpenAI, doanh nghiệp có thể đưa AI vào quy trình khách hàng mà vẫn giữ quyền truy cập và phê duyệt trong hệ thống hiện có; người dùng phải xem và duyệt các đề xuất cập nhật hồ sơ. Plugin Salesforce hiện ở bản beta, còn quyền dùng plugin và dot phụ thuộc vào gói dịch vụ cùng cài đặt của không gian làm việc."
+        "OpenAI và Salesforce mở rộng hợp tác; Salesforce sẽ cung cấp ChatGPT Enterprise và Codex cho toàn bộ lập trình viên và nhân viên tri thức của mình. Hai bên cũng đưa thêm quy trình bán hàng, tiếp thị và quản lý doanh thu vào ChatGPT, đồng thời dùng mô hình OpenAI cho thêm sản phẩm Salesforce.",
+        "Theo OpenAI, plugin Salesforce nâng cấp đang ở giai đoạn beta có thể giúp các nhóm đã dùng Salesforce bớt thời gian tổng hợp thông tin khách hàng mà không phải chuyển dữ liệu hay thay quy trình hiện tại. Trong ChatGPT, họ có thể trao đổi thông tin khách hàng bằng giọng nói và giao việc tiếp diễn qua nhiều lần trò chuyện cho dots (tác nhân AI nhận và xử lý công việc).",
+        "OpenAI cho biết Slack Voice dùng GPT‑Live sẽ cho phép người dùng trò chuyện bằng giọng nói với Slackbot, chẳng hạn khi kỹ sư theo dõi một sự cố. Với plugin Salesforce, nhóm quản lý doanh thu có thể dùng dữ liệu sản phẩm và giá từ Revenue Cloud để lập hoặc sửa báo giá, rồi chuyển qua quy trình phê duyệt của Salesforce.",
+        "Theo OpenAI, doanh nghiệp có thể đưa AI vào quy trình làm việc với khách hàng trong khi quyền truy cập và phê duyệt vẫn gắn với hệ thống hiện có; người dùng xem và duyệt các cập nhật hồ sơ được đề xuất. Quyền dùng plugin và dots còn tùy gói dịch vụ và cài đặt workspace, theo OpenAI."
       ],
       "same_event_coverage_ids": [
         "c1f8e5387935f2a94094"
@@ -181576,7 +181566,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI và Salesforce mở rộng hợp tác: plugin vào ChatGPT ở bản beta, Salesforce sẽ cấp Codex cho nhân viên",
+      "editorial_headline_vi": "Salesforce sẽ cấp ChatGPT Enterprise và Codex cho toàn bộ lập trình viên, nhân viên tri thức",
       "summary_sources": [
         {
           "id": "outlet",
@@ -181589,34 +181579,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.45,
+        "value": 7.65,
         "answers": {
-          "what": 10,
-          "why": 6,
-          "notable": 8,
+          "what": 8,
+          "why": 7,
+          "notable": 7,
           "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader is not told the stated benefit of the plugin.",
-            "fix": "Add that teams can spend less time pulling together customer information and more on customer needs, campaigns and deals, without moving data or replacing processes (outlet:p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "The voice expansion is missing.",
-            "fix": "Mention Slack Voice, powered by OpenAI's GPT-Live models, which lets users talk to Slackbot to move work forward (outlet:p016, outlet:p017)."
+            "question": "what",
+            "problem": "The headline leads with Salesforce's internal ChatGPT Enterprise and Codex rollout. The source's main news is the expanded partnership bringing Salesforce workflows into ChatGPT and dots.",
+            "fix": "Lead the headline with the partnership expansion and the Salesforce workflows in ChatGPT and dots (p001-p003), and keep the internal rollout as a second point."
           },
           {
             "question": "why",
-            "problem": "Salesforce's reason for giving staff ChatGPT Enterprise and Codex is not stated.",
-            "fix": "Add that the tools are meant to help Salesforce speed product development, make better business decisions and deliver capabilities to customers faster (outlet:p015)."
+            "problem": "The internal rollout in the headline is given no reason, although the source states one.",
+            "fix": "Add that Salesforce expects ChatGPT Enterprise and Codex to speed up product development, improve business decisions and deliver capabilities to customers faster (p015)."
           },
           {
             "question": "notable",
-            "problem": "The security side of the deal is missing.",
-            "fix": "Add that Salesforce joins OpenAI's Daybreak program as partner and customer to strengthen product security (outlet:p019)."
+            "problem": "Dots are only defined in passing, so the reader misses what they actually do.",
+            "fix": "Say that dots can be assigned work in ChatGPT or Slack, and give the example of a dot updating a seller's briefing and flagging an escalated support issue in Slack (p005-p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The governance part leaves out admin control over the plugin and write actions, and Salesforce's own permission checks.",
+            "fix": "Add that ChatGPT workspace admins control plugin access and whether write actions are enabled, and that Salesforce applies the connected account's permissions and required approvals (p020)."
+          },
+          {
+            "question": "notable",
+            "problem": "The context that OpenAI models already power Agentforce, Fin, Listen Labs and Qualified is missing.",
+            "fix": "Mention the partnership since 2023 and these existing products (p014)."
           }
         ],
         "writer_boats": [
@@ -181624,8 +181619,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8d867a260140b8e1ed9827ea3991a1e6218fa05352ddf975feb41922c395d9a3",
-        "scored_at": "2026-12-02T23:08:27.057605+00:00"
+        "prose_sha256": "b7e0a7c05b5be6ab89fec7bcd3ae3c4def6bcd49c18adf70176e4a5c9fbe45c7",
+        "scored_at": "2026-12-03T01:08:44.961496+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -181660,6 +181655,97 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "d0ed7c409bfe9a6e49d2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "key_points": [
+        "ClientEarth and Leitmotiv filed a human rights complaint with the UN over OpenAI's emissions.",
+        "OpenAI spokesperson Aaron McLear said the company is working with partners that prioritize clean energy."
+      ],
+      "same_event_coverage_ids": [
+        "f1b219341c95c9b7c259"
+      ],
+      "split_coverage_ids": [],
+      "subject": "UN human rights complaint concerning OpenAI's emissions",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Aaron McLear"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "c838a79176b42727eb31",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-02/investors-should-not-succumb-to-emotion-lascelles-says-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6f113628a12b3896fe5e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "dda16afd36aa71a0d86e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The main subject is the FTSE 100's performance against US indexes; the AI trade supplies market context.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/12/02/2026/uk-index-outperforms-us-counterparts",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1c08e1916910a5854159"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "cb268dfcb2ffdabc133d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is OpenAI's customer story describing how Leave a Nest uses its product.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a520b430254a7f7743a2"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
