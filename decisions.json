@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T05:19:53.712454+00:00",
-  "input_generated_at": "2026-12-03T04:47:00Z",
+  "generated_at": "2026-12-03T07:37:41.907491+00:00",
+  "input_generated_at": "2026-12-03T06:46:50Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -181787,10 +181787,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "key_points": [
-        "OpenAI công bố thỏa thuận mới với SpaceX, giữ mô hình của hãng trong Grok Build (trước đây là Cursor) và mở rộng quyền dùng Astra cho thêm nhà phát triển, doanh nghiệp. Hãng từng định cắt quyền truy cập từ ngày 12/11, gia hạn khi đến hạn rồi đảo quyết định.",
-        "Theo TechCrunch, OpenAI từng định cắt quyền vì SpaceX mua Cursor; đầu năm 2026, OpenAI đối đầu tại tòa với Elon Musk, CEO SpaceX. Musk từng đồng sáng lập OpenAI, rời hãng rồi kiện và thua.",
-        "Theo OpenAI, thỏa thuận sẽ mở rộng quyền dùng các mô hình Astra cho thêm nhà phát triển và doanh nghiệp. Hãng nói thỏa thuận cũng đặt ra biện pháp bảo vệ chặt hơn đối với cách sử dụng mô hình và đầu ra của chúng.",
-        "Theo TechCrunch, quyền truy cập thực tế chưa bị cắt và nay sẽ được duy trì. Bài báo suy đoán OpenAI có thể không muốn bỏ qua sản phẩm lập trình phổ biến khi tìm cách tăng doanh thu trước IPO."
+        "OpenAI công bố thỏa thuận mới với SpaceX, giữ mô hình của hãng trong Grok Build (trước đây là Cursor) và mở rộng quyền dùng các mô hình Astra cho thêm nhà phát triển, doanh nghiệp. Hãng từng định ngừng cho Cursor dùng mô hình từ ngày 12/11, gia hạn khi đến hạn rồi rút lại kế hoạch.",
+        "Theo TechCrunch, OpenAI ban đầu định cắt quyền truy cập vì SpaceX mua Cursor. Bài báo suy đoán OpenAI có thể muốn giữ một sản phẩm lập trình phổ biến khi tìm cách tăng doanh thu trước IPO, còn SpaceX có thể muốn giữ mô hình OpenAI như một lựa chọn.",
+        "Theo TechCrunch, SpaceX đã chi 60 tỷ USD mua Cursor. OpenAI nói thỏa thuận tăng bảo vệ đối với cách dùng mô hình và đầu ra, bên cạnh những cải thiện và khoản đầu tư tiếp tục vào biện pháp bảo vệ của hãng.",
+        "Theo TechCrunch, quyền truy cập thực tế chưa bị cắt và nay sẽ tiếp tục được duy trì."
       ],
       "same_event_coverage_ids": [
         "229a3ee3c7b532797122"
@@ -181806,7 +181806,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI giữ mô hình trong Grok Build sau thỏa thuận với SpaceX, thay kế hoạch ngừng cấp quyền",
+      "editorial_headline_vi": "OpenAI đảo kế hoạch cắt quyền truy cập, giữ mô hình trong Grok Build sau thỏa thuận với SpaceX",
       "summary_sources": [
         {
           "id": "outlet",
@@ -181819,29 +181819,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.55,
+        "value": 9.3,
         "answers": {
           "what": 10,
           "why": 8,
-          "notable": 7,
-          "meaning": 9
+          "notable": 9,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "Readers do not learn that SpaceX paid $60 billion for Cursor, which shows how much is at stake.",
-            "fix": "Add that SpaceX spent $60 billion to buy the product (outlet:p004)."
-          },
-          {
             "question": "why",
-            "problem": "Only OpenAI's possible motive is given; the source's speculation about SpaceX is missing.",
-            "fix": "Add, marked as speculation, that SpaceX may want to keep OpenAI models as an option, or hope OpenAI becomes a neocloud customer like Anthropic, which pays SpaceX $1.25 billion a month (outlet:p004)."
-          },
-          {
-            "question": "what",
-            "problem": "Paragraph 3 repeats the Astra point from paragraph 1 and leaves out that OpenAI also cited improvements and ongoing investments in its own safeguards.",
-            "fix": "Replace the repetition with OpenAI's mention of improvements and ongoing investments in its own safeguards (outlet:p002)."
+            "problem": "The reader does not learn about the acrimonious court history between OpenAI and Musk, which is the backdrop for the original cut-off.",
+            "fix": "Add that OpenAI and SpaceX CEO Elon Musk fought in court in early 2026, and that Musk co-founded OpenAI, later sued it and lost (outlet:p001, outlet:p003)."
           }
         ],
         "writer_boats": [
@@ -181849,8 +181839,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "9b79a0514c0022e30174c4a8d7617f3c6fb618dd3a41c3691c203399b45693c4",
-        "scored_at": "2026-12-03T05:18:53.364102+00:00"
+        "prose_sha256": "3889300510a7ea461bf458b5710aed983edfdf2a81e1f869bd13d5e00a288b66",
+        "scored_at": "2026-12-03T07:36:16.188851+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -182008,10 +181998,10 @@
       "use_original_title": false,
       "source_url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
       "key_points": [
-        "Một quan chức an ninh Iran cảnh báo nước này sẽ tấn công mục tiêu kinh tế Mỹ, có thể gồm trung tâm dữ liệu AI, nếu chiến tranh tái diễn. Tom's Hardware cho rằng lời đe dọa nhiều khả năng nhắm tới Trung Đông; sau thông tin này, một số người dùng X ở Mỹ đăng địa điểm trung tâm dữ liệu tại nước mình.",
-        "Tom's Hardware nêu những lo ngại của cư dân về trung tâm dữ liệu AI, gồm mức sử dụng và giá điện tăng, lượng nước tiêu thụ cùng tiếng ồn.",
-        "Một podcast quyền anh ở Texas đăng địa chỉ một cơ sở tại bang này; người dùng khác đưa bản đồ địa điểm ở Arizona, Louisiana và Ohio. Bài báo lưu ý nhiều bình luận trên X có thể mang ý đùa.",
-        "Tom's Hardware xem phản ứng trên X là dấu hiệu bất mãn với các cơ sở AI, dù nhiều bình luận có thể mang ý đùa. Bài báo cũng phân biệt các địa điểm tại Mỹ với những cuộc tấn công trong khu vực: Iran không thể dùng các phương thức đã sử dụng ở đó để tấn công mục tiêu trên lãnh thổ Mỹ."
+        "Trong cuộc phỏng vấn CNN, Mohsen Rezaei, Thư ký Hội đồng An ninh Quốc gia Tối cao Iran, dọa đánh mục tiêu kinh tế Mỹ nếu ông Trump nối lại chiến tranh với Iran; ông nêu trung tâm dữ liệu AI là mục tiêu có thể bị tấn công. Theo Tom's Hardware, lời đe dọa nhiều khả năng nhắm vào các mục tiêu ở Trung Đông.",
+        "Sau khi TMZ đưa tin về phát biểu này, người dùng X tại Mỹ đăng địa điểm những trung tâm dữ liệu họ không muốn có; Tom's Hardware lưu ý nhiều bình luận có thể mang ý đùa. Bài báo nêu lo ngại của cư dân về lượng điện, nước sử dụng, giá điện và tiếng ồn từ các cơ sở này.",
+        "Một podcast quyền anh ở Texas đăng vị trí cơ sở tại Mansfield; người dùng khác đưa bản đồ các cơ sở ở Arizona cùng vị trí tại Louisiana và Ohio. Theo Tom's Hardware, Iran từng tấn công trung tâm dữ liệu ở Bahrain và Dubai, đồng thời đe dọa cơ sở Stargate trị giá 30 tỷ USD của OpenAI tại Abu Dhabi.",
+        "Theo Tom's Hardware, sự phản đối trung tâm dữ liệu AI còn thể hiện qua lá phiếu: trong kỳ bầu cử giữa nhiệm kỳ gần đây, cử tri đã bác bỏ rộng rãi loại cơ sở này. Bài báo lưu ý Iran không thể dùng các phương thức từng tấn công trong khu vực để đánh mục tiêu trên lãnh thổ Mỹ."
       ],
       "same_event_coverage_ids": [
         "d4284b9e7c573b5c952f"
@@ -182028,7 +182018,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Lãnh đạo an ninh Iran dọa nhắm vào trung tâm dữ liệu AI nếu chiến tranh tái diễn, người dùng X ở Mỹ nêu địa điểm",
+      "editorial_headline_vi": "Quan chức Iran nêu trung tâm dữ liệu AI là mục tiêu nếu chiến tranh tái diễn, người dùng X ở Mỹ đăng địa điểm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -182041,34 +182031,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.25,
+        "value": 9.35,
         "answers": {
-          "what": 8,
-          "why": 8,
-          "notable": 6,
-          "meaning": 7
+          "what": 10,
+          "why": 9,
+          "notable": 9,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader does not learn that Iran has already struck data centers in the region, which is what gives the threat weight.",
-            "fix": "Add that Iran attacked data centers in Bahrain and Dubai and threatened OpenAI's $30 billion Stargate site in Abu Dhabi (outlet:p007)."
-          },
-          {
-            "question": "what",
-            "problem": "The official is unnamed and the setting is missing.",
-            "fix": "Name Mohsen Rezaei, Secretary of Iran's Supreme National Security Council, speaking to CNN, and note the war would be resumed by Trump (outlet:p001, outlet:p002)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The broader evidence of public opposition is missing.",
-            "fix": "Add that AI data centers were comprehensively defeated by voters in the recent midterms (outlet:p006)."
-          },
-          {
-            "question": "what",
-            "problem": "'có thể gồm' understates that Rezaei specifically named AI data centers.",
-            "fix": "Say he specifically called out AI data centers as a possible target, and that Iran has repeatedly named them along with undersea cables (outlet:p002)."
+            "problem": "The text leaves out the scale of Rezaei's threat: crippling the US economy to a degree not seen since the Great Depression. It also omits that Iran has repeatedly named data centers and undersea cables as targets.",
+            "fix": "Add the Great Depression comparison and the earlier threats against data centers and undersea cables (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -182076,8 +182051,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "be593f9b696ab9aa41ca3134fac897f79b0bb589a344f9325d34581b8993474e",
-        "scored_at": "2026-12-03T03:10:20.575027+00:00"
+        "prose_sha256": "62de8ad74eeff81535d8cc78cc51795161861a3854acfabf1d8ad950942fc9d4",
+        "scored_at": "2026-12-03T07:36:16.189025+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -182674,10 +182649,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.04360",
       "key_points": [
-        "Nhóm nghiên cứu báo cáo AnyH hoàn thành 59 trong 60 lượt thử trên tay máy Franka thật khi họ chèn độ trễ suy luận. Phương pháp cho phép chọn lúc chạy số thao tác robot thực hiện trước khi tính lại kế hoạch, kể cả độ dài chưa xuất hiện trong huấn luyện.",
-        "Theo nhóm nghiên cứu, cách cố định số thao tác này khi huấn luyện khó thích ứng khi độ trễ hoặc tốc độ thay đổi của cảnh biến động. Chuỗi quá ngắn có thể hết lệnh trong lúc chờ suy luận, còn chuỗi quá dài tiếp tục dựa vào quan sát đã cũ.",
-        "Bộ tạo hành động một lượt của AnyH chạy nhanh gấp 11–12 lần cách tạo hành động qua mười bước lấy mẫu. Trong thử nghiệm với nhiều tốc độ băng chuyền và độ trễ, nhóm cho biết phương pháp loại bỏ các trường hợp có tỷ lệ thành công bằng không.",
-        "Nhóm cũng báo cáo AnyH chuyển tiếp mượt sang các độ dài nguyên chưa xuất hiện trong huấn luyện."
+        "Nhóm nghiên cứu báo cáo AnyH hoàn thành 59/60 lượt thử trên tay máy Franka thật khi được chèn độ trễ suy luận.",
+        "Theo nhóm, các mô hình hiện có cố định số thao tác này khi huấn luyện nên không thích ứng được khi độ trễ hoặc tốc độ cảnh thay đổi. Nhóm giải thích rằng chuỗi quá ngắn có thể hết lệnh khi chờ suy luận, còn chuỗi quá dài tiếp tục dựa vào quan sát đã cũ.",
+        "Về tốc độ tạo chuỗi hành động, bộ tạo lệnh một lượt của AnyH chạy nhanh gấp 11–12 lần cách lấy mẫu qua mười bước, theo nhóm.",
+        "Trong các phép thử khi tốc độ băng chuyền và độ trễ thay đổi, nhóm ghi nhận AnyH tránh được những trường hợp tỷ lệ thành công bằng 0. Nhóm cũng ghi nhận mô hình chuyển tiếp mượt sang các độ dài nguyên chưa được huấn luyện trong phạm vi đánh giá bằng mô phỏng và trên tay máy Franka."
       ],
       "same_event_coverage_ids": [
         "569519109dcaafbbc2eb"
@@ -182691,7 +182666,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AnyH hoàn thành 59/60 lượt thử trên tay máy Franka thật khi được chèn độ trễ suy luận",
+      "editorial_headline_vi": "AnyH hoàn thành 59/60 lượt thử trên tay máy Franka khi được chèn độ trễ suy luận",
       "summary_sources": [
         {
           "id": "outlet",
@@ -182704,29 +182679,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.7,
+        "value": 6.45,
         "answers": {
-          "what": 8,
-          "why": 10,
-          "notable": 10,
-          "meaning": 6
+          "what": 4,
+          "why": 8,
+          "notable": 9,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "what",
+            "problem": "The reader is never told what AnyH is: a single policy that takes the execution horizon (how many actions of a predicted chunk to run before replanning) as a runtime command, including lengths not trained on. Paragraph 2's 'số thao tác này' has no antecedent.",
+            "fix": "Add an opening sentence defining action chunks and the execution horizon, and say that AnyH lets that horizon be set at runtime over [2, H_max], including untrained lengths (outlet:p004)."
+          },
+          {
             "question": "meaning",
-            "problem": "The reader never learns the central comparison: one AnyH model matches or exceeds separately trained per-horizon specialists at every trained horizon.",
-            "fix": "Add that AnyH matches or beats specialists trained separately for each horizon at all trained horizons (outlet:p004)."
+            "problem": "The key comparative result is missing: AnyH matches or exceeds separately trained per-horizon specialist models at every trained horizon.",
+            "fix": "State that, across three backbones (A2A, Consistency Policy, π0.5) in simulation and on a physical Franka arm, AnyH matches or beats per-horizon specialists (outlet:p004)."
           },
           {
             "question": "what",
-            "problem": "The evaluation setting is thin: the three policy backbones and the simulation results are missing, so the method can read as tested only on one physical arm.",
-            "fix": "State that it was evaluated on three backbones (A2A, Consistency Policy and π0.5) in simulation as well as on a physical Franka arm (outlet:p004)."
-          },
-          {
-            "question": "why",
-            "problem": "'khó thích ứng' (hard to adapt) is a little softer than the source, which says a fixed-horizon model is unable to adapt online.",
-            "fix": "Say that a model with a horizon fixed during training cannot adapt as latency and scene speed change online (outlet:p004)."
+            "problem": "The headline and the first paragraph repeat the same trial figure, so the main finding gets no room.",
+            "fix": "Use the first paragraph for the contribution (one model, any execution horizon) and keep 59/60 as supporting evidence (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -182734,8 +182709,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "267ef7cbf255cecce697b0dda745f11a78887f21beb07ef1b6eaa889a242fe08",
-        "scored_at": "2026-12-03T05:14:45.225627+00:00"
+        "prose_sha256": "2636a507a75d6cfbba573b6b04f5fca038623f6112a213411c5b78bd4d7ea252",
+        "scored_at": "2026-12-03T07:37:41.847112+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -182876,6 +182851,1527 @@
         "scorer_provider": "claude-code",
         "prose_sha256": "ea80e04c9dae8129d1db5ec4f329940b368872f1422afd61c380b22705fae380",
         "scored_at": "2026-12-03T05:10:32.252285+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b459a2bf2e973c38f92e",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/ing-cto-ai-forcing-banks-to-rethink-cybersecurity-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "cce8ee617cfaaa62dda9"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c7045dd41dc2f051ca27",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Tiêu đề và tóm tắt nói về lời khai của lãnh đạo Nvidia, không cho thấy AI là chủ đề chính.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/what-nvidia-s-top-counsel-revealed-about-jensen-huang-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "483c431eabfe0027114e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5a69020f2f5979d68344",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bản điểm lại chuyến đi Washington của Nvidia không nêu sự kiện AI cụ thể trong dữ liệu được cung cấp.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/five-takeaways-from-day-two-of-nvidia-s-trip-to-washington",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3e721b79826c5d50589b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1ca0a939575feeee13d6",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/deepinder-goyal-opens-ether-enterprise-ai-platform-built-by-rogue-zomato-engineers",
+      "key_points": [
+        "Deepinder Goyal, nhà sáng lập Eternal, thông báo mở Ether cho doanh nghiệp toàn cầu; nền tảng AI này do một nhóm kỹ sư Zomato phát triển. Theo Goyal, trong vài tháng sử dụng nội bộ, nhân viên Eternal đã tạo hơn 5.000 ứng dụng, quy trình và agent (chương trình AI tự thực hiện tác vụ) trên Ether.",
+        "Goyal kể rằng nhóm kỹ sư Zomato xây Ether sau khi chán các yêu cầu tự động hóa liên tục. Nhân viên có thể mô tả nhu cầu bằng ngôn ngữ thường; Ether sau đó tạo, kiểm thử và triển khai ứng dụng, quy trình hoặc agent.",
+        "Goyal nêu trường hợp một nhân viên tài chính tạo ứng dụng thay phần mềm chốt sổ cuối tháng hiện có của Eternal; công ty dự kiến tiết kiệm 200.000 USD mỗi năm. Theo công ty, một agent trên Slack xử lý phiếu trực và điều tra sự cố đã hoàn thành hơn 10.000 tác vụ, với mức tiết kiệm ước tính 2.500 giờ làm việc của kỹ sư.",
+        "Ether cho phép nhân viên tạo và triển khai công cụ mà không phụ thuộc nhóm kỹ thuật; khoản tiết kiệm 200.000 USD trong ví dụ của Goyal vẫn là con số dự kiến."
+      ],
+      "same_event_coverage_ids": [
+        "5185bdd4d91ad20dfa32"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Eternal mở nền tảng AI Ether",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Deepinder Goyal"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Ether mở cho doanh nghiệp toàn cầu sau hơn 5.000 công cụ nội bộ được tạo tại Eternal",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/deepinder-goyal-opens-ether-enterprise-ai-platform-built-by-rogue-zomato-engineers"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn what the global offering includes or how it is being taken to market.",
+            "fix": "Add the strategic partnerships with Anthropic, OpenAI, AWS and Google Cloud (p017), and the option to run on Ether's cloud, a VPC or on-premises with a choice of models (p016)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The enterprise controls a business buyer would care about are missing.",
+            "fix": "Mention identity, permission and spending-limit controls, audit logs and the ability to pause apps (p015), plus integrations with Slack, Salesforce and others and more than 1,100 connectors (p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The scale of internal adoption is reduced to a single app count.",
+            "fix": "Add that the platform has been in development for about 18 months and was deployed internally in March, and that 3,363 employees across 92 teams have built tools now used by more than 15,000 employees (p011)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "48bfa69aa9cb78e37d0b5213b2884e9f838ab76a62f10c520e91763d2804e445",
+        "scored_at": "2026-12-03T07:19:13.724079+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "aaa2fddb68ab1510ca28",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Sự kiện chính là mở trung tâm vận hành; AI chỉ là một phần trong mô tả dịch vụ và nhân sự.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/vertage-opens-hyderabad-gcc-to-expand-specialist-talent-and-ai-services",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3564abdcb9526328c2c7"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "43ef427727a2cb330057",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/azim-premjis-investment-firm-announces-15-bn-fund-to-back-ai-semiconductors-and-robotics-startups",
+      "key_points": [
+        "Premji Invest, công ty đầu tư được tỷ phú Ấn Độ Azim Premji hậu thuẫn, công bố quỹ 1,5 tỷ USD cho doanh nghiệp giai đoạn đầu và tăng trưởng tại Mỹ. Quỹ tập trung vào AI, bán dẫn, robot, phần mềm hạ tầng và khoa học đời sống.",
+        "Theo Analytics India Magazine, Fund V dự kiến hỗ trợ nhà sáng lập qua nhiều giai đoạn xây dựng doanh nghiệp, kể cả khi doanh nghiệp chuyển sang thị trường chứng khoán. Sandesh Patnam, đối tác điều hành của Premji Invest, nói công ty muốn hiểu sâu tầm nhìn của nhà sáng lập và đưa góc nhìn của nhà đầu tư đại chúng vào các quyết định họ gặp trong quá trình phát triển.",
+        "Trong các khoản đầu tư trước đây, Premji Invest tham gia vòng Series D của công ty xét nghiệm BillionToOne và hai vòng gọi vốn của Navan trước khi công ty quản lý công tác phí này lên sàn. Từ khi ra quỹ đầu tiên năm 2014, công ty đã đầu tư hơn 20 tỷ USD vào hơn 165 doanh nghiệp, theo bài viết.",
+        "Quỹ mới mở rộng cách Premji Invest đồng hành với doanh nghiệp từ giai đoạn đầu đến khả năng lên sàn, theo định hướng công ty nêu. Lợi nhuận của Premji Invest hỗ trợ Azim Premji Foundation trong các hoạt động giáo dục và y tế tại Ấn Độ."
+      ],
+      "same_event_coverage_ids": [
+        "c0d9137baba2e30daf86"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Quỹ Fund V trị giá 1,5 tỷ USD của Premji Invest",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Azim Premji"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Premji Invest công bố quỹ 1,5 tỷ USD cho startup AI, bán dẫn và robot tại Mỹ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/azim-premjis-investment-firm-announces-15-bn-fund-to-back-ai-semiconductors-and-robotics-startups"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The firm's track record lacks its strongest figures and names.",
+            "fix": "Add $48 billion in aggregate portfolio revenue and 33 IPOs and M&A exits (p009), and name portfolio companies such as Databricks, Moderna and Robinhood (p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "'hơn 165 doanh nghiệp' ('more than 165 businesses') recasts the source's 'over 165 investments', which may not equal 165 distinct companies.",
+            "fix": "Say 'hơn 165 khoản đầu tư' (more than 165 investments), as p009 states."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is told the fund 'expands' the firm's approach, but the source says it consolidates three strategies.",
+            "fix": "State that Fund V combines venture capital, growth equity and public equities strategies (p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d4f401096f4c48825879f9bede1755fc2506064afe10c08669efd60da6da7185",
+        "scored_at": "2026-12-03T07:19:13.725090+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f778b9874d42a8c868a7",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/state-street-s-paglia-ai-trade-alive-and-well-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "41dd4681bead66fbb33f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d41275cfdbba0934463c",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-features/big-tech-product-retreats-in-2026-1",
+      "key_points": [
+        "Trong năm 2026, nhiều hãng công nghệ ngừng sản phẩm AI riêng lẻ: OpenAI dừng Sora trên web và ứng dụng ngày 26/4, rồi dừng API Sora ngày 24/9. OpenAI cũng ngừng trình duyệt AI độc lập ChatGPT Atlas ngày 9/8; hãng nói các tính năng agent duyệt web được đưa vào ChatGPT và Codex.",
+        "Project Mariner của Google ngừng hoạt động trong tháng 5; công nghệ của agent duyệt web (chương trình AI tự thao tác trên trang web) này sau đó được đưa vào Gemini. Whisk dừng ngày 30/4, với tính năng chuyển sang Flow; Pixel Studio ngừng tính năng tạo ảnh và nhãn dán bằng AI trong tháng 6.",
+        "Google Assistant ngừng trên điện thoại Android từ ngày 4/9 và thay dần bằng Gemini, nhưng vẫn hoạt động trên loa Nest, Home, màn hình thông minh và xe có Google tích hợp. Google cũng ngừng Opal ngày 17/11 và chuyển tính năng sang Gemini skills, song ứng dụng Opal đã tạo không được chuyển tự động.",
+        "Theo Analytics India Magazine, việc AWS rút một số mẫu Nova đời đầu vượt quá thay phiên bản thông thường, dù các mẫu mới như Nova 2 Lite và Nova 2 Sonic vẫn hoạt động. Bài viết cũng đặt việc đóng Mechanical Turk vào bức tranh này: đây không phải sản phẩm AI, nhưng lao động trên nền tảng từng tham gia chuẩn bị và đánh giá dữ liệu huấn luyện."
+      ],
+      "same_event_coverage_ids": [
+        "2862dc20f7fdf8eb52b8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Các sản phẩm AI bị ngừng trong năm 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI dừng Sora và ChatGPT Atlas giữa làn sóng rút sản phẩm AI riêng lẻ năm 2026",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/big-tech-product-retreats-in-2026-1"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.95,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [
+          {
+            "kind": "number",
+            "summary_text": "năm 2026",
+            "explanation": "The source never states the year. It says only 'the year's' closures (p005) and that Notion Mail launched in 2025 (p018), so '2026' is the writer's inference. The same issue appears in the headline and in 'Trong năm 2026' in paragraph 1."
+          }
+        ],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The year 2026 is asserted, but the source does not give it.",
+            "fix": "Drop the year or say 'this year', as p005 does."
+          },
+          {
+            "question": "what",
+            "problem": "Microsoft, Notion and Jules are missing from the roundup.",
+            "fix": "Add that Copilot retired Group Chat, Podcasts and Deep Research from August 18 and Copilot Labs on September 29 (p016). Add that Notion Mail closed on September 22 as Notion prioritised email agents (p018), and that Jules goes read-only on November 11 and winds down on December 31 (p014)."
+          },
+          {
+            "question": "why",
+            "problem": "The Nova paragraph gives no reason for the cuts.",
+            "fix": "Add the July report that Amazon was shifting resources toward frontier-model research (p024)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Mechanical Turk closure is mentioned only in passing.",
+            "fix": "State that it closed permanently on September 30, ending a 21-year run, and that its workforce option was removed from SageMaker Ground Truth and Amazon Augmented AI (p022)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8d4119b2a3e35af2ef7996a3f86c0cc5cc791e9e9f7ab572772e240b6ab0235d",
+        "scored_at": "2026-12-03T07:19:13.725236+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5a1f9cb8f4a600dff75c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/us-urges-tech-industry-to-accelerate-post-quantum-cryptography-transition",
+      "key_points": [
+        "NSA kêu gọi chủ sở hữu, đơn vị vận hành và nhà cung cấp Hệ thống An ninh Quốc gia Mỹ lập tức đẩy nhanh chuyển sang mật mã hậu lượng tử (cách mã hóa được thiết kế để chống các đòn tấn công từ máy tính lượng tử tương lai).",
+        "Các cơ quan an ninh mạng Mỹ nói tốc độ phát triển AI đòi hỏi chính phủ và ngành công nghệ nâng cấp hạ tầng số cùng năng lực an ninh mạng.",
+        "NSA cảnh báo đối thủ đang thu thập dữ liệu mã hóa để giải mã về sau, khi có đủ khả năng. Cơ quan này yêu cầu các tổ chức quản lý hệ thống an ninh quốc gia xác định những phần dùng mật mã dễ bị tấn công bằng máy tính lượng tử và lập kế hoạch nâng cấp.",
+        "Các cơ quan Mỹ kết luận những tiến bộ AI gần đây chưa gây mối đe dọa tức thời và trên diện rộng đối với mật mã đang được sử dụng."
+      ],
+      "same_event_coverage_ids": [
+        "c745d1408dc37ee5a7b5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Khuyến nghị của Mỹ về mật mã hậu lượng tử trước tiến bộ AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "NSA thúc giục hệ thống an ninh quốc gia Mỹ chuyển sang mật mã hậu lượng tử dù chưa có nguy cơ tức thời",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/us-urges-tech-industry-to-accelerate-post-quantum-cryptography-transition"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 4.95,
+        "answers": {
+          "what": 6,
+          "why": 6,
+          "notable": 2,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader never learns what triggered the warning.",
+            "fix": "State that the ONCD, NSA and CISA said frontier AI models from US companies have solved complex, previously unsolved math problems, with implications for the cryptography that secures communications and infrastructure (p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Anthropic research and the expert assessments of it are absent.",
+            "fix": "Add that Anthropic's paper describes a quantum algorithm affecting the foundations of lattice-based ML-KEM and ML-DSA, with no practical impact on current systems according to Anthropic, the Cryptography Incident Review Group and the UK's NCSC (p018-p021)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Industry backing and the 'prepare, not broken' framing are missing.",
+            "fix": "Mention that Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed adopting NIST's post-quantum standards, and that this signals preparation rather than broken encryption (p015-p016)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The NSA's concrete steps are incomplete.",
+            "fix": "Add prioritising CNSA 2.0 and replacing hardware that cannot be upgraded (p013-p014), and the warning that delay raises costs and disrupts critical systems (p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "18bfa3a5b94e136a2cf4ea7eeb4e03834ad6538e12693c5f8dd99d78a9ae5f4f",
+        "scored_at": "2026-12-03T07:19:13.725352+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "84317cb4acbe77f1c7f0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/salesforces-agentforce-push-runs-into-questions-over-ai-revenue-growth",
+      "key_points": [
+        "Salesforce dự báo doanh thu quý tới tối đa 12,29 tỷ USD, thấp hơn mức 12,3 tỷ USD mà các nhà phân tích Bloomberg ước tính; doanh thu quý III đạt 11,6 tỷ USD, tăng 13% so với cùng kỳ năm trước.",
+        "Tại cuộc gọi với nhà phân tích, Giám đốc vận hành kiêm tài chính Robin Washington cho rằng doanh thu dự kiến tăng chậm lại một phần do thương vụ Informatica, thời điểm gia hạn hợp đồng sớm và tỷ trọng ngày càng lớn của sản phẩm tính phí theo mức sử dụng.",
+        "Salesforce công bố cách tính phí cho nền tảng cho phép tác nhân AI (phần mềm thực hiện công việc) bên ngoài truy cập dịch vụ mà người dùng không phải đăng nhập ứng dụng Salesforce. Theo cách tính này, tác nhân cá nhân có mức sử dụng đi kèm gói thuê bao đủ điều kiện, còn tác nhân làm việc trong toàn doanh nghiệp được tính phí bằng Flex Credits.",
+        "Analytics India Magazine nhận xét dự báo doanh thu quý tới thấp hơn ước tính của giới phân tích đặt ra câu hỏi về tốc độ Salesforce biến nhu cầu AI thành doanh thu. Bài báo cũng ghi nhận Salesforce không công bố doanh thu định kỳ hằng năm của Agentforce trong kết quả mới nhất, dù đã báo cáo chỉ số này ở bốn quý trước."
+      ],
+      "same_event_coverage_ids": [
+        "f5d80f3ea7296dd667a1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Doanh thu và đơn đặt hàng AI của Salesforce",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Dự báo doanh thu quý tới của Salesforce dưới ước tính dù lượng đặt mua sản phẩm AI tăng mạnh",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/salesforces-agentforce-push-runs-into-questions-over-ai-revenue-growth"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.7,
+        "answers": {
+          "what": 7,
+          "why": 10,
+          "notable": 4,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is told AI bookings 'rose sharply' but is never given the figure or the scale evidence.",
+            "fix": "Add the 180% year-on-year rise in AI product bookings and the nearly 150% quarter-on-quarter rise in Flex Credits consumption (p012), plus Agentforce's 35+ billion Cyber Week conversations and actions, nearly double a year earlier (p013)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that Salesforce raised its full-year guidance, so the story reads as a one-sided miss.",
+            "fix": "State that Salesforce raised fiscal 2027 revenue guidance to $46.25–46.4 billion (p008)."
+          },
+          {
+            "question": "what",
+            "problem": "The strategy at the centre of the story is missing: the OpenAI partnership and the acquisitions.",
+            "fix": "Mention ChatGPTforce with OpenAI, under which customers reach Salesforce data through ChatGPT (p010). Mention the 10+ acquisitions this year, including the planned Cresta and Braze purchases valued at $5.7 billion (p015)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The dropped ARR disclosure is given without the company's stated reason.",
+            "fix": "Add that Salesforce had earlier said it would adopt milestone-based reporting (p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0e2ba09705e8ba07ac4709089745f83436148e5d8917eef793cc475c9093bdfc",
+        "scored_at": "2026-12-03T07:19:13.725446+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2f13771013b3b2cb4311",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trang chỉ đăng lại một câu trích dẫn về tuyên bố chung, không có bài tường thuật hay phân tích độc lập.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "06ab6ab0b0878aa57323"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "cbe7fe7c43bf2c4248c7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "key_points": [
+        "Tether AI Research công bố VisionPsy2, thế hệ mới của dòng mô hình đa phương thức chạy trên thiết bị.",
+        "VisionPsy2 gồm hai mô hình được giới thiệu là VisionPsy2-850M và VisionPsy2-490M.",
+        "Nhóm phát triển cho biết các mô hình được thiết kế cho việc thực thi trên thiết bị biên."
+      ],
+      "same_event_coverage_ids": [
+        "4a032ac7d31266d0be23"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Mô hình VisionPsy2 cho thiết bị biên",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "adfa8d2ebdede88719a5",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2a05ef9e5f6c9f6f93d5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f61605e58ad56f13a884",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8c055f99db47db19d939"
+      ],
+      "split_coverage_ids": [],
+      "subject": "CXMT dự kiến đầu tư vào đơn vị thiết kế chip của ASR Microelectronics",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "73dceebda8788568a55f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261202004251320",
+      "key_points": [
+        "Teams led by SK Telecom, KT and Kakao developed the services using domestic models.",
+        "Science Minister Bae Kyung-hoon said the services will be free."
+      ],
+      "same_event_coverage_ids": [
+        "0f8859306210b73a7193",
+        "d1486ce7a5acb7ea946d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "South Korea's AI for all services",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Bae Kyung-hoon"
+        ],
+        "availability": "region_locked:South Korea",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "2b05d70df0b3891d4f46",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "key_points": [
+        "OpenAI and Salesforce are expanding their partnership to bring sales, marketing and revenue operations workflows into ChatGPT.",
+        "The enhanced Salesforce plugin is in beta and adds Marketing Cloud and Revenue Cloud workflows alongside new Sales Cloud skills.",
+        "Salesforce will make ChatGPT Enterprise and Codex available to its developers and knowledge workers."
+      ],
+      "same_event_coverage_ids": [
+        "c1f8e5387935f2a94094"
+      ],
+      "split_coverage_ids": [
+        "07ce468f0a01bec1b15d"
+      ],
+      "subject": "OpenAI and Salesforce partnership expansion",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "dbbfa2bd4a90e4b802cb",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a model card describing Lumine 2; the card provides no dated release announcement.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://huggingface.co/LumineResearch/Lumine2",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f33a7136f33b543ad7b4"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fe308a1cb5862ff121f4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.04257",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6abe3ea09b1ffbe7a5be"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Crashtral",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "fda1c36ecdaae90176c9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.03464",
+      "key_points": [
+        "Trong bài kiểm tra mô phỏng trên 50 thành phố ở năm châu, nhóm nghiên cứu cho biết Radio2Map suy ra các mẫu thành phố 3D theo ô 16 m từ công suất sóng ghi trên vài tuyến đường.",
+        "Theo nhóm nghiên cứu, ít phép đo vô tuyến có thể khớp với nhiều cấu trúc thành phố khác nhau, khiến việc suy ra hình học 3D không có nghiệm duy nhất. Họ kiểm tra kết quả bằng cách mô phỏng lại sóng trong từng thành phố do mô hình dự đoán, rồi so công suất sóng trên các tuyến đường chưa dùng để tạo bản đồ.",
+        "Ở nhóm thành phố được giữ lại để kiểm tra, Radio2Map thu hẹp 46% chênh lệch công suất sóng giữa ô đất trống và thành phố thật, so với 33% của mạng chuyên biệt mạnh nhất được đối chiếu.",
+        "Nhóm nghiên cứu cho biết lợi thế này vẫn xuất hiện trong bộ mô phỏng có tính nhiễu xạ; phép kiểm tra của họ đo độ khớp công suất sóng trên những tuyến đường chưa quan sát."
+      ],
+      "same_event_coverage_ids": [
+        "fb88ea22cc8478ec4dd8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Radio2Map",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trong bài kiểm tra mô phỏng trên 50 thành phố, Radio2Map suy ra bản đồ 3D từ ít phép đo sóng vô tuyến",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.03464"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.75,
+        "answers": {
+          "what": 6,
+          "why": 6,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader never learns the key method: an image editor repurposed for the task.",
+            "fix": "State that Radio2Map fine-tunes an open-weight image editor with low-rank adapters, using its prior on urban scenes to narrow down plausible cities (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "Only one of the three test settings is given, and the setting with the largest lead is left out.",
+            "fix": "Add the in-distribution figures (41% vs 11%) and the new-city figures (35% vs 14%), and note that 39 of the 50 cities are test-only (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The accuracy of building heights and the planned release are missing.",
+            "fix": "Mention that height CRPS on 16 m blocks is 2.34/4.86/2.75 m, against 2.77/5.27/3.08 m for the baseline, and that the model, benchmark and code will be released (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ad24c5612712a8b35585608250d8f8405eac6a88d87a56648d9cfe56654c31a5",
+        "scored_at": "2026-12-03T07:19:13.725501+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f8c5834bbedb66ee6557",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.04349",
+      "key_points": [
+        "Nhóm nghiên cứu nhận thấy trong bài kiểm tra trả lời câu hỏi về chuyển động và không gian 4D, biểu diễn cùng một chuyển động theo góc nhìn phù hợp với câu hỏi cải thiện đáng kể kết quả của mô hình ngôn ngữ đa phương thức.",
+        "Theo nhóm nghiên cứu, các mô hình này còn khó hiểu chuyển động và quan hệ không gian 3D thay đổi theo thời gian. Trong thử nghiệm có kiểm soát, quỹ đạo ghi theo tọa độ chung của không gian chỉ cải thiện hạn chế kết quả trả lời câu hỏi 4D, nên nhóm xây dựng Quartet4D để tạo quỹ đạo tương đối theo góc nhìn câu hỏi.",
+        "Trên DSI-Bench và VLM4D, hai bộ kiểm tra năng lực trả lời câu hỏi 4D, nhóm nghiên cứu báo cáo Quartet4D cải thiện nhất quán so với các mô hình được bổ sung thông tin hình học.",
+        "Kết luận được giới hạn ở các thử nghiệm trả lời câu hỏi 4D nêu trong nghiên cứu."
+      ],
+      "same_event_coverage_ids": [
+        "d9df0474af13d4ff2b6c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Quartet4D",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trong bài kiểm tra hiểu chuyển động 4D, quỹ đạo theo góc nhìn câu hỏi cải thiện kết quả của mô hình",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.04349"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.9,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The closing paragraph gives a scope limit but not the source's actual conclusion.",
+            "fix": "State that expressing motion from the question's perspective helps MLLMs digest 3D trajectory evidence more effectively for 4D QA (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "How Quartet4D works is only implied.",
+            "fix": "Briefly add that a grounding module identifies the target and the needed perspective, and a Trajectory-QA MLLM answers using the resulting motion evidence (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e82e41a919db8216dcc91ae58829e163f0d3d34de524e326b673f208bc3bb712",
+        "scored_at": "2026-12-03T07:19:13.725542+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e7f702096599f515bb21",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.04169",
+      "key_points": [
+        "Theo nhóm tác giả, trong nhóm mô hình tạo video lái xe được so sánh, DriveBlox đạt độ chính xác cao nhất khi đặt từng xe và điều khiển chuyển động của xe mang camera, đồng thời có chất lượng hình ảnh cạnh tranh.",
+        "Nhóm tác giả cho biết các mô hình trước chỉ dựa vào người tham gia giao thông và bố cục đường, nên mô tả thiếu môi trường cố định lẫn chuyển động của xe mang camera. DriveBlox dùng một mô hình thế giới dạng khối được định nghĩa bằng mã, dựng từ một ảnh hoặc video, để xác định chuyển động của từng đối tượng và đường đi của xe mang camera.",
+        "Theo nhóm tác giả, DriveBlox đặt đúng vị trí xe thực hiện cả thao tác chưa từng thấy trong dữ liệu, chẳng hạn cú xoay mất lái.",
+        "Nhóm tác giả cũng báo cáo DriveBlox cải thiện đáng kể độ nhất quán về nhận diện của những xe xuất hiện trở lại trong video lái xe được tạo."
+      ],
+      "same_event_coverage_ids": [
+        "e53511b439f11fc84330"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DriveBlox",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DriveBlox dẫn đầu nhóm mô hình tạo video lái xe được so sánh về vị trí từng xe và chuyển động xe mang camera",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.04169"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.85,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told why the work matters: video models used as driving simulators for arbitrary traffic scenarios.",
+            "fix": "Add that the aim is driving simulators needing precise scene control and consistency across long rollouts (p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The memory limitation of earlier models and DriveBlox's answer to it are missing.",
+            "fix": "Explain that frame-level memories grow quickly and cannot tell which tokens belong to which instance. DriveBlox instead caches each instance's tokens from its most complete observations and re-embeds them when the instance reappears, attending to far fewer tokens (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "Who builds the blocks world is omitted.",
+            "fix": "Mention that a closed-loop coding agent builds the code-defined blocks world from a single image or video (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "cbb3b4f458a610ca6748c7f2025490727fdd48337c0914978bf46f1a300452e2",
+        "scored_at": "2026-12-03T07:19:13.725589+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b45ccd06ba1a6a98e18e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.03230",
+      "key_points": [
+        "Theo nhóm tác giả, trên năm bộ dữ liệu cảnh động, STLoD-GS vượt các phương pháp 4DGS (cách dựng góc nhìn mới của cảnh chuyển động) tiên tiến được so sánh. Trong thử nghiệm ấy, hệ thống cũng điều chỉnh độ chi tiết khi phóng to không gian và thời gian, với gần như không thêm dung lượng lưu trữ.",
+        "Nhóm tác giả cho biết độ chi tiết của 4DGS thường bị giới hạn bởi độ phân giải video huấn luyện, trong khi phóng to hoặc xem chậm cần mức chi tiết cao hơn. Theo nhóm tác giả, các cách trước chỉ điều chỉnh độ chi tiết không gian ở cảnh tĩnh; lưu sẵn nhiều mức còn tăng dung lượng và tạo ranh giới chuyển mức dễ thấy.",
+        "Với thời điểm chưa quan sát trong video huấn luyện, một mạng nhẹ dự đoán vị trí và vận tốc của từng phần tử Gaussian tường minh, theo nhóm tác giả.",
+        "Theo nhóm tác giả, cách tạo chi tiết theo yêu cầu cho phép điều chỉnh liên tục độ phân giải không gian và thời gian, đồng thời mở rộng vượt mức đã quan sát mà không phải lưu riêng nhiều cấp. Trong thử nghiệm trên năm bộ dữ liệu cảnh động, khả năng phóng to cả không gian lẫn thời gian đi cùng mức tăng dung lượng lưu trữ gần như bằng không."
+      ],
+      "same_event_coverage_ids": [
+        "8d57200ed65d672d5823"
+      ],
+      "split_coverage_ids": [],
+      "subject": "STLoD-GS",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "STLoD-GS vượt các phương pháp 4DGS được so sánh trên năm bộ dữ liệu, đồng thời hỗ trợ phóng to cảnh và thời gian",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.03230"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.9,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Only the temporal half of the mechanism is explained, so the reader does not learn how spatial zoom detail is produced.",
+            "fix": "Add that a compact generator splits implicit Gaussians into finer child Gaussians when the view is magnified in space (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The core idea is blurred: the reader is not told that the extra detail is generated at test time instead of being stored.",
+            "fix": "State that STLoD-GS creates finer detail at render time (Test-Time Densification) rather than pre-storing levels (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The point that the method keeps 4DGS's compact storage and real-time interactivity is lost, along with 'robustly' for extrapolation.",
+            "fix": "Mention that the goal is to keep real-time interactivity and compact storage, and that extrapolation beyond the observed resolution is robust (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "'thường bị giới hạn' softens the source, which says LoD is fixed to the training resolution. The filtering-away approach of earlier methods is also omitted.",
+            "fix": "Say detail is fixed to the training videos' spatio-temporal resolution, and that earlier methods either filter detail away for distant views or store several levels (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8645284d894b95b91a525ed1c9492918959987d216654ccd32b9c6045f80aa30",
+        "scored_at": "2026-12-03T07:29:38.559767+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9dd10e18f9f3748f1c5b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.04359",
+      "key_points": [
+        "Theo nhóm tác giả, WAMderer đạt kết quả tốt hơn ở phần lớn chỉ số trên các bộ kiểm thử (bộ bài đánh giá) dựng bằng máy tính và cảnh thực chưa từng thấy. Mô hình cùng tạo đường đi của camera và hình ảnh quan sát được từ một số góc nhìn ban đầu cùng ảnh đích.",
+        "Nhóm tác giả cho biết việc tạo đồng thời đường đi và video có thể cho ra chuyển động camera không khớp với thay đổi góc nhìn trong hình ảnh.",
+        "Nhóm xây dựng dữ liệu hành trình trong CARLA gồm ảnh màu, độ sâu và vị trí camera đã căn khớp, rồi đánh giá độ nhất quán bằng cách so đường đi dự đoán với chuyển động suy ra từ video tạo ra.",
+        "Kết quả cho thấy cách gắn đường đi với cấu trúc không gian của cảnh có triển vọng cải thiện độ khớp giữa hành động và video trong các bộ kiểm thử này, nhưng nhóm tác giả chỉ báo cáo lợi thế ở phần lớn chỉ số."
+      ],
+      "same_event_coverage_ids": [
+        "6b7ce8dd39608acf916a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "WAMderer",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "WAMderer đạt kết quả tốt hơn ở phần lớn chỉ số kiểm thử độ khớp giữa đường đi và video tạo ra",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.04359"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.65,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn how WAMderer keeps path and video consistent.",
+            "fix": "Briefly name the mechanisms: camera-ray tokens aligned to the image, an auxiliary depth branch, goal-relative supervision and a geometry-guided consistency loss (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline limits the reported advantage to path-video coherence metrics, but the source says 'superior performance across most metrics' without that restriction.",
+            "fix": "Make the headline say it does better on most metrics on synthetic and unseen real-world benchmarks (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Paragraph 4 adds an interpretive 'promising' conclusion and leaves out the announced code release.",
+            "fix": "Keep to the reported result and add that the authors say the code will be released publicly (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "94a5f93d20778d61196c50c4895e333092d7b1568f8d50ca6f9d6c81f7afec37",
+        "scored_at": "2026-12-03T07:19:13.725673+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9d2f4f43a36639155cca",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.02942",
+      "key_points": [
+        "Theo nhóm tác giả, trên bộ kiểm thử Parkour-Revisit, UnboundRun giảm LPIPS khi quay lại cảnh từ 0.380 với FIFO-19 xuống 0.314, trong điều kiện giữ nguyên bộ dựng hình và lượng dữ liệu quá khứ được dùng. LPIPS ở đây đo độ khác biệt hình ảnh của những bề mặt được nhìn lại trong thế giới trò chơi tạo bằng máy.",
+        "Nhóm tác giả cho biết các bộ kiểm thử dựa vào video xem thụ động, hành trình ngắn hoặc camera di chuyển từ từ chỉ bao quát một phần yêu cầu giữ cảnh nhất quán khi người chơi quay lại sau một thời gian dài.",
+        "Trong môi trường parkour dựng theo quy trình, bộ nhớ của UnboundRun dùng hình học chính xác của trò chơi để tìm dữ liệu cũ về những bề mặt hiện nhìn thấy, kể cả khi chúng từng bị che khuất.",
+        "Nhóm tác giả báo cáo toàn hệ thống chạy ở 40 khung hình mỗi giây, độ phân giải 832x480 trên ba GPU; kết quả về sự nhất quán khi quay lại cảnh vẫn gắn với bộ kiểm thử dùng hình học chính xác của môi trường."
+      ],
+      "same_event_coverage_ids": [
+        "88f1c60d19e4db44b369"
+      ],
+      "split_coverage_ids": [],
+      "subject": "UnboundRun",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "UnboundRun giảm độ khác biệt hình ảnh khi quay lại cảnh trong bộ kiểm thử parkour",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.02942"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "kể cả khi chúng từng bị che khuất",
+            "explanation": "The source says retrieval follows 'occlusion-aware surface visibility' (outlet:p004), meaning it accounts for occlusion. It does not claim the memory retrieves surfaces that were previously occluded."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 claims retrieval works 'even when surfaces were once occluded', which the source does not say.",
+            "fix": "Say the memory picks past entries according to which surfaces are visible, taking occlusion into account, and attends only to currently visible surfaces (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told the memory is training-free.",
+            "fix": "Add that the 3D visibility-guided memory needs no training (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "bb6923e4f3aa159f92fa83cec410d79e352b3fce3459ed1ab436126ae198cabd",
+        "scored_at": "2026-12-03T07:19:13.725718+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "99ec246d545b86333def",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.04177",
+      "key_points": [
+        "Theo nhóm tác giả, JeVLM đạt kết quả ngang tầm cách suy luận từng bước System 2 và các phương pháp System 1.5 gần đây, đồng thời tăng tốc đáng kể trên nhiều mô hình thị giác-ngôn ngữ trong các bộ kiểm thử hình ảnh.",
+        "Nhóm nghiên cứu đặt vấn đề liệu một mô hình có thể dùng quyết định nhanh để điều khiển lúc cần suy luận dài, thay vì xử lý hai kiểu hoạt động này riêng rẽ.",
+        "Trong JeVLM, chế độ Pilot quyết định khi nào cần suy luận và khi nào cần xem thêm thông tin hình ảnh; chế độ Jet dùng thông tin đã chọn để suy luận hoặc trả lời trực tiếp. Hai chế độ chạy trên cùng một mô hình cố định, không cần huấn luyện thêm hay dùng mô hình phụ.",
+        "Các bộ kiểm thử này cho thấy cách phối hợp quyết định nhanh với suy luận dài có thể giữ kết quả ngang tầm những phương pháp được so sánh và giảm thời gian xử lý; nhóm tác giả không nói JeVLM vượt chúng về chất lượng."
+      ],
+      "same_event_coverage_ids": [
+        "8c66dd1b3512dea33277"
+      ],
+      "split_coverage_ids": [],
+      "subject": "JeVLM",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "JeVLM đạt kết quả ngang tầm các cách suy luận được so sánh và tăng tốc trong kiểm thử hình ảnh",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.04177"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.3,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn that Pilot starts and stops chain-of-thought to avoid redundant or potentially misleading thinking.",
+            "fix": "Add that Pilot can begin or end reasoning to avoid unnecessary or misleading thinking (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The closed loop, in which Jet's reasoning trace informs Pilot's next decisions, is missing.",
+            "fix": "Mention that Jet's evolving reasoning feeds back into Pilot so the process keeps adjusting its reasoning and visual evidence (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1bf04eec7980d63f7c86adbf8be8fd95f87bb38eb4849eb40872830631e4ae83",
+        "scored_at": "2026-12-03T07:19:13.725848+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "6348ed96b2460c7b6b55",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.03471",
+      "key_points": [
+        "Theo nhóm tác giả, PhysVideo vượt qua 86.3% trong 300 tác vụ kín của bộ kiểm thử PhysSpec, nhưng đạt 55.7% khi kiểm tra xác minh đòi chương trình đúng và chuyển động video khớp mô phỏng ghi trong bảng thông số.",
+        "Nhóm tác giả cho biết các tác nhân trước mô phỏng chuyển động rồi tạo video nhưng không đối chiếu video giao ra với mô phỏng, nên hình ảnh có thể lệch khỏi chuyển động đã tính.",
+        "PhysVideo đo gia tốc, chu kỳ và tỷ lệ bật nảy trong từng video rồi đối chiếu với mô phỏng; hệ thống mô phỏng lại nếu chương trình sai, hoặc tạo thêm video nếu bản dựng bị lệch. Trong cùng 300 tác vụ, cách tạo video từ văn bản đạt tỷ lệ vượt qua 1.6% khi mô hình thị giác-ngôn ngữ chọn bản tốt nhất trong tám mẫu.",
+        "Theo nhóm tác giả, với từng bộ trong năm bộ lập kế hoạch, PhysVideo vượt qua nhiều hơn 11.6 đến 17.9 điểm phần trăm tác vụ một sự kiện theo bộ đo độc lập, so với tác nhân chỉ kiểm tra mô phỏng."
+      ],
+      "same_event_coverage_ids": [
+        "4ea21a2edd8169026ec2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "PhysVideo physics-aware video generation agent",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "PhysVideo qua kiểm tra xác minh ở 55.7% trong 300 tác vụ tạo video chuyển động vật lý",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.03471"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.25,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn the broader conclusion: verifiable physics outcomes pick better renders than learned judges and train a better open planner than a judge's filter.",
+            "fix": "Add a sentence stating that, per the authors, measured outcomes outperform learned judges for choosing renders and for training an open planner (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The cost advantage is missing: PhysVideo uses 1.3 to 2.7 generator calls instead of the eight used for best-of-eight selection.",
+            "fix": "State that PhysVideo needs 1.3–2.7 generator calls compared with eight (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The repair mechanism loses a detail: a wrong program is fixed by simulating again at no generator cost, while a drifted render costs one more generator call.",
+            "fix": "Say that re-simulation costs no generator call and that a drifted render needs exactly one more generator call (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 'physics bill' is mentioned only in passing. Readers are not told that every delivered video lists the requested, simulated and measured values.",
+            "fix": "Explain that each video comes with a bill listing requested, simulated and measured physics values (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0d5d6dfd7f9ea5de0670fbd0da52fabb56f6bfaaac7ac4067794797ac226b736",
+        "scored_at": "2026-12-03T07:19:13.725946+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1e3fbb9fb0aefe40b706",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "key_points": [
+        "Theo Semafor, NVIDIA thông báo SpaceX sẽ đưa hệ thống Kyber Galaxy lên quỹ đạo năm 2027. Trong thông cáo, NVIDIA công bố NVIDIA Space Computing, nền tảng điện toán cho trung tâm dữ liệu quỹ đạo với Kyber Galaxy do hãng và SpaceX cùng thiết kế.",
+        "Theo NVIDIA, nhu cầu điện toán ngoài không gian tăng vì các tác nhân AI (phần mềm tự thực hiện tác vụ) trên Trái Đất dùng nhiều token (đơn vị dữ liệu AI xử lý) hơn, còn vệ tinh thu thập nhiều dữ liệu hơn khả năng tự phân tích. Hãng cho biết trung tâm dữ liệu quỹ đạo có thể dùng năng lượng mặt trời và tản nhiệt bức xạ để xử lý dữ liệu quan sát Trái Đất gần nơi thu thập.",
+        "NVIDIA cho biết Kyber Galaxy kết nối 72 GPU Rubin và 36 CPU Vera thành một hệ thống Vera Rubin NVL72. Theo hãng, thiết kế cho không gian có khả năng chịu bức xạ, đạt cùng mật độ tính toán như bản trên mặt đất trong kích thước bằng một phần ba.",
+        "NVIDIA cho rằng kiến trúc tham chiếu này sẽ cho các đối tác phát triển hạ tầng điện toán quỹ đạo và xử lý dữ liệu gần cảm biến vệ tinh hơn; việc tích hợp với vệ tinh SpaceX vẫn là kế hoạch."
+      ],
+      "same_event_coverage_ids": [
+        "1ece14a125f26cebf728",
+        "831e6600af3028c6c3de",
+        "ae2bf727320a1c9370d0",
+        "e480667e0f8b5ae9a167",
+        "f4afe43acf9c931b2b9f"
+      ],
+      "split_coverage_ids": [
+        "802a49da2110a77e3d1b"
+      ],
+      "subject": "NVIDIA and SpaceX orbital AI computing platform",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Ian Buck",
+          "Elon Musk"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Semafor: NVIDIA thông báo SpaceX sẽ đưa hệ thống Kyber Galaxy lên quỹ đạo năm 2027",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nvidia",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+        },
+        {
+          "id": "coverage2",
+          "role": "coverage",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/01/2026/nvidia-spacex-plan-data-centers-in-space"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "'Kiến trúc tham chiếu này' appears without being introduced, and the purpose of the platform (disaster response, climate monitoring, geospatial research) is missing.",
+            "fix": "Explain that the NVIDIA–SpaceX collaboration establishes a reference architecture for space-qualified NVIDIA systems (outlet:p006), and name the intended uses (outlet:p001)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Readers do not learn that developers can use the same CUDA platform, models and tools on Earth and in orbit.",
+            "fix": "Add that the platform runs on one CUDA stack, with GeoNeMo, cuGeo and cuRF for satellite data (outlet:p012, p013)."
+          },
+          {
+            "question": "why",
+            "problem": "One stated purpose is dropped: taking on inference workloads from Earth beyond the power and cooling limits of terrestrial data centers.",
+            "fix": "State that orbital data centers are meant to take on inference workloads from Earth as well as process observation data (outlet:p005, p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The scale signal from coverage is missing.",
+            "fix": "Optionally add, attributed to TechCrunch, that SpaceX plans to launch $19 billion of chips into space each year for its Starmind constellation (coverage1:p001, p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The phrasing suggests Kyber Galaxy connects the chips into one NVL72 system. The source says Kyber Galaxy is powered by Vera Rubin NVL72 systems, which connect 72 GPUs and 36 CPUs.",
+            "fix": "Rephrase as: Kyber Galaxy runs on Vera Rubin NVL72 systems, each connecting 72 Rubin GPUs and 36 Vera CPUs via NVLink (outlet:p009)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "327129e4cfe0058f6966063c808befbfc1c8f2ab46c1105e96ec1470272b09c1",
+        "scored_at": "2026-12-03T07:19:13.726009+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
