@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T03:17:48.791087+00:00",
-  "input_generated_at": "2026-12-03T02:46:30Z",
+  "generated_at": "2026-12-03T05:19:53.712454+00:00",
+  "input_generated_at": "2026-12-03T04:47:00Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -181787,10 +181787,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "key_points": [
-        "OpenAI công bố thỏa thuận mới với SpaceX, giữ mô hình của mình trong Grok Build, trước đây là Cursor. Hãng từng định cắt quyền truy cập từ ngày 12/11, gia hạn khi đến hạn rồi mới đảo quyết định.",
-        "Theo TechCrunch, OpenAI từng định cắt quyền truy cập vì SpaceX mua Cursor; hai bên đã đối đầu tại tòa đầu năm 2026. TechCrunch suy đoán OpenAI có thể không muốn bỏ qua sản phẩm lập trình phổ biến khi tìm cách tăng doanh thu trước IPO.",
-        "TechCrunch cho biết SpaceX đã chi 60 tỷ USD mua sản phẩm và đoán hãng có thể muốn giữ mô hình OpenAI như một lựa chọn. Theo OpenAI, thỏa thuận sẽ mở rộng quyền dùng mô hình Astra cho thêm nhà phát triển và doanh nghiệp, đồng thời tăng biện pháp bảo vệ việc sử dụng mô hình và kết quả tạo ra.",
-        "TechCrunch ghi nhận quyền truy cập thực tế chưa bị cắt và theo thỏa thuận mới sẽ tiếp tục được duy trì."
+        "OpenAI công bố thỏa thuận mới với SpaceX, giữ mô hình của hãng trong Grok Build (trước đây là Cursor) và mở rộng quyền dùng Astra cho thêm nhà phát triển, doanh nghiệp. Hãng từng định cắt quyền truy cập từ ngày 12/11, gia hạn khi đến hạn rồi đảo quyết định.",
+        "Theo TechCrunch, OpenAI từng định cắt quyền vì SpaceX mua Cursor; đầu năm 2026, OpenAI đối đầu tại tòa với Elon Musk, CEO SpaceX. Musk từng đồng sáng lập OpenAI, rời hãng rồi kiện và thua.",
+        "Theo OpenAI, thỏa thuận sẽ mở rộng quyền dùng các mô hình Astra cho thêm nhà phát triển và doanh nghiệp. Hãng nói thỏa thuận cũng đặt ra biện pháp bảo vệ chặt hơn đối với cách sử dụng mô hình và đầu ra của chúng.",
+        "Theo TechCrunch, quyền truy cập thực tế chưa bị cắt và nay sẽ được duy trì. Bài báo suy đoán OpenAI có thể không muốn bỏ qua sản phẩm lập trình phổ biến khi tìm cách tăng doanh thu trước IPO."
       ],
       "same_event_coverage_ids": [
         "229a3ee3c7b532797122"
@@ -181806,7 +181806,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI đảo quyết định cắt quyền truy cập Cursor sau thỏa thuận mới với SpaceX",
+      "editorial_headline_vi": "OpenAI giữ mô hình trong Grok Build sau thỏa thuận với SpaceX, thay kế hoạch ngừng cấp quyền",
       "summary_sources": [
         {
           "id": "outlet",
@@ -181819,30 +181819,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.0,
+        "value": 8.55,
         "answers": {
           "what": 10,
           "why": 8,
-          "notable": 8,
-          "meaning": 10
+          "notable": 7,
+          "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "name",
-            "summary_text": "hai bên đã đối đầu tại tòa đầu năm 2026",
-            "explanation": "In context, 'hai bên' (the two sides) reads as OpenAI and SpaceX. The source says the court fight in early 2026 was between OpenAI and Elon Musk, SpaceX's CEO, and that Musk sued and lost (outlet:p001, outlet:p003)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "Readers would think OpenAI and SpaceX fought in court.",
-            "fix": "Say the court fight was between OpenAI and Elon Musk, SpaceX's CEO, who co-founded OpenAI, left, and later sued and lost (outlet:p001, outlet:p003)."
+            "question": "notable",
+            "problem": "Readers do not learn that SpaceX paid $60 billion for Cursor, which shows how much is at stake.",
+            "fix": "Add that SpaceX spent $60 billion to buy the product (outlet:p004)."
           },
           {
-            "question": "notable",
-            "problem": "The other speculated motive for SpaceX is missing, and so is the Anthropic figure.",
-            "fix": "Add that some on X speculate SpaceX hopes OpenAI will become a neocloud customer like Anthropic, which pays SpaceX $1.25 billion a month, and label it as speculation (outlet:p004)."
+            "question": "why",
+            "problem": "Only OpenAI's possible motive is given; the source's speculation about SpaceX is missing.",
+            "fix": "Add, marked as speculation, that SpaceX may want to keep OpenAI models as an option, or hope OpenAI becomes a neocloud customer like Anthropic, which pays SpaceX $1.25 billion a month (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "Paragraph 3 repeats the Astra point from paragraph 1 and leaves out that OpenAI also cited improvements and ongoing investments in its own safeguards.",
+            "fix": "Replace the repetition with OpenAI's mention of improvements and ongoing investments in its own safeguards (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -181850,8 +181849,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "021ce55241cb926d15be004cda9a49589c77fe48922bb405b3056a1f583b7903",
-        "scored_at": "2026-12-03T03:14:02.702641+00:00"
+        "prose_sha256": "9b79a0514c0022e30174c4a8d7617f3c6fb618dd3a41c3691c203399b45693c4",
+        "scored_at": "2026-12-03T05:18:53.364102+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -182102,10 +182101,10 @@
       "use_original_title": false,
       "source_url": "https://github.com/NandhaKishorM/sthiti",
       "key_points": [
-        "Ngày 2/12/2026, Embedding Space báo cáo rằng trong một lần chạy với một mô hình và hai chủ đề câu hỏi được tạo ra, Sthiti giúp Qwen3.8-27B giữ nguyên trọng số trả lời đúng 85,0% trong 12.288 câu vật lý và sinh học chưa gặp sau năm bài học được kiểm tra, so với 74,2% của mô hình gốc.",
-        "Theo Embedding Space, trọng số mô hình hiện cố định sau phát hành, còn dạy thêm phải huấn luyện lại. Sthiti thêm từng bài học vào phép tính mà không sửa trọng số và chỉ giữ thay đổi nếu phép kiểm tra trên câu hỏi chưa gặp cho thấy nó sửa rõ ràng nhiều đáp án hơn số làm sai.",
-        "Ở vòng sáu, Embedding Space ghi nhận bài học được đề xuất tốt nhất sửa 76 đáp án nhưng làm sai 78 đáp án, nên quá trình dừng thay vì giữ thay đổi đó. Trên GPQA Diamond (bộ kiểm tra gồm 198 câu hỏi), điểm của mô hình là 48,0% trước và 47,5% sau năm bài học.",
-        "Theo Embedding Space, thử nghiệm cho thấy mô hình có thể tiếp tục học trong phép tính của chính nó với từng thay đổi được kiểm tra, nhưng không phải bằng chứng về siêu trí tuệ. Kết quả chỉ đến từ một mô hình, hai chủ đề được tạo ra và một lần chạy; phương pháp hiện chỉ áp dụng cho câu hỏi trắc nghiệm và chưa được so với fine-tuning trên cùng dữ liệu."
+        "Ngày 2/12/2026, theo Embedding Space, Qwen3.8-27B không đổi trọng số trả lời đúng 85,0% trong 12.288 câu vật lý và sinh học chưa gặp, so với 74,2% của bản phát hành. Kết quả đến sau năm bài học được kiểm tra trong một lần chạy với hai chủ đề được tạo ra.",
+        "Embedding Space cho rằng mô hình cần học tiếp sau huấn luyện, nhưng mỗi thay đổi phải được kiểm tra, giới hạn theo chủ đề và có thể gỡ bỏ. Sthiti đưa bài học vào phép tính khi trả lời mà không sửa trọng số; bài học chỉ được giữ nếu sửa rõ ràng nhiều đáp án hơn số làm sai trên 2.400 câu chưa dùng để tạo nó.",
+        "Ở vòng sáu, ứng viên tốt nhất sửa 76 đáp án nhưng làm sai 78, nên quy trình dừng. Trên các bộ kiểm tra chưa dùng để học, tỷ lệ trả lời đúng của GPQA Diamond là 48,0% trước và 47,5% sau năm bài học, MMLU-Pro là 60,2% và 60,0%, còn HLE trắc nghiệm là 14,1% và 14,8%; Embedding Space nói mức thay đổi này nằm trong dao động giữa hai lần chạy giống nhau trên phần cứng đó.",
+        "Embedding Space coi đây là bằng chứng mô hình có thể học tiếp với từng thay đổi được kiểm tra, không phải bằng chứng siêu trí tuệ. Sthiti hiện chỉ dùng cho câu hỏi trắc nghiệm, không thêm kiến thức mô hình chưa có và chưa được so với phương pháp huấn luyện bổ sung (fine-tuning) trên cùng dữ liệu."
       ],
       "same_event_coverage_ids": [
         "9d717640f48ea8646e5f"
@@ -182119,7 +182118,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Một lần chạy Sthiti: Qwen3.8-27B trả lời đúng 85,0% câu hỏi được tạo ra, so với 74,2% bản gốc",
+      "editorial_headline_vi": "Một lần chạy Sthiti: Qwen3.8-27B đạt 85,0% trên 12.288 câu vật lý, sinh học chưa gặp; bản gốc 74,2%",
       "summary_sources": [
         {
           "id": "outlet",
@@ -182134,34 +182133,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.2,
+        "value": 9.35,
         "answers": {
-          "what": 9,
-          "why": 8,
-          "notable": 7,
+          "what": 10,
+          "why": 9,
+          "notable": 9,
           "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The GPQA drop from 48.0% to 47.5% is given with no context, so a reader may think the method hurt general ability.",
-            "fix": "Say the source puts the benchmark changes within the noise between two identical runs, and that MMLU-Pro (60.2% to 60.0%) and HLE (14.1% to 14.8%) also held steady (p046-p048)."
-          },
-          {
             "question": "meaning",
-            "problem": "Readers are not told that lessons cannot add new knowledge. They only move into answers what the model already half knew.",
-            "fix": "Add that the learner reads only the model's existing state, so lessons add no knowledge the model never had (p016, p050)."
+            "problem": "Readers are not told that each lesson added less than the one before, so the learning is steady rather than accelerating, and that the model cannot pass its learner.",
+            "fix": "Add that lesson gains fell (4.4, 3.7, 1.5, 1.3 and 1.2 points) and that the model cannot pass its learner (outlet:p050)."
           },
           {
-            "question": "what",
-            "problem": "'Ngày 2/12/2026, Embedding Space báo cáo' makes 2 December the date of the report, but the source gives it as the date the model achieved the result.",
-            "fix": "Phrase it so 2 December 2026 is when the model answered the questions (p005)."
-          },
-          {
-            "question": "why",
-            "problem": "The source's motivation, that each change should be checked, confined to its subject and removable, is only partly given.",
-            "fix": "Mention that each lesson acts only on the subject it was learned on and can be removed on its own (p006, p014-p015)."
+            "question": "notable",
+            "problem": "The keep rule leaves out the second condition, that a lesson must not clearly hurt 300 questions from other subjects.",
+            "fix": "Mention the check on 300 questions from other subjects (outlet:p033)."
           }
         ],
         "writer_boats": [
@@ -182169,8 +182158,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "abde8ab1347442ba7e535b9b2ef7e864e4bc3a786cfe17bdb8bca4ab28c813bd",
-        "scored_at": "2026-12-03T03:10:20.575057+00:00"
+        "prose_sha256": "2f520b3c7c669c5802b47d5b981614747ef8718a0d444ea065889c2557405008",
+        "scored_at": "2026-12-03T05:18:53.364149+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -182302,6 +182291,595 @@
         "3bb5869c5b89942252e0"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "645e634d2286e110607c",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/sakana-ai-ceo-on-growth-business-plans-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f37c9b2e91994f89e767"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8f85ccf743681454a0e7",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "efbd734b4e620b791f7c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2eaf2dcc85356f6a694a",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/gcc/2026-the-year-indias-gccs-evolved-into-aiccs-and-shed-the-back-office-label-forever",
+      "key_points": [
+        "Indian global capability centres are moving from isolated AI pilots toward embedding AI in software engineering and cybersecurity.",
+        "Tata Consultancy Services agreed to transition Best Buy's India captive into an AI-native capability centre, absorbing around 600 employees."
+      ],
+      "same_event_coverage_ids": [
+        "912e584d8ee9c3dc7d21"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI adoption in India's global capability centres",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "d9066cb0bbfd58f4f64a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "93512658de54f5157c6e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fa1fa1c53d7263179888",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/jensen-huang-admits-nvidia-chips-were-diverted-to-china-during-12-hour-congressional-questioning",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "cdf4abdbeae266bc0d8f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Alleged diversion of Nvidia AI chips to China",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Jensen Huang",
+          "Gregory Meeks"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      }
+    },
+    {
+      "id": "3a5d84b77f30cb989d39",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported leadership concern does not make AI the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e10247df00a80d596b5c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "efa9b00f8c82b0429e31",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.03426",
+      "key_points": [
+        "Nhóm tác giả giới thiệu MemE-WAM, mô hình dự đoán hành động robot dùng hình ảnh và lịch sử quan sát, với kết quả được báo cáo trên RMBench, RoboMME và các tác vụ thao tác thực tế.",
+        "Theo nhóm tác giả, mô hình thiếu quan sát cũ hoạt động kém ở tác vụ cần trí nhớ; giữ nhiều lịch sử tốn tính toán, còn nén quá mạnh có thể làm mất chi tiết quan trọng. MemE-WAM giữ quan sát gần ở độ phân giải cao, nén dần quan sát xa và dùng mô hình chuyên dự đoán chuyển trạng thái chỉ trong lúc huấn luyện.",
+        "Theo nhóm tác giả, MemE-WAM suy luận theo cụm hành động nhanh gấp 2.8 lần LingBot-VA ở cấu hình mặc định.",
+        "Nhóm tác giả cho rằng các kết quả thử nghiệm ủng hộ cách lưu lịch sử nhiều mức cho tác vụ thao tác dài hạn; hệ số tăng tốc nêu trên chỉ đo suy luận theo cụm hành động trong hai điều kiện so sánh với LingBot-VA."
+      ],
+      "same_event_coverage_ids": [
+        "a1dad31018e702b85af9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MemE-WAM world action model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "MemE-WAM tăng tốc suy luận theo cụm hành động trong thử nghiệm so với LingBot-VA",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.03426"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Paragraph 4 refers to 'two comparison conditions' with LingBot-VA, but only the 2.8x default figure is given, so the reader cannot see the second result.",
+            "fix": "Add that the speedup is 4.0x when both models use the same optimizations (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The benchmark results are named but their scores are never given.",
+            "fix": "State the reported scores: 87.0% on RMBench and 69.5% on RoboMME (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told why a training-only expert matters: it adds no computation at inference time.",
+            "fix": "Add that the latent-action expert predicts past and future transitions during training only and adds no inference-time computation (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "789e2773008815bf5e804191630d178419ea77e4ecb7c94552d9490a390caab3",
+        "scored_at": "2026-12-03T05:10:32.251954+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e88c36f6fcde8fc9f55e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.03216",
+      "key_points": [
+        "Nhóm nghiên cứu giới thiệu Beers, mô hình tạo ảnh trực tiếp bằng cách dùng lại bộ xử lý hình ảnh và ngôn ngữ của một mô hình đã huấn luyện để hiểu ảnh.",
+        "Theo nhóm nghiên cứu, mở rộng mô hình hiểu ảnh sang tạo ảnh trong cùng một hệ thống vẫn khó. Họ huấn luyện Beers theo từng bước, gồm tái tạo ảnh bị che và chỉnh sửa ảnh theo chỉ dẫn, để giảm xung đột giữa các tác vụ.",
+        "Theo nhóm nghiên cứu, trong thử nghiệm tạo ảnh, Beers đạt kết quả tốt nhất giữa các mô hình đa phương thức cùng quy mô và gần như giữ nguyên khả năng hiểu ảnh. Nhóm cũng báo cáo Beers có thể chỉnh sửa ảnh qua nhiều lượt trao đổi dù chưa được huấn luyện riêng cho tình huống đó.",
+        "Theo nhóm nghiên cứu, Beers cho thấy một mô hình có thể dùng chung phần tính toán để hiểu, tạo và chỉnh sửa ảnh; kết quả dẫn đầu về tạo ảnh được báo cáo trong phạm vi các mô hình cùng quy mô."
+      ],
+      "same_event_coverage_ids": [
+        "dca642d964df116529a7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Beers vision-language model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Beers dẫn đầu thử nghiệm tạo ảnh trong nhóm mô hình cùng quy mô, gần như giữ khả năng hiểu ảnh",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.03216"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.35,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn what sets the design apart: it does not rely on an independent diffusion backbone or auxiliary VAE representations.",
+            "fix": "Add that Beers predicts RGB pixels directly without a separate diffusion backbone or VAE (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8a4f012bccad6666d71bb091e05cc1fb14dd278760d0ce32a6001ed1f70b3d40",
+        "scored_at": "2026-12-03T05:10:32.252133+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c759d08ac7af505a72ee",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.03165",
+      "key_points": [
+        "Nhóm nghiên cứu giới thiệu DexUnison, bộ kiểm thử trong mô phỏng gồm 100 tác vụ trên mặt bàn cho bàn tay robot điều khiển từng ngón. Họ cũng đề xuất DexFactory, hệ thống tự dựng cảnh, tạo thao tác mẫu và bộ đánh giá cho các tác vụ.",
+        "Theo nhóm nghiên cứu, dữ liệu về tương tác chi tiết giữa tay và vật còn thiếu; tạo dữ liệu bằng chương trình đòi hỏi thiết kế riêng cho từng tác vụ, còn điều khiển từ xa tốn công người vận hành.",
+        "Mỗi tác vụ có thao tác mẫu để học, môi trường mô phỏng chạy được, trạng thái bắt đầu tùy chỉnh và bộ đánh giá riêng. Code-as-Policy (CaP) tạo vật thể và chương trình điều khiển từ mô tả bằng ngôn ngữ; nhóm còn dùng học tăng cường (cách luyện thao tác qua phản hồi) để chuyển tương tác của người từ video và dữ liệu 3D thành cách điều khiển robot.",
+        "Theo nhóm nghiên cứu, CaP tái sử dụng mã và quy trình đã kiểm chứng giữa các tác vụ để mở rộng DexUnison; việc đánh giá một số cách điều khiển tiêu biểu cho thấy bộ kiểm thử mô phỏng này vẫn rất khó."
+      ],
+      "same_event_coverage_ids": [
+        "9d430782e3b7530a1799"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DexUnison robotics benchmark and DexFactory",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DexUnison có 100 tác vụ bàn tay robot trong mô phỏng, cùng DexFactory tự tạo dữ liệu và bộ đánh giá",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.03165"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that the RL-learned policies give CaP demonstrations and callable skills, which is the link between finger contact control and CaP's task planning.",
+            "fix": "Add that the learned policies serve as demonstrations and callable skills that CaP combines with its geometric reasoning and task sequencing (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The self-improvement mechanism is cut down to cross-task reuse, and the benchmark's stated purpose as a testbed is missing.",
+            "fix": "Mention the within-task debugging part of the recursive self-improvement mechanism, and say the authors present DexUnison as a testbed for reliable dexterous manipulation (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "429599f9ce57810319e9832e2b5dd5116b4b6efcbd597bcf177fee938ea37833",
+        "scored_at": "2026-12-03T05:14:45.225498+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a73045685e1d45bd30a4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.04360",
+      "key_points": [
+        "Nhóm nghiên cứu báo cáo AnyH hoàn thành 59 trong 60 lượt thử trên tay máy Franka thật khi họ chèn độ trễ suy luận. Phương pháp cho phép chọn lúc chạy số thao tác robot thực hiện trước khi tính lại kế hoạch, kể cả độ dài chưa xuất hiện trong huấn luyện.",
+        "Theo nhóm nghiên cứu, cách cố định số thao tác này khi huấn luyện khó thích ứng khi độ trễ hoặc tốc độ thay đổi của cảnh biến động. Chuỗi quá ngắn có thể hết lệnh trong lúc chờ suy luận, còn chuỗi quá dài tiếp tục dựa vào quan sát đã cũ.",
+        "Bộ tạo hành động một lượt của AnyH chạy nhanh gấp 11–12 lần cách tạo hành động qua mười bước lấy mẫu. Trong thử nghiệm với nhiều tốc độ băng chuyền và độ trễ, nhóm cho biết phương pháp loại bỏ các trường hợp có tỷ lệ thành công bằng không.",
+        "Nhóm cũng báo cáo AnyH chuyển tiếp mượt sang các độ dài nguyên chưa xuất hiện trong huấn luyện."
+      ],
+      "same_event_coverage_ids": [
+        "569519109dcaafbbc2eb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AnyH robot manipulation policy",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "AnyH hoàn thành 59/60 lượt thử trên tay máy Franka thật khi được chèn độ trễ suy luận",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.04360"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 10,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns the central comparison: one AnyH model matches or exceeds separately trained per-horizon specialists at every trained horizon.",
+            "fix": "Add that AnyH matches or beats specialists trained separately for each horizon at all trained horizons (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The evaluation setting is thin: the three policy backbones and the simulation results are missing, so the method can read as tested only on one physical arm.",
+            "fix": "State that it was evaluated on three backbones (A2A, Consistency Policy and π0.5) in simulation as well as on a physical Franka arm (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "'khó thích ứng' (hard to adapt) is a little softer than the source, which says a fixed-horizon model is unable to adapt online.",
+            "fix": "Say that a model with a horizon fixed during training cannot adapt as latency and scene speed change online (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "267ef7cbf255cecce697b0dda745f11a78887f21beb07ef1b6eaa889a242fe08",
+        "scored_at": "2026-12-03T05:14:45.225627+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8b848e0ea5b94557cd48",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.04209",
+      "key_points": [
+        "PaddleOCR-VL-1.8 retains the series' two-stage design and 0.9B recognition model.",
+        "The paper reports scores of 97.44 on OmniDocBench v1.6 and 94.67 on Real5-OmniDocBench."
+      ],
+      "same_event_coverage_ids": [
+        "de2a16dc05437de0ebbc"
+      ],
+      "split_coverage_ids": [],
+      "subject": "PaddleOCR-VL-1.8",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "5bd1befd09e03063d77c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The joint statement concerns post-quantum cryptography generally; AI is not its subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "58c794cf0d925ffbc659",
+        "b636524ee8bb5a773330"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2430af81562e53a70b63",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.03900",
+      "key_points": [
+        "Nhóm nghiên cứu giới thiệu DiffusionPOND, phương pháp học tăng cường trực tuyến (điều chỉnh mô hình theo điểm thưởng) cho mô hình tạo sinh qua ít bước tính toán. Phương pháp này dựa vào việc khớp phân phối của các đầu ra do chính mô hình đang được huấn luyện tạo ra.",
+        "Theo nhóm, các phương pháp học tăng cường ít bước hiện có vẫn phụ thuộc vào mô hình huấn luyện sẵn, hàm mục tiêu ghép, đạo hàm hoặc mô hình ước lượng điểm thưởng, hay xác suất của chính sách tạo sinh. DiffusionPOND dùng điểm thưởng để chia đầu ra thành nhóm tích cực và tiêu cực, rồi điều chỉnh mô hình hướng tới nhóm có điểm cao.",
+        "Trong thử nghiệm tạo ảnh trên SD3.5-M-Turbo với bốn lần gọi hàm, nhóm báo cáo DiffusionPOND dẫn đầu các phương pháp ít bước ở sáu trong bảy thước đo đánh giá. Ở thử nghiệm tạo video trên Wan2.1 cỡ 1,3 tỷ tham số với bốn lần gọi hàm, mô hình đạt 84,25 điểm VBench (bộ đo video), cao hơn các đối chứng ít bước và nhiều bước.",
+        "Theo nhóm, DiffusionPOND còn trực tiếp huấn luyện được mô hình video tự hồi quy (tạo từng phần nối tiếp), cho thấy phương pháp áp dụng cho nhiều dạng tạo sinh ít bước trong phạm vi họ đã thử."
+      ],
+      "same_event_coverage_ids": [
+        "a811ee52e5390b91c1f7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DiffusionPOND reinforcement learning framework",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DiffusionPOND dẫn đầu phương pháp tạo ảnh ít bước ở 6/7 thước đo trong thử nghiệm trên SD3.5-M-Turbo",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.03900"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.5,
+        "answers": {
+          "what": 9,
+          "why": 6,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns that the method scales to large models, which is the source's main evidence for calling it scalable.",
+            "fix": "Add that at 14B on Wan2.1 it raises Gemini-judged video quality by 20.1% over the four-step initialization and by 10.9% over the 50-step base model, and that it also runs at 33B MiniMax-H3 for joint audio-video at NFE=6 (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The Vietnamese leaves out why RL directly on few-step generators matters in the first place, and does not say plainly that removing the old dependencies is the method's goal.",
+            "fix": "State that RL on few-step generators cuts rollout cost and avoids the reward loss of multi-step RL followed by distillation, and that DiffusionPOND is built to remove the listed dependencies (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The comparison against 40-step RL baselines is missing.",
+            "fix": "Add that on text-to-image it ranks in the top two on five of seven metrics even against 40-step RL baselines (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The mechanism is described only as pulling toward high-reward outputs; the push away from low-reward outputs is lost.",
+            "fix": "Say that it also pushes the generator away from low-reward outputs, by matching a mixture of the online and negative distributions to the positive target (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "Rendering \"pretrained teachers\" as \"mô hình huấn luyện sẵn\" drops the teacher role, so the dependency the source names becomes vague.",
+            "fix": "Write \"mô hình thầy huấn luyện sẵn\" (pretrained teacher models) (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ea80e04c9dae8129d1db5ec4f329940b368872f1422afd61c380b22705fae380",
+        "scored_at": "2026-12-03T05:10:32.252285+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
