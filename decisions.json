@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T11:27:08.958596+00:00",
-  "input_generated_at": "2026-12-03T10:46:26Z",
+  "generated_at": "2026-12-03T15:50:12.159744+00:00",
+  "input_generated_at": "2026-12-03T14:46:13Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -183941,10 +183941,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.04359",
       "key_points": [
-        "Theo nhóm tác giả, WAMderer đạt kết quả tốt hơn ở phần lớn chỉ số trên các bộ kiểm thử (bộ bài đánh giá) dựng bằng máy tính và cảnh thực chưa từng thấy. Mô hình cùng tạo đường đi của camera và hình ảnh quan sát được từ một số góc nhìn ban đầu cùng ảnh đích.",
-        "Nhóm tác giả cho biết việc tạo đồng thời đường đi và video có thể cho ra chuyển động camera không khớp với thay đổi góc nhìn trong hình ảnh.",
-        "Nhóm xây dựng dữ liệu hành trình trong CARLA gồm ảnh màu, độ sâu và vị trí camera đã căn khớp, rồi đánh giá độ nhất quán bằng cách so đường đi dự đoán với chuyển động suy ra từ video tạo ra.",
-        "Kết quả cho thấy cách gắn đường đi với cấu trúc không gian của cảnh có triển vọng cải thiện độ khớp giữa hành động và video trong các bộ kiểm thử này, nhưng nhóm tác giả chỉ báo cáo lợi thế ở phần lớn chỉ số."
+        "Nhóm tác giả báo cáo WAMderer đạt kết quả tốt hơn ở phần lớn chỉ số trên các bộ kiểm thử mô phỏng và cảnh thực chưa thấy, với đầu vào là một số hình ảnh từ góc nhìn người di chuyển và một ảnh đích.",
+        "Theo nhóm, việc tạo đồng thời đường đi camera và video có thể làm chuyển động camera không khớp với thay đổi góc nhìn trong video.",
+        "Nhóm lập bộ dữ liệu hành trình CARLA gồm ảnh màu, độ sâu và vị trí camera khớp nhau; họ so đường đi dự đoán với chuyển động suy ra từ video được tạo để đánh giá mức ăn khớp giữa hình ảnh và chuyển động.",
+        "Ưu thế nhóm báo cáo chỉ được nêu cho phần lớn chỉ số trên các bộ kiểm thử mô phỏng và cảnh thực chưa thấy; nhóm cho biết mã nguồn sẽ được công bố."
       ],
       "same_event_coverage_ids": [
         "6b7ce8dd39608acf916a"
@@ -183958,7 +183958,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "WAMderer đạt kết quả tốt hơn ở phần lớn chỉ số kiểm thử độ khớp giữa đường đi và video tạo ra",
+      "editorial_headline_vi": "WAMderer đạt kết quả tốt hơn ở phần lớn chỉ số trên bộ kiểm thử mô phỏng và cảnh thực chưa thấy",
       "summary_sources": [
         {
           "id": "outlet",
@@ -183971,29 +183971,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.65,
+        "value": 7.75,
         "answers": {
-          "what": 8,
-          "why": 10,
-          "notable": 6,
-          "meaning": 7
+          "what": 6,
+          "why": 8,
+          "notable": 9,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader does not learn how WAMderer keeps path and video consistent.",
-            "fix": "Briefly name the mechanisms: camera-ray tokens aligned to the image, an auxiliary depth branch, goal-relative supervision and a geometry-guided consistency loss (outlet:p004)."
-          },
-          {
             "question": "what",
-            "problem": "The headline limits the reported advantage to path-video coherence metrics, but the source says 'superior performance across most metrics' without that restriction.",
-            "fix": "Make the headline say it does better on most metrics on synthetic and unseen real-world benchmarks (outlet:p004)."
+            "problem": "The reader learns the result but never learns what WAMderer does.",
+            "fix": "State that WAMderer is a world-action model that jointly generates camera motion and the visual frames. It imagines a traversal from sparse egocentric views toward a goal image, predicting where to move and what will be seen (outlet:p004)."
           },
           {
-            "question": "meaning",
-            "problem": "Paragraph 4 adds an interpretive 'promising' conclusion and leaves out the announced code release.",
-            "fix": "Keep to the reported result and add that the authors say the code will be released publicly (outlet:p004)."
+            "question": "why",
+            "problem": "The mismatch problem is presented, but the article never says how the method addresses it.",
+            "fix": "Mention that the method ties camera motion to the image through image-aligned camera-ray tokens and shared positional encoding, adds a depth branch for 3D structure, and uses a geometry-guided consistency loss (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -184001,8 +183996,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "94a5f93d20778d61196c50c4895e333092d7b1568f8d50ca6f9d6c81f7afec37",
-        "scored_at": "2026-12-03T07:19:13.725673+00:00"
+        "prose_sha256": "1e2fc74caa2cbe1f3beaa2b16066b1c26cab47aac73ba42cd07ff9e27a5407a0",
+        "scored_at": "2026-12-03T15:44:53.998896+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -184022,10 +184017,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.02942",
       "key_points": [
-        "Trên Parkour-Revisit (bộ bài đánh giá), nhóm tác giả báo cáo UnboundRun giảm chỉ số LPIPS đánh giá hình ảnh khi quay lại cảnh từ 0.380 của FIFO-19 xuống 0.314, khi giữ nguyên bộ dựng ảnh và mức dữ liệu lịch sử được dùng.",
-        "Theo nhóm tác giả, các bộ kiểm thử dựa trên video xem thụ động, hành trình ngắn hoặc camera di chuyển từ từ chỉ bao quát một phần việc giữ hình ảnh nhất quán khi quay lại cảnh sau thời gian dài. Nhóm tạo môi trường parkour theo quy trình để thay đổi bố cục cảnh, kiểm soát tuyến đường và phát lại với hình học chính xác.",
-        "Theo nhóm tác giả, bộ nhớ 3D không cần huấn luyện của UnboundRun chọn dữ liệu cũ theo các bề mặt đang nhìn thấy, có tính đến vật cản và dùng hình học chính xác của môi trường.",
-        "Theo nhóm tác giả, toàn hệ thống đạt 40 khung hình mỗi giây ở độ phân giải 832x480 trên ba GPU; kết quả giảm LPIPS khi quay lại cảnh được đo trên bộ kiểm thử Parkour-Revisit."
+        "Nhóm tác giả báo cáo UnboundRun giảm LPIPS, chỉ số đánh giá hình ảnh khi quay lại cảnh, từ 0,380 với FIFO-19 xuống 0,314 trên Parkour-Revisit, khi giữ nguyên bộ dựng ảnh và lượng dữ liệu lịch sử được dùng.",
+        "Theo nhóm, thế giới tạo sinh có thể chơi được cần giữ diện mạo những bề mặt đã hiển thị khi người chơi quay lại sau thời gian dài trong lúc khám phá theo thời gian thực. Các phép thử dựa trên video thụ động, lượt chạy ngắn hoặc camera di chuyển chậm chỉ bao quát một phần tình huống này.",
+        "Bộ nhớ 3D của UnboundRun dùng hình học chính xác từ công cụ dựng cảnh để tìm dữ liệu cũ của những bề mặt hiện nhìn thấy, có tính đến vật che khuất.",
+        "Kết quả về khả năng giữ diện mạo khi quay lại cảnh được đo trên Parkour-Revisit, với bộ dựng ảnh và lượng dữ liệu lịch sử được dùng giữ nguyên."
       ],
       "same_event_coverage_ids": [
         "88f1c60d19e4db44b369"
@@ -184039,7 +184034,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "UnboundRun giảm LPIPS khi quay lại cảnh từ 0.380 xuống 0.314 trên bộ kiểm thử Parkour-Revisit",
+      "editorial_headline_vi": "UnboundRun giảm LPIPS khi quay lại cảnh từ 0.380 xuống 0.314 trên Parkour-Revisit khi giữ nguyên bộ dựng ảnh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -184052,34 +184047,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.1,
+        "value": 6.9,
         "answers": {
           "what": 6,
-          "why": 7,
-          "notable": 9,
+          "why": 9,
+          "notable": 7,
           "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The reader never learns that UnboundRun is a real-time world model that generates endless, playable parkour worlds through agent-guided course extension and a two-step causal renderer conditioned on whitebox observations and a style frame.",
-            "fix": "Add an opening sentence describing UnboundRun as a real-time world model that generates endless, playable parkour worlds, with agent-guided course extension and a two-step causal renderer (outlet:p002, outlet:p004)."
+            "problem": "The reader is not told what UnboundRun is.",
+            "fix": "Describe it as a real-time world model that keeps extending a parkour course and renders it from whitebox observations and a style frame, with a 3D memory that needs no training (outlet:p004)."
           },
           {
             "question": "meaning",
-            "problem": "The text does not say that a lower LPIPS means revisited surfaces look closer to how they looked before, so the reader cannot tell that the drop from 0.380 to 0.314 is an improvement.",
-            "fix": "Explain that lower LPIPS means better appearance consistency on revisits, which is the interactive appearance persistence the paper targets (outlet:p004)."
+            "problem": "LPIPS is glossed only as an image metric, so a reader may not know that a lower value is better.",
+            "fix": "Explain that LPIPS measures perceptual difference, so the drop from 0.380 to 0.314 means revisited surfaces look closer to how they first appeared (outlet:p004)."
           },
           {
-            "question": "why",
-            "problem": "The motive is given only as a gap in benchmarks. The source's framing, that playable generative worlds must keep surfaces looking the same on long revisits during real-time exploration, is missing.",
-            "fix": "State that playable generative worlds must preserve the appearance of previously rendered surfaces when the player returns after a long time during real-time exploration (outlet:p004)."
+            "question": "notable",
+            "problem": "The real-time performance figure is missing.",
+            "fix": "Add that the full pipeline reaches 40 FPS at 832x480 on three GPUs (outlet:p004)."
           },
           {
-            "question": "what",
-            "problem": "The memory description leaves out that it retrieves historical key-value entries and limits attention to tokens for surfaces that are currently visible. The UnboundRun-Pairs dataset is also not mentioned.",
-            "fix": "Briefly add that the memory retrieves past key-value entries by occlusion-aware visibility and restricts attention to currently visible surfaces, and mention UnboundRun-Pairs for synchronized whitebox-RGB supervision (outlet:p004)."
+            "question": "meaning",
+            "problem": "The fourth paragraph only repeats the conditions already given in the first, using space the missing facts need.",
+            "fix": "Replace it with the 40 FPS figure or the new procedural environment and benchmarks, Parkour-Revisit and UnboundRun-Pairs (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -184087,8 +184082,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "6930fee9d983f663067846506583f660dd22bd33541bb3af4b7dc02673adc94c",
-        "scored_at": "2026-12-03T11:24:01.964893+00:00"
+        "prose_sha256": "9f16670e89c737f881f371fde1b5d5f9b6068f96669201d65dca64c84c557cda",
+        "scored_at": "2026-12-03T15:44:53.998928+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -184649,10 +184644,10 @@
       "use_original_title": false,
       "source_url": "https://en.yna.co.kr/view/AEN20261203008000320",
       "key_points": [
-        "Trong khảo sát tại Hàn Quốc, 65,7% người trả lời kỳ vọng kinh tế tăng trưởng sau mười năm chuyển đổi sang AI, nhưng chỉ 41,1% nghĩ đời sống của họ và gia đình có thể cải thiện.",
-        "Khảo sát được thực hiện trong một năm với 2.067 công dân Hàn Quốc từ 15 đến 69 tuổi; KISDI, Bộ Khoa học và chín hội học thuật cùng tham gia.",
-        "Chỉ 24,5% người trả lời nghĩ chuyển đổi AI có thể cải thiện tài chính gia đình, trong khi 71,1% kỳ vọng công nghệ này có thể nới rộng khoảng cách giàu nghèo và tiền lương.",
-        "Một nhà nghiên cứu KISDI nhận xét khảo sát cho thấy kỳ vọng về tăng trưởng kinh tế cao, còn kỳ vọng đời sống cá nhân cải thiện vẫn thấp."
+        "Trong khảo sát tại Hàn Quốc, 65,7% người trả lời kỳ vọng kinh tế tăng sau mười năm chuyển đổi sang AI. Chỉ 41,1% cho rằng chuyển đổi AI có thể cải thiện đời sống của họ và gia đình.",
+        "Khảo sát do KISDI, Bộ Khoa học Hàn Quốc và chín hội học thuật phối hợp thực hiện trong một năm với 2.067 công dân Hàn Quốc từ 15 đến 69 tuổi.",
+        "Chỉ 24,5% người trả lời nghĩ chuyển đổi AI có thể cải thiện tài chính gia đình, trong khi 71,1% dự đoán công nghệ này có thể nới rộng khoảng cách giàu nghèo và tiền lương.",
+        "Tại một hội nghị về AI và chuyển đổi số ở Seoul, một nhà nghiên cứu KISDI nhận xét kỳ vọng tăng trưởng kinh tế phổ biến nhưng kỳ vọng cải thiện đời sống cá nhân vẫn thấp. Người này cho rằng cần biện pháp để tiến bộ AI mang lợi ích đến tiền lương và lưới an sinh việc làm."
       ],
       "same_event_coverage_ids": [
         "359d761d94fe569d1642"
@@ -184666,7 +184661,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Khảo sát Hàn Quốc: 65,7% kỳ vọng AI giúp kinh tế tăng trưởng, 41,1% tin đời sống cải thiện",
+      "editorial_headline_vi": "Khảo sát Hàn Quốc: 65,7% kỳ vọng kinh tế tăng sau chuyển đổi AI, 41,1% tin đời sống cải thiện",
       "summary_sources": [
         {
           "id": "outlet",
@@ -184679,33 +184674,22 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.4,
+        "value": 10.0,
         "answers": {
           "what": 10,
           "why": 10,
           "notable": 10,
-          "meaning": 6
+          "meaning": 10
         },
         "hard_errors": [],
-        "findings": [
-          {
-            "question": "meaning",
-            "problem": "The reader misses the researcher's policy conclusion.",
-            "fix": "Add that the KISDI researcher said measures are needed to ensure AI advances benefit wages and the employment safety net (outlet:p006)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The setting where the remark was made is missing.",
-            "fix": "Note that it was made at a Seoul conference on AI and digital transformation mega trends (outlet:p005)."
-          }
-        ],
+        "findings": [],
         "writer_boats": [
           "codex"
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "2ee7525b58cf4aa8ab7636897b7cd7429c78e751e774853bfbd8a3d5c03fb485",
-        "scored_at": "2026-12-03T09:11:35.832901+00:00"
+        "prose_sha256": "8c213d357e6f0cf0965edcd88a91a4af25517650549f958cda06aa665b911caa",
+        "scored_at": "2026-12-03T15:44:53.998865+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -184911,10 +184895,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.03522",
       "key_points": [
-        "Trên hai benchmark (bộ bài kiểm tra chuẩn) về thao tác dài hạn cần trí nhớ, nhóm tác giả cho biết SnapAct đạt hiệu quả tốt với mức tính toán thấp hơn tới 12,8 lần và dung lượng lưu trữ thấp hơn tới 49 lần so với các hệ thống nhớ hàng đầu được so sánh.",
-        "Theo nhóm tác giả, lưu thêm hình ảnh cũ làm tăng chi phí tính toán và lưu trữ nhưng không nhất thiết cải thiện hiệu quả; hình ảnh đơn thuần cũng không ghi lại robot đã làm gì.",
-        "SnapAct chụp một ảnh làm mốc mỗi lần mô hình điều khiển robot ra quyết định, rồi nén những hành động giữa các mốc thành token (mẩu dữ liệu ghi nhớ hành động).",
-        "Trong khuôn khổ hai bộ bài kiểm tra về trí nhớ cho thao tác dài hạn, nhóm tác giả cho rằng cách ghi nhớ cả hình ảnh lẫn hành động giúp giảm chi phí bộ nhớ; mỗi token hành động vẫn có thể giải mã lại thành hành động của robot."
+        "Nhóm tác giả giới thiệu SnapAct, cách ghi nhớ cho mô hình VLA (kết hợp hình ảnh, ngôn ngữ và hành động), và báo cáo kết quả tốt trên hai bộ bài kiểm tra thao tác dài hạn cần trí nhớ.",
+        "Nhóm tác giả giải thích rằng thêm khung hình cũ làm tăng chi phí tính toán và lưu trữ mà chưa chắc cải thiện kết quả; hình ảnh đơn thuần cũng không ghi lại robot đã làm gì.",
+        "Trên hai bộ bài kiểm tra, so với các hệ thống nhớ hàng đầu, SnapAct dùng ít tính toán tới 12,8 lần và ít dung lượng lưu trữ tới 49 lần. SnapAct lấy ảnh làm mốc mỗi lần mô hình điều khiển được gọi, rồi tóm tắt hành động giữa các mốc thành token (mẩu dữ liệu ghi nhớ).",
+        "Theo nhóm tác giả, bộ nhớ này giúp mô hình chọn hành động dựa trên những gì đã thấy và làm trước đó, đồng thời bắt chước động tác mẫu. Nhóm tác giả cho biết mỗi token hành động còn có thể được giải mã lại thành hành động của robot."
       ],
       "same_event_coverage_ids": [
         "76706825cd73444505cb"
@@ -184928,7 +184912,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Trên hai bộ bài kiểm tra, SnapAct dùng ít tài nguyên hơn tới 12,8 lần tính toán và 49 lần lưu trữ",
+      "editorial_headline_vi": "SnapAct dùng ít tính toán tới 12,8 lần, ít lưu trữ tới 49 lần so với bộ nhớ hàng đầu ở hai bài kiểm tra",
       "summary_sources": [
         {
           "id": "outlet",
@@ -184941,24 +184925,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.85,
+        "value": 9.0,
         "answers": {
-          "what": 8,
-          "why": 10,
-          "notable": 10,
-          "meaning": 7
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn that the tokens make the policy history-aware (conditioned on what it saw and did), nor that the memory helps it imitate demonstrated motions.",
-            "fix": "Add that the visual-action tokens turn the VLA into a policy conditioned on what it saw and did before, and that the memory helps it imitate demonstrated motions, keeping every past moment retrievable (outlet:p004)."
-          },
-          {
-            "question": "what",
-            "problem": "The first paragraph never says what SnapAct is. The reader learns only from paragraph 3 that it is a memory method for robot-control models.",
-            "fix": "State early that SnapAct is a memory framework for Vision-Language-Action robot models (outlet:p004)."
+            "question": "why",
+            "problem": "The cost problem reads as a general fact, not as a limitation of existing memory methods.",
+            "fix": "Say that existing methods attach a memory module and add more frames to it, which raises cost without necessarily improving results (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -184966,8 +184945,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "1b33247119a33006f0b2fed8474c5749fcfe76b49b4866adb6720f62dd4d3076",
-        "scored_at": "2026-12-03T09:11:35.833184+00:00"
+        "prose_sha256": "9cf7354d02fd3f47fe99779e3e1db0146ffb5520c702b8af2071028d990c4f25",
+        "scored_at": "2026-12-03T15:44:53.998962+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -185517,10 +185496,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/03/2026/lutnick-to-testify-publicly-on-ai-chips-after-republican-backlash",
       "key_points": [
-        "Bộ trưởng Thương mại Mỹ Howard Lutnick dự kiến điều trần công khai về chip AI sau khi các nghị sĩ Cộng hòa phản đối đề nghị trao đổi kín của ông. Theo Semafor, Nhà Trắng ban đầu ngăn ông xuất hiện trước Quốc hội rồi đổi ý.",
-        "Theo Semafor, các nghị sĩ Cộng hòa phản đối phương án trao đổi kín của Lutnick; ngay cả Thượng nghị sĩ Jim Banks, một đồng minh của ông, cũng nói điều trần công khai sẽ tốt hơn.",
-        "Theo những người biết cuộc trao đổi, Chủ tịch Ủy ban Ngân hàng Thượng viện Tim Scott đã khuyến khích Lutnick điều trần công khai. Lutnick đăng bài trên X khi Nhà Trắng và ủy ban vẫn đang bàn chi tiết.",
-        "Semafor cho rằng lời kêu gọi điều trần công khai phản ánh yêu cầu minh bạch từ các thượng nghị sĩ Cộng hòa đối với Lutnick. Việc ông xuất hiện trước công chúng hiện vẫn ở mức dự kiến, trong lúc Nhà Trắng và ủy ban tiếp tục bàn chi tiết."
+        "Bộ trưởng Thương mại Mỹ Howard Lutnick dự kiến điều trần công khai về chip AI sau khi nghị sĩ Cộng hòa phản đối đề nghị trao đổi kín của ông. Theo Semafor, Nhà Trắng từng ngăn ông xuất hiện rồi đổi ý.",
+        "Theo những người biết cuộc trao đổi, Chủ tịch Ủy ban Ngân hàng Thượng viện Tim Scott cũng khuyên Lutnick điều trần công khai khi Nhà Trắng và ủy ban vẫn bàn chi tiết.",
+        "Ngay cả đồng minh thân cận Jim Banks cũng nói Lutnick nên điều trần công khai thay vì trao đổi kín; Josh Hawley thúc giục như vậy và nói ông tin Lutnick không có gì phải giấu.",
+        "Một thượng nghị sĩ Cộng hòa cảnh báo với Semafor rằng kịch tính không hợp với Lutnick và có thể khiến ông sụp đổ. Vị này còn nói ông không tin người lúc nào cũng chắc chắn, như Lutnick theo nhận xét của ông."
       ],
       "same_event_coverage_ids": [
         "2ebc3a48d92a6e014d84"
@@ -185540,7 +185519,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Howard Lutnick dự kiến điều trần công khai về chip AI sau phản ứng của nghị sĩ Cộng hòa",
+      "editorial_headline_vi": "Howard Lutnick dự kiến điều trần công khai về chip AI sau phản đối của nghị sĩ Cộng hòa",
       "summary_sources": [
         {
           "id": "outlet",
@@ -185553,34 +185532,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.55,
+        "value": 7.85,
         "answers": {
           "what": 9,
           "why": 7,
           "notable": 7,
-          "meaning": 6
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "why",
-            "problem": "The reader is not told that the push for public testimony followed lawmakers' complaints about Jensen Huang's evasiveness in a similar closed-door setting.",
-            "fix": "Add that Senate Republicans stressed transparency after Huang's evasive closed-door performance before the House (p005)."
+            "problem": "Readers are not told that the Senate's transparency push followed House Republicans and Democrats faulting Nvidia CEO Jensen Huang's evasiveness in a similar closed-door setting. That is the context for why a private interview was rejected.",
+            "fix": "Add that the demand came after lawmakers criticised Jensen Huang's evasiveness in a similar format, with Majority Leader John Thune among the senators stressing transparency (outlet:p005)."
           },
           {
             "question": "why",
-            "problem": "It is not mentioned that Lutnick had always personally wanted to testify publicly.",
-            "fix": "Add that Scott encouraged public testimony 'as Lutnick had always personally wanted' (p009)."
+            "problem": "The source says Lutnick had always personally wanted to testify in public. Without this, readers may think he was forced into it.",
+            "fix": "Note that Scott encouraged a public hearing 'as Lutnick had always personally wanted' (outlet:p009)."
           },
           {
             "question": "meaning",
-            "problem": "Republican senators' expectations of drama, and the warning about Lutnick's certainty, are missing.",
-            "fix": "Briefly include the unnamed Republican senator's remark that drama could be his downfall (p007-p008)."
+            "problem": "The timing is shifted. In the source, Lutnick posted while the White House and the committee were still discussing details. The Vietnamese instead places Scott's advice in that window.",
+            "fix": "Say that Scott encouraged him on Wednesday and that Lutnick then posted while the White House and the committee were still discussing details (outlet:p009)."
           },
           {
-            "question": "what",
-            "problem": "The transparency point is framed as Semafor's interpretation, when the senators stated it themselves.",
-            "fix": "Attribute it to the senators, from Thune to Hawley, who stressed transparency (p005-p006)."
+            "question": "notable",
+            "problem": "Lutnick's own public signal, the 'LFG!!!' post on X, is missing. It is the event that marks his reversal.",
+            "fix": "Mention that Lutnick announced the move with an 'LFG!!!' post on X (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -185588,8 +185567,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "95067125cf84ed75cb101c01b716f15145a8bbd485cc044e17698bf372464f6f",
-        "scored_at": "2026-12-03T11:08:55.184515+00:00"
+        "prose_sha256": "771bbf2257bba79795797eb3f92b5cf8022c523e70f313822a24b6b04754cef7",
+        "scored_at": "2026-12-03T15:50:12.071969+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -185612,10 +185591,10 @@
       "use_original_title": true,
       "source_url": "https://www.semafor.com/article/12/03/2026/huangs-future-hinges-on-public-testimony",
       "key_points": [
-        "Jensen Huang, CEO Nvidia, sẽ lần đầu bị các thành viên Ủy ban Ngân hàng Thượng viện Mỹ chất vấn công khai vào thứ Năm về vụ việc làm dấy lên tranh luận về kiểm soát xuất khẩu. Theo bản phát biểu mở đầu dự kiến, Huang sẽ phủ nhận việc Nvidia bán chip bị hạn chế cho Trung Quốc hoặc để chip bị chuyển hướng tới đó.",
-        "Thượng nghị sĩ Katie Britt nói có tin chip Nvidia đã lọt vào tay đối thủ lớn nhất của Mỹ và yêu cầu làm rõ chip đến đó bằng cách nào, ai biết việc này vào lúc nào.",
-        "Các nghị sĩ thuật lại rằng Huang nói Megaspeed, công ty Singapore bị nghi chuyển chip sang Trung Quốc, không làm gì sai, còn Teter đã đưa công ty này vào một danh sách đen bên ngoài. Teter nói ông không biết về thông tin Huang có quan hệ tình cảm với Alice Huang, người bị nghi là đặc vụ Trung Quốc; theo nghị sĩ Gregory Meeks, Teter kể Alice từng xin Huang một công việc phụ trách quan hệ chính phủ cho Nvidia tại Trung Quốc.",
-        "Semafor nhận định phần trả lời công khai có thể ảnh hưởng đến tương lai của Huang và kéo theo thêm giám sát. Ông nhiều khả năng còn ít nhất một lần hỏi đáp tại Quốc hội: Chủ tịch Ủy ban Tình báo Hạ viện Rick Crawford đã đề nghị Huang dự một buổi báo cáo mật vào tuần sau."
+        "Jensen Huang, CEO của Nvidia, sẽ lần đầu bị các thành viên Ủy ban Ngân hàng Thượng viện Mỹ chất vấn công khai vào thứ Năm về vụ bê bối làm nóng tranh luận kiểm soát xuất khẩu của Mỹ. Trong phát biểu mở đầu dự kiến, Huang sẽ phủ nhận Nvidia bán chip bị hạn chế cho Trung Quốc hoặc để số chip này bị chuyển hướng tới đó.",
+        "Các thượng nghị sĩ dự định dựa vào lần Huang trả lời kín tại Hạ viện, vốn bị họ chê là né tránh, để chất vấn ông; Elizabeth Warren nói Huang từng nhận mình biết mọi việc ở Nvidia nhưng trước Quốc hội lại không nhớ. Thượng nghị sĩ Katie Britt nói, theo những tin đã được đưa, chip Nvidia đã vào tay đối thủ của Mỹ và bà muốn biết chúng đến đó thế nào, ai biết việc này vào lúc nào.",
+        "Teter thừa nhận Nvidia có thể kiểm tra khách hàng tốt hơn và ủng hộ mở rộng kiểm soát xuất khẩu để theo dõi chip; theo các nghị sĩ, ông đưa Megaspeed, công ty Singapore bị nghi chuyển chip sang Trung Quốc, vào danh sách đen bên ngoài dù Huang nói công ty này không sai.",
+        "Semafor nhận định phần trả lời công khai có thể ảnh hưởng đến tương lai Huang và kéo theo thêm giám sát. Chủ tịch Ủy ban Tình báo Hạ viện Rick Crawford đã đề nghị Huang dự một buổi báo cáo mật vào tuần sau."
       ],
       "same_event_coverage_ids": [
         "fb61db3505568ea7f1e3"
@@ -185633,7 +185612,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Jensen Huang sắp bị Thượng viện Mỹ chất vấn công khai giữa tranh cãi về kiểm soát xuất khẩu",
+      "editorial_headline_vi": "Jensen Huang sắp bị Thượng viện chất vấn công khai sau lần trả lời kín bị chê né tránh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -185646,39 +185625,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.6,
+        "value": 8.15,
         "answers": {
           "what": 10,
-          "why": 7,
+          "why": 9,
           "notable": 5,
-          "meaning": 8
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "Teter appears without any identification, so the reader cannot tell that he is Nvidia's counsel testifying behind closed doors to House panels on Wednesday.",
-            "fix": "Introduce Tim Teter as Nvidia's counsel who testified behind closed doors to House committees on Wednesday (p009)."
+            "problem": "Teter appears with no identification, so the reader cannot tell who conceded the points or why his split with Huang matters.",
+            "fix": "Introduce him as Nvidia counsel Tim Teter, who testified behind closed doors to House panels on Wednesday (p009)."
           },
           {
             "question": "notable",
-            "problem": "The story leaves out Huang's repeated \"I don't recall\" answers in the House and Teter's statement that this should not have been the CEO's answer. Both are central to why senators are expected to press him hard.",
-            "fix": "Add that Huang reportedly kept saying he did not recall, and that Teter told House leaders that should not have been the CEO's answer, according to Rep. Brian Mast (p007, p009)."
-          },
-          {
-            "question": "why",
-            "problem": "The senators' plan to use the House performance, and Warren's criticism, are absent.",
-            "fix": "Mention that senators plan to use his evasive House testimony, and quote Warren saying Huang claims to know everything at Nvidia but remembers nothing before Congress (p002, p003)."
+            "problem": "The reader misses Teter's statement that Huang's 'don't recall' answers were not acceptable for a CEO, which the source says could cast Huang's testimony in a harsher light.",
+            "fix": "Add Mast's account of Teter's remark (p009)."
           },
           {
             "question": "notable",
-            "problem": "Teter's admissions are missing: Nvidia's checks on its own customers could have been better, and the company supports expanded export controls for chip tracking.",
-            "fix": "Add Teter's admission about customer checks and Nvidia's support for chip-tracking export controls (p011)."
-          },
-          {
-            "question": "notable",
-            "problem": "The context of the job request and Teter's response are dropped.",
-            "fix": "Say that the request came while Huang was on Trump's trip to China this year, and that Teter urged him not to give her the job, according to Meeks (p012)."
+            "problem": "The Alice Huang matter, central to the scandal, is absent.",
+            "fix": "Add that Teter said he was unaware of Huang's affair with alleged Chinese agent Alice Huang. Add too that she asked Huang for a government-affairs job in China and that Teter urged him not to hire her (p010, p012)."
           }
         ],
         "writer_boats": [
@@ -185686,8 +185655,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "da05f94f65ef7855ac877c9ad7bb43e63a9e86d5dc252fd9728b6d6ff4b536bd",
-        "scored_at": "2026-12-03T11:13:19.116892+00:00"
+        "prose_sha256": "29cb69178a795d90907044294005fb03b847b12d3399cacf5918e9648802fdc9",
+        "scored_at": "2026-12-03T15:44:53.998089+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -185833,10 +185802,10 @@
       "use_original_title": false,
       "source_url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
       "key_points": [
-        "Nhóm công tác SCSP–NVIDIA đề xuất 19 khuyến nghị về AI và tương lai việc làm, chia thành hai nhóm hỗ trợ và ba lĩnh vực chính sách. Nhóm đề nghị thiết kế hoặc triển khai các chính sách này, lý tưởng là trong 12–24 tháng tới.",
-        "Theo nhóm, tốc độ, quy mô và hướng tác động của AI lên thị trường lao động vẫn chưa rõ, nên cần chuẩn bị cho những kịch bản khó. Nhóm nhận định AI chưa gây thất nghiệp hàng loạt, còn nguyên nhân tuyển dụng người mới vào nghề chững lại ở một số lĩnh vực vẫn gây tranh cãi.",
-        "Một khuyến nghị là chương trình làm việc có lương, có giám sát cho người mới vào nghề, với các mốc đánh giá năng lực và chứng nhận có thể mang sang nơi làm việc khác.",
-        "Theo nhóm, AI có thể chủ yếu thay đổi nhiệm vụ trong từng công việc mà không làm đổi số lượng việc làm; nếu vậy, tổng số người có việc có thể ổn định dù nội dung công việc thay đổi đáng kể. Nhóm lưu ý mức thất nghiệp còn tương đối thấp không loại trừ những xáo trộn tập trung."
+        "Trong báo cáo cuối cùng, nhóm SCSP–NVIDIA đề xuất 19 khuyến nghị thuộc hai nhóm điều kiện và ba lĩnh vực chính sách về AI và việc làm. Nhóm kêu gọi thiết kế hoặc thực hiện các chính sách này, lý tưởng trong 12–24 tháng tới.",
+        "Nhóm cho rằng khi một số nhiệm vụ được tự động hóa và vai trò nghề nghiệp thay đổi, người lao động cần chính sách chuẩn bị trước để thích ứng với khả năng chuyển việc. Nhóm cũng nói tốc độ, quy mô và hướng tác động của AI lên thị trường lao động vẫn chưa rõ.",
+        "Theo nhóm, AI chưa gây thất nghiệp hàng loạt, nhưng tuyển dụng người mới chững lại ở một số lĩnh vực và nguyên nhân còn tranh cãi. Nhóm đề xuất đặt trước ngưỡng biến động lao động để kích hoạt hỗ trợ, cùng tài khoản AI trợ giá cho sinh viên và doanh nghiệp nhỏ qua hợp tác do doanh nghiệp và các tổ chức từ thiện dẫn dắt; doanh nghiệp nhỏ còn được hỗ trợ kỹ thuật và vốn SBA.",
+        "Nhóm nhận định hiện thiếu dữ liệu theo thời gian thực và cần chỉ số toàn diện hơn để định chính sách. Theo nhóm, AI có thể đổi nhiệm vụ trong công việc dù tổng số việc làm không đổi; vì thế số việc làm ổn định vẫn có thể che đi thay đổi lớn trong nội dung công việc."
       ],
       "same_event_coverage_ids": [
         "8f0d32c1ad6105b420a5",
@@ -185851,7 +185820,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "SCSP–NVIDIA đề xuất 19 chính sách lao động trước tác động AI, dù chưa có thất nghiệp hàng loạt",
+      "editorial_headline_vi": "SCSP–NVIDIA đề xuất 19 chính sách AI và việc làm khi tác động lên thị trường lao động còn chưa rõ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -185866,39 +185835,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.2,
+        "value": 8.05,
         "answers": {
-          "what": 8,
-          "why": 7,
-          "notable": 6,
+          "what": 9,
+          "why": 8,
+          "notable": 7,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The residency recommendation is the only concrete proposal shown, and it leaves out its distinctive mechanics. The reader never learns about the BLS-run data partnership or the access measures.",
-            "fix": "Add that candidates would be matched to employers the way medical residencies are, with DOL-administered federal co-funding that lapses once the entry-level gap closes (outlet:p051). Briefly name the DOL/BLS AI Labor Market Data Partnership (outlet:p029)."
-          },
-          {
-            "question": "why",
-            "problem": "The report's stated aims are missing.",
-            "fix": "State that the policies aim to expand opportunity, support workers through potential disruption and strengthen American competitiveness (outlet:p003)."
-          },
-          {
-            "question": "what",
-            "problem": "The headline calls all 19 recommendations 'labor policies', but they also cover data, AI access and education.",
-            "fix": "Use 'khuyến nghị chính sách' or name the five pillars: data, AI access, education, worker adaptation and broadening prosperity (outlet:p020–p024)."
+            "problem": "Readers learn hiring has stalled in some fields, but not the report's balancing finding that AI adoption is coexisting with job creation and headcount growth. This leaves a gloomier picture than the source gives.",
+            "fix": "Add that early signals are mixed and that AI adoption is coexisting with job creation and headcount growth (outlet:p011)."
           },
           {
             "question": "notable",
-            "problem": "The finding that AI adoption is coexisting with job creation and headcount growth is left out, so the picture of mixed signals looks more one-sided than the source.",
-            "fix": "Add that AI adoption is coexisting with job creation and headcount growth (outlet:p011)."
+            "problem": "The data point is presented only as a diagnosis. The report's concrete fix, an AI Labor Market Data Partnership led by the Department of Labor and run by the BLS, is missing.",
+            "fix": "Name the proposed DOL-led, BLS-run AI Labor Market Data Partnership that combines industry, state and education data (outlet:p029)."
+          },
+          {
+            "question": "why",
+            "problem": "The report's own stated purpose is not given: expanding opportunity, supporting workers through disruption and strengthening U.S. competitiveness.",
+            "fix": "State the task force's three aims (outlet:p003) and its view that it is prudent to prepare for challenging scenarios (outlet:p009)."
           },
           {
             "question": "meaning",
-            "problem": "The conclusions on the need for better real-time data and for education to shift to lifelong learning are missing.",
-            "fix": "Mention the call for real-time labor-market data (outlet:p012) and the shift to lifelong learning (outlet:p014, p039)."
+            "problem": "'che đi' (masks) slightly sharpens the report's conditional. The source says that if AI mainly reshapes tasks, totals could stay stable even as work content changes.",
+            "fix": "Keep the conditional: 'nếu AI chủ yếu thay đổi nhiệm vụ, tổng số việc làm có thể ổn định dù nội dung công việc thay đổi đáng kể' (outlet:p013)."
           }
         ],
         "writer_boats": [
@@ -185906,8 +185870,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "823216070efc1bc5b1fc1c54189180c0e54e43c40ec06be9228f9bc870726ce4",
-        "scored_at": "2026-12-03T11:08:55.185330+00:00"
+        "prose_sha256": "7934507fbc565bd3a6736b75703de00fd507ebdd269220fec44304550d4a2574",
+        "scored_at": "2026-12-03T15:50:12.072043+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -185963,6 +185927,1634 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "368912ce04ef6d830d7c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "key_points": [
+        "Automattic, công ty mẹ của WordPress.com, cho biết đã mua Miles, công cụ AI thiết kế website WordPress do Andy Peatling xây dựng. Peatling từng làm tại Automattic hơn 17 năm sau khi hãng mua BuddyPress năm 2008.",
+        "TechCrunch cho biết Automattic đang chú trọng sản phẩm AI khi hoạt động của các agent AI (phần mềm tự thực hiện tác vụ) trên web tăng lên. Hãng cũng vừa ra mắt Spacefast để triển khai ứng dụng và website tạo bằng agent AI.",
+        "Miles có thể lấy mô tả bằng chữ, website có sẵn hoặc tài liệu làm điểm khởi đầu, gợi ý hình ảnh và bố cục, rồi xuất thiết kế thành giao diện WordPress dạng khối để người dùng tiếp tục chỉnh sửa.",
+        "Thương vụ bổ sung công cụ thiết kế website vào hướng phát triển AI của Automattic, trong lúc hãng trải qua biến động lãnh đạo và nhiều đợt sa thải, theo TechCrunch."
+      ],
+      "same_event_coverage_ids": [
+        "4e3b8359ab9143970fe1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Automattic’s acquisition of Miles",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Andy Peatling",
+          "Matt Mullenweg"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Automattic mua công cụ thiết kế AI Miles cho WordPress giữa biến động lãnh đạo và sa thải",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told what happens to Miles and its founder after the acquisition.",
+            "fix": "Add that CEO Matt Mullenweg wrote in a blog post that Peatling will keep building Miles while contributing to other products (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The founder's path is incomplete: the reader does not learn that Peatling left Automattic in 2025 to create Miles, so the deal brings him back.",
+            "fix": "State that Peatling left in 2025 to build Miles (p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The tool's workflow is thinner than in the source.",
+            "fix": "Mention that Miles builds a design brief, suggests themes and tones as well as imagery and layout, and lets users keep iterating until the final design (p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ff47183385a95ace818bf16619ca0b715dc30315778f5b237228e03efbf17679",
+        "scored_at": "2026-12-03T15:20:38.885733+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2c155a925fed4e639ff7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "66d5e7d32c4dde1b1fa7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Mistral’s Crashtral model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Johannes Brandstetter"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e3ccf066a8c77833fc04",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/plaud-one-ai-earbuds-review-half-baked-for-now-with-more-features-coming",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b0ae4306cdf494f62bca"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fa27759fa4a0de698da6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Sponsored Mastercard content promotes an approach to enterprise AI governance.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "07b442287a2b1d5bac33"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9b14b0946e9087042127",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/deep-tech/indias-physical-ai-data-boom-has-a-dirty-secret",
+      "key_points": [
+        "Tại Ấn Độ, hoạt động ghi hình và theo dõi thao tác của lao động đang cung cấp dữ liệu cho AI vật lý (hệ thống học cách thực hiện thao tác cho robot), nhưng Analytics India Magazine cho biết ngành chưa thống nhất cách ghi, xử lý dữ liệu và lấy sự đồng ý của người lao động.",
+        "Theo bài báo, hình ảnh từ camera gắn đầu cùng dữ liệu cảm biến về chuyển động tay và lực tác động được xử lý để huấn luyện hệ thống AI vật lý. Nếu các cảm biến ghi không đồng bộ, một quan sát có thể bị ghép với sai động tác.",
+        "Ở mặt kỹ thuật, lãnh đạo Akai Space nói một số hệ thống dùng sáu camera để ghi được nhiều góc hơn và việc chuẩn hóa thiết bị đã bắt đầu.",
+        "Analytics India Magazine nhận định ngành cần thống nhất cách ghi và kiểm tra dữ liệu, điều kiện lao động cùng quyền đồng ý, lưu giữ và sử dụng dữ liệu; nhóm ngành được bàn thảo vẫn chưa thành tổ chức chính thức có chuẩn công bố. Astha Kapoor của Aapti Institute đặt câu hỏi liệu người lao động có thể thực sự từ chối ghi hình khi yêu cầu đến từ chủ sử dụng lao động."
+      ],
+      "same_event_coverage_ids": [
+        "1d173c98e4fdee362301"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Physical AI data collection in India",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Ấn Độ thu thập dữ liệu thao tác của lao động cho AI robot, nhưng thiếu chuẩn chung và cơ chế đồng ý",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/deep-tech/indias-physical-ai-data-boom-has-a-dirty-secret"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.55,
+        "answers": {
+          "what": 9,
+          "why": 5,
+          "notable": 5,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn the concrete trigger that makes rules urgent.",
+            "fix": "Add that MeitY investigated quick-help startup Pronto earlier this year over data-privacy concerns about its physical-AI pilot (p008), and that MeitY sought details from home-services platforms in November (p035)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Kapoor's conclusion and the legal context are missing.",
+            "fix": "Add Kapoor's view that the government must play a role ('This is not a moment for self-governance', p038). Note that the DPDP Act 2023 and its November 2025 Rules provide a framework, though most obligations do not take effect until May 2027 (p036)."
+          },
+          {
+            "question": "notable",
+            "problem": "The labour and payment side is absent.",
+            "fix": "Mention that intermediaries take a share of what is paid for the data and that factory owners often do not know the rates or how the data will be used (p022-p024). Add Modal Robotics' 40%/20% revenue split (p025)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The safeguards the source proposes are missing.",
+            "fix": "Add Rungta's point that workers should be able to refuse or withdraw without retaliation, and that training footage should not become material for performance scoring or surveillance (p033-p034)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b12e864422905d1093ac306b8a3d580e3a231317395d678136b385b998c4b443",
+        "scored_at": "2026-12-03T15:20:38.888491+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7a799ca8f4754927a6fc",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Sponsored DevRev content advocates the vendor’s framing of AI customer-service workflows.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d7e6a9c5617970fa36ff"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "41b00d107e392bcd4f00",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "key_points": [
+        "Zach Goodman xác nhận với WIRED rằng quảng cáo Gentlr lan truyền là chiêu quảng bá The Replica, phim ngắn 14 phút do ông viết và đạo diễn. Trước đó, nhà báo Taylor Lorenz nhận thấy Gentlr ghi trụ sở OpenAI làm địa chỉ công ty và gọi Gentlr là một trò nhại.",
+        "Theo WIRED, các nhà làm phim mới khó tìm khán giả, nên Goodman lập website giả và dán quảng cáo tại Washington, DC và New York để thu hút chú ý.",
+        "Theo lời quảng cáo được WIRED thuật lại, người dùng cung cấp 400 MB dữ liệu văn bản để tạo “Continuity Partner” (bản sao bằng trí tuệ nhân tạo) hỗ trợ người sắp bị chia tay trong giai đoạn chuyển tiếp. Trong phim lấy bối cảnh New York năm 2028, Jared nghi người yêu Blair đã bị thay bằng bản sao; Goodman vẫn dùng AI ở mức tối thiểu cho một đoạn quảng cáo TV và hình áp phích.",
+        "WIRED ghi nhận người ta đã dùng ChatGPT hoặc Claude để soạn tin nhắn chia tay và tập nói chuyện khó; các dịch vụ như Closure, Breakup AI và I Miss Me cũng đang xuất hiện. Goodman đang phát triển phim dài từ Gentlr và lo người dùng có thể thích trò chuyện với AI luôn sẵn sàng đáp lời hơn là với một người thật."
+      ],
+      "same_event_coverage_ids": [
+        "d0d41ecdd54dda21acd8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Gentlr’s fake AI breakup service",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Taylor Lorenz",
+          "Zach Goodman"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Quảng cáo Gentlr lan truyền thực chất là chiêu quảng bá phim ngắn The Replica của Zach Goodman",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns the core pitch of the fake service: you can leave a relationship without ever breaking up yourself.",
+            "fix": "State that Gentlr promised to let users end a relationship without having the breakup conversation, with an AI replica standing in for them (outlet:p001)."
+          },
+          {
+            "question": "what",
+            "problem": "The film's subject is missing. It satirizes the absurdity and horror of outsourcing heartbreak to technology.",
+            "fix": "Add that The Replica is about the absurdity and horror of outsourcing heartbreak to technology (outlet:p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Goodman's stated aim, to pose the question of whether to embrace or oppose AI's spread, is absent.",
+            "fix": "Add his hope that the film asks whether we want to embrace AI or stand in opposition to it (outlet:p011)."
+          },
+          {
+            "question": "why",
+            "problem": "The funding difficulty behind the guerrilla campaign is missing.",
+            "fix": "Mention Goodman's point that nobody wants to fund shorts, which makes them hard to resource without a studio (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "59ed43eb015188ba5a5f7c79f01b809bca12ac99cd4671d6e248bc3790593cc9",
+        "scored_at": "2026-12-03T15:31:50.528250+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b999d05a11eb4b72adde",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blog.datadesk.eco/p/xai-data-centre-methane",
+      "key_points": [
+        "Ngày 5/10, sự cố tại trạm nén Lake Cormorant trên tuyến cấp khí cho Colossus II tạo đám methane lớn. Trung tâm của Elon Musk huấn luyện và vận hành Grok; Anthropic cũng thuê năng lực tính toán tại đây.",
+        "Boardwalk Pipelines cho biết hệ thống dừng khẩn cấp mất áp suất khí lúc 10:54, làm van mở; công nhân cho toàn trạm dừng để giảm áp an toàn.",
+        "Theo Boardwalk, trạm xả khoảng 12 triệu feet khối tiêu chuẩn khí tự nhiên trong 20 phút; nếu khí chứa 95% methane, bài viết ước tính khoảng 219 tấn methane, với tác động khí hậu ngắn hạn tương đương khí thải hằng năm của hơn 3.900 ô tô. Theo các nhà khoa học tại Space Research Organisation Netherlands, ít nhất ba vệ tinh ghi nhận phát thải khớp thời gian và địa điểm sự cố; đám khí có lúc trải dài khoảng 3,4 dặm.",
+        "Data Desk nhận định ít người có thể biết vụ xả nếu không có vệ tinh: cơ quan ứng phó khẩn cấp hạt DeSoto nói không được báo ngày 5/10, còn Boardwalk nói không cần thông báo cho cơ quan chức năng. Data Desk cho rằng vụ việc cho thấy rủi ro methane trong chuỗi cấp năng lượng cho AI khi nhiều hãng chọn khí vì nối đường ống nhanh hơn lưới điện; BloombergNEF dự báo trong một thập kỷ, trung tâm dữ liệu Mỹ sẽ dùng nhiều khí hơn phần lớn quốc gia."
+      ],
+      "same_event_coverage_ids": [
+        "4ad25a81e5305fbbd662"
+      ],
+      "split_coverage_ids": [
+        "c70dc565eca2002c2836"
+      ],
+      "subject": "Methane plume near the gas supply for xAI’s Colossus II",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Elon Musk"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Vệ tinh ghi nhận đám methane sau vụ xả khoảng 12 triệu feet khối khí trên tuyến cấp cho Colossus II",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://blog.datadesk.eco/p/xai-data-centre-methane"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.2,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn why no notification was needed. Boardwalk cites federal PHMSA reporting requirements, under which the event did not require a report to the National Response Center.",
+            "fix": "Add that Boardwalk said federal reporting rules and PHMSA guidance did not require notifying the National Response Center (outlet:p018)."
+          },
+          {
+            "question": "why",
+            "problem": "Boardwalk's position that the shutdown system worked as designed and the station complies with regulations is missing.",
+            "fix": "Add Boardwalk's statement that the ESD system functioned as designed and the station complies with state and federal rules (outlet:p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The plume's apparent path over a nearby high school, which was not in session, is omitted.",
+            "fix": "Mention that the plume appears to have passed over Lake Cormorant High School, which was closed that day (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The mitigation question is absent: the facility appears to lack an onsite high-pressure flare, and Boardwalk declined to disclose equipment details.",
+            "fix": "Note that data suggests the station has no onsite high-pressure flare and that Boardwalk declined to discuss its equipment (outlet:p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b7c10de7090957dd80d2707438fd960f1de9a5112f590014021d456eb6ff6f00",
+        "scored_at": "2026-12-03T15:31:50.528440+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a07e877b1baff2ca1536",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://ruxytrace.com/research/thought-transfer/",
+      "key_points": [
+        "RuxyTrace đưa bản ghi não công khai qua bộ chuyển đổi vào Qwen2.5-7B; mô hình chép đúng 21/100 câu mà người T12 chỉ nói trong đầu. Dữ liệu có sẵn từ nghiên cứu năm 2025 trên người tình nguyện bị liệt, có điện cực cấy và đọc thầm câu ghép từ 50 từ thông dụng.",
+        "RuxyTrace cho biết nhóm vốn huấn luyện bộ chuyển đổi nhỏ để mang công cụ an toàn giữa các mô hình AI, rồi thử cách đó với tín hiệu não. Trong phép thử, nhóm đưa tín hiệu vào lớp 18 của Qwen mà không cho mô hình từ hay gợi ý nào về câu cần viết.",
+        "Trong 100 bản ghi của T12, thêm 23 câu chỉ sai một từ; khi tráo bản ghi cho từng yêu cầu, không câu nào khớp nguyên văn. Llama-3.1-8B chọn đúng ý 35/100 lần với T12, so với 19/100 khi tráo bản ghi, nhưng chỉ chép đúng nguyên văn một câu.",
+        "RuxyTrace cho rằng kết quả trên ba mô hình giúp kiểm tra khi nào mô hình suy luận phải viết nội dung thành chữ trước khi dùng nó, một vấn đề của an toàn AI. Nhóm nhấn mạnh cách làm này cần điện cực cấy, khoảng 1.000 bản ghi từ đúng người đó và họ chủ động tạo câu trong bộ 50 từ; khóa bằng mật khẩu trong phép thử chặn cả 33 bản ghi riêng tư."
+      ],
+      "same_event_coverage_ids": [
+        "25e021f966d08db1031b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Brain-recording adapter for Qwen",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "RuxyTrace: Qwen chép đúng 21/100 câu đọc thầm từ bản ghi điện cực cấy của người T12",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://ruxytrace.com/research/thought-transfer/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.1,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is told the results help test when reasoning models must put things into words, but not what the finding is, so the safety claim is opaque.",
+            "fix": "State the finding: a sentence injected into an early layer is used right away, but one injected into a deep layer becomes usable only after the model writes it into its chain of thought. Direct answers dropped to 22–30% and recovered to 84–100% (p015, p024)."
+          },
+          {
+            "question": "notable",
+            "problem": "The meaning test that shows Qwen is not just guessing is missing, and so is its dependence on chain of thought.",
+            "fix": "Add that Qwen picked the right description 62/100 times against 15/100 with swapped recordings, and fell to 25/100, the same as guessing, without a thinking block (p010, p013)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The passphrase result gives only the blocking side.",
+            "fix": "Add that the passphrase unlocked 35 of 47 recordings (p020)."
+          },
+          {
+            "question": "notable",
+            "problem": "The second participant is omitted.",
+            "fix": "Optionally mention that for T15 the best run got 26/50 against 7/50 with swapped recordings (p011)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8d1118012cb16ebfb337a395a755685694dbc917e4cb6b121bea6873c8c946b9",
+        "scored_at": "2026-12-03T15:31:50.528496+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8e4e0e26735c2728955b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5a9001a047d441213da4"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "12700f353a38b2d604a6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The story’s main subject is Bitcoin’s price and cryptographic security; AI companies are mentioned as sources of the warning.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/12/03/2026/bitcoin-plunges-after-encryption-warnings",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b9d687d1afcbd0cfcef9"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5726b52d51c6de725c61",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "too few verified claims for summary; no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue",
+      "key_points": [
+        "Salesforce hôm thứ Tư ngừng công bố với nhà đầu tư doanh thu định kỳ hằng năm từ sản phẩm AI, sau bốn quý báo cáo chỉ số này.",
+        "Tác giả Semafor cho rằng doanh nghiệp dừng công bố một chỉ số khi không muốn người khác chú ý đến nó; đó là cách bài viết lý giải động thái của Salesforce.",
+        "Semafor nêu Apple ngừng báo cáo doanh số iPhone năm 2018 khi lượng máy bán ra chậm lại; Twitter dừng công bố người dùng hoạt động hằng tháng năm 2019 sau ba quý giảm liên tiếp. Meta dừng chỉ số tương tự năm 2024 khi mạng xã hội bắt đầu cạn người đăng ký mới; Netflix năm ngoái ngừng báo cáo số thành viên và doanh thu bình quân mỗi thành viên, rồi Disney+, Hulu và Skydance làm theo.",
+        "Theo Semafor, các mục báo cáo bị bỏ thường trùng lúc chỉ số không còn tăng; ngừng công bố cũng giúp doanh nghiệp tránh bị chỉ trích công khai về chỉ số ấy."
+      ],
+      "same_event_coverage_ids": [
+        "b982e27899746132319c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Salesforce’s AI revenue reporting",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Salesforce ngừng công bố doanh thu định kỳ AI; Semafor liên hệ tiền lệ chỉ số không tăng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "44ad83f564c57c704754e960983291d8e736bd00f9987a0d65ef8ef61640b56a",
+        "scored_at": "2026-12-03T15:31:50.528535+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b79b70f6ab719766fa93",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees",
+      "key_points": [
+        "Tech Mahindra sẽ triển khai Gemini Enterprise của Google Cloud cho 50.000 nhân viên trong khuôn khổ mở rộng hợp tác giữa hai bên. Kế hoạch bao phủ các bộ phận kỹ thuật, khối văn phòng và vận hành.",
+        "Theo Tech Mahindra, công ty áp dụng cách tiếp cận “Client Zero”: dùng hệ thống trong nội bộ để tích lũy kinh nghiệm phát triển, tích hợp và quản lý tác nhân AI (phần mềm có thể thực hiện chuỗi tác vụ) trước khi đưa vào dự án khách hàng.",
+        "Theo công ty, các ứng dụng ban đầu gồm hỗ trợ helpdesk, để nhân viên tự xử lý yêu cầu, trợ giúp bằng giọng nói và tự động hóa quy trình từ nhận đơn đến thu tiền. Với khách hàng, Tech Mahindra nêu hỗ trợ nhân viên hiện trường, quản lý đơn hàng và bảo đảm dịch vụ là những lĩnh vực có thể áp dụng.",
+        "Tech Mahindra xem đợt triển khai nội bộ là cách lấy kinh nghiệm cho các dự án khách hàng, nhưng chưa nêu tên khách hàng, giá trị hợp đồng hay lịch triển khai các ứng dụng đó. Thông báo cũng chưa cho biết tác động tài chính dự kiến của việc triển khai trong nội bộ."
+      ],
+      "same_event_coverage_ids": [
+        "5a11c1b3888ec86d5d3d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tech Mahindra’s Gemini Enterprise rollout",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tech Mahindra sẽ đưa Gemini Enterprise tới 50.000 nhân viên, thử tác nhân AI trước trên công việc nội bộ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The partnership's physical component is missing.",
+            "fix": "Add the two experience centres, Pune for telecommunications and Hyderabad for retail, which will support customer demos and industry use-case validation (p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "19af9c996caf3405c410785eb59b86467888ea95ac09227272c7aeb9466603d0",
+        "scored_at": "2026-12-03T15:20:38.889469+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "aa057147a979f631d66f",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-to-open-ai-lab-in-india-to-work-with-government",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "61ab0d0ff4dbb7085392"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "db43325fb40b131ce9f0",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The article’s main subject is quantum cryptography and encryption migration, rather than AI.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/deep-tech/anthropic-calls-quantum-a-distant-threatbut-india-isnt-waiting-around-to-find-out",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ed5e5b4b767b44210c9e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b7bcbd75411bbe9369f6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Cloudflare’s post-quantum encryption timeline is the main subject; AI is a passing rationale.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4d2605c160599f00d5bb"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "7e2df5ba19a4ab213963",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "editor_invalid",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/anthropic-to-bring-indias-engineers-government-and-non-profits-together-to-solve-local-problems",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "cc4db946f9b055dae9c8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b4a5539959734ec0b449",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-03/amazon-google-play-the-long-game-to-rival-nvidia-on-ai-chips",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "658c07dbd653f37cc843"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4a3a74b771dc2f21ea09",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3376733/us-export-curbs-could-push-us20-billion-china-ai-chip-spending-local-firms-nomura",
+      "key_points": [
+        "Theo Nomura, các công ty internet Trung Quốc có thể chuyển tối đa 20 tỷ USD chi mua chip AI mỗi năm sang nhà cung cấp trong nước.",
+        "Nomura cho rằng kiểm soát xuất khẩu của Mỹ siết chặt khiến họ khó mua bộ xử lý Nvidia tiên tiến và đặt gia công chip ở nước ngoài.",
+        "Nhóm phân tích do Donnie Teng dẫn đầu dựa vào khoản ước tính 80 tỷ USD chi cho chip Nvidia và dịch vụ gia công ở nước ngoài trong bốn năm đến 2026, gồm cả chi dự kiến năm nay.",
+        "Mức 20 tỷ USD mỗi năm là ước tính của Nomura về khoản chi có thể chuyển sang nguồn nội địa; chip Nvidia chiếm phần lớn khoản chi được dùng làm cơ sở tính toán."
+      ],
+      "same_event_coverage_ids": [
+        "05cfc76b98e2d1c73c0a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nomura’s China AI chip spending forecast",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Donnie Teng"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nomura: Công ty internet Trung Quốc có thể chuyển tối đa 20 tỷ USD chi chip AI mỗi năm sang nguồn nội địa",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-war/article/3376733/us-export-curbs-could-push-us20-billion-china-ai-chip-spending-local-firms-nomura"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.8,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never sees Nomura's estimate that Chinese suppliers will reach 64% of AI accelerator shipments in China this year, up from 41% in 2025. That is the clearest measure of the shift.",
+            "fix": "Add the 64% versus 41% shipment-share estimate, attributed to Nomura (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text does not say the research note is dated Tuesday or that the US$80 billion includes projected spending for this year.",
+            "fix": "Optionally state that this is a research note dated Tuesday (outlet:p004). The projected-outlay condition is already covered."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3a1c857ad620d3390be9a9c384fa0ed0486f6f4246b989f156e2898af37ce25b",
+        "scored_at": "2026-12-03T15:31:50.528571+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1ccb733e36ad74d30546",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://mistral.ai/news/mistral-crash-dynamics",
+      "key_points": [
+        "Trong thử nghiệm mô phỏng trên tám mẫu xe, Mistral cho biết Crashtral cỡ 1,5 tỷ tham số dự đoán độ dịch chuyển chính xác hơn các mô hình riêng 2,7% và biến dạng dẻo 4,8%, nhưng chỉ ngang bằng về ứng suất. Mistral công bố mô hình nền tảng vật lý Crashtral, dự đoán va chạm chính diện trong vài giây; bản xem trước đã có, còn trọng số mô hình dự kiến phát hành tháng 1/2027.",
+        "Theo Mistral, khách hàng công nghiệp ngày càng muốn AI hiểu vật lý sản phẩm và bảo vệ sở hữu trí tuệ; hãng nói Crashtral đáp ứng nhu cầu về mô hình vật lý va chạm dùng chung. Hãng thử nghiệm trên hơn 40.000 mô phỏng toàn xe thuộc tám thiết kế, so ba cỡ Crashtral với tám mô hình chuyên biệt, mỗi xe một mô hình, cùng tổng mức tính toán huấn luyện.",
+        "Trên lưới tính toán mịn gấp năm lần lưới mịn nhất dùng khi huấn luyện, Mistral báo Crashtral đạt độ chính xác chuẩn về độ dịch chuyển với số mô phỏng ít hơn 18 lần so với huấn luyện từ đầu.",
+        "Mistral cho rằng kết quả mô phỏng cho thấy Crashtral vận dụng được kiến thức học từ xe trước cho xe khác; bản xem trước mới bắt đầu đánh giá cách dùng cùng mô phỏng truyền thống, còn mô phỏng chi tiết và nguyên mẫu thật vẫn là bước kiểm chứng."
+      ],
+      "same_event_coverage_ids": [
+        "535a9d432d0980fb175d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Mistral Crash Dynamics",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Mistral công bố Crashtral: trong mô phỏng, bản lớn vượt mô hình riêng ở hai chỉ số va chạm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "mistral",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.5,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told the practical payoff: engineers could explore many more designs quickly before committing to high-fidelity runs.",
+            "fix": "Add that predictions in seconds let engineers try many more designs before high-fidelity simulation and physical prototypes (outlet:p010)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader misses that the model generalizes across vehicles and claims millimeter-scale deformation accuracy.",
+            "fix": "Mention millimeter-scale accuracy in Mistral's evaluations (outlet:p010)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d311c30addf0478e99bbb984f62097038be5e7e49de13a9041dba4441f94cf25",
+        "scored_at": "2026-12-03T15:20:38.889543+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "fe9d4eaa9a25c3df6f28",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "849a7ad19f2840379c6c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b179b7ff1a45dd6b2321",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-rival-majestic-wins-600-million-in-orders-for-ai-server",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "de3690a1d25338cbc2a1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1607de5637adef456f55",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/isomorph-raises-35-million-in-seed-funding-to-secure-what-modern-age-vibecoders-are-building-in-enterprises",
+      "key_points": [
+        "Isomorph AI huy động 3,5 triệu USD vốn hạt giống trong vòng gọi vốn do RTP Global dẫn đầu, với TechU Ventures và các nhà đầu tư thiên thần tham gia. Nền tảng cho doanh nghiệp chạy ứng dụng tạo bằng AI và các tác nhân AI (phần mềm tự thực hiện tác vụ) trong môi trường cloud của chính họ.",
+        "Theo đồng sáng lập Saketh BS, đưa bản thử tạo bằng AI vào sử dụng trong doanh nghiệp vẫn khó với người không chuyên: họ phải xử lý bảo mật, triển khai, chi phí và kết nối dữ liệu doanh nghiệp. Ông nói Isomorph tập trung vào những công việc phát sinh sau khi bản thử được tạo ra.",
+        "Isomorph cho doanh nghiệp chạy ứng dụng tạo bằng AI và các tác nhân AI trong môi trường cloud của chính họ. Saketh nói công ty thu phí nền tảng hằng tháng cố định, thay vì lấy tỷ lệ từ lượng token khách hàng sử dụng.",
+        "Theo Saketh, Isomorph tập trung vào công việc sau khi tạo bản thử, gồm làm cho ứng dụng do AI tạo ra an toàn và đáng tin cậy trước khi triển khai."
+      ],
+      "same_event_coverage_ids": [
+        "abaeae6278818290583b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Isomorph AI seed funding",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Saketh BS",
+          "Pranay Reddy",
+          "Anupam Mittal"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Isomorph AI gọi vốn hạt giống 3,5 triệu USD cho nền tảng chạy ứng dụng tạo bằng AI trong cloud doanh nghiệp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/isomorph-raises-35-million-in-seed-funding-to-secure-what-modern-age-vibecoders-are-building-in-enterprises"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.5,
+        "answers": {
+          "what": 9,
+          "why": 6,
+          "notable": 8,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is not told how the money will be used.",
+            "fix": "State that funds go to building teams in San Francisco and Bengaluru and strengthening US sales and marketing (outlet:p012)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses the company's stated opportunity and near-term goal.",
+            "fix": "Add the growing enterprise vibe-coder market and the target of onboarding hundreds of enterprises in India and the US within three months (outlet:p021, outlet:p022)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Paragraphs 3 and 4 repeat earlier content (own-cloud hosting, post-prototype focus) instead of adding the differentiation.",
+            "fix": "Replace the repetition with the claim that few platforms such as Replit, Lovable and Emergent focus on enterprise security and governance (outlet:p020)."
+          },
+          {
+            "question": "notable",
+            "problem": "The founders' background is omitted.",
+            "fix": "Mention that Saketh co-founded Perpule, acquired by Amazon, and that Pranay was Director of Investments at Tencent (outlet:p010, outlet:p011)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ca623e8ebdf246ccba430371a676f4d6bceecddc950aa0a499d368c2e5225f5d",
+        "scored_at": "2026-12-03T15:20:38.889584+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1f68ccb9537b218e25a7",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-03/ai-firms-push-agents-but-banks-companies-warn-of-risks",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7e12763a5063a1fa86d0"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "08be0aa13e22f20af5a5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages",
+      "key_points": [
+        "Gnani AI ra mắt Evon v3.5, mô hình ngôn ngữ hỗ trợ 30 ngôn ngữ Ấn Độ và chạy trên hạ tầng đặt tại nước này.",
+        "Theo Analytics India Magazine, mô hình được xây cho cuộc gọi khách hàng trực tiếp và quy trình tự động ở Ấn Độ. Evon v3.5 có 31,6 tỷ tham số nhưng mỗi token (đơn vị văn bản AI xử lý) chỉ kích hoạt khoảng 3,6 tỷ tham số; chế độ suy luận có thể bật hoặc tắt theo yêu cầu.",
+        "Khi người gọi đổi ngôn ngữ ở mỗi lượt trò chuyện, công ty nói Evon v3.5 đáp lại đúng ngôn ngữ trong 85% lượt trên 12 ngôn ngữ, cao nhất trong bốn mô hình được thử.",
+        "Gnani AI công bố không có lỗi an toàn hay dữ kiện bịa trong 472 cuộc gọi mô phỏng với người gọi đối kháng; qua 69.896 câu hỏi an toàn bằng 23 ngôn ngữ, mô hình chặn cả 1.025 cuộc tấn công chèn chỉ dẫn theo mẫu nhưng vẫn trả lời thiếu an toàn với 1,8% câu hỏi có hại."
+      ],
+      "same_event_coverage_ids": [
+        "7a78a14549958adf2016"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Gnani AI Evon v3.5",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Gnani AI ra Evon v3.5 hỗ trợ 30 ngôn ngữ Ấn Độ, công bố kết quả thử nghiệm tốc độ và an toàn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 6,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The headline promises speed test results, but the body never gives one. The 148 ms first-token time and the win over a 30B Indic model on all 14 benchmarks are missing.",
+            "fix": "Add the 148 ms first-token time and the 14-benchmark result against an unnamed 30B Indic model, both as company claims (outlet:p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told why the design matters: the source claims 30B-class knowledge at ~3.6B compute and a lower cost per call.",
+            "fix": "Add Bharath Shankar's claim (outlet:p009) and the tokeniser's ~38% token saving over OpenAI models across 10 Indian languages, which lowers cost per call (outlet:p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "The headline safety benchmark comparison is missing.",
+            "fix": "Add the IndicSafe score of 88.4% versus 81.3% for a similarly sized Indic model (outlet:p012)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text does not say what the model is built on.",
+            "fix": "State that Evon v3.5 is built on NVIDIA's Nemotron model (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text does not mention that the earlier model is openly available.",
+            "fix": "Note that Evon v3.3 remains available as open weights on Hugging Face (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "725e2cbfebbbdb8c9a9782c862afcc06cbbf36b28d693ec7b9fc0e9632e666aa",
+        "scored_at": "2026-12-03T15:31:50.528613+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3d14ac267a36feedb604",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/03/2026/europe-looks-to-assert-its-role-in-the-tech-race",
+      "key_points": [
+        "Châu Âu tìm cách khẳng định vai trò trong cuộc đua AI; tại hội nghị ở Paris có đại diện 16 nước và các lãnh đạo ngành, Pháp công bố một loạt khoản đầu tư.",
+        "Theo Semafor, giới chức châu Âu lo khu vực bị bỏ lại phía sau trong cuộc cạnh tranh AI giữa Mỹ và Trung Quốc.",
+        "Pháp công bố loạt khoản đầu tư tại hội nghị Paris có lãnh đạo ngành và đại diện 16 nước; Điện Élysée gọi cuộc gặp này là “đội AI và công nghệ của châu Âu”.",
+        "Các nhà kinh tế Morgan Stanley cho rằng châu Âu còn cơ hội lớn; nếu tăng ứng dụng AI, tăng trưởng GDP hằng năm của khu vực đồng euro có thể được cộng thêm 30 điểm cơ bản. Theo The Wall Street Journal được Semafor dẫn lại, can thiệp thông tin từ Nga cùng căng thẳng với Washington còn thúc đẩy lời kêu gọi siết quy định công nghệ ở châu Âu."
+      ],
+      "same_event_coverage_ids": [
+        "ab6eff84cbfdcbfff6e0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Europe’s position in the AI race",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Pháp công bố loạt đầu tư AI tại Paris khi châu Âu tìm chỗ đứng giữa Mỹ và Trung Quốc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/03/2026/europe-looks-to-assert-its-role-in-the-tech-race"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.85,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that Morgan Stanley's view runs against skeptics who dismiss Europe as a major AI player.",
+            "fix": "Note that skeptics have dismissed Europe as a major AI player, and that Morgan Stanley argues the region still holds big opportunities in the field (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "513fa820c8b2d696b2f0414953efccf301d8cacacb5155d0906503cd428a617a",
+        "scored_at": "2026-12-03T15:20:38.889659+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7d3ea13906d397320340",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/03/2026/nvidia-ceo-jensen-huang-faces-us-senators-in-public-grilling",
+      "key_points": [
+        "Trước phiên điều trần công khai của Jensen Huang, các nghị sĩ Mỹ nói luật sư trưởng Nvidia dường như mâu thuẫn với nhiều khẳng định trước đó của ông về việc tuân thủ hạn chế xuất khẩu.",
+        "Theo Semafor, phiên điều trần được dự kiến làm tăng sức ép đối với quan hệ của Nvidia với Trung Quốc. Huang hứa tìm hiểu đến cùng các thông tin cho rằng khách hàng của Nvidia tại châu Á đã chuyển chip sang Trung Quốc.",
+        "Nvidia thông báo sẽ yêu cầu các nhà cung cấp dịch vụ cloud AI ngoài Mỹ xác minh vị trí chip của họ và đã bổ nhiệm một cán bộ phụ trách tuân thủ.",
+        "Semafor nhận xét nhà đầu tư dường như chưa bị thuyết phục: chứng khoán Mỹ giảm giữa lo ngại về tương lai Nvidia và hoạt động đầu tư gắn với AI."
+      ],
+      "same_event_coverage_ids": [
+        "2ae545fbb4423e4eefb3",
+        "b87de680c8edbace88ee"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jensen Huang's Senate questioning over Nvidia export compliance",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nghị sĩ Mỹ nói luật sư Nvidia dường như mâu thuẫn với Jensen Huang trước phiên điều trần công khai",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/03/2026/nvidia-ceo-jensen-huang-faces-us-senators-in-public-grilling"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.65,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader may see the public Senate hearing only as background, when it is the source's main event.",
+            "fix": "Lead with Huang facing senators in a public hearing, then add that it comes a day after the general counsel appeared to contradict him (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text leaves out that Huang has since tried to strike a cooperative tone, which frames his pledge and Nvidia's new measures.",
+            "fix": "Say that Huang has sought to strike a cooperative tone (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4fc19a04c05e133d806f6f83bc024432af5ec05a9c2d0ca29f32415e6672471d",
+        "scored_at": "2026-12-03T15:20:38.889694+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b2e52088ef5901cab2e6",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/tsmc-races-ahead-with-14nm-as-samsung-bets-big-on-2nm-in-ai-chip-war",
+      "key_points": [
+        "Samsung đang phát triển quy trình gia công chip 2 nm và chuẩn bị tăng sản xuất tại nhà máy Taylor, Texas, còn TSMC chuẩn bị giới thiệu công nghệ 1,4 nm. Samsung dự kiến vận hành nhà máy vào cuối năm 2026 và sản xuất toàn phần đầu năm 2027; TSMC dự kiến sản xuất hàng loạt bằng quy trình A14 loại 1,4 nm từ năm 2028.",
+        "Theo AIM, Samsung mở rộng công suất để thu hút khách hàng phát triển chip AI và bộ xử lý điện toán hiệu năng cao.",
+        "Theo Money Today được AIM dẫn lại, công suất nhà máy Taylor đã được khách hàng đặt hết; Samsung sẽ sản xuất chip AI thế hệ tiếp theo cho Tesla bằng quy trình 2 nm. Với A14, TSMC tuyên bố hiệu năng tính toán cao hơn 25–30% so với quy trình N2 loại 2 nm ở cùng mức điện năng.",
+        "Cuộc đua mở rộng sản xuất đi kèm sức ép tài chính: theo Money Today, chi phí khấu hao Taylor Fab 1 dự kiến đè lên kết quả của Samsung trong năm tới. Báo này cho biết mảng gia công của Samsung đang gần hòa vốn, còn công ty kỳ vọng có lợi nhuận đáng kể từ năm 2028."
+      ],
+      "same_event_coverage_ids": [
+        "69c5f725d556584608f9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "TSMC and Samsung's competition in advanced AI chip manufacturing",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Samsung chuẩn bị chạy nhà máy chip ở Texas cuối 2026, TSMC dự kiến sản xuất chip 1,4 nm từ 2028",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/tsmc-races-ahead-with-14nm-as-samsung-bets-big-on-2nm-in-ai-chip-war"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.5,
+        "answers": {
+          "what": 7,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "Samsung's goal of returning the foundry to profit by 2028, the article's framing, is buried in the last paragraph.",
+            "fix": "Put the 2028 profitability goal, tied to the Taylor ramp-up and 2nm, in the headline or the lead (outlet:p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The size of the Tesla deal is missing.",
+            "fix": "Add that Samsung and Tesla signed a $16.5 billion foundry agreement last year (outlet:p011)."
+          },
+          {
+            "question": "why",
+            "problem": "The depreciation pressure is given without its scale.",
+            "fix": "Add that Taylor represents an investment of more than $17 billion, with equipment depreciated over five years (outlet:p012)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The shift of the industry race toward advanced processes and AI-focused chips is only implied.",
+            "fix": "State the source's conclusion that the foundry race is moving toward advanced processes and AI chips (outlet:p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "048f21184e11c7a1f0c28e802f68972a09972aaa74063273ef353b289bee0e45",
+        "scored_at": "2026-12-03T15:20:38.889801+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b7fc477b2e59c21b5900",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The investment interview is about the broader tech market; its Nvidia reference does not make AI the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/tech-washout-enough-to-nibble-at-cheap-names-robinhood-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8a9c252957b242e99d2f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c2ce107047a3f40d7370",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/eu-escalates-meta-probe-over-ai-scams-on-facebook-instagram",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b4e36a7bc1868510a6c6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6cbb7a553007bcd7941b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/facebook-dating-updated-with-new-ai-features-improved-instagram-integration",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6e6556c15edfa9957d66",
+        "ca596325259d3767d37f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "65b52cfc4921083591b9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/12/01/2026/huang-tells-congress-nvidia-followed-export-national-security-laws",
+      "key_points": [
+        "Theo Chủ tịch Ủy ban Đối ngoại Hạ viện Brian Mast, Jensen Huang, CEO của Nvidia, liên tục trả lời “không nhớ” hoặc “không biết” trong phiên điều trần kín trước các nghị sĩ Hạ viện hôm thứ Ba. Trong bản tuyên bố chuẩn bị trước phiên điều trần, Huang nói Nvidia đã tuân thủ mọi luật hiện hành và không bán chip bị hạn chế cho bên chuyển chúng sang Trung Quốc.",
+        "Theo Semafor, các lô hàng chip Nvidia tiên tiến của Megaspeed được đưa tin đã làm dấy lên lời kêu gọi siết kiểm soát xuất khẩu sang Trung Quốc.",
+        "Ông Mast nói Huang không biết cách Megaspeed tại Singapore kinh doanh và trả lời không biết trước phần lớn câu hỏi về Alice Huang. Huang nói ông không tin mình đã cung cấp thông tin mật cho Alice; theo hiểu biết của ông, Megaspeed không chuyển chip sang Trung Quốc.",
+        "Semafor cho biết các nghị sĩ đang chuẩn bị thông qua biện pháp kiểm soát xuất khẩu được hai đảng ủng hộ trong dự luật quốc phòng năm nay, phần lớn để đáp lại bê bối Nvidia."
+      ],
+      "same_event_coverage_ids": [
+        "19fb62508892d2ca945c",
+        "3edb5017acfe08bbc3d9",
+        "3fab1eb6382801f4bba3",
+        "5c45d9870e0d36070814",
+        "6f3b3030386f3ca2c44e",
+        "92dfda5c48c420c2d08e",
+        "aaf7f64c8d3dcfc29dbd",
+        "cb36c772f9975b30c17f",
+        "e8222c915f1858bf989c",
+        "f27fc9c6ccc801bd1780",
+        "fa402272090f539b5ca0"
+      ],
+      "split_coverage_ids": [
+        "3c16a0220e1080c040bd",
+        "63393d1871713f0566bc",
+        "b78e71bb37e9769c13ab",
+        "e55d408eddfd785d3c57",
+        "e66d86d4ec2a98efc305",
+        "fb6f97b83caaab546435"
+      ],
+      "subject": "Jensen Huang's congressional testimony",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang",
+          "Brian Mast",
+          "Alice Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "CEO Nvidia liên tục nói “không nhớ”, “không biết” trong phiên điều trần kín kéo dài 12 giờ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/01/2026/huang-tells-congress-nvidia-followed-export-national-security-laws"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.6,
+        "answers": {
+          "what": 9,
+          "why": 6,
+          "notable": 5,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is not told who Alice Huang is, so the questions about her make no sense.",
+            "fix": "Explain that she is Huang's affair partner, an alleged Chinese agent and a former Megaspeed executive (outlet:p005, p009, p011)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The lawmakers' central conclusion is missing.",
+            "fix": "Add Mast's 'willful blindness' charge and Moolenaar's statement that Nvidia does not take national security seriously (outlet:p004, p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The most damaging admissions are left out, so the reader sees only Huang's denials.",
+            "fix": "Add that Huang admitted Alice Huang at times had access to his devices in China and could not recall whether he violated his security clearance (outlet:p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "Huang's stance on selling to China is missing.",
+            "fix": "Add that he supports export controls but would sell Blackwell chips to China if US law allowed it (outlet:p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text omits that Huang put responsibility on general counsel Tim Teter, which sets up the next sessions.",
+            "fix": "Mention the blame-shift to Teter and his closed-door session the next day (outlet:p014-p016)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "6faee62218d2526c4bc76568ac94dd44ea440465b90178e6d7f34822192f98d1",
+        "scored_at": "2026-12-03T15:20:38.889895+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
