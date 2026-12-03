@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T01:13:17.062303+00:00",
-  "input_generated_at": "2026-12-03T00:47:07Z",
+  "generated_at": "2026-12-03T03:17:48.791087+00:00",
+  "input_generated_at": "2026-12-03T02:46:30Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -181297,10 +181297,10 @@
       "use_original_title": true,
       "source_url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
       "key_points": [
-        "Theo NVIDIA, trong năm đầu, Genesis Mission do Bộ Năng lượng Mỹ (DOE) dẫn dắt đã khởi động hàng trăm dự án từ hơn 5.000 đề xuất, gồm nghiên cứu nhiệt hạch và vật liệu thiết yếu. Tại GTC Washington, D.C., Thứ trưởng phụ trách khoa học DOE Darío Gil và Phó chủ tịch phụ trách điện toán hiệu năng cao NVIDIA Ian Buck điểm lại tiến độ chương trình.",
-        "Gil nói Genesis dựa trên nhận định điện toán sẽ thay đổi cách làm khoa học và kỹ thuật ở Mỹ; theo ông, các phòng thí nghiệm sẽ tùy chỉnh mô hình AI bằng chuyên môn và dữ liệu riêng.",
-        "Liên minh 70 đối tác, gồm NVIDIA, cam kết 2,5 tỷ USD dưới dạng năng lực tính toán, quyền dùng mô hình và các nguồn lực khác. Buck nêu một dự án tác nhân AI (phần mềm phối hợp nhiều bước công việc) với Argonne National Laboratory: mô phỏng vật liệu, thu thập dữ liệu và báo cáo rút từ vài tuần xuống vài ngày.",
-        "Theo NVIDIA, bản sao số SPARC đang được xây dựng sẽ hướng dẫn thí nghiệm khi lò vận hành, với mục tiêu chứng minh mức năng lượng thu được lớn hơn mức tiêu thụ trong vài tuần hoặc vài tháng; Gil đối chiếu với gần 20 năm tại Lawrence Livermore. Gil gọi triển vọng đó là sự tăng tốc; ông cho biết năm sau 15 cơ quan liên bang sẽ đưa kinh phí và cộng đồng nghiên cứu vào nền tảng chung của chương trình."
+        "Theo NVIDIA, trong năm đầu, Genesis Mission do Bộ Năng lượng Mỹ dẫn dắt đã khởi động hàng trăm dự án từ hơn 5.000 đề xuất. Ian Buck cho biết NVIDIA tham gia hơn 170 dự án giai đoạn một và cả 14 thách thức lớn của giai đoạn hai.",
+        "Darío Gil nói luận điểm chính của Genesis là cuộc cách mạng điện toán sẽ thay đổi cách làm khoa học và kỹ thuật tại Mỹ.",
+        "Một dự án giai đoạn hai đang xây bản sao số của lò nhiệt hạch SPARC, với sự tham gia của Commonwealth Fusion Systems, MIT và NVIDIA; lò này đặt mục tiêu chứng minh mức tăng năng lượng vào năm 2028. Buck nói nhóm muốn mô phỏng toàn bộ lò trên máy tính trước khi lò vận hành.",
+        "Theo bài viết của NVIDIA, bản sao số SPARC được kỳ vọng rút ngắn quá trình thử nghiệm: khi lò vận hành, nó sẽ dẫn dắt các thí nghiệm với mục tiêu chứng minh mức tăng năng lượng trong vài tuần hoặc vài tháng. Gil lưu ý lần đạt mức tăng năng lượng tại Lawrence Livermore National Laboratory trước đây mất gần 20 năm kể từ khi bắt đầu nỗ lực đó."
       ],
       "same_event_coverage_ids": [
         "b7fcbc8be917668301fd"
@@ -181317,7 +181317,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Genesis Mission có hàng trăm dự án từ hơn 5.000 đề xuất, 70 đối tác cam kết 2,5 tỷ USD",
+      "editorial_headline_vi": "Genesis Mission khởi động hàng trăm dự án trong năm đầu; NVIDIA tham gia hơn 170 dự án giai đoạn một",
       "summary_sources": [
         {
           "id": "outlet",
@@ -181330,34 +181330,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 7.85,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 8,
-          "notable": 7,
+          "notable": 8,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "SPARC appears without any explanation, so a reader cannot tell that it is a fusion reactor or who is building its twin.",
-            "fix": "Say that SPARC is a fusion reactor aiming to demonstrate energy gain by 2028, and that the digital twin is a phase two project with Commonwealth Fusion Systems, MIT, NVIDIA and others (outlet:p012)."
+            "problem": "The reader does not learn how big the mission's resources are. Only NVIDIA's project count is given.",
+            "fix": "Add that a consortium of 70 partners, including NVIDIA, has committed $2.5 billion in compute, model access and other resources (p005). NVIDIA's own $1 billion pledge over five years could also be mentioned (p006)."
           },
           {
             "question": "meaning",
-            "problem": "The comparison with nearly 20 years at Lawrence Livermore loses its point because the reader is not told this was the only time fusion produced energy gain.",
-            "fix": "Add that Livermore is the only place fusion has produced energy gain, and that it took almost 20 years to get there (outlet:p013)."
+            "problem": "The text leaves out what comes next for the mission.",
+            "fix": "Add that next year 15 federal agencies will bring their own funding and research communities onto the mission's shared platform (p017)."
           },
           {
-            "question": "notable",
-            "problem": "NVIDIA's own role in the mission is missing.",
-            "fix": "Add that NVIDIA is in more than 170 phase one projects and all 14 phase two grand challenges, building on $1B committed in July over five years (outlet:p006)."
+            "question": "what",
+            "problem": "The text leaves out how unusual the response to the mission was.",
+            "fix": "Add Gil's remark that the 5,000+ proposals were the biggest response in the department's history (p004). Also mention that the remarks came from a fireside chat at GTC Washington, D.C. (p002)."
           },
           {
-            "question": "why",
-            "problem": "Open models are central to the effort, but the reason is missing.",
-            "fix": "Add Gil's estimate that about 75% of the tokens used by the labs' 40,000 scientists and engineers will need to come from open models to keep costs in check (outlet:p007-p008)."
+            "question": "meaning",
+            "problem": "The Lawrence Livermore comparison does not say this was the only time fusion has produced energy gain, so the reader may not see why the 20-year contrast matters.",
+            "fix": "State that Lawrence Livermore is the only place fusion has produced energy gain, according to Gil (p013)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Gil's stated conclusion is missing.",
+            "fix": "Add that Gil says the technology's capability is no longer in question, and that the task now is to give it purpose (solving problems that matter to people) and make it safe (p018)."
           }
         ],
         "writer_boats": [
@@ -181365,8 +181370,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "fd32e734c5c2f2fcf002b4af686fbe44b9314efd08f433b1f15bdb2700298cd3",
-        "scored_at": "2026-12-03T01:08:44.961322+00:00"
+        "prose_sha256": "3e6a50d6566ac988f00cd58b3509b763df815dd959ce6b05b08e19e5005e34d5",
+        "scored_at": "2026-12-03T03:16:45.367339+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -181744,6 +181749,557 @@
       "key_points": [],
       "same_event_coverage_ids": [
         "a520b430254a7f7743a2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "355d572fcd03a74c8ad9",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/nvidia-hearing-adds-fuel-to-fire-for-china-hawks-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "391ae24ac4333cc9767e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "60a845487ad36ce453e4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "key_points": [
+        "OpenAI công bố thỏa thuận mới với SpaceX, giữ mô hình của mình trong Grok Build, trước đây là Cursor. Hãng từng định cắt quyền truy cập từ ngày 12/11, gia hạn khi đến hạn rồi mới đảo quyết định.",
+        "Theo TechCrunch, OpenAI từng định cắt quyền truy cập vì SpaceX mua Cursor; hai bên đã đối đầu tại tòa đầu năm 2026. TechCrunch suy đoán OpenAI có thể không muốn bỏ qua sản phẩm lập trình phổ biến khi tìm cách tăng doanh thu trước IPO.",
+        "TechCrunch cho biết SpaceX đã chi 60 tỷ USD mua sản phẩm và đoán hãng có thể muốn giữ mô hình OpenAI như một lựa chọn. Theo OpenAI, thỏa thuận sẽ mở rộng quyền dùng mô hình Astra cho thêm nhà phát triển và doanh nghiệp, đồng thời tăng biện pháp bảo vệ việc sử dụng mô hình và kết quả tạo ra.",
+        "TechCrunch ghi nhận quyền truy cập thực tế chưa bị cắt và theo thỏa thuận mới sẽ tiếp tục được duy trì."
+      ],
+      "same_event_coverage_ids": [
+        "229a3ee3c7b532797122"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI’s renewed model access agreement with SpaceX",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Elon Musk"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI đảo quyết định cắt quyền truy cập Cursor sau thỏa thuận mới với SpaceX",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [
+          {
+            "kind": "name",
+            "summary_text": "hai bên đã đối đầu tại tòa đầu năm 2026",
+            "explanation": "In context, 'hai bên' (the two sides) reads as OpenAI and SpaceX. The source says the court fight in early 2026 was between OpenAI and Elon Musk, SpaceX's CEO, and that Musk sued and lost (outlet:p001, outlet:p003)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "Readers would think OpenAI and SpaceX fought in court.",
+            "fix": "Say the court fight was between OpenAI and Elon Musk, SpaceX's CEO, who co-founded OpenAI, left, and later sued and lost (outlet:p001, outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The other speculated motive for SpaceX is missing, and so is the Anthropic figure.",
+            "fix": "Add that some on X speculate SpaceX hopes OpenAI will become a neocloud customer like Anthropic, which pays SpaceX $1.25 billion a month, and label it as speculation (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "021ce55241cb926d15be004cda9a49589c77fe48922bb405b3056a1f583b7903",
+        "scored_at": "2026-12-03T03:14:02.702641+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "17473bd0709c1c7fc994",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b20b0e3f120a026b3f6a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "69c4beb7bea169e7daaf",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "key_points": [
+        "Thượng nghị sĩ Bernie Sanders gọi AI là tình trạng khẩn cấp quốc gia trong bài phát biểu tại Thượng viện Mỹ hôm thứ Tư. Ông nói các chuyên gia hàng đầu cảnh báo AI có thể xóa sổ nhân loại, trong khi Quốc hội vẫn cho phép công nghệ này phát triển và triển khai mà thiếu cả biện pháp bảo vệ cơ bản.",
+        "Ông nói mình chọn thận trọng dù biết có người coi ông là người báo động thái quá và chống đổi mới.",
+        "Theo Sanders, cử tri Mỹ đã bỏ phiếu về 47 đề xuất liên quan đến trung tâm dữ liệu AI ở các địa phương trong năm nay; chỉ một đề xuất ủng hộ phát triển được thông qua. TechCrunch cũng ghi nhận Dario Amodei, Sam Altman và Greg Brockman đều nói họ nghĩ ngành AI cần chậm lại.",
+        "Sanders đề xuất cùng các nghị sĩ thông qua luật tạm dừng AI tiên tiến và cấm siêu trí tuệ trong những tuần tới. TechCrunch nhận xét chưa rõ ông sẽ thực hiện việc tạm dừng ra sao, hoặc biện pháp đó có hiệu quả với một công nghệ mang tính toàn cầu hay không."
+      ],
+      "same_event_coverage_ids": [
+        "9dd0b0b05e9e593ac82f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Bernie Sanders’s Senate floor warning about AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Bernie Sanders",
+          "Jensen Huang",
+          "Alice Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bernie Sanders gọi AI là tình trạng khẩn cấp, đề xuất tạm dừng AI tiên tiến và cấm siêu trí tuệ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.85,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "Readers don't learn which experts Sanders leaned on, which was the core of his argument.",
+            "fix": "Add that he spent much of the speech quoting AI pioneers Yoshua Bengio and Geoffrey Hinton, who say AI has a significant chance of eliminating or severely damaging humanity (outlet:p007, outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The limit on a pause is less specific than in the source.",
+            "fix": "Mention that many leading AI firms are American, but countries like China are also advancing, which is why a pause may not work (outlet:p011)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "9f236f74d609901402b80b52a9def38e39f18c865322a11209c8b6e3f36f49e8",
+        "scored_at": "2026-12-03T03:14:02.702692+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "90408ae6bcfd7c6ba7d6",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4f8cbb23d91a31570ad3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chinese AI experts’ response to calls to slow frontier research",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Sam Altman",
+          "Dario Amodei"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "8a890e0dc2ba0dcea592",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+      "key_points": [
+        "Một quan chức an ninh Iran cảnh báo nước này sẽ tấn công mục tiêu kinh tế Mỹ, có thể gồm trung tâm dữ liệu AI, nếu chiến tranh tái diễn. Tom's Hardware cho rằng lời đe dọa nhiều khả năng nhắm tới Trung Đông; sau thông tin này, một số người dùng X ở Mỹ đăng địa điểm trung tâm dữ liệu tại nước mình.",
+        "Tom's Hardware nêu những lo ngại của cư dân về trung tâm dữ liệu AI, gồm mức sử dụng và giá điện tăng, lượng nước tiêu thụ cùng tiếng ồn.",
+        "Một podcast quyền anh ở Texas đăng địa chỉ một cơ sở tại bang này; người dùng khác đưa bản đồ địa điểm ở Arizona, Louisiana và Ohio. Bài báo lưu ý nhiều bình luận trên X có thể mang ý đùa.",
+        "Tom's Hardware xem phản ứng trên X là dấu hiệu bất mãn với các cơ sở AI, dù nhiều bình luận có thể mang ý đùa. Bài báo cũng phân biệt các địa điểm tại Mỹ với những cuộc tấn công trong khu vực: Iran không thể dùng các phương thức đã sử dụng ở đó để tấn công mục tiêu trên lãnh thổ Mỹ."
+      ],
+      "same_event_coverage_ids": [
+        "d4284b9e7c573b5c952f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Iranian threat against AI data centers",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Mohsen Rezaei",
+          "Donald Trump"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Lãnh đạo an ninh Iran dọa nhắm vào trung tâm dữ liệu AI nếu chiến tranh tái diễn, người dùng X ở Mỹ nêu địa điểm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.25,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that Iran has already struck data centers in the region, which is what gives the threat weight.",
+            "fix": "Add that Iran attacked data centers in Bahrain and Dubai and threatened OpenAI's $30 billion Stargate site in Abu Dhabi (outlet:p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The official is unnamed and the setting is missing.",
+            "fix": "Name Mohsen Rezaei, Secretary of Iran's Supreme National Security Council, speaking to CNN, and note the war would be resumed by Trump (outlet:p001, outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The broader evidence of public opposition is missing.",
+            "fix": "Add that AI data centers were comprehensively defeated by voters in the recent midterms (outlet:p006)."
+          },
+          {
+            "question": "what",
+            "problem": "'có thể gồm' understates that Rezaei specifically named AI data centers.",
+            "fix": "Say he specifically called out AI data centers as a possible target, and that Iran has repeatedly named them along with undersea cables (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "be593f9b696ab9aa41ca3134fac897f79b0bb589a344f9325d34581b8993474e",
+        "scored_at": "2026-12-03T03:10:20.575027+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c9bbe9217795fe2cfde3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://github.com/NandhaKishorM/sthiti",
+      "key_points": [
+        "Ngày 2/12/2026, Embedding Space báo cáo rằng trong một lần chạy với một mô hình và hai chủ đề câu hỏi được tạo ra, Sthiti giúp Qwen3.8-27B giữ nguyên trọng số trả lời đúng 85,0% trong 12.288 câu vật lý và sinh học chưa gặp sau năm bài học được kiểm tra, so với 74,2% của mô hình gốc.",
+        "Theo Embedding Space, trọng số mô hình hiện cố định sau phát hành, còn dạy thêm phải huấn luyện lại. Sthiti thêm từng bài học vào phép tính mà không sửa trọng số và chỉ giữ thay đổi nếu phép kiểm tra trên câu hỏi chưa gặp cho thấy nó sửa rõ ràng nhiều đáp án hơn số làm sai.",
+        "Ở vòng sáu, Embedding Space ghi nhận bài học được đề xuất tốt nhất sửa 76 đáp án nhưng làm sai 78 đáp án, nên quá trình dừng thay vì giữ thay đổi đó. Trên GPQA Diamond (bộ kiểm tra gồm 198 câu hỏi), điểm của mô hình là 48,0% trước và 47,5% sau năm bài học.",
+        "Theo Embedding Space, thử nghiệm cho thấy mô hình có thể tiếp tục học trong phép tính của chính nó với từng thay đổi được kiểm tra, nhưng không phải bằng chứng về siêu trí tuệ. Kết quả chỉ đến từ một mô hình, hai chủ đề được tạo ra và một lần chạy; phương pháp hiện chỉ áp dụng cho câu hỏi trắc nghiệm và chưa được so với fine-tuning trên cùng dữ liệu."
+      ],
+      "same_event_coverage_ids": [
+        "9d717640f48ea8646e5f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Sthiti’s checked learning method for a frozen language model",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Một lần chạy Sthiti: Qwen3.8-27B trả lời đúng 85,0% câu hỏi được tạo ra, so với 74,2% bản gốc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://github.com/NandhaKishorM/sthiti"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The GPQA drop from 48.0% to 47.5% is given with no context, so a reader may think the method hurt general ability.",
+            "fix": "Say the source puts the benchmark changes within the noise between two identical runs, and that MMLU-Pro (60.2% to 60.0%) and HLE (14.1% to 14.8%) also held steady (p046-p048)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Readers are not told that lessons cannot add new knowledge. They only move into answers what the model already half knew.",
+            "fix": "Add that the learner reads only the model's existing state, so lessons add no knowledge the model never had (p016, p050)."
+          },
+          {
+            "question": "what",
+            "problem": "'Ngày 2/12/2026, Embedding Space báo cáo' makes 2 December the date of the report, but the source gives it as the date the model achieved the result.",
+            "fix": "Phrase it so 2 December 2026 is when the model answered the questions (p005)."
+          },
+          {
+            "question": "why",
+            "problem": "The source's motivation, that each change should be checked, confined to its subject and removable, is only partly given.",
+            "fix": "Mention that each lesson acts only on the subject it was learned on and can be removed on its own (p006, p014-p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "abde8ab1347442ba7e535b9b2ef7e864e4bc3a786cfe17bdb8bca4ab28c813bd",
+        "scored_at": "2026-12-03T03:10:20.575057+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b0b0d8a03e09294cc39e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is OpenAI’s customer story describing Momentic’s use of its models.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/business/customer-stories/momentic",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d6cb79fcc07364b9fff5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "29451cfad35c65c6713a",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is OpenAI’s customer story about GoDaddy’s use of Daybreak.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/business/customer-stories/godaddy",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d1a231f0dc9abd4a561c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "bc59968c909db58f3462",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The repository excerpt pitches the product’s capabilities without a substantive dated release or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/vladduucckk/shadow-agent",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "036936bf717fbb76fbf8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3d41f77f6617286edc36",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "key_points": [
+        "Jensen Huang said he did not believe Alice Huang was a spy or Chinese asset during his interactions with her.",
+        "Huang said he had not received a defensive intelligence briefing about Alice Huang from the US government."
+      ],
+      "same_event_coverage_ids": [
+        "19fb62508892d2ca945c",
+        "5c45d9870e0d36070814",
+        "6f3b3030386f3ca2c44e",
+        "92dfda5c48c420c2d08e",
+        "aaf7f64c8d3dcfc29dbd",
+        "cb36c772f9975b30c17f",
+        "e8222c915f1858bf989c",
+        "f27fc9c6ccc801bd1780",
+        "fa402272090f539b5ca0"
+      ],
+      "split_coverage_ids": [
+        "3edb5017acfe08bbc3d9",
+        "63393d1871713f0566bc",
+        "b78e71bb37e9769c13ab",
+        "e55d408eddfd785d3c57",
+        "e66d86d4ec2a98efc305",
+        "fb6f97b83caaab546435"
+      ],
+      "subject": "Jensen Huang’s congressional testimony concerning Alice Huang",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang",
+          "Alice Huang",
+          "Kimberly Powell"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "3214e76e83e7d256630d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The repository description promotes a hosted trial and purchase offer but gives no dated announcement or substantive release event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/Spemakqy10k/Schemagate",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3bb5869c5b89942252e0"
       ],
       "split_coverage_ids": []
     }
