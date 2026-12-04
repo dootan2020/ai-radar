@@ -1891,11 +1891,20 @@ let weatherCard = null, calendarCard = null;   // built once; the same elements 
 
 /* The carousel takes the editor's picks first, then the strongest stories with a photograph; "Chuyện lớn" the next
    four of the big ones. One event is told once. */
+/* The carousel sits under "Hôm nay", so it takes stories dated within LEAD.hours by the clock the card prints (pubTime);
+   owner, 04/12: "hiển thị tin cũ quá, có những tin 2 ngày trước". Ranked by importance alone, a top story of two days
+   ago kept its slide until it left the 72-hour window. The owner's own picks are his choice at any age. When fewer than
+   four such stories carry a photograph the carousel reaches back to LEAD.maxHours, then to the whole window, fresh
+   ones first, so it is never short while the page has news. */
+const LEAD = { hours: 24, maxHours: 48 };
 function chooseFront() {
   const ranked = [...allStories].sort((a, b) => pinFirst(a, b) || frontScore(b) - frontScore(a) || rankTime(b) - rankTime(a));
   const lead = [], top = [];
   const distinct = (list, st) => !list.some(o => oneEvent(o, st));
-  for (const st of ranked) { if (lead.length >= 4) break; if (hasPhoto(st) && distinct(lead, st)) lead.push(st); }
+  const within = hours => st => PICKS.has(st.id) || GEN - pubTime(st) <= hours * 36e5;
+  for (const pool of [ranked.filter(within(LEAD.hours)), ranked.filter(within(LEAD.maxHours)), ranked]) {
+    for (const st of pool) { if (lead.length >= 4) break; if (hasPhoto(st) && !lead.includes(st) && distinct(lead, st)) lead.push(st); }
+  }
   const big = ranked.filter(st => bigSet.has(st.id));
   for (const st of [...big, ...ranked]) { if (top.length >= 4) break; if (!top.includes(st) && distinct([...lead, ...top], st)) top.push(st); }
   return { lead, top };
