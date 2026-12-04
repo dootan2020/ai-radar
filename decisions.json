@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T09:40:13.337045+00:00",
-  "input_generated_at": "2026-12-04T08:46:22Z",
+  "generated_at": "2026-12-04T11:25:10.464104+00:00",
+  "input_generated_at": "2026-12-04T10:46:48Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -192128,10 +192128,10 @@
       "use_original_title": false,
       "source_url": "https://www.anthropic.com/research/2026-midterms",
       "key_points": [
-        "Trong mẫu hội thoại người dùng Claude.ai tại Mỹ do Anthropic phân tích, ngày bầu cử giữa kỳ 2026 có khoảng 9,6% cuộc trò chuyện đề cập chính trị và 5,3% nói cụ thể về bầu cử. Anthropic nói số người dùng Claude trong kỳ bầu cử này nhiều hơn mọi kỳ bầu cử Mỹ trước đó, nhưng mẫu hội thoại không cho biết có bao nhiêu người khác nhau đã bàn về chính trị.",
-        "Theo Anthropic, người dùng chủ yếu tìm thông tin như cách đăng ký bỏ phiếu hoặc lập trường của ứng viên. Anthropic ghi nhận người dùng hỏi Claude giúp cân nhắc lựa chọn nhiều hơn khi bàn về các cuộc đua ít nổi bật, vốn thường ít được truyền thông chú ý.",
-        "Trong tuần bầu cử, khoảng 70% hội thoại về bầu cử là tìm thông tin, chẳng hạn kết quả từng cuộc đua hoặc đảng nào sẽ kiểm soát Quốc hội. Từ ngày 31/10 đến ngày bầu cử, yêu cầu giúp cân nhắc lựa chọn xuất hiện trong khoảng 11% hội thoại về đua ghế Thượng viện, so với 73% hội thoại về bầu cử thẩm phán.",
-        "Anthropic nhận định kết quả này gợi ý AI ngày càng quan trọng với người tìm thông tin bầu cử, đặc biệt khi họ tìm hiểu các cuộc đua ít được truyền thông chú ý."
+        "Trong mẫu hội thoại Claude.ai tại Mỹ, Anthropic ghi nhận ngày bầu cử giữa kỳ 2026 có khoảng 9,6% cuộc trò chuyện đề cập chính trị và 5,3% đề cập bầu cử.",
+        "Anthropic phân tích các mẫu ngẫu nhiên để hiểu cách người dân dùng Claude trong bầu cử; hãng cho rằng việc xem xét những xu hướng này có thể giúp ngành hiểu cách họ tìm đến AI và hỗ trợ họ tự kết luận. Trong tuần bầu cử, khoảng 70% hội thoại về bầu cử là tìm thông tin, như kết quả từng cuộc đua hoặc đảng nào sẽ kiểm soát Quốc hội.",
+        "Từ 31/10 đến ngày bầu cử, yêu cầu giúp cân nhắc lựa chọn xuất hiện trong khoảng 11% hội thoại về đua ghế Thượng viện, so với 73% hội thoại về bầu cử thẩm phán. Yêu cầu Claude chọn hộ chỉ chiếm khoảng 0,2% mọi hội thoại vào ngày bầu cử.",
+        "Anthropic cho rằng AI ngày càng quan trọng với người tìm thông tin bầu cử và cần cung cấp thông tin chính xác, cân bằng, kịp thời; hãng cho biết Claude đã dẫn người dùng đến TurboVote, thông tin từ Democracy Works và kết quả của AP. Theo hãng, khoảng 0,002% hội thoại được phân tích trong tuần trước bầu cử bị gắn cờ vi phạm chính sách, kể cả các lượt Claude từ chối; hãng đã cấm hàng trăm tài khoản vì cố vi phạm."
       ],
       "same_event_coverage_ids": [
         "0a440d9dc8eafc78dcbf"
@@ -192145,7 +192145,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic: 5,3% hội thoại Claude.ai tại Mỹ ngày bầu cử giữa kỳ nói cụ thể về bầu cử",
+      "editorial_headline_vi": "Anthropic: 5,3% hội thoại Claude.ai tại Mỹ nói về bầu cử trong ngày bầu cử giữa kỳ 2026",
       "summary_sources": [
         {
           "id": "outlet",
@@ -192160,39 +192160,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.45,
+        "value": 7.15,
         "answers": {
-          "what": 9,
-          "why": 5,
-          "notable": 8,
-          "meaning": 6
+          "what": 7,
+          "why": 7,
+          "notable": 7,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn that safeguards sent users to TurboVote, Democracy Works and AP sources, or that misuse was rare.",
-            "fix": "Add that about 0.002% of conversations were flagged for election-integrity violations and that hundreds of accounts were banned (p018, p019, p020)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The last paragraph says AI is important 'especially' in lower-profile races. The source only says that asking for help weighing options was more common there.",
-            "fix": "Restate it as the source does: AI is increasingly important for election information, and weighing help was more common in low-profile contests. Then add Anthropic's conclusion that AI must be accurate and even-handed (p027, p028)."
+            "question": "what",
+            "problem": "The reader misses the headline finding that midterm usage was higher than in any previous US election, and that about 21% of users had a political conversation.",
+            "fix": "State the record usage (outlet:p001) and the 21%, 10% and 3.4% shares of users (outlet:p009)."
           },
           {
             "question": "notable",
-            "problem": "The reader may assume many users let Claude choose for them.",
-            "fix": "Add that direct requests about whom or what to vote for reached only about 0.2% of conversations on Election Day (p014)."
-          },
-          {
-            "question": "why",
-            "problem": "Anthropic's stated purpose for the study is missing.",
-            "fix": "State that Anthropic did the analysis to understand how people turn to AI in elections and to help them reach their own conclusions (p002)."
+            "problem": "The Senate-versus-judicial comparison is given without the point the source draws from it: help weighing options is more common in lower-profile, less-covered contests, including ballot measures (52%) and local offices (53%).",
+            "fix": "Name these as lower-profile contests with less media attention and add the ballot-measure and local-office figures (outlet:p013)."
           },
           {
             "question": "what",
-            "problem": "The caveat about distinct people is given without the account-level estimate the source provides.",
-            "fix": "Add that about 21% of US users had at least one political conversation between Oct 29 and Nov 5 (p009)."
+            "problem": "The flagged-conversation figure is described as violating 'chính sách' (policy) in general, which is broader than the source.",
+            "fix": "Specify that the 0.002% figure is for violations of the election integrity policies (outlet:p019)."
           }
         ],
         "writer_boats": [
@@ -192200,8 +192190,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e84059d81e9459752bdd639a8dbdf67f26b04d71beff1ec0aa637b9ab632275b",
-        "scored_at": "2026-12-04T03:36:42.372499+00:00"
+        "prose_sha256": "3948ba9822a50640ca9ec047a0916cd4c26df858b43992675dccf9a03cf19d1c",
+        "scored_at": "2026-12-04T11:21:39.857931+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -192790,10 +192780,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-news/google-launches-medgemma-2-adds-tool-calling-capabilities-for-healthcare-ai-applications",
       "key_points": [
-        "Google ra mắt MedGemma 2, mô hình AI mở trọng số dựa trên Gemma 4 cho nhà phát triển y tế, có thể gọi công cụ bên ngoài và đối chiếu câu trả lời với tài liệu được cung cấp.",
-        "Google nói MedGemma 2 giúp nhà phát triển xây ứng dụng y tế; theo bài viết, các bản trước chỉ hỗ trợ hỏi đáp, còn bản mới có thể gọi hàm theo cấu trúc để xử lý nhiều bước. Google cho biết các bản MedGemma đời đầu, ra mắt năm 2025, đã được hơn 60.000 người dùng riêng biệt tải hơn 10 triệu lần.",
-        "MedGemma 2 có thể tạo truy vấn SQL và FHIR để lấy dữ liệu từ bệnh án điện tử, cùng mã Python tính điểm lâm sàng mà nhà phát triển có thể chạy trong môi trường biệt lập trước khi triển khai. Bản E4B cần khoảng 18GB bộ nhớ ở độ chính xác 16 bit; riêng bản E4B độ chính xác hỗn hợp cần khoảng 4–5GB và có thể chạy trên Android, iOS qua LiteRT-LM.",
-        "Theo bài viết, Google cung cấp các mô hình cho máy chủ bệnh viện, đám mây riêng, thiết bị di động và máy trạm ngoại tuyến. Google nói MedGemma 2 hỗ trợ xây ứng dụng y tế, nhưng trách nhiệm lâm sàng và tuân thủ quy định khi triển khai vẫn thuộc nhà phát triển."
+        "Google ra mắt MedGemma 2, mô hình AI mở trọng số cho nhà phát triển y tế, dựa trên Gemma 4 và có thể gọi công cụ bên ngoài. Nhà phát triển có thể lấy mô hình qua Hugging Face Transformers, vLLM, Ollama, Unsloth, llama.cpp hoặc MLX; khách hàng Google Cloud còn có Model Garden để đánh giá và tinh chỉnh trong đám mây riêng.",
+        "Khác các bản trước chỉ hỗ trợ hỏi đáp, MedGemma 2 có thể gọi hàm theo cấu trúc và xử lý kết quả qua nhiều bước. Mô hình có thể tạo truy vấn SQL hoặc FHIR để lấy bệnh án điện tử, tạo mã Python tính điểm lâm sàng và dẫn đoạn từ tài liệu y tế được cung cấp để nhân viên y tế kiểm chứng câu trả lời.",
+        "Hai biến thể có nhu cầu bộ nhớ khác nhau: bản MoE 26 tỷ tham số kích hoạt 4 tỷ tham số mỗi token và cần khoảng 58 GB bộ nhớ khi suy luận; bản E4B 4 tỷ tham số cần khoảng 18 GB ở độ chính xác 16 bit. Google cũng phát hành bản E4B dùng độ chính xác hỗn hợp, cần khoảng 4–5 GB bộ nhớ và có thể chạy trên thiết bị Android hoặc iOS qua LiteRT-LM.",
+        "Google nói trách nhiệm lâm sàng và tuân thủ quy định khi triển khai MedGemma 2 vẫn thuộc nhà phát triển, dù mô hình hỗ trợ họ xây ứng dụng y tế."
       ],
       "same_event_coverage_ids": [
         "33e5316d5529bd5307c4"
@@ -192807,7 +192797,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google ra mắt MedGemma 2; bản E4B độ chính xác hỗn hợp cần khoảng 4–5GB bộ nhớ",
+      "editorial_headline_vi": "Google ra mắt MedGemma 2 cho ứng dụng y tế với hai biến thể và khả năng gọi công cụ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -192820,29 +192810,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.75,
+        "value": 9.0,
         "answers": {
           "what": 9,
-          "why": 10,
-          "notable": 7,
-          "meaning": 10
+          "why": 9,
+          "notable": 9,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader never learns about the main 26B MoE variant, which activates 4B parameters per token and needs about 58GB of memory on an 80GB GPU. The headline makes the small variant look like the whole release.",
-            "fix": "Mention both variants as p009 and p018 describe them."
+            "problem": "The reader does not learn how widely the earlier MedGemma was adopted, which gives context for this release.",
+            "fix": "Add that the earlier models were downloaded more than 10 million times by over 60,000 unique users (outlet:p011)."
           },
           {
             "question": "notable",
-            "problem": "The text does not say where developers can get the model.",
-            "fix": "Add that it is available through Hugging Face Transformers, vLLM, Ollama, Unsloth, llama.cpp and MLX, and through Model Garden on Google Cloud (p008)."
-          },
-          {
-            "question": "notable",
-            "problem": "The grounding description leaves out that the model cites the relevant passages so professionals can verify them.",
-            "fix": "Add the citation feature and its references, such as institutional guidelines and biomedical literature (p016)."
+            "problem": "The reader does not learn what hardware the variants run on or where they can be deployed.",
+            "fix": "Add that the 26B variant runs on a single GPU with 80GB or more (such as an H100 or A100), that E4B runs on a 24GB GPU, and that deployment covers hospital servers, private clouds and offline workstations (outlet:p017-p018)."
           }
         ],
         "writer_boats": [
@@ -192850,8 +192835,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "1b31dbf2f288a52c8fce4ca900344b6cc5344885ec4d0953461e11fd672a06c2",
-        "scored_at": "2026-12-04T09:35:22.063320+00:00"
+        "prose_sha256": "6303f059c8af7582e53cdf9349be8726687abc620631c79db5e6fd5db82e3f35",
+        "scored_at": "2026-12-04T11:21:39.857800+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -193147,10 +193132,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.04814",
       "key_points": [
-        "Nhóm tác giả giới thiệu DStreamer, phương pháp giải mã suy đoán (tạo nhiều bản nháp rồi cho mô hình đích kiểm tra song song) với bộ tạo nháp khuếch tán chạy một lượt. Bộ tạo nháp dùng lại trạng thái đã lưu của mô hình đích, không cần bộ nhớ riêng; nhóm tác giả khởi tạo nó bằng kỹ thuật chưng cất nhất quán, rồi dùng học tăng cường để tối ưu các chuỗi nháp theo khả năng được chấp nhận.",
-        "Theo nhóm tác giả, sinh văn bản dài ngày càng chiếm phần lớn chi phí khi phục vụ nhiều yêu cầu và khi huấn luyện RLVR trực tuyến (học tăng cường bằng phần thưởng kiểm chứng được). Họ cũng cho biết bộ tạo nháp chỉ được hiệu chỉnh một lần có thể dần lạc hậu khi mô hình đích thay đổi trong quá trình huấn luyện.",
-        "Thông lượng tổng, tức lượng đầu ra xử lý trong cùng thời gian, cao hơn tới 3,8 lần giải mã tuần tự khi tốc độ mỗi yêu cầu tương đương.",
-        "Kết quả này cho thấy bản mở rộng DStreamer++ xử lý được mô hình đích thay đổi trong các cấu hình huấn luyện đã thử nghiệm."
+        "Nhóm tác giả giới thiệu DStreamer, cách giải mã suy đoán không làm đổi kết quả: một bộ tạo nháp đề xuất nhiều token trong một lượt để mô hình gốc kiểm tra song song. Bộ tạo nháp dùng lại trạng thái KV đã lưu của mô hình gốc, không cần bộ nhớ KV riêng.",
+        "Theo nhóm tác giả, tạo văn bản dài ngày càng chiếm phần lớn chi phí khi phục vụ nhiều yêu cầu và huấn luyện RLVR trực tuyến (học tăng cường bằng phần thưởng kiểm chứng được). Trong huấn luyện, bộ tạo nháp chỉ được hiệu chỉnh một lần có thể dần lạc hậu khi mô hình đích thay đổi.",
+        "Trên Qwen và GPT-OSS với 64–1024 yêu cầu đồng thời, DStreamer vượt DFlash và EAGLE-3 trong toàn dải thử nghiệm. Thông lượng tổng đạt gấp tới 3,8 lần giải mã tuần tự ở cùng tốc độ mỗi yêu cầu.",
+        "Theo nhóm tác giả, DStreamer++ tăng tốc toàn bộ quá trình huấn luyện RLVR 1,93–2,15 lần trên Qwen3-4B, 8B và 14B trong thử nghiệm huấn luyện đồng bộ 8xH100, đồng thời vẫn giữ chất lượng mô hình cuối."
       ],
       "same_event_coverage_ids": [
         "f60c1a135fa415b1b991"
@@ -193164,7 +193149,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Thử nghiệm: DStreamer đạt thông lượng gấp tới 3,8 lần giải mã tuần tự ở cùng tốc độ mỗi yêu cầu",
+      "editorial_headline_vi": "Ở cùng tốc độ mỗi yêu cầu, DStreamer đạt thông lượng gấp tới 3,8 lần trên Qwen và GPT-OSS",
       "summary_sources": [
         {
           "id": "outlet",
@@ -193177,35 +193162,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.55,
+        "value": 8.4,
         "answers": {
-          "what": 8,
-          "why": 9,
-          "notable": 5,
-          "meaning": 3
+          "what": 7,
+          "why": 8,
+          "notable": 10,
+          "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "Kết quả này cho thấy bản mở rộng DStreamer++ xử lý được mô hình đích thay đổi trong các cấu hình huấn luyện đã thử nghiệm.",
-            "explanation": "The 3.8x throughput result is DStreamer's serving result. The source does not say it shows anything about DStreamer++. DStreamer++'s evidence is a separate result: a 1.93-2.15x end-to-end RLVR speedup on Qwen3-4B/8B/14B under synchronous 8xH100 training with final policy quality preserved (outlet:p004)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader is told the serving throughput result shows DStreamer++ works, and never learns what DStreamer++ actually achieved.",
-            "fix": "Replace the last paragraph: DStreamer++ extends acceptance-oriented training to evolving policies with exact on-policy rollouts, giving a 1.93-2.15x end-to-end RLVR speedup on Qwen3-4B, 8B and 14B (synchronous 8xH100) while preserving final policy quality (outlet:p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "The 3.8x figure has no setting: no models, no concurrency range, no baseline comparison.",
-            "fix": "State that it was measured on Qwen and GPT-OSS models at concurrencies 64-1024 and that DStreamer beat DFlash and EAGLE-3 across that range (outlet:p004)."
-          },
-          {
             "question": "what",
-            "problem": "The reader is not told the method is lossless, which is a key property of speculative decoding. 'Không cần bộ nhớ riêng' is vaguer than the source's 'no separate draft KV cache'.",
-            "fix": "Say DStreamer is lossless and needs no separate KV cache for the drafter (outlet:p004)."
+            "problem": "The reader does not learn what is new: the adapter is diffusion-based and is trained with an acceptance-aligned RL objective after consistency distillation.",
+            "fix": "Add that the adapter is a single-pass diffusion model, warm-started by consistency distillation and optimized with an RL objective aligned to acceptance under verification (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text leaves out that DStreamer++ keeps rollouts exactly on-policy, which is what makes the RLVR speedup safe for training.",
+            "fix": "Add that DStreamer++ keeps rollouts exactly on-policy while adapting to the changing policy (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -193213,8 +193187,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7e26410ea2353512bcb0c2ec9c0c21b0195b3252698ba67364f0dbf3f368b71f",
-        "scored_at": "2026-12-04T09:40:13.272710+00:00"
+        "prose_sha256": "b8427e124b325e491e8d7e919830fc0e6779b0f223d547602ffc30fd9807b228",
+        "scored_at": "2026-12-04T11:21:39.857996+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -193679,10 +193653,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.06302",
       "key_points": [
-        "Nhóm tác giả giới thiệu cách tinh chỉnh mô hình khuếch tán để tạo ảnh mới lạ mà theo họ vẫn giữ chất lượng ảnh của mô hình gốc trong các thử nghiệm, dù không dùng giám sát hay hàm thưởng từ bên ngoài.",
-        "Nhóm nghiên cứu cho rằng khả năng sáng tạo của các mô hình khuếch tán hiện có còn hạn chế. Họ thưởng cho ảnh khác biệt về cảm nhận so với đầu ra ban đầu, đồng thời dùng mức phạt KL để giữ phân bố ảnh gần với mô hình trước tinh chỉnh.",
-        "Nhóm tác giả thử phương pháp từ phân bố hai chiều và tạo chữ số MNIST không điều kiện đến mô hình tạo ảnh từ văn bản quy mô lớn. Theo họ, trong các thiết lập đó, ảnh sau tinh chỉnh khác đầu ra thường thấy của mô hình gốc nhưng vẫn có cấu trúc mạch lạc.",
-        "Theo nhóm tác giả, các mô hình sau tinh chỉnh tạo những ảnh như vậy bằng cách lấy mẫu thông thường, không cần tối ưu từng ảnh hay điều chỉnh riêng lúc tạo."
+        "Trong thử nghiệm, nhóm tác giả tinh chỉnh mô hình khuếch tán (một loại mô hình tạo ảnh) để tạo ảnh mới lạ mà vẫn giữ chất lượng ảnh của mô hình trước tinh chỉnh, không cần giám sát hay hàm thưởng bên ngoài.",
+        "Theo nhóm, sáng tạo đòi hỏi nội dung vừa mới lạ vừa có ý nghĩa; mô hình hiện có dù tạo ảnh có vẻ vượt dữ liệu học vẫn hạn chế về khả năng này. Họ thưởng cho ảnh khác đầu ra gốc theo thước đo của chính mô hình, đồng thời dùng ràng buộc KL (giới hạn độ lệch phân bố) để giữ kết quả gần mô hình trước tinh chỉnh.",
+        "Trong thử nghiệm từ phân bố hai chiều, MNIST không điều kiện đến mô hình tạo ảnh từ văn bản quy mô lớn, ảnh sau tinh chỉnh khác đầu ra điển hình nhưng vẫn có cấu trúc mạch lạc. Nhóm cho biết các cách học tăng cường (tinh chỉnh bằng tín hiệu thưởng) hiện có tối ưu mục tiêu KL cùng dạng, nên có thể khuếch đại tín hiệu mới lạ của chính mô hình.",
+        "Theo nhóm, trong các bối cảnh đã thử, mô hình sau tinh chỉnh tạo ảnh bằng cách lấy mẫu thông thường, không cần tối ưu riêng từng ảnh hay điều khiển đặc biệt lúc tạo."
       ],
       "same_event_coverage_ids": [
         "949611131bc968d823b3"
@@ -193696,7 +193670,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nhóm nghiên cứu báo cáo cách tạo ảnh mới lạ vẫn giữ chất lượng qua nhiều thiết lập thử nghiệm",
+      "editorial_headline_vi": "Trong thử nghiệm, mô hình khuếch tán tạo ảnh mới lạ không cần hàm thưởng ngoài, vẫn giữ chất lượng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -193709,24 +193683,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.95,
+        "value": 9.5,
         "answers": {
-          "what": 8,
-          "why": 10,
-          "notable": 6,
-          "meaning": 9
+          "what": 10,
+          "why": 9,
+          "notable": 9,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader misses the paper's central idea, the one named in its title: existing RL post-training methods can use the model's own novelty signal, so creativity is self-reinforcing.",
-            "fix": "Add that off-the-shelf reinforcement-learning methods for diffusion post-training optimize KL-regularized objectives of the same form, so they can use the model's own novelty signal to amplify its creativity, making the process self-reinforcing (p004)."
+            "problem": "The reader never learns the paper's central framing: because off-the-shelf RL methods can use the model's own novelty signal, the process becomes self-reinforcing (the word in the title).",
+            "fix": "Add that this makes creativity 'tự củng cố' (self-reinforcing), as stated in outlet:p002 and outlet:p004."
           },
           {
-            "question": "what",
-            "problem": "The reader is not told that the perceptual distance function comes from the model itself, which is why no external supervision is needed.",
-            "fix": "State that the distance is measured with a function derived from the model itself (p004)."
+            "question": "why",
+            "problem": "The definition of creativity as novel plus meaningful is credited to the team, but the source presents it as the common understanding.",
+            "fix": "Phrase it as 'sáng tạo thường được hiểu là...' (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -193734,8 +193708,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "121efa938e9b408c47bdc26d2186ac8a720a95b305fa472b7b419f3b4de952e4",
-        "scored_at": "2026-12-04T07:17:45.616529+00:00"
+        "prose_sha256": "a803ec6bb17225acce055264b5ad0604a1484366c782ba3213a5f696b8b2f3e6",
+        "scored_at": "2026-12-04T11:25:10.451058+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -194869,6 +194843,463 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "bb7274a8362254149ce3",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc",
+      "key_points": [
+        "HSBC estimates AI-led deflation could affect up to 75% of Indian IT services business by the end of FY27.",
+        "HSBC expects the deflationary pressure to peak in FY27 and moderate from FY28.",
+        "HSBC projects sector growth could recover to mid-single digits from FY29."
+      ],
+      "same_event_coverage_ids": [
+        "aaf92ae9b93fa5b8f8a9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-driven deflation in Indian IT services",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "61c49a4e67ae5044737b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "key_points": [
+        "Sau khi OpenAI công bố khoảng 700 bài báo toán do AI tạo vào tháng 10, nhóm Martin Vechev phát hiện điểm lệch giữa bài viết và mã ở các công bố của OpenAI, Axiom Math và 29 chứng minh toán khác có AI hỗ trợ. Nhóm phát triển HumanLean để rà lỗi và giúp con người đọc mã Lean (ngôn ngữ ghi chứng minh thành các bước logic cho máy kiểm tra) dễ hơn.",
+        "Vechev nói không có đủ chuyên gia để kiểm tra nhiều chứng minh do máy tạo, vốn khó đọc. HumanLean cho một tác tử AI (chương trình được giao rà soát) nêu mục tiêu, giả định và lập luận; tác tử độc lập tìm điểm không khớp để con người xem xét.",
+        "Trong đợt công bố của OpenAI, nhà toán học Kevin Buzzard tìm thấy 38 trường hợp mã không nêu đúng hoặc không chứng minh định lý chính của bài báo. Trong thử nghiệm chuyển chín bài báo toán sang dạng Lean bằng HumanLean, người đánh giá không thấy điểm không khớp trong kết quả.",
+        "Ashvin Swaminathan của Axiom Math nói khác biệt giữa lập luận trong bài viết và mã của họ là có chủ ý, các chứng minh đều được Lean xác minh; theo ông, những chỗ phát biểu không khớp đã được phát hiện và sửa."
+      ],
+      "same_event_coverage_ids": [
+        "39842b9507251ca61adb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "HumanLean verification system for AI-generated math",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Martin Vechev"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Kevin Buzzard ghi nhận 38 trường hợp mã không nêu đúng hoặc không chứng minh định lý trong loạt bài báo của OpenAI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.4,
+        "answers": {
+          "what": 7,
+          "why": 9,
+          "notable": 8,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never hears the independent caveat. De Moura (AWS, Lean FRO cofounder, not involved in the project) calls mis-stated theorems serious but doubts that another AI tool is the solution, and says that if the goal is explaining to humans, humans will be in the loop.",
+            "fix": "Add de Moura's view from p009, p010 and p015."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader may think every mismatch means a wrong result. The source says most are method mismatches where the problem is still solved, just differently from the paper, and that the serious cases are mis-stated main theorems.",
+            "fix": "Add the distinction from p003 and p004 between method mismatches and mis-stated theorems."
+          },
+          {
+            "question": "what",
+            "problem": "The headline leads with Buzzard's separate review, a secondary detail, while the main story is the widespread code-paper mismatch problem and the HumanLean system built to address it.",
+            "fix": "Center the headline on the mismatch problem and HumanLean (p002, p007), and keep Buzzard's 38 cases as supporting detail (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The readability side is thin. HumanLean also shortens formalizations by cutting unnecessary statements, and the source gives the 17-million-line Riemann hypothesis example, since cut to about 100,000 lines.",
+            "fix": "Briefly mention the readability result and the Riemann example from p013 and p014."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "90a804db125c595fd7adec8bb1ae7f688cee2cfca4d50db3f51cc59ee73f80b2",
+        "scored_at": "2026-12-04T11:10:01.770669+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "95552f06339e989bd512",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-04/cybersecurity-faces-cryptography-cracks-market-snapshot-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "69237e9592ce503e14c7"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5e47b08e85ecd3e20910",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The available text focuses on US-China politics and the Nvidia controversy without establishing AI as its main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/12/04/2026/nvidia-controversy-complicates-us-china-relations",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "33e43d5f4a4e62e6d459"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8f7e148b401f233bdc84",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The available account concerns the White House response to an Nvidia investigation, without making AI the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/12/04/2026/white-house-warily-eyes-nvidia-drama",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ee90d8e356c8f576e925"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "56d2143756d3000f6664",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-04/ai-is-turning-sex-dolls-into-romantic-companions-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "fd93446252d07ed03a00"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5930a8d2a430f9e8add0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru",
+      "key_points": [
+        "LTM đã mở Gemini Customer Experience Centre tại Bengaluru cùng Google Cloud. Theo LTM, khách hàng doanh nghiệp có thể thử ứng dụng AI, xây dựng trường hợp sử dụng và tìm hiểu cách triển khai trong hoạt động của mình tại đây.",
+        "LTM cho biết trung tâm sẽ trình diễn ứng dụng trong ngân hàng, bán lẻ, sản xuất, ô tô, truyền thông và giải trí. Hoạt động này tiếp nối việc LTM mở rộng hợp tác với Google Cloud về ứng dụng Gemini và phát triển ứng dụng theo từng ngành.",
+        "Theo LTM, khách hàng doanh nghiệp có thể thử ứng dụng AI và xây dựng trường hợp sử dụng tại trung tâm; một bản trình diễn dùng AI trong quy trình kỹ thuật để hiện đại hóa ứng dụng cũ. Một bản trình diễn khác dùng AI phân đoạn video và bổ sung siêu dữ liệu để tìm kiếm theo ngữ nghĩa.",
+        "Krishnan Iyer, Giám đốc tăng trưởng của LTM, nói trung tâm cho khách hàng một môi trường cụ thể để trải nghiệm AI trong bối cảnh ngành và hệ thống công nghệ của họ. Theo ông, LTM và Google Cloud có thể cùng khách hàng định hình, thử và mở rộng các giải pháp phù hợp với kết quả họ quan tâm."
+      ],
+      "same_event_coverage_ids": [
+        "a1323462a81838ba1a76"
+      ],
+      "split_coverage_ids": [],
+      "subject": "LTM Gemini Customer Experience Centre",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "LTM mở trung tâm Gemini tại Bengaluru, cho khách hàng doanh nghiệp thử ứng dụng AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.25,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 repeats that customers can test applications and build use cases, while other demos the source names are left out.",
+            "fix": "Replace the repetition with the other demos: agentic commerce, physical AI, and conversational intelligence for analysing gameplay and audience sentiment (outlet:p008, outlet:p009)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "053102c2f526ccb36663ddf2e2596da595222ffac58baaccfb70a1028b70d51d",
+        "scored_at": "2026-12-04T11:08:14.152487+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "fbb6d95847058bbf21b3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.06254",
+      "key_points": [
+        "Nhóm tác giả đề xuất SIMPLE Score để đánh giá mức độ đơn giản hóa văn bản bằng cách học lựa chọn ưu tiên; thước đo này không cần văn bản tham chiếu và đưa ra cả điểm chất lượng lẫn mức bất định.",
+        "Theo nhóm tác giả, các thước đo học từ dữ liệu trước đây thường dự đoán những mức tuyệt đối, như điểm chất lượng do con người chấm, trình độ đọc hoặc chất lượng chỉnh sửa.",
+        "Trong nhiều bộ phép thử đánh giá, nhóm báo cáo SIMPLE Score đạt mức khớp cao nhất với nhận định của con người, đồng thời phản ánh tốt hơn cảm nhận của họ về độ đơn giản.",
+        "Theo nhóm tác giả, cách đánh giá bằng học lựa chọn ưu tiên cho kết quả tốt hơn các thước đo trước trên những bộ thử được dùng và vẫn cho kết quả tốt trong các tình huống ngoài miền dữ liệu."
+      ],
+      "same_event_coverage_ids": [
+        "93c8cfb7a6754899d8fa"
+      ],
+      "split_coverage_ids": [],
+      "subject": "SIMPLE Score text-simplification metric",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SIMPLE Score được nhóm tác giả báo cáo dẫn đầu về độ khớp với đánh giá của con người trong nhiều bộ thử",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.06254"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.3,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "567ec309d8217f411ebf3149eaf1b85460cc2655acadc2664b02a438716b46aa",
+        "scored_at": "2026-12-04T11:08:14.152520+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d50fa9cb2b2e2728161c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The paper concerns post-quantum TLS scanner testing, not AI.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://arxiv.org/abs/2612.05462",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7acd174057cc7630ee3c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "7395cfef08160f265806",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2611.40308",
+      "key_points": [
+        "Nhóm tác giả đề xuất ViDeR, cách điều chỉnh tín hiệu học của mô hình xử lý ảnh và ngôn ngữ theo mức câu trả lời dựa vào hình ảnh. Trong tám benchmark (bộ phép thử để so sánh phương pháp) với sáu mô hình nền, nhóm báo cáo ViDeR đạt điểm benchmark trung bình cao nhất trên từng mô hình nền trong số các phương pháp được đánh giá.",
+        "Theo nhóm, cách thưởng cho những câu trả lời giống nhau trên dữ liệu thử không có nhãn không phân biệt được câu trả lời dựa vào ảnh với câu trả lời chủ yếu dựa vào khuôn mẫu ngôn ngữ. ViDeR xác định vùng ảnh mà từng lập luận chú ý, che vùng đó rồi đo mức giảm khả năng mô hình tạo ra cùng câu trả lời.",
+        "Nhóm tác giả báo cáo ViDeR đạt điểm trung bình cao nhất trên từng mô hình nền trong tám bộ thử, khi so với các phương pháp được đánh giá trên sáu mô hình nền.",
+        "Theo nhóm tác giả, ViDeR cho phép những câu trả lời trùng đáp án nhận tín hiệu học khác nhau trên dữ liệu thử không nhãn, dù không có nhãn đáp án hoặc chú thích vùng ảnh."
+      ],
+      "same_event_coverage_ids": [
+        "c5e6a9856ff1dad3e6fa"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ViDeR visual-dependence reward",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "ViDeR đạt điểm trung bình cao nhất trên từng mô hình nền trong tám benchmark được thử",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2611.40308"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "Paragraph 3 repeats the benchmark result. The reader is not told that ViDeR adds to the answer-consensus (answer-frequency) reward instead of replacing it.",
+            "fix": "Replace the repetition by stating that the visual-dependence score modulates the answer-frequency reward in consensus-based test-time RL (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4b77cc09608b2a8ef2a1e36f633d3bfb86bceb9ebbcc0b4e1a686ebdeb663858",
+        "scored_at": "2026-12-04T11:08:14.152546+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "66f625440c3eb206d1c6",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.05855",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0b1104badd901317def7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "PunctumOmni dataset and benchmark",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
