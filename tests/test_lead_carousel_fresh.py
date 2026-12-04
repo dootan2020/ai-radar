@@ -1,7 +1,8 @@
 """The lead carousel sits under "Hôm nay" and shows today's stories (owner, 04/12: "hiển thị tin cũ quá, có những tin
 2 ngày trước"). It takes stories dated within 24 hours by the clock the card prints; the owner's own picks at any age;
 and only when fewer than four fresh stories carry a photograph does it reach back, fresh ones first. "Chuyện lớn"
-still takes the big stories the carousel left."""
+keeps the big stories of the last two days (owner, 04/12: "tự quyết cho hợp lý") and reaches further back only when
+it would be short."""
 import json
 import shutil
 import subprocess
@@ -45,6 +46,10 @@ const out = {{
   labelClock: run([...old, ...fresh.slice(0, 3), mk('late', 50, 20, {{ appeared_at: at(1) }})]),
   sameEvent: run([...old, ...fresh, mk('f1b', 3, 5, {{ event: 'f1' }})]),
   edge: run([mk('in', 24, 1), mk('out', 24.1, 9), mk('a', 1, 0.5), mk('b', 2, 0.4), mk('c', 3, 0.3)]),
+  // "Chuyện lớn": y1 and y2 are big and of the last two days, y3 is of those days but not big, the old ones are bigger.
+  bigTwoDays: run([...old, ...fresh, mk('y1', 30, 6), mk('y2', 40, 5), mk('y3', 36, 0.5)], [], ['old1', 'old2', 'y1', 'y2']),
+  bigEnough: run([...old, ...fresh, mk('y1', 30, 6), mk('y2', 40, 5), mk('y3', 36, 0.5), mk('y4', 47, 0.2)], [], ['old1', 'y1']),
+  bigEdge: run([...fresh, mk('in48', 48, 1), mk('out48', 48.1, 9)], [], ['out48']),
 }};
 process.stdout.write(JSON.stringify(out));
 """
@@ -68,9 +73,22 @@ class LeadCarouselFresh(unittest.TestCase):
         for name, out in self.each():
             self.assertEqual(out["freshBeatOld"]["lead"], ["f1", "f2", "f3", "f4"], name)
 
-    def test_big_stories_the_carousel_left_go_to_chuyen_lon(self):
+    def test_with_nothing_else_of_two_days_chuyen_lon_takes_the_older_big_stories(self):
         for name, out in self.each():
             self.assertEqual(out["freshBeatOld"]["top"][:3], ["old1", "old2", "old3"], name)
+
+    def test_chuyen_lon_takes_the_big_stories_of_two_days_before_bigger_older_ones(self):
+        # Big ones of two days first, then another story of those days, and an older big one only to fill the list.
+        for name, out in self.each():
+            self.assertEqual(out["bigTwoDays"]["top"], ["y1", "y2", "y3", "old1"], name)
+
+    def test_chuyen_lon_full_of_two_day_stories_shows_no_older_one(self):
+        for name, out in self.each():
+            self.assertEqual(out["bigEnough"]["top"], ["y1", "y2", "y3", "y4"], name)
+
+    def test_a_story_of_exactly_two_days_counts_for_chuyen_lon_and_one_past_it_waits(self):
+        for name, out in self.each():
+            self.assertEqual(out["bigEdge"]["top"], ["in48", "out48"], name)
 
     def test_a_short_day_is_topped_up_fresh_first_then_two_days_then_the_rest(self):
         for name, out in self.each():
