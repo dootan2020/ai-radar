@@ -1,8 +1,8 @@
 """The lead carousel sits under "Hôm nay" and shows today's stories (owner, 04/12: "hiển thị tin cũ quá, có những tin
 2 ngày trước"). It takes stories dated within 24 hours by the clock the card prints; the owner's own picks at any age;
 and only when fewer than four fresh stories carry a photograph does it reach back, fresh ones first. "Chuyện lớn"
-keeps the big stories of the last two days (owner, 04/12: "tự quyết cho hợp lý") and reaches further back only when
-it would be short."""
+and "Đáng chú ý" climb the same ladder (owner, 04/12: "tự quyết cho hợp lý"): today's stories, the big ones first,
+then two days, then the window."""
 import json
 import shutil
 import subprocess
@@ -24,6 +24,7 @@ const code = [
   grab(/const pubTime = [^\\n]*/),
   grab(/const LEAD = [^\\n]*/),
   grab(/function chooseFront\\(\\) \\{{[\\s\\S]*?\\r?\\n\\}}\\r?\\n/),
+  grab(/function takeNotable\\(river\\) \\{{[\\s\\S]*?\\r?\\n\\}}\\r?\\n/),
 ].join('\\n');
 const GEN = Date.parse('2026-12-04T05:00:00Z');
 const at = hours => new Date(GEN - hours * 36e5).toISOString();
@@ -34,6 +35,12 @@ const run = (stories, picks = [], big = []) => {{
     code + '; return chooseFront();')(stories, GEN, new Map(picks.map(id => [id, {{}}])), new Set(big),
     st => st.score, st => st.photo, (a, b) => a.event === b.event);
   return {{ lead: out.lead.map(s => s.id), top: out.top.map(s => s.id) }};
+}};
+// "Đáng chú ý" is taken from the river in the reader's order; big and wide stand in for the page's own tests.
+const notable = river => {{
+  const st = new Function('GEN', 'isBig', 'isWide', 'river', code + '; return takeNotable(river);')(
+    GEN, st => !!st.big, st => !!st.wide, river);
+  return {{ took: st ? st.id : null, left: river.map(s => s.id) }};
 }};
 const old = [mk('old1', 50, 10), mk('old2', 55, 9), mk('old3', 60, 8)];
 const fresh = [mk('f1', 2, 4), mk('f2', 6, 3), mk('f3', 12, 2), mk('f4', 23, 1)];
@@ -50,6 +57,15 @@ const out = {{
   bigTwoDays: run([...old, ...fresh, mk('y1', 30, 6), mk('y2', 40, 5), mk('y3', 36, 0.5)], [], ['old1', 'old2', 'y1', 'y2']),
   bigEnough: run([...old, ...fresh, mk('y1', 30, 6), mk('y2', 40, 5), mk('y3', 36, 0.5), mk('y4', 47, 0.2)], [], ['old1', 'y1']),
   bigEdge: run([...fresh, mk('in48', 48, 1), mk('out48', 48.1, 9)], [], ['out48']),
+  // Today's stories outside the carousel come before bigger ones of yesterday; today's big one leads them.
+  todayFirst: run([...old, ...fresh, mk('y1', 30, 6), mk('y2', 40, 5), mk('t1', 5, 0.9), mk('t2', 20, 0.8), mk('t3', 22, 0.1)],
+    [], ['old1', 'y1', 'y2', 't3']),
+  notableToday: notable([mk('o', 60, 0, {{ big: true }}), mk('y', 30, 0, {{ big: true }}), mk('w', 1, 0, {{ wide: true }}), mk('t', 20, 0, {{ big: true }})]),
+  notableTwoDays: notable([mk('o', 60, 0, {{ big: true }}), mk('w', 1, 0, {{ wide: true }}), mk('y', 30, 0, {{ big: true }})]),
+  notableOld: notable([mk('w', 1, 0, {{ wide: true }}), mk('o', 60, 0, {{ big: true }})]),
+  notableWide: notable([mk('p', 1, 0), mk('w', 50, 0, {{ wide: true }})]),
+  notablePlain: notable([mk('p', 1, 0), mk('q', 2, 0)]),
+  notableNone: notable([]),
 }};
 process.stdout.write(JSON.stringify(out));
 """
@@ -89,6 +105,23 @@ class LeadCarouselFresh(unittest.TestCase):
     def test_a_story_of_exactly_two_days_counts_for_chuyen_lon_and_one_past_it_waits(self):
         for name, out in self.each():
             self.assertEqual(out["bigEdge"]["top"], ["in48", "out48"], name)
+
+    def test_chuyen_lon_takes_todays_stories_before_bigger_ones_of_yesterday(self):
+        # Held to two days alone, three of its four rows still read "2 ngày trước" on 04/12.
+        for name, out in self.each():
+            self.assertEqual(out["todayFirst"]["top"], ["t3", "t1", "t2", "y1"], name)
+
+    def test_dang_chu_y_takes_a_big_story_of_today_then_of_two_days_then_any(self):
+        for name, out in self.each():
+            self.assertEqual(out["notableToday"], {"took": "t", "left": ["o", "y", "w"]}, name)
+            self.assertEqual(out["notableTwoDays"], {"took": "y", "left": ["o", "w"]}, name)
+            self.assertEqual(out["notableOld"], {"took": "o", "left": ["w"]}, name)
+
+    def test_dang_chu_y_without_a_big_story_takes_a_wide_one_then_the_first(self):
+        for name, out in self.each():
+            self.assertEqual(out["notableWide"], {"took": "w", "left": ["p"]}, name)
+            self.assertEqual(out["notablePlain"], {"took": "p", "left": ["q"]}, name)
+            self.assertEqual(out["notableNone"], {"took": None, "left": []}, name)
 
     def test_a_short_day_is_topped_up_fresh_first_then_two_days_then_the_rest(self):
         for name, out in self.each():
