@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T17:26:41.956263+00:00",
-  "input_generated_at": "2026-12-04T16:46:20Z",
+  "generated_at": "2026-12-04T19:14:16.043873+00:00",
+  "input_generated_at": "2026-12-04T18:46:54Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -196780,6 +196780,657 @@
         "8f03b1591fbc50d9f618"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "215836d68b7127166b47",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "key_points": [
+        "Sau hai ngày Jensen Huang điều trần trước Ủy ban Ngân hàng Thượng viện, Tổng thống Donald Trump nói với phóng viên rằng ông thấy “chắc chắn không có gì mang tính hình sự” qua phiên điều trần.",
+        "The Verge cho rằng Trump thấy lợi ích và tài sản của mình gắn với Huang; bài viết dẫn thông tin ông đã mua hoặc bán cổ phiếu Nvidia ít nhất 103 lần kể từ khi trở lại Nhà Trắng. Theo bài viết, Trump dường như còn tin việc Huang tiếp tục giữ vị trí CEO có lợi cho kinh tế trong ngắn hạn.",
+        "Một ngày trước đó, Trump lại nói các nghị sĩ Cộng hòa có thể chất vấn Huang theo cách họ thấy cần và ông muốn toàn bộ sự thật được làm rõ. Sau phiên điều trần, Trump ví Huang với Babe Ruth và nói muốn ông ở cùng đội mình.",
+        "The Verge nhận định những phát biểu khác nhau đó chưa có nghĩa Trump từ bỏ Huang: theo bài viết, ông dường như vẫn thấy mình có điều để được lợi từ vị CEO này."
+      ],
+      "same_event_coverage_ids": [
+        "3370d602ea066bdf5e79"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Trump's response to Jensen Huang's testimony",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Donald Trump",
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Sau phiên điều trần của Jensen Huang, Trump nói chưa thấy điều gì mang tính hình sự",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "Readers get the 103 trades with no scale and without the Trump Organization's position.",
+            "fix": "Add that the trades were worth $27M–$97.5M and that the Trump Organization says a third party handles his investments (outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The outlet's sceptical reading of the testimony is missing, so Trump's satisfaction looks uncontested.",
+            "fix": "Note that The Verge said Huang's testimony suggested he either didn't know how Nvidia is run or was less than forthcoming (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline's 'chưa thấy' (not yet seen) is weaker than Trump's 'nothing criminal, certainly'.",
+            "fix": "Match the certainty of the quote; the 'for now' hedge in the source applies to Trump sticking by Huang (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "7d46e867b8cc620ece00fc6e5c5a63afb9eb91d5feee877fce9d1c91ce02471a",
+        "scored_at": "2026-12-04T19:09:01.269598+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "4cb4ede66b38966f9258",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-s-export-controls-face-scrutiny-after-testimony-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "524d651c0e4620d86297"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c4c79398702c9056249e",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-scrutiny-and-ai-spending-fears-rattle-tech-stocks-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2781963835dff8c73c37"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e2aff803000399d4fdca",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/04/2026/cryptography-breakthroughs-pose-another-china-threat",
+      "key_points": [
+        "Trong bài bình luận trên Semafor, tác giả cho biết phát hiện của Anthropic và OpenAI đang khiến giới công nghệ lo ngại về nguy cơ đối với hệ thống mã hóa bảo vệ gần như toàn bộ phần mềm.",
+        "Tác giả bài viết trên Semafor cho rằng đột phá về mật mã giờ phụ thuộc vào năng lực tính toán, trong đó khả năng tiếp cận chip AI và máy quang khắc của Trung Quốc là yếu tố liên quan.",
+        "Tác giả đặt ra giả định rằng nếu Trung Quốc phát triển được cách dùng AI phá mã hóa, tác động sẽ lớn hơn nguy cơ nước này có ngành chip hoàn toàn độc lập.",
+        "Tác giả bài viết trên Semafor cho rằng giữ năng lực tính toán ở Mỹ sẽ tạo lợi thế ngắn hạn và giúp nước này có thêm thời gian thích ứng với các nguy cơ mới; khả năng Trung Quốc dùng AI phá mã hóa vẫn là giả định trong bài."
+      ],
+      "same_event_coverage_ids": [
+        "65ce522e9091f276dbef"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI, encryption and chip exports to China",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Semafor liên hệ phát hiện của Anthropic và OpenAI về mã hóa với tranh luận xuất chip sang Trung Quốc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/04/2026/cryptography-breakthroughs-pose-another-china-threat"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 5.4,
+        "answers": {
+          "what": 6,
+          "why": 6,
+          "notable": 4,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The column's central claim, that the Nvidia hearing is really about this compute-export question, appears only in the headline.",
+            "fix": "State the hawk view versus Huang's view on China chip sales (outlet:p003) and the author's conclusion that this is what the hearing is about (outlet:p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "Readers don't learn that the discovery is a guarded national-security secret or that the industry responded publicly.",
+            "fix": "Add that the discovery is tightly guarded (outlet:p006), and add the AI companies' joint call to bring the post-quantum timeline forward with Cloudflare CEO Matthew Prince's warning (outlet:p009)."
+          },
+          {
+            "question": "why",
+            "problem": "The author's urgency, that Chinese firms are surely trying to copy the finding, is missing, and the closing line frames the threat as merely hypothetical.",
+            "fix": "Include the author's claim that Chinese firms are frantically trying to duplicate it (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f537c0a57315b8f88c361fba8df9f807523ab6fb6693d1435b661725dae123ac",
+        "scored_at": "2026-12-04T19:09:01.269670+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "54a7405cd5d7dd42bdb5",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "podcast",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-04/power-on-cto-andrew-bosworth-on-meta-s-muse-ai-driven-platform",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d66c50cd0201654f783f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0c179031d1f4d108a156",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6f94a08f37c6cc5fc926"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude jailbreak vulnerabilities",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "71995bc695be6e739042",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The available title concerns GitHub's open-source security, with no substantive AI subject shown.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.youtube.com/watch?v=2Y1eC1Tzp8I",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c4f983b5a2db7c180a78"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0b842debacb59ccb7a2b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "acb4a93036fe4cab599b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "173dc41b4f6961ff07dd",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Nvidia explains its tuning workflow and benchmark method; the excerpt identifies no dated release.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0065d03802be52597fbd"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "7279631f2205930935fa",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-s-crisis-of-faith-grows-over-ai-threat-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7506b0e8cb0d8103e639"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0f29110403f10a916c43",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-woes-revive-crisis-of-confidence-in-tech-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "54d7d45adc899e096357"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "05fba5f553ede4fa8e0c",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://cottageindustry.ai/p/victory-conditions",
+      "key_points": [
+        "Trong bài luận ví cuộc đua AI với trò chơi chiến thuật Civilization, tác giả cho rằng Anthropic và OpenAI dường như đang bỏ xa phần còn lại khi khả năng AI tự cải thiện xuất hiện. Tác giả phác sáu kết cục: hai phòng thí nghiệm thâu tóm doanh nghiệp khác, nhân viên tách ra lập công ty, quy định làm chậm AI, AI chững lại thành dịch vụ, hoặc siêu trí tuệ thân thiện hay hủy diệt.",
+        "Tác giả lý giải khoảng cách này bằng việc các phòng thí nghiệm dẫn đầu tiếp cận năng lực AI mà bên khác chưa có, ở mức giá bên khác không sánh được, rồi mở rộng sang nhiều dòng sản phẩm.",
+        "Trong kịch bản thâu tóm, tác giả nêu Claude Code được cung cấp rộng rãi từ tháng 5/2025 và nhận định 18 tháng sau, lập trình viên phần lớn không còn tự viết code. Ở kịch bản khác, tác giả hình dung cựu nhân viên Anthropic và OpenAI lập phòng thí nghiệm, công ty sản phẩm AI và đầu tư vào doanh nghiệp của nhau.",
+        "Tác giả cho rằng không công việc nào do con người làm là an toàn trước AI và lo cơ hội tránh bị bỏ lại trong biến động này đang thu hẹp. Dù vậy, tác giả nói AI càng có vẻ hiện thực thì diễn biến cuối cùng càng khó đoán."
+      ],
+      "same_event_coverage_ids": [
+        "55e396656aa2ce93cc74",
+        "d66ceeeb1baa555bd4de"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Competitive advantage of frontier AI labs",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bài luận hình dung sáu kịch bản khi Anthropic và OpenAI dường như bỏ xa phần còn lại",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://cottageindustry.ai/p/victory-conditions"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.4,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "'khi khả năng AI tự cải thiện xuất hiện' can be read as saying recursive self-improvement has already arrived.",
+            "fix": "Say that recursive self-improvement is 'on the horizon' (sắp tới / đang hiện ra phía trước), not already present (outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn about Anthropic's recent IPO. The author treats it as the culmination of this era and the first look at a frontier lab's financials.",
+            "fix": "Add a clause that the author sees Anthropic's IPO as the culmination of this era (outlet:p008, outlet:p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Domination scenario loses its supporting figure.",
+            "fix": "Optionally cite Exponential View's estimate that 92% of S&P value is intangibles, giving the labs much to take over (outlet:p013)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f3b229ce0c4c52db1af9f5d2b6fa53ebd622b443b105c646be748df1cf84b8c8",
+        "scored_at": "2026-12-04T19:12:30.174164+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "fc9031e273c2f4229853",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
+      "key_points": [
+        "Semafor dẫn người am hiểu sự việc cho biết Nvidia có thể lùi nộp báo cáo quý, dù trước đó giám đốc tài chính nói hãng dự kiến kịp hạn.",
+        "Semafor cho biết SEC yêu cầu doanh nghiệp nộp kết quả quý đã kiểm toán trong vòng 40 đến 45 ngày sau khi quý kết thúc; vài năm gần đây, Nvidia thường nộp báo cáo 10-Q cùng ngày công bố lợi nhuận.",
+        "Sau tin của Semafor, cổ phiếu Nvidia giảm 8,5%, kéo cổ phiếu các hãng chip khác và chỉ số Nasdaq đi xuống.",
+        "Semafor ghi nhận lo ngại Nvidia có thể phải sửa số liệu hoặc nội dung công bố, và một cuộc điều tra SEC được đưa tin có thể hé lộ thông tin mới."
+      ],
+      "same_event_coverage_ids": [
+        "97f617fc2ebf9a33ff33"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia's expected quarterly filing delay",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Semafor: Nvidia có thể lùi nộp báo cáo quý, cổ phiếu giảm 8,5% giữa lo ngại của nhà đầu tư",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The CFO's own explanation and response to the SEC probe are missing.",
+            "fix": "Add Kress's remark that the company needed more time to work through its risks, and that she declined to comment on the SEC probe but said Nvidia would always comply (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "Readers don't know the deadline date or how far along the filing is.",
+            "fix": "State the Dec. 4 SEC deadline and that advisers had not finalized the filing as of late last night (outlet:p002)."
+          },
+          {
+            "question": "why",
+            "problem": "The context of investor nervousness is missing.",
+            "fix": "Say that the reason for the delay could not be learned, and that investors are on edge after Huang's return and his testimony on Capitol Hill (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "dd3706cd61765608c0bb2496ffdaf88554f8f8bbbafe27821c6b3800a3e7281e",
+        "scored_at": "2026-12-04T19:09:01.269751+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9c15c44739073614acb3",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The repository page pitches the add-on's features and download without documenting a substantive release.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "72cdf220851f2593ca9c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "62484c4ad66351eb2be6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The repository text is a promotional API pitch with setup instructions and no reported launch.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a0290c367af2b3199e55"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "aff56ad120f4198e6832",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/04/2026/openai-revenue-concerns-drive-market-selloff",
+      "key_points": [
+        "Theo Bloomberg, Wall Street Journal đưa tin OpenAI đang thấp hơn mục tiêu doanh thu quý cuối năm; thông tin này kéo theo đợt giảm cổ phiếu AI trên toàn cầu.",
+        "Semafor cho biết cổ phiếu công nghệ giảm khi nhà đầu tư lo việc mở rộng hạ tầng AI có thể không tạo đủ doanh thu. Wall Street Journal, theo Semafor, còn nói nhu cầu dành cho mẫu AI mới nhất của OpenAI gây thất vọng.",
+        "Semafor nêu khoản vay 3,1 tỷ USD được Nvidia hậu thuẫn, được đưa tin đang gặp trở ngại khi tìm các bên cùng cho vay; các nhà phân tích cũng lo ngại dòng vốn luân chuyển qua lại trong ngành.",
+        "Bloomberg mô tả đợt giảm là phản ứng trước nỗi lo lợi ích kinh tế của AI có thể không như kỳ vọng. Semafor xem vướng mắc được đưa tin của khoản vay là tín hiệu cảnh báo tiềm tàng đối với loại nợ vốn được coi là an toàn."
+      ],
+      "same_event_coverage_ids": [
+        "03d801e3e032bfad1a0e",
+        "cc119535222b5a61dd99"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI revenue report and AI-stock selloff",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tin Wall Street Journal nói OpenAI dưới mục tiêu doanh thu quý cuối năm kéo cổ phiếu AI giảm toàn cầu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/04/2026/openai-revenue-concerns-drive-market-selloff"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn about the other signs of strain at OpenAI: The Information's report of accelerating cash burn and the FT's report of trouble closing an ongoing financing round.",
+            "fix": "Add one sentence saying that, according to Semafor, The Information reported OpenAI's cash burn is accelerating and the Financial Times reported it is having difficulty closing a financing round (outlet:p001)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The selloff is described only as worry that AI's payoff may fall short. The source's sharper framing, mounting concern that the AI bubble is bursting, is missing.",
+            "fix": "Say that Semafor links the selloff to growing fears that the AI bubble is bursting (outlet:p001)."
+          },
+          {
+            "question": "why",
+            "problem": "Paragraph 2 says investors are the ones worried. The source states the concern without saying whose it is.",
+            "fix": "Use a neutral phrasing such as 'do lo ngại' instead of naming investors, or tie the concern to analysts only where the source does (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "18a5c222801748fea1379eb412e89f1d166ea41fb4422b0a82668f99aa96a9c7",
+        "scored_at": "2026-12-04T19:09:01.269785+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
