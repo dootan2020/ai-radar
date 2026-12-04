@@ -1,0 +1,106 @@
+"""The lead carousel sits under "Hôm nay" and shows today's stories (owner, 04/12: "hiển thị tin cũ quá, có những tin
+2 ngày trước"). It takes stories dated within 24 hours by the clock the card prints; the owner's own picks at any age;
+and only when fewer than four fresh stories carry a photograph does it reach back, fresh ones first. "Chuyện lớn"
+still takes the big stories the carousel left."""
+import json
+import shutil
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+FOLDERS = (ROOT / "site", ROOT / "extension")
+
+HARNESS = """
+import {{ readFileSync }} from 'node:fs';
+const src = readFileSync({feed}, 'utf8');
+const grab = re => {{ const m = src.match(re); if (!m) throw new Error('missing ' + re); return m[0]; }};
+const code = [
+  grab(/const ms = [^\\n]*/),
+  grab(/const rankTime = [^\\n]*/),
+  grab(/const pinFirst = [^\\n]*/),
+  grab(/const pubTime = [^\\n]*/),
+  grab(/const LEAD = [^\\n]*/),
+  grab(/function chooseFront\\(\\) \\{{[\\s\\S]*?\\r?\\n\\}}\\r?\\n/),
+].join('\\n');
+const GEN = Date.parse('2026-12-04T05:00:00Z');
+const at = hours => new Date(GEN - hours * 36e5).toISOString();
+// score stands in for the importance ranking; photo for a photograph; event for "the same event".
+const mk = (id, hours, score, extra = {{}}) => ({{ id, published_at: at(hours), score, photo: true, event: id, ...extra }});
+const run = (stories, picks = [], big = []) => {{
+  const out = new Function('allStories', 'GEN', 'PICKS', 'bigSet', 'frontScore', 'hasPhoto', 'oneEvent',
+    code + '; return chooseFront();')(stories, GEN, new Map(picks.map(id => [id, {{}}])), new Set(big),
+    st => st.score, st => st.photo, (a, b) => a.event === b.event);
+  return {{ lead: out.lead.map(s => s.id), top: out.top.map(s => s.id) }};
+}};
+const old = [mk('old1', 50, 10), mk('old2', 55, 9), mk('old3', 60, 8)];
+const fresh = [mk('f1', 2, 4), mk('f2', 6, 3), mk('f3', 12, 2), mk('f4', 23, 1)];
+const out = {{
+  freshBeatOld: run([...old, ...fresh], [], ['old1', 'old2', 'old3']),
+  topUp: run([mk('old1', 60, 10), mk('mid1', 30, 1), mk('f1', 2, 4), mk('f2', 6, 3)]),
+  quietDay: run(old),
+  pick: run([...old, ...fresh], ['old3']),
+  noPhoto: run([...old, mk('f1', 2, 4, {{ photo: false }}), ...fresh.slice(1)]),
+  labelClock: run([...old, ...fresh.slice(0, 3), mk('late', 50, 20, {{ appeared_at: at(1) }})]),
+  sameEvent: run([...old, ...fresh, mk('f1b', 3, 5, {{ event: 'f1' }})]),
+  edge: run([mk('in', 24, 1), mk('out', 24.1, 9), mk('a', 1, 0.5), mk('b', 2, 0.4), mk('c', 3, 0.3)]),
+}};
+process.stdout.write(JSON.stringify(out));
+"""
+
+
+@unittest.skipUnless(shutil.which("node"), "Node required")
+class LeadCarouselFresh(unittest.TestCase):
+    def run_harness(self, folder):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "harness.mjs"
+            path.write_text(HARNESS.format(feed=json.dumps(str(folder / "feed.js"))), encoding="utf-8", newline="\n")
+            res = subprocess.run(["node", str(path)], capture_output=True, text=True, encoding="utf-8", timeout=60)
+        self.assertEqual(res.returncode, 0, res.stderr)
+        return json.loads(res.stdout)
+
+    def each(self):
+        for folder in FOLDERS:
+            yield folder.name, self.run_harness(folder)
+
+    def test_todays_stories_fill_the_carousel_before_stronger_older_ones(self):
+        for name, out in self.each():
+            self.assertEqual(out["freshBeatOld"]["lead"], ["f1", "f2", "f3", "f4"], name)
+
+    def test_big_stories_the_carousel_left_go_to_chuyen_lon(self):
+        for name, out in self.each():
+            self.assertEqual(out["freshBeatOld"]["top"][:3], ["old1", "old2", "old3"], name)
+
+    def test_a_short_day_is_topped_up_fresh_first_then_two_days_then_the_rest(self):
+        for name, out in self.each():
+            self.assertEqual(out["topUp"]["lead"], ["f1", "f2", "mid1", "old1"], name)
+
+    def test_a_day_without_news_still_has_a_carousel(self):
+        for name, out in self.each():
+            self.assertEqual(out["quietDay"]["lead"], ["old1", "old2", "old3"], name)
+
+    def test_the_owners_pick_leads_at_any_age(self):
+        for name, out in self.each():
+            self.assertEqual(out["pick"]["lead"], ["old3", "f1", "f2", "f3"], name)
+
+    def test_a_fresh_story_without_a_photograph_is_not_a_slide(self):
+        for name, out in self.each():
+            self.assertEqual(out["noPhoto"]["lead"], ["f2", "f3", "f4", "old1"], name)
+
+    def test_freshness_is_the_date_the_card_prints_not_the_arrival(self):
+        # "late" reached the site an hour ago but its card reads two days: it waits behind today's stories.
+        for name, out in self.each():
+            self.assertEqual(out["labelClock"]["lead"], ["f1", "f2", "f3", "late"], name)
+
+    def test_one_event_takes_one_slide(self):
+        for name, out in self.each():
+            self.assertEqual(out["sameEvent"]["lead"], ["f1b", "f2", "f3", "f4"], name)
+
+    def test_a_story_of_exactly_one_day_counts_and_one_just_past_it_waits(self):
+        for name, out in self.each():
+            self.assertEqual(out["edge"]["lead"], ["in", "a", "b", "c"], name)
+
+
+if __name__ == "__main__":
+    unittest.main()
