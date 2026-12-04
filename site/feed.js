@@ -1896,19 +1896,21 @@ let weatherCard = null, calendarCard = null;   // built once; the same elements 
    ago kept its slide until it left the 72-hour window. The owner's own picks are his choice at any age. When fewer than
    four such stories carry a photograph the carousel reaches back to LEAD.maxHours, then to the whole window, fresh
    ones first, so it is never short while the page has news.
-   "Chuyện lớn" keeps the big stories of the last two days (LEAD.maxHours; owner, 04/12: "tự quyết cho hợp lý"): once
-   the carousel took only today's stories, the list below it held four stories of 45 to 71 hours. The big ones of two
-   days come first, then other stories of those two days, and older ones only when the list would be short. */
+   "Chuyện lớn" and "Đáng chú ý" climb the same ladder (owner, 04/12: "tự quyết cho hợp lý"): today's stories, the
+   big ones first, then two days, then the window. Held to two days alone, three of the four rows still read "2 ngày
+   trước": the big set is the hottest stories, heat gathers over days, and on 04/12 two of its eleven were of the last
+   day while nine strong stories of that day stood outside the carousel. */
 const LEAD = { hours: 24, maxHours: 48 };
 function chooseFront() {
   const ranked = [...allStories].sort((a, b) => pinFirst(a, b) || frontScore(b) - frontScore(a) || rankTime(b) - rankTime(a));
   const lead = [], top = [];
   const distinct = (list, st) => !list.some(o => oneEvent(o, st));
   const within = hours => st => PICKS.has(st.id) || GEN - pubTime(st) <= hours * 36e5;
-  for (const pool of [ranked.filter(within(LEAD.hours)), ranked.filter(within(LEAD.maxHours)), ranked]) {
+  const pools = [ranked.filter(within(LEAD.hours)), ranked.filter(within(LEAD.maxHours)), ranked];
+  for (const pool of pools) {
     for (const st of pool) { if (lead.length >= 4) break; if (hasPhoto(st) && !lead.includes(st) && distinct(lead, st)) lead.push(st); }
   }
-  for (const pool of [ranked.filter(within(LEAD.maxHours)), ranked]) {
+  for (const pool of pools) {
     for (const st of [...pool.filter(st => bigSet.has(st.id)), ...pool]) { if (top.length >= 4) break; if (!top.includes(st) && distinct([...lead, ...top], st)) top.push(st); }
   }
   return { lead, top };
@@ -1919,6 +1921,15 @@ const bentoCols = () => Math.max(1, parseInt(getComputedStyle(document.documentE
 const NEWS_ROWS = 2;          // "Tin mới": two rows
 let FRONT = null;             // { notable, river, older: [{ key, list }], groups, sheets, drawn }
 
+/* "Đáng chú ý" is taken out of the river: a big story of today, else of two days, else any big one, else a wide one,
+   else the first. */
+function takeNotable(river) {
+  const fresh = hours => st => GEN - pubTime(st) <= hours * 36e5;
+  const wanted = [st => isBig(st) && fresh(LEAD.hours)(st), st => isBig(st) && fresh(LEAD.maxHours)(st), isBig, isWide];
+  let at = -1;
+  for (const want of wanted) { at = river.findIndex(want); if (at >= 0) break; }
+  return river.length ? river.splice(Math.max(at, 0), 1)[0] : null;
+}
 /* Who goes where. "Đáng chú ý" is the most notable story after the carousel, "Chuyện lớn" and "Vừa đăng"; the rest
    is the river, in the reader's order, that "Tin mới" and "Tin khác" share (frontNews). */
 function buildFront() {
@@ -1928,8 +1939,7 @@ function buildFront() {
   const fresh = D ? newestStories().list : [];
   fresh.forEach(st => used.add(st.id));
   const river = ordered(allStories.filter(st => !used.has(st.id)));
-  const ni = river.findIndex(st => isBig(st)), wi = ni >= 0 ? ni : river.findIndex(st => isWide(st));
-  const notable = river.length ? river.splice(Math.max(wi, 0), 1)[0] : null;
+  const notable = takeNotable(river);
   PLACED = new Set([...used, ...allStories.map(st => st.id)]);
   return { notable, river, older: olderGroups(olderItems()), groups: [], sheets: 0, drawn: 0 };
 }
