@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T05:34:22.597571+00:00",
-  "input_generated_at": "2026-12-04T04:47:06Z",
+  "generated_at": "2026-12-04T07:42:11.998480+00:00",
+  "input_generated_at": "2026-12-04T06:47:08Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -188453,10 +188453,10 @@
       "use_original_title": false,
       "source_url": "https://huggingface.co/blog/allenai/molmo3",
       "key_points": [
-        "Nhóm phát triển công bố Molmo 3 bản 4B và 8B, dòng mô hình xử lý hình ảnh và ngôn ngữ có trọng số, dữ liệu huấn luyện và mã nguồn mở. Trong đánh giá của nhóm, Molmo 3 dẫn các mô hình được kiểm tra ở bài kiểm tra chuẩn về trỏ điểm qua nhiều góc máy, cả dạng 2D và 3D.",
-        "Theo nhóm phát triển, mô hình mô tả ảnh chính xác vẫn có thể khó xác định vật thể ở xa bao nhiêu hoặc một điểm có hiện ra từ góc máy khác không; hạn chế này có thể ảnh hưởng đến robot, thực tế tăng cường và dựng lại cảnh 3D. Nhóm cho biết Molmo 3 có thể ước lượng khoảng cách, xác định hướng bề mặt và tìm cùng một điểm qua các góc máy.",
-        "Theo đánh giá của nhóm phát triển, Molmo 3 dẫn các mô hình được kiểm tra ở bài trỏ điểm đa góc nhìn 2D và 3D. Trên 2D MVP-Eval, bản 8B đạt 83,0 điểm đo vị trí và khả năng hiển thị của điểm, tính trung bình qua các nguồn dữ liệu; GPT-6 Astra đạt 68,2 và Gemini 4 Argon đạt 63,7.",
-        "Đánh giá của nhóm cho thấy Molmo 3 dẫn ở bài trỏ điểm đa góc nhìn, nhưng mô hình chuyên biệt vẫn có lợi thế ở tác vụ khác: trên bài phân vùng ảnh SACo/Gold, SAM 3 đạt 92,2 mIoU (mức trùng khớp trung bình của các vùng ảnh), còn Molmo 3 8B đạt 84,0."
+        "Nhóm phát triển phát hành Molmo 3 bản 4B và 8B cùng trọng số, dữ liệu huấn luyện và mã nguồn; dòng mô hình xử lý hình ảnh và ngôn ngữ này kết hợp hiểu hình học cảnh, định vị 3D và suy luận không gian.",
+        "Theo bài công bố của nhóm, mô hình mô tả ảnh chính xác vẫn có thể khó xác định khoảng cách hoặc một điểm có hiện ra từ góc máy khác; hạn chế này có thể ảnh hưởng ứng dụng robot, thực tế tăng cường và dựng lại cảnh 3D.",
+        "Trong đánh giá của nhóm, Molmo 3 vượt Gemini 4 Argon và GPT-6 Astra khi dự đoán độ sâu và hướng bề mặt tại một điểm, đồng thời dẫn các mô hình được kiểm tra trên bài trỏ điểm đa góc nhìn MVP-Eval 2D và 3D. Ở 3D MVP-Eval, bài kiểm tra chuẩn yêu cầu khoảng cách tới điểm nhìn thấy đúng trong hệ số 1,25, Molmo 3 8B đạt 66,6 điểm so với 12,3 của GPT-6 Astra, mô hình đóng tốt nhất được so sánh.",
+        "Nhóm phát triển nói bản phát hành, gồm 11 bộ dữ liệu và 11 bài kiểm tra mới, cung cấp tài nguyên để giới nghiên cứu tìm hiểu, điều chỉnh mô hình và đo tiến bộ về hiểu không gian. Kết quả dẫn đầu trên MVP-Eval không bao trùm mọi bài trỏ điểm qua nhiều góc máy: theo nhóm, trên CrossPoint, Molmo 3 8B đạt 90,1% so với 92,2% của Gemini 4 Argon."
       ],
       "same_event_coverage_ids": [
         "dc7690e0aa7ca7186465"
@@ -188470,7 +188470,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Molmo 3 8B đạt 83,0 điểm ở bài trỏ điểm đa góc nhìn 2D MVP-Eval, theo đánh giá của nhóm phát triển",
+      "editorial_headline_vi": "Nhóm phát triển phát hành Molmo 3 4B, 8B cùng dữ liệu, mã; bản 8B dẫn 3D MVP-Eval trong đánh giá của nhóm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -188485,34 +188485,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.1,
+        "value": 9.15,
         "answers": {
-          "what": 8,
-          "why": 10,
-          "notable": 8,
-          "meaning": 6
+          "what": 9,
+          "why": 9,
+          "notable": 10,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn what the open release is for: giving researchers models, data and code to study, customize and build on, plus 11 new datasets and 11 benchmarks.",
-            "fix": "Add one sentence on the release purpose and the new datasets and benchmarks (p007, p050)."
-          },
-          {
-            "question": "notable",
-            "problem": "The most striking gap is missing: on 3D MVP-Eval, Molmo 3 8B scores 66.6 vs 12.3 for the best closed model. Its lead over closed models on depth and normal prediction is also missing.",
-            "fix": "Add the 3D MVP-Eval figures and the depth and normal result (p038, p006)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader is not told that Molmo 3 trails Gemini 4 Argon on CrossPoint (90.1% vs 92.2%), another cross-view pointing benchmark. This makes 'leads multi-view pointing' sound broader than it is.",
-            "fix": "Limit the lead to the team's MVP-Eval benchmarks, or mention the CrossPoint result (p038)."
+            "problem": "The reader does not learn that specialist models still beat Molmo 3 on some tasks, so the model's lead looks broader than the source states.",
+            "fix": "Add that SAM 3 scores 92.2 mIoU against Molmo 3 8B's 84.0 on SACo/Gold, partly because SAM 3 is better at knowing when not to return a mask (p042)."
           },
           {
             "question": "what",
-            "problem": "The headline centres one benchmark score rather than the release of an open spatial-reasoning model family.",
-            "fix": "Lead the headline with the Molmo 3 open release and its spatial capabilities, and keep the score as support (p002)."
+            "problem": "The reader does not learn that Molmo 3 keeps Molmo 2's general image and video understanding.",
+            "fix": "State that the spatial abilities are added while Molmo 2's general image and video understanding is retained (p002)."
           }
         ],
         "writer_boats": [
@@ -188520,8 +188510,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0a7e66f6b4bb5f3b345bff9f2a4b105a04525d25a3ba10cbc81275487ed75963",
-        "scored_at": "2026-12-04T04:03:08.639294+00:00"
+        "prose_sha256": "6b53b8e107958309dc5eac467fcb70ca1fe5ce0ea07d1a379ffc1cfa7da62d0c",
+        "scored_at": "2026-12-04T07:37:12.404334+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -188600,10 +188590,10 @@
       "use_original_title": false,
       "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/energy-eyes-expanded-use-ai-agents-accelerate-scientific-research/417535/",
       "key_points": [
-        "Theo Darío Gil, Bộ Năng lượng Mỹ đã triển khai AI agent (công cụ AI điều phối các bước nghiên cứu) tại các phòng thí nghiệm quốc gia. Ông cho biết bộ đang hướng tới một mạng lưới rộng hơn và sẽ chia sẻ thêm về quy mô triển khai tại CES 2027.",
-        "Darío Gil kỳ vọng agent có thể điều phối các chiến dịch nghiên cứu và thí nghiệm dài, phức tạp mà bộ trước đây chưa thể thực hiện.",
-        "Theo Gil, agent tiếp nhận dữ liệu từ thí nghiệm vật lý và chia sẻ với cộng đồng khoa học; chúng cũng có quyền truy cập máy tính. Bộ Năng lượng Mỹ cũng công bố khoản tài trợ tối đa 20 triệu USD cho các dự án nghiên cứu và phát triển về AI, hạ tầng dữ liệu và mô hình tính toán.",
-        "Gil hình dung một “internet khoa học” vận hành bằng agent; theo ông, bộ và các phòng thí nghiệm đã phát hành bộ khung mã nguồn mở cho việc dùng agent trong nghiên cứu. Ông đánh giá agent sẽ là phần thiết yếu của quy trình nghiên cứu, còn khả năng điều phối các chiến dịch trước đây chưa thể thực hiện vẫn là điều ông kỳ vọng."
+        "Bộ Năng lượng Mỹ đã triển khai AI agent (công cụ AI xử lý các bước trong quy trình nghiên cứu) tại các phòng thí nghiệm quốc gia, theo Thứ trưởng phụ trách khoa học Darío Gil. Bộ đang tính mở rộng việc sử dụng agent để phối hợp nghiên cứu khoa học phức tạp giữa các phòng thí nghiệm.",
+        "Theo ông, agent truy cập máy tính, tiếp nhận dữ liệu từ thí nghiệm vật lý và chia sẻ với cộng đồng khoa học.",
+        "Bộ công bố tài trợ tối đa 20 triệu USD cho các dự án phát triển AI, hạ tầng dữ liệu và mô hình tính toán qua Genesis Mission Platform R&D Partnerships Program. Theo Gil, liên danh công tư có 70 đối tác, gồm Nvidia, cam kết 2,5 tỷ USD bằng công cụ AI và tài nguyên tính toán.",
+        "Gil nói bộ hình dung một mạng lưới khoa học kết nối bằng agent và cho rằng agent sẽ giữ vai trò thiết yếu trong quy trình nghiên cứu; đây vẫn là tầm nhìn của bộ."
       ],
       "same_event_coverage_ids": [
         "f86a06962fafab8dfe1d"
@@ -188619,7 +188609,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Darío Gil nói Bộ Năng lượng Mỹ đã triển khai AI agent tại các phòng thí nghiệm quốc gia",
+      "editorial_headline_vi": "Bộ Năng lượng Mỹ triển khai AI agent tại các phòng thí nghiệm, hướng tới mạng lưới nghiên cứu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -188632,34 +188622,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.1,
+        "value": 8.3,
         "answers": {
           "what": 8,
-          "why": 10,
-          "notable": 7,
+          "why": 8,
+          "notable": 9,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader is not told who Gil is or where he spoke.",
-            "fix": "Identify him as DOE under secretary for science and Genesis Mission director, speaking at Nvidia GTC in Washington, D.C. (p003)."
-          },
-          {
-            "question": "notable",
-            "problem": "The public-private consortium of 70 partners, including Nvidia, committing $2.5 billion is missing. So is the fact that the $20 million runs through the Genesis Mission Platform R&D Partnerships Program.",
-            "fix": "Add the consortium size and commitment, and name the funding program (p010, p011)."
-          },
-          {
             "question": "meaning",
-            "problem": "The last paragraph repeats the campaign expectation instead of giving Gil's view that this is just the beginning, with impact unthinkable a year ago.",
-            "fix": "Replace the repetition with his 'just the beginning' assessment (p009)."
+            "problem": "The reader does not learn that DOE and its labs are releasing open-source frameworks for agents in science, or that Gil calls this only the beginning.",
+            "fix": "Add that DOE, its labs and the Genesis Mission Platform team are releasing open-source frameworks for agents for science, and that Gil called it 'just the beginning' (p007, p009)."
           },
           {
-            "question": "notable",
-            "problem": "The source says open-source frameworks were released by the department, the labs and the Genesis Mission Platform team. The Vietnamese leaves out the platform team.",
-            "fix": "Include the Genesis Mission Platform team among the releasers (p007)."
+            "question": "what",
+            "problem": "The setting and some context are missing: Nvidia GTC in Washington, Gil's role as Genesis Mission director, and his promise to reveal the scale of deployment at CES 2027.",
+            "fix": "Add that Gil spoke at Nvidia GTC in Washington as Genesis Mission director and said DOE will show the scale of its agent deployment at CES 2027 next month (p003, p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The purpose is thinner than in the source. The source stresses campaigns of a duration and complexity that could not be run before.",
+            "fix": "Add Gil's point that agents let DOE run scientific and experimental campaigns of a duration and complexity not possible before (p005)."
           }
         ],
         "writer_boats": [
@@ -188667,8 +188652,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "5737966c3a66761c877e858252686721fa8f4d0e70d073eaff70d14425aa8580",
-        "scored_at": "2026-12-04T04:03:08.639357+00:00"
+        "prose_sha256": "38f29853d26584b299d8efc6b3fd761c490cb8ecef61eebc944ca3b5143f6f8e",
+        "scored_at": "2026-12-04T07:42:11.956512+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -188745,10 +188730,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
       "key_points": [
-        "Dew xuất hiện như một lựa chọn thay Arc, với AI agent (công cụ AI có thể thao tác trên trình duyệt) để tự động hóa công việc. The Browser Company sẽ đóng Arc vào cuối tháng này, theo TechCrunch.",
-        "Theo TechCrunch, Arc có các tính năng như không gian làm việc và tùy chỉnh trang nhưng không phát triển vượt nhóm người dùng trung thành; The Browser Company sẽ đóng trình duyệt này.",
-        "Dew cho phép xem trước liên kết trong cửa sổ nhỏ, mở hai website cạnh nhau và tìm kiếm riêng trên hơn 250 website, gồm YouTube. Agent có thể dùng trình duyệt thay người dùng hoặc hướng dẫn đổi cài đặt trên website; bản miễn phí có 500 credit AI mỗi tháng, còn gói từ 20 USD mỗi tháng có 2.000 credit.",
-        "TechCrunch nhận xét trình duyệt chuyên AI chưa thu hút đông đảo người dùng như kỳ vọng khi agent dùng máy tính và agent đa năng xuất hiện, nên chưa rõ những lựa chọn thay Arc như Dew có phát triển mạnh hay không. Dew hiện chạy trên Mac dùng Apple Silicon; theo website của hãng, Windows và Linux mới nằm trong lộ trình."
+        "Dew xuất hiện như lựa chọn thay Arc với không gian làm việc và AI agent (công cụ AI có thể thao tác trên trình duyệt); theo TechCrunch, The Browser Company sẽ đóng Arc trong tháng này. Dew do Mahyad Ghassemibouyaghchi, cựu đồng sáng lập kiêm CEO SigmaOS, phát triển; SigmaOS ngừng được phát triển vào cuối năm 2024.",
+        "TechCrunch cho biết Arc từng có không gian làm việc, tùy chỉnh trang và lịch trực tiếp nhưng không phát triển vượt nhóm người dùng trung thành.",
+        "AI agent của Dew có thể tìm thông tin, thao tác trình duyệt thay người dùng hoặc hướng dẫn đổi cài đặt trên website. Bản miễn phí có 500 credit AI mỗi tháng và cho phép tắt hẳn AI; gói từ 20 USD mỗi tháng có 2.000 credit, còn người dùng có thể gắn mô hình AI riêng để tiết kiệm credit.",
+        "TechCrunch nhận xét trình duyệt chuyên AI chưa thu hút đông đảo người dùng như kỳ vọng và triển vọng của các lựa chọn thay Arc vẫn chưa rõ, dù người thích kiểu trình duyệt này có thể chọn Dew, Zen hoặc sản phẩm khác. Dew hiện chạy trên Mac dùng Apple Silicon, còn Windows và Linux mới nằm trong lộ trình; công ty dự định mở mã nguồn Dew, trong khi Zen Browser đã là lựa chọn mã nguồn mở."
       ],
       "same_event_coverage_ids": [
         "c2b24a06c722e5bfbe55"
@@ -188764,7 +188749,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Arc sắp đóng cửa, Dew xuất hiện với AI agent và không gian làm việc tương tự",
+      "editorial_headline_vi": "Dew xuất hiện trước khi Arc đóng cửa trong tháng này, có AI agent và tùy chọn tắt AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -188777,34 +188762,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.85,
+        "value": 9.4,
         "answers": {
-          "what": 7,
-          "why": 9,
+          "what": 10,
+          "why": 10,
           "notable": 8,
-          "meaning": 8
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader does not learn who is behind Dew.",
-            "fix": "Add that Dew is built by Mahyad Ghassemibouyaghchi, former co-founder and CEO of the Y Combinator-backed SigmaOS browser, which stopped development by the end of 2024 (p002)."
-          },
-          {
-            "question": "what",
-            "problem": "'vào cuối tháng này' (at the end of this month) narrows the source's 'later this month'.",
-            "fix": "Use 'trong tháng này' or 'cuối tháng này hoặc sớm hơn' to match 'later this month' (p001)."
+            "question": "notable",
+            "problem": "The reader does not learn which Arc-style features Dew actually reproduces, though that is why it is called an Arc alternative.",
+            "fix": "Mention the sidebar, pinned sites, workspaces that can be assigned per app, link previews and split-tab view (p003, p004)."
           },
           {
             "question": "notable",
-            "problem": "Missing are the options to turn AI off entirely, bring your own models to save credits, and the plan to open-source the browser. These matter to an Arc user deciding whether to switch.",
-            "fix": "Add these points and note that Zen Browser is already an open-source Arc replacement (p008, p009)."
-          },
-          {
-            "question": "meaning",
-            "problem": "'nên' links AI browsers' weak uptake to the uncertainty about Arc alternatives as cause and effect, which the source does not state.",
-            "fix": "Present the two as separate observations, and add that fans of the style might choose Dew, Zen or others (p011)."
+            "problem": "Distinctive technical details are missing.",
+            "fix": "Add that Dew runs on WebKit and Chromium at the same time and has its own CLI and MCP for agents (p007)."
           }
         ],
         "writer_boats": [
@@ -188812,8 +188787,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8960149fd7468bd6ce0ac1a0bd7c72b75cd33ccbde490e65df8579bd138222d3",
-        "scored_at": "2026-12-04T04:03:08.639457+00:00"
+        "prose_sha256": "18457a56c48bdd222c9462f3aae6370c421488ddccf6d48e4858a0f04d5b41d9",
+        "scored_at": "2026-12-04T07:37:12.404382+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -190433,10 +190408,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
       "key_points": [
-        "Tại Ủy ban Ngân hàng Thượng viện, Jensen Huang nói ông ít biết Megaspeed, công ty của Alice Huang, và không biết Donald Trump cùng Bộ trưởng Thương mại Howard Lutnick đầu tư vào Nvidia. Sau buổi điều trần, Elizabeth Warren cáo buộc Huang nói dối Quốc hội; các nghị sĩ Cộng hòa Kennedy, Ricketts, Britt và Banks cũng chỉ trích ông.",
-        "Huang thừa nhận quan hệ với Alice tiếp diễn sau khi Megaspeed vào danh sách chặn của Nvidia; tác giả The Verge cho rằng lời khai của ông sẽ kéo theo điều tra thêm. Về việc không khai mối quan hệ này trong biểu mẫu an ninh, Huang nói các luật sư đã bảo ông có thể làm vậy.",
-        "Tim Teter, cố vấn pháp lý trưởng của Nvidia, khai với các ủy ban Hạ viện rằng Alice từng xin làm chuyên viên quan hệ với chính phủ Trung Quốc tại Nvidia, điều Huang không nêu ban đầu. Huang sau đó xác nhận lời khai của Teter và nói ông đã cân nhắc đề nghị vì Alice có một số ý tưởng hay.",
-        "Việc chất vấn Nvidia chưa khép lại: Thượng nghị sĩ Cộng hòa Tim Scott nói sẽ làm rõ liệu an ninh quốc gia có bị ảnh hưởng, còn Lutnick sắp điều trần và hội đồng quản trị Nvidia sẽ được yêu cầu điều trần. The Verge cho biết Warren nhiều khả năng lãnh đạo Ủy ban Ngân hàng từ tháng 1."
+        "The Verge nhận xét Jensen Huang tỏ ra biết rất ít về Nvidia và nơi chip của hãng được chuyển đến khi điều trần trước Ủy ban Ngân hàng Thượng viện. Sau phiên điều trần, Elizabeth Warren cáo buộc ông nói dối Quốc hội; các thượng nghị sĩ Cộng hòa Tim Scott, Pete Ricketts, Katie Britt và Jim Banks cũng chỉ trích ông.",
+        "Huang đặt câu hỏi liệu việc Trung Quốc có chip tiên tiến có khiến nước này phụ thuộc công nghệ Mỹ và tăng thu thuế cho Mỹ hay không. Tác giả The Verge cho rằng lập luận ấy cho thấy ông ít quan tâm các hạn chế đối với loại chip này vì an ninh quốc gia.",
+        "The Verge còn thuật lại rằng Huang nói ông không biết Donald Trump và Bộ trưởng Thương mại Howard Lutnick là nhà đầu tư Nvidia.",
+        "Theo The Verge, Huang và Nvidia còn đối mặt sức ép chất vấn: Lutnick sắp điều trần, hội đồng quản trị hãng sẽ được yêu cầu điều trần, còn Warren nhiều khả năng lãnh đạo Ủy ban Ngân hàng từ tháng 1. Tim Scott nói các nghị sĩ sẽ tìm hiểu liệu an ninh quốc gia có bị đe dọa hay không."
       ],
       "same_event_coverage_ids": [
         "afd437a854cb7a421888"
@@ -190454,7 +190429,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Sau lời khai của Jensen Huang, Warren cáo buộc ông nói dối Quốc hội; nghị sĩ hai đảng chất vấn",
+      "editorial_headline_vi": "Sau phiên điều trần, Warren cáo buộc Jensen Huang nói dối Quốc hội; Nvidia còn đối mặt thêm chất vấn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -190469,34 +190444,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.25,
+        "value": 5.55,
         "answers": {
           "what": 7,
-          "why": 6,
-          "notable": 8,
+          "why": 2,
+          "notable": 5,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "why",
-            "problem": "The reader is not told that the national-security issue is about Nvidia chips reaching China, or that Warren called Nvidia 'an ongoing threat to the United States'.",
-            "fix": "Add that Huang played down China getting advanced chips, and add Warren's 'ongoing threat' line (p007, p010)."
+            "problem": "The reader never learns what the hearing was about. The affair with Alice Huang, her company Megaspeed being on Nvidia's block list, and her absence from his security forms are all missing.",
+            "fix": "Add one sentence saying Huang admitted the affair with Alice Huang continued after her company Megaspeed was on Nvidia's block list (p015). Add that he did not list her on his security forms, saying lawyers told him that was fine (p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraph 2 makes Huang sound as if he were asking an open question. The source says he argued that China getting the chips is no big deal, using rhetorical questions.",
+            "fix": "Say Huang argued that China getting advanced chips is not a big problem because it makes China dependent on US technology and raises US tax revenue (p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The general counsel's testimony is missing: Alice Huang asked for a job at Nvidia, and Huang confirmed it, saying she 'had some good ideas'.",
+            "fix": "Add that General Counsel Tim Teter testified she sought a job as Nvidia's Chinese government relations specialist, and that Huang confirmed this (p013, p014)."
           },
           {
             "question": "what",
-            "problem": "The weight of Warren's accusation is lost: she said lying to Congress is 'a felony'.",
-            "fix": "State that Warren told MS Now that Huang 'demonstrably lied to Congress', which she noted is a felony (p010)."
-          },
-          {
-            "question": "what",
-            "problem": "The text reads as neutral news. The source is a sharply opinionated Verge column, and 'quan hệ' blurs that the source describes an affair.",
-            "fix": "Frame the piece as a Verge commentary and say the relationship was an affair (p001, p011, p015)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The author's core argument is missing: Huang had resigned and came back, and should have stayed out.",
-            "fix": "Add the author's view that resigning and staying resigned would have taken the heat off Nvidia (p009, p023)."
+            "problem": "Warren's accusation is weaker than in the source. She said lying to Congress is a felony and called Nvidia 'an ongoing threat to the United States'.",
+            "fix": "Add that Warren said Huang 'demonstrably lied to Congress', which is a felony, and called Nvidia an ongoing threat (p010)."
           }
         ],
         "writer_boats": [
@@ -190504,8 +190479,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "9b8d2ec2d6ea3f494e63158133d73fd0fdc189618fbef2adf2bc993102197812",
-        "scored_at": "2026-12-04T05:34:22.578848+00:00"
+        "prose_sha256": "7be964a80e6b22aa711f239505c111d6c3fcb274a0dc4879578dddbabf76c283",
+        "scored_at": "2026-12-04T07:42:11.956374+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -190774,10 +190749,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/03/2026/nvidia-furor-set-to-consume-the-democratic-congress",
       "key_points": [
-        "Ủy ban Ngân hàng Thượng viện Mỹ cho phép Chủ tịch Tim Scott triệu tập Bộ trưởng Thương mại Howard Lutnick nếu ông không dự phiên điều trần đã được lên lịch. Các nghị sĩ đang điều tra dòng công nghệ AI từ Mỹ sang Trung Quốc và mối quan hệ mà Jensen Huang thừa nhận với một người bị cáo buộc là gián điệp Trung Quốc.",
-        "Semafor nhận xét phe Dân chủ xem vụ Nvidia là cơ hội được cả hai đảng ủng hộ để cứng rắn hơn với Trung Quốc và gắn Tổng thống Donald Trump với hành vi tư lợi của các lãnh đạo công nghệ không được lòng công chúng.",
-        "Các thượng nghị sĩ còn nêu khả năng mời hội đồng quản trị Nvidia, Bộ trưởng Tài chính Scott Bessent và Ngoại trưởng Marco Rubio. Nghị sĩ Dân chủ Gregory Meeks nói cuộc điều tra sẽ tiếp tục ở khóa Quốc hội tới và các phiên điều trần khi đó sẽ công khai; Semafor cho biết nhiều nghị sĩ Cộng hòa cũng muốn gây sức ép với Nvidia.",
-        "Semafor nhận định cuộc điều tra có thể kéo dài nếu chính quyền và Nvidia không hợp tác; Huang nói chưa cơ quan nào phỏng vấn ông hoặc yêu cầu ông giữ hồ sơ. Thượng nghị sĩ Mike Rounds cho rằng việc làm được trước khi kỳ họp hiện tại kết thúc sẽ đặt nền cho năm tới, trong khi cuộc điều tra phải cạnh tranh với các ưu tiên giám sát khác."
+        "Cuộc điều tra Nvidia đang mở rộng ở hai viện Mỹ: các nghị sĩ lên danh sách người có thể bị triệu tập, chuẩn bị điều trần và yêu cầu tài liệu về dòng công nghệ AI sang Trung Quốc. Semafor dự báo vụ việc, bao gồm mối quan hệ Jensen Huang thừa nhận với một người bị cáo buộc là gián điệp Trung Quốc, sẽ chiếm nhiều tháng đầu của phe Dân chủ tại Quốc hội khóa tới.",
+        "Semafor nhận xét vụ việc mở cơ hội cho hai đảng cứng rắn hơn với Trung Quốc và cho phe Dân chủ gắn Tổng thống Donald Trump với hành vi tư lợi của giới lãnh đạo công nghệ.",
+        "Ủy ban Ngân hàng Thượng viện trao quyền cho Chủ tịch Tim Scott triệu tập Bộ trưởng Thương mại Howard Lutnick nếu ông không đến điều trần. Thượng nghị sĩ Pete Ricketts đề nghị triệu tập các thành viên hội đồng quản trị Nvidia; phe Dân chủ cũng hứa mở phiên điều trần công khai tại Hạ viện với Huang và Lutnick.",
+        "Semafor ghi nhận các nghị sĩ tỏ ra dè dặt với việc đưa hạn chế xuất khẩu chip sang Trung Quốc vào dự luật quốc phòng năm nay; thượng nghị sĩ Ruben Gallego nói Nhà Trắng phản đối các dự luật kiểm soát xuất khẩu đó. Semafor lưu ý sự quan tâm của phe Cộng hòa có thể giảm và làm cuộc điều tra mất đà; thượng nghị sĩ Chris Van Hollen nói kết quả vẫn còn bỏ ngỏ."
       ],
       "same_event_coverage_ids": [
         "007e212985c12b1c2a15"
@@ -190797,7 +190772,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Thượng viện Mỹ cho phép triệu tập bộ trưởng nếu vắng điều trần về vụ chip Nvidia sang Trung Quốc",
+      "editorial_headline_vi": "Điều tra Nvidia về chip AI sang Trung Quốc mở rộng, dự kiến chiếm nhiều tháng đầu Quốc hội Mỹ khóa tới",
       "summary_sources": [
         {
           "id": "outlet",
@@ -190810,40 +190785,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.9,
+        "value": 8.25,
         "answers": {
-          "what": 6,
+          "what": 9,
           "why": 9,
-          "notable": 7,
+          "notable": 8,
           "meaning": 6
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "Thượng viện Mỹ cho phép triệu tập bộ trưởng",
-            "explanation": "The full Senate did not authorize anything. The Senate Banking Committee authorized its chair, Tim Scott, to subpoena Commerce Secretary Lutnick if he does not appear (outlet:p008)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The headline and lead present the Lutnick subpoena authorization as the story. The source's main point is that the Nvidia/China chip probe is widening and set to consume the next Congress's first months.",
-            "fix": "Lead with the probe expanding into next year: subpoena targets, hearing plans and document requests in both chambers. Keep the Lutnick subpoena as a supporting detail (outlet:p002-p005, p008)."
-          },
-          {
-            "question": "what",
-            "problem": "The headline credits the whole Senate with the authorization.",
-            "fix": "Say the Senate Banking Committee authorized Chair Tim Scott to subpoena Lutnick, who is slated to testify Dec. 17 (outlet:p008)."
+            "question": "meaning",
+            "problem": "The reader misses that lawmakers expect a long probe and that Trump now accepts it must run its course.",
+            "fix": "Add Ricketts' 'This is going to be a long investigation' and Trump's acknowledgment that Congress' investigation must run its course (p007, p019)."
           },
           {
             "question": "meaning",
-            "problem": "The reader doesn't learn that momentum may fade or that export curbs are unlikely in this year's defense bill.",
-            "fix": "Add Van Hollen's 'jury is still out' on Republican interest (outlet:p025-p026). Add that lawmakers threw cold water on adding chip export limits to the NDAA because of White House opposition (outlet:p012-p013)."
+            "problem": "The piece's conclusion that the bipartisan anger made this hearing unusual is missing.",
+            "fix": "Add that, unlike past hearings with tech CEOs, Republicans and Democrats were united and almost none accepted Huang's professed lack of knowledge (p029)."
           },
           {
             "question": "notable",
-            "problem": "Who is pushing for which witnesses is lost.",
-            "fix": "Name Ricketts as the senator who requested subpoenas for Nvidia's board. Note that Democrats plan public House hearings with Huang and Lutnick and want testimony from Kessler and Teter (outlet:p007-p009)."
+            "problem": "Who else might be summoned, and the sign that cooperation is lacking, are left out.",
+            "fix": "Mention that senators floated summoning Bessent and Rubio, and that Huang told Warren no agency had interviewed him or told him to preserve records (p004, p020)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The possible fading of Republican interest is credited to Semafor alone.",
+            "fix": "Say that Van Hollen did not rule out Republican interest fading, and that Semafor notes this could cost the probe momentum (p025)."
           }
         ],
         "writer_boats": [
@@ -190851,8 +190820,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "4e3ea444f769ce688e9baf6532c79c929050e2352c4136755a79bd37ec7e364d",
-        "scored_at": "2026-12-04T05:26:55.109900+00:00"
+        "prose_sha256": "1227259e2a38cb1eb474ff76fb1f74f4c863cea8365fc92ecc9d5bf2dc325ea6",
+        "scored_at": "2026-12-04T07:37:12.404226+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -191014,10 +190983,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/03/2026/nvidia-ceos-testimony-raises-new-timeline-questions-about-chip-diversion",
       "key_points": [
-        "Tại phiên điều trần trước các thượng nghị sĩ, CEO Jensen Huang khai Nvidia đã điều tra nghi vấn Megaspeed chuyển chip sang Trung Quốc và nội bộ không tìm thấy bằng chứng xác nhận cáo buộc, nhưng vẫn ngừng giao chip cho khách hàng này từ tháng 6/2025. Ông nói mình biết Bộ Thương mại Mỹ điều tra Megaspeed về khả năng vi phạm kiểm soát xuất khẩu từ năm 2024.",
-        "Huang cho biết nhân viên Nvidia đã đến các trung tâm dữ liệu ở Malaysia để kiểm tra, nhưng báo cáo lại rằng họ không tìm thấy bằng chứng xác nhận cáo buộc chuyển chip.",
-        "Ông khai mối quan hệ bắt đầu cuối năm 2024 và kéo dài đến cuối năm 2025 hoặc đầu năm 2026; Alice Huang khi đó là lãnh đạo của Megaspeed.",
-        "Semafor nhận xét lời khai của Huang không thuyết phục được nhiều nghị sĩ thuộc cả hai đảng; chỉ hai nghị sĩ Cộng hòa trong ủy ban duy trì cách chất vấn hoàn toàn tích cực. Huang thừa nhận mình chưa đủ thận trọng với kiểm soát xuất khẩu và vai trò của Nvidia đối với an ninh quốc gia, sau khi thay đổi quan điểm trước đó rằng không có bằng chứng chip bị chuyển hướng."
+        "Jensen Huang, CEO Nvidia, khai trước các thượng nghị sĩ rằng ông có quan hệ tình cảm với Alice Huang, người bị nghi là gián điệp Trung Quốc và khi ấy là lãnh đạo tại khách hàng Megaspeed, từ cuối năm 2024 đến cuối năm 2025 hoặc đầu năm nay. Ông nói đã biết Bộ Thương mại Mỹ điều tra Megaspeed về khả năng vi phạm kiểm soát xuất khẩu từ năm 2024; theo lời ông, Nvidia cũng điều tra nội bộ nghi vấn chuyển chip sang Trung Quốc và chặn Megaspeed mua chip vào tháng 6/2025.",
+        "Huang cho biết nhóm Nvidia đã đến các trung tâm dữ liệu ở Malaysia và báo cáo không có bằng chứng xác nhận cáo buộc chuyển chip, dù hãng vẫn chặn Megaspeed mua chip.",
+        "Huang nói ông chưa từng bàn với Alice Huang về lệnh chặn Megaspeed dù họ đang có quan hệ lúc đó.",
+        "Thượng nghị sĩ Kevin Cramer nói đây là vấn đề an ninh quốc gia và sự dễ bị tổn thương của Huang; ông hỏi liệu Alice Huang có nắm bí mật nào về Huang. Semafor cho biết các thượng nghị sĩ khó hiểu trước lời khai của Huang rằng ông không nắm quyết định chặn giao chip này."
       ],
       "same_event_coverage_ids": [
         "7f5138130b8854841558"
@@ -191036,7 +191005,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "CEO Nvidia khai biết cuộc điều tra Megaspeed từ năm 2024, trước lệnh ngừng giao chip giữa năm 2025",
+      "editorial_headline_vi": "CEO Nvidia khai quan hệ tình cảm với người bị nghi là gián điệp Trung Quốc khi hãng chặn chip Megaspeed",
       "summary_sources": [
         {
           "id": "outlet",
@@ -191049,45 +191018,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 5.55,
+        "value": 5.85,
         "answers": {
           "what": 6,
           "why": 3,
-          "notable": 6,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 5
         },
-        "hard_errors": [
-          {
-            "kind": "number",
-            "summary_text": "đầu năm 2026",
-            "explanation": "The source says the relationship lasted 'until late 2025 or early this year' (outlet:p003). It does not give the year 2026; the writer computed it from 'this year'."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The reader is never told that the relationship was a romantic affair or that Alice Huang is an alleged Chinese spy. 'Mối quan hệ' appears with no explanation, so the main reason for the hearing's stakes is missing.",
-            "fix": "Say Huang testified to a romantic affair with Alice Huang, an alleged Chinese spy who was then an executive at Nvidia customer Megaspeed (outlet:p003)."
+            "problem": "The reader never learns that Huang now acknowledges the chip diversion and reversed his earlier position that no evidence of it existed.",
+            "fix": "State that Huang now acknowledges the chip diversion, which he had previously denied, and that he changed his view under questioning first from House members and then from senators (p002, p014)."
           },
           {
             "question": "why",
-            "problem": "The no-ship decision has no stated cause or decision-maker, so the contradiction looks unexplained.",
-            "fix": "Add that general counsel Tim Teter imposed the block, citing an impression that Megaspeed did not want Nvidia to look at some boxes, and that Huang said he learned of it afterwards (outlet:p007)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader misses Huang's claim that he never discussed the ban with Alice Huang while they were together. This is the claim senators found hard to believe.",
-            "fix": "Add that he said he never discussed the Megaspeed ban with her, and that senators were confounded by his claim to have been out of the loop (outlet:p007-p008)."
+            "problem": "The Vietnamese gives no reason for the no-ship block, so the block looks unexplained next to the finding of no evidence.",
+            "fix": "Add that general counsel Tim Teter imposed the block, citing an impression that Megaspeed did not want Nvidia to inspect some of the boxes, and that Huang learned of it only afterwards (p007)."
           },
           {
             "question": "meaning",
-            "problem": "The national-security vulnerability framing from senators is missing.",
-            "fix": "Add Sen. Cramer's point that this is about national security and Huang's vulnerability, including what secrets Alice Huang may hold about him (outlet:p009)."
+            "problem": "Huang's admission and the senators' broader skepticism are missing.",
+            "fix": "Include Huang's admission that Nvidia was not careful enough ('We have to step up and do more'), and that senators doubted his claim that Alice Huang was only 'boasting' about their closeness (p013, p015)."
           },
           {
-            "question": "what",
-            "problem": "The year 2026 is computed, not stated.",
-            "fix": "Use 'cuối năm 2025 hoặc đầu năm nay' to match the source (outlet:p003)."
+            "question": "notable",
+            "problem": "The reader does not learn that Alice Huang later sought a China-focused government-relations job at Nvidia, or that Huang passed her ideas on inside the company.",
+            "fix": "Briefly mention that after the relationship ended, Alice Huang sought a China-focused government-relations job at Nvidia, which she did not get, and that Huang shared her ideas internally (p017)."
           }
         ],
         "writer_boats": [
@@ -191095,8 +191053,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "3d681b802514d4f98a838031e0744c0ee912b77ba01db88e852dad49b0c66f02",
-        "scored_at": "2026-12-04T05:26:55.109930+00:00"
+        "prose_sha256": "2df40ea25578fbb5607678f14229e6ffc0b29130bec3687823b02b750d51bdc6",
+        "scored_at": "2026-12-04T07:37:12.404281+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -191178,10 +191136,10 @@
       "use_original_title": false,
       "source_url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
       "key_points": [
-        "Bitcoin xuống mức thấp nhất trong hơn hai năm hôm thứ Năm sau cảnh báo của Cơ quan An ninh Quốc gia Mỹ (NSA) về các phát hiện từ công ty AI; đầu giờ chiều, giá khoảng 51.600 USD mỗi đồng, giảm khoảng 12% trong 24 giờ. Ether cũng giảm khoảng 7%, xuống khoảng 1.545 USD.",
-        "NSA nói các phát hiện này, cùng lo ngại lâu nay về máy tính lượng tử, đặt ra mối đe dọa đáng kể với một số hệ thống mật mã bảo vệ thông tin nhạy cảm. Matthew Prince, CEO Cloudflare, cho rằng người dùng nên giả định hệ thống dùng RSA hoặc mật mã đường cong elliptic bị ảnh hưởng; Bitcoin và Ethereum dùng phương pháp sau để ký giao dịch.",
-        "Dữ liệu CoinGlass cho thấy hơn 1 tỷ USD các vị thế dùng đòn bẩy đặt cược giá tăng bị đóng cưỡng bức trong bốn giờ sáng thứ Năm.",
-        "Euronews cho biết RSA và mật mã đường cong elliptic còn giúp bảo vệ ngân hàng trực tuyến và thanh toán thẻ. Tuy nhiên, theo đánh giá chung của NSA, Văn phòng Giám đốc An ninh mạng Quốc gia Nhà Trắng và CISA, các tiến bộ này chưa gây ra mối đe dọa tức thời, trên diện rộng với hệ mật mã đó; Euronews cũng cho biết chưa có vụ tấn công như vậy được công bố."
+        "Bitcoin xuống thấp nhất hơn hai năm hôm thứ Năm sau cảnh báo của NSA; đầu giờ chiều, giá quanh 51.600 USD, giảm khoảng 12% trong 24 giờ. Ether giảm khoảng 7% xuống gần 1.545 USD; CoinGlass ghi nhận hơn 1 tỷ USD vị thế đòn bẩy cược giá tăng bị đóng cưỡng bức trong bốn giờ sáng thứ Năm.",
+        "NSA nói các phát hiện từ công ty AI, cùng lo ngại lâu nay về máy tính lượng tử, đe dọa đáng kể một số hệ mật mã bảo vệ thông tin nhạy cảm. Bitcoin và Ethereum dùng mật mã đường cong elliptic để ký giao dịch; Euronews ghi nhận đà giảm của Bitcoin cũng diễn ra khi giới giao dịch đặt cược Mỹ tăng lãi suất tháng 12.",
+        "Matthew Prince, CEO công ty an ninh mạng Cloudflare, cho rằng người dùng nên giả định mọi thứ dùng RSA hoặc mật mã đường cong elliptic đều bị ảnh hưởng.",
+        "Nguy cơ liên quan cả ngân hàng trực tuyến và thanh toán thẻ, theo Euronews, vì các dịch vụ này cũng dùng RSA và mật mã đường cong elliptic; NSA cảnh báo đối thủ đang thu thập dữ liệu mã hóa để giải mã về sau. Tuy nhiên, NSA, Nhà Trắng và CISA đánh giá những tiến bộ này chưa đe dọa tức thời, trên diện rộng các hệ mật mã đó; Euronews cho biết chưa có cuộc tấn công như vậy được công bố."
       ],
       "same_event_coverage_ids": [
         "32ac92a82dbb7e45a2de"
@@ -191197,7 +191155,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bitcoin xuống mức thấp nhất hơn hai năm sau cảnh báo NSA, dù chưa có vụ tấn công nào được công bố",
+      "editorial_headline_vi": "Bitcoin xuống thấp nhất hơn hai năm sau cảnh báo NSA, nhưng chưa có vụ tấn công nào được công bố",
       "summary_sources": [
         {
           "id": "outlet",
@@ -191210,29 +191168,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.55,
+        "value": 8.45,
         "answers": {
-          "what": 10,
-          "why": 8,
+          "what": 9,
+          "why": 10,
           "notable": 8,
-          "meaning": 7
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader never learns the practical response: the NSA told national-security system operators to 'immediately accelerate' the move to post-quantum cryptography, and the guidance urges adopting NIST standards, backed by Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others.",
-            "fix": "Add one sentence on the post-quantum migration call and the industry backing (p010, p012, p013)."
-          },
-          {
-            "question": "why",
-            "problem": "The fall is credited only to the NSA warning, but the source also ties the slide to bets on a December US rate hike.",
-            "fix": "Mention the rate-hike bets as a concurrent factor (p026)."
+            "problem": "The reader is not told what authorities want done. The NSA ordered an immediate, accelerated move to post-quantum cryptography, and eight major companies backed the guidance.",
+            "fix": "Add that the NSA told national security system operators to 'immediately accelerate' the switch to post-quantum cryptography (p010). Add that Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the guidance, which urges adopting the NIST standards (p012, p013)."
           },
           {
             "question": "notable",
-            "problem": "Prince's urgency ('no longer a drill', 'we have time before any potential techniques are released') and the 17-year-old wallets moving coins are missing.",
-            "fix": "Add Prince's 'no longer a drill' line with its caveat (p017), and optionally the dormant-wallet moves with the source's hedge that they do not prove an attack (p024-p025)."
+            "problem": "The Vietnamese leaves out Prince's message that the matter is serious, and the hedge that comes with it.",
+            "fix": "Add Prince's words: 'it's a big deal', 'this is no longer a drill', but 'we have time before any potential techniques are released' (p015, p017)."
+          },
+          {
+            "question": "notable",
+            "problem": "The dormant-wallet transfers are missing. They are a concrete sign that raised suspicion, though the source says they do not prove an attack.",
+            "fix": "Add that at least four wallets untouched for about 17 years each moved 50 BTC to newer address formats. Keep the caveat that this does not establish an attack (p024, p025)."
           }
         ],
         "writer_boats": [
@@ -191240,8 +191198,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "cbb5571670b942a2db4dffd93ee20ca73e22a223f3b6abc9b9cb783612263c3c",
-        "scored_at": "2026-12-04T05:26:55.109959+00:00"
+        "prose_sha256": "87cbe372f02686c8ebedb6c9d2c8f8164cec5897f1fdcfd060ebb54e08ba8999",
+        "scored_at": "2026-12-04T07:42:11.956459+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -192751,6 +192709,1098 @@
       "subject": "Dream-Folding-Bench",
       "video_labels": {
         "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "6c5e2f6de5d06f5ea624",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261204005500320",
+      "key_points": [
+        "Samsung received South Korea's $200 billion Export Tower award after exporting $200.9 billion during July 2025–June 2026.",
+        "The Korea International Trade Association attributed the milestone partly to high-value AI server memory products, including HBM4."
+      ],
+      "same_event_coverage_ids": [
+        "25fc13335ce60ffaaee6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Samsung Electronics AI memory exports",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "6bebba56c2e6b1c535a3",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The card concerns broad emerging-market stocks and US economic data; AI doubts are one contributing factor.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a67f1a87b26a254a749b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8fb5214aea0787e4d0ad",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/cognition-raises-3-bn-at-78-bn-valuation-as-revenue-run-rate-crosses-14-bn",
+      "key_points": [
+        "Cognition raised more than $3 billion at a reported $78 billion valuation.",
+        "The company said its revenue run rate exceeded $1.4 billion, up from nearly $900 million in September.",
+        "Cognition said daily merged pull requests generated through Devin rose 95% since its September funding round."
+      ],
+      "same_event_coverage_ids": [
+        "1631050d345f3ced95e8",
+        "4a6b9b96eaddeb387dc2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cognition funding",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "3163edde5fe82f08f4a1",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/google-launches-medgemma-2-adds-tool-calling-capabilities-for-healthcare-ai-applications",
+      "key_points": [
+        "Google ra mắt MedGemma 2, mô hình AI mở trọng số cho nhà phát triển ứng dụng y tế, có thể gọi công cụ bên ngoài và dựa câu trả lời vào tài liệu được cung cấp. Mô hình có thể tạo truy vấn để lấy hồ sơ bệnh nhân, tạo mã tính điểm lâm sàng và trích dẫn đoạn tài liệu y khoa liên quan để nhân viên y tế kiểm tra.",
+        "MedGemma 2 xử lý nhiều bước bằng lời gọi hàm có cấu trúc: nhà phát triển có thể điều chỉnh mô hình để nhận biết lúc cần thêm thông tin, gọi công cụ rồi xử lý kết quả. Các bản MedGemma trước đó chỉ hỗ trợ hỏi đáp; MedGemma 2 còn có thể trích dẫn hướng dẫn của cơ sở y tế và tài liệu nghiên cứu được đưa vào làm nguồn tham chiếu.",
+        "Nhà phát triển có thể truy cập mô hình qua Hugging Face Transformers, vLLM, Ollama, Unsloth, llama.cpp hoặc MLX; khách hàng Google Cloud còn có thể dùng Model Garden để đánh giá và tinh chỉnh mô hình trong môi trường đám mây riêng của họ.",
+        "Google nói mô hình hỗ trợ xây dựng ứng dụng y tế, nhưng nhà phát triển vẫn chịu trách nhiệm lâm sàng và tuân thủ quy định khi triển khai."
+      ],
+      "same_event_coverage_ids": [
+        "33e5316d5529bd5307c4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google MedGemma 2",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google ra mắt MedGemma 2; bản E4B cần khoảng 4–5GB bộ nhớ và có thể chạy trên Android, iOS",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/google-launches-medgemma-2-adds-tool-calling-capabilities-for-healthcare-ai-applications"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 5,
+          "meaning": 8
+        },
+        "hard_errors": [
+          {
+            "kind": "number",
+            "summary_text": "bản E4B cần khoảng 4–5GB bộ nhớ và có thể chạy trên Android, iOS",
+            "explanation": "The source says the E4B model needs about 18GB at 16-bit precision and runs on a 24GB GPU (outlet:p018). Only a separately released mixed-precision version of E4B needs about 4–5GB and runs on Android/iOS via LiteRT-LM (outlet:p019). The headline gives the mixed-precision figure to E4B itself."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The headline gives the 4–5GB figure and Android/iOS support to E4B in general, so a reader thinks the standard E4B is that light.",
+            "fix": "Say it is the mixed-precision version of E4B that needs about 4–5GB and runs on Android/iOS via LiteRT-LM; standard E4B needs about 18GB at 16-bit (outlet:p018, p019)."
+          },
+          {
+            "question": "notable",
+            "problem": "The body never explains the two variants or the Gemma 4 base, so 'E4B' in the headline has no context.",
+            "fix": "Add that MedGemma 2 is built on Gemma 4 and comes as a 26B MoE model (4B parameters active per token, about 58GB, one 80GB GPU such as an H100/A100) and a 4B E4B model for mobile and edge (outlet:p009, p018)."
+          },
+          {
+            "question": "notable",
+            "problem": "The adoption figures for the earlier MedGemma are missing.",
+            "fix": "Mention that MedGemma launched in 2025 and that more than 60,000 unique users have downloaded the earlier models more than 10 million times (outlet:p011)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The range of deployment environments is left out.",
+            "fix": "Add that the models can be deployed on hospital servers, private clouds, mobile devices and offline workstations (outlet:p017)."
+          },
+          {
+            "question": "what",
+            "problem": "The query example is generic.",
+            "fix": "Specify that it generates SQL and FHIR queries to pull data from electronic health records, and Python code that developers run in an isolated environment (outlet:p014, p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2000705b875951e2eb55556160e9602351371eeca537ffbd9d3c6697fd2468a0",
+        "scored_at": "2026-12-04T07:21:11.106230+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b8b47aac56cfef219794",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/what-jensen-huang-and-nvidia-said-about-megaspeed-a-timeline",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "820dd1958252b3fbcc46"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5d46cf2d87d02f903b20",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety",
+      "key_points": [
+        "DeepSeek published a three-tier safety framework with stricter guardrails for more capable models.",
+        "The framework allows DeepSeek to withhold cutting-edge models from open-weight release."
+      ],
+      "same_event_coverage_ids": [
+        "3b9a896a1e82fbb3be06"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek model release policy",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "a085f5cf4dc66d0c5139",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
+      "key_points": [
+        "Huang's prepared Senate remarks omitted an earlier warning that US export controls could strengthen Huawei.",
+        "The prepared remarks also omitted his earlier comparison between competition in AI infrastructure and competition over 5G."
+      ],
+      "same_event_coverage_ids": [
+        "24182e0992706fa2020f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jensen Huang's Senate remarks on AI chip export controls",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "c13f5d749b58d7bfcbf3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://mistral.ai/news/mistral-crash-dynamics",
+      "key_points": [
+        "Mistral công bố bản xem trước Crashtral, mô hình dự báo trong vài giây cách kết cấu xe biến dạng khi va chạm trực diện. Hãng cho biết sẽ phát hành trọng số mô hình trên Hugging Face vào tháng 1/2027.",
+        "Theo Mistral, Crashtral đáp ứng nhu cầu của ngành về một mô hình vật lý va chạm dùng chung mà các hãng xe có thể đánh giá và điều chỉnh theo thiết kế, dữ liệu riêng. Để thử nghiệm, hãng dùng hơn 40.000 mô phỏng va chạm toàn xe thuộc tám thiết kế, rồi so Crashtral với tám mô hình chuyên biệt được huấn luyện bằng cùng tổng mức tính toán.",
+        "Theo Mistral, bản Crashtral 1,5 tỷ tham số được huấn luyện trên cả tám xe dự báo chính xác hơn các mô hình chuyên biệt 2,7% về độ dịch chuyển và 4,8% về biến dạng dẻo; kết quả về ứng suất tương đương. Hãng cũng ghi nhận Crashtral ban đầu kém các mô hình chuyên biệt khi chưa đủ dung lượng để học trên cả tám xe.",
+        "Theo Mistral, dự báo trong vài giây có thể giúp kỹ sư khảo sát thêm thiết kế trước khi xác nhận bằng mô phỏng độ chính xác cao và mẫu thử vật lý. Hãng đang dùng bản xem trước để đánh giá cách Crashtral hoạt động bên cạnh mô phỏng va chạm thông thường."
+      ],
+      "same_event_coverage_ids": [
+        "535a9d432d0980fb175d",
+        "a1d720484f6974b2b62a",
+        "e0410b42e18caf4ec06a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Mistral Crash Dynamics",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Mistral công bố Crashtral dự báo va chạm trong vài giây, hiện mới ở bản xem trước",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "mistral",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.15,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader misses the transfer result and the stated accuracy, which show the model reuses what it learned.",
+            "fix": "Add that, on a mesh five times finer than any in pre-training, Crashtral reached benchmark accuracy with 18x fewer simulations than training from scratch (outlet:p045). Add that it predicts deformation with millimeter-scale accuracy (outlet:p010)."
+          },
+          {
+            "question": "what",
+            "problem": "The opening paragraph does not say the model generalizes crash physics across vehicles, which is its defining claim.",
+            "fix": "State that Crashtral generalizes crash physics across vehicles, as in outlet:p005 and outlet:p007."
+          },
+          {
+            "question": "why",
+            "problem": "The stated audience is narrowed to automakers only.",
+            "fix": "Include engineering service providers alongside vehicle manufacturers (outlet:p059)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b369d718543c4786e39a9f15380ba9d669c498910b5fd672aee2abb3f91228aa",
+        "scored_at": "2026-12-04T07:17:45.616295+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ac04a63abd9d451ed628",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.05439",
+      "key_points": [
+        "The paper introduces a multi-view dataset of parked vehicles photographed by drone, with brand and model labels.",
+        "The researchers propose an active-recognition approach that selects viewpoints using model predictions and camera positions."
+      ],
+      "same_event_coverage_ids": [
+        "77bd57de28ed68cbde90"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AirViewCars",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "a760ce56b81ba62589db",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.05086",
+      "key_points": [
+        "Nhóm nghiên cứu giới thiệu Seoul World Model 2 (SWM2), hệ thống mô phỏng tình huống giả định tại Seoul từ góc nhìn mặt đường đến trên không. Từ yêu cầu bằng ngôn ngữ tự nhiên, hệ thống dùng dữ liệu địa hình và công trình để xác định diễn biến tình huống, rồi chọn đường đi và độ cao của camera.",
+        "Theo nhóm nghiên cứu, mô phỏng một tình huống trong thành phố cần xác định điều gì xảy ra tại địa điểm đó và nên quan sát từ đâu, ở độ cao nào. Phiên bản SWM1 để người dùng tự chỉ định tình huống và đường đi của camera, đồng thời chỉ quan sát từ mặt đường.",
+        "Nhóm báo cáo sai số camera trên không của SWM2 giảm 65,9% so với SWM1 trong phép đánh giá mô phỏng. Bài báo minh họa rằng lũ lan qua một quận phù hợp với góc nhìn từ trên cao, còn cây đổ xuống phố phù hợp với góc nhìn mặt đường.",
+        "Theo nhóm nghiên cứu, SWM2 đạt kết quả mô phỏng tốt nhất trong số các mô hình tạo video thế giới và chỉnh sửa video được đánh giá; kết luận này thuộc phạm vi mô phỏng tình huống giả định."
+      ],
+      "same_event_coverage_ids": [
+        "e117f53a13eb8a280049"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Seoul World Model 2",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SWM2 mô phỏng tình huống giả định tại Seoul, giảm 65,9% sai số camera trên không so với SWM1",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.05086"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader gets only one of the two headline improvements over SWM1.",
+            "fix": "Add that SWM2 also reduces street-level FVD by 27.3% relative to SWM1 (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 65.9% figure is said to come 'in the simulation evaluation' (trong phép đánh giá mô phỏng). The source gives no such scope for this comparison with SWM1.",
+            "fix": "Report the 65.9% simply as aerial camera error relative to SWM1, as stated in outlet:p004."
+          },
+          {
+            "question": "what",
+            "problem": "The reader does not learn how the aerial view is produced or how the scenario is rendered.",
+            "fix": "Optionally add that SWM2 edits retrieved references into a simulation draft and synthesizes flight videos from sparse aerial panoramas, trained jointly on aerial and street video (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "6f3dc2bbca463ef2612519cf6b179c0a90d6a14a0afc98c347cd58be94095070",
+        "scored_at": "2026-12-04T07:17:45.616331+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a4330bdc2c82772f63b1",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.04814",
+      "key_points": [
+        "Nhóm tác giả giới thiệu DStreamer, cách tạo nhiều đoạn văn bản dự đoán rồi kiểm tra chúng bằng mô hình chính, không cần bộ nhớ đệm riêng cho mô hình tạo bản nháp. Trong phép thử trên các mô hình Qwen và GPT-OSS với 64–1024 yêu cầu đồng thời, nhóm báo cáo tổng thông lượng cao hơn tới 3,8 lần cách tạo văn bản tuần tự khi tốc độ của từng yêu cầu được giữ ngang nhau.",
+        "Nhóm tác giả cho biết chi phí tạo bản nháp và lưu trạng thái hạn chế hiệu quả của cách kiểm tra nhiều dự đoán cùng lúc khi số yêu cầu và độ dài ngữ cảnh tăng. Trong huấn luyện RLVR (học tăng cường bằng phần thưởng có thể kiểm chứng), họ nêu thêm vấn đề: bộ tạo bản nháp được hiệu chỉnh một lần có thể dần lỗi thời khi mô hình chính thay đổi.",
+        "Theo nhóm tác giả, DStreamer++ tăng tốc huấn luyện RLVR toàn quy trình từ 1,93 đến 2,15 lần trên Qwen3-4B, 8B và 14B trong phép thử huấn luyện đồng bộ dùng 8xH100. Nhóm cho biết kết quả này vẫn giữ chất lượng của mô hình sau huấn luyện.",
+        "Theo nhóm tác giả, DStreamer mở rộng mức thông lượng phục vụ trong phạm vi 64–1024 yêu cầu đồng thời đã đánh giá và vượt DFlash cùng EAGLE-3 trong toàn phạm vi ấy."
+      ],
+      "same_event_coverage_ids": [
+        "f60c1a135fa415b1b991"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DStreamer",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DStreamer đạt thông lượng gấp tới 3,8 lần cách tạo văn bản tuần tự trong phép thử cùng tốc độ mỗi yêu cầu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.04814"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.45,
+        "answers": {
+          "what": 7,
+          "why": 9,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told that DStreamer is lossless, meaning its output is the same as ordinary decoding. That is a central guarantee of the method.",
+            "fix": "State that DStreamer is a lossless speculative decoding method (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told how DStreamer differs from other drafters: a single-pass, diffusion-based adapter inside the model that reuses the target's KV cache, trained with consistency distillation and then an acceptance-aligned RL objective.",
+            "fix": "Add one sentence on the in-model diffusion adapter that reuses the target KV cache and on its two-stage training (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "For DStreamer++, the reader learns only that model quality is kept. The source also says rollouts stay exactly on-policy while the drafter is trained against the changing policy.",
+            "fix": "Mention that DStreamer++ keeps rollouts exactly on-policy as the policy evolves (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ab4bb555808e2411bbb0bddcb41cd0cea3ab4af70b64730591ad64e3762fee49",
+        "scored_at": "2026-12-04T07:17:45.616384+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8cd48f64a84f20a783e3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "none",
+      "degradation_reasons": [
+        "too few verified claims for summary"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.03383",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "113ee02a4ac66719be1f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "D²RO document layout method",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "8a78461123ac346592d7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.05163",
+      "key_points": [
+        "Theo nhóm tác giả, EviPilot cải thiện kết quả so với mô hình ngôn ngữ thị giác nền dùng cùng hệ thống công cụ trong 12 bộ đánh giá hình ảnh và các bài thử tương tác theo vòng phản hồi. Mô hình được huấn luyện để dùng công cụ, chạy mã và xem phản hồi khi xử lý thông tin thị giác.",
+        "Nhóm tác giả cho rằng hệ thống tương tác với môi trường cần học khi nào dùng công cụ quan sát, cách kết hợp kết quả và cách đáp lại phản hồi trong lúc thực hiện tác vụ.",
+        "Hình ảnh đầu vào được giữ cố định trong lúc huấn luyện EviPilot, nhưng mô hình vẫn chạy mã, xem phản hồi rồi sửa các phép tính của mình. Nhóm báo cáo kết quả huấn luyện chuyển sang VIGIL và EmbodiedBench mà không cần chạy mô phỏng trong giai đoạn huấn luyện bổ sung.",
+        "Từ các bài đánh giá hình ảnh và tương tác đó, nhóm tác giả xem việc huấn luyện bằng câu hỏi thị giác là một hướng giúp mô hình học cách sử dụng bằng chứng khi thực hiện tác vụ."
+      ],
+      "same_event_coverage_ids": [
+        "70932a41506023495b31"
+      ],
+      "split_coverage_ids": [],
+      "subject": "EviPilot embodied-agent training",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "EviPilot vượt mô hình thị giác nền trong 12 bộ đánh giá hình ảnh và các bài thử tương tác",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.05163"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.9,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that additional RL on VIGIL training tasks improved performance further, or that trajectory analyses showed task-dependent tool use and revision guided by feedback.",
+            "fix": "Add one sentence saying that extra RL on VIGIL training tasks raised performance further and that the analyses showed the model choosing tools by task and revising after feedback (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The training method is only hinted at.",
+            "fix": "Say that training combines cold-start supervised fine-tuning with agentic reinforcement learning using verifiable answer rewards (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "64a59341ab67719083b0d5275e02538123a58ee6aa4af61b2b12f29fd398d6a3",
+        "scored_at": "2026-12-04T07:17:45.616409+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7317f98d13de8d817c2b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.04946",
+      "key_points": [
+        "Trên ProWM-Bench (bộ bài kiểm tra dùng các kho mã thật), nhóm tác giả báo cáo PreVision tăng tỷ lệ hoàn thành tác vụ lập trình trong từng lần thử so với chỉ huấn luyện tác tử: 10,4 điểm phần trăm ở SWE-MM và 7,7 điểm ở SWE-rebench V2 + ScaleSWE.",
+        "Theo nhóm tác giả, phản hồi sau thao tác sửa mã có thể giống nhau dù lỗi đã được khắc phục hay chưa, còn kết quả kiểm thử tại chỗ có thể khác kết quả chính thức.",
+        "PreVision đưa dự báo đã kiểm chứng về kết quả của chương trình vào quá trình suy luận của tác tử (AI tự chọn và thực hiện thao tác) tại những thời điểm quyết định khi huấn luyện.",
+        "Nhóm tác giả kết luận rằng, trong các tác vụ trên ProWM-Bench, học cách dự báo kết quả của chương trình ngay trong suy luận gắn với tỷ lệ hoàn thành tác vụ tốt hơn và khả năng dự báo kết quả sản phẩm cũng được cải thiện."
+      ],
+      "same_event_coverage_ids": [
+        "ae005e0f8f308ecbaace"
+      ],
+      "split_coverage_ids": [],
+      "subject": "PreVision product-level world modeling for coding agents",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "PreVision tăng tỷ lệ hoàn thành tác vụ lập trình so với huấn luyện tác tử đơn thuần trên ProWM-Bench",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.04946"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The core argument is not stated outright: forecast the product state rather than the next observation.",
+            "fix": "State that the authors argue a coding agent's world model should predict whether code passes official tests and how the rendered program behaves, not the next observation (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'gắn với' weakens the source's claim that forecasting translates into better task completion.",
+            "fix": "Render the conclusion as the source does: learning to forecast product outcomes turns world-model capability into better task completion (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ce0ef7927d8235039ae0069e05d192479bc60979313e0d104a82aaffb5eb2674",
+        "scored_at": "2026-12-04T07:17:45.616444+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "6a68af507ae4fe73868f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.06312",
+      "key_points": [
+        "Nhóm tác giả cho biết mô hình thế giới WDDQ (hệ thống mô phỏng diễn biến môi trường) cho Minecraft vượt các mô hình mã nguồn mở hiện có, dù được huấn luyện từ đầu trong chưa tới 50 giờ GPU.",
+        "Theo nhóm, mô hình khuếch tán video hiện thường tốn nhiều chi phí huấn luyện, khiến nghiên cứu mã nguồn mở nhiều khi chỉ có thể tinh chỉnh mô hình sẵn có hoặc thay đổi cách dùng lúc suy luận.",
+        "Công thức huấn luyện WDDQ kết hợp bộ mã hóa nén mạnh hình ảnh, bộ dự đoán có che bớt dữ liệu và mô hình khuếch tán (tạo hình ảnh qua nhiều bước) dựng các khung hình dạng nén theo kết quả dự đoán.",
+        "Nhóm tác giả nhấn mạnh kết quả trên Minecraft này không dựa vào bộ mã hóa hình ảnh huấn luyện sẵn, việc khớp quá mức với những cảnh cụ thể hay thông tin đặc quyền về vị trí và hình học 3D."
+      ],
+      "same_event_coverage_ids": [
+        "ee314b6043c190133686"
+      ],
+      "split_coverage_ids": [],
+      "subject": "WDDQ video diffusion world model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Mô hình mô phỏng Minecraft WDDQ vượt các mô hình mã nguồn mở được so sánh sau chưa tới 50 giờ GPU",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.06312"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.9,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that avoiding distillation, overfitting and privileged 3D information is what sets WDDQ apart from prior work.",
+            "fix": "Add 'khác với các nghiên cứu trước' to the last paragraph (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The high-fidelity causal diffusion decoder is left out of the description of the recipe.",
+            "fix": "List the causal diffusion decoder as one part of the recipe (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "83bd7411b6cf1ab95feabca90ba7b148fe886c26c72102b02ba9ea6126d2d758",
+        "scored_at": "2026-12-04T07:17:45.616466+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "65e353b37a9ac4069ebf",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.06322",
+      "key_points": [
+        "Qua 12 tác vụ nhận biết hình học (suy ra cấu trúc và chuyển động 3D từ hình ảnh), nhóm tác giả báo cáo tác tử lập trình (AI tự viết và chạy mã) vượt phương pháp mạnh nhất hiện có ở 15 trong 16 thiết lập đánh giá, với mức cải thiện độ chính xác lên tới 5,8 lần.",
+        "Theo nhóm tác giả, các phương pháp hiện có dùng quy trình suy luận định sẵn, hạn chế khả năng xử lý đầu vào bất ngờ và sửa lỗi; nghiên cứu khảo sát cách để tác tử tự tìm quy trình cho từng mẫu.",
+        "Với ảnh hoặc video, mô tả nhiệm vụ và các phương pháp sẵn có, tác tử viết rồi chạy chương trình riêng cho từng mẫu mà không cần huấn luyện riêng theo tác vụ.",
+        "Nhóm tác giả nhận xét các chương trình ấy cho thấy những cách kết hợp thông tin và suy luận hình học hữu ích, gợi ý hướng nghiên cứu tiếp theo trong lĩnh vực này."
+      ],
+      "same_event_coverage_ids": [
+        "c2a24606801bdde22fa2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Agentic Geometric Perception",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác tử lập trình vượt phương pháp mạnh nhất ở 15 trong 16 thiết lập đánh giá nhận biết hình học",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.06322"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn that the agent is an off-the-shelf coding agent in a minimal setup, which is what makes the result striking.",
+            "fix": "Say the authors used an off-the-shelf coding agent as a minimal instantiation, with no task-specific training (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 12 tasks are not identified.",
+            "fix": "Name the task areas: camera and object pose estimation, point tracking and view synthesis (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c32844a95ffab0fe2c5eca1ecfd879a22001c78c285ac7e95bb8135b8ba80d30",
+        "scored_at": "2026-12-04T07:17:45.616486+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5c5f25f3c15d002fdfca",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.06314",
+      "key_points": [
+        "The paper introduces ScaleTok, a continuous visual tokenizer that decouples latent sequence length from the patch grid.",
+        "The researchers compare token-budget allocations across four ImageNet-1K image geometries."
+      ],
+      "same_event_coverage_ids": [
+        "1a3a6276b9844e12e7be"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ScaleTok visual tokenizer",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "153e1bb8a68c7b8b71ad",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.05210",
+      "key_points": [
+        "Nhóm tác giả báo cáo SpecWAM đạt kết quả ngang hai mô hình gốc dùng mười bước khử nhiễu trên RoboTwin 2.0 và LIBERO; phương pháp này cũng được thử không huấn luyện bổ sung trên LIBERO-Plus.",
+        "Theo nhóm tác giả, mười bước khử nhiễu tuần tự để tạo mỗi đoạn hành động chiếm phần lớn thời gian xử lý ở mô hình dùng đặc trưng video lưu sẵn. SpecWAM tạo bản nháp của cả đoạn trong một lượt, rồi dùng mô hình gốc kiểm tra và sửa bản nháp được chấp nhận hoặc tạo lại bản bị từ chối.",
+        "Nhóm tác giả chỉ huấn luyện 3,3 triệu tham số LoRA trong chưa tới một giờ GPU; họ nói thời gian này ngắn hơn trên 180 lần so với mức được báo cáo cho các mô hình một bước.",
+        "Theo nhóm tác giả, với bộ thực thi giữ nguyên kết quả ở mức bit, SpecWAM chạy nhanh tối đa 23,7 lần so với mô hình gốc chính thức."
+      ],
+      "same_event_coverage_ids": [
+        "c28812a285a67f3c38c4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "SpecWAM draft-and-correct decoding",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm nghiên cứu báo cáo SpecWAM ngang mô hình gốc trên các bộ thử, chạy nhanh tối đa 23,7 lần",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.05210"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.5,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never sees the direct comparison with speculative decoding, which is the paper's key evidence that draft-and-correct beats the existing approach.",
+            "fix": "Add that, with the same draft, SpecWAM outperforms speculative decoding by 18.84% on RoboTwin 2.0 while using one teacher call instead of 2.70 (p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The motivation for the design is only half given. The reader does not learn why speculative decoding falls short.",
+            "fix": "Explain that speculative decoding treats the draft and the teacher as alternatives, ignoring that an accepted draft can still be improved and that a rejected draft still carries useful information (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The LIBERO-Plus result is described only as tested zero-shot. The source says SpecWAM performs on par with its teachers there as well.",
+            "fix": "State that performance is on par with the teachers zero-shot on LIBERO-Plus as well (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "bd2bf4bdba5f6bdfce40e6510df111fd22607238c4ce806560ed87729e0bcc4f",
+        "scored_at": "2026-12-04T07:17:45.616505+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "04ff5b351901f2f4c595",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.06302",
+      "key_points": [
+        "Nhóm tác giả giới thiệu cách tinh chỉnh mô hình khuếch tán để tạo ảnh mới lạ mà theo họ vẫn giữ chất lượng ảnh của mô hình gốc trong các thử nghiệm, dù không dùng giám sát hay hàm thưởng từ bên ngoài.",
+        "Nhóm nghiên cứu cho rằng khả năng sáng tạo của các mô hình khuếch tán hiện có còn hạn chế. Họ thưởng cho ảnh khác biệt về cảm nhận so với đầu ra ban đầu, đồng thời dùng mức phạt KL để giữ phân bố ảnh gần với mô hình trước tinh chỉnh.",
+        "Nhóm tác giả thử phương pháp từ phân bố hai chiều và tạo chữ số MNIST không điều kiện đến mô hình tạo ảnh từ văn bản quy mô lớn. Theo họ, trong các thiết lập đó, ảnh sau tinh chỉnh khác đầu ra thường thấy của mô hình gốc nhưng vẫn có cấu trúc mạch lạc.",
+        "Theo nhóm tác giả, các mô hình sau tinh chỉnh tạo những ảnh như vậy bằng cách lấy mẫu thông thường, không cần tối ưu từng ảnh hay điều chỉnh riêng lúc tạo."
+      ],
+      "same_event_coverage_ids": [
+        "949611131bc968d823b3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Self-reinforcing creativity in diffusion models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm nghiên cứu báo cáo cách tạo ảnh mới lạ vẫn giữ chất lượng qua nhiều thiết lập thử nghiệm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.06302"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.95,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 6,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader misses the paper's central idea, the one named in its title: existing RL post-training methods can use the model's own novelty signal, so creativity is self-reinforcing.",
+            "fix": "Add that off-the-shelf reinforcement-learning methods for diffusion post-training optimize KL-regularized objectives of the same form, so they can use the model's own novelty signal to amplify its creativity, making the process self-reinforcing (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told that the perceptual distance function comes from the model itself, which is why no external supervision is needed.",
+            "fix": "State that the distance is measured with a function derived from the model itself (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "121efa938e9b408c47bdc26d2186ac8a720a95b305fa472b7b419f3b4de952e4",
+        "scored_at": "2026-12-04T07:17:45.616529+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "03cd772fd0e1b0e09b5e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.06293",
+      "key_points": [
+        "The researchers built two synthetic video benchmarks with per-object masks.",
+        "They trained Qwen3-VL-8B and InternVL3.5-8B while varying which visual tokens each model could see.",
+        "The authors report that object tokens alone performed worse than the full-token condition."
+      ],
+      "same_event_coverage_ids": [
+        "6eebeb11b83e67b79f3f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Background tokens in object-centric video reasoning",
+      "video_labels": {
+        "video_hook": "other",
         "named_people": [],
         "availability": "unknown",
         "is_leak": false
