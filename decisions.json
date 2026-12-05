@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T10:32:52.753089+00:00",
-  "input_generated_at": "2026-12-05T10:10:33Z",
+  "generated_at": "2026-12-05T11:13:24.556287+00:00",
+  "input_generated_at": "2026-12-05T10:48:01Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -196677,10 +196677,10 @@
       "use_original_title": false,
       "source_url": "https://fedscoop.com/ai-agents-are-ready-to-act-is-goverment-ready/",
       "key_points": [
-        "Mike Hurt, phó chủ tịch nhóm phụ trách khu vực công Mỹ của ServiceNow, viết trên FedScoop rằng cơ quan liên bang cần chuẩn bị trước khi giao việc cho AI agent (phần mềm AI tự thực hiện tác vụ). Ông dẫn khảo sát của ServiceNow với 285 lãnh đạo IT ở 19 nước và 12 ngành, không riêng chính phủ: hơn 9/10 CIO đang thử hoặc triển khai agent, nhưng chỉ 5% đã thiết kế lại công việc, quy trình và kiểm soát cho việc tự thực hiện.",
-        "Hurt đặt câu hỏi liệu cơ quan có xác minh được agent được phép làm gì, đã chạm vào hệ thống nào và khi nào cần người can thiệp hay không. Theo ông, câu trả lời sẽ quyết định các dự án thử nghiệm nhanh hay chậm trở thành năng lực đáng tin cậy.",
-        "Ví dụ ông nêu là tiếp nhận nhân viên mới: agent trả lời ngay câu hỏi, nhưng người đó vẫn có thể chờ nhiều ngày để có thiết bị hoặc quyền truy cập, nên tự động hóa một tác vụ chưa chắc cải thiện dịch vụ.",
-        "Ông đề nghị đặt tiêu chí thành công trước khi triển khai, ghi lại agent đã dùng thông tin nào, thay đổi gì và ai duyệt, và lưu ý một số quyết định vẫn cần người phê duyệt."
+        "Mike Hurt của ServiceNow viết trên FedScoop rằng cơ quan chính phủ chỉ nên mở rộng quyền của AI agent (phần mềm AI tự thực hiện tác vụ) khi chứng minh được dịch vụ tốt hơn và agent hoạt động trong giới hạn xác định. Theo ông, thử nghiệm thành công mới chỉ là điểm khởi đầu.",
+        "Cũng theo khảo sát, 74% người trả lời coi dữ liệu thiếu chính xác hoặc khó quản lý là rào cản của AI.",
+        "Ví dụ, agent được phép đặt lại mật khẩu không nên tự động được khôi phục tài khoản bị đình chỉ để điều tra an ninh, vì mức duyệt của mỗi việc khác nhau. Với nhân viên mới, agent trả lời được ngay nhưng người đó vẫn có thể chờ nhiều ngày để nhận thiết bị, nên tự động hóa một việc chưa chắc cải thiện dịch vụ.",
+        "Ông nói một số quyết định vẫn cần con người duyệt, kể cả khi agent làm được các bước kỹ thuật."
       ],
       "same_event_coverage_ids": [
         "b974f6cc47853a81694b"
@@ -196694,7 +196694,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Lãnh đạo ServiceNow: cơ quan chính phủ chỉ nên mở rộng quyền của AI agent khi chứng minh được dịch vụ tốt hơn",
+      "editorial_headline_vi": "Lãnh đạo ServiceNow: cơ quan chính phủ chỉ nên mở rộng quyền AI agent khi chứng minh dịch vụ tốt hơn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -196707,29 +196707,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.1,
+        "value": 6.5,
         "answers": {
-          "what": 9,
-          "why": 9,
-          "notable": 7,
+          "what": 7,
+          "why": 6,
+          "notable": 6,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "what",
+            "problem": "The reader never learns about the survey that drives the argument. As a result, 'Cũng theo khảo sát' points back to a survey that was never introduced.",
+            "fix": "Introduce the ServiceNow survey (285 IT executives, 19 countries, 12 industries): more than 9 in 10 CIOs are piloting or implementing agentic AI, but only 5% have redesigned jobs, workflows and controls (p003). Then attach the 74% figure to it."
+          },
+          {
+            "question": "why",
+            "problem": "The accountability reason is missing: agencies must be able to verify what an agent was authorized to do, what it changed and who approved it.",
+            "fix": "Add that a record of the agent's actions should show what information it used, what it changed and who approved it, because mission leaders stay accountable for the service (p001, p017)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 74% barrier drops 'access' and is not clearly credited to the survey of IT executives across industries.",
+            "fix": "Say that 74% of respondents cite inadequate data accuracy, access and management as a barrier to AI (p019)."
+          },
+          {
             "question": "meaning",
-            "problem": "The headline condition is only that the service got better. The source also requires the agent to operate within defined limits and the safeguards to work when problems arose.",
-            "fix": "Add that agencies must also show the agent stayed within defined limits and that safeguards held (p005, p023)."
-          },
-          {
-            "question": "notable",
-            "problem": "The core recommendation to make authority explicit is missing, along with its example.",
-            "fix": "Add that an agent allowed to reset passwords should not be able to restore an account suspended for a security investigation, and that the workflow must spell out which actions need human approval (p014-p015)."
-          },
-          {
-            "question": "notable",
-            "problem": "The data-readiness barrier and the testing advice are absent.",
-            "fix": "Mention that 74% cite data accuracy, access and management as a barrier, and that tests should include incomplete records and conflicting instructions (p019-p021)."
+            "problem": "The conclusion leaves out the source's call to act now and to judge expansion against a baseline.",
+            "fix": "Add that leaders should set governance, process flows and human-in-the-loop safeguards now, and compare results against a baseline before widening an agent's authority (p022, p024)."
           }
         ],
         "writer_boats": [
@@ -196738,8 +196743,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "4f64c5df4263c72e43c3577e115e8b56b81a79d38d4f83f436739f64dc30aef6",
-        "scored_at": "2026-12-05T09:52:22.821406+00:00"
+        "prose_sha256": "9dd0307ba60cc57d8af2c32ceb2fa7b25097d2d1d088eba7490a874394750a7c",
+        "scored_at": "2026-12-05T11:13:24.512331+00:00"
       },
       "writer_models": [
         "gpt-6-sol",
@@ -197717,10 +197722,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "key_points": [
-        "OpenAI đạt khoảng 50 tỷ USD doanh thu quy năm (doanh thu hiện tại quy ra một năm) tính đến cuối tháng 11, theo các nguồn tin của Wall Street Journal. Con số này gần như không đổi so với hai tháng trước, tức tăng trưởng doanh thu thấp hơn dự báo của quý, theo các nguồn nói với WSJ.",
-        "TechCrunch nhận xét rằng doanh thu chưa nhích lên dù OpenAI ra các phiên bản mô hình mới hôm 17 tháng 11 có thể cho thấy mô hình chưa được đón nhận nhanh như hãng kỳ vọng. Ông Tibo Sottiaux của OpenAI cho biết hãng đã tính sai chiết khấu cho GPT-6.2 Astra và Sol khi ra mắt, nay đã sửa nên người đăng ký sẽ chạm giới hạn nhanh hơn 40% trên Astra và 25% trên Sol.",
-        "Tại Axios AI+Summit ngày 3 tháng 12, CFO Sarah Friar nói doanh thu quảng cáo ngày Cyber Monday đạt mức quy năm 3 tỷ USD, nhưng bà dặn là chỉ tính một ngày nên không muốn nói quá lên. TechCrunch lưu ý con số đó được ngoại suy từ doanh thu một ngày, vào ngày mua sắm trực tuyến lớn nhất năm.",
-        "Theo TechCrunch, công chúng chưa thể tự đánh giá sức khỏe tài chính của OpenAI cho đến khi hãng quay lại quá trình niêm yết và công bố số liệu. TechCrunch cho rằng hãng có thể sẽ chưa làm vậy cho đến khi có câu chuyện tăng trưởng tốt để kể."
+        "Theo các nguồn của Wall Street Journal, OpenAI đạt khoảng 50 tỷ USD doanh thu quy năm (doanh thu hiện tại quy ra một năm) vào cuối tháng 11. Con số gần như không đổi so với hai tháng trước, nên tăng trưởng thấp hơn dự báo của quý, theo các nguồn đó.",
+        "TechCrunch nhận xét doanh thu chưa tăng ngay dù OpenAI ra mô hình mới hôm 17/11 có thể cho thấy mô hình chưa được đón nhận nhanh như hãng kỳ vọng. Ông Tibo Sottiaux của OpenAI cho biết hãng đã chiết khấu nhầm mức dùng GPT-6.2 Astra và Sol, nay sửa nên người đăng ký chạm giới hạn nhanh hơn 40% trên Astra và 25% trên Sol; TechCrunch cho rằng điều này có thể buộc người dùng mua thêm credit.",
+        "CFO Sarah Friar nói tại Axios AI+Summit ngày 3/12 rằng doanh thu quảng cáo ngày Cyber Monday đạt mức quy năm 3 tỷ USD, từ 2 tỷ USD cách đó chưa đầy một tháng, nhưng bà dặn chỉ mới tính một ngày.",
+        "Theo TechCrunch, công chúng chưa thể tự đánh giá tài chính của OpenAI cho đến khi hãng quay lại quá trình niêm yết, việc có thể chưa diễn ra khi chưa có câu chuyện tăng trưởng tốt, vì hồ sơ dự kiến cho thấy nợ và cam kết trung tâm dữ liệu đáng kể."
       ],
       "same_event_coverage_ids": [
         "6693b30387f2735a667a"
@@ -197736,7 +197741,7 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Doanh thu quy năm OpenAI cuối tháng 11 khoảng 50 tỷ USD, gần như đi ngang so với hai tháng trước, theo nguồn của WSJ",
+      "editorial_headline_vi": "Doanh thu quy năm OpenAI khoảng 50 tỷ USD cuối tháng 11, gần như đi ngang, thấp hơn dự báo quý theo nguồn của WSJ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -197749,29 +197754,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.75,
+        "value": 8.6,
         "answers": {
           "what": 10,
           "why": 9,
           "notable": 8,
-          "meaning": 7
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn why OpenAI may delay going public, or what cushion it has meanwhile.",
-            "fix": "Add that disclosures are expected to show substantial debt and data-center commitments (p012). Add that OpenAI has over $130B on its balance sheet and reportedly scaled a $30B raise back to about $20B (p013, WSJ/Reuters)."
+            "problem": "The reader doesn't learn that OpenAI has more than $130B on its balance sheet, or that its fundraise was scaled back from $30B to the $20B range.",
+            "fix": "Add the $130B balance sheet (WSJ) and the raise cut from $30B to about $20B (Reuters), per outlet:p013."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Vietnamese says the billing fix may force users to buy credits, but drops the source's point that this could help OpenAI's revenue in coming quarters, and the option of upgrading plans.",
+            "fix": "Add 'or upgrade plans, which could help boost revenue in later quarters if demand is strong' (outlet:p006)."
           },
           {
             "question": "notable",
-            "problem": "The billing fix is reported without its revenue implication.",
-            "fix": "Add TechCrunch's point that users relying on the new models may need to buy credits or upgrade, which could lift future revenue (p006)."
-          },
-          {
-            "question": "notable",
-            "problem": "The $3B ad figure lacks its comparison point.",
-            "fix": "Add Friar's statement that the company had hit a $2B run rate less than a month earlier (p009)."
+            "problem": "The reader isn't told that existing subscribers had benefited from the billing error, which is why the source calls it a complicating factor for revenue.",
+            "fix": "Say that subscribers had been getting discounted usage because of the error (outlet:p004-p005)."
           }
         ],
         "writer_boats": [
@@ -197779,8 +197784,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "f4634be4982127a75e58dfa92462add1a019b5c64df003fbb1f79b4f9ce5ba22",
-        "scored_at": "2026-12-05T10:30:56.095190+00:00"
+        "prose_sha256": "5e2464f34aaa115ff1ef110d8c0c87f7bc94276fc9c7e2890e814caa974d4681",
+        "scored_at": "2026-12-05T11:09:44.294948+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -197860,10 +197865,10 @@
       "use_original_title": true,
       "source_url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
       "key_points": [
-        "Nvidia hoãn công bố hồ sơ báo cáo quý vào thứ Sáu, viện dẫn “điểm yếu trọng yếu” trong kiểm soát hoạt động tại Đài Loan và cách hành xử của CEO Jensen Huang cùng một cựu giám đốc điều hành khác. Trong hồ sơ, công ty nói ban lãnh đạo cấp cao không đặt tinh thần làm gương phù hợp nên không duy trì được môi trường kiểm soát hiệu quả.",
-        "Những người am hiểu vụ việc nói với Semafor rằng bất đồng nội bộ về câu chữ trong hồ sơ và lời điều trần của ông Huang hôm thứ Năm góp phần dẫn tới quyết định hoãn. Hội đồng quản trị, CFO Colette Kress và ông Huang đều phải duyệt ngôn từ của hồ sơ, còn kiểm toán PwC cũng có phần đóng góp.",
-        "Hồ sơ cho biết cuộc điều tra đang xem xét liệu có vi phạm quy định kiểm soát xuất khẩu hay không. Nvidia cũng thừa nhận đã bỏ qua các tố cáo về mối quan hệ giữa cựu giám đốc bán hàng Ajay Puri và một lãnh đạo của khách hàng Super Micro.",
-        "Semafor cho biết giới đầu tư đang thấp thỏm trước mọi tin xấu sau khi ông Huang trở lại và điều trần, còn cổ phiếu Nvidia giảm hơn 8% khi có tin về khả năng hoãn."
+        "Nvidia hoãn công bố hồ sơ báo cáo quý vào thứ Sáu, viện dẫn “điểm yếu trọng yếu” trong kiểm soát hoạt động tại Đài Loan và cách hành xử của CEO Jensen Huang cùng một cựu giám đốc điều hành khác.",
+        "Trong hồ sơ, Nvidia nói ban lãnh đạo cấp cao không đặt tinh thần làm gương từ cấp trên phù hợp nên không duy trì được môi trường kiểm soát hiệu quả. Những người am hiểu vụ việc nói với Semafor rằng bất đồng nội bộ về câu chữ và lời điều trần của ông Huang hôm thứ Năm góp phần dẫn tới quyết định hoãn.",
+        "Hồ sơ cho biết cuộc điều tra đang xem xét liệu có vi phạm quy định kiểm soát xuất khẩu hay không, và Nvidia thừa nhận các tố cáo về quan hệ giữa cựu giám đốc bán hàng Ajay Puri và một lãnh đạo khách hàng Super Micro đã bị bỏ qua. Hồi đầu tuần, CFO Colette Kress nói với nhà đầu tư rằng công ty đang đi đúng hướng nộp báo cáo, nhưng cũng nói tại hội nghị UBS rằng cần thêm thời gian để xử lý rủi ro.",
+        "Semafor đưa tin trước rằng Nvidia có thể hoãn hồ sơ, và sau tin đó cổ phiếu hãng giảm hơn 8%, kéo theo cổ phiếu các hãng chip khác và chỉ số Nasdaq."
       ],
       "same_event_coverage_ids": [
         "6be7299c1ac3055d2576",
@@ -197881,7 +197886,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nvidia hoãn nộp báo cáo quý, thừa nhận “điểm yếu trọng yếu” trong kiểm soát; cổ phiếu giảm hơn 8% khi có tin",
+      "editorial_headline_vi": "Nvidia hoãn hồ sơ báo cáo quý, nêu “điểm yếu trọng yếu” liên quan CEO Huang giữa lúc SEC điều tra",
       "summary_sources": [
         {
           "id": "outlet",
@@ -197894,29 +197899,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.1,
+        "value": 9.25,
         "answers": {
           "what": 10,
           "why": 10,
           "notable": 9,
-          "meaning": 6
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader never learns that an SEC probe of Nvidia exists, or that Kress declined to discuss it while saying the company will always comply with the SEC.",
-            "fix": "Add the SEC probe, first reported by the WSJ and confirmed by Semafor, together with Kress's response (outlet:p008)."
+            "problem": "The reader doesn't learn how unusual the delay is: Nvidia normally files on earnings day, the call was on Nov 17, and the SEC deadline was Dec 4.",
+            "fix": "Add the Dec 4 deadline and Nvidia's usual same-day 10-Q practice (outlet:p007)."
           },
           {
             "question": "meaning",
-            "problem": "The reader cannot tell how unusual the delay is. Nvidia usually files on the day of its earnings release, the call was on Nov. 17, and the SEC deadline is Dec. 4.",
-            "fix": "Say that Nvidia normally files its 10-Q on earnings day and that the deadline is Dec. 4 (outlet:p007)."
-          },
-          {
-            "question": "why",
-            "problem": "The text leaves out that Kress had told investors earlier that week the filing was on track, which makes the reversal clear.",
-            "fix": "Mention Kress's earlier 'on track' statement and her remark at the UBS conference about needing more time to work through risks (outlet:p005, outlet:p008)."
+            "problem": "The headline mentions the SEC probe, but the body never says who reported it or what Kress said about it.",
+            "fix": "Add that the WSJ first reported the SEC probe, Semafor confirmed it, and Kress declined to discuss it but said Nvidia will always comply with the SEC (outlet:p008)."
           }
         ],
         "writer_boats": [
@@ -197924,8 +197924,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "02428c34df1a71685283cef159d02865ccfbce2cd122f0caf3c5fbaf4db2b99e",
-        "scored_at": "2026-12-05T09:44:31.780235+00:00"
+        "prose_sha256": "0293d0958a7c7037677ba9c4826d2009fad3475351fec3b4ef26525c7874a0d9",
+        "scored_at": "2026-12-05T11:09:44.295055+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -198441,10 +198441,10 @@
       "use_original_title": false,
       "source_url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
       "key_points": [
-        "Nvidia đã phục chức cho nhà đồng sáng lập Jensen Huang làm chủ tịch kiêm CEO vào ngày 23/11, chưa đầy hai tuần sau khi ông từ chức. Ngày 19/11, Anthropic, hãng làm ra Claude, niêm yết với giá 83 USD mỗi cổ phiếu trong một đợt IPO (phát hành cổ phiếu lần đầu ra công chúng) thuộc hàng lớn nhất lịch sử.",
-        "Judah Taub, đối tác quản lý của quỹ Hetz Ventures, cho rằng nhà đầu tư cần tách sự hào hứng với AI khỏi việc đánh giá các doanh nghiệp đứng sau nó. Ông nói với Fast Company rằng internet không phải bong bóng nhưng nhiều công ty internet thì có, và AI sẽ giống như vậy.",
-        "Cổ phiếu Anthropic mở cửa ở 111,50 USD rồi đóng cửa phiên đầu ở 97,17 USD, nên người mua đúng giá IPO có lãi còn người mua lúc mở cửa đã nằm trong mức lỗ.",
-        "Tác giả bài viết nhận định rằng diễn biến hai tuần qua cho thấy Nvidia và cả ngành AI còn phụ thuộc nhiều vào một người, trong khi cuộc điều tra của hội đồng quản trị Nvidia vẫn mở."
+        "Ngày 23/11, Nvidia phục chức đồng sáng lập Jensen Huang làm chủ tịch kiêm CEO, chưa đầy hai tuần sau khi ông đột ngột từ chức khiến công ty rơi vào khủng hoảng lãnh đạo.",
+        "Hội đồng quản trị Nvidia cho biết đã tham vấn các quan chức cấp cao của Mỹ và kết luận việc ông trở lại không gây rủi ro an ninh quốc gia, nhưng cuộc điều tra vẫn mở và công ty đã công bố thêm biện pháp về an ninh quốc gia và tuân thủ.",
+        "Cùng thời điểm, Anthropic, công ty làm ra Claude, niêm yết ngày 19/11 với giá chào bán 83 USD, mở cửa ở 111,50 USD và đóng cửa phiên đầu ở 97,17 USD. Người mua ở giá IPO có lãi, còn người mua lúc mở cửa đã chịu lỗ ngay trong phiên đầu.",
+        "Judah Taub, đối tác quản lý quỹ Hetz Ventures, nói với Fast Company rằng AI không phải bong bóng nhưng cách tài trợ cho AI có thể là. Ông so sánh: internet không phải bong bóng nhưng nhiều công ty internet là, và AI sẽ y hệt như vậy."
       ],
       "same_event_coverage_ids": [
         "03ee5489499b40c13632"
@@ -198461,7 +198461,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic IPO giá 83 USD, Huang quay lại Nvidia; một nhà đầu tư nói rủi ro nằm ở cách tài trợ AI",
+      "editorial_headline_vi": "Nvidia đưa Jensen Huang trở lại làm CEO, Anthropic IPO giá 83 USD; nhà đầu tư cảnh báo cách tài trợ AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -198474,34 +198474,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.4,
+        "value": 8.0,
         "answers": {
           "what": 9,
-          "why": 4,
-          "notable": 8,
-          "meaning": 7
+          "why": 10,
+          "notable": 7,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader learns the investigation is still open but not the board's stated basis for bringing Huang back.",
-            "fix": "Add that the board consulted senior U.S. government officials, concluded his return posed no national security risk, and announced additional national-security and compliance measures (p005)."
-          },
-          {
             "question": "meaning",
-            "problem": "Taub's core claim appears only as a headline paraphrase.",
-            "fix": "Quote it in the body: 'AI isn't a bubble. But the way we're financing AI might be' (p011)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The succession lesson is missing.",
-            "fix": "Add the point that Nvidia still needs to prepare for a future without Huang, with Andy Thurai's contrast with Apple and IBM (p006)."
+            "problem": "The reader misses the source's main takeaway on Nvidia: the episode showed how much Nvidia and the AI industry depend on one man, and that Nvidia still needs to prepare for a future without him.",
+            "fix": "Add the dependence point (outlet:p005) and Andy Thurai's comparison with Apple and IBM succession planning (outlet:p006)."
           },
           {
             "question": "notable",
-            "problem": "The employee-wealth figure is omitted.",
-            "fix": "Optionally add that at $83 about 96% of Anthropic employees held equity worth more than $1 million, per Hill.com data reported by CNN (p007)."
+            "problem": "Anthropic's IPO is shown only through its prices. The reader doesn't learn its scale or the 96%-of-employees-millionaires figure.",
+            "fix": "Add 'one of the largest IPOs in history' and that about 96% of employees held equity worth more than $1M, citing Hill.com data reported by CNN (outlet:p007)."
+          },
+          {
+            "question": "what",
+            "problem": "'Chủ tịch kiêm CEO' can read as chairman. The source says 'president and CEO'.",
+            "fix": "Render the title unambiguously as president, e.g. 'tổng giám đốc (president) kiêm CEO', per outlet:p001."
+          },
+          {
+            "question": "meaning",
+            "problem": "The framing question that leads into Taub's quote is missing: how much AI companies actually earn and how long investors will wait.",
+            "fix": "Add the source's question about revenue versus investment and investor patience (outlet:p009)."
           }
         ],
         "writer_boats": [
@@ -198509,8 +198509,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "9aa9378d27179e4c0bee2187cc8e02e9aed09c967fbd3b1e2731bc937979ec32",
-        "scored_at": "2026-12-05T09:41:51.571357+00:00"
+        "prose_sha256": "4b4898aa0822634e11e72fdccf28b6c1afcbd3de61071615fef3ea9d0acfcdfc",
+        "scored_at": "2026-12-05T11:09:44.295113+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -199667,10 +199667,10 @@
       "use_original_title": true,
       "source_url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
       "key_points": [
-        "Euronews cho biết Bitcoin xuống mức thấp nhất hơn hai năm hôm thứ Năm, còn khoảng 51.600 USD, giảm chừng 12% trong 24 giờ, còn Ether giảm khoảng 7% xuống khoảng 1.545 USD. Đợt giảm này cũng diễn ra khi giới giao dịch đặt cược Mỹ tăng lãi suất vào tháng 12.",
-        "NSA cho biết các công ty AI tiên phong đã báo cáo chính phủ Mỹ những phát hiện ảnh hưởng đến an ninh một số hệ thống mật mã hiện dùng, và cùng nỗi lo lâu nay về máy tính lượng tử, đó là “mối đe dọa đáng kể”. Cơ quan này yêu cầu chủ sở hữu và nhà vận hành hệ thống an ninh quốc gia Mỹ “tăng tốc ngay” việc chuyển sang mật mã hậu lượng tử, loại thiết kế để chống máy tính lượng tử tương lai.",
-        "Matthew Prince, CEO công ty an ninh mạng Cloudflare, viết rằng chưa phải tận thế và còn thời gian trước khi có kỹ thuật tấn công nào được công bố, nhưng “đây không còn là diễn tập”.",
-        "Các đánh giá không thống nhất: tuyên bố chung của NSA, Nhà Trắng và CISA nói những tiến bộ này không gây mối đe dọa tức thời và rộng khắp, và chưa có cuộc tấn công nào như vậy được công bố."
+        "Bitcoin xuống mức thấp nhất hơn hai năm hôm thứ Năm sau cảnh báo của Cơ quan An ninh Quốc gia Mỹ (NSA), còn khoảng 51.600 USD, giảm chừng 12% trong 24 giờ; Ether giảm khoảng 7% xuống khoảng 1.545 USD.",
+        "NSA cho biết phát hiện của các công ty AI tiên phong, cùng nỗi lo lâu nay về máy tính lượng tử, là mối đe dọa đáng kể với một số hệ thống mật mã bảo vệ thông tin nhạy cảm, và yêu cầu các hệ thống an ninh quốc gia Mỹ ngay lập tức đẩy nhanh việc chuyển sang mật mã hậu lượng tử (loại được thiết kế để chống máy tính lượng tử tương lai). Tám công ty gồm Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI và Oracle ủng hộ hướng dẫn này, vốn kêu gọi áp dụng chuẩn hậu lượng tử của cơ quan tiêu chuẩn NIST càng sớm càng tốt.",
+        "Bài báo ghi rằng riêng các lần chuyển này chưa cho biết có tấn công xảy ra hay không, nhưng làm dấy lên nghi ngờ.",
+        "Tuyên bố chung của NSA, Văn phòng Giám đốc An ninh mạng Quốc gia và CISA có giọng điệu dịu hơn, đánh giá các tiến bộ này không gây mối đe dọa tức thời và rộng khắp với loại mật mã đó."
       ],
       "same_event_coverage_ids": [
         "9c672662b8d8b302bf3d"
@@ -199686,7 +199686,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bitcoin xuống thấp nhất hơn hai năm sau cảnh báo của NSA về AI và mật mã, dù chưa có cuộc tấn công nào được công bố",
+      "editorial_headline_vi": "Bitcoin rơi xuống khoảng 51.600 USD sau cảnh báo của NSA về AI và mật mã, dù chưa có vụ tấn công nào được công bố",
       "summary_sources": [
         {
           "id": "outlet",
@@ -199699,34 +199699,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.75,
+        "value": 6.9,
         "answers": {
-          "what": 10,
-          "why": 7,
-          "notable": 6,
+          "what": 9,
+          "why": 6,
+          "notable": 5,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "notable",
+            "problem": "Paragraph 3 refers to 'các lần chuyển này' (these transfers), but no transfers are introduced anywhere, so the reader cannot tell what it means.",
+            "fix": "Before the hedge, say that at least four Bitcoin wallets untouched for about 17 years each sent 50 BTC to newer address formats, according to Whale Alert, and that old formats expose the public key (p024-p025)."
+          },
+          {
             "question": "why",
-            "problem": "The reader is not told why an NSA cryptography warning would hit Bitcoin specifically.",
-            "fix": "Add that Prince said to assume anything using RSA or elliptic curve cryptography is affected, and that Bitcoin and Ethereum use elliptic curve cryptography to sign transactions (outlet:p006, outlet:p007)."
+            "problem": "The reader is not told why Bitcoin in particular is exposed to the warning.",
+            "fix": "Add that Cloudflare CEO Matthew Prince said to assume anything using RSA or elliptic curve cryptography is affected, and that Bitcoin and Ethereum use elliptic curve cryptography to sign transactions (p006-p007)."
+          },
+          {
+            "question": "why",
+            "problem": "The fall is presented as caused only by the NSA warning. The source also names traders' bets on a December US rate hike.",
+            "fix": "Mention the rate-hike bets and Bitcoin's worst month since June 2022 in November as concurrent context (p026)."
           },
           {
             "question": "notable",
-            "problem": "The figures that show how the market reacted are missing.",
-            "fix": "Mention that more than $1 billion in leveraged long bets were liquidated within four hours (outlet:p023). Also mention that four wallets dormant for about 17 years moved 50 BTC each out of old formats, and that the transfers alone do not prove an attack (outlet:p024, outlet:p025)."
+            "problem": "Prince's assessment, the strongest specific in the story, is missing.",
+            "fix": "Include his 'Yes, it's a big deal' and 'we have time... but this is no longer a drill' (p015, p017), and optionally the more than $1 billion in long liquidations within four hours (p023)."
           },
           {
             "question": "meaning",
-            "problem": "The wider stakes and the industry's backing are left out.",
-            "fix": "Note that Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the guidance (outlet:p012). Add that RSA and elliptic curve cryptography also protect online banking and card payments, so the implications go beyond crypto (outlet:p028, outlet:p031)."
-          },
-          {
-            "question": "meaning",
-            "problem": "'Các đánh giá không thống nhất' presents the two statements as a disagreement, but the source only says the joint statement had a calmer tone. Prince's line that the researchers acted responsibly is also dropped.",
-            "fix": "Say the joint statement was calmer in tone (outlet:p011), and keep Prince's point that the researchers have been responsible (outlet:p017)."
+            "problem": "The reader does not learn that the threat reaches beyond crypto.",
+            "fix": "Add that RSA and elliptic curve cryptography also protect online banking, card payments and critical infrastructure, and that the NSA warned adversaries are collecting encrypted data to decrypt later (p028, p031-p032)."
           }
         ],
         "writer_boats": [
@@ -199734,12 +199739,48 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "3ad47b7c87dbd63b21a470b0552ac2e17723cd95e2d612033381bf63d9a74fb3",
-        "scored_at": "2026-12-05T10:24:32.732959+00:00"
+        "prose_sha256": "fb9c7ded7672288333a311cb6931c4e473f3628956cd5cd70d000b1f124763f9",
+        "scored_at": "2026-12-05T11:12:36.054151+00:00"
       },
       "writer_models": [
         "sonnet"
       ]
+    },
+    {
+      "id": "b8b1665e44d3b5a150a3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "top",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing",
+      "key_points": [
+        "Nvidia delayed filing its quarterly report on Form 10-Q after identifying material weaknesses in its internal controls over financial reporting.",
+        "A board investigation is examining chief executive Jensen Huang's conduct.",
+        "The investigation also looks at whether Nvidia potentially violated US export controls.",
+        "Nvidia disclosed that it is reassessing certain shipments of controlled products in Taiwan for compliance with US regulations.",
+        "The reassessment covers the potential impact on accounting and financial reporting.",
+        "The disclosure was made in a filing with the US Securities and Exchange Commission on Friday."
+      ],
+      "same_event_coverage_ids": [
+        "349aefbc0d7c848ffaa2",
+        "e2dc7ed674889bd1b161"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
     }
   ]
 }
