@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T13:08:18.245707+00:00",
-  "input_generated_at": "2026-12-05T12:46:50Z",
+  "generated_at": "2026-12-05T15:07:39.344970+00:00",
+  "input_generated_at": "2026-12-05T14:46:45Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -199852,6 +199852,301 @@
         "scorer_provider": "claude-opus",
         "prose_sha256": "3fa2e32e457036677345a953b0e359f76ee26482feae0c8034c6734338d0cbce",
         "scored_at": "2026-12-05T13:05:05.743629+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "6847c75fa3d5af1f8a63",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A casual Reddit thread asking why Claude won't share information about a person's spouse. It has no reporting, no source and no announced event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "10ddaa46bc3a3dcea133"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3456369db797841f711d",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-05/bitcoin-s-security-faces-a-test-from-new-technology-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c3f9f4b7c2e3c0ddce70"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c7d83e89229183ee56aa",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-legal-risks-grow-as-shares-slide-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "52fbd899b2ee392a9121"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "31a5d4a34c0336ace536",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://github.com/openai/mcpfs",
+      "key_points": [
+        "mcpfs exposes one or more MCP servers as a read-only filesystem.",
+        "It can be mounted locally with Linux FUSE or served to a Linux guest over vhost-user virtio-fs.",
+        "The README calls it a developer demo that is not production ready and says to use it only with trusted MCP servers."
+      ],
+      "same_event_coverage_ids": [
+        "b029b65bdf876abb0cfe"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI releases mcpfs, which exposes MCP servers as a read-only filesystem",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "c6e82fbcc6d7c04d34a7",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "key_points": [
+        "Bản tin Kernel Panic của Wired nhận xét rằng nỗi hoảng loạn về mã hóa tuần qua lan rộng chủ yếu do các nhân vật công nghệ nổi tiếng suy đoán công khai và đăng bài mập mờ. Làn sóng này bắt đầu từ nghiên cứu mật mã hậu lượng tử (loại mật mã chống máy tính lượng tử) của Anthropic, mà Wired mô tả là một cuộc tấn công mang tính lý thuyết và rất khó áp dụng vào thực tế.",
+        "Wired kể rằng nhóm Cryptography Incident Review Group lập trang web có mục “forthcoming statement” (thông báo sắp công bố) khiến nhiều người lo lắng suốt nhiều ngày trước khi có thông báo nào. Nhà khoa học máy tính Scott Aaronson viết rằng nên công bố ngay mọi chi tiết, với điều kiện không có rủi ro tức thời như lần này, hoặc chỉ làm việc với rất ít chuyên gia giữ bí mật, chứ không để chuyện thành bí mật công khai lan qua tin đồn.",
+        "Trả lời một bài đăng về tin đồn một phòng thí nghiệm AI hàng đầu đã phá được RSA 2048-bit, Elon Musk viết “I’ve heard this from a few people”, nhưng Wired cho biết chưa có gì công bố tuần này xác nhận tin đồn đó.",
+        "Davi Ottenheimer, người tạo bộ công cụ [PQ]probe, nói việc chuyển đổi tốn nhiều tháng và cần bình tĩnh làm cho xong, còn Wired lưu ý các tổ chức có lợi ích khác nhau khi thổi phồng hay trấn an nỗi sợ."
+      ],
+      "same_event_coverage_ids": [
+        "bd3f819c8f5a4d42cddb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Vagueposting about AI-related cryptography findings fuels encryption panic",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Lily Hay Newman",
+          "Matt Burgess"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Wired: suy đoán và bài đăng mập mờ của giới công nghệ khiến hoảng loạn về mã hóa lan rộng sau nghiên cứu của Anthropic",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.8,
+        "answers": {
+          "what": 7,
+          "why": 9,
+          "notable": 6,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns that the week had real practical consequences, so it reads as only a hype story.",
+            "fix": "Add that NIST told organizations to 'aggressively accelerate' their post-quantum transition and to re-evaluate how long quantum-vulnerable algorithms will stay adequate, and that the US and other governments shifted guidance toward adopting post-quantum schemes as soon as possible (p003, p014, p015)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Prince episode, the most visible trigger of the panic, is missing. So is the fact that it concerned findings unrelated to Anthropic's research, which leaves the reader thinking all the alarm came from Anthropic.",
+            "fix": "Add that Cloudflare CEO Matthew Prince warned that anything using RSA or elliptic-curve cryptography should be assumed affected, that Bitcoin's price fell, and that he later advised following NSA guidance, saying 'we're not doomed … but this is no longer a drill'. State that these findings apparently had nothing to do with Anthropic's post-quantum work (p007, p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The browser response is missing.",
+            "fix": "Mention that Google and Mozilla said Chrome and Firefox will stop accepting web certificates signed with a widely used signature algorithm increasingly rumored to have a break (p014)."
+          },
+          {
+            "question": "what",
+            "problem": "The source says the fear about Anthropic's research turned out to be completely unnecessary. The Vietnamese implies this but never says it.",
+            "fix": "State plainly that the fear over Anthropic's post-quantum research was unnecessary, because the attack is theoretical and highly impractical (p003, p005)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "3b6f0b0bcbb45b40da706a806ab0834e54122908af513b40ec982009ae814781",
+        "scored_at": "2026-12-05T15:05:29.389527+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "7ee9ce5ba32c4a9276ec",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1c940fbd9bdfa1d6b3d4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI leaders clash over human control and free will",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e92152ecb59a0d595e12",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "key_points": [
+        "Black Forest Labs giới thiệu FLUNG, bước đầu tiên của hãng sang mô hình ngôn ngữ, đưa các mô hình dòng chảy (flow model) đứng sau FLUX vào xử lý văn bản. Theo hãng, thay vì viết từng token (đơn vị văn bản) một, FLUNG soạn 128 token cùng lúc dưới dạng nhiễu rồi tinh chỉnh song song, giải mã tới 6,5 token mỗi lượt chạy mô hình.",
+        "FLUNG 8B có 7,9 tỷ tham số, được huấn luyện bằng phương pháp variational flow matching trên khoảng 1T token dữ liệu mã nguồn mở và hậu huấn luyện cho hội thoại. Sau bước chưng cất, mô hình lấy mẫu trong 32 đến 64 bước cho mỗi khối 128 token.",
+        "Trong bảng bài đo zero-shot (không cho ví dụ mẫu, trung bình 3 lần chạy) của hãng, cấu hình 32 bước kèm dừng sớm đạt 6,5 token mỗi lượt và 88,5 điểm GSM8K, so với 88,9 điểm ở 64 bước đầy đủ. Cũng ở cấu hình đó, điểm MATH là 49,7, so với 51,0 ở 64 bước đầy đủ.",
+        "Tuy vậy đây chỉ là sản phẩm nghiên cứu phi thương mại, hãng nói không dành cho triển khai thực tế, mô hình vẫn có thể đưa ra nội dung sai và chưa được đánh giá với ngôn ngữ ngoài tiếng Anh."
+      ],
+      "same_event_coverage_ids": [
+        "28fc6d69d6ebcd01d25a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Black Forest Labs releases FLUNG 8B, a flow-based language model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Black Forest Labs ra FLUNG 8B, mô hình ngôn ngữ soạn 128 token song song, giải mã tới 6,5 token mỗi lượt",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://huggingface.co/black-forest-labs/flung-8b"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn how FLUNG compares with similar models.",
+            "fix": "Add that the company says FLUNG is competitive with open-source discrete diffusion models on math, code and instruction following (p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "Only the best-case speed is given, so the reader may take 6.5 tokens per pass as the default.",
+            "fix": "Mention that the default sampler decodes 4.8 tokens per forward pass and that the faster settings stay within 2 points of full 64-step denoising on every benchmark listed (p005, p029)."
+          },
+          {
+            "question": "notable",
+            "problem": "Missing practical detail on access and hardware.",
+            "fix": "Add that the model runs on a single GPU and that its weights are released on Hugging Face under the CC BY-NC 4.0 license (p002, p006, p010)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "bc0269f5c011c940d54354bfd88f484e53b58d5fa90c28e62c57c8d6c8affbe3",
+        "scored_at": "2026-12-05T15:05:29.389657+00:00"
       },
       "writer_models": [
         "sonnet"
