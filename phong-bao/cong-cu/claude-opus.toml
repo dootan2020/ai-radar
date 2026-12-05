@@ -1,0 +1,21 @@
+id = "claude-opus"
+capabilities = ["kiem-chung"]
+kind = "subscription-boat"
+cost_class = "subscription"
+priority = 40
+monthly_cap_usd = 0
+# Owner, 2026-12-05 16:13 ("Duyệt, sửa đi"): until Codex usage returns, Claude may check and score its own writing
+# with a different model. Codex ran dry on 2026-12-05 02:12 +07 (back 2026-12-10 16:02 +07) and the Antigravity
+# plan had 1% of its week left (back 2026-12-10 20:26 +07), so the checker and the scorer had no second boat and
+# seven cycles in a row stopped at the checker. This lane is that exception, written as a lane of its own: the
+# claude-code lane writes on Sonnet, this one reads on Opus, and every decision records "claude-opus" as the boat
+# that checked or scored it. It has no writing capability, it spends the Claude plan (fuel), and it leaves the
+# registry at expires_at, when Codex is due back.
+boat = "claude-opus"
+fuel = "claude"
+expires_at = 2026-12-10T09:02:00Z
+runner = "batch-cli"
+argv = ["claude", "-p", "--model", "opus", "--output-format", "json"]
+prompt_transport = "stdin"
+[detect]
+env_key = "CLAUDE_CODE_OAUTH_TOKEN"

@@ -11,7 +11,9 @@ boat = "claude"
 runner = "batch-cli"
 # The prompt goes on stdin: the npm claude.CMD shim runs through cmd.exe, which cut argument prompts at 8191 chars
 # and mangled quotes and &|<> from article text (measured 2026-11-29); stdin passes both, as codex does.
-argv = ["claude", "-p", "--output-format", "json"]
+# Sonnet is named here (2026-12-05) so the claude-opus lane reads this lane's writing with a different model, and
+# so the newsroom's bulk desks do not spend the plan's larger models.
+argv = ["claude", "-p", "--model", "sonnet", "--output-format", "json"]
 prompt_transport = "stdin"
 [detect]
 env_key = "CLAUDE_CODE_OAUTH_TOKEN"
