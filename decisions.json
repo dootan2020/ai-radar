@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:07:39.344970+00:00",
-  "input_generated_at": "2026-12-05T14:46:45Z",
+  "generated_at": "2026-12-05T17:05:51.923945+00:00",
+  "input_generated_at": "2026-12-05T16:46:51Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -199785,10 +199785,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good",
       "key_points": [
-        "Theo bài của AIM, Figma muốn đưa thiết kế, code và việc xây dựng có AI hỗ trợ vào một không gian làm việc duy nhất. Bài viết nhận định quản lý sản phẩm nay có thể biến ý tưởng thành nguyên mẫu chạy được và kỹ sư tự tạo giao diện, nhưng làm ra dễ hơn chưa chắc cho sản phẩm tốt hơn.",
-        "Aditya Muttur, kỹ sư của Figma, nói code nay rẻ hơn trước nhiều và không còn là nút thắt. Ông lập luận rằng nút thắt giờ là khả năng nhận ra thiết kế tốt, trực giác và hiểu nhu cầu khách hàng.",
-        "Muttur dẫn dữ liệu của Figma cho biết hơn 70% người không phải nhà thiết kế nay chỉnh sửa thiết kế trên nền tảng này. Cũng theo ông, AI có xu hướng hội tụ về mức trung bình: đạt mức đủ tốt rất nhanh nhưng khó đạt mức xuất sắc.",
-        "Theo Loredana Crisan, giám đốc thiết kế Figma, đưa sản phẩm phức tạp ra thị trường vẫn cần bảo mật, độ tin cậy, tay nghề thiết kế và phán đoán kinh doanh, còn sản phẩm do agent (công cụ AI tự thực hiện tác vụ) tạo ra phải ở dưới sự kiểm soát chính xác của con người."
+        "Figma muốn gộp thiết kế, code và việc xây dựng có AI hỗ trợ vào một không gian làm việc. AIM nhận xét làm ra sản phẩm dễ hơn không tự động cho sản phẩm tốt hơn.",
+        "Aditya Muttur, kỹ sư phần mềm của Figma phụ trách các nhóm về MCP và AI, nói code nay rẻ hơn nhiều và không còn là nút thắt. Theo ông, nút thắt giờ là khả năng nhận ra thiết kế tốt, trực giác và hiểu sản phẩm.",
+        "Giám đốc thiết kế Loredana Crisan phân biệt xây để suy nghĩ, khi nhiều vai trò cùng làm trên một nguyên mẫu, với xây để phát hành, vốn vẫn cần bảo mật, độ tin cậy, tay nghề thiết kế và phán đoán kinh doanh. Muttur nói nhà thiết kế không nhất thiết phải thành kỹ sư và Figma tin cách tốt nhất là cùng xây.",
+        "Muttur tin điều này có thể củng cố vị thế nhà thiết kế, nhưng cũng nói AI có xu hướng hội tụ về mức trung bình: đạt mức đủ tốt rất nhanh, khó đạt mức xuất sắc. Crisan cho rằng các công ty phải làm hệ thống thiết kế dễ hiểu với agent (công cụ AI tự thực hiện tác vụ) và giữ đầu ra của agent dưới sự kiểm soát chính xác của con người."
       ],
       "same_event_coverage_ids": [
         "fc3ff71e76a7ac3bdf69"
@@ -199802,7 +199802,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Lãnh đạo Figma cho rằng khi code rẻ đi, nút thắt chuyển sang phán đoán thiết kế, nhà thiết kế có thể mạnh hơn",
+      "editorial_headline_vi": "Kỹ sư Figma nói code không còn là nút thắt, phán đoán thiết kế mới quan trọng; AI dễ ra 'đủ tốt', khó xuất sắc",
       "summary_sources": [
         {
           "id": "outlet",
@@ -199815,34 +199815,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.7,
+        "value": 8.05,
         "answers": {
           "what": 9,
-          "why": 9,
-          "notable": 9,
-          "meaning": 7
+          "why": 8,
+          "notable": 7,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader gets the shipping requirements but not the distinction behind them. Crisan contrasts building to think, where designers, engineers and PMs work on the same prototype, with building to ship, which still needs specialised expertise.",
-            "fix": "Add Crisan's build-to-think versus build-to-ship distinction, so the requirements in paragraph 4 read as one half of her framework (p020-p021)."
+            "question": "notable",
+            "problem": "The clearest figure for the shift in who builds is missing.",
+            "fix": "Add Muttur's citation of Figma data: more than 70% of non-designers now edit designs on the platform (p031)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn that AI is breaking the traditional order in which product managers define requirements, designers create interfaces and engineers build them.",
+            "fix": "Mention Crisan's point that AI makes this sequence less linear, so people can experiment before turning ideas into products (p011, p012)."
           },
           {
             "question": "meaning",
-            "problem": "The reader misses Crisan's practical takeaway. As more people build with agents, companies must make their design systems readable by AI, connecting libraries, codebases and guidelines.",
-            "fix": "Add one sentence saying Crisan expects design systems to matter more and to need to be readable by AI agents, with libraries, codebases and guidelines connected (p028-p029)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The headline says designers may be stronger, but the reader is not told what the source says about their role. Designers do not need to become engineers, collaboration is still needed, and Figma's AI agent is meant to support design, not replace it.",
-            "fix": "Mention that Muttur says designers need not become software engineers, that 'the best way to build is to build together', and that Figma's agent automates tedious work instead of replacing design (p017-p018, p023)."
-          },
-          {
-            "question": "what",
-            "problem": "Muttur appears only as 'kỹ sư của Figma', while the headline calls the speakers 'lãnh đạo Figma'. The reader does not learn his actual position.",
-            "fix": "Describe Muttur as a Figma software engineer who leads the engineering teams working on MCP and AI (p014)."
+            "problem": "The open question about AI economics is left out.",
+            "fix": "Note that Figma uses token-based pricing and that Muttur admits he does not know how the model will change as adoption grows (p035, p036)."
           }
         ],
         "writer_boats": [
@@ -199850,8 +199845,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "3fa2e32e457036677345a953b0e359f76ee26482feae0c8034c6734338d0cbce",
-        "scored_at": "2026-12-05T13:05:05.743629+00:00"
+        "prose_sha256": "0783b1812cd421ec01b146c580d2f4f154bc3d63dc83327314566a2458b93498",
+        "scored_at": "2026-12-05T17:05:19.272877+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -199965,10 +199960,10 @@
       "use_original_title": false,
       "source_url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
       "key_points": [
-        "Bản tin Kernel Panic của Wired nhận xét rằng nỗi hoảng loạn về mã hóa tuần qua lan rộng chủ yếu do các nhân vật công nghệ nổi tiếng suy đoán công khai và đăng bài mập mờ. Làn sóng này bắt đầu từ nghiên cứu mật mã hậu lượng tử (loại mật mã chống máy tính lượng tử) của Anthropic, mà Wired mô tả là một cuộc tấn công mang tính lý thuyết và rất khó áp dụng vào thực tế.",
-        "Wired kể rằng nhóm Cryptography Incident Review Group lập trang web có mục “forthcoming statement” (thông báo sắp công bố) khiến nhiều người lo lắng suốt nhiều ngày trước khi có thông báo nào. Nhà khoa học máy tính Scott Aaronson viết rằng nên công bố ngay mọi chi tiết, với điều kiện không có rủi ro tức thời như lần này, hoặc chỉ làm việc với rất ít chuyên gia giữ bí mật, chứ không để chuyện thành bí mật công khai lan qua tin đồn.",
-        "Trả lời một bài đăng về tin đồn một phòng thí nghiệm AI hàng đầu đã phá được RSA 2048-bit, Elon Musk viết “I’ve heard this from a few people”, nhưng Wired cho biết chưa có gì công bố tuần này xác nhận tin đồn đó.",
-        "Davi Ottenheimer, người tạo bộ công cụ [PQ]probe, nói việc chuyển đổi tốn nhiều tháng và cần bình tĩnh làm cho xong, còn Wired lưu ý các tổ chức có lợi ích khác nhau khi thổi phồng hay trấn an nỗi sợ."
+        "Bản tin Kernel Panic của Wired nhận xét rằng nỗi hoảng loạn về mã hóa tuần qua lan rộng chủ yếu do các nhà công nghệ nổi tiếng suy đoán công khai và đăng bài mập mờ. Nỗi lo về nghiên cứu mật mã hậu lượng tử (loại chống máy tính lượng tử) của Anthropic hóa ra hoàn toàn không cần thiết; Wired mô tả đó là cuộc tấn công lý thuyết, rất khó áp dụng.",
+        "Vài giờ sau, Prince khuyên làm theo hướng dẫn của NSA để chuyển sang mật mã hậu lượng tử, nói đây không còn là diễn tập.",
+        "Elon Musk đáp lại bài về tin đồn một phòng thí nghiệm AI hàng đầu đã phá RSA 2048-bit bằng câu “I’ve heard this from a few people”, nhưng Wired cho biết tuần này chưa có gì công bố xác nhận tin đồn đó.",
+        "Dù vậy, NIST của Mỹ nêu rõ các tổ chức nên tăng tốc mạnh mẽ việc chuyển sang mật mã hậu lượng tử, còn Google và Mozilla cho biết Chrome và Firefox sẽ ngừng chấp nhận chứng chỉ web ký bằng một thuật toán chữ ký phổ biến đang bị đồn là đã bị phá."
       ],
       "same_event_coverage_ids": [
         "bd3f819c8f5a4d42cddb"
@@ -199985,7 +199980,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Wired: suy đoán và bài đăng mập mờ của giới công nghệ khiến hoảng loạn về mã hóa lan rộng sau nghiên cứu của Anthropic",
+      "editorial_headline_vi": "Wired: Prince, Musk đăng mập mờ làm hoảng loạn mã hóa lan rộng, NIST giục chuyển sang mật mã hậu lượng tử",
       "summary_sources": [
         {
           "id": "outlet",
@@ -199998,34 +199993,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.8,
+        "value": 6.25,
         "answers": {
           "what": 7,
-          "why": 9,
-          "notable": 6,
-          "meaning": 5
+          "why": 7,
+          "notable": 5,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader never learns that the week had real practical consequences, so it reads as only a hype story.",
-            "fix": "Add that NIST told organizations to 'aggressively accelerate' their post-quantum transition and to re-evaluate how long quantum-vulnerable algorithms will stay adequate, and that the US and other governments shifted guidance toward adopting post-quantum schemes as soon as possible (p003, p014, p015)."
-          },
-          {
             "question": "notable",
-            "problem": "The Prince episode, the most visible trigger of the panic, is missing. So is the fact that it concerned findings unrelated to Anthropic's research, which leaves the reader thinking all the alarm came from Anthropic.",
-            "fix": "Add that Cloudflare CEO Matthew Prince warned that anything using RSA or elliptic-curve cryptography should be assumed affected, that Bitcoin's price fell, and that he later advised following NSA guidance, saying 'we're not doomed … but this is no longer a drill'. State that these findings apparently had nothing to do with Anthropic's post-quantum work (p007, p008)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The browser response is missing.",
-            "fix": "Mention that Google and Mozilla said Chrome and Firefox will stop accepting web certificates signed with a widely used signature algorithm increasingly rumored to have a break (p014)."
+            "problem": "Paragraph 2 opens with 'Vài giờ sau' and gives no earlier event, so the reader never learns Prince's first warning or who he is. Quoting only 'no longer a drill' makes the advice sound more alarming than it was.",
+            "fix": "Introduce Prince as Cloudflare's CEO. Give his first post ('assume anything that uses RSA or Elliptic Curve cryptography' is impacted) and the Bitcoin drop, and add his reassurance that 'we're not doomed... we have time' (p007, p008)."
           },
           {
             "question": "what",
-            "problem": "The source says the fear about Anthropic's research turned out to be completely unnecessary. The Vietnamese implies this but never says it.",
-            "fix": "State plainly that the fear over Anthropic's post-quantum research was unnecessary, because the attack is theoretical and highly impractical (p003, p005)."
+            "problem": "The reader may think Prince's warnings were about Anthropic's research.",
+            "fix": "Say that Prince's warnings concerned separate findings that apparently had nothing to do with Anthropic's post-quantum research (p003, p007)."
+          },
+          {
+            "question": "why",
+            "problem": "The headline blames the panic on Prince and Musk alone. The source blames 'prominent technologists' in general, plus the CIRG's ominous 'forthcoming statement' page.",
+            "fix": "Make the headline cause broader, and mention that the CIRG's teaser page caused days of fear before any statement came out (p003, p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's main lesson about how breakthroughs should be disclosed is missing.",
+            "fix": "Add Aaronson's advice: disclose all details at once, or keep secrecy to at most about three experts, rather than letting a finding spread by rumor (p010)."
           }
         ],
         "writer_boats": [
@@ -200033,8 +200028,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "3b6f0b0bcbb45b40da706a806ab0834e54122908af513b40ec982009ae814781",
-        "scored_at": "2026-12-05T15:05:29.389527+00:00"
+        "prose_sha256": "60e75292fe2b21c9d29dd09b1d9ff4d13109306543b7b7354843033fc6232a2d",
+        "scored_at": "2026-12-05T17:05:19.272772+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -200151,6 +200146,217 @@
       "writer_models": [
         "sonnet"
       ]
+    },
+    {
+      "id": "6006ed602d69be6e7137",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "key_points": [
+        "Jensen Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times during closed-door testimony to the House Foreign Affairs Committee.",
+        "Committee Chairman Brian Mast criticized Huang for \"willful blindness\" after Tuesday's testimony.",
+        "The full transcript of the testimony is now available to the public.",
+        "Asked by John Moolenaar whether he holds a national security clearance, Huang replied \"From time to time, sir.\"",
+        "Asked which clearance he holds, Huang said \"I'm not certain, sir.\""
+      ],
+      "same_event_coverage_ids": [
+        "18ac685a8fe64144ee65"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jensen Huang's House testimony",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang",
+          "Brian Mast",
+          "John Moolenaar",
+          "Alice Huang"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "50cd863e92ee623ec02b",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "51ec46825b340e5652bf"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "641b69911997fd9c27f3",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Interview with eBay's CEO about Gen Z and resale. AI investment is mentioned only in passing.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-05/ebay-bets-on-gen-z-and-the-resale-market-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3e9f21997394ed914989"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "682b2091cc3c2f334dc3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b1c2c43b5cf2aebf7eb4",
+        "c9ede1a0d98dac469225"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI cyberattack on Government of Canada",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "region_locked:Canada",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "866f8ccffd90e2fe95bb",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6dd32e82e7d671814812"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI data center land prices",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e50a7590e984399db3c0",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Reddit forum thread titled \"Nepotism at Anthropic\" with no summary or source text. It is casual social chatter with no substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "75f34e25e90ba730c72b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9f4c5b3a363371b36cb7",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "podcast",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "key_points": [
+        "Odyssey is building world models that can control robots and other mechanical devices.",
+        "Oliver Cameron argues that world models trained on large amounts of video would be more robust than narrow self-driving systems.",
+        "A data vendor pitched Cameron backstage on supplying video data at $100 per hour."
+      ],
+      "same_event_coverage_ids": [
+        "b5463078e866a04aa8d3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Odyssey CEO Oliver Cameron on world models for robots",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Oliver Cameron"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "67d586e9f8ecc6dcccad",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Personal blog post of general career advice for a machine learning PhD. It reports no AI event, trend or development.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://kidger.site/thoughts/just-know-stuff/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6559beac98025a5e20cb"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
