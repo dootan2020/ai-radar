@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T11:13:24.556287+00:00",
-  "input_generated_at": "2026-12-05T10:48:01Z",
+  "generated_at": "2026-12-05T13:08:18.245707+00:00",
+  "input_generated_at": "2026-12-05T12:46:50Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -199172,10 +199172,10 @@
       "use_original_title": false,
       "source_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "key_points": [
-        "Jared Kaplan, đồng sáng lập kiêm giám đốc khoa học của Anthropic, phản hồi đề xuất của Jakub Pachocki, giám đốc khoa học OpenAI, rằng các lab đặt giới hạn chung dựa trên pretraining loss (mức sai số đo khi huấn luyện ban đầu). Theo đề xuất đó, mỗi lab cam kết không vượt từng giới hạn cho tới khi khả năng hiểu và giám sát hành vi AI đạt một mốc nhất định.",
-        "Theo ông, nếu chỉ giới hạn pretraining, các lab sẽ tăng cường RL (huấn luyện bằng phản hồi thưởng phạt), và đó có thể là con đường nguy hiểm hơn; ông cũng cho rằng loss là cổng chặn kém với các rủi ro như lệch mục tiêu.",
-        "Kaplan cho biết với các mô hình ra mắt năm nay, chỉ số AECI tăng khi loss giảm, nhưng mối quan hệ giữa hai đại lượng không ổn định theo thời gian. Ông dẫn ước tính của METR rằng loss của OpenAI giảm nhanh hơn khoảng 4 đến 10 lần từ đầu năm 2026, trong khi ECI (chỉ số năng lực tính từ các bộ bài kiểm tra benchmark) không tăng tốc tương ứng.",
-        "Ông xem đề xuất trong bài của Dario, theo đó các công ty AI không dùng mô hình nội bộ tiên phong cho nghiên cứu năng lực AI trong một số ngày sau huấn luyện, là hướng đáng hứa hẹn có thể đi cùng các chỉ số này."
+        "Jared Kaplan, đồng sáng lập kiêm giám đốc khoa học của Anthropic, phản hồi đề xuất của Jakub Pachocki, giám đốc khoa học OpenAI, rằng các lab tự đặt “giới hạn chung” dựa trên pretraining loss (mức sai số đo khi huấn luyện ban đầu) và các phép đo khác. Theo đề xuất đó, mỗi lab cam kết không vượt từng giới hạn cho đến khi khả năng hiểu và giám sát hành vi AI đạt một mốc nhất định.",
+        "Ông nói mối lo chính của mình không phải gian lận cố ý, mà là các lab chọn những cách huấn luyện làm loss đo được cao hơn mà mô hình cuối không yếu đi.",
+        "Với các mô hình ra mắt năm nay, chỉ số AECI tăng khi loss giảm, nhưng quan hệ giữa hai đại lượng không ổn định theo thời gian. Ông dẫn ước tính của METR rằng loss của OpenAI giảm nhanh hơn khoảng 4 đến 10 lần từ đầu năm 2026, trong khi ECI (chỉ số năng lực phụ thuộc vào bộ benchmark được chọn) không tăng tốc tương ứng.",
+        "Theo ông, giới hạn nào cũng có thể cần vài thước đo cùng lúc và người đánh giá độc lập, còn đề xuất của Dario về độ trễ sau huấn luyện có thể đi cùng các chỉ số này."
       ],
       "same_event_coverage_ids": [
         "51a7e8b3541a37b77c27"
@@ -199192,7 +199192,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Kaplan (Anthropic) đáp lại OpenAI: giới hạn AI chỉ bằng loss có thể đẩy lab sang RL, theo ông là hướng nguy hiểm hơn",
+      "editorial_headline_vi": "Kaplan (Anthropic) trả lời OpenAI: chỉ giới hạn pretraining loss có thể đẩy lab sang RL, vốn có thể nguy hiểm hơn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -199207,39 +199207,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.95,
+        "value": 8.65,
         "answers": {
-          "what": 8,
-          "why": 7,
-          "notable": 10,
-          "meaning": 5
+          "what": 9,
+          "why": 8,
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader misses Kaplan's actual proposal: any limit should combine several metrics and use independent, embedded evaluators, which he calls among the most critical measures.",
-            "fix": "Add that a pacing regime must combine several measures with embedded evaluators who have employee-like access, and that Anthropic and OpenAI have already committed to such evaluators (outlet:p039, outlet:p061, outlet:p036)."
-          },
-          {
-            "question": "what",
-            "problem": "The headline says RL 'là hướng nguy hiểm hơn' (is the more dangerous path) as a firm judgment, but Kaplan only says it 'may be a more dangerous path'.",
-            "fix": "Keep the hedge in the headline, for example 'có thể nguy hiểm hơn' (may be more dangerous) (outlet:p009)."
+            "problem": "Dario's proposal is reduced to 'a delay after training'. Readers miss that it means not using frontier internal models for AI-capabilities R&D for a set number of days. They also miss that Kaplan calls embedded evaluators with employee-like access one of the most critical measures.",
+            "fix": "State the delay's scope and Kaplan's emphasis on embedded evaluators (outlet:p061)."
           },
           {
             "question": "why",
-            "problem": "The reader is not told the second drawback Kaplan stresses: a loss limit gives labs a rational incentive to pick training methods that raise measured loss without making the model weaker.",
-            "fix": "Mention this incentive to game the metric through training choices, which Kaplan says is his main concern rather than deliberate cheating (outlet:p032)."
+            "problem": "The body never explains the RL incentive beyond the headline, and it leaves out Kaplan's point that loss is a poor gate on risks such as misalignment.",
+            "fix": "Add that limiting only pretraining would lead labs to scale up RL, which may be more dangerous, and that loss does not gate misalignment risk (outlet:p009, outlet:p060)."
           },
           {
-            "question": "what",
-            "problem": "Pachocki's proposal is described as based on loss alone, but it covers loss 'and other measurements'.",
-            "fix": "Describe the limits as based on loss and other measurements (outlet:p002, outlet:p055)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The text does not say that Kaplan also sees serious weaknesses in ECI, the alternative metric. It is noisy, depends on which benchmarks are chosen, and can be gamed or sandbagged.",
-            "fix": "Briefly note ECI's weaknesses so the reader does not take ECI to be his clean replacement for loss (outlet:p037)."
+            "question": "notable",
+            "problem": "Kaplan's supporting evidence is missing: running the same RL on more capable pretrained models has tended to give models that appear as aligned or more aligned, though evaluation awareness makes this less than conclusive.",
+            "fix": "Briefly add this observation with its caveat (outlet:p044)."
           }
         ],
         "writer_boats": [
@@ -199247,8 +199237,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "a348debae4fa6873b8fa53d8f77cec8911579c8248f292798c7cbcd6de2d73b5",
-        "scored_at": "2026-12-05T09:44:31.780302+00:00"
+        "prose_sha256": "c45dfbbc1ca92db650032980baad52a7f869e19dbbd5656b7c46f731d13e4da2",
+        "scored_at": "2026-12-05T13:07:37.672001+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -199304,10 +199294,10 @@
       "use_original_title": true,
       "source_url": "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning",
       "key_points": [
-        "Các công ty tiền mã hóa đang gấp rút nâng cấp hệ thống, trong khi tài sản số mất 200 tỷ USD vì lo ngại AI đe dọa mã hóa, theo SCMP. Các sàn giao dịch lập luận rằng những lỗ hổng liên quan đến AI chưa phải mối đe dọa tức thời.",
-        "SCMP mô tả đây là những mối đe dọa từ AI đối với mã hóa đang đến gần, và một số người trong ngành gọi đó là một trong những phép thử lớn nhất của lĩnh vực.",
-        "Theo bài báo, “Code Red” có nghĩa là công việc liên quan phải được đặt lên ưu tiên hàng đầu.",
-        "Giới lãnh đạo ngành vừa trấn an nhà đầu tư rằng AI chưa là mối đe dọa gần, vừa kêu gọi hành động ngay để chuẩn bị cho các cuộc tấn công tinh vi hơn."
+        "Theo SCMP, tài sản tiền mã hóa đã mất 200 tỷ USD sau cảnh báo của Cơ quan An ninh Quốc gia Mỹ (NSA), khi nỗi lo AI đe dọa mã hóa lan rộng. Các công ty trong ngành đang gấp rút nâng cấp hệ thống, và một số người gọi đây là một trong những phép thử lớn nhất của lĩnh vực.",
+        "Nỗi lo mà SCMP nêu là các tiến bộ gần đây của trí tuệ nhân tạo có thể đe dọa an ninh tài sản tiền mã hóa trong thời gian gần. Các sàn giao dịch lập luận rằng những lỗ hổng liên quan đến AI chưa phải là mối đe dọa tức thời.",
+        "Theo bài báo, Code Red nghĩa là công việc liên quan phải được đặt lên ưu tiên hàng đầu.",
+        "Giới điều hành vừa trấn an nhà đầu tư rằng mối đe dọa chưa cận kề, vừa kêu gọi “hành động ngay” để chuẩn bị cho các cuộc tấn công tinh vi hơn."
       ],
       "same_event_coverage_ids": [
         "98b042a2abd93bcc7c60"
@@ -199323,7 +199313,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tiền mã hóa mất 200 tỷ USD vì lo AI đe dọa mã hóa, CEO Coinbase ban bố “Code Red”",
+      "editorial_headline_vi": "Tiền mã hóa mất 200 tỷ USD sau cảnh báo của NSA về AI, Coinbase ban bố “Code Red” nâng cấp bảo mật hậu lượng tử",
       "summary_sources": [
         {
           "id": "outlet",
@@ -199336,24 +199326,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.0,
+        "value": 8.4,
         "answers": {
-          "what": 7,
-          "why": 7,
-          "notable": 6,
+          "what": 9,
+          "why": 9,
+          "notable": 7,
           "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader is told what 'Code Red' means but not what it is for or who declared it in the body.",
-            "fix": "State that Coinbase CEO Brian Armstrong declared a Code Red to speed up post-quantum protections, and that Coinbase is the largest US exchange (p005)."
-          },
-          {
-            "question": "why",
-            "problem": "The NSA warning that triggered the sell-off is absent.",
-            "fix": "Say that the US$200 billion loss followed an NSA warning about AI threats to encryption (p001)."
+            "problem": "In the body, the Code Red sentence has no speaker. Readers do not learn that Coinbase CEO Brian Armstrong declared it, on social media on Friday, to speed up post-quantum protections.",
+            "fix": "Credit the Code Red to Brian Armstrong, CEO of Coinbase, the largest US crypto exchange, who announced it on social media on Friday to put post-quantum work first (outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -199361,8 +199346,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "6e7737c975947ec777a01cb7a450f8e659359f120a7075f10c81ac7f18ba170a",
-        "scored_at": "2026-12-05T10:22:08.683914+00:00"
+        "prose_sha256": "16a960a5a694fccdc230ef0a636f31ee321e690b540fa4fa274c906316bf49df",
+        "scored_at": "2026-12-05T13:07:37.671878+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -199781,6 +199766,96 @@
         "availability": "global",
         "is_leak": false
       }
+    },
+    {
+      "id": "a291f2918eda495772b4",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good",
+      "key_points": [
+        "Theo bài của AIM, Figma muốn đưa thiết kế, code và việc xây dựng có AI hỗ trợ vào một không gian làm việc duy nhất. Bài viết nhận định quản lý sản phẩm nay có thể biến ý tưởng thành nguyên mẫu chạy được và kỹ sư tự tạo giao diện, nhưng làm ra dễ hơn chưa chắc cho sản phẩm tốt hơn.",
+        "Aditya Muttur, kỹ sư của Figma, nói code nay rẻ hơn trước nhiều và không còn là nút thắt. Ông lập luận rằng nút thắt giờ là khả năng nhận ra thiết kế tốt, trực giác và hiểu nhu cầu khách hàng.",
+        "Muttur dẫn dữ liệu của Figma cho biết hơn 70% người không phải nhà thiết kế nay chỉnh sửa thiết kế trên nền tảng này. Cũng theo ông, AI có xu hướng hội tụ về mức trung bình: đạt mức đủ tốt rất nhanh nhưng khó đạt mức xuất sắc.",
+        "Theo Loredana Crisan, giám đốc thiết kế Figma, đưa sản phẩm phức tạp ra thị trường vẫn cần bảo mật, độ tin cậy, tay nghề thiết kế và phán đoán kinh doanh, còn sản phẩm do agent (công cụ AI tự thực hiện tác vụ) tạo ra phải ở dưới sự kiểm soát chính xác của con người."
+      ],
+      "same_event_coverage_ids": [
+        "fc3ff71e76a7ac3bdf69"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Figma and the value of design judgement as AI lowers software-building barriers",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Lãnh đạo Figma cho rằng khi code rẻ đi, nút thắt chuyển sang phán đoán thiết kế, nhà thiết kế có thể mạnh hơn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader gets the shipping requirements but not the distinction behind them. Crisan contrasts building to think, where designers, engineers and PMs work on the same prototype, with building to ship, which still needs specialised expertise.",
+            "fix": "Add Crisan's build-to-think versus build-to-ship distinction, so the requirements in paragraph 4 read as one half of her framework (p020-p021)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses Crisan's practical takeaway. As more people build with agents, companies must make their design systems readable by AI, connecting libraries, codebases and guidelines.",
+            "fix": "Add one sentence saying Crisan expects design systems to matter more and to need to be readable by AI agents, with libraries, codebases and guidelines connected (p028-p029)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The headline says designers may be stronger, but the reader is not told what the source says about their role. Designers do not need to become engineers, collaboration is still needed, and Figma's AI agent is meant to support design, not replace it.",
+            "fix": "Mention that Muttur says designers need not become software engineers, that 'the best way to build is to build together', and that Figma's agent automates tedious work instead of replacing design (p017-p018, p023)."
+          },
+          {
+            "question": "what",
+            "problem": "Muttur appears only as 'kỹ sư của Figma', while the headline calls the speakers 'lãnh đạo Figma'. The reader does not learn his actual position.",
+            "fix": "Describe Muttur as a Figma software engineer who leads the engineering teams working on MCP and AI (p014)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "3fa2e32e457036677345a953b0e359f76ee26482feae0c8034c6734338d0cbce",
+        "scored_at": "2026-12-05T13:05:05.743629+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
     }
   ]
 }
