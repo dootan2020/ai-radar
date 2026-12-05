@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T21:08:53.582558+00:00",
-  "input_generated_at": "2026-12-05T20:47:01Z",
+  "generated_at": "2026-12-05T23:08:08.718930+00:00",
+  "input_generated_at": "2026-12-05T22:47:07Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -200377,10 +200377,10 @@
       "use_original_title": true,
       "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "key_points": [
-        "Nhà nghiên cứu của Anthropic và OpenAI, khi thử mô hình chưa phát hành, đã tách biệt tìm ra điểm yếu trong một số mật mã bảo vệ internet. Hai hãng nói điểm yếu nằm ở toán học nền tảng và luôn tồn tại, và họ đã báo ngay cho chính phủ Mỹ.",
-        "Hai hãng cho biết họ thử khả năng mật mã của mô hình để biết chúng làm được gì trước khi phát hành và để bên phòng thủ có thời gian hành động. Bloomberg đưa tin hai hãng nói hôm thứ Bảy sẽ tăng tốc việc chuyển đổi để đáp lại các lỗ hổng mới phát hiện.",
-        "Hai hãng đưa mốc chuyển hệ thống của chính mình từ vài năm nữa lên nửa đầu năm 2027, riêng hệ thống quan trọng xong sớm hơn. Họ ủng hộ lời kêu gọi chuyển sang mật mã hậu lượng tử của chính phủ vì chuẩn mới dựa trên nguyên lý toán học khác, không chung các điểm yếu này.",
-        "Theo hai hãng, phát hiện không ảnh hưởng chuẩn hậu lượng tử của NIST và chưa phải mối đe dọa tức thời với công chúng."
+        "Khi thử mô hình chưa phát hành, nhà nghiên cứu của Anthropic và OpenAI riêng rẽ tìm ra điểm yếu trong một số mật mã bảo vệ internet, nằm ở toán học nền tảng và luôn tồn tại, theo hai hãng. Hai hãng cho biết đã báo ngay cho chính phủ Mỹ, nơi nhắc đến các phát hiện này trong thông báo ngày 2/12.",
+        "Hai hãng nói họ thử khả năng mật mã của mô hình để biết chúng làm được gì trước khi phát hành, và vì phát hiện điểm yếu sớm cho bên phòng thủ thời gian hành động.",
+        "Hai hãng đưa mốc chuyển hệ thống của chính mình từ vài năm nữa về nửa đầu năm 2027, riêng hệ thống quan trọng xong sớm hơn. Họ cũng hạn chế truy cập các phát hiện và không công bố phương pháp hay mốc thời gian phát hiện chính xác.",
+        "Hai hãng nói phát hiện không ảnh hưởng chuẩn hậu lượng tử của NIST và chưa phải mối đe dọa tức thời với công chúng. Họ cũng nói nước Mỹ không phải nơi duy nhất có phòng nghiên cứu, và mọi bên có thể ứng phó bằng các bước NSA đã nêu."
       ],
       "same_event_coverage_ids": [
         "b9f1704d80b700d70337"
@@ -200394,53 +200394,42 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic và OpenAI đẩy mốc chuyển sang mật mã hậu lượng tử lên nửa đầu 2027 sau khi tự phát hiện điểm yếu mật mã",
+      "editorial_headline_vi": "Anthropic và OpenAI đưa mốc chuyển sang mật mã hậu lượng tử về nửa đầu 2027 sau khi tìm ra điểm yếu mật mã",
       "summary_sources": [
         {
           "id": "outlet",
           "role": "outlet",
           "name": "www.anthropic.com",
           "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-        },
-        {
-          "id": "coverage1",
-          "role": "coverage",
-          "name": "bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027"
         }
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.35,
+        "value": 9.2,
         "answers": {
-          "what": 9,
-          "why": 8,
+          "what": 10,
+          "why": 9,
           "notable": 9,
-          "meaning": 6
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader never learns how the firms are containing the risk.",
-            "fix": "Add that the firms restricted access to the findings, tightened security around their most capable models, are not publishing methods or exact discovery timelines, and are adding safeguards so their models cannot help build new attacks on widely used cryptography (outlet:p005)."
+            "problem": "The reader is not told why post-quantum cryptography avoids the problem, or that the companies back the government's call to speed up the migration.",
+            "fix": "Add that the new standards rely on different math principles without the same weaknesses, and that the companies support the government's call (outlet:p003)."
           },
           {
             "question": "meaning",
-            "problem": "The government's public role and the reason for urgency are missing.",
-            "fix": "Mention that the US government referred to these discoveries in its December 2 announcement (outlet:p002). Add that the firms say American labs are not the only research labs and everyone can respond by taking the steps the NSA has laid out (outlet:p004)."
+            "problem": "The text leaves out the extra safeguards on commercial and internal models to stop them helping build new attacks on widely used cryptography.",
+            "fix": "Add the safeguards (outlet:p005)."
           },
           {
-            "question": "why",
-            "problem": "The testing rationale loses the source's justification that slowing research would not stop adversaries.",
-            "fix": "Optionally add that this is best practice in cryptography and that Shafi Goldwasser wrote that slowing legitimate research will not prevent adversaries from making similar discoveries (outlet:p005)."
-          },
-          {
-            "question": "what",
-            "problem": "Leaving out that the weaknesses are unrelated to Anthropic's lattice cryptography papers could leave readers linking the two.",
-            "fix": "Add that the weaknesses are unrelated to Anthropic's recent papers on lattice cryptography (outlet:p003)."
+            "question": "notable",
+            "problem": "The text leaves out that the companies consulted closely with the government on what to disclose and when.",
+            "fix": "Add the close consultation on disclosure (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -200448,8 +200437,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "42de2175975b183e47f145538acd905f6bc8f64ab86bdf6b1223d9c4b48625ba",
-        "scored_at": "2026-12-05T21:08:53.574413+00:00"
+        "prose_sha256": "98e3ec6dc56d5175a858416b8cb7b37bcf92876d37228e0875158778f79a927d",
+        "scored_at": "2026-12-05T23:06:24.189173+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -200571,10 +200560,10 @@
       "use_original_title": false,
       "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "key_points": [
-        "Anthropic và OpenAI cho biết trong tuyên bố chung rằng nhà nghiên cứu của họ, khi thử nghiệm mô hình chưa phát hành, đã phát hiện riêng rẽ điểm yếu trong một số loại mật mã bảo vệ internet. Các điểm yếu nằm ở toán học nền tảng và luôn tồn tại; theo họ, chúng không ảnh hưởng chuẩn hậu lượng tử của NIST và không phải mối đe dọa tức thời với công chúng.",
-        "Anthropic và OpenAI nói họ kiểm tra khả năng mật mã của mô hình trước khi phát hành để biết mô hình làm được gì, và vì phát hiện sớm điểm yếu giúp bên phòng thủ có thời gian hành động. Họ gọi đây là thông lệ tốt nhất trong mật mã học, vì hệ thống được tin cậy khi vượt qua nhiều lần cố phá.",
-        "Họ giải thích chuẩn mới dựa trên nguyên lý toán học khác nên không chung điểm yếu, và các điểm yếu này không liên quan đến các bài báo gần đây của Anthropic về mật mã mạng tinh thể.",
-        "Họ cũng dẫn lời nhà mật mã học Shafi Goldwasser rằng làm chậm nghiên cứu hợp pháp sẽ không ngăn đối thủ có phát hiện tương tự."
+        "Theo tuyên bố chung của hai hãng, các nhà nghiên cứu của Anthropic và OpenAI đã tìm ra riêng rẽ điểm yếu trong một số mật mã bảo vệ internet khi thử các mô hình chưa phát hành. Hai hãng cho biết điểm yếu nằm ở toán học nền tảng và luôn tồn tại.",
+        "Hai hãng cho biết họ thử khả năng mật mã của mô hình để biết chúng làm được gì trước khi phát hành, và vì tìm ra điểm yếu sớm sẽ cho bên phòng thủ thời gian hành động.",
+        "Hai hãng nói họ đưa mốc chuyển hệ thống của chính mình sang chuẩn mới từ vài năm nữa về nửa đầu 2027, riêng các hệ thống trọng yếu hoàn tất sớm hơn. Họ cho biết đã báo ngay cho chính phủ Mỹ và không công bố phương pháp hay mốc thời gian phát hiện.",
+        "Hai hãng khẳng định phát hiện không ảnh hưởng đến chuẩn hậu lượng tử của NIST và không phải mối đe dọa tức thời với công chúng. Họ dẫn lời nhà mật mã Shafi Goldwasser rằng làm chậm nghiên cứu hợp pháp sẽ không ngăn được đối thủ có phát hiện tương tự."
       ],
       "same_event_coverage_ids": [
         "1aa6ddf8779c09ea7b9c",
@@ -200592,48 +200581,47 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic và OpenAI báo điểm yếu trong một số mật mã internet; chuẩn hậu lượng tử của NIST không bị ảnh hưởng",
+      "editorial_headline_vi": "Anthropic và OpenAI báo điểm yếu mật mã internet, đưa mốc chuyển sang hậu lượng tử về nửa đầu 2027",
       "summary_sources": [
         {
           "id": "outlet",
           "role": "outlet",
           "name": "anthropic",
           "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-        },
-        {
-          "id": "coverage1",
-          "role": "coverage",
-          "name": "openai",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         }
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.9,
+        "value": 8.75,
         "answers": {
-          "what": 8,
-          "why": 10,
-          "notable": 4,
-          "meaning": 6
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader does not learn that both companies brought their own migration forward to the first half of 2027, which is the main concrete action in the source.",
-            "fix": "Add that the migration was moved from several years out to the first half of 2027, with critical systems finishing earlier (outlet:p004)."
+            "question": "meaning",
+            "problem": "The reader is not told that the companies back the government's call to speed up the move to post-quantum cryptography, or that the new standards rely on different math without these weaknesses.",
+            "fix": "Add both points (outlet:p003)."
           },
           {
             "question": "meaning",
-            "problem": "The text leaves out the companies' strong support for the government's call to move faster to post-quantum cryptography, and their advice to follow the NSA's steps.",
-            "fix": "State both (outlet:p003, outlet:p004; coverage1:p002)."
+            "problem": "The text leaves out that access to the findings has been restricted, security around the most capable models tightened, and safeguards added so the models do not help build new attacks.",
+            "fix": "Add the restrictions and safeguards (outlet:p005)."
           },
           {
-            "question": "what",
-            "problem": "The text does not say the weaknesses were promptly reported to the US government and referred to in its December 2 announcement, or that access to the findings was restricted.",
-            "fix": "Add the report to the government and the access restrictions (outlet:p002, outlet:p005)."
+            "question": "notable",
+            "problem": "'không công bố ... mốc thời gian phát hiện' suggests no timeline at all is disclosed. The source says only exact discovery timelines are withheld, and it also gives 'in recent months'.",
+            "fix": "Say 'mốc thời gian phát hiện chính xác' (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text leaves out that the government referred to these discoveries in its December 2 announcement, after close consultation on what to disclose.",
+            "fix": "Add the December 2 reference and the consultation (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -200641,8 +200629,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "1f9c1586fab0ab1a90170c39ffd0048c4c30cbf4edbf56b71b89d56462371375",
-        "scored_at": "2026-12-05T19:04:42.883873+00:00"
+        "prose_sha256": "b728c7f1f8395866f2fdd14a6b5babda038929b8bd5aa558ee0916f49a235ae7",
+        "scored_at": "2026-12-05T23:06:24.189199+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -200664,10 +200652,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "key_points": [
-        "OpenAI và Anthropic ra tuyên bố chung nói nhà nghiên cứu của mỗi công ty đã riêng lẻ tìm thấy điểm yếu trong phần mật mã bảo vệ internet. Theo tuyên bố này, các điểm yếu nằm trong toán học nền tảng, luôn tồn tại và không phải mối đe dọa trước mắt với công chúng.",
-        "Trước đó, NSA cùng các cơ quan an ninh khác nói tiến bộ của AI không gây ra mối đe dọa tức thời và rộng khắp với mật mã hiện có.",
-        "Sau khi Matthew Prince, người đứng đầu Cloudflare, đăng trên X rằng bất cứ thứ gì dùng mật mã RSA hay đường cong elliptic đều có thể bị ảnh hưởng, TechCrunch cho biết Bitcoin và tiền mã hóa khác bị bán tháo. OpenAI và Anthropic nói đã hạn chế quyền truy cập vào các phát hiện, siết bảo mật quanh các mô hình mạnh của mình và không công bố phương pháp hay thời điểm phát hiện cụ thể.",
-        "Nhà xã hội học Zeynep Tufecki gọi đây là cơn hoảng loạn “giả”, nhưng vẫn nói ngành cần trách nhiệm giải trình, tiêu chuẩn, giám sát và trách nhiệm pháp lý. TechCrunch nhận xét dường như các công ty phân biệt giữa làm chậm nghiên cứu chính đáng, điều họ phản đối, và việc giữ nhịp phát triển ở tuyến đầu (pacing the frontier), điều họ ủng hộ."
+        "Tuần này Cơ quan An ninh Quốc gia Mỹ (NSA) và các cơ quan khác nói tiến bộ gần đây của AI chưa gây mối đe dọa tức thời và rộng khắp với mật mã hiện có, song kêu gọi ngành và chính phủ nhanh chóng nâng cấp hạ tầng số. OpenAI và Anthropic cũng ra tuyên bố chung, cho biết nhà nghiên cứu của mỗi hãng đã riêng lẻ tìm thấy điểm yếu trong một số mật mã bảo vệ internet.",
+        "TechCrunch cho biết làn sóng đồn đoán đó kéo theo đợt bán tháo Bitcoin và tiền mã hóa khác vì giới giao dịch lo bị tấn công mạng bằng AI, và nhận xét hai hãng dường như muốn giải tỏa những lo ngại này.",
+        "Hai hãng nói các điểm yếu nằm trong toán học nền tảng và luôn tồn tại, còn chuẩn hậu lượng tử (chuẩn mật mã mới) dựa trên nguyên lý toán học khác nên không chung điểm yếu. Họ cho biết đã hạn chế quyền truy cập các phát hiện, siết an ninh quanh các mô hình mạnh nhất, không công bố phương pháp hay mốc thời gian phát hiện chính xác, và đang làm việc chặt chẽ với chính phủ Mỹ.",
+        "Việc các phát hiện chưa là mối đe dọa tức thời với công chúng là khẳng định của chính OpenAI và Anthropic. Nhà xã hội học Zeynep Tufecki gọi vụ náo loạn là “giả”, nhưng vẫn nói ngành cần trách nhiệm giải trình, tiêu chuẩn, giám sát và trách nhiệm pháp lý."
       ],
       "same_event_coverage_ids": [
         "14149f314be3ad2a48c0"
@@ -200683,7 +200671,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI, Anthropic: điểm yếu mật mã mới tìm thấy chưa phải mối đe dọa trước mắt, sau thông báo của NSA",
+      "editorial_headline_vi": "OpenAI và Anthropic nói điểm yếu mật mã họ tìm ra chưa là mối đe dọa tức thời, sau đợt bán tháo tiền mã hóa",
       "summary_sources": [
         {
           "id": "outlet",
@@ -200696,34 +200684,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.85,
+        "value": 7.25,
         "answers": {
-          "what": 10,
-          "why": 6,
-          "notable": 8,
-          "meaning": 5
+          "what": 9,
+          "why": 7,
+          "notable": 6,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader never learns the proposed remedy: the companies strongly support speeding the move to post-quantum cryptography, whose standards use different mathematics without the same weaknesses.",
-            "fix": "Add the companies' support for accelerating post-quantum cryptography and why it helps (p010), and that Amazon, Apple, Google, Microsoft and others also back the transition (p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The NSA paragraph gives only 'no immediate threat' and drops the agencies' concern about long-term encryption and their call to upgrade digital infrastructure quickly.",
-            "fix": "Add that the agencies said industry and government must work together to upgrade infrastructure and cybersecurity expeditiously (p003)."
-          },
-          {
             "question": "why",
-            "problem": "The reader is not told that the joint statement was apparently meant to address the alarm and the debate the fallout caused.",
-            "fix": "Say the companies apparently sought to address these concerns (p008) and that they said they have been working closely with the US government (p009)."
+            "problem": "'Làn sóng đồn đoán đó' has nothing to refer to, and because it follows the joint statement, a reader could think the OpenAI/Anthropic statement caused the sell-off.",
+            "fix": "Say the speculation came from Cloudflare CEO Matthew Prince's posts on X, which said anything using RSA or elliptic-curve cryptography could be affected. Place it before the sell-off and before the companies' statement (p005, p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told which cryptography is thought to be at risk.",
+            "fix": "Mention RSA and elliptic-curve cryptography as the scope Prince pointed to, and his deleted remark that 'there are things worse than' RSA-2048 being cracked (p005)."
           },
           {
             "question": "meaning",
-            "problem": "The companies' reason for not slowing research is missing: systems earn trust by surviving attempts to break them, and slowing legitimate research will not stop adversaries (citing Shafi Goldwasser).",
-            "fix": "Add the p012 reasoning so the 'slowing research vs pacing the frontier' distinction makes sense."
+            "problem": "The companies' explicit backing for speeding up the post-quantum transition is only implied.",
+            "fix": "State that OpenAI and Anthropic 'strongly support' the government's call to speed up the move to post-quantum cryptography (p010). The nine tech companies' statement says the same (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The companies' stated reasoning on research openness is missing.",
+            "fix": "Add their citation of Shafi Goldwasser that slowing legitimate research won't stop adversaries, and TechCrunch's reading that they oppose slowing research but support pacing the frontier (p012, p013)."
           }
         ],
         "writer_boats": [
@@ -200731,8 +200719,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "287b037afd0716e678e38e6e02ee0b40f881015796a32952dc3f09b0b2ab7ae8",
-        "scored_at": "2026-12-05T21:05:07.592100+00:00"
+        "prose_sha256": "c465db836fc270cf26d626acee824107cd6b409a40be85a3d900089f2e208492",
+        "scored_at": "2026-12-05T23:08:08.713117+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -200823,10 +200811,10 @@
       "use_original_title": true,
       "source_url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
       "key_points": [
-        "Dựa trên bài nói \"The Collapse of the Proof Economy\" của giáo sư Thore Husfeldt, tác giả blog dự đoán nhóm nghiên cứu nhỏ sẽ thắng thế khi AI có thể thực thi kế hoạch của giáo sư. Đây là các dự đoán rút ra từ mô hình của riêng tác giả.",
-        "Trước đây, một giáo sư xin tài trợ khoảng năm năm cho một chương trình nghiên cứu rồi dùng phần lớn tiền để thuê chủ yếu nghiên cứu sinh. Tác giả cho rằng nay giáo sư có thể dùng chính kế hoạch tốt đó làm câu lệnh cho AI thực thi, và sẽ ngày càng khó biện minh việc dùng nhiều nghiên cứu sinh cho một dự án.",
-        "Tác giả dự đoán số tác giả đơn độc sẽ tăng đáng kể và các khám phá lớn dễ gắn với một cá nhân dùng AI hơn, dù điều này có thể không đo được qua số tác giả bài báo. Theo tác giả, quyền truy cập các AI tốt nhất sẽ quan trọng hơn nhiều so với việc có nhiều sinh viên được trả lương cao, nhưng mạng lưới xã hội phong phú vẫn có thể còn vai trò.",
-        "Tác giả cho rằng nếu nhu cầu nghiên cứu tăng thì số nhà nghiên cứu người nói chung vẫn có thể tăng, nhưng nghiên cứu sẽ phải phủ nhiều mảng hơn. Tác giả tự nhận không phải nhà nghiên cứu và chỉ nói điều này chắc chắn đúng với phát triển phần mềm, nên đây là quan điểm cá nhân."
+        "Tác giả một bài blog dự đoán, dựa trên bài nói của giáo sư Thore Husfeldt, rằng các nhóm nghiên cứu nhỏ sẽ thắng thế khi AI làm được phần việc trước đây cần nhiều nghiên cứu sinh. Đây là mô hình và dự đoán của riêng tác giả, không phải số liệu đo được.",
+        "Theo tác giả, trước đây giáo sư xin tài trợ khoảng năm năm rồi thuê chủ yếu nghiên cứu sinh thực hiện, nên phần lớn tiền dành cho nhân lực. Giờ đây tác giả cho rằng giáo sư có thể dùng kế hoạch tốt làm câu lệnh cho AI để AI thực thi, dù vẫn có việc AI chưa tự làm được, ít hơn người ta nghĩ.",
+        "Tác giả dự đoán số bài có một tác giả sẽ tăng đáng kể và phát hiện lớn dễ gắn với một cá nhân dùng AI, dù có thể khó đo bằng số tác giả bài báo vì bài báo nghiên cứu đã mất ý nghĩa. Tác giả cho rằng được dùng AI tốt nhất sẽ quan trọng hơn nhiều so với có nhiều sinh viên được trả lương cao, nhưng không nghĩ mạng lưới quan hệ sẽ hết quan trọng.",
+        "Tác giả nói số nhà nghiên cứu là người có thể vẫn tăng nếu nhu cầu nghiên cứu tăng, nhưng theo tác giả nghiên cứu sẽ phải phủ nhiều mảng hơn."
       ],
       "same_event_coverage_ids": [
         "5cea0dc5f31928b4bb60"
@@ -200842,7 +200830,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tác giả blog dự đoán nhóm nghiên cứu nhỏ sẽ thắng thế khi AI thực thi kế hoạch của giáo sư",
+      "editorial_headline_vi": "Tác giả blog dự đoán nhóm nghiên cứu nhỏ sẽ thắng thế khi AI thực thi kế hoạch của giáo sư thay nghiên cứu sinh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -200857,33 +200845,27 @@
         "version": "cham-4-cau-1",
         "value": 8.65,
         "answers": {
-          "what": 10,
-          "why": 7,
+          "what": 9,
+          "why": 8,
           "notable": 9,
-          "meaning": 7
+          "meaning": 8
         },
-        "hard_errors": [
-          {
-            "kind": "role",
-            "summary_text": "Tác giả tự nhận không phải nhà nghiên cứu và chỉ nói điều này chắc chắn đúng với phát triển phần mềm, nên đây là quan điểm cá nhân.",
-            "explanation": "p017 ('I'm no researcher, but this is certainly true for software development') comes after the article's 'Further reading' line and reads as a separate commenter, alongside p018-p020 which argue with the author's p007 view. The blog author never says they are not a researcher, and 'nên đây là quan điểm cá nhân' is the writer's own inference."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The closing paragraph credits a later commenter's line (p017) to the author, so the reader wrongly believes the author disclaimed being a researcher and limited the claim to software.",
-            "fix": "Drop that sentence or credit it to a commenter. The author's own framing is that these are predictions from their model based on Husfeldt's talk (p012)."
-          },
-          {
-            "question": "why",
-            "problem": "The reader does not learn why the author thinks AI can replace grad-student labor: claimed abilities in the hardest software and math problems, and growing ability to run experiments and interviews.",
-            "fix": "Add the capabilities cited in p010-p011."
+            "problem": "The reader misses the author's view that the current funding model, which dates from about the 1970s, has done poorly, leaving AI aside.",
+            "fix": "Add that the author dates the model to about the 1970s and judges that it has done poorly (outlet:p006-p007)."
           },
           {
             "question": "notable",
-            "problem": "The author's critique that the grant-and-grad-student model dates from the 1970s and has done poorly at producing knowledge is missing.",
-            "fix": "Add the p006-p007 point as the author's stated view."
+            "problem": "The text says the number of single-author papers will rise, then says it may not be measurable by paper authorship, which reads as a contradiction.",
+            "fix": "Frame the prediction as more solo researchers and discoveries credited to one person, which may not show up in paper authorship (outlet:p013)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text leaves out that it will be harder and harder to justify using many graduate students on a project.",
+            "fix": "Add that point (outlet:p014)."
           }
         ],
         "writer_boats": [
@@ -200891,8 +200873,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "94672f2d0a0132e6a15027cd88b39f600c7246610e2da705d92afa1d5ec049b6",
-        "scored_at": "2026-12-05T21:05:07.592159+00:00"
+        "prose_sha256": "f7e33859b3e40aa3792436f0bd33e8a43cc630ada8d178397ef674b4b2134fa7",
+        "scored_at": "2026-12-05T23:06:24.189143+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -200964,6 +200946,106 @@
       "writer_models": [
         "sonnet"
       ]
+    },
+    {
+      "id": "e06a7195ef5d5679166a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://d20bench.com",
+      "key_points": [
+        "D20 Bench grades LLMs acting as 5E game masters using 5 scripted playthroughs and 48 single-turn ruling probes, each run 3 times per model.",
+        "Grading is done by code that checks every ruling, DC and game-state change directly; no second AI scores the transcripts.",
+        "The GM Intelligence score weighs playthroughs and rulings half each, by per-run pass rate across 3 runs."
+      ],
+      "same_event_coverage_ids": [
+        "8e11b2914f4e9fb989f6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "D20 Bench, a code-graded benchmark of LLMs as 5E game masters",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e2b0e5e39def02297bf0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "102c379b9d554a1211d1",
+        "bdf20aa911e1396f150e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Brazil action against Google over fake AI doctor videos on YouTube",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "2e057679f49f6c78cd16",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "key_points": [
+        "The author argues that Anthropic is not behaving sensibly according to the worldview its leaders express, and that its communications are slimy.",
+        "The author says that anyone taking on the responsibility of building superintelligence has a greater responsibility to do everything possible to change the circumstances.",
+        "The piece recalls that when Anderson Cooper asked in September whether AI could kill all humans, Dario changed the topic, and it mentions that Jacob Coxon had recently resigned."
+      ],
+      "same_event_coverage_ids": [
+        "64e7ada7ac74a60d31c4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Opinion that Anthropic is not living up to its stated ideals",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Dario",
+          "Anderson Cooper",
+          "Jacob Coxon"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
     }
   ]
 }
