@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T17:05:51.923945+00:00",
-  "input_generated_at": "2026-12-05T16:46:51Z",
+  "generated_at": "2026-12-05T19:06:38.038999+00:00",
+  "input_generated_at": "2026-12-05T18:47:08Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -200357,6 +200357,291 @@
         "6559beac98025a5e20cb"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "04380185093682f446a4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "key_points": [
+        "Theo tuyên bố chung, các nhà nghiên cứu của Anthropic và OpenAI, khi thử nghiệm các mô hình chưa phát hành, đã tách biệt nhau tìm ra điểm yếu trong một số loại mật mã bảo vệ internet.",
+        "Anthropic và OpenAI nêu trong tuyên bố chung rằng AI đang tiến nhanh và các phòng nghiên cứu Mỹ không phải nơi duy nhất làm việc này. Theo họ, mọi bên có thể ứng phó bằng cách làm theo các bước mà NSA đã nêu.",
+        "Họ cho biết đã báo ngay cho chính phủ Mỹ, hạn chế quyền truy cập các phát hiện và không công bố phương pháp hay mốc thời gian phát hiện chính xác.",
+        "Anthropic và OpenAI nói các phát hiện này không ảnh hưởng chuẩn hậu lượng tử của NIST và không phải mối đe dọa tức thời với công chúng. Họ dẫn lời nhà mật mã học Shafi Goldwasser, người từng đoạt giải Turing, rằng làm chậm nghiên cứu hợp pháp sẽ không ngăn đối thủ có phát hiện tương tự."
+      ],
+      "same_event_coverage_ids": [
+        "b9f1704d80b700d70337"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic and OpenAI post-quantum cryptography migration",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic và OpenAI đẩy nhanh việc chuyển sang mật mã hậu lượng tử, xong nửa đầu 2027, sau khi tìm ra điểm yếu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "www.anthropic.com",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.0,
+        "answers": {
+          "what": 8,
+          "why": 6,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The body never describes the migration. The reader sees the 2027 deadline only in the headline and does not learn that it was brought forward from several years out, or that critical systems finish earlier.",
+            "fix": "Add a paragraph saying both companies moved the migration of their own systems from several years out to the first half of 2027, with critical systems finishing earlier (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told why post-quantum cryptography solves the problem.",
+            "fix": "Say that the new standards rely on different mathematical principles that do not share these weaknesses, and that the companies back the government's call to speed up the move (outlet:p003)."
+          },
+          {
+            "question": "what",
+            "problem": "The text leaves out that the weaknesses lie in the underlying mathematics and have always existed, and that the government referred to the findings in its December 2 announcement.",
+            "fix": "Add both points (outlet:p001, outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "eff04abd0f1f41e5bb8f55352e1e5b1cb562207395dd7d448485f27d3e9de80b",
+        "scored_at": "2026-12-05T19:04:42.883825+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "4c0862423c8b9bec7e8b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8b95f4414549d4fa3b62"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "92eb47c98bbdb4f8db2c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "45e0a54ba03c6a10a51c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google Chrome P-256 signing key replacement ahead of NSA crypto warning",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "415333925118b1a867be",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a Mistral product landing page made up of sales copy and pricing tiers. It has no dated announcement and no independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://mistral.ai/products/vibe/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b3d21bd616922fdc38a5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6f826dc815f6f02715a6",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "25d8c971aadeb498ff5a",
+        "b81506e50fb9cbd7ebc4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-driven scam economy and consumer vulnerability research",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "4f74d0be62886077cb1d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "key_points": [
+        "Anthropic và OpenAI cho biết trong tuyên bố chung rằng nhà nghiên cứu của họ, khi thử nghiệm mô hình chưa phát hành, đã phát hiện riêng rẽ điểm yếu trong một số loại mật mã bảo vệ internet. Các điểm yếu nằm ở toán học nền tảng và luôn tồn tại; theo họ, chúng không ảnh hưởng chuẩn hậu lượng tử của NIST và không phải mối đe dọa tức thời với công chúng.",
+        "Anthropic và OpenAI nói họ kiểm tra khả năng mật mã của mô hình trước khi phát hành để biết mô hình làm được gì, và vì phát hiện sớm điểm yếu giúp bên phòng thủ có thời gian hành động. Họ gọi đây là thông lệ tốt nhất trong mật mã học, vì hệ thống được tin cậy khi vượt qua nhiều lần cố phá.",
+        "Họ giải thích chuẩn mới dựa trên nguyên lý toán học khác nên không chung điểm yếu, và các điểm yếu này không liên quan đến các bài báo gần đây của Anthropic về mật mã mạng tinh thể.",
+        "Họ cũng dẫn lời nhà mật mã học Shafi Goldwasser rằng làm chậm nghiên cứu hợp pháp sẽ không ngăn đối thủ có phát hiện tương tự."
+      ],
+      "same_event_coverage_ids": [
+        "1aa6ddf8779c09ea7b9c",
+        "269e8df599a6d7cfc01a",
+        "6b87fd8e5651f32447e8",
+        "75c7be306e6ea7d7de2b",
+        "eb8bf79a4516a380e7f5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic and OpenAI joint statement on cryptography advances",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic và OpenAI báo điểm yếu trong một số mật mã internet; chuẩn hậu lượng tử của NIST không bị ảnh hưởng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "openai",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.9,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 4,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that both companies brought their own migration forward to the first half of 2027, which is the main concrete action in the source.",
+            "fix": "Add that the migration was moved from several years out to the first half of 2027, with critical systems finishing earlier (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text leaves out the companies' strong support for the government's call to move faster to post-quantum cryptography, and their advice to follow the NSA's steps.",
+            "fix": "State both (outlet:p003, outlet:p004; coverage1:p002)."
+          },
+          {
+            "question": "what",
+            "problem": "The text does not say the weaknesses were promptly reported to the US government and referred to in its December 2 announcement, or that access to the findings was restricted.",
+            "fix": "Add the report to the government and the access restrictions (outlet:p002, outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "1f9c1586fab0ab1a90170c39ffd0048c4c30cbf4edbf56b71b89d56462371375",
+        "scored_at": "2026-12-05T19:04:42.883873+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
     }
   ]
 }
