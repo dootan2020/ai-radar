@@ -24,7 +24,7 @@ from .newsroom import (CODEX_CHECKER_EXPIRES_AT, SAME_BOAT_CHECKER_MARKER, SAME_
                        DEFAULT_CALL_TIMEOUT_SECONDS, DEFAULT_DESK_BUDGET_SECONDS, DEFAULT_RUN_BUDGET_SECONDS,
                        DEFAULT_SCORER_BUDGET_SECONDS, DEFAULT_WRITER_BUDGET_SECONDS, Articles, _score_prose,
                        _write_json, _writer, run, writer_window_hours, written_fields)
-from .registry import load_registry, providers
+from .registry import load_registry, providers, unexpired
 from .gemini_api import NewsroomRunner
 from .runner import CLIRunner
 from .scoring import review_request, scorer_packet
@@ -439,14 +439,15 @@ def cycle(*, snapshot_url=SNAPSHOT_URL, snapshot_fetcher=None, decisions_path=DE
         new = [row for row in recent if row["id"] not in known]
         # The writer judges its window against the snapshot time, as run() does.
         writer_now = instant(snapshot.get("generated_at")) or started
+        # A lane with expires_at is a dated owner exception: it leaves the registry by this cycle's own clock.
+        tools = unexpired(tools if tools is not None else load_registry(), started)
         retries = writer_retries(old, stories, cycles_dir, writer_now, current=job_dir,
-                                 tools=tools if tools is not None else load_registry(), rescore_limit=rescore_limit())
+                                 tools=tools, rescore_limit=rescore_limit())
         _write_json(job_dir / "status.json", {"started_at": started.isoformat(), "considered_count": len(recent), "new_count": len(new),
                                               "writer_retry_count": len(retries), "state": "running",
                                               "extractor": extractor})
         fresh, writer_used, retried, paid_budget_error = [], 0.0, None, None
         if new or retries:
-            tools = tools if tools is not None else load_registry()
             discovery = discovery if discovery is not None else discover_raw()
             runner = runner or NewsroomRunner(job_dir / "gemini-paid-ledger.json")
             if isinstance(runner, NewsroomRunner):

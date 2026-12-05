@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import tomllib
 import re
+from datetime import datetime
 from pathlib import Path
 
 CAPABILITIES = {"tim-kiem", "doc-bai", "bien-tap", "kiem-chung", "tao-anh", "dung-video", "giong-doc"}
@@ -35,6 +36,11 @@ def load_registry(directory=DEFAULT_REGISTRY):
             raise ValueError(f"paid API requires a spending cap: {path.name}")
         if tool["kind"] != "paid-api" and tool["monthly_cap_usd"]:
             raise ValueError(f"non-API tool cannot spend: {path.name}")
+        expires = tool.get("expires_at")
+        if expires is not None and (not isinstance(expires, datetime) or expires.tzinfo is None):
+            raise ValueError(f"invalid expires_at: {path.name}")
+        if not isinstance(tool.get("fuel", ""), str):
+            raise ValueError(f"invalid fuel: {path.name}")
         if not isinstance(tool["detect"], dict) or not set(tool["detect"]) <= {"command", "mcp_server", "env_key", "file"} or len(tool["detect"]) != 1:
             raise ValueError(f"invalid detection rule: {path.name}")
         tool["file"] = path.name
@@ -45,6 +51,18 @@ def load_registry(directory=DEFAULT_REGISTRY):
     return tools
 
 
+def unexpired(tools, now):
+    """Drop lanes whose dated owner exception has ended. The caller passes its own clock (the cycle's start),
+    so one run never sees a lane appear or vanish halfway."""
+    return [tool for tool in tools if tool.get("expires_at") is None or now < tool["expires_at"]]
+
+
+def _fuel_name(tool):
+    """The fuel line a lane reads: its own `fuel` when it shares another boat's pool, else its boat."""
+    boat = tool.get("boat")
+    return tool.get("fuel") or ("gemini" if boat == "agy" else boat)
+
+
 def fuel_status(tool, discovery):
     fuel = discovery.get("fuel")
     boat = tool.get("boat")
@@ -52,7 +70,7 @@ def fuel_status(tool, discovery):
         return None
     if not isinstance(fuel, str):
         return "unmeasured"
-    fuel_name = "gemini" if boat == "agy" else boat
+    fuel_name = _fuel_name(tool)
     for line in fuel.splitlines():
         stripped = line.strip()
         if stripped.casefold().startswith((fuel_name + " ", fuel_name + ":")):
@@ -78,7 +96,7 @@ def available(tool, discovery):
     # Claude shares the coordinator's pool, so use it only when measured below
     # reserve. Codex and Gemini have separate pools; unknown fuel does not prove
     # they are exhausted and they remain available as fallback providers.
-    if tool.get("boat") == "claude":
+    if _fuel_name(tool) == "claude":
         return status == "available"
     return status != "dry"
 

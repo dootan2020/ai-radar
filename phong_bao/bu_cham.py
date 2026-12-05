@@ -15,7 +15,7 @@ from .cycle import (_json_file, _read_history, _retry_writer, _stored_cycles, cy
 from .discovery import discover_raw
 from .newsroom import (Articles, DEFAULT_CALL_TIMEOUT_SECONDS, DEFAULT_SCORER_BUDGET_SECONDS,
                        WRITER_WINDOW_ENV, _write_json)
-from .registry import load_registry
+from .registry import load_registry, unexpired
 from .runner import CLIRunner
 
 
@@ -104,7 +104,8 @@ def bu_cham(decisions_path, cycles_dir, *, since=None, modes=("score", "write"),
         raise ValueError("limit must be positive")
     since = datetime.combine(date.fromisoformat(since), datetime.min.time(), tzinfo=timezone.utc) if since else _oldest_cycle(cycles_dir)
     decisions = _read_history(decisions_path)
-    tools = [tool for tool in (tools if tools is not None else load_registry()) if tool.get("cost_class") != "paid"]
+    tools = [tool for tool in unexpired(tools if tools is not None else load_registry(), now or datetime.now(timezone.utc))
+             if tool.get("cost_class") != "paid"]
     if not execute:
         return _selection(decisions, cycles_dir, since, modes, limit, tools)[2]
     with cycle_lock(cycles_dir / "cycle.lock"):
