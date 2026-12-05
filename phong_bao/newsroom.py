@@ -279,6 +279,11 @@ EDITOR_PROMPT = ("You are a newsroom editor. Classify each card as event_news, a
                  "and return no claims without source support. Each nonempty claim must be 1 to 520 characters. Never use source_count as proof. "
                  "Reject advertising, customer case studies, tutorials, incidental AI, casual social chatter without substantive reporting, "
                  "and genuinely stale resurfacing. Separate unrelated coverage IDs. "
+                 # Measured 2026-12-05 on Claude Sonnet: ten of 55 cards, the day's largest stories, listed the ids of
+                 # other cards about the same event here, twice each, and the contract held all ten.
+                 "same_event_coverage_ids holds only ids copied from that card's own coverage list, for the coverage "
+                 "items that report the card's event: never another card's id, even when two cards cover one event, "
+                 "and [] when none qualifies. "
                  "Also label each news card for the short-video desk, from the card alone: "
                  f"video_hook exactly one of {', '.join(VIDEO_HOOKS)} "
                  "(drama_person: a named public figure resigns, is fired, investigated, testifies, feuds or faces a scandal; "
