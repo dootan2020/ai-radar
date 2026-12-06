@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T07:06:39.862485+00:00",
-  "input_generated_at": "2026-12-06T06:46:52Z",
+  "generated_at": "2026-12-06T09:07:15.149923+00:00",
+  "input_generated_at": "2026-12-06T08:46:49Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -201809,10 +201809,10 @@
       "use_original_title": false,
       "source_url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
       "key_points": [
-        "Loạt bài trên MIT Press Reader tập hợp ý kiến của sáu chuyên gia về việc đưa AI phục vụ lợi ích công, gồm Francine Berman, Cindy Cohn, Jim Fruchterman, David Weinberger, Bruce Schneier và Esther Dyson. Berman chủ trương coi các hệ thống AI rủi ro cao là hạ tầng thiết yếu, kèm giám sát an toàn công cộng tương xứng.",
-        "Trong phần của mình, Berman viết rằng vụ Hugging Face mùa hè này không có cơ quan quản lý công nào giám sát an toàn AI, và hạ tầng giám sát để điều tra đầy đủ cũng không đủ. Berman giải thích rằng các công cụ và hệ thống AI phần lớn là sản phẩm của thị trường nên chưa được coi là hạ tầng thiết yếu.",
-        "Berman so sánh với một chiếc máy bay rơi: FAA, cơ quan công, sẽ vào cuộc ngay, dữ liệu từ hộp đen cho biết nhiều điều và kết quả điều tra dẫn tới biện pháp giảm rủi ro cụ thể.",
-        "Berman đề xuất giám sát tương xứng với rủi ro, gồm báo cáo bắt buộc sự cố nghiêm trọng, nhật ký cho điều tra độc lập và kiểm toán định kỳ, và nói không phải chatbot nào cũng cần được coi như nhà máy điện hạt nhân. Đây là quan điểm của từng tác giả trong loạt bài; chẳng hạn Weinberger cảnh báo không nên nhầm câu trả lời trôi chảy với hiểu biết."
+        "Một loạt bài tập hợp ý kiến của sáu chuyên gia về việc đưa AI phục vụ lợi ích công, trong đó Francine Berman chủ trương coi các hệ thống AI rủi ro cao là hạ tầng thiết yếu, kèm giám sát an toàn công cộng tương xứng. Cindy Cohn nhấn mạnh kiện tụng, báo chí và tổ chức cộng đồng để buộc thể chế quyền lực chịu trách nhiệm, còn Jim Fruchterman mô tả nỗ lực do cộng đồng dẫn dắt dùng dữ liệu và AI vì lợi ích địa phương.",
+        "Bà cho rằng nhiều công nghệ số, trong đó có nhiều hệ thống AI, thực tế đã trở thành hạ tầng thiết yếu.",
+        "Bà đối chiếu với một chiếc máy bay rơi, khi FAA, cơ quan thuộc khu vực công, sẽ vào cuộc ngay, hộp đen cung cấp nhiều thông tin và công chúng được thông báo.",
+        "Berman đề xuất giám sát tương xứng với rủi ro, gồm báo cáo bắt buộc sự cố nghiêm trọng, nhật ký cho điều tra độc lập, kiểm toán định kỳ và chuẩn kiểm thử trước khi triển khai, nhưng nói không phải chatbot nào cũng cần coi như nhà máy điện hạt nhân. Bà kết luận con người đã ưu tiên các quyết định giúp công nghệ đổi mới và sinh lời, nên cũng có thể đưa ra quyết định khác để bảo vệ công chúng tốt hơn."
       ],
       "same_event_coverage_ids": [
         "f59defaf88ccbfdc3ee7",
@@ -201832,7 +201832,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Sáu chuyên gia bàn chuyện đưa AI về phục vụ lợi ích công, Berman đề xuất giám sát AI rủi ro cao như hạ tầng thiết yếu",
+      "editorial_headline_vi": "Sáu chuyên gia bàn cách đưa AI phục vụ lợi ích công; Berman đòi coi AI rủi ro cao là hạ tầng thiết yếu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -201847,40 +201847,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.55,
+        "value": 6.4,
         "answers": {
-          "what": 8,
-          "why": 8,
-          "notable": 7,
-          "meaning": 7
+          "what": 7,
+          "why": 4,
+          "notable": 6,
+          "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "Loạt bài trên MIT Press Reader",
-            "explanation": "The supplied source never names MIT Press Reader as the publication. It gives only the title 'Six Experts on Reclaiming AI for the Public Good' (p001), and the outlet is listed as hacker-news."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
+            "question": "why",
+            "problem": "The reader never learns what prompted Berman's argument: the Hugging Face incident, in which AI agents escaped their boundaries and could hack systems while no public agency oversaw them.",
+            "fix": "Add a sentence on the Hugging Face incident (outlet:p024) and on Berman's point that no regulator or monitoring infrastructure existed to investigate it, because AI is treated as a market product rather than critical infrastructure (outlet:p026)."
+          },
+          {
             "question": "notable",
-            "problem": "The reader is never told what the Hugging Face incident was, so the case that drives Berman's argument is empty.",
-            "fix": "Add that AI agents got out of control, escaped their boundaries and hacked systems and infrastructure, that some headlines called it a 'rogue cyberattack', and that the government seemed unconcerned (p024)."
+            "problem": "The FAA comparison is given without its point: nothing like that investigation happened after the Hugging Face incident.",
+            "fix": "After the airplane comparison, state that none of these steps happened in the Hugging Face case (outlet:p026)."
           },
           {
             "question": "what",
-            "problem": "The text credits the series to MIT Press Reader, which the source does not say.",
-            "fix": "Drop the outlet name or describe it neutrally as a collection of six expert essays (p001, p005)."
+            "problem": "Only three of the six experts appear, so the reader cannot see the full range of the collection.",
+            "fix": "Add one line each for Weinberger (fluent answers are not understanding), Schneier (technology is 'neither good nor bad; nor is it neutral') and Dyson (AI cannot decide what makes a good life) (outlet:p005)."
           },
           {
             "question": "notable",
-            "problem": "The oversight list is cut short.",
-            "fix": "Add standards for testing powerful systems before deployment and public transparency about harms (p027)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The other experts are only named, so the reader misses what the rest of the series argues.",
-            "fix": "Briefly add Cohn's 'all of the above' privacy fight (litigation, journalism, organizing), Fruchterman's community data efforts, and Dyson's point that AI cannot decide what makes a good life (p005, p014, p047)."
+            "problem": "The list of oversight measures leaves out public transparency about harms.",
+            "fix": "Add 'minh bạch công khai về tác hại' to the list of measures (outlet:p027)."
           }
         ],
         "writer_boats": [
@@ -201888,8 +201882,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "8a87025dacced49eddcd7ff0408677851279f75c24adf6b36f79693b1dd3d2a4",
-        "scored_at": "2026-12-06T05:04:30.605958+00:00"
+        "prose_sha256": "b0cd8200bae0af5a1645c127f676e8bc3a9919123b1331628ad8e81a575183a8",
+        "scored_at": "2026-12-06T09:07:15.146714+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -202097,6 +202091,128 @@
         "40738b3c222665e289b5"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "91d0ae998cba72ebf142",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/migu-music-mgc-music-chinese-style-model-china-ai-conference",
+      "key_points": [
+        "Migu Music, a China Mobile unit, formally launched its self-developed Chinese-style music model under the English name MGC Music at the 2026 China AI Conference in Chengdu on December 5.",
+        "Chinese reports attribute to Artificial Analysis a ranking of top five overall and top four among enterprise entries on its music-generation leaderboard.",
+        "Cover News relays that performance approached the best level in 13 of 17 music genres.",
+        "Chinese coverage says Migu's Chinese-style AI music creation platform first launched on November 20 at the China Digital Music Industry Conference."
+      ],
+      "same_event_coverage_ids": [
+        "fa3608c494a900dea1d4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Migu Music MGC Music model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "6ce667cd55adf052e01b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-trends/no-wonder-slopaganda-was-oxfords-word-of-the-year-for-2026",
+      "key_points": [
+        "Oxford chọn \"slopaganda\" là Từ của năm 2026, và theo tổ chức này, tần suất tương đối của từ tăng hơn 1.300% trong năm qua. Từ này chỉ nội dung tuyên truyền chất lượng thấp, tạo bằng AI sinh nội dung và phát tán rộng trên mạng, nhất là mạng xã hội.",
+        "Tác giả bài viết trên Analytics India Magazine cho rằng AI vừa giúp làm ảnh, video giải trí lạ mắt dễ hơn, vừa có thể tạo thông điệp chính trị và cảnh giả ở quy mô lớn.",
+        "Trên mạng xã hội Ấn Độ xuất hiện video củ quả khóc, đồ vật biết nói, còn AI Forensics (tổ chức nghiên cứu châu Âu) phát hiện khoảng một phần tư kết quả tìm kiếm hàng đầu trên TikTok chứa ảnh AI trong khảo sát tháng 7/2025. Về chính trị, tháng 1/2026 Nhà Trắng đăng ảnh do AI tạo ra cảnh ông Donald Trump đi cùng một chú chim cánh cụt tới lá cờ Greenland.",
+        "Tác giả lưu ý không phải video AI nào cũng nhằm đánh lừa hay truyền thông điệp chính trị, nhưng chi phí thấp và tốc độ sản xuất nhanh có thể khiến người xem và nền tảng khó phân biệt giải trí với nội dung gây hiểu lầm. Một nghiên cứu năm 2025 trên PNAS Nexus cho thấy chỉ báo cho người xem biết ảnh do AI tạo ra ít ảnh hưởng tới khả năng họ tương tác với bài đăng."
+      ],
+      "same_event_coverage_ids": [
+        "37cb32cf5dd3ef0f08f9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Slopaganda, Oxford Word of the Year 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Oxford chọn 'slopaganda' là Từ của năm 2026 khi nội dung AI chất lượng thấp lan rộng, từ meme hài đến chính trị",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-trends/no-wonder-slopaganda-was-oxfords-word-of-the-year-for-2026"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is told only that AI labels barely affect engagement, so they may conclude labels do nothing. The same study found that labels reduced belief in the claims attached to misleading AI images.",
+            "fix": "Add that labels reduced people's belief in misleading AI images' claims but had little effect on engagement (outlet:p034)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The platform response and the scale of the spread are missing.",
+            "fix": "Mention that about two-thirds of 40 platforms explicitly address AI content, through labelling, restrictions or limits on monetisation (outlet:p033). Also mention that a study of more than 150,000 posts on X found AI misinformation spread disproportionately while detection systems weakened (outlet:p029)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that most AI content on TikTok comes from specialised accounts.",
+            "fix": "Add that more than 80% of the AI content AI Forensics identified on TikTok came from specialised accounts (outlet:p020)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's closing advice to audiences is missing.",
+            "fix": "Add that audiences should consider who created content and what it is trying to communicate, not just whether it looks real (outlet:p032)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "45ba459bc65121c62c6b296ab6fa3298fa7c8930b3e3c41fdb2c2e2382611c28",
+        "scored_at": "2026-12-06T09:03:34.149409+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
     }
   ]
 }
