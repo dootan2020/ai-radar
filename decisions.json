@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T21:05:57.632840+00:00",
-  "input_generated_at": "2026-12-06T20:46:51Z",
+  "generated_at": "2026-12-06T23:05:25.574139+00:00",
+  "input_generated_at": "2026-12-06T22:46:52Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -203197,6 +203197,277 @@
         ],
         "availability": "global",
         "is_leak": false
+      }
+    },
+    {
+      "id": "a85f1c11a4f9a284dc63",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/06/2026/meta-looks-to-deepen-ai-hardware-push",
+      "key_points": [
+        "Meta đang cân nhắc chế tạo một thiết bị giống điện thoại thông minh, theo Semafor. Hãng nằm trong số các công ty AI hàng đầu đang tìm cách mới để người dùng tương tác với mô hình AI của mình.",
+        "Giám đốc công nghệ của Meta cho biết công ty hình dung một hệ sinh thái thiết bị xoay quanh Muse, tác nhân AI (phần mềm AI tự thực hiện tác vụ cho người dùng) của hãng. Semafor nhận xét Muse đã là một thành công lớn.",
+        "Năm ngoái OpenAI thuê Jony Ive, cựu nhà thiết kế của Apple, thiết kế phần cứng, và theo thông tin được đưa lại, hãng đang làm một chiếc loa gia đình.",
+        "CEO OpenAI Sam Altman nói máy tính, phần mềm và phần cứng theo cách nghĩ hiện nay được thiết kế cho một thế giới chưa có AI. Financial Times đưa tin OpenAI đang chật vật chốt vòng gọi vốn 20 tỷ USD, và Semafor lưu ý hãng có thể còn vấn đề cấp bách khác."
+      ],
+      "same_event_coverage_ids": [
+        "c878197b5f335b5600d5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Meta",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Sam Altman",
+          "Jony Ive"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Meta cân nhắc làm thiết bị giống điện thoại thông minh, xoay quanh trợ lý AI Muse của hãng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/06/2026/meta-looks-to-deepen-ai-hardware-push"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.25,
+        "answers": {
+          "what": 10,
+          "why": 7,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is not told that the broader aim of these AI hardware efforts is to unseat the iPhone as the principal interface.",
+            "fix": "Add that AI companies are trying to replace the iPhone as the main way people use technology (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "9d39f6970bca8c19014fd190c40aa25e969d1bd7709be45f7c5a7c4702dfa8eb",
+        "scored_at": "2026-12-06T23:03:58.079601+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "00e866e9b86b13333495",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/06/2026/openai-anthropic-to-speed-up-cryptography-efforts",
+      "key_points": [
+        "Trong một tuyên bố chung hiếm có hôm thứ Bảy, OpenAI và Anthropic cho biết họ đang đẩy nhanh việc chuyển sang các chuẩn mật mã tiên tiến hơn.",
+        "Theo Semafor, động thái này diễn ra sau một loạt đột phá khiến các hãng công nghệ và chính phủ Mỹ kêu gọi tăng cường biện pháp bảo vệ. Các chuyên gia cho rằng làn sóng sự cố ngừng hoạt động số đến từ việc các hãng vội cập nhật hệ thống để vá lỗ hổng zero-day (lỗ hổng chưa có bản vá) do AI phát hiện.",
+        "Theo Financial Times, Jamie Dimon của JPMorgan Chase ví việc trả tiền cho các công ty AI để sửa lỗi như mua bình chữa cháy từ những kẻ đốt nhà. Một sự cố liên quan đến bản vá đã làm gián đoạn dịch vụ tại Standard Chartered.",
+        "Một cố vấn nói sự bực bội của Dimon lan khắp giới tài chính, và các ngân hàng phải dành rất nhiều thời gian cho các mối đe dọa mạng."
+      ],
+      "same_event_coverage_ids": [
+        "647eca2899c7e9482157"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI and Anthropic",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jamie Dimon"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI và Anthropic ra tuyên bố chung hiếm có, đẩy nhanh chuyển sang chuẩn mật mã mới",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/06/2026/openai-anthropic-to-speed-up-cryptography-efforts"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.55,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The source calls the Standard Chartered outage 'major', but the Vietnamese drops that word, so the incident seems smaller than the source describes.",
+            "fix": "Describe it as a major patch-related outage (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "1a9b3788b5aa578c3b3ade3e2acafaa6fa15902085b1eb9bdf4f60680dbc202f",
+        "scored_at": "2026-12-06T23:03:58.079656+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "ada9c56cad5a09a248aa",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "key_points": [
+        "Anything is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation.",
+        "The app editor will be disabled on December 11 and hosting will be discontinued on January 4, 2027.",
+        "Users have until March 4 to export or migrate projects before assets are permanently deleted.",
+        "Anything is recommending users migrate to Replit.",
+        "The startup raised $11 million at a $100 million valuation last year."
+      ],
+      "same_event_coverage_ids": [
+        "f7d9a6ba8485705f904b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anything",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Dhruv Amin",
+          "Marcus Lowe"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b897d234b5a7b1a2ac80",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "165c03b8e5df4d7eb1cd"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "240cdcb51cbb877abf8f",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "19e6b916974eb9137fe6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e6a3f9753f5a5546068d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Product landing page for an AI study tool with no independent reporting or substantive release.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://studybolt.ai/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6c5f71bfd2a3ca760862"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "7f1bf5dc9e1fb48ed829",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; checker rejected claims; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "checker rejected claims",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b477f42284b498bf0f2c",
+        "f9d91600cccedab88e8c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "US National Security Agency",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": true
       }
     }
   ]
