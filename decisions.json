@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:06:46.218737+00:00",
-  "input_generated_at": "2026-12-06T16:47:02Z",
+  "generated_at": "2026-12-06T19:06:22.115404+00:00",
+  "input_generated_at": "2026-12-06T18:46:42Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -202534,10 +202534,10 @@
       "use_original_title": false,
       "source_url": "https://github.com/HKUDS/Game-Anything",
       "key_points": [
-        "Game-Anything, dự án theo giấy phép MIT, cho phép người dùng nhờ trợ lý lập trình AI biến mục tiêu học thành game chạy trên trình duyệt, với luật chơi chứa các ý chính cần học. Bản phát hành đầu tiên ngày 06/12/2026 gồm công cụ ga harness, API cho tác tử AI và 16 game trên GameHub thuộc mười lĩnh vực.",
-        "README của dự án nêu rằng người học áp dụng khái niệm qua quyết định thay vì học thuộc, và muốn thắng thì phải vận dụng điều đang học.",
-        "Game Big-O Warehouse ra đời từ yêu cầu về robot kho xếp thùng hàng, nơi mỗi lần cân làm hao pin và người chơi chọn thuật toán sắp xếp hợp từng xe tải. Trong một ví dụ huấn luyện nhỏ, không thuộc 16 game ra mắt, tác tử Q-learning dạng bảng đơn giản nhất không thắng màn nào trong 64 màn chưa gặp sau 3 ván luyện và thắng 89% sau 1536 ván, còn chơi ngẫu nhiên là 3%.",
-        "Dự án cho biết các game hiện nghiêng về khoa học, kỹ thuật, y học (12 trên 16) và chưa có lịch sử, địa lý, văn học, triết học hay toán; người dùng có thể gửi game qua pull request để đăng lên GameHub."
+        "Game-Anything là dự án theo giấy phép MIT, chạy bên trong trợ lý lập trình AI: người dùng mô tả mục tiêu học, trợ lý dựng thành game trên trình duyệt có luật chơi mã hóa các ý chính. Bản phát hành đầu tiên ngày 06/12/2026 có 16 game ra mắt trên GameHub, thuộc mười lĩnh vực.",
+        "README của dự án nêu cách học này: người chơi áp dụng khái niệm qua quyết định thay vì học thuộc, và kiến thức nằm trong luật chơi chứ không phải câu đố thụ động. Quy trình lặp lại gồm chọn chủ đề, dựng game, chơi, nhìn lại và cải thiện; nếu game dạy chưa đúng ý, người dùng bảo trợ lý sửa rồi chơi bản mới.",
+        "Ví dụ, yêu cầu về robot kho phân loại thùng hàng, mỗi lần cân tốn pin để người chơi chọn thuật toán sắp xếp hợp từng xe tải, đã thành game Big-O Warehouse.",
+        "Nhóm dự án cho biết game hiện nghiêng về khoa học, kỹ thuật và y học (12 trên 16), còn lịch sử, địa lý, văn học, triết học và toán học chưa được phủ tới."
       ],
       "same_event_coverage_ids": [
         "1abf756238c1b956184f"
@@ -202551,7 +202551,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Game-Anything ra mắt 16 game học tập: trợ lý AI dựng game từ chủ đề, tác tử AI luyện trên cùng luật",
+      "editorial_headline_vi": "Game-Anything: trợ lý AI dựng game học tập từ một câu mô tả, 16 game ra mắt trên GameHub",
       "summary_sources": [
         {
           "id": "outlet",
@@ -202566,29 +202566,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.05,
+        "value": 7.9,
         "answers": {
-          "what": 10,
+          "what": 8,
           "why": 9,
-          "notable": 9,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader is not told what the agent side means. An agent is a trained program, not the assistant that built the game. It plays through an API under the same rules and earns rewards, and its win rate on unseen levels shows how much it learned. Without this, the Q-learning figures are hard to read.",
-            "fix": "Add one sentence before the Q-learning figures saying that each game is also a training environment where AI agents play through an API under the same rules, and that their win rate on unseen levels measures learning (outlet:p027, outlet:p160)."
+            "problem": "The reader never learns that each game is also a practice ground for AI agents. Agents play through an API under the same rules, and the release shipped an agent API for this. It is a central part of the project.",
+            "fix": "Add a sentence saying the same games serve as training environments for AI agents playing through an API. Give the example from p161: a tabular Q-learning agent wins 0 of 64 unseen levels after 3 practice games and 89% after 1536, while random play stays at 3% (p027, p054, p160-p161)."
+          },
+          {
+            "question": "what",
+            "problem": "The release contents are given only as the 16 games. The source says the first release also included the ga harness and an agent API.",
+            "fix": "State that the 2026-12-06 initial release included the ga harness, the agent API and 16 launch games (p054)."
           },
           {
             "question": "meaning",
-            "problem": "The text says users can send games by pull request to be posted on GameHub, but it drops the condition that only accepted games are published.",
-            "fix": "Say that the game is published on GameHub once the submission is accepted (outlet:p049-p050)."
+            "problem": "GameHub reads as a fixed set of 16 games. The source describes it as a community hub where users test their own games, check them with ga verify and submit them by pull request for publication.",
+            "fix": "Mention that users can verify their games with ga verify and submit them to GameHub through a pull request to the repository (p045-p051, p062)."
           },
           {
-            "question": "why",
-            "problem": "The rationale leaves out immediate feedback on each choice and improving through replay, two of the four reasons the source lists.",
-            "fix": "Briefly add immediate feedback and replay to the reasons given (outlet:p008-p009)."
+            "question": "what",
+            "problem": "The headline's 'from one sentence' leaves out that building takes more than one step. The assistant asks one round of clarifying questions and revises over two or three rounds of play feedback.",
+            "fix": "In the body, say that after the one-sentence request the assistant asks one round of questions and revises over two to three rounds of feedback (p060-p061)."
           }
         ],
         "writer_boats": [
@@ -202596,8 +202601,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "18f3fb0ef1f510e1e4acecb2c1a9937cd9237b5aa2ddc9fc618f7f18c8bb4dd2",
-        "scored_at": "2026-12-06T17:06:46.214100+00:00"
+        "prose_sha256": "a89499c882b9f427d1fe85216f4677607a13be776b5fbb64ee0fe715f8a23828",
+        "scored_at": "2026-12-06T19:06:22.110138+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -202621,10 +202626,10 @@
       "use_original_title": false,
       "source_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "key_points": [
-        "Nhóm DASLab của Viện Khoa học và Công nghệ Áo công bố bốn bản lượng tử hóa (nén trọng số xuống ít bit hơn) mô hình Qwen4-35B-A3B ở định dạng GGUF, từ 2,75 đến 3,50 bit mỗi trọng số. Khác kiểu nén đồng loạt một loại cho mọi tensor (khối trọng số), mỗi bản ở đây gán một loại riêng cho từng tensor, và con số bit là mức trung bình trên mọi tensor trừ phần embedding token.",
-        "Theo thẻ mô hình, việc gán loại do phép tìm kiếm dựa trên gradient (đạo hàm) thực hiện, cấp độ chính xác theo độ nhạy của từng tensor trong một giới hạn tổng dung lượng; phương pháp GSQ nén từng tensor còn RCO chọn loại cho chúng. Các chuyên gia định tuyến chiếm 32,2 tỷ trong 34,5 tỷ trọng số tính bit, nên phép tìm kiếm chủ yếu điều chỉnh ở đó.",
-        "Theo nhóm tác giả, bản IQ3_XXS (3,25 bit, 14,03 GB trên GPU) và IQ3_S (3,50 bit, 15,11 GB) đạt lần lượt 99,6% và 99,1% điểm trung bình tác vụ của mô hình gốc là 84,97. Mọi bản còn cần một tệp bảng n-gram riêng, 40,96 GB ở BF16 hoặc 21,76 GB ở Q8_0, nằm trong RAM hệ thống chứ không chiếm VRAM; kết quả trong thẻ đều đo với bản BF16 và bản Q8_0 chưa được đo.",
-        "Cũng theo nhóm này, bản Q2_K_XL đổi 1,5 điểm trung bình so với IQ3_XXS để nhẹ thêm 1,1 GB."
+        "Kho mô hình này cung cấp bốn bản lượng tử hóa (nén trọng số xuống ít bit hơn) của Qwen4-35B-A3B ở định dạng GGUF, từ 2,75 đến 3,50 bit mỗi trọng số. Mỗi tensor (khối trọng số) được gán một loại nén riêng, còn số bit là mức trung bình trên 34,53 tỷ trọng số, không tính embedding token, bảng n-gram và lớp MTP.",
+        "Việc gán loại do phép tìm kiếm dựa trên gradient (đạo hàm) thực hiện, phân bổ độ chính xác theo độ nhạy từng tensor trong giới hạn tổng dung lượng. Thẻ mô hình nói phương pháp GSQ thu hẹp phần lớn khoảng cách giữa nén vô hướng và nén vector ở mức 2 đến 3 bit mà vẫn ra định dạng chuẩn như GGUF.",
+        "Họ coi chênh lệch giữa hai bản là nhiễu, vì điểm trung bình lệch nhau 0,35 điểm còn sai số chuẩn khoảng 2 điểm trên AIME25 và GPQA-Diamond.",
+        "Nhóm khuyên chạy IQ3_S nếu máy đủ chỗ, còn IQ3_XXS khi cần nhẹ hơn 1,1 GB; Q2_K_XL đánh đổi 1,5 điểm trung bình so với IQ3_XXS để nhẹ thêm 1,1 GB. Mọi bản cần thêm tệp n-gram 40,96 GB (BF16) hoặc 21,76 GB (Q8_0) nằm trong RAM; kết quả trong thẻ đo với bản BF16, còn bản Q8_0 chưa được đo."
       ],
       "same_event_coverage_ids": [
         "05c1e7b5dc2dd54fafb7"
@@ -202638,7 +202643,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "DASLab ra bốn bản nén Qwen4-35B-A3B 2,75–3,50 bit; IQ3_XXS đạt 99,6% điểm trung bình gốc, cần 14,03 GB trên GPU",
+      "editorial_headline_vi": "Bốn bản nén Qwen4-35B-A3B của DASLab: IQ3_XXS đạt 99,6% điểm gốc, IQ3_S 99,1%, chênh lệch được coi là nhiễu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -202653,29 +202658,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.35,
+        "value": 8.25,
         "answers": {
           "what": 9,
-          "why": 8,
-          "notable": 9,
-          "meaning": 6
+          "why": 9,
+          "notable": 7,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "A reader will see 99.6% against 99.1% and may think IQ3_XXS is better than IQ3_S, or that the gap is real. The source says the difference is noise.",
-            "fix": "Add that the authors call the two builds' difference noise (0.35 points apart, with standard errors of about 2 points), and that they recommend IQ3_S if it fits and IQ3_XXS when 1.1 GB less matters (outlet:p022)."
+            "question": "notable",
+            "problem": "The reader never learns how big any build is or how much VRAM it needs. That is the practical point of choosing a quantization.",
+            "fix": "Give the file sizes (IQ2_S 13.39 GB to IQ3_S 16.61 GB) and the GPU footprint (11.88–15.11 GB with -ngl 99) from p014–p017 and p020."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 says 'hai bản' without naming the two builds or their scores, so the body depends on the headline. The reference figure is also missing.",
+            "fix": "Name IQ3_XXS and IQ3_S in the body, say they reach 99.6% and 99.1% of the base model's task average of 84.97 (p022), and add that one AIME25 answer is worth 0.33 points."
+          },
+          {
+            "question": "notable",
+            "problem": "The text says the n-gram file sits in RAM, but the reader may still think it adds to GPU memory.",
+            "fix": "State that llama.cpp keeps the n-gram and token embedding tables in system memory, memory-mapped, so they take no VRAM and their type does not affect speed (p004, p023, p052)."
           },
           {
             "question": "what",
-            "problem": "The bit-width definition says only that the token embedding is excluded. The source also excludes the n-gram table and the MTP layer.",
-            "fix": "State that bpw is averaged over 34.53B weights and excludes the token embedding, the n-gram table and the MTP layer (outlet:p011)."
+            "problem": "The reader is not told what kind of model this is or what RCO does, only GSQ.",
+            "fix": "Briefly say it is a sparse MoE with 35B parameters and 3B active per token (p003), and that RCO assigns the per-tensor types under the size budget (p005, p009)."
           },
           {
-            "question": "why",
-            "problem": "The text leaves out the stated benefit of GSQ: it gets close to vector-quantization quality at 2 to 3 bits while staying in standard GGUF.",
-            "fix": "Add one clause saying GSQ closes most of the gap between scalar and vector quantization at 2 to 3 bits and still produces standard GGUF files (outlet:p008, outlet:p002)."
+            "question": "meaning",
+            "problem": "The text leaves out that the result is still a standard GGUF file, which tells the reader it works with ordinary tooling.",
+            "fix": "Add that the resulting files are standard GGUF (p002)."
           }
         ],
         "writer_boats": [
@@ -202683,8 +202698,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "c54630e0748e83095f390628981bfaeac458c2c8dda43d2b17f90ecd1ab5a485",
-        "scored_at": "2026-12-06T15:05:46.317734+00:00"
+        "prose_sha256": "11dd082b69ae528733468d8f556a943cba44dbf4b4bf00c2c13884cd3e1896d6",
+        "scored_at": "2026-12-06T19:05:11.265284+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -202707,10 +202722,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
       "key_points": [
-        "Giám đốc điều hành Pangram, Max Spero, viết trên X rằng không nên coi công cụ phát hiện văn bản do AI viết của công ty là không thể sai. Ông nói công ty rất tự tin sẽ chấm 100% là do người viết với văn bản hoàn toàn không dùng AI, nhưng với “văn bản trộn” (câu do AI và người viết đan xen) Pangram còn “rất nhiều chỗ để cải thiện”.",
-        "Spero đáp lại lập trình viên Eric S. Raymond, người gọi Pangram là “trò lừa đảo” sau khi bài ông đăng trên blog LessWrong bị Pangram cho là có “một phần” do AI viết, điều Raymond nói là sai. Spero cho rằng đây có thể là trường hợp Pangram thấy tín hiệu AI trong các gạch đầu dòng và ước lượng quá mức phần AI, tức là kiểu văn bản trộn mà công ty đang cố làm tốt hơn.",
-        "Raymond thừa nhận đã có một cuộc trao đổi nghiên cứu với Sol 6.2 trước khi viết và có thể có “vài ý gần giống” trong bài.",
-        "TechCrunch cho biết tranh cãi về độ chính xác của Pangram ngày càng nhiều và có sức nặng hơn vì công cụ này đang được dùng như phép thử mặc định, chẳng hạn Substack công bố tích hợp mùa hè này. Kundizeza cho rằng điểm số phát hiện AI có thể thành “một hình thức gác cổng” khác, còn Spero nói muốn nghe các ca mà người dùng thấy Pangram chấm sai để cải thiện."
+        "Max Spero, CEO của Pangram, viết trên X rằng mọi người đừng “giả vờ” công cụ phát hiện AI của công ty là không thể sai, vì lỗi vẫn có thể xảy ra. Ông nói công ty rất tự tin sẽ chấm 100% là người viết với văn bản hoàn toàn không dùng AI, nhưng có thể không phải lúc nào văn bản do AI tạo hoàn toàn cũng được chấm 100% AI, và với “văn bản trộn” (lẫn câu của người và AI) công cụ còn “rất nhiều chỗ để cải thiện”.",
+        "Bài đăng của Spero là phản hồi lập trình viên Eric S. Raymond, người gọi Pangram là “trò lừa đảo”. Raymond viết bài cho blog LessWrong, nơi dùng Pangram làm bộ lọc, và Pangram gợi ý “một phần” bài có thể do AI viết, điều Raymond nói là sai.",
+        "Raymond thừa nhận có trao đổi nghiên cứu với Sol 6.2 trước khi viết; ông nói không dùng trực tiếp gạch đầu dòng nào nhưng có thể có “vài ý gần giống”. Spero cho rằng Pangram có thể đã thấy tín hiệu AI trong các gạch đầu dòng và ước lượng quá mức phần AI, tức kiểu văn bản trộn công ty đang cố làm tốt hơn.",
+        "Theo TechCrunch, tranh cãi nặng hơn vì Pangram ngày càng được dùng như phép thử mặc định, như Substack tích hợp mùa hè này, và công ty vừa công bố vòng vốn 50 triệu USD do Andreessen Horowitz dẫn đầu."
       ],
       "same_event_coverage_ids": [
         "401e45b059cf441069d5"
@@ -202726,7 +202741,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Giám đốc Pangram thừa nhận công cụ phát hiện AI có thể sai, nhất là với văn bản trộn người và AI",
+      "editorial_headline_vi": "Giám đốc Pangram nhận công cụ phát hiện AI có thể sai, nhất là với văn bản trộn người và máy",
       "summary_sources": [
         {
           "id": "outlet",
@@ -202739,39 +202754,35 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 8.9,
         "answers": {
-          "what": 8,
+          "what": 10,
           "why": 9,
-          "notable": 8,
+          "notable": 9,
           "meaning": 6
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "cause",
+            "summary_text": "tranh cãi nặng hơn vì Pangram ngày càng được dùng như phép thử mặc định, như Substack tích hợp mùa hè này, và công ty vừa công bố vòng vốn 50 triệu USD",
+            "explanation": "outlet:p010 gives Pangram's growing use as the default test as the reason debates are higher stakes. It mentions the $50M funding round only as a parenthetical aside, not as a reason. The Vietnamese sentence puts the funding round inside the 'vì' clause, which presents it as a cause."
+          }
+        ],
         "findings": [
           {
             "question": "meaning",
-            "problem": "Kundizeza appears with no context. The reader cannot tell who he is or why his gatekeeping remark matters.",
-            "fix": "Introduce him as the Zimbabwean author of the Caine Prize-winning work that Pangram flagged as almost entirely AI-generated. Say the prize committee reviewed his writing process and cleared him, then give his gatekeeping quote (outlet:p012)."
+            "problem": "The reader does not learn about the wider consequences the source describes: novels pulled and prize winners questioned in the literary world, and the Caine Prize winner, whom Pangram flagged and the committee cleared, warning that detection scores can become gatekeeping.",
+            "fix": "Add a sentence on the Caine Prize case (Pangram flagged almost all of Kundizeza's winning entry, the committee cleared him, and he called detection scores a form of gatekeeping), and optionally Olang's point about formal Commonwealth English (outlet:p011-p014)."
           },
           {
-            "question": "what",
-            "problem": "Spero's second admitted weakness is missing: Pangram may not give fully AI-generated text a 100% AI score.",
-            "fix": "Add that Spero said Pangram may not always score fully AI-generated text as 100% AI (outlet:p003)."
+            "question": "why",
+            "problem": "The funding round reads as a reason the debate intensified.",
+            "fix": "Move the $50M round led by Andreessen Horowitz into a separate clause or sentence, presented as context only (outlet:p010)."
           },
           {
             "question": "meaning",
-            "problem": "The reader misses the wider concern that formal Commonwealth-educated English is increasingly treated as a sign of AI writing.",
-            "fix": "Briefly add Marcus Olang's argument that detectors flag the very features his British Commonwealth education drilled into writers (outlet:p013-p014)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader does not learn that Raymond said he used none of the AI bullet points directly. The Vietnamese keeps only the 'roughly parallel' admission, which makes his case look weaker than he stated it.",
-            "fix": "State that Raymond said he did not use any of the resulting bullet points directly, though there may be 'some roughly parallel stuff' (outlet:p008)."
-          },
-          {
-            "question": "notable",
-            "problem": "The new $50 million funding round led by Andreessen Horowitz is left out, although it helps explain why the stakes are rising.",
-            "fix": "Mention the $50 million round led by Andreessen Horowitz alongside the Substack integration (outlet:p010)."
+            "problem": "Spero's constructive stance is missing: he calls mixed text the company's biggest current focus and asks people to report cases where Pangram got it wrong.",
+            "fix": "Add that Spero called mixed text Pangram's 'current biggest area of focus' and invited reports of wrong scores so the company can improve (outlet:p006)."
           }
         ],
         "writer_boats": [
@@ -202779,8 +202790,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "76fabb8622223204096a659a24ec94804f397cd92556f79beaedcf9cf9fc8469",
-        "scored_at": "2026-12-06T17:03:35.959676+00:00"
+        "prose_sha256": "fa9bf323579c7e52d3dc1a6225ffc575358d1fa0590d2397d81bb687da192100",
+        "scored_at": "2026-12-06T19:05:11.265199+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -202875,6 +202886,94 @@
         "2bdadeee5c6257259756"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "fb51beec1f3bccda1a5f",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Show HN pitch for a product landing page. The source was too short to read, and the title and teaser show no independent reporting or substantive release, only a product pitch.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://opsh.dev/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1deb181d6458a2ecb057"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d707c4f22a62c26742b2",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written",
+      "key_points": [
+        "Over the past two months the author received three review requests from reputable journals that were largely or substantially AI-generated.",
+        "In each case the journal required an AI usage disclosure, and the authors' disclosure was missing or did not fully reflect the AI use."
+      ],
+      "same_event_coverage_ids": [
+        "3b9c09c06c9615224b16"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-written academic articles and peer review",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Kevin Munger",
+          "Sam Kriss"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "024d7b5083f872a70b19",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://github.com/d3xvn/pawn",
+      "key_points": [
+        "Pawn is a 0.94M-parameter chess transformer that plays with one forward pass per move, with no tree search or lookahead.",
+        "It solves 74.6% of DeepMind's 10,000-puzzle benchmark, against 85.5% for DeepMind's 9M-parameter searchless model.",
+        "It was trained from scratch on a single MacBook (M4 Pro) in about 10 hours, using Stockfish evaluations from the public Lichess evaluation database."
+      ],
+      "same_event_coverage_ids": [
+        "503b7631d6e71ef3472b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Pawn, a 0.94M-parameter searchless chess transformer",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
     }
   ]
 }
