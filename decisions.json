@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T11:05:44.617619+00:00",
-  "input_generated_at": "2026-12-06T10:46:48Z",
+  "generated_at": "2026-12-06T13:07:47.008457+00:00",
+  "input_generated_at": "2026-12-06T12:46:52Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -202342,6 +202342,102 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "25187c8352bb32f8562e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "key_points": [
+        "Từ ngày 9/12, Tidal sẽ gỡ mọi bài hát mà nền tảng này đánh giá nhiều khả năng hoàn toàn do AI tạo ra, ước tính khoảng 29 triệu bài. Việc này khó về kỹ thuật và sẽ mất vài tuần mới xong.",
+        "Theo WIRED, làn sóng giả mạo nghệ sĩ bằng AI là lý do ban đầu khiến Tidal xem lại chính sách, khi những kẻ gửi spam dùng AI làm album giả mang tên nghệ sĩ nổi tiếng như Pink Floyd. Andersen cho biết việc ngừng trả tiền cho nhạc AI hồi mùa hè đã không chặn được dòng nội dung đổ vào.",
+        "Trong ba tháng trước khi đổi chính sách, khoảng 43% bài gửi lên Tidal bị gắn cờ là hoàn toàn do AI tạo, tức khoảng 85.000 bài mỗi ngày, và 96% số đó chưa có lượt nghe nào. Tidal dùng công cụ phát hiện của Ircam Amplify, hãng tự nhận tỷ lệ báo nhầm dưới 0,02%, và nghệ sĩ có thể khiếu nại nếu bị gắn nhầm.",
+        "Andersen coi khâu biên tập mang tính con người là điểm bán hàng để kéo người dùng từ các đối thủ vốn cởi mở hơn với AI. Theo WIRED, Spotify gỡ hàng triệu bài rác và YouTube Music gắn nhãn nhạc AI, nhưng cả hai đều không cấm hoàn toàn như Tidal."
+      ],
+      "same_event_coverage_ids": [
+        "b7c78249c362be7f5d1f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tidal",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Robert Andersen"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tidal gỡ khoảng 29 triệu bài nghi hoàn toàn do AI tạo từ 9/12, cấm hẳn thay vì chỉ gắn nhãn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.65,
+        "answers": {
+          "what": 10,
+          "why": 7,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn that 'AI slop in my feed' was one of the top user complaints this year, or that the ban is popular with artists and listeners.",
+            "fix": "Add that user complaints about AI slop were a top complaint and that the ban is broadly popular with artists and listeners (outlet:p007)."
+          },
+          {
+            "question": "why",
+            "problem": "Tidal's stated motive of differentiation is missing: a catalog defined by what it refuses to carry, and 'one of the only safe havens' from AI, meant to attract listeners.",
+            "fix": "Include Andersen's safe-haven quote and Tidal's hope of attracting listeners who want to avoid AI songs (outlet:p003, outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The wider industry context is missing, so the move reads as isolated.",
+            "fix": "Mention that TikTok and Pinterest added controls to limit AI content and that Bandcamp banned substantially AI-generated music earlier this year (outlet:p011)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn that third parties flooded Tidal with AI uploads that overwhelmed the platform while getting barely any human streams.",
+            "fix": "Add the spam-flooding reason alongside impersonation (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "It is not clear that detection applies to incoming uploads as well as the existing catalog, with new AI tracks rejected on arrival.",
+            "fix": "State that Ircam Amplify's detection runs on every existing track and every incoming one, and that Tidal will 'just reject it as it comes in' (outlet:p009)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "6e5a411f82c67f0ae8bdd10b7842b102452d583a931631c266c0438d7b794770",
+        "scored_at": "2026-12-06T13:05:42.968956+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
     }
   ]
 }
