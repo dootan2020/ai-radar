@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:06:22.115404+00:00",
-  "input_generated_at": "2026-12-06T18:46:42Z",
+  "generated_at": "2026-12-06T21:05:57.632840+00:00",
+  "input_generated_at": "2026-12-06T20:46:51Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -202951,7 +202951,7 @@
       "reason": "checker rejected claims; incomplete checker support caps tier",
       "importance_tier": "standard",
       "tier_capped": true,
-      "summary": "claims",
+      "summary": "written",
       "degradation_reasons": [
         "checker rejected claims",
         "incomplete checker support caps tier"
@@ -202959,9 +202959,10 @@
       "use_original_title": false,
       "source_url": "https://github.com/d3xvn/pawn",
       "key_points": [
-        "Pawn is a 0.94M-parameter chess transformer that plays with one forward pass per move, with no tree search or lookahead.",
-        "It solves 74.6% of DeepMind's 10,000-puzzle benchmark, against 85.5% for DeepMind's 9M-parameter searchless model.",
-        "It was trained from scratch on a single MacBook (M4 Pro) in about 10 hours, using Stockfish evaluations from the public Lichess evaluation database."
+        "Nhóm tác giả repo d3xvn/pawn giới thiệu Pawn, một mô hình cờ vua (transformer) 0,94 triệu tham số, chọn nước đi chỉ bằng một lượt tính và không duyệt cây nước đi. Theo họ, Pawn giải 74,6% bộ 10.000 câu đố của DeepMind, trong khi mô hình không tìm kiếm 9 triệu tham số của DeepMind giải 85,5%.",
+        "Pawn được huấn luyện từ đầu trên một chiếc MacBook M4 Pro trong khoảng 10 giờ, dùng đánh giá của Stockfish (phần mềm cờ vua mạnh) trong cơ sở dữ liệu công khai của Lichess. Tác giả cho biết mọi vị trí trong bộ câu đố đã bị loại khỏi dữ liệu huấn luyện và câu đố được chấm theo đúng quy tắc của DeepMind.",
+        "Theo bảng của tác giả, Pawn giải 98,1% câu đố ở nhóm điểm 400–799 nhưng chỉ 12,7% ở nhóm 2400–2799. Trên các vị trí giữ lại để kiểm tra, mô hình khớp nước đi tốt nhất của Stockfish ở 53,9% trường hợp.",
+        "Tác giả nói chỉ phép so sánh với DeepMind trên bộ câu đố là cùng điều kiện, còn các dự án khác đo sức mạnh theo cách khác nên chỉ là xếp hạng tương đối. Họ cũng cảnh báo mức Elo khoảng 2109 trước Stockfish bị thổi phồng và không nên dùng như điểm của người chơi."
       ],
       "same_event_coverage_ids": [
         "503b7631d6e71ef3472b"
@@ -202971,6 +202972,229 @@
       "video_labels": {
         "video_hook": "launch",
         "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Pawn: mô hình cờ vua 0,94 triệu tham số không tìm kiếm, giải 74,6% câu đố DeepMind, huấn luyện 10 giờ trên MacBook",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://github.com/d3xvn/pawn"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 6
+        },
+        "hard_errors": [
+          {
+            "kind": "name",
+            "summary_text": "Nhóm tác giả repo d3xvn/pawn",
+            "explanation": "The supplied source never names a repository owner or path such as 'd3xvn/pawn'. It names only the project Pawn, published on GitHub (outlet:p001, p082)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn the authors' main positioning claim: no published searchless model under 1M parameters reports stronger results. The caveat that small Leela Chess Zero networks and Maia-1 have not been measured under the same settings is also missing.",
+            "fix": "Add the authors' claim together with its Leela/Maia caveat (outlet:p025)."
+          },
+          {
+            "question": "what",
+            "problem": "The overall strength estimate is missing. The reader only sees the inflated ~2109 Elo figure.",
+            "fix": "Say that the authors put its strength at roughly 2000 level, or about 1880–1960 using the puzzle-based estimate (outlet:p001, p025)."
+          },
+          {
+            "question": "what",
+            "problem": "The repository path 'd3xvn/pawn' is not in the supplied source.",
+            "fix": "Drop the repo path and refer to 'the authors of the Pawn project on GitHub' instead (outlet:p001)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that the model was still improving: going from 60M to 180M positions raised puzzle accuracy from 71.9% to 74.6%, and validation loss was still falling.",
+            "fix": "Optionally add this detail (outlet:p054)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "414758d9278e87fd24929a394a6f0a715b4a4fb2f242d6063e18fd8cb600679d",
+        "scored_at": "2026-12-06T21:05:18.733634+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "861bbf4dec3907696c2e",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "450d190743b79ed002e3"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "506897dade422ccdb2ee",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "key_points": [
+        "Attorney General Todd Blanche said on Meet the Press that the DOJ has no evidence Nvidia is violating criminal laws and views it as a good corporate citizen.",
+        "His comments followed Jensen Huang's appearances before the House and Senate this week.",
+        "House committee chairmen criticized Huang for willful blindness to his role in national security, and Senator Elizabeth Warren suggested he lied to Congress.",
+        "Blanche said the Justice Department is running multiple investigations into how servers are reaching China."
+      ],
+      "same_event_coverage_ids": [
+        "35d1b0ebc2051d513884",
+        "a5f85e8bbcdcfcd2b174"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Attorney General Todd Blanche says no evidence Nvidia committed crimes",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Todd Blanche",
+          "Jensen Huang",
+          "Elizabeth Warren",
+          "Alice Huang",
+          "Donald Trump"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "51f17c9e819cda798345",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "key_points": [
+        "CBS News reports that Lutnick and other senior Commerce officials repeatedly interfered last year in internal investigations into Nvidia chip exports to China.",
+        "Investigators sent their work to the FBI, and some leads led to cases involving allegedly smuggled Nvidia chips worth billions of dollars.",
+        "A former official said cases died inside Commerce.",
+        "CBS's sources say Lutnick and BIS head Jeffrey Kessler held up inquiries into foreign entities suspected of selling chips to China."
+      ],
+      "same_event_coverage_ids": [
+        "c0de99e2256c9a2b3887"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Lutnick accused of interfering in Nvidia chip export probes",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Howard Lutnick",
+          "Jeffrey Kessler"
+        ],
+        "availability": "global",
+        "is_leak": true
+      }
+    },
+    {
+      "id": "a589910bee441a57e4c7",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://vectoral.com/blog/llm-honeypot-network",
+      "key_points": [
+        "Decoy liteLLM, Ollama and vLLM servers launched in late October recorded 426,832 requests from 11,312 addresses over four weeks.",
+        "The honeypot was built to collect data for fraud and abuse models."
+      ],
+      "same_event_coverage_ids": [
+        "d7bf6283bf4955e9c4e0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Findings from a four-week LLM honeypot network",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "a29c4c613d885d23fe33",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.youtube.com/watch?v=msX_xrSKo0Y",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f8725c5812909b7b4007"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Ege Erdil on whether pausing AI would help alignment",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Ege Erdil"
+        ],
         "availability": "global",
         "is_leak": false
       }
