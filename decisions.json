@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:08:28.333850+00:00",
-  "input_generated_at": "2026-12-06T14:46:43Z",
+  "generated_at": "2026-12-06T17:06:46.218737+00:00",
+  "input_generated_at": "2026-12-06T16:47:02Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -202534,10 +202534,10 @@
       "use_original_title": false,
       "source_url": "https://github.com/HKUDS/Game-Anything",
       "key_points": [
-        "Dự án HKUDS phát hành Game-Anything, công cụ cho phép người dùng nhờ trợ lý lập trình AI biến mục tiêu học thành một game chạy trên trình duyệt, có luật chơi chứa các ý chính.",
-        "README của dự án nêu hướng học là áp dụng khái niệm trực tiếp thay vì học thuộc, và kiến thức nằm trong luật chơi chứ không phải câu đố thụ động. Quy trình gồm một vòng câu hỏi làm rõ, hai ba vòng chỉnh sửa theo phản hồi, rồi lệnh ga verify kiểm tra game chạy được, người mới hiểu được và luật đúng.",
-        "Trong ví dụ thị trường, một ví dụ huấn luyện nhỏ trong kho mã chứ không thuộc 16 game ra mắt, tác tử Q-learning dạng bảng đơn giản nhất không thắng màn nào trong 64 màn chưa gặp sau 3 ván luyện, nhưng thắng 89% sau 1536 ván. Chơi ngẫu nhiên giữ ở mức 3%, mỗi mốc được huấn luyện 5 lần, và tác tử ở đây là một chương trình đã huấn luyện chứ không phải trợ lý đã tạo ra game.",
-        "Nhóm dự án cho biết hiện 12 trong 16 game nghiêng về khoa học, kỹ thuật và y học, còn lịch sử, địa lý, văn học, triết học và toán học chưa được phủ."
+        "Game-Anything, dự án theo giấy phép MIT, cho phép người dùng nhờ trợ lý lập trình AI biến mục tiêu học thành game chạy trên trình duyệt, với luật chơi chứa các ý chính cần học. Bản phát hành đầu tiên ngày 06/12/2026 gồm công cụ ga harness, API cho tác tử AI và 16 game trên GameHub thuộc mười lĩnh vực.",
+        "README của dự án nêu rằng người học áp dụng khái niệm qua quyết định thay vì học thuộc, và muốn thắng thì phải vận dụng điều đang học.",
+        "Game Big-O Warehouse ra đời từ yêu cầu về robot kho xếp thùng hàng, nơi mỗi lần cân làm hao pin và người chơi chọn thuật toán sắp xếp hợp từng xe tải. Trong một ví dụ huấn luyện nhỏ, không thuộc 16 game ra mắt, tác tử Q-learning dạng bảng đơn giản nhất không thắng màn nào trong 64 màn chưa gặp sau 3 ván luyện và thắng 89% sau 1536 ván, còn chơi ngẫu nhiên là 3%.",
+        "Dự án cho biết các game hiện nghiêng về khoa học, kỹ thuật, y học (12 trên 16) và chưa có lịch sử, địa lý, văn học, triết học hay toán; người dùng có thể gửi game qua pull request để đăng lên GameHub."
       ],
       "same_event_coverage_ids": [
         "1abf756238c1b956184f"
@@ -202551,7 +202551,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Game-Anything: công cụ mã nguồn mở nhờ AI biến chủ đề muốn học thành game trình duyệt, ra mắt với 16 game",
+      "editorial_headline_vi": "Game-Anything ra mắt 16 game học tập: trợ lý AI dựng game từ chủ đề, tác tử AI luyện trên cùng luật",
       "summary_sources": [
         {
           "id": "outlet",
@@ -202566,40 +202566,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.25,
+        "value": 9.05,
         "answers": {
-          "what": 7,
+          "what": 10,
           "why": 9,
-          "notable": 7,
-          "meaning": 6
+          "notable": 9,
+          "meaning": 7
         },
-        "hard_errors": [
-          {
-            "kind": "name",
-            "summary_text": "Dự án HKUDS phát hành Game-Anything",
-            "explanation": "The supplied source never names HKUDS or any other organisation as the publisher. It only describes the Game-Anything project and its initial release (outlet:p054)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The release is credited to 'HKUDS', a name the source does not contain.",
-            "fix": "Drop the attribution or say only 'the Game-Anything project'. Keep the release details: initial release on 2026-12-06 with the ga harness, an agent API and 16 games (outlet:p054)."
+            "question": "meaning",
+            "problem": "The reader is not told what the agent side means. An agent is a trained program, not the assistant that built the game. It plays through an API under the same rules and earns rewards, and its win rate on unseen levels shows how much it learned. Without this, the Q-learning figures are hard to read.",
+            "fix": "Add one sentence before the Q-learning figures saying that each game is also a training environment where AI agents play through an API under the same rules, and that their win rate on unseen levels measures learning (outlet:p027, outlet:p160)."
           },
           {
             "question": "meaning",
-            "problem": "The reader is not told that every game also serves as a training environment where AI agents play through an API under the same rules. Without that, the Q-learning paragraph has no context.",
-            "fix": "Add that agents play through an API, earn rewards defined by the rules, and that win rate on unseen levels measures what they learned (outlet:p027, outlet:p160)."
+            "problem": "The text says users can send games by pull request to be posted on GameHub, but it drops the condition that only accepted games are published.",
+            "fix": "Say that the game is published on GameHub once the submission is accepted (outlet:p049-p050)."
           },
           {
-            "question": "notable",
-            "problem": "There is no concrete example of a game built from a request, so the reader cannot picture the output.",
-            "fix": "Mention Big-O Warehouse. It came from a one-sentence request about a warehouse robot sorting crates, and players choose sorting algorithms to experience best-case, worst-case and n log n behaviour (outlet:p011, outlet:p056-p057)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The forward plan and the community path are missing.",
-            "fix": "Note that GameHub lets the community submit games through pull requests and that the team plans more domains (outlet:p045-p051, outlet:p237)."
+            "question": "why",
+            "problem": "The rationale leaves out immediate feedback on each choice and improving through replay, two of the four reasons the source lists.",
+            "fix": "Briefly add immediate feedback and replay to the reasons given (outlet:p008-p009)."
           }
         ],
         "writer_boats": [
@@ -202607,8 +202596,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "cdca1161f25b64426c72dece4b7502498444adf346b943e984821f09af6829de",
-        "scored_at": "2026-12-06T15:04:29.147560+00:00"
+        "prose_sha256": "18f3fb0ef1f510e1e4acecb2c1a9937cd9237b5aa2ddc9fc618f7f18c8bb4dd2",
+        "scored_at": "2026-12-06T17:06:46.214100+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -202700,6 +202689,192 @@
       "writer_models": [
         "sonnet"
       ]
+    },
+    {
+      "id": "4a2e47593504bf011e4e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "key_points": [
+        "Giám đốc điều hành Pangram, Max Spero, viết trên X rằng không nên coi công cụ phát hiện văn bản do AI viết của công ty là không thể sai. Ông nói công ty rất tự tin sẽ chấm 100% là do người viết với văn bản hoàn toàn không dùng AI, nhưng với “văn bản trộn” (câu do AI và người viết đan xen) Pangram còn “rất nhiều chỗ để cải thiện”.",
+        "Spero đáp lại lập trình viên Eric S. Raymond, người gọi Pangram là “trò lừa đảo” sau khi bài ông đăng trên blog LessWrong bị Pangram cho là có “một phần” do AI viết, điều Raymond nói là sai. Spero cho rằng đây có thể là trường hợp Pangram thấy tín hiệu AI trong các gạch đầu dòng và ước lượng quá mức phần AI, tức là kiểu văn bản trộn mà công ty đang cố làm tốt hơn.",
+        "Raymond thừa nhận đã có một cuộc trao đổi nghiên cứu với Sol 6.2 trước khi viết và có thể có “vài ý gần giống” trong bài.",
+        "TechCrunch cho biết tranh cãi về độ chính xác của Pangram ngày càng nhiều và có sức nặng hơn vì công cụ này đang được dùng như phép thử mặc định, chẳng hạn Substack công bố tích hợp mùa hè này. Kundizeza cho rằng điểm số phát hiện AI có thể thành “một hình thức gác cổng” khác, còn Spero nói muốn nghe các ca mà người dùng thấy Pangram chấm sai để cải thiện."
+      ],
+      "same_event_coverage_ids": [
+        "401e45b059cf441069d5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Pangram AI detector",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Max Spero"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Giám đốc Pangram thừa nhận công cụ phát hiện AI có thể sai, nhất là với văn bản trộn người và AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.9,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Kundizeza appears with no context. The reader cannot tell who he is or why his gatekeeping remark matters.",
+            "fix": "Introduce him as the Zimbabwean author of the Caine Prize-winning work that Pangram flagged as almost entirely AI-generated. Say the prize committee reviewed his writing process and cleared him, then give his gatekeeping quote (outlet:p012)."
+          },
+          {
+            "question": "what",
+            "problem": "Spero's second admitted weakness is missing: Pangram may not give fully AI-generated text a 100% AI score.",
+            "fix": "Add that Spero said Pangram may not always score fully AI-generated text as 100% AI (outlet:p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses the wider concern that formal Commonwealth-educated English is increasingly treated as a sign of AI writing.",
+            "fix": "Briefly add Marcus Olang's argument that detectors flag the very features his British Commonwealth education drilled into writers (outlet:p013-p014)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that Raymond said he used none of the AI bullet points directly. The Vietnamese keeps only the 'roughly parallel' admission, which makes his case look weaker than he stated it.",
+            "fix": "State that Raymond said he did not use any of the resulting bullet points directly, though there may be 'some roughly parallel stuff' (outlet:p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The new $50 million funding round led by Andreessen Horowitz is left out, although it helps explain why the stakes are rising.",
+            "fix": "Mention the $50 million round led by Andreessen Horowitz alongside the Substack integration (outlet:p010)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "76fabb8622223204096a659a24ec94804f397cd92556f79beaedcf9cf9fc8469",
+        "scored_at": "2026-12-06T17:03:35.959676+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "37a15557d782a08091a4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "key_points": [
+        "YouTube is demonetizing AI-generated music across its platforms.",
+        "YouTube is excluding fully AI-generated tracks from subscription payouts.",
+        "YouTube is launching a likeness detection tool that covers singing voices, so artists who opt in can flag AI imitations of their voices.",
+        "Tidal and Deezer have also taken steps to remove most fully AI-generated music from their royalty pools."
+      ],
+      "same_event_coverage_ids": [
+        "7a7fb46298078db2af92"
+      ],
+      "split_coverage_ids": [],
+      "subject": "YouTube AI music demonetization",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Michael Nash"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "27f79465342e4aed2bc7",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/features/2026-12-06/how-could-ai-be-regulated-a-guide-to-kill-switches-safety-testing-and-more",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a58a79da093c056e9171"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5c31b3c65f6a4b783afa",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a096a44f4f4a2b2ba893"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1340e8f9aae7659f6e05",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A single social post on X with no teaser and no readable source. The title alone claims OpenAI's CFO made a revelation, with no independent reporting or confirmation, so it is casual social chatter.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2bdadeee5c6257259756"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
