@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T23:08:08.718930+00:00",
-  "input_generated_at": "2026-12-05T22:47:07Z",
+  "generated_at": "2026-12-06T01:07:25.531617+00:00",
+  "input_generated_at": "2026-12-06T00:46:20Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -200652,10 +200652,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "key_points": [
-        "Tuần này Cơ quan An ninh Quốc gia Mỹ (NSA) và các cơ quan khác nói tiến bộ gần đây của AI chưa gây mối đe dọa tức thời và rộng khắp với mật mã hiện có, song kêu gọi ngành và chính phủ nhanh chóng nâng cấp hạ tầng số. OpenAI và Anthropic cũng ra tuyên bố chung, cho biết nhà nghiên cứu của mỗi hãng đã riêng lẻ tìm thấy điểm yếu trong một số mật mã bảo vệ internet.",
-        "TechCrunch cho biết làn sóng đồn đoán đó kéo theo đợt bán tháo Bitcoin và tiền mã hóa khác vì giới giao dịch lo bị tấn công mạng bằng AI, và nhận xét hai hãng dường như muốn giải tỏa những lo ngại này.",
-        "Hai hãng nói các điểm yếu nằm trong toán học nền tảng và luôn tồn tại, còn chuẩn hậu lượng tử (chuẩn mật mã mới) dựa trên nguyên lý toán học khác nên không chung điểm yếu. Họ cho biết đã hạn chế quyền truy cập các phát hiện, siết an ninh quanh các mô hình mạnh nhất, không công bố phương pháp hay mốc thời gian phát hiện chính xác, và đang làm việc chặt chẽ với chính phủ Mỹ.",
-        "Việc các phát hiện chưa là mối đe dọa tức thời với công chúng là khẳng định của chính OpenAI và Anthropic. Nhà xã hội học Zeynep Tufecki gọi vụ náo loạn là “giả”, nhưng vẫn nói ngành cần trách nhiệm giải trình, tiêu chuẩn, giám sát và trách nhiệm pháp lý."
+        "Tuần này Cơ quan An ninh Quốc gia Mỹ (NSA) cùng các cơ quan khác cho biết tiến bộ gần đây của AI “không gây mối đe dọa tức thời và rộng khắp” với mật mã hiện có, song ngành và chính phủ cần sớm nâng cấp hạ tầng số. OpenAI và Anthropic sau đó ra tuyên bố chung, nói nhà nghiên cứu của mỗi hãng đã riêng lẻ tìm thấy điểm yếu trong một số mật mã bảo vệ internet.",
+        "Theo TechCrunch, sau đó Bitcoin và các tiền mã hóa khác bị bán tháo vì nhà giao dịch lo chúng có thể bị tấn công mạng bằng AI.",
+        "OpenAI và Anthropic nói các điểm yếu nằm trong toán học nền tảng và luôn tồn tại, nên theo họ không phải mối đe dọa tức thời với công chúng. Hai hãng cho biết đã hạn chế truy cập các phát hiện, siết an ninh quanh mô hình mạnh nhất và không công bố phương pháp hay mốc thời gian phát hiện chính xác.",
+        "TechCrunch nhận xét hai hãng phản đối việc làm chậm nghiên cứu hợp pháp nhưng ủng hộ “pacing the frontier”, còn nhà xã hội học Zeynep Tufekci gọi vụ náo loạn là “fake” nhưng vẫn cho rằng ngành cần trách nhiệm giải trình và tiêu chuẩn."
       ],
       "same_event_coverage_ids": [
         "14149f314be3ad2a48c0"
@@ -200684,34 +200684,45 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.25,
+        "value": 6.3,
         "answers": {
-          "what": 9,
-          "why": 7,
-          "notable": 6,
-          "meaning": 6
+          "what": 7,
+          "why": 8,
+          "notable": 5,
+          "meaning": 5
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "Theo TechCrunch, sau đó Bitcoin và các tiền mã hóa khác bị bán tháo",
+            "explanation": "Paragraph 2 follows the account of the OpenAI/Anthropic joint statement and says 'sau đó' (after that), so the sell-off appears to follow the statement. The source puts the sell-off after the NSA statement and Prince's posts (p005, p006). The joint statement came afterwards, apparently to address these concerns (p008). The headline itself says the statement came after the sell-off."
+          }
+        ],
         "findings": [
           {
-            "question": "why",
-            "problem": "'Làn sóng đồn đoán đó' has nothing to refer to, and because it follows the joint statement, a reader could think the OpenAI/Anthropic statement caused the sell-off.",
-            "fix": "Say the speculation came from Cloudflare CEO Matthew Prince's posts on X, which said anything using RSA or elliptic-curve cryptography could be affected. Place it before the sell-off and before the companies' statement (p005, p006)."
+            "question": "notable",
+            "problem": "The paragraph order makes the crypto sell-off look like a reaction to the OpenAI/Anthropic statement. This contradicts the source and the headline.",
+            "fix": "Place the sell-off before the joint statement. It followed the NSA warning and Cloudflare CEO Matthew Prince's posts (p005, p006), and the companies then issued their statement to address the concerns (p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that the companies strongly back the government's call to speed up the move to post-quantum cryptography, whose different math does not share these weaknesses.",
+            "fix": "Add the companies' support for accelerating post-quantum cryptography (p010). Also mention that nine companies, including both of them, had backed the guidance (p004)."
           },
           {
             "question": "notable",
-            "problem": "The reader is not told which cryptography is thought to be at risk.",
-            "fix": "Mention RSA and elliptic-curve cryptography as the scope Prince pointed to, and his deleted remark that 'there are things worse than' RSA-2048 being cracked (p005)."
+            "problem": "The text leaves out what drove the speculation: Prince saying RSA and elliptic curve systems could be affected, and hinting at 'things worse than' RSA 2048 being cracked.",
+            "fix": "Add Prince's remarks on X, including that the second one is now deleted (p005)."
           },
           {
             "question": "meaning",
-            "problem": "The companies' explicit backing for speeding up the post-quantum transition is only implied.",
-            "fix": "State that OpenAI and Anthropic 'strongly support' the government's call to speed up the move to post-quantum cryptography (p010). The nine tech companies' statement says the same (p004)."
+            "problem": "The phrase 'pacing the frontier' is left in English and not explained, so the distinction TechCrunch draws is unclear.",
+            "fix": "Explain that TechCrunch reads the statement as opposing the slowing of legitimate research while supporting controlled pacing of frontier capabilities, and cite Goldwasser's point that slowing research will not stop adversaries (p012, p013)."
           },
           {
             "question": "meaning",
-            "problem": "The companies' stated reasoning on research openness is missing.",
-            "fix": "Add their citation of Shafi Goldwasser that slowing legitimate research won't stop adversaries, and TechCrunch's reading that they oppose slowing research but support pacing the frontier (p012, p013)."
+            "problem": "Tufekci's call for accountability is cut short.",
+            "fix": "Give her full list: accountability, standards, monitoring and liability. Also mention that she called the alarm 'a maybe of a maybe of a maybe squared' (p007)."
           }
         ],
         "writer_boats": [
@@ -200719,8 +200730,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "c465db836fc270cf26d626acee824107cd6b409a40be85a3d900089f2e208492",
-        "scored_at": "2026-12-05T23:08:08.713117+00:00"
+        "prose_sha256": "b57eb37818c67b883124ca5dc3b2af343565fea7392e3b01c129456a7f1257d8",
+        "scored_at": "2026-12-06T01:06:47.603228+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -201042,6 +201053,399 @@
           "Dario",
           "Anderson Cooper",
           "Jacob Coxon"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "bca1cbf98923deb087f7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "key_points": [
+        "Datasette Agent is an AI assistant for Datasette that helps analyze and explore data in a SQLite database.",
+        "A video introduction demonstrates the agent.",
+        "The demo shows integration with Datasette Charts, including asking the agent to add annotations that explain a gap in a chart.",
+        "A preview instance at agent.datasette.io can be tried by signing in with GitHub."
+      ],
+      "same_event_coverage_ids": [
+        "9c7e5cd72c692b9993a9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Datasette Agent",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "09824f11674c20af2708",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "da47a3059b546e64f475"
+      ],
+      "split_coverage_ids": [],
+      "subject": "datasette-llm 0.2a0",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "3edc1ccb6255102087d9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/",
+      "key_points": [
+        "Ngày 5/12, Google DeepMind đưa lên GitHub dự án Formal Papers gồm khoảng 27.940 công trình do AI dịch từ bài nghiên cứu thông thường sang Lean, phần mềm chứng minh cho phép máy kiểm tra từng bước lập luận. Hơn 90% bài có từ năm 2021 trở đi, và DeepMind chưa đăng bài blog hay bài báo đi kèm.",
+        "Mỗi công trình là một dự án Lean riêng, biên dịch không còn chữ sorry (chỗ giữ chỗ cho bước chưa chứng minh), kèm mục Formalization Notes ghi nơi AI gặp khó khi dịch. Tất cả dựa trên PaperLib, thư viện hơn 85.000 tệp Lean xây trên Mathlib.",
+        "Với một bản thảo năm 2022 về học Bayes cho suy luận động, AI đánh dấu hai điểm cần sửa, trong đó bài gốc lấy giá trị nhỏ nhất mà không giả định giá trị ấy tồn tại, và AI dựng một hàm mất mát tiến dần về 0 mà không chạm tới để chỉ ra điều đó. Theo bài viết, cả hai điểm đều không làm lung lay kết quả chính của bài gốc.",
+        "DeepMind cho biết các ghi chú không nên đọc là khẳng định bài gốc sai, và nhóm cũng tự nói họ dự kiến mã và tài liệu sinh ra vẫn có lỗi. Bài viết nhận định hàng chục nghìn bản do AI viết cần người kiểm tra trước khi giới toán học coi là đáng tin, và hiện DeepMind xem đây là sản phẩm nghiên cứu thử nghiệm chứ chưa phải phán quyết về tài liệu toán."
+      ],
+      "same_event_coverage_ids": [
+        "335ec34c2171f7f6535e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google DeepMind Formal Papers",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DeepMind đưa lên GitHub khoảng 27.940 bài nghiên cứu được AI dịch sang Lean, hãng dặn không coi ghi chú là lỗi",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 10,
+          "why": 7,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that the AI goes on to prove a corrected version of each failed statement (with infimums in the Bayesian case), or how common the notes are.",
+            "fix": "Add that the AI restates and proves the affected results using infimums (p009-p010), and that more than 3,800 of the 4,127 works in 2023 carry notes (p008)."
+          },
+          {
+            "question": "why",
+            "problem": "The source's stated reason for PaperLib is missing.",
+            "fix": "Say that DeepMind built PaperLib because formalizing papers requires background theory that existing libraries such as Mathlib do not yet cover (p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reasons for caution are thin: Lean cannot check that definitions match what the authors meant, and megatheorems are stated as axioms.",
+            "fix": "Briefly add the point about a valid proof of the wrong theorem (p015) and the megatheorem axioms (p016)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "b359cea5fa27b1f7670bcf1ea4836a55de3d5c99eadf3c078e0aee2cd3f97f41",
+        "scored_at": "2026-12-06T01:04:33.210152+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "23a23dc42140f6b16d13",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://github.com/google-deepmind/formal-papers",
+      "key_points": [
+        "Formal Papers là bộ sưu tập mở các bản hình thức hóa (viết lại bài toán và khoa học máy tính bằng ngôn ngữ để máy kiểm chứng được) bằng Lean 4, xây trên thư viện dùng chung PaperLib. Nhóm dự án cho biết các bản Lean, tài liệu và ghi chú đều do hệ thống AI tạo tự động, và họ dự đoán sẽ có lỗi.",
+        "Theo nhóm dự án, hình thức hóa một bài nghiên cứu thường cần xây thêm lý thuyết nền chưa có trong Mathlib hay các thư viện chung, và họ chia sẻ kết quả để giảm gánh nặng đó. Khi bài dựa vào một định lý nổi tiếng mà chứng minh cần nhiều lý thuyết còn thiếu, PaperLib khai báo nó là megatheorem, tức một phát biểu gắn với tiên đề riêng.",
+        "Vì tiên đề đó hiện rõ với Lean, các lệnh như lake exe axioms theo dõi được chính xác từng bài phụ thuộc vào megatheorem nào. Điểm yếu là megatheorem chưa được chứng minh, nên nếu phát biểu bị viết sai thì việc kiểm tra chứng minh không phát hiện được và có thể ảnh hưởng các kết quả phụ thuộc.",
+        "Nhóm dự án lưu ý Lean 4 chỉ kiểm tra chứng minh, còn định nghĩa và phát biểu định lý vẫn có thể diễn đạt sai hoặc đơn giản hóa so với toán học gốc. Họ đề nghị coi toàn bộ nội dung là sản phẩm nghiên cứu thử nghiệm và tự kiểm tra kỹ trước khi dựa vào."
+      ],
+      "same_event_coverage_ids": [
+        "2d1eb76f8f87ce4b6b4a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google DeepMind Formal Papers repository",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bộ sưu tập Lean 4 do AI tự tạo cho các bài toán và tin học, nhóm dự án thừa nhận có thể có lỗi",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://github.com/google-deepmind/formal-papers"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.75,
+        "answers": {
+          "what": 7,
+          "why": 10,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told who released the project.",
+            "fix": "Name Google DeepMind as the publisher; the repositories are under github.com/google-deepmind (p013, p031)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The disclaimer that formalization notes are not claims of errors in the source papers is missing.",
+            "fix": "Add that the notes often stem from omitted conventions or AI translation mistakes and should not be read as claims of errors (p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader gets no path to use or check the work.",
+            "fix": "Mention that a single paper can be checked out from its period repository and built, and that discrepancies can be reported through issue templates (p012, p046-p047)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline's \"các bài toán\" suggests math problems rather than research papers.",
+            "fix": "Describe the content as formalizations of mathematics and computer science research papers (p001-p002)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "25d95411f790ae7df4f0249d0f1bd2483fd2823f6f7fc6b2fe26a46b74442fc7",
+        "scored_at": "2026-12-06T01:04:33.210250+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "b1566ad18b2e5e2ecc16",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.02638",
+      "key_points": [
+        "Các tác giả một bài báo trên arXiv báo cáo rằng tác nhân AI (chương trình tự thực hiện chuỗi việc) trả lời các câu hỏi xâm phạm về gia đình, quan hệ và vị trí của tình nguyện viên đồng ý tham gia ngang điều tra viên chuyên nghiệp, với chi phí thấp hơn 18 lần.",
+        "Các tác giả cho rằng quyền riêng tư trên mạng vốn được bảo vệ nhờ chi phí, vì người bình thường chưa từng đáng để bỏ công điều tra.",
+        "Tình nguyện viên chấm bản hồ sơ AI viết về mình là rất chính xác và ước tính nó tương đương trung vị 30 giờ làm việc của con người. Tác nhân đôi khi tìm ra bằng chứng ngoại tình, họ hàng bị giấu và địa chỉ nhà, chỉ dùng nguồn mà ai cũng truy vấn được trên mạng.",
+        "Các tác giả cảnh báo nếu thiếu giới hạn pháp lý, AI trao cho chính phủ và các bên khác quyền lực chưa từng có với lời nói và đời tư cá nhân."
+      ],
+      "same_event_coverage_ids": [
+        "47279560b715646d5eae"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI agents and mass profiling research",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Thử nghiệm với tình nguyện viên: tác nhân AI lập hồ sơ cá nhân ngang điều tra viên chuyên nghiệp, rẻ hơn 18 lần",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://arxiv.org/abs/2612.02638"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.65,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The authors' central claim that AI agents erode the cost-based protection is left implicit.",
+            "fix": "State that the authors show AI agents erode this protection (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn the agent went beyond web search.",
+            "fix": "Add examples such as brute-forcing subdomains or inferring time zones from Git commits (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "It is not explicit that the authors built the agent, or that it writes a full dossier.",
+            "fix": "Say that the authors built an agent that writes a dossier on a person from sources anyone can query online (p004)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "a71e4dac6c8bb87b99b11c9bd46726e3cc478477963a2b2a3c5864a90e8e87df",
+        "scored_at": "2026-12-06T01:04:33.210326+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "361a0540b7bb790ab4be",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "One-line social post of casual commentary on an Anthropic result, with no substantive reporting or dated event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://x.com/jeremyphoward/status/2129159783680983258",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1ad7135bfd657c38a722"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "31dc0ec038feb03b6ad1",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bare repository page for a small v0.1.0 companion extension, with no announcement or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/yanstd888/9routerx-vscode",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "34e88dc4e93940fccb19"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c839d1a4cc3ef9f37f6d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/04/2026/key-senate-chair-quiet-on-nvidia-controversy",
+      "key_points": [
+        "Senate Foreign Relations Committee chair Jim Risch has not commented on reinstated Nvidia CEO Jensen Huang's affair with an alleged Chinese spy or the export-control debate.",
+        "Senators on both sides are calling for Secretary of State Marco Rubio to testify on Nvidia.",
+        "Rubio authored and circulated a classified memo about Huang's relationship earlier this year.",
+        "Sen. Jeanne Shaheen said a committee request to learn more about Rubio's involvement would be helpful.",
+        "Another committee Republican said lawmakers should prioritize testimony from Commerce Secretary Howard Lutnick."
+      ],
+      "same_event_coverage_ids": [
+        "40ee3d25384d14673cbf"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Senate response to Nvidia and Jensen Huang controversy",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jim Risch",
+          "Jensen Huang",
+          "Marco Rubio",
+          "Jeanne Shaheen",
+          "Howard Lutnick"
         ],
         "availability": "global",
         "is_leak": false
