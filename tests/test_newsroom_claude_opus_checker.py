@@ -69,6 +69,15 @@ class ClaudeOpusLaneTests(unittest.TestCase):
         self.assertEqual([tool["id"] for tool in self.registry if tool not in expired], ["claude-opus"])
         self.assertFalse(_lanes_available(expired, self.discovery))
 
+    def test_claude_code_returns_to_its_default_model_when_the_opus_lane_leaves(self):
+        default = ["claude", "-p", "--output-format", "json"]
+        loaded = next(tool for tool in self.registry if tool["id"] == "claude-code")
+        self.assertEqual((loaded["argv"], loaded["argv_until"]), (default, EXPIRY))
+        for when, argv in ((datetime(2026, 12, 10, 9, 1, tzinfo=timezone.utc), loaded["argv_before"]), (EXPIRY, default)):
+            lane = next(tool for tool in unexpired(self.registry, when) if tool["id"] == "claude-code")
+            self.assertEqual(lane["argv"], argv, when)
+        self.assertEqual(loaded["argv"], default)
+
     def test_lane_spends_the_claude_plan_so_it_stops_at_the_claude_reserve(self):
         self.tools = unexpired(self.registry, AFTER_WAIVER)
         for fuel in (AT_RESERVE, "codex : CẠN\ngemini : CẠN"):

@@ -44,6 +44,11 @@ def load_registry(directory=DEFAULT_REGISTRY):
         waived = tool.get("reserve_waived_until")
         if waived is not None and (not isinstance(waived, datetime) or waived.tzinfo is None):
             raise ValueError(f"invalid reserve_waived_until: {path.name}")
+        until, before = tool.get("argv_until"), tool.get("argv_before")
+        if (until is None) != (before is None) or (until is not None and (
+                not isinstance(until, datetime) or until.tzinfo is None or not isinstance(before, list) or not before
+                or not all(isinstance(piece, str) for piece in before))):
+            raise ValueError(f"invalid dated argv: {path.name}")
         if not isinstance(tool["detect"], dict) or not set(tool["detect"]) <= {"command", "mcp_server", "env_key", "file"} or len(tool["detect"]) != 1:
             raise ValueError(f"invalid detection rule: {path.name}")
         tool["file"] = path.name
@@ -55,13 +60,16 @@ def load_registry(directory=DEFAULT_REGISTRY):
 
 
 def unexpired(tools, now):
-    """The lanes as they stand at `now`: drop one whose dated owner exception has ended, and mark one whose
-    `reserve_waived_until` is still ahead as free to run past the Claude coordination reserve. The caller passes
-    its own clock (the cycle's start), so one run never sees a lane change halfway."""
+    """The lanes as they stand at `now`: drop one whose dated owner exception has ended, give one its
+    `argv_before` while `argv_until` is still ahead, and mark one whose `reserve_waived_until` is still ahead as
+    free to run past the Claude coordination reserve. The caller passes its own clock (the cycle's start), so one
+    run never sees a lane change halfway."""
     current = []
     for tool in tools:
         if tool.get("expires_at") is not None and now >= tool["expires_at"]:
             continue
+        if tool.get("argv_until") is not None and now < tool["argv_until"]:
+            tool = {**tool, "argv": list(tool["argv_before"])}
         waived = tool.get("reserve_waived_until")
         current.append({**tool, "reserve_waived": True} if waived is not None and now < waived else tool)
     return current
