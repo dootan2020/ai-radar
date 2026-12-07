@@ -15,5 +15,10 @@ runner = "batch-cli"
 # so the newsroom's bulk desks do not spend the plan's larger models.
 argv = ["claude", "-p", "--model", "sonnet", "--output-format", "json"]
 prompt_transport = "stdin"
+# Owner, 2026-12-07 ("Chạy tiếp tới 09/12"): the Claude week stood at 76% two days before its reset
+# (2026-12-09 18:00 +07 = 11:00 UTC) and the newsroom, running on Claude alone, would have stopped at the 80%
+# coordination reserve until then. Until the reset this lane runs past the reserve; a real usage refusal still
+# stops the desk as an admission stop.
+reserve_waived_until = 2026-12-09T11:00:00Z
 [detect]
 env_key = "CLAUDE_CODE_OAUTH_TOKEN"
