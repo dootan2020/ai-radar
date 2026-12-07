@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T13:12:49.793761+00:00",
-  "input_generated_at": "2026-12-07T12:46:29Z",
+  "generated_at": "2026-12-07T15:11:38.156636+00:00",
+  "input_generated_at": "2026-12-07T14:46:34Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -204790,10 +204790,10 @@
       "use_original_title": false,
       "source_url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
       "key_points": [
-        "Nhóm phát triển Maxwell, mô hình thực thi mã của họ, cho biết đã dùng nó để tối ưu việc phục vụ DeepSeek-V4.1-Flash trên GPU NVIDIA B200 và đạt tốc độ phục vụ đầu-cuối nhanh nhất mà họ biết trên B200. Theo nhóm, kết quả còn vượt mọi cấu hình GB300 tương đương đã công bố trên InferenceX với tối đa 4 GPU, đúng số GPU B200 mà họ tối ưu.",
-        "Nhóm chọn đo độ trễ đầu-cuối (thời gian từ lúc gửi yêu cầu đến khi token cuối cùng về) vì cho rằng đó là thước đo đúng về thời gian một tác vụ agent thực sự mất. Họ đo bằng AgentX, một benchmark (bộ đo chuẩn) của SemiAnalysis phát lại các phiên Claude Code thật, gồm cả subagent và lúc chờ công cụ chạy.",
-        "Nhóm cho biết ở 1.024 phiên trên một node, Maxwell tạo gần 5.000 token mỗi giây trên mỗi GPU và vẫn phát khoảng 40 token mỗi giây cho từng agent, còn vLLM sập từ 512 phiên trở lên.",
-        "Đây là số liệu do chính nhóm công bố: các điểm của vLLM và SGLang được khởi chạy và tinh chỉnh riêng cho từng mức tải, còn Maxwell là một engine duy nhất tự thích nghi khi tải thay đổi. Nhóm nói sẽ bàn trong các bài sau việc bảo đảm câu trả lời không đổi và mức độ áp dụng cho mô hình, phần cứng khác, đồng thời sắp phục vụ các mô hình tối ưu bằng Maxwell trên OpenRouter."
+        "Các tác giả cho biết họ dùng Maxwell, mô hình thực thi code của họ, để tối ưu DeepSeek-V4.1-Flash trên chip B200 và đạt tốc độ phục vụ đầu-cuối nhanh nhất họ biết. Theo họ, kết quả vượt mọi cấu hình GB300 tương đương đã công bố trên InferenceX, tính đến tối đa 4 GPU.",
+        "Họ đo bằng AgentX, bộ thử nghiệm phát lại phiên Claude Code thật, và chọn độ trễ đầu-cuối vì coi đó là thước đo đúng thời gian agent (phần mềm AI tự làm nhiều bước) hoàn thành việc. Theo tác giả, engine tự đổi cách chạy theo tải, còn mỗi điểm vLLM và SGLang công bố là một cấu hình chỉnh riêng cho một mức tải.",
+        "Với hơn một trăm agent chạy cùng lúc, tác giả nói mỗi agent được trả lời nhanh gấp đôi vLLM, còn thông lượng đỉnh gấp 3 lần vLLM. Ở 1.024 phiên trên một node, engine cho gần 5.000 token mỗi giây mỗi GPU và vẫn stream khoảng 40 token mỗi giây cho mỗi agent, còn vLLM sập từ 512 phiên trở lên.",
+        "Đây là số đo do chính tác giả công bố; họ cũng tự ước tính rằng từ 64 đến 256 phiên engine đạt trong khoảng 10% mức tối đa của B200. Cách giữ nguyên chất lượng đáp án khi tăng tốc, và mức áp dụng cho model hay phần cứng khác, tác giả hẹn trả lời ở các bài sau."
       ],
       "same_event_coverage_ids": [
         "edda68c4daf8c7191ae2"
@@ -204807,7 +204807,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Maxwell giúp DeepSeek-V4.1-Flash trên B200 nhanh hơn các cấu hình GB300 đã công bố, theo chính nhóm phát triển",
+      "editorial_headline_vi": "Tác giả nói Maxwell giúp DeepSeek-V4.1-Flash trên B200 nhanh hơn mọi GB300 đã công bố, gấp đôi vLLM mỗi người dùng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -204820,29 +204820,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 8.85,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 9,
-          "notable": 7,
-          "meaning": 9
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The reader does not get the headline comparison with vLLM, which is the source's central quantified claim.",
-            "fix": "Add that the team reports 3× vLLM's peak throughput and about a 2× per-user speedup over vLLM on B200 at more than a hundred concurrent sessions (p012, p021)."
+            "problem": "The headline says 'nhanh hơn mọi GB300 đã công bố' and '2x vLLM per user' without their conditions. A reader of the headline alone could take both as unconditional.",
+            "fix": "Keep 'tương đương' (comparable) and 'tối đa 4 GPU' in the headline (p012, p026), or note that the 2x applies at over a hundred concurrent sessions (p012, p021)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader never learns how they can use this: the source says Maxwell-optimised models will soon be served on OpenRouter.",
+            "fix": "Add one sentence saying the authors plan to serve Maxwell-optimised models on OpenRouter soon (p036)."
           },
           {
             "question": "notable",
-            "problem": "The reader is not told how close the engine runs to the hardware maximum.",
-            "fix": "Mention that from 64 to 256 sessions the engine gets within about 10% of the estimated B200 roofline, and reaches it at 64 sessions (p023)."
-          },
-          {
-            "question": "notable",
-            "problem": "The first-token latency advantage behind the end-to-end claim is missing.",
-            "fix": "Add that from 1 to 128 sessions nine in ten requests get their first token within about 0.2s, several times faster than vLLM and SGLang at 128 sessions (p029)."
+            "problem": "The first-token wait, which the source treats as the part agents feel on every turn, is missing.",
+            "fix": "Mention that from 1 to 128 sessions nine in ten requests get their first token within about 0.2s, several times faster than vLLM and SGLang at 128 sessions (p029)."
           }
         ],
         "writer_boats": [
@@ -204850,8 +204850,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "56ad9b48454bd6f69305e063653e8becabbcc095b62d0639728bb5d9cec11fbc",
-        "scored_at": "2026-12-07T13:12:12.087507+00:00"
+        "prose_sha256": "ee0699cf920e2c99c10aae56cf1904e23c06041d924125c19d7f56a6d51b8767",
+        "scored_at": "2026-12-07T15:11:38.150885+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -204876,10 +204876,10 @@
       "use_original_title": false,
       "source_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "key_points": [
-        "Tác giả bài viết cho biết AI gần đây tạo ra nhiều khám phá thuật toán, gồm phép nhân số nguyên dưới n-log-n và phép nhân ma trận O(n9/4). Lúc viết, điều đáng ngại nhất theo tác giả là tin đồn về một cuộc tấn công O(n1/3) vào đường cong elliptic.",
-        "Thành phần cốt lõi của phép nhân này là ma trận 2×2 gọi là cổng √NOT, được nhân với từng cặp giá trị ở mỗi bước. Biến đổi Walsh k chiều xếp 2^k số vào một siêu khối rồi áp ma trận đó theo từng chiều; thuật toán chỉ nhanh hơn một chút khi k lớn và có rất nhiều phép biến đổi chạy theo lô.",
-        "Với hai phép biến đổi Walsh, tác giả nêu một cách làm chưa hữu ích nhưng thú vị: đi từ trạng thái 100...0 đến 011...1 thay vì từ 000...0 đến 111...1.",
-        "Theo tác giả, hầu hết nhưng không phải tất cả kết quả này đều là galactic: tốc độ tiệm cận ấn tượng nhưng hằng số quá lớn nên không có ý nghĩa ở kích thước thực tế."
+        "Tác giả bài viết cho biết AI gần đây đã đưa ra nhiều khám phá thuật toán, trong đó có phép nhân số nguyên dưới n-log-n, và bài viết giải thích chi tiết cách phép nhân này hoạt động. Theo tác giả, các khám phá khác gồm việc bác bỏ giả thuyết thời gian mũ (exponential time hypothesis) và một cuộc tấn công lượng tử lên lattice (cấu trúc toán học dùng trong mật mã).",
+        "Tác giả nói mục đích không phải để lấy giá trị trực tiếp từ một thuật toán galactic (chỉ ấn tượng trên lý thuyết) mà vốn đã không tối ưu, mà để soi vào những câu hỏi sâu hơn mà các kết quả này khiến nhiều người bắt đầu suy nghĩ.",
+        "Theo tác giả, thành phần cốt lõi của mỗi biến đổi Rader trong thuật toán là cổng √NOT, một ma trận 2×2 nhân với từng cặp giá trị ở mỗi bước. Biến đổi Walsh k chiều xếp 2^k số vào một siêu khối rồi áp ma trận đó theo từng chiều; thuật toán chỉ nhanh hơn một chút, và chỉ khi k lớn và có rất nhiều phép biến đổi chạy theo lô.",
+        "Theo tác giả, hầu hết nhưng không phải tất cả kết quả này đều galactic: tốc độ tiệm cận ấn tượng nhưng hằng số quá lớn nên không có ý nghĩa ở kích thước thực tế."
       ],
       "same_event_coverage_ids": [
         "73655404836c89eb8781",
@@ -204896,7 +204896,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AI tìm ra phép nhân dưới n-log-n, nhưng hầu hết kết quả mới đều quá lớn để dùng ở kích thước thực tế",
+      "editorial_headline_vi": "Bài viết giải thích phép nhân dưới n-log-n do AI tìm ra, nhưng hầu hết kết quả mới chưa dùng được thực tế",
       "summary_sources": [
         {
           "id": "outlet",
@@ -204911,40 +204911,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.15,
+        "value": 8.6,
         "answers": {
-          "what": 7,
-          "why": 5,
-          "notable": 6,
-          "meaning": 6
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "Thành phần cốt lõi của phép nhân này là ma trận 2×2 gọi là cổng √NOT",
-            "explanation": "p479 says the √NOT gate is the core ingredient 'in each of the Raders' (a sub-component), not of the multiplication algorithm as a whole. The scope is mistranslated."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader is not told why the author explains this algorithm, given that it is galactic and already not optimal.",
-            "fix": "Say the goal is not practical value but to shine a light on deeper questions these AI results raise (p470)."
-          },
-          {
-            "question": "notable",
-            "problem": "√NOT is presented as the core of the whole multiplication.",
-            "fix": "Say it is the core ingredient of each Rader transform used inside the algorithm (p479)."
-          },
-          {
             "question": "meaning",
-            "problem": "The elliptic-curve rumor is mentioned without why it is feared, and the reader is not told this multiplication result is already not optimal.",
-            "fix": "Add that the rumored attack would make some real-world cryptography deployments practically (though very expensively) attackable (p469), and that the algorithm is already not optimal (p470)."
+            "problem": "The 'not all' exception is left unexplained, so the reader misses the one result with practical stakes.",
+            "fix": "Add the most-feared rumoured O(n^{1/3}) elliptic-curve attack, which would put some deployed cryptography within (very expensive) practical reach (p469)."
           },
           {
             "question": "what",
-            "problem": "The story never states that the article is a detailed explanation of how sub-n-log-n multiplication works, and it drops two of the listed discoveries.",
-            "fix": "State that the article explains in detail how the sub-n-log-n multiplication works (p470), and optionally list the ETH disproof and the quantum lattice attack (p469)."
+            "problem": "The list of other AI discoveries omits matrix multiplication in O(n^{9/4}) and reports of more coming cryptographic attacks.",
+            "fix": "Include the matrix multiplication result and the reports of further cryptographic attacks (p469)."
           }
         ],
         "writer_boats": [
@@ -204952,8 +204936,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "152122477288970816d864fd82d4038a87caff52deeee6f913fa277c705ae2fb",
-        "scored_at": "2026-12-07T11:07:52.109387+00:00"
+        "prose_sha256": "dfe3ba5fa11ba899e9eba21509b2e9affcc4ab25efbecd784bd4d553e5dd3f76",
+        "scored_at": "2026-12-07T15:10:30.357365+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -205006,10 +204990,10 @@
       "use_original_title": false,
       "source_url": "https://github.com/liebridunin1973/meshmuse",
       "key_points": [
-        "Meshmuse là add-on (phần mở rộng) cho Blender, cho phép người dùng mô tả bằng lời để một mô hình AI chạy trên máy hoặc trên đám mây dựng vật thể, vật liệu và ánh sáng từng bước. Bản phát hành nhắm tới Windows x64 và Blender 4.2 trở lên.",
-        "Meshmuse mô tả rằng Blender làm được gần như mọi thứ nhưng thường phải bấm hàng chục thao tác nhỏ lặp lại, và công cụ này giao phần việc đó cho mô hình AI.",
-        "Trước mỗi đợt thay đổi có một checkpoint (điểm khôi phục) để quay lại, và chế độ Review cho phép áp dụng tất cả, một phần hoặc không thay đổi nào.",
-        "Với người muốn cho AI vận hành Blender có kiểm soát, mỗi nhóm công cụ có thể được cho phép, hỏi mỗi lần hoặc tắt, còn chạy Python do mô hình đề xuất và xóa vật thể mặc định phải xác nhận. Giới hạn là Meshmuse chấp nhận mọi hồ sơ nhà cung cấp hỗ trợ gọi công cụ, và kết quả phụ thuộc vào mô hình mà người dùng kết nối."
+        "Meshmuse là trợ lý AI và cầu nối MCP (giao thức cho phép công cụ AI kết nối vào phần mềm) nằm trong Blender, nơi người dùng mô tả bằng lời để mô hình dựng vật thể, vật liệu và ánh sáng từng bước. Một checkpoint (điểm khôi phục) được lưu trước mỗi đợt thay đổi, và bản phát hành nhắm tới Windows x64 với Blender 4.2 trở lên.",
+        "Theo mô tả của Meshmuse, Blender làm được gần như mọi thứ nhưng thường phải bấm hàng chục thao tác nhỏ lặp lại, và công cụ cho phép giao phần việc đó cho mô hình AI. Trợ lý đọc cảnh hiện tại, lập kế hoạch ngắn rồi thực hiện từng thao tác Blender thật.",
+        "Mỗi thao tác là một thay đổi Blender bình thường: nằm trong lịch sử hoàn tác, hiện trong Outliner (bảng liệt kê đối tượng) và sửa tay được sau đó. Meshmuse cũng chạy máy chủ MCP nhỏ trong Blender, để ứng dụng chat hay tác tử (agent, chương trình AI tự làm nhiều bước) trong trình soạn code kết nối vào cùng cảnh với cùng quyền.",
+        "Meshmuse cho phép giao việc cho AI nhưng vẫn giữ quyền kiểm soát: mỗi nhóm công cụ có thể được cho phép, hỏi mỗi lần hoặc tắt, và việc chạy Python do mô hình gợi ý hay xoá đối tượng đều hỏi xác nhận theo mặc định."
       ],
       "same_event_coverage_ids": [
         "5560be50dd8598abd486"
@@ -205023,7 +205007,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Meshmuse: add-on cho Blender cho phép mô tả bằng lời để AI dựng vật thể, vật liệu, ánh sáng, có checkpoint",
+      "editorial_headline_vi": "Meshmuse đưa trợ lý AI vào Blender: mô tả bằng lời để dựng vật thể, vật liệu, ánh sáng, có checkpoint và máy chủ MCP",
       "summary_sources": [
         {
           "id": "outlet",
@@ -205038,29 +205022,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 8.1,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 9,
           "notable": 7,
-          "meaning": 8
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader never learns that Meshmuse also runs an MCP server, so other AI tools such as a desktop chat app or a code-editor agent can work on the same scene under the same permissions. The source presents this as a core part of what Meshmuse is: 'AI assistant and MCP bridge'.",
-            "fix": "Add a sentence saying Meshmuse runs a small MCP server inside Blender that external AI clients can connect to, under the same permissions. By default it accepts connections from this computer only and is protected by a client token (p001, p012, p032)."
-          },
-          {
-            "question": "notable",
-            "problem": "The text does not say that every change the assistant makes is a normal Blender operation. That fact is what makes the result trustworthy and editable.",
-            "fix": "State that each action lands in the undo history, appears in the Outliner and can be edited by hand afterwards (p011)."
+            "problem": "The reader is not told that Meshmuse works with either a local model server or a cloud provider, or that a local model needs no internet or API key.",
+            "fix": "Add that users can connect a local model on their own computer (no internet needed) or a cloud provider with an API key, and can switch profiles in one click (p002, p038, p039, p096)."
           },
           {
             "question": "meaning",
-            "problem": "The text omits that a local model works with no internet connection, while cloud profiles need a connection and an API key from the provider.",
-            "fix": "Mention that no internet connection is needed with a local model server, and that cloud profiles need a connection and a provider API key (p096)."
+            "problem": "The stated limit that results depend on the connected model, which must support tool calling, is missing.",
+            "fix": "Note that any provider that supports tool calling can be used and that results depend on the model connected; smaller local models do best with one clear task per message (p111, p061)."
+          },
+          {
+            "question": "notable",
+            "problem": "Review mode and the visible log of tool calls are left out, though they are central to how users keep control.",
+            "fix": "Mention that Review mode lists every planned change so users can apply all, some or none, and that every reply shows the exact tool calls made (p029, p019)."
           }
         ],
         "writer_boats": [
@@ -205068,8 +205052,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "90493efe2161228366d43a059683ca38517e54af083a4fb6202ab699fe8e78d0",
-        "scored_at": "2026-12-07T11:07:52.109461+00:00"
+        "prose_sha256": "79f85b802c07dba603a86b4f2767c53a8d94de7c01026642bb77fcda972144bc",
+        "scored_at": "2026-12-07T15:10:30.357399+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -205851,6 +205835,628 @@
         "scorer_provider": "claude-opus",
         "prose_sha256": "159b88ea2f670c4e99ec3ade90c5718615fb8dd80c70495022425f9bba69aec0",
         "scored_at": "2026-12-07T13:07:57.537647+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "de9bc1ae587dc5580812",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling",
+      "key_points": [
+        "The interview lasted nearly 12 hours and took place on December 1.",
+        "The testimony reveals haggling with President Trump over a 25 per cent fee on H200 chip sales to China.",
+        "The testimony covers US$2 billion in sales through Singapore-based cloud firm Megaspeed.",
+        "The testimony covers personal security lapses involving a suspected spy."
+      ],
+      "same_event_coverage_ids": [
+        "5ae56c638a904d6b6133"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia CEO Jensen Huang's congressional interview transcript",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Jensen Huang",
+          "Donald Trump",
+          "Alice Huang"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "f39f160e0a7e374c3ff6",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; checker rejected claims; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "checker rejected claims",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3577d9254d2f28c7a60d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tidal removing AI-generated songs",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "38c3d23e09275581e911",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "key_points": [
+        "Meta cho biết trợ lý AI cá nhân Muse từ hôm nay có mặt tại EU cho người từ 18 tuổi trở lên, trên iOS, Android và muse.ai. Theo Meta, Muse chạy trên Muse Spark, mô hình đầu tiên của Meta Superintelligence Labs, nhận yêu cầu qua ứng dụng hoặc WhatsApp rồi lập kế hoạch và làm việc trên các ứng dụng, website đã kết nối.",
+        "Meta nói Muse là bước đầu của một tác nhân (agent, tức phần mềm AI tự làm việc thay người dùng) nhận thêm công việc, để mọi người tập trung vào điều quan trọng với họ. Meta cho biết mỗi Muse có một máy tính ảo riêng trên đám mây, nơi lưu thông tin và thông tin đăng nhập, tách khỏi các dịch vụ khác của Meta.",
+        "Meta nêu ví dụ: khi kết nối Instagram, Muse có thể biến công thức nấu ăn trong một Reel đã lưu thành danh sách mua sắm. Meta nói Muse ra mắt ở EU cùng các đối tác kết nối (connector) địa phương, và đang làm việc với thương hiệu, nhà bán lẻ để website của họ dễ dùng hơn với Muse.",
+        "Meta nói Muse hỏi ý người dùng trước các hành động quan trọng như gửi email hay mua hàng, và hội thoại cùng dữ liệu trong máy ảo của Muse không chia sẻ với hệ thống quảng cáo của Meta. Meta cho biết phần lớn nhu cầu dùng được miễn phí, có gói trả phí cho ai muốn làm nhiều hơn."
+      ],
+      "same_event_coverage_ids": [
+        "f174e731a711c1f7f1db"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Meta Muse AI agent launches in the EU",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Meta đưa Muse, trợ lý AI tự làm việc trên ứng dụng và website đã kết nối, ra mắt tại EU từ hôm nay",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "meta",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that users choose which connectors Muse uses and how much access each gets, that Muse cannot see passwords or payment methods, or that users can switch AI-training use of their interactions on or off.",
+            "fix": "Add that users pick the connectors and access levels and can disconnect them in Settings (p012, p017), that Muse cannot see passwords or payment methods, and that training use is opt-in or out at any time, with private messages excluded (p018)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The rollout beyond phones and the web is missing.",
+            "fix": "Add that Muse is coming to Meta's AI glasses in the months ahead (p022)."
+          },
+          {
+            "question": "why",
+            "problem": "Meta's stated larger aim is dropped.",
+            "fix": "Say that Meta presents Muse as a first step toward 'personal superintelligence', which it calls one of the most transformative technologies of a lifetime (p021)."
+          },
+          {
+            "question": "notable",
+            "problem": "The scope of the autonomous work is thin.",
+            "fix": "Mention that Muse can open a browser, fill forms, chase a refund, build tools such as trackers, and keep working after the app is closed, coming back for approval (p006, p007)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "a965897ecde71b31cff6ac9824d8e2aa9e406a51ea10ea640046ca0433446a91",
+        "scored_at": "2026-12-07T15:07:25.060266+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "6f52ac64f0c728aceafd",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "key_points": [
+        "Hãng AI Canada Cohere hôm thứ Hai ra mắt Transcribe 2, mô hình chuyển giọng nói thành văn bản, cùng bản Nano 450 triệu tham số có thể chạy trên thiết bị người dùng.",
+        "Bản mới có thêm mốc thời gian theo từng từ và tự nhận diện ngôn ngữ, cùng chế độ nguyên văn và chế độ làm sạch dùng cho các ứng dụng đọc chính tả. Cohere nói mô hình cũng được huấn luyện đủ tốt để xử lý tiếng ồn nền, giọng nói từ xa và tiếng vang.",
+        "Cohere tuyên bố Transcribe 2 là mô hình mở xếp hạng cao nhất trên bảng xếp hạng OpenASR của HuggingFace và vượt cả mô hình đóng như ElevenLabs Scribe v3.",
+        "TechCrunch nhận xét các mô hình nhận dạng giọng nói mở ngày càng cạnh tranh với mô hình độc quyền, giúp nhà phát triển có thêm lựa chọn và kiểm soát tốt hơn chi phí, hiệu năng và cách xử lý dữ liệu âm thanh."
+      ],
+      "same_event_coverage_ids": [
+        "d763604c2b093070d7c3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cohere Transcribe 2 and Nano open-source transcription models",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cohere ra Transcribe 2 giảm tỷ lệ lỗi từ và bản Nano 450 triệu tham số chạy được trên thiết bị cá nhân",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.15,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The body never says that Transcribe 2 has a lower word error rate than its predecessor or that it is still a 2B-parameter model.",
+            "fix": "Add both points (p001, p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The competitive context is thin.",
+            "fix": "Optionally mention Nvidia Nemotron Transcribe 3.5 and Google's Gemma on-device models as other open options (p006)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "b018fa2b25e8cae23fbd6e5bffbfd502f7b878f604bd53cdd6378b7085adf8b3",
+        "scored_at": "2026-12-07T15:06:03.835166+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "71fd976f7fb97c5f090d",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/07/2026/congress-is-now-nvidias-biggest-threat",
+      "key_points": [
+        "Trong bài bình luận của Liz trên Semafor, tác giả cho rằng việc Nvidia chậm nộp báo cáo tài chính quý không chỉ là lỗi thủ tục. Theo tác giả, điều đó báo hiệu, ở mức nhẹ nhất, là bất đồng nội bộ về cách xử lý các tiết lộ gần đây.",
+        "Tác giả cho rằng lần trước cổ đông bán tháo cổ phiếu khiến Nhà Trắng gây áp lực buộc hội đồng quản trị đảo ngược quyết định, nhưng nay cơ chế đó đã kéo theo phản ứng từ Quốc hội nhắm vào ban lãnh đạo.",
+        "Tác giả viết cổ phiếu Nvidia đã mất một nửa mức tăng sau khi Huang trở lại, và Tổng thống Trump tỏ ra không muốn đứng ra bảo vệ CEO lần nữa. Khi bảo vệ việc không có kế hoạch kế nhiệm, Huang nói với Quốc hội rằng người được chọn từ nhiều năm trước sẽ là người hoàn toàn không phù hợp hôm nay.",
+        "Một cây bút của Wall Street Journal, được Semafor dẫn lại, viết rằng các vấn đề kế toán của Nvidia có thể mới chỉ bắt đầu."
+      ],
+      "same_event_coverage_ids": [
+        "237ef583e24f4d18f0d3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Congressional scrutiny of Nvidia and Jensen Huang",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Jensen Huang",
+          "Donald Trump",
+          "Elizabeth Warren"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bình luận Semafor: Quốc hội đang thành mối đe dọa lớn nhất với Nvidia sau vụ trễ nộp báo cáo quý",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/07/2026/congress-is-now-nvidias-biggest-threat"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 5.5,
+        "answers": {
+          "what": 5,
+          "why": 3,
+          "notable": 8,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The column's core claim is missing: Huang will spend the rest of his tenure answering to Congress, the intelligence community and lawyers, and the CEO has in effect become a professional witness.",
+            "fix": "Add this conclusion (p005, p006)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn why Congress turned on Nvidia.",
+            "fix": "State that legislators are galvanized against a CEO and board who put trade secrets, and possibly US national security, at risk (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "Only the mild reading of the late filing is given, so the stakes are understated.",
+            "fix": "Add the worst case: a possible revenue reclassification and new controls that could paralyze the business for months (p002)."
+          },
+          {
+            "question": "why",
+            "problem": "Without saying that Huang was ousted and then reinstated, the reader cannot tell what 'đảo ngược quyết định' refers to.",
+            "fix": "Say that shareholders dumped the stock after Huang's ouster, which pushed the White House to press the board to reverse course (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline links the Congress threat to the late filing ('sau vụ trễ nộp báo cáo quý'). The source ties Congress's anger to the trade-secret and security risk, not to the filing.",
+            "fix": "Reword the headline so it does not imply that the filing delay caused the Congress threat (p002, p004)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "fc7d5811eae36c54344f20d2d647994aae76f1c4d3bf23c369026fdbb6ff39d2",
+        "scored_at": "2026-12-07T15:06:03.835197+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "e228e156c5b8f459b6b5",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/07/2026/ai-borrowing-binge-vexes-the-fed",
+      "key_points": [
+        "Semafor cho biết gần như không có nghi ngờ trên thị trường rằng Fed sẽ tăng lãi suất một phần tư điểm trong cuộc họp tuần này, dù Tổng thống Trump kêu gọi cắt lãi suất mạnh.",
+        "Semafor cho rằng lời phàn nàn cốt lõi của Trump, rằng lãi suất \"quá cao\", không được lịch sử ủng hộ. Theo Semafor, nước Mỹ từng có nhiều giai đoạn kinh tế tăng trưởng lành mạnh khi chi phí vay nằm trong khoảng 4 đến 5%.",
+        "Cũng theo Semafor, mức lãi suất đó đủ nới lỏng để bong bóng hình thành: cơn sốt mua lại bằng vốn vay cuối thập niên 1980 và làn sóng dot-com thập niên 1990 đều phình đến mức nguy hiểm khi tiền đắt hơn hiện nay.",
+        "Semafor nhận xét đây là vấn đề của Fed, cơ quan đang cố tìm giới hạn nhu cầu vay của các hyperscaler (hãng điện toán đám mây cỡ lớn) và dường như còn rất xa mới chạm tới."
+      ],
+      "same_event_coverage_ids": [
+        "d9893b36d26c5485c926"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI borrowing and the Federal Reserve",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Donald Trump",
+          "Kevin Warsh"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Fed được kỳ vọng tăng lãi suất một phần tư điểm tuần này dù Trump đòi cắt mạnh; Semafor nói lãi suất không quá cao",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/07/2026/ai-borrowing-binge-vexes-the-fed"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The political context is missing.",
+            "fix": "Add that Trump accepted September's hike with little grumbling and has praised Fed Chair Kevin Warsh (p002)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "a9b47a06e372457b70bac3e0d3fd3a93d859aac7238d13f746a56ea1c38415c0",
+        "scored_at": "2026-12-07T15:06:03.835246+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "f49048a284ac2ac81ce0",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/07/2026/the-ai-debt-doubt-deepens",
+      "key_points": [
+        "More than 20 banks provided $18 billion to finance an Oracle data center in New Mexico that has run into permitting snags.",
+        "Lenders are feeling out potential buyers for slices of the loans.",
+        "Oracle had $288 billion of future data-center leases as of Aug. 31, up sixfold from the start of 2025.",
+        "Nvidia's delayed 10-Q filing, first reported by Semafor, has raised investor concerns about its lease guarantees and customer financing."
+      ],
+      "same_event_coverage_ids": [
+        "29afa18c81df41f48733"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI debt market doubts over Oracle data center loan and Nvidia filing",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "026bfeef03118144b0e4",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2eda4c23118c72500289"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "21bd88c0ede0c20579b3",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A market strategist's year-end rally outlook; the Nvidia crisis is only a passing reference.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/hsbc-sees-year-end-rally-after-idiosyncratic-selloff-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d23336d8d1ea9adb32f7"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b0e02cd446007a24e8cc",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A general market video brief covering futures, tariffs and several unrelated topics, with AI only one of them.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-brief-12-07-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "39fddb6eabf0233b6c8d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0aa71377f8867e000429",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+      "key_points": [
+        "MiniMax has begun restricting access to certain capabilities of its latest model and delayed its open-sourcing.",
+        "MiniMax reported last week that its latest model M4 achieved breakthroughs in cryptography.",
+        "The M4 model compromised several algorithms previously submitted to NIST.",
+        "MiniMax is limiting advanced cryptanalysis capabilities to qualified researchers and institutions.",
+        "MiniMax shares closed up 11.8 per cent on Monday."
+      ],
+      "same_event_coverage_ids": [
+        "6a3a81e1cc9962a4410e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MiniMax restricts M4 model access over encryption concerns",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Atum Li"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "1157ce15155ee67a2c9c",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "key_points": [
+        "Sau khi DreamWorks đăng đoạn teaser dài 10 giây của Shrek 5, một số người xem có ấn tượng phim có thể dùng AI tạo sinh, dù The Verge nhận định hoàn toàn chưa rõ điều đó có đúng không. DreamWorks chưa xác nhận cũng chưa phủ nhận có yếu tố do AI tạo ra trong phim.",
+        "The Verge cho rằng việc Hollywood đón nhận AI khiến người xem dễ cho rằng từng hãng phim đang dùng công nghệ này. Theo The Verge, các hãng phim thường không minh bạch khi dùng AI, nên người xem hay tự hỏi và soi những dấu hiệu có thể không có thật.",
+        "Nghi ngờ tập trung vào cảnh Dragon, vợ của Donkey, bò ra khỏi cỗ xe hình củ hành: cảnh này trông hơi lạ khi xem từng khung hình, vì chân trông như chân phải trước hóa ra là chân phải sau, còn chân phải thật như tự hiện ra. Nhà văn kiêm họa sĩ hoạt hình Motzie Dapul so sánh làn sóng chỉ trích này với phản ứng về cảnh tóc Elsa xuyên qua cánh tay trong phim Frozen đầu tiên.",
+        "The Verge nhận xét rằng trong thời AI, người xem ngày càng khó phân biệt sản phẩm AI tạo sinh với nghệ thuật không hoàn hảo do con người làm ra. Theo Dapul, gán mác AI cho thứ không phải AI chỉ có lợi cho những người ủng hộ AI."
+      ],
+      "same_event_coverage_ids": [
+        "89e1d8546159383242eb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI paranoia around Hollywood productions such as Shrek 5",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Mike Myers",
+          "Eddie Murphy"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Teaser Shrek 5 bị nghi dùng AI vì cảnh rồng Dragon, nhưng chưa rõ có đúng hay không",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that DreamWorks has publicly taken a stance against AI training. This context weighs against the suspicion.",
+            "fix": "Add that the credits of The Bad Guys 2 (2025) state the work may not be used to train AI, so The Verge thinks a studio with this stance may not be keen to use the technology itself (p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Dapul's claim appears without its reasoning, so it reads as an unexplained assertion.",
+            "fix": "Explain that false accusations legitimize the idea that machine-generated slop is as good as human-made art, and that Dapul says it is fine not to like how an animation looks (p008)."
+          },
+          {
+            "question": "why",
+            "problem": "The broader cause of the paranoia is missing: deceptive AI use such as fraud, cheating and impersonation has soured people on AI, and human artists now have to defend their work.",
+            "fix": "Add a sentence on this cause, citing the cases of Loish and Adam Ellis being falsely accused (p012, p013)."
+          },
+          {
+            "question": "what",
+            "problem": "The Vietnamese does not say that many people pushed back against the AI accusations, or that some of the criticism was really about the new character designs and choppy animation.",
+            "fix": "Mention that many users rejected the AI accusations and that some longtime fans simply dislike the new visual direction (p008, p010)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "f79c75d6505664196a6cfa1a57c170ddf882785160c0e8aa5edadcc65a011ad7",
+        "scored_at": "2026-12-07T15:06:03.835376+00:00"
       },
       "writer_models": [
         "sonnet"
