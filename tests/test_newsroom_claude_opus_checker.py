@@ -18,6 +18,9 @@ FIXTURES = Path(__file__).parent / "fixtures" / "phong-bao"
 EXPIRY = datetime(2026, 12, 10, 9, 2, tzinfo=timezone.utc)
 BEFORE_EXPIRY = datetime(2026, 12, 5, 10, tzinfo=timezone.utc)
 CLAUDE_ONLY = "codex : CẠN\ngemini : CẠN\nclaude : đã dùng 5 giờ 0% · tuần 49%"
+AT_RESERVE = "codex : CẠN\ngemini : CẠN\nclaude : đã dùng 5 giờ 0% · tuần 81% · CHẠM DỰ TRỮ ĐIỀU PHỐI (ngưỡng 80%)"
+WAIVER_END = datetime(2026, 12, 9, 11, tzinfo=timezone.utc)
+AFTER_WAIVER = datetime(2026, 12, 9, 12, tzinfo=timezone.utc)
 
 
 def fixture(name):
@@ -67,10 +70,27 @@ class ClaudeOpusLaneTests(unittest.TestCase):
         self.assertFalse(_lanes_available(expired, self.discovery))
 
     def test_lane_spends_the_claude_plan_so_it_stops_at_the_claude_reserve(self):
-        for fuel in ("codex : CẠN\ngemini : CẠN\nclaude : đã dùng 5 giờ 0% · tuần 81% · CHẠM DỰ TRỮ",
-                     "codex : CẠN\ngemini : CẠN"):
+        self.tools = unexpired(self.registry, AFTER_WAIVER)
+        for fuel in (AT_RESERVE, "codex : CẠN\ngemini : CẠN"):
             self.discovery["fuel"] = fuel
             self.assertEqual(self.lanes("kiem-chung", "checker"), [], fuel)
+
+    def test_claude_lanes_run_past_the_reserve_until_the_weekly_reset(self):
+        self.discovery["fuel"] = AT_RESERVE
+        for when, editors, checkers in ((WAIVER_END.replace(hour=10, minute=59), ["claude-code"], ["claude-opus"]),
+                                        (WAIVER_END, [], [])):
+            self.tools = unexpired(self.registry, when)
+            self.assertEqual(self.lanes("bien-tap", "editor"), editors, when)
+            self.assertEqual(self.lanes("kiem-chung", "checker", boat_exclude={"claude"}), checkers, when)
+            self.assertEqual(_lanes_available(self.tools, self.discovery), bool(editors), when)
+        self.assertEqual({tool["id"] for tool in self.registry if tool.get("reserve_waived_until")},
+                         {"claude-code", "claude-opus"})
+        self.assertTrue(all(tool["reserve_waived_until"] == WAIVER_END for tool in self.registry
+                            if tool.get("reserve_waived_until")))
+
+    def test_a_waiver_never_reopens_a_boat_that_is_out_of_fuel(self):
+        self.discovery["fuel"] = "codex : CẠN\ngemini : CẠN\nclaude : CẠN — usage limit"
+        self.assertEqual(self.lanes("bien-tap", "editor"), [])
 
     def test_an_independent_boat_still_checks_first(self):
         self.discovery["fuel"] = "codex : còn\ngemini : CẠN\nclaude : đã dùng 5 giờ 0% · tuần 49%"

@@ -41,6 +41,9 @@ def load_registry(directory=DEFAULT_REGISTRY):
             raise ValueError(f"invalid expires_at: {path.name}")
         if not isinstance(tool.get("fuel", ""), str):
             raise ValueError(f"invalid fuel: {path.name}")
+        waived = tool.get("reserve_waived_until")
+        if waived is not None and (not isinstance(waived, datetime) or waived.tzinfo is None):
+            raise ValueError(f"invalid reserve_waived_until: {path.name}")
         if not isinstance(tool["detect"], dict) or not set(tool["detect"]) <= {"command", "mcp_server", "env_key", "file"} or len(tool["detect"]) != 1:
             raise ValueError(f"invalid detection rule: {path.name}")
         tool["file"] = path.name
@@ -52,9 +55,16 @@ def load_registry(directory=DEFAULT_REGISTRY):
 
 
 def unexpired(tools, now):
-    """Drop lanes whose dated owner exception has ended. The caller passes its own clock (the cycle's start),
-    so one run never sees a lane appear or vanish halfway."""
-    return [tool for tool in tools if tool.get("expires_at") is None or now < tool["expires_at"]]
+    """The lanes as they stand at `now`: drop one whose dated owner exception has ended, and mark one whose
+    `reserve_waived_until` is still ahead as free to run past the Claude coordination reserve. The caller passes
+    its own clock (the cycle's start), so one run never sees a lane change halfway."""
+    current = []
+    for tool in tools:
+        if tool.get("expires_at") is not None and now >= tool["expires_at"]:
+            continue
+        waived = tool.get("reserve_waived_until")
+        current.append({**tool, "reserve_waived": True} if waived is not None and now < waived else tool)
+    return current
 
 
 def _fuel_name(tool):
@@ -75,9 +85,11 @@ def fuel_status(tool, discovery):
         stripped = line.strip()
         if stripped.casefold().startswith((fuel_name + " ", fuel_name + ":")):
             verdict = stripped.partition(":")[2].strip().upper()
-            if (re.match(r"^(?:CẠN\b|CHẠM TRẦN\b)", verdict)
-                    or "CHẠM DỰ TRỮ" in verdict):
+            if re.match(r"^(?:CẠN\b|CHẠM TRẦN\b)", verdict):
                 return "dry"
+            if "CHẠM DỰ TRỮ" in verdict:
+                # The reserve keeps Claude for the coordinating session; a lane the owner waived runs through it.
+                return "available" if tool.get("reserve_waived") else "dry"
             if verdict.startswith(("CÒN", "CON NHIEN LIEU", "ĐỦ", "DU ")):
                 return "available"
             # Claude reports usage, not a verdict; a usage line without the reserve marker is below reserve.
