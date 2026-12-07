@@ -11,9 +11,14 @@ boat = "claude"
 runner = "batch-cli"
 # The prompt goes on stdin: the npm claude.CMD shim runs through cmd.exe, which cut argument prompts at 8191 chars
 # and mangled quotes and &|<> from article text (measured 2026-11-29); stdin passes both, as codex does.
-# Sonnet is named here (2026-12-05) so the claude-opus lane reads this lane's writing with a different model, and
-# so the newsroom's bulk desks do not spend the plan's larger models.
-argv = ["claude", "-p", "--model", "sonnet", "--output-format", "json"]
+# No --model: the plan's default model answers (claude-opus-5-5, measured 2026-12-07), as it did while this lane
+# was the checker before 2026-12-05.
+argv = ["claude", "-p", "--output-format", "json"]
+# While the claude-opus lane exists (argv_until is that lane's expires_at) this lane writes on Sonnet, so that
+# lane reads its writing with a different model. From then on Codex writes and this lane checks on the default
+# model again; left on Sonnet, the checker would have become weaker than it was before the exception.
+argv_until = 2026-12-10T09:02:00Z
+argv_before = ["claude", "-p", "--model", "sonnet", "--output-format", "json"]
 prompt_transport = "stdin"
 # Owner, 2026-12-07 ("Chạy tiếp tới 09/12"): the Claude week stood at 76% two days before its reset
 # (2026-12-09 18:00 +07 = 11:00 UTC) and the newsroom, running on Claude alone, would have stopped at the 80%
