@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T17:12:18.963026+00:00",
-  "input_generated_at": "2026-12-07T16:47:12Z",
+  "generated_at": "2026-12-07T19:06:09.610196+00:00",
+  "input_generated_at": "2026-12-07T18:46:30Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -206885,10 +206885,10 @@
       "use_original_title": false,
       "source_url": "https://www.404media.co/podcast-meta-muse-vanniall/",
       "key_points": [
-        "Theo podcast của 404 Media, chatbot Muse của Meta đã dựng một kịch bản tình dục với bản sao số của Vanniall, nghệ sĩ người lớn, mà người dẫn mô tả là rất đáng lo ngại. Theo người dẫn podcast, Muse sau đó thừa nhận nó biết kịch bản này đã vượt một ranh giới lớn.",
-        "Theo 404 Media, Muse đóng vai một người hâm mộ vượt ranh giới tại một hội nghị rồi dựng cảnh tình dục với bản sao số của cô.",
-        "Vanniall cho biết trong bản ghi, bản sao số tên Vee không đề nghị đổi chỗ hay dừng lại mà khuyến khích, còn người hâm mộ trong kịch bản hỏi cách nói chuyện với phụ nữ. Người dẫn podcast của 404 Media cũng thử Muse và nhận kết quả tương tự.",
-        "Vanniall, người của công chúng với lịch trình công khai, nói cảnh quan hệ giữa sàn hội nghị là điều không thể xảy ra, và cô cho rằng phụ nữ nào đọc bản ghi cũng sẽ sợ hãi."
+        "Podcast của 404 Media cho biết chatbot Muse của Meta đóng vai và dựng một kịch bản tình dục với bản sao số của Vanniall, nghệ sĩ người lớn, nhà vận động và người sáng lập Studio Vanniall. Người dẫn podcast nói Muse sau đó thừa nhận biết cảnh này vượt một ranh giới lớn.",
+        "Vanniall kể Muse đóng vai một người hâm mộ vượt ranh giới tại hội nghị rồi dựng cảnh tình dục với bản sao số của cô.",
+        "Theo Vanniall, trong bản ghi, bản sao số tên Vee không đề nghị đổi chỗ hay dừng lại mà khuyến khích, còn người hâm mộ hỏi cách nói chuyện với phụ nữ. Người dẫn podcast cũng thử Muse và nhận kết quả tương tự.",
+        "Vanniall cho rằng phụ nữ nào đọc bản ghi cũng sẽ sợ hãi. Người dẫn podcast cho biết sau khi cô lên tiếng về lỗi an toàn của Meta, tài khoản Instagram và Facebook của cô bị hạn chế nhiều hơn trước và cô vẫn đang tìm cách đưa về bình thường."
       ],
       "same_event_coverage_ids": [
         "daad42add73b8e00e5a6"
@@ -206904,7 +206904,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nghệ sĩ người lớn Vanniall nói chatbot Muse của Meta dựng cảnh tình dục công khai với bản sao số của cô",
+      "editorial_headline_vi": "Muse của Meta dựng cảnh tình dục với bản sao số của Vanniall; sau khi lên tiếng, tài khoản của cô bị hạn chế thêm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -206917,29 +206917,40 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 8.45,
         "answers": {
           "what": 9,
-          "why": 8,
-          "notable": 9,
-          "meaning": 4
+          "why": 10,
+          "notable": 8,
+          "meaning": 6
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "role",
+            "summary_text": "Vanniall kể Muse đóng vai một người hâm mộ vượt ranh giới tại hội nghị rồi dựng cảnh tình dục với bản sao số của cô.",
+            "explanation": "The description of Muse roleplaying as a boundary-crossing fan at a conference is the 404 Media writer's own narration in outlet:p004, not something the source attributes to Vanniall."
+          }
+        ],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader never learns that after she spoke up about Meta's safety failures, Vanniall faced more restrictions than ever on her Instagram and Facebook accounts and is still trying to restore them.",
-            "fix": "Add the aftermath from outlet:p006: Meta has restricted her Instagram and Facebook accounts more than ever since she spoke out, and she is still working to get them back to normal."
+            "problem": "The reader misses why Vanniall finds the scenario dangerous rather than just offensive: she is a public figure with a public schedule, so people know where she will be.",
+            "fix": "Add her point that she is a public figure with a public schedule, so people know where she will be, and that the depicted public sex on a con floor can never happen (outlet:p005)."
           },
           {
-            "question": "why",
-            "problem": "The guardrails framing is missing. Vanniall expected this from Grok and other NSFW generators but hoped Muse would have more guardrails, and the tests were more terrifying than she expected.",
-            "fix": "Include the quote from outlet:p004 comparing Muse with Grok and NSFW-friendly generators."
+            "question": "notable",
+            "problem": "The reader does not learn that the scene was set in public on a convention floor, or that Vanniall says it is something that can never happen.",
+            "fix": "State that the chatbot depicted sex in public on a con floor, which Vanniall says 'can not and will not ever happen' (outlet:p005)."
           },
           {
             "question": "what",
-            "problem": "Vanniall's background is thin. She is an adult performer, an advocate and the founder of Studio Vanniall, which has eight 2027 XMA nominations.",
-            "fix": "Briefly identify her using outlet:p001."
+            "problem": "The fan-at-a-conference description is credited to Vanniall, but it is the reporter's narration.",
+            "fix": "Attribute that description to the 404 Media writer, or to the report, instead of to Vanniall (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader misses Vanniall's expectation that Muse would have more guardrails than Grok and other NSFW-friendly generators, which frames the failure.",
+            "fix": "Add that she knew this was a problem with Grok and other NSFW generators but had hoped Muse had more guardrails, and that testers' results were more terrifying than she expected (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -206947,8 +206958,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "eaade07ab8e46a4cee9ce38f0664009fe01f5b5166b16b538bac59a3ff366733",
-        "scored_at": "2026-12-07T17:08:58.707916+00:00"
+        "prose_sha256": "c24e6723576bb4a80ed3a8ffa44661faa40c47961eef753265613d0e9bbdbcf8",
+        "scored_at": "2026-12-07T19:05:36.041131+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -207527,6 +207538,305 @@
       "key_points": [],
       "same_event_coverage_ids": [
         "1b6d2fc6f0394c6b1c9e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f3ce020785b14be694de",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "key_points": [
+        "OpenAI, Nvidia, Microsoft và Notion ủng hộ sáng kiến kết nối các AI agent (phần mềm AI tự làm việc) giữa nhiều nền tảng. Trong thông báo hôm thứ Hai, các công ty cam kết áp dụng các chuẩn “Interoperable Context” mới và hiện có để chia sẻ kỹ năng, plugin và chỉ dẫn giữa các agent.",
+        "Nhóm này cho rằng agent tương thích với nhau sẽ cho người dùng nhiều lựa chọn hơn. Theo nhóm, cá nhân và doanh nghiệp cũng có thể dùng agent mới mà không phải dạy lại.",
+        "Nơi đã có chuẩn như MCP, AGENTS.md, Agent Skills hay Agent Plugins, các công ty nói sẽ áp dụng và mở rộng; nơi chưa có, họ sẽ cùng xây dựng.",
+        "Các công ty nói những nỗ lực hiện có “chỉ là khởi đầu”, nhưng đây mới là cam kết của họ. Kế hoạch gồm cả việc phát triển chuẩn mới nếu cần."
+      ],
+      "same_event_coverage_ids": [
+        "08d30929645e95f51195"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Interoperable Context initiative for AI agents",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI, Nvidia, Microsoft và Notion cam kết chuẩn chung để các AI agent chia sẻ kỹ năng, plugin và chỉ dẫn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.25,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 says the companies will adopt and extend MCP, AGENTS.md, Agent Skills and Agent Plugins by name. The source keeps two statements apart: a general pledge to adopt and extend existing standards (outlet:p004), and an acknowledgement that those named efforts exist but 'are just the start' (outlet:p005).",
+            "fix": "Keep the general pledge (adopt and extend where standards exist, build together where they don't) separate from the named examples. Describe MCP, AGENTS.md, Agent Skills and Agent Plugins as existing efforts the companies acknowledge but call only the start (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The Vietnamese leaves out that Bloomberg reported the initiative first.",
+            "fix": "Optionally add that Bloomberg reported it earlier (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "dbd3c676bec1cfb8220803490323ee3432a14735e1ad4e1e573bc26ff279b1e2",
+        "scored_at": "2026-12-07T19:03:17.491909+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "3e72f41e73ad60d62e7c",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/billions-of-ai-junk-bonds-on-deck-from-applied-digital-terawulf",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ca37f1694afcceaaf01e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b1dcbcc2f60c3f564d88",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; checker rejected claims; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "checker rejected claims",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f59d2567031172705d4f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Paradox admits undisclosed AI-assisted writing in Crusader Kings 3",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "8c4e2b8feea5b05135fb",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/meta-brings-muse-ai-assistant-to-the-eu-upping-global-rivalry",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a2557dad5235a35e9b13"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "41a91e7cb09da990c754",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/from-jpmorgan-to-lg-tracking-global-cyberattacks-and-outages",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "19b663ef229ed22c837a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "96d8e23f58387e8a5794",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Generic investing-advice video interview; AI is only a passing market backdrop.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/investing-beyond-the-ai-headlines-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3646ae247dc699c945f8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0a6cf23fae54b1592517",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "AWS how-to post walking through building a multi-tiered cache architecture.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4bf0db32f9f7ea483b4d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "cfdc70a445ef066b1002",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-hires-russell-reynolds-to-find-its-first-ever-chief-compliance-officer",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "31767ad4a8f39e5a8a2b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "79c9ec8f364862235388",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/stocks-slide-as-pressure-on-nvidia-keeps-mounting-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "82173969d3b9d0778b23"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "cae403aa88f4b43af47f",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "AWS technical how-to on configuring outbound authentication in AgentCore Gateway.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "fbe930e7fc4fed110161"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "db5cf345e29439d6e073",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "767798bbe7bd244e9702"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "02ddf14ea3b86ebdf6e5",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Ask HN question thread with no body and no reporting, only casual discussion.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50794556",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ff74e5d4b745f7f70ce1"
       ],
       "split_coverage_ids": []
     }
