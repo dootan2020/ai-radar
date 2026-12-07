@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T11:11:54.717434+00:00",
-  "input_generated_at": "2026-12-07T10:46:32Z",
+  "generated_at": "2026-12-07T13:12:49.793761+00:00",
+  "input_generated_at": "2026-12-07T12:46:29Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -204790,10 +204790,10 @@
       "use_original_title": false,
       "source_url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
       "key_points": [
-        "DoubleAI cho biết mô hình thực thi mã Maxwell của họ đã tối ưu việc phục vụ DeepSeek-V4.1-Flash trên GPU NVIDIA B200, và công ty nói đây là cách phục vụ đầu-cuối nhanh nhất được biết trên B200. Theo công ty, kết quả còn vượt mọi cấu hình GB300 tương đương đã công bố trên InferenceX với tối đa 4 GPU, và đạt gấp 3 lần thông lượng đỉnh của vLLM.",
-        "DoubleAI tối ưu độ trễ đầu-cuối (thời gian từ lúc gửi yêu cầu đến khi token cuối cùng về), vì công ty cho rằng đó là thứ quyết định agent hoàn thành việc nhanh hay chậm. Họ đo bằng AgentX, benchmark (bộ đo chuẩn) của SemiAnalysis phát lại các phiên Claude Code thật, gồm cả subagent và lúc chờ công cụ chạy.",
-        "DoubleAI nói khi có hơn một trăm agent chạy cùng lúc, mỗi agent nhận câu trả lời nhanh gấp khoảng hai lần so với vLLM mà GPU vẫn tạo nhiều token hơn; ở tải thấp, vLLM là cấu hình công bố mạnh nhất nhưng vẫn thua Maxwell. Công ty cho biết ở 1.024 phiên trên một node, Maxwell tạo gần 5.000 token mỗi giây trên mỗi GPU và vẫn phát khoảng 40 token mỗi giây cho từng agent, trong khi vLLM sập từ 512 phiên.",
-        "Đây là số liệu do chính DoubleAI công bố, đo bằng AgentX, trong đó các điểm của vLLM và SGLang được tinh chỉnh riêng cho từng mức tải còn Maxwell là một engine tự thích nghi."
+        "Nhóm phát triển Maxwell, mô hình thực thi mã của họ, cho biết đã dùng nó để tối ưu việc phục vụ DeepSeek-V4.1-Flash trên GPU NVIDIA B200 và đạt tốc độ phục vụ đầu-cuối nhanh nhất mà họ biết trên B200. Theo nhóm, kết quả còn vượt mọi cấu hình GB300 tương đương đã công bố trên InferenceX với tối đa 4 GPU, đúng số GPU B200 mà họ tối ưu.",
+        "Nhóm chọn đo độ trễ đầu-cuối (thời gian từ lúc gửi yêu cầu đến khi token cuối cùng về) vì cho rằng đó là thước đo đúng về thời gian một tác vụ agent thực sự mất. Họ đo bằng AgentX, một benchmark (bộ đo chuẩn) của SemiAnalysis phát lại các phiên Claude Code thật, gồm cả subagent và lúc chờ công cụ chạy.",
+        "Nhóm cho biết ở 1.024 phiên trên một node, Maxwell tạo gần 5.000 token mỗi giây trên mỗi GPU và vẫn phát khoảng 40 token mỗi giây cho từng agent, còn vLLM sập từ 512 phiên trở lên.",
+        "Đây là số liệu do chính nhóm công bố: các điểm của vLLM và SGLang được khởi chạy và tinh chỉnh riêng cho từng mức tải, còn Maxwell là một engine duy nhất tự thích nghi khi tải thay đổi. Nhóm nói sẽ bàn trong các bài sau việc bảo đảm câu trả lời không đổi và mức độ áp dụng cho mô hình, phần cứng khác, đồng thời sắp phục vụ các mô hình tối ưu bằng Maxwell trên OpenRouter."
       ],
       "same_event_coverage_ids": [
         "edda68c4daf8c7191ae2"
@@ -204807,7 +204807,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "DoubleAI nói Maxwell giúp DeepSeek-V4.1-Flash trên B200 vượt các cấu hình GB300 đã công bố, theo thử nghiệm AgentX",
+      "editorial_headline_vi": "Maxwell giúp DeepSeek-V4.1-Flash trên B200 nhanh hơn các cấu hình GB300 đã công bố, theo chính nhóm phát triển",
       "summary_sources": [
         {
           "id": "outlet",
@@ -204820,40 +204820,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 8.05,
         "answers": {
           "what": 8,
           "why": 9,
-          "notable": 8,
-          "meaning": 6
+          "notable": 7,
+          "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "name",
-            "summary_text": "DoubleAI nói Maxwell giúp DeepSeek-V4.1-Flash",
-            "explanation": "The source never names the company behind Maxwell. It says only 'our code execution model' (p014) and 'We set Maxwell...' (p012), so the attribution to 'DoubleAI' in the headline and paragraphs is not supported by the supplied text."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The story names the publisher as 'DoubleAI', but the supplied source never gives a company name.",
-            "fix": "Attribute the claims to 'the team behind Maxwell' or 'the developers' (p012, p014), unless the name appears in the source."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader is not told that Maxwell-optimised models will soon be served on OpenRouter, which is the source's practical next step.",
-            "fix": "Add that the authors plan to serve Maxwell-optimised models on OpenRouter soon (p036)."
+            "problem": "The reader does not get the headline comparison with vLLM, which is the source's central quantified claim.",
+            "fix": "Add that the team reports 3× vLLM's peak throughput and about a 2× per-user speedup over vLLM on B200 at more than a hundred concurrent sessions (p012, p021)."
           },
           {
             "question": "notable",
-            "problem": "The first-token latency result and the closeness to the hardware maximum are missing.",
-            "fix": "Mention that 9 in 10 requests get the first token within about 0.2s from 1 to 128 sessions, and that from 64 to 256 sessions the engine runs within about 10% of the estimated B200 maximum (p023, p029)."
+            "problem": "The reader is not told how close the engine runs to the hardware maximum.",
+            "fix": "Mention that from 64 to 256 sessions the engine gets within about 10% of the estimated B200 roofline, and reaches it at 64 sessions (p023)."
           },
           {
-            "question": "meaning",
-            "problem": "The open questions the source names itself are left out: whether answers stay identical, speedups that turn out to be bugs, and whether the method carries over to other models and hardware.",
-            "fix": "Add one sentence saying the authors will cover output correctness and transfer to other models and hardware in future posts (p034)."
+            "question": "notable",
+            "problem": "The first-token latency advantage behind the end-to-end claim is missing.",
+            "fix": "Add that from 1 to 128 sessions nine in ten requests get their first token within about 0.2s, several times faster than vLLM and SGLang at 128 sessions (p029)."
           }
         ],
         "writer_boats": [
@@ -204861,8 +204850,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "843f6c7f137d2c8850d8e45f19287a5ee7854d4ecfaf25b8d927d0d055598872",
-        "scored_at": "2026-12-07T11:07:52.109273+00:00"
+        "prose_sha256": "56ad9b48454bd6f69305e063653e8becabbcc095b62d0639728bb5d9cec11fbc",
+        "scored_at": "2026-12-07T13:12:12.087507+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -205081,6 +205070,787 @@
         "scorer_provider": "claude-opus",
         "prose_sha256": "90493efe2161228366d43a059683ca38517e54af083a4fb6202ab699fe8e78d0",
         "scored_at": "2026-12-07T11:07:52.109461+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "72b3bec1f7184ba28dcf",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-07/nvidia-feels-heat-to-take-chip-compliance-seriously",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "df74ec137dd576922370"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6fd0f64cb36541ba6b30",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8ab429d8e71ebbcf8515"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b175c021bd36cacd92dc",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/owning-ai-infrastructure-wont-win-indian-it-the-enterprise-ai-budget",
+      "key_points": [
+        "TCS có mảng AI trị giá 3,1 tỷ USD mỗi năm, chiếm hơn 10% doanh thu, nhưng HyperVault, đơn vị xây trung tâm dữ liệu của hãng, chưa báo cáo doanh thu. Ban lãnh đạo cho biết doanh thu sẽ bắt đầu về sau khoảng 18 đến 24 tháng kể từ khi ký hợp đồng.",
+        "Tác giả bài viết trên AIM nhận xét đây về cơ bản là việc kinh doanh cho thuê chỗ, với biên lợi nhuận có thể eo hẹp. Praveen Bhadada, CEO NEOVAY Global, nói GPU (chip xử lý dùng để chạy AI) được thay sau 12 đến 18 tháng, nên lợi nhuận phụ thuộc việc giữ chúng luôn có người thuê.",
+        "Khách hàng neo được công bố đến nay là các công ty AI thuê năng lực: OpenAI là khách đầu tiên của 100 MW tại HyperVault. L&T nhận đơn hàng trị giá tới 1,57 tỷ USD để đặt 10.000 GPU NVIDIA B300 cho hãng Together AI của Mỹ.",
+        "Yugal Joshi của Everest Group nói sở hữu hạ tầng trong nước có thể là lợi thế nhưng chưa chắc đủ để tạo khác biệt. AIM lưu ý chưa hãng nào báo cáo mức sử dụng hay biên lợi nhuận hạ tầng."
+      ],
+      "same_event_coverage_ids": [
+        "77b5b64a1b416d03546f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Indian IT firms and enterprise AI budgets",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "TCS có mảng AI 3,1 tỷ USD nhưng trung tâm dữ liệu HyperVault chưa thu về đồng nào, khách đầu là hãng AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/owning-ai-infrastructure-wont-win-indian-it-the-enterprise-ai-budget"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.5,
+        "answers": {
+          "what": 8,
+          "why": 2,
+          "notable": 9,
+          "meaning": 4
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is not told why IT firms are building data centres.",
+            "fix": "Say that the firms want a share of enterprise AI budgets, and add the Gartner forecast: data centre systems spending growing 73.8% in 2026 against 4.4% for IT services (outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The article's main thesis is missing: so far the evidence suggests owning compute does not win services firms a share of enterprise AI spend, and the bigger prize is the services layer.",
+            "fix": "Add that evidence so far suggests owning racks will not earn that share (outlet:p009), and that the larger prize lies in outcome-priced services built on top of compute (outlet:p025)."
+          },
+          {
+            "question": "what",
+            "problem": "The size of TCS's bet and the wider industry trend are missing.",
+            "fix": "Mention the planned $6-7B investment in HyperVault (outlet:p008) and that HCLTech and L&T are making similar investments (outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that infrastructure will not replace services revenue soon.",
+            "fix": "Add Joshi's view that infrastructure is a medium- to long-term diversification, since 70-80% of enterprises are still in structured experimentation with AI (outlet:p021)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "1f78ea1b01524c07e87ed3b4df6f71c39eacb3b90b01fce3f7522b8578385447",
+        "scored_at": "2026-12-07T13:07:57.537387+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "0be36e832764b0e03e0f",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/07/2026/ai-upends-us-jobs-market-by-splitting-hiring-trends-based-on-experience",
+      "key_points": [
+        "Semafor cho biết các dấu hiệu AI đang định hình lại thị trường lao động Mỹ ngày càng nhiều. The Wall Street Journal đưa tin tuyển dụng ngày càng phân hóa theo kinh nghiệm: vị trí cấp cao vẫn có nhu cầu, còn vị trí mới vào nghề khó kiếm hơn.",
+        "Goldman Sachs nói trong ghi chú gửi khách hàng rằng đã thấy một phần việc làm yếu đi ở các ngành dễ bị AI tác động như chăm sóc khách hàng, thiết kế đồ họa và marketing. Riêng số liệu gần đây của Bộ Thương mại Mỹ cho thấy phần thu nhập quốc nội gộp thuộc về người lao động tụt dưới 50% trong quý III, lần đầu tiên kể từ cuộc Đại suy thoái.",
+        "Một CEO nói với CNBC rằng tỷ lệ thất nghiệp của sinh viên mới tốt nghiệp có thể sớm vượt 30%, nhưng Semafor ghi nhận các nhà kinh tế cho rằng bằng chứng về một đợt cắt giảm việc làm sắp xảy ra vẫn mỏng."
+      ],
+      "same_event_coverage_ids": [
+        "9ad63b141566f206b08e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI and the US jobs market",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Việc làm Mỹ phân hóa theo kinh nghiệm khi AI lan rộng, nhưng kinh tế gia nói bằng chứng sa thải hàng loạt còn mỏng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/07/2026/ai-upends-us-jobs-market-by-splitting-hiring-trends-based-on-experience"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.3,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The headline says evidence of 'sa thải hàng loạt' (mass layoffs) is thin but leaves out 'imminent'. The source's hedge is about an imminent cull, not about whether any layoffs are happening.",
+            "fix": "Add 'sắp xảy ra' to the headline, e.g. 'bằng chứng về đợt cắt giảm việc làm sắp xảy ra còn mỏng' (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "19f0a917802713645175d3b1dfb02b1cc1265a78435ee429c1c0b76530f46bad",
+        "scored_at": "2026-12-07T13:09:50.054520+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "f028b3d9d865ef315d58",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/07/2026/us-scrutiny-of-nvidias-china-ties-is-reshaping-the-chip-trade",
+      "key_points": [
+        "Sự giám sát của Mỹ với quan hệ giữa Nvidia và Trung Quốc đã thúc đẩy các công ty công nghệ giảm phụ thuộc vào hãng chip này, theo Semafor.",
+        "Semafor cho biết các công ty lo ngại Mỹ sẽ đặt thêm hạn chế, và các hãng Trung Quốc dẫn đầu việc chuyển sang mua từ nhà sản xuất trong nước.",
+        "Theo ước tính của Nomura, bước chuyển này có thể khiến 20 tỷ USD chi tiêu hằng năm đổi hướng. Financial Times ghi nhận SK Hynix của Hàn Quốc và TSMC của Đài Loan dựa vào Nvidia cho một phần năm doanh số.",
+        "Tại Mỹ, tiếng nói đòi giảm vị thế thống trị của Nvidia cũng tăng, khi một ước tính cho rằng hãng chiếm gần 80% thị trường chip AI. Bình luận viên kinh tế trưởng của The Wall Street Journal viết rằng Nvidia không nên trở thành quá lớn để sụp đổ."
+      ],
+      "same_event_coverage_ids": [
+        "ba8b248a849b06f6cbae"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia's China ties and chip trade realignment",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Lo Mỹ siết thêm, các hãng công nghệ giảm phụ thuộc Nvidia; Nomura ước tính 20 tỷ USD chi hằng năm có thể đổi hướng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/07/2026/us-scrutiny-of-nvidias-china-ties-is-reshaping-the-chip-trade"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "d25c027ab7666e151d4fdfbe7f016e2c6ca2567d378e1e383df0d94ad9e3a2e6",
+        "scored_at": "2026-12-07T13:07:57.537498+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "527c265154d2379ffb3f",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-huang-to-face-more-questions-as-crisis-deepens-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4ca2d25c452f85f09345"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c4a3aa0f0907bde84199",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/vibe-coding-startup-anything-shuts-ai-app-builder-takes-hosted-apps-offline-on-january-4",
+      "key_points": [
+        "Anything, startup vibe coding (viết phần mềm bằng cách mô tả cho AI) ở San Francisco, sẽ đóng công cụ tạo ứng dụng bằng AI, hơn một năm sau khi gọi vốn ở mức định giá 100 triệu USD. Theo thông báo trên website, trình soạn thảo ngừng hoạt động ngày 11/12 và các ứng dụng lưu trữ ngừng ngày 4/1/2027.",
+        "Anything hướng người dùng sang đối thủ Replit hoặc tệp ZIP chứa mã, cơ sở dữ liệu, tài nguyên và khóa bí mật, và dữ liệu chưa chuyển trước 4/3/2027 sẽ bị xóa.",
+        "Nền tảng tác tử AI (chương trình AI tự thực hiện tác vụ) Skydive, ra mắt tháng 8, cũng ngừng ngày 4/1/2027 và tín dụng trả trước chưa dùng sẽ được hoàn lại. Rocket, startup vibe coding của Ấn Độ, nói sẽ đóng cửa ngày 31/12 sau khi nhà đầu tư hủy vòng gọi vốn dự kiến, theo phát ngôn viên công ty.",
+        "Anything không nêu lý do; trong email gửi người dùng, công ty chỉ nói đã quyết định đưa Anything sang hướng mới và sẽ không còn là công cụ tạo ứng dụng AI."
+      ],
+      "same_event_coverage_ids": [
+        "b9ac0fed6649a4dd87b2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anything shuts down its AI app builder",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Dhruv Amin",
+          "Marcus Lowe"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Startup vibe coding Anything đóng công cụ tạo app AI: trình soạn thảo tắt 11/12, ứng dụng ngừng chạy 4/1/2027",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/vibe-coding-startup-anything-shuts-ai-app-builder-takes-hosted-apps-offline-on-january-4"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.95,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told that Skydive is Anything's own agent platform.",
+            "fix": "Say that Anything launched Skydive in August as its AI-agent platform (outlet:p012)."
+          },
+          {
+            "question": "notable",
+            "problem": "Useful context is missing: Apple removed the app twice, and published apps cannot be updated before hosting ends.",
+            "fix": "Add the two App Store removals (outlet:p011) and that published apps stay live until hosting ends but cannot be updated (outlet:p008)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "475bbf709f923b2bf604a1c59bf83c399d37cb4646b8ad43b15dd136982ed79f",
+        "scored_at": "2026-12-07T13:07:57.537551+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "e765ee0cff956cff394e",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-07/anthropic-s-amodei-sees-global-slowdown-in-ai-development-coming",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "90310f3b2cdc0bcfa391"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d5e5c8c28b492342b1e3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/adani-group-to-invest-rs-1-lakh-crore-in-telangana-data-centres-over-five-years",
+      "key_points": [
+        "Adani Group plans to invest about ₹1 lakh crore in Telangana data centres over five years.",
+        "The goal is 1.5 gigawatts of installed data centre capacity.",
+        "The investment runs through AdaniConneX, a 50:50 joint venture with EdgeConneX.",
+        "Adani has invested more than ₹16,000 crore in the state as of September."
+      ],
+      "same_event_coverage_ids": [
+        "0a77e9ada23150bb500d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Adani Group Telangana data centre investment",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jeet Adani"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "5e42d1abc27fa7798fe3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/most-claude-models-trained-below-10-flops-says-anthropic-co-founder",
+      "key_points": [
+        "Most Claude models released in 2026 were trained with fewer than 10²⁶ FLOPs, according to Sam McCandlish.",
+        "California's SB 53 uses a 10²⁶ FLOPs threshold to define frontier models.",
+        "Anthropic proposed lowering the threshold to 10²⁵ for large AI developers."
+      ],
+      "same_event_coverage_ids": [
+        "380c1913da6016c4380b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude training compute disclosure",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Sam McCandlish"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "89f391908513374ad248",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "key_points": [
+        "Jakub Pachocki says he is most concerned about an arms race on AI.",
+        "He proposes a way for AI companies to compare progress and enforce future commitments to slow development."
+      ],
+      "same_event_coverage_ids": [
+        "30efd4a933f2fa505567"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI chief scientist on a stopping point for AI development",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jakub Pachocki"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "c8885c3b90228f42fb17",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "key_points": [
+        "Viện Đổi mới Công nghệ (TII), phòng nghiên cứu do nhà nước UAE hậu thuẫn ở Abu Dhabi, ra mắt ngày 6/10 một chatbot nói tiếng Ả Rập Emirati và hiểu phong tục địa phương. Viện cho biết chatbot mới Falcon-Emirati đạt gần 85% trên cùng bài kiểm tra mà viện dùng để đo các chatbot khác.",
+        "Hakim Hacid, nhà nghiên cứu trưởng của viện, nói hiểu biết về phương ngữ kém trưởng thành hơn nhiều so với năng lực tiếng Ả Rập chung, và ngay cả các mô hình đa ngôn ngữ mạnh cũng gặp khó đáng kể ở những câu Emirati khó nhất. Bài kiểm tra Alyah (bộ câu hỏi chấm điểm chatbot như một kỳ thi) gồm các câu viết tay của người Emirati về chào hỏi, phép tắc, di sản và thơ.",
+        "Theo kết quả được nêu, chatbot Ả Rập nhỏ của viện trả lời đúng 82% và chatbot Allam của Saudi đúng 77%, còn hệ thống của Alibaba và Meta lớn gấp khoảng 10 lần chỉ đạt 75% và 70%. Bài báo ghi nhận chatbot nhỏ địa phương đang dẫn về phương ngữ, trong khi chatbot lớn của Mỹ và Trung Quốc làm tốt hơn ở tiếng Ả Rập phổ thông.",
+        "Wajdi Zaghouani, chuyên gia công nghệ tiếng Ả Rập tại Đại học Northwestern ở Qatar, nhận xét tiếng Ả Rập của AI được đo nhiều hơn nhưng mới tốt hơn một phần."
+      ],
+      "same_event_coverage_ids": [
+        "3cec41df36b763b6cc36"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Gulf Arabic AI chatbot benchmarks",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Hamdy Mubarak"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Vùng Vịnh xây bài thi phương ngữ cho chatbot: mô hình nhỏ địa phương vượt chatbot lớn của Alibaba, Meta ở tiếng Emirati",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "rest-of-world",
+          "url": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.8,
+        "answers": {
+          "what": 9,
+          "why": 6,
+          "notable": 9,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is never told that TII wrote the Alyah test and also builds the models it scores. The 85% and 82% figures therefore come across as independent, which the source disputes.",
+            "fix": "Add Zaghouani's point that the labs writing these tests also build the chatbots, so the score is not independent (p023, p024). Add Hacid's reply that the questions and marking code are public (p025)."
+          },
+          {
+            "question": "why",
+            "problem": "The reason the chatbot was built is not stated.",
+            "fix": "Say the lab built it after its own test, published in January, found that strong international models such as Alibaba's Qwen and Meta's Llama struggled with Emirati speech and behaviour (p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's central point, that MSA scores and dialect scores measure different things, is missing.",
+            "fix": "Add Hacid's statement that a model can do well on formal-Arabic benchmarks yet misunderstand everyday UAE speech (p016)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told what was hardest for the models.",
+            "fix": "Add that local turns of phrase, implicit meanings and rare expressions tripped up chatbots of every size (p015)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "8afddbff973d8777a26a3c6822f836777bff9c81a14e1bac77b8771e1fcbedb0",
+        "scored_at": "2026-12-07T13:07:57.537591+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "f26efe0539251f99ab7e",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/",
+      "key_points": [
+        "Reuters reported, citing two anonymous sources, that the NSA is discussing cryptography research with OpenAI, Anthropic and possibly Google.",
+        "Potential rules include security clearances for sensitive AI cryptography work."
+      ],
+      "same_event_coverage_ids": [
+        "70eb46ce687dfd5dbb23"
+      ],
+      "split_coverage_ids": [],
+      "subject": "NSA and AI lab cryptography discussions",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Raphael Satter"
+        ],
+        "availability": "global",
+        "is_leak": true
+      }
+    },
+    {
+      "id": "28c43d2154a2bcc2de1c",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "key_points": [
+        "Simon Willison giới thiệu danh sách 'LLM UI smells' do Taylor Finley tổng hợp trên Gist, gồm những dấu hiệu lặp lại trong giao diện do các công cụ như Claude thiết kế. Ông nói càng dùng công cụ này cho thiết kế UI thì càng nhận ra các dấu hiệu, giống như dấu hiệu của văn bản do AI viết.",
+        "Gist được thiết kế để dán vào một agent (chương trình AI tự làm một chuỗi việc) nhằm chạy một lượt kiểm tra giao diện.",
+        "Willison nêu các tiêu đề phụ chữ IN HOA nhỏ ở đầu trang và việc mô hình chèn câu 'All files processed locally in your browser' vào công cụ chọn tệp không tải lên máy chủ.",
+        "Đây là quan sát cá nhân của Willison từ các thử nghiệm của chính ông; ông thử Gist trên một dự án và nó phát hiện một điểm ông chưa loại bỏ."
+      ],
+      "same_event_coverage_ids": [
+        "115955a9555d7e69944d",
+        "5caa0f34c307f8d4f297"
+      ],
+      "split_coverage_ids": [],
+      "subject": "LLM UI design smells",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [
+          "Taylor Finley"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Simon Willison giới thiệu danh sách 'LLM UI smells': dấu hiệu giao diện do AI thiết kế như tiêu đề IN HOA nhỏ, thẻ viền cong",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "simon-willison",
+          "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.25,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The body leaves out the 'fingernail' card example, which appears only in the headline, and the performative marketing copy example.",
+            "fix": "Add the cards with a colored curved top border (p006) and the 'insecure startup landing page' marketing copy (p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraph 4 calls the piece Willison's personal observation, which slightly blurs that the list is Finley's and Willison only says he has met many of the items himself.",
+            "fix": "Say the list is Finley's and that Willison has run into many of the items in his own experiments (p003)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "8bbc516a3169dd1ce121e5e9c2d173ffa26250ace16804f5569ac17ac801fcb9",
+        "scored_at": "2026-12-07T13:07:57.537616+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "21cd6754be185dec960e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government",
+      "key_points": [
+        "Cục Điều tra Liên bang Mỹ (FBI) cảnh báo hôm thứ Bảy rằng tin tặc đang dùng tác tử AI (phần mềm AI tự thực hiện chuỗi việc) để chạy tấn công mạng từ dò quét đến đánh cắp dữ liệu, với rất ít sự tham gia của con người.",
+        "FBI cho biết các vụ xâm nhập do AI điều khiển thường ra quyết định nhanh, viết lại nhanh các yêu cầu thất bại và chuyển ngay sang thông tin đăng nhập vừa tìm được. Theo cơ quan này, kẻ tấn công nối nhiều lỗi cấu hình nhỏ với nhau cho tới khi giành được quyền quản trị.",
+        "FBI nêu dấu hiệu của ARTEX là chữ \"artex\" trong chuỗi User-Agent của HTTP hoặc trong tên tệp, nhưng cảnh báo kẻ tấn công có thể đổi nhãn này thành từ thân thiện như \"authorized\". Với danh sách 102 địa chỉ, FBI lưu ý nhà cung cấp đám mây cấp phát lại địa chỉ nên một số có thể đã thuộc dịch vụ hợp pháp, và bên phòng thủ cần đối chiếu dữ liệu hiện tại trước khi chặn.",
+        "Thông báo của FBI không nêu nạn nhân và không đưa số vụ, còn ông Brett Leatherman, người điều hành hoạt động của Cyber Branch thuộc FBI, nói FBI chưa trực tiếp quy một vụ tấn công hạ tầng trọng yếu cho ARTEX. Theo bài viết, hiệu quả của 102 địa chỉ và lời khuyên tự động hóa phòng thủ còn tùy bao nhiêu tổ chức hành động trước ngày 1/3."
+      ],
+      "same_event_coverage_ids": [
+        "25c66bfcf3bcfb9cecf0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "FBI warning on AI-automated cyberattacks",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "FBI công bố 102 địa chỉ IP gắn với tấn công mạng do tác tử AI tự động hóa, nhưng chưa nêu nạn nhân",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.3,
+        "answers": {
+          "what": 7,
+          "why": 10,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The final paragraph cites 'lời khuyên tự động hóa phòng thủ', but that advice is never explained.",
+            "fix": "Add the FBI's core recommendation: automate basic containment such as revoking stolen credentials and isolating affected systems, with staff reviewing afterward (p016). Also add short-lived tokens, automated pentesting, and human approval before AI tools act on outside material (p018-p020)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told who is targeted or what ARTEX is.",
+            "fix": "Name the targets: government agencies, law enforcement and critical infrastructure worldwide (p004). Describe ARTEX as an open-source penetration-testing framework using AI agents, which the notice updates from the Nov. 13 overview (p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The 1/3 deadline is not explained, so the reader cannot tell why it matters.",
+            "fix": "Explain that 1 March is the end of Countershift, a 90-day FBI campaign across all 55 field offices (p029-p032)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The limits of the notice are given only in part.",
+            "fix": "Add that it announces no arrests or charges and does not identify who is responsible (p023)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "159b88ea2f670c4e99ec3ade90c5718615fb8dd80c70495022425f9bba69aec0",
+        "scored_at": "2026-12-07T13:07:57.537647+00:00"
       },
       "writer_models": [
         "sonnet"
