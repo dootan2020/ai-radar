@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T03:03:52.284585+00:00",
-  "input_generated_at": "2026-12-07T02:47:07Z",
+  "generated_at": "2026-12-07T05:03:42.876903+00:00",
+  "input_generated_at": "2026-12-07T04:46:50Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -203859,6 +203859,132 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "8be34a79099e2dc18c34",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/ai-skills-gcc-job-ads-asked-for-in-2026",
+      "key_points": [
+        "Phân tích của Analytics India Magazine (AIM) cho thấy agentic AI (AI tự hành động theo mục tiêu) hoặc kinh nghiệm xây dựng AI agent là kỹ năng AI được nêu nhiều nhất trong tin tuyển dụng của các trung tâm năng lực toàn cầu (GCC) ở Ấn Độ năm 2026, với 7,1% số tin, trên generative AI (6,1%) và mô hình ngôn ngữ lớn (5,7%).",
+        "AIM nhận xét sự dịch chuyển này bám theo việc doanh nghiệp chuyển từ trợ lý trò chuyện sang hệ thống biết hành động. Quý I generative AI được nêu nhiều hơn, còn agents dẫn đầu từ tháng 4 và giữ vị trí đó mỗi tháng sau đó.",
+        "Tỷ lệ tin nhắc agents tăng từ 4,9% hồi tháng 3 lên 9,5% tháng 11; so tháng 8–11 với tháng 3–6, MCP (chuẩn nối mô hình AI với công cụ và dữ liệu) tăng gấp đôi từ 0,9% lên 1,8%, quản trị AI gần gấp đôi từ 1,7% lên 3,4%. Ngược lại, deep learning, xử lý ngôn ngữ tự nhiên và thị giác máy tính mỗi mảng giảm khoảng 15% tỷ trọng trong tổng số tin.",
+        "AIM cho rằng các kỹ năng cũ không hết quan trọng, nhưng tăng trưởng năm 2026 đến từ người kết nối, triển khai, kiểm thử và quản trị mô hình do bên khác huấn luyện. Python (18,4%) và SQL (15,8%) vẫn là kỹ năng kỹ thuật được yêu cầu nhiều nhất, xa hơn mọi kỹ năng AI riêng lẻ."
+      ],
+      "same_event_coverage_ids": [
+        "0e3a4a2ed61c6d1fed5a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI skills demanded in India's GCC job ads in 2026",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Agent thành kỹ năng AI được tìm nhiều nhất trong tin tuyển dụng của GCC Ấn Độ năm 2026, theo AIM",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/ai-skills-gcc-job-ads-asked-for-in-2026"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn the source's headline trend: AI moved from a specialty to a default line in GCC job ads.",
+            "fix": "Add that the share of GCC ads mentioning AI rose from about 31% in March to 40.5% in November 2026 (p012). Note that this count includes ads that mention AI only in passing (p013)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader has no sense of how large or how solid the analysis is.",
+            "fix": "State that AIM matched keywords in about 154,000 (1.54 lakh) ads posted from January to November 2026 by about 1,150 GCCs tracked in GCC Explorer (p011, p034)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The engineer-facing conclusion, a skill stack to learn, is only implied.",
+            "fix": "Add the source's stack: Python and SQL first, then retrieval and agents, then evals, tool connections and governance (p031)."
+          },
+          {
+            "question": "notable",
+            "problem": "Several of the fastest-rising skills are missing.",
+            "fix": "Mention that Copilot tools rose 84%, RAG 64% and evals 43% between March–June and August–November (p021–p023)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "2e1fd5c8b514f61771f1a8b797b4024683b06a80eb4ef1399b16e0afc4926477",
+        "scored_at": "2026-12-07T05:03:42.860105+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "84fae09eadbea80e34d7",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is Meta's compliance update on Australia's under-16 social media ban. AI detection is mentioned in passing, but the main subject is account removals and regulation, not AI.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2db69f58e9ffb84f6c2b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3a1c2455fd827e8ddf79",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a cyberattack that halted LG Energy Solution's global battery production. AI appears only as a passing reference to a recent spate of AI-led breaches, so it is not the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "217cf9a83aa156c2fe5a"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
