@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T23:05:25.574139+00:00",
-  "input_generated_at": "2026-12-06T22:46:52Z",
+  "generated_at": "2026-12-07T01:04:59.719195+00:00",
+  "input_generated_at": "2026-12-07T00:46:14Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -203468,6 +203468,253 @@
         "named_people": [],
         "availability": "global",
         "is_leak": true
+      }
+    },
+    {
+      "id": "e09631b8b9948f1e120b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261207001451320",
+      "key_points": [
+        "Seoul stocks opened higher on Monday, rebounding from a 5 percent drop in the previous session, as investors brushed off concerns over the profitability of AI investments.",
+        "KOSPI opened 1.9 percent higher, then pared gains to trade at 5,271.55, up 0.57 percent, as of 9:18 a.m.",
+        "The losses followed a report that OpenAI was falling short of its revenue goals.",
+        "Nvidia announced plans to delay the filing of its quarterly report amid controversy involving its chief Jensen Huang."
+      ],
+      "same_event_coverage_ids": [
+        "79e51b3f3783107fedbc"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Seoul stocks and AI-trade jitters",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "449b0526420349c84999",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261207001400320",
+      "key_points": [
+        "Theo Yonhap, chứng khoán Seoul mở cửa tăng vào thứ Hai, sau khi phiên trước giảm 5%. Lúc mở cửa, chỉ số KOSPI tăng 99,83 điểm (1,9%) lên 5.341,38 điểm.",
+        "Yonhap cho biết nhà đầu tư đã gạt sang bên lo ngại về khả năng sinh lời của các khoản đầu tư vào trí tuệ nhân tạo (AI). Hôm thứ Sáu, các chỉ số chính của Mỹ đóng cửa giảm vì lo ngại mới về xu hướng đầu tư AI và số liệu việc làm yếu hơn dự báo.",
+        "S&P 500 giảm 1,47%, Nasdaq giảm 2,37%, sau một báo cáo cho rằng OpenAI chưa đạt mục tiêu doanh thu. Nvidia cũng thông báo hoãn nộp báo cáo quý, trong lúc có tranh cãi liên quan đến giám đốc Jensen Huang.",
+        "Con số tăng 1,9% chỉ là mức lúc mở cửa, tiếp nối một phiên giảm 5% đã chấm dứt chuỗi sáu phiên tăng của KOSPI."
+      ],
+      "same_event_coverage_ids": [
+        "c5add7157ff218201bc6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Seoul stocks and AI-trade jitters",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "KOSPI mở cửa tăng 1,9% lên 5.341,38 điểm sau phiên giảm 5%, nhà đầu tư gạt lo ngại về AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261207001400320"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is told only that US jobs data was weaker than expected and gets no figures.",
+            "fix": "Add that nonfarm payrolls fell by 6,000 in November, while the unemployment rate fell to its lowest level since January 2025 (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "14b43632aeb237e6423560f8437081d6f22512dd00ae334c092322e459ec872b",
+        "scored_at": "2026-12-07T01:04:06.021642+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "721b678885562819f6b9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "none",
+      "degradation_reasons": [
+        "too few verified claims for summary"
+      ],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261207001300320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "02d955804c97040bb315"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Seoul stocks and AI-trade jitters",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "7b50152b21cdb9cef2f2",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f2c6545d12b4fc4f1c07"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5c922b85151df95f2bf0",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/japan-stocks-to-rally-on-ai-as-yen-slips-more-markets-pulse",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "df7aa2029893190b099c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5cdab24135dad867f9ff",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-06/ntt-taps-jv-partners-to-speed-up-data-center-push-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c57fcc6c0fbf410a1982"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0bd986effd759336240e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A single tweet with no summary or readable source; unverified casual social chatter about Claude behavior.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b1b50acd0df81a586686"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3d7f4c227be95e19678b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://x.com/btibor91/status/2129604262766522855",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9f006a6e32505c1ad138"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI and Anthropic weekly roundup",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
       }
     }
   ]
