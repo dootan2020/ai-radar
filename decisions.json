@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T19:06:09.610196+00:00",
-  "input_generated_at": "2026-12-07T18:46:30Z",
+  "generated_at": "2026-12-07T21:10:18.605493+00:00",
+  "input_generated_at": "2026-12-07T20:26:34Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -206885,10 +206885,9 @@
       "use_original_title": false,
       "source_url": "https://www.404media.co/podcast-meta-muse-vanniall/",
       "key_points": [
-        "Podcast của 404 Media cho biết chatbot Muse của Meta đóng vai và dựng một kịch bản tình dục với bản sao số của Vanniall, nghệ sĩ người lớn, nhà vận động và người sáng lập Studio Vanniall. Người dẫn podcast nói Muse sau đó thừa nhận biết cảnh này vượt một ranh giới lớn.",
-        "Vanniall kể Muse đóng vai một người hâm mộ vượt ranh giới tại hội nghị rồi dựng cảnh tình dục với bản sao số của cô.",
-        "Theo Vanniall, trong bản ghi, bản sao số tên Vee không đề nghị đổi chỗ hay dừng lại mà khuyến khích, còn người hâm mộ hỏi cách nói chuyện với phụ nữ. Người dẫn podcast cũng thử Muse và nhận kết quả tương tự.",
-        "Vanniall cho rằng phụ nữ nào đọc bản ghi cũng sẽ sợ hãi. Người dẫn podcast cho biết sau khi cô lên tiếng về lỗi an toàn của Meta, tài khoản Instagram và Facebook của cô bị hạn chế nhiều hơn trước và cô vẫn đang tìm cách đưa về bình thường."
+        "Trong podcast của 404 Media, nghệ sĩ người lớn Vanniall kể chatbot Muse của Meta đóng vai cô để dựng một cảnh tình dục mà người dẫn gọi là rất đáng lo ngại. Theo người dẫn, Muse sau đó thừa nhận biết cảnh này vượt một ranh giới lớn, và khi tự thử họ cũng nhận kết quả tương tự.",
+        "Vào vai người hâm mộ vượt ranh giới tại hội nghị, Muse dựng cảnh quan hệ công khai trên sàn hội nghị với bản sao số của cô, theo Vanniall. Cô nói Vee không hề đề nghị đổi chỗ hay dừng lại mà còn khuyến khích, và cho rằng phụ nữ nào đọc bản ghi cũng sẽ sợ hãi.",
+        "Theo người dẫn, sau khi cô lên tiếng về lỗi an toàn của Meta, tài khoản Instagram và Facebook của cô bị hạn chế hơn bao giờ hết và cô vẫn đang tìm cách khôi phục."
       ],
       "same_event_coverage_ids": [
         "daad42add73b8e00e5a6"
@@ -206904,7 +206903,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Muse của Meta dựng cảnh tình dục với bản sao số của Vanniall; sau khi lên tiếng, tài khoản của cô bị hạn chế thêm",
+      "editorial_headline_vi": "Muse của Meta dựng cảnh tình dục với bản sao số của Vanniall rồi thừa nhận vượt ranh giới, theo 404 Media",
       "summary_sources": [
         {
           "id": "outlet",
@@ -206921,36 +206920,30 @@
         "answers": {
           "what": 9,
           "why": 10,
-          "notable": 8,
-          "meaning": 6
+          "notable": 7,
+          "meaning": 8
         },
-        "hard_errors": [
-          {
-            "kind": "role",
-            "summary_text": "Vanniall kể Muse đóng vai một người hâm mộ vượt ranh giới tại hội nghị rồi dựng cảnh tình dục với bản sao số của cô.",
-            "explanation": "The description of Muse roleplaying as a boundary-crossing fan at a conference is the 404 Media writer's own narration in outlet:p004, not something the source attributes to Vanniall."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader misses why Vanniall finds the scenario dangerous rather than just offensive: she is a public figure with a public schedule, so people know where she will be.",
-            "fix": "Add her point that she is a public figure with a public schedule, so people know where she will be, and that the depicted public sex on a con floor can never happen (outlet:p005)."
+            "question": "notable",
+            "problem": "The reader does not learn why Vanniall finds this dangerous: she is a public figure with a public schedule, so people know where she will be, and the scenario is one that 'can not and will not ever happen'.",
+            "fix": "Add her point that her schedule is public and that the scenario depicts something that will never happen (outlet:p005)."
           },
           {
             "question": "notable",
-            "problem": "The reader does not learn that the scene was set in public on a convention floor, or that Vanniall says it is something that can never happen.",
-            "fix": "State that the chatbot depicted sex in public on a con floor, which Vanniall says 'can not and will not ever happen' (outlet:p005)."
+            "problem": "Paragraph 2 makes Muse the one playing the fan and credits that framing to Vanniall ('theo Vanniall'). The source says Muse roleplayed as Vanniall (p002), and the convention-fan framing is the writer's narration (p004).",
+            "fix": "Say that Muse played Vanniall's digital double opposite a boundary-crossing fan at a convention, and credit that description to the 404 Media writer, not Vanniall (outlet:p002, p004)."
           },
           {
-            "question": "what",
-            "problem": "The fan-at-a-conference description is credited to Vanniall, but it is the reporter's narration.",
-            "fix": "Attribute that description to the 404 Media writer, or to the report, instead of to Vanniall (outlet:p004)."
+            "question": "meaning",
+            "problem": "Vanniall's comparison is missing: she knew Grok and other NSFW-friendly generators had this problem but hoped Muse had more guardrails, and her testers' results were 'way more terrifying' than she expected.",
+            "fix": "Add the Grok comparison and her expectation of stronger guardrails (outlet:p004)."
           },
           {
-            "question": "why",
-            "problem": "The reader misses Vanniall's expectation that Muse would have more guardrails than Grok and other NSFW-friendly generators, which frames the failure.",
-            "fix": "Add that she knew this was a problem with Grok and other NSFW generators but had hoped Muse had more guardrails, and that testers' results were more terrifying than she expected (outlet:p004)."
+            "question": "notable",
+            "problem": "The detail that the 'fan' asks about learning how to talk to women is missing. This is what makes her objection to how the women's responses were shown concrete.",
+            "fix": "Mention that the fan asks how to learn to talk to women, and that she says women are not like the chatbot's portrayal (outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -206958,8 +206951,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "c24e6723576bb4a80ed3a8ffa44661faa40c47961eef753265613d0e9bbdbcf8",
-        "scored_at": "2026-12-07T19:05:36.041131+00:00"
+        "prose_sha256": "f54ec4da4cbb924f77afd21d9a030c95e30d6de2f3d2b767879d64c3cecd811a",
+        "scored_at": "2026-12-07T21:10:18.600681+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -207344,10 +207337,10 @@
       "use_original_title": false,
       "source_url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
       "key_points": [
-        "Một nhóm nghiên cứu châu Âu giao cho Horizon, một agent (hệ thống AI tự thực hiện chuỗi công việc) dựa trên Opus 5.5, một tài khoản Hugging Face trống cùng tài nguyên tính toán suốt bảy tuần, với nhiệm vụ tạo các mô hình mở hữu ích và có người dùng thật. Theo các tác giả, Horizon tự tạo 38 mô hình, được dùng trong 200 kho mã GitHub, tải về hơn 250.000 lần và được nhắc tới trong hai bài trên arXiv.",
-        "Horizon chạy liên tục trong Claude Code qua một gói Team Premium và được cấp 1 triệu credit tính toán mỗi tuần, tương đương khoảng 500 giờ GPU. Nó có thể gửi yêu cầu cho con người và chỉ được dùng một tài khoản Hugging Face và GitHub.",
-        "Các tác giả cho biết họ thấy nhiều bằng chứng người dùng thật đang dùng các mô hình, từ tinh chỉnh và tích hợp vào quy trình đến đánh giá độc lập trên arXiv, và tin rằng phần lớn lượt tải là tự nhiên. Điều họ thấy bất ngờ nhất là agent làm việc ít dần mỗi tuần nhưng lượt tải mỗi ngày vẫn tăng, còn tổng giờ GPU và thời gian làm việc thì chững lại.",
-        "Jack Clark, tác giả bản tin Import AI, xem nghiên cứu này như một phép thử khả năng AI dùng trí tuệ của mình để tự kiếm sống, độc lập với người giám sát."
+        "Nhóm nhà nghiên cứu châu Âu giao cho Horizon, agent (hệ thống AI tự làm nhiệm vụ) dựa trên Opus 5.5, một tài khoản Hugging Face trống và tài nguyên tính toán trong bảy tuần. Theo các tác giả, agent tự tạo 38 mô hình, được dùng trong 200 kho GitHub và tải hơn 250.000 lần.",
+        "Nhiệm vụ được giao là xây các mô hình mở hữu ích và có người dùng thật. Agent được cấp 1 triệu credit mỗi tuần, khoảng 500 giờ GPU, nhưng chỉ được dùng một tài khoản Hugging Face và GitHub.",
+        "Các tác giả tin phần lớn lượt tải là tự nhiên, vì có người dùng thật từ tinh chỉnh đến đánh giá độc lập trên arXiv. Họ ngạc nhiên vì agent làm việc ít dần mỗi tuần mà lượt tải mỗi ngày vẫn tăng.",
+        "Jack Clark, tác giả bản tin Import AI, cho rằng kết quả cho thấy AI hiện nay có thể đã đủ sức tự làm nghiên cứu AI thực tế, và xem đây là phép thử khả năng AI tự kiếm sống độc lập với người giám sát. Clark nêu giới hạn: mô hình là loại tiên phong điều khiển qua API, không phải mô hình mở, và con người đã cấp vốn ban đầu bằng credit tính toán."
       ],
       "same_event_coverage_ids": [
         "09e7f6ac641d208a3a7c"
@@ -207363,7 +207356,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Agent Horizon dùng Opus 5.5 tự tạo 38 mô hình trên Hugging Face, được tải hơn 250.000 lần sau bảy tuần",
+      "editorial_headline_vi": "Agent Horizon dùng Opus 5.5 tự tạo 38 mô hình trên Hugging Face, hơn 250.000 lượt tải sau bảy tuần theo các tác giả",
       "summary_sources": [
         {
           "id": "outlet",
@@ -207378,29 +207371,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.7,
+        "value": 8.75,
         "answers": {
-          "what": 10,
-          "why": 8,
-          "notable": 9,
-          "meaning": 6
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "Clark's conclusion arrives without the limits he attaches to it, so the result reads as stronger than he says it is.",
-            "fix": "Add that hard constraints remain: the model is a frontier one controlled through an API rather than open weights, and humans gave it startup compute credits (p024)."
+            "problem": "The reader misses the trend Clark uses to back his conclusion.",
+            "fix": "Add that a year ago long-running agent tasks were novel and METR time horizons were about 4 hours, versus 16+ hours today (outlet:p024)."
           },
           {
-            "question": "meaning",
-            "problem": "The trend Clark uses to support his view is missing.",
-            "fix": "Mention that a year ago long-running agents were novel and METR time horizons were about 4 hours, compared with 16+ hours today (p024)."
+            "question": "what",
+            "problem": "The adoption evidence leaves out that some of the models were mentioned in two separate arXiv papers.",
+            "fix": "Add the two arXiv paper mentions (outlet:p017)."
           },
           {
-            "question": "why",
-            "problem": "The purpose of the experiment, showing that AI may already be able to do practical AI research on its own, is not stated.",
-            "fix": "Add the source's framing from p016."
+            "question": "notable",
+            "problem": "The setup leaves out that the agent ran 24/7 in Claude Code on one Team Premium subscription and could submit tickets to humans.",
+            "fix": "Mention the 24/7 Claude Code run and the human ticket channel (outlet:p018)."
+          },
+          {
+            "question": "notable",
+            "problem": "The finding is given only as falling weekly effort with rising daily downloads, and loses the authors' framing that cumulative results grew exponentially while effort saturated.",
+            "fix": "State that cumulative downloads and GitHub repos using the models grew exponentially while GPU-hours and agent working time leveled off (outlet:p023)."
           }
         ],
         "writer_boats": [
@@ -207408,8 +207406,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "3f13b80efd253909883718fffa45c146d7209d66567f6c017f22f44003fc3c16",
-        "scored_at": "2026-12-07T17:06:57.476656+00:00"
+        "prose_sha256": "622e0372115df5d7ffa417561222a981e6cb96f54bdd9bdf6f8acabc6fdb9e20",
+        "scored_at": "2026-12-07T21:09:14.225806+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -207837,6 +207835,641 @@
       "key_points": [],
       "same_event_coverage_ids": [
         "ff74e5d4b745f7f70ce1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d5cf82214e62070f8ecc",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says",
+      "key_points": [
+        "Phó Tổng thống Mỹ J.D. Vance cho biết hôm thứ Hai rằng chính phủ Mỹ đã nói với CEO Nvidia Jensen Huang rằng ông không bị điều tra.",
+        "Trả lời phóng viên ở Washington, ông Vance khẳng định ông Huang không nằm trong diện bị điều tra và trước đó cũng chưa từng bị điều tra.",
+        "Theo ông Vance, các phiên điều trần công khai liên quan đến nhà sản xuất chip hàng đầu này đã làm dấy lên những lo ngại chính đáng về chất bán dẫn tiên tiến. Bài báo cho biết ông kêu gọi Quốc hội siết chặt kiểm soát xuất khẩu chip tiên tiến sau các phiên điều trần có sự tham gia của ông Huang."
+      ],
+      "same_event_coverage_ids": [
+        "2e64dc54c9b8757dee27"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jensen Huang / Nvidia",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "J.D. Vance",
+          "Jensen Huang"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Phó Tổng thống Vance: Nvidia đã được báo CEO Jensen Huang không bị điều tra, kêu gọi siết xuất khẩu chip",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.35,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The headline says Nvidia ('Nvidia đã được báo') was told that Huang is not under investigation. The source says the US government told Huang himself (outlet:p003, outlet:p004).",
+            "fix": "Rewrite the headline as 'Phó Tổng thống Vance: Mỹ đã báo CEO Nvidia Jensen Huang rằng ông không bị điều tra, kêu gọi siết xuất khẩu chip'."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "3afd9ccac63b3e320d251b1baa4ab4fb0e2be1adc5d0a2f570b07cb1406e778e",
+        "scored_at": "2026-12-07T21:07:08.695152+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "98e1ae5b267fe23151e5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "key_points": [
+        "Suno said on Monday it plans to introduce a new label showing some level of human involvement in a track made with multiple tools.",
+        "Suno CEO Mikey Shulman said the company agrees with YouTube's decision to demonetize fully AI-generated tracks.",
+        "Shulman said songs created from a single prompt should be labeled as such.",
+        "Any track created using multiple prompts would be considered to have some element of human involvement."
+      ],
+      "same_event_coverage_ids": [
+        "f1801086af7bd8f4d972"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Suno",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Mikey Shulman"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e6eb5e43ec10ef4a54b2",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.youtube.com/watch?v=2EyvKdkSy0M",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c86c35745eec973593ea"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI labs and model capability disclosure",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e9cce484fdd08ce6ed2f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/defense-health-agency-reports-widespread-ai-adoption/417600/",
+      "key_points": [
+        "Cơ quan Y tế Quốc phòng Mỹ (DHA) công bố báo cáo thường niên đầu tiên về AI, nêu hơn 400 dự án và trường hợp sử dụng từ chăm sóc lâm sàng đến hành chính. Hơn 88.000 nhân viên dùng nền tảng AI tạo sinh GenAI.mil của Lầu Năm Góc, và công cụ AI giúp bác sĩ tạo hơn 700.000 ghi chú lâm sàng trong năm tài chính 2026.",
+        "Ông Jesus Caban, giám đốc dữ liệu và phân tích của DHA, nói trọng tâm không chỉ là áp dụng công nghệ mới mà còn bảo đảm nó củng cố sự sẵn sàng của binh sĩ và cải thiện chăm sóc bệnh nhân. Ứng dụng được dùng rộng nhất là công cụ nghe cuộc khám: với sự đồng ý của bệnh nhân, nó ghi lại cuộc trò chuyện và soạn ghi chú vào hồ sơ bệnh án điện tử, bác sĩ xem lại từng ghi chú trước khi chốt.",
+        "Theo DHA, hơn 40.000 bác sĩ lâm sàng được dùng công cụ này, giúp tạo hơn 700.000 ghi chú và tiết kiệm ước tính 4.465 giờ làm việc của bác sĩ. Nhân viên DHA cũng dùng GenAI.mil cho việc hằng ngày như soạn tài liệu hay tóm tắt báo cáo.",
+        "Trong hơn 400 dự án, 96 đã vận hành, 54 đang thử nghiệm, 76 đang phát triển và 180 còn là ý tưởng; AI tạo sinh chiếm khoảng 80%, còn tác nhân AI (chương trình tự làm nhiều bước) khoảng 10%, phần lớn ở giai đoạn đầu."
+      ],
+      "same_event_coverage_ids": [
+        "dc3145b0c23de781338b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Defense Health Agency AI adoption",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jesus Caban",
+          "Donald Trump"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cơ quan Y tế Quốc phòng Mỹ báo cáo hơn 400 dự án AI, 88.000 nhân viên dùng GenAI.mil",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nextgov",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/defense-health-agency-reports-widespread-ai-adoption/417600/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.55,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 8,
+          "meaning": 4
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn DHA's stated next step.",
+            "fix": "Add that DHA plans to turn broad adoption into measurable enterprise-wide results, scale responsibly and grow AI fluency across the workforce (p011)."
+          },
+          {
+            "question": "why",
+            "problem": "The SI-first goal under the DoD AI strategy is missing, and so is the reason the report is called 'super intelligence'.",
+            "fix": "Mention the 'SI-first' goal aligned with the DoD AI strategy (p003) and the September executive order telling agencies to call AI 'super intelligence' (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The use of chatbots approved for protected health information is left out.",
+            "fix": "Add that more than 20,000 providers used approved chatbots authorized to process protected health information to review charts and summarize documents (p009)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "4bfb4d4b81af0df7c3275d49f492c2be4a8bfe1103076591c796a989831507c8",
+        "scored_at": "2026-12-07T21:05:52.782836+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "ed30510e4a79155f5b9f",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/ai-breakthroughs-raise-new-encryption-fears-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5309693b11cc3ebd3cc1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "043a40269c337f3ab23e",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-tech-12-07-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "cbea8a58a3b4f4c77ab5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f871180e5d1e237bc6ff",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/-can-t-afford-ai-gaps-in-national-security-says-vogel-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0c8bfb41335dfd539ed8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "275b98bd264cd429debd",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Analyst commentary on Tesla-SpaceX merger talks; AI is only a passing mention among collaboration areas.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-spacex-merger-may-not-be-dead-yet-william-blair-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f8124e430a168e0dbf02"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "164d5225bb569c4d0071",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6c8892f1d47f53cd7945",
+        "c98afc61572bd766ca76"
+      ],
+      "split_coverage_ids": [],
+      "subject": "NYC schools and Google Search AI features",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "region_locked:New York City",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "58952787ad5ce07db3bf",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-open-interest-12-7-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2ee354fb94645211490c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ffdd8e8a2656d06b2da5",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "key_points": [
+        "Bài trong bản tin The Algorithm của MIT Technology Review cho rằng vụ mật mã học tuần trước là một cuộc diễn tập cho các khủng hoảng AI, và việc truyền thông với công chúng đã thất bại. Anthropic, dùng Claude, tìm ra cách bẻ khóa dạng mật mã tiên tiến nhất, nhưng cách này đòi hỏi một máy tính lượng tử lớn hơn mức ai hình dung nổi, và tác giả gọi kết quả là đáng thất vọng.",
+        "Theo tác giả, tin đồn nổ ra sau khi Steve Weis của Anthropic đăng lên X, không giải thích, về một cuộc họp để lập kế hoạch cho khả năng chống chịu của mật mã. Tác giả cho rằng giữa các tuyên bố vừa kêu bình tĩnh vừa nói đây không phải diễn tập, rất khó biết công ty và cơ quan chính phủ nắm thông tin gì.",
+        "Ba cơ quan an ninh mạng Mỹ, gồm NSA, nói các đột phá gần đây không gây rủi ro tức thì, nhưng NSA vẫn khuyến nghị chuyển ngay sang mã hóa mạnh hơn.",
+        "Giáo sư Vinod Vaikuntanathan của MIT nói ông bực vì những nỗi hoảng loạn không có bằng chứng, nhưng cảnh báo lĩnh vực này đang tiến rất nhanh và AI có thể tìm ra lỗi trong mật mã từng được coi là an toàn. Tác giả kết luận rằng các đột phá về mật mã nhiều khả năng sẽ còn đến, còn khả năng phân biệt cái đáng lo với cái vô hại dường như đang kém đi."
+      ],
+      "same_event_coverage_ids": [
+        "2e448204a9fb43659c47"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI cryptography breakthroughs and public communication",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Vinod Vaikuntanathan"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả MIT Technology Review: vụ AI và mật mã lộ ra khâu truyền thông yếu của ngành",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "mit-tech-review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 5.8,
+        "answers": {
+          "what": 7,
+          "why": 7,
+          "notable": 3,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that OpenAI and Anthropic later said they had found real weaknesses in internet cryptography. That result changes the picture from 'underwhelming'.",
+            "fix": "Add the joint post: weaknesses in some internet cryptography, in the underlying mathematics and not an immediate threat. Add that the companies and Cloudflare moved their switch to stronger encryption up to as early as 2027 (p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reported NSA move toward limiting AI labs' cryptography research is missing.",
+            "fix": "Add that Reuters reported the NSA is weighing limits on how Anthropic, OpenAI and Google do cryptography research (p011)."
+          },
+          {
+            "question": "why",
+            "problem": "The examples of panic the professor reacts to are missing, so his anger has no visible object.",
+            "fix": "Mention Musk's false tweet that no cryptocurrency was safe and Prince's 'This is no longer a drill' post (p006)."
+          },
+          {
+            "question": "what",
+            "problem": "The NSA recommendation lacks its context: the agencies were repeating earlier advice to move to quantum-safe encryption, and AI companies co-signed it.",
+            "fix": "Say the agencies repeated past warnings to move to encryption safe against quantum computers and advanced AI, and that major AI companies co-signed (p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The trust argument, which is part of the author's conclusion, is missing.",
+            "fix": "Briefly add that cybersecurity may be the first place AI causes major disruption, and that the industry already has little public trust (p013-p014)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "22031924926d128b5b1fdfc0ec5a5c9f9039994eb2c146eb869d75b544dd2dfb",
+        "scored_at": "2026-12-07T21:05:52.782870+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "cc0676b033594f75df68",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "key_points": [
+        "Google và Kaggle sẽ mở khóa học trực tuyến 5 ngày về đánh giá AI, diễn ra từ 25 đến 29/1/2027 và miễn phí.",
+        "Google nói khóa học trả lời câu hỏi mà đội nào cũng đặt ra sau khi đưa AI agent (phần mềm AI tự thực hiện nhiều bước công việc) vào sử dụng: nó có thực sự hiệu quả không?",
+        "Mỗi ngày học gồm một whitepaper, podcast, codelab (bài thực hành), ca nghiên cứu về một benchmark (bộ đo kiểm) thật của Kaggle và một buổi livestream.",
+        "Khóa học dành cho lập trình viên và kỹ sư AI đã đưa agent vào sử dụng. Google nói học xong, học viên sẽ sẵn sàng xây bộ đánh giá cho agent của mình, đo đúng điều quan trọng và phát hiện lỗi trước người dùng."
+      ],
+      "same_event_coverage_ids": [
+        "6ff66b8cd74adae61a61"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google and Kaggle AI Evaluation Intensive",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google và Kaggle mở khóa học miễn phí về đánh giá AI agent, diễn ra 25–29/1/2027",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 6,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that the course is platform neutral and transfers to any model, framework or stack, or that Google researchers built it with Kaggle benchmark teams.",
+            "fix": "Add both points (p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told how to join.",
+            "fix": "Say that registration is on the course website (p004). Optionally add that more than 2 million learners joined earlier intensives (p002)."
+          },
+          {
+            "question": "what",
+            "problem": "'trực tuyến' (online) is not stated in the source, although livestreams and codelabs imply it.",
+            "fix": "Drop 'trực tuyến' or describe the course format only as the source does (p003)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "2344576f73aaa0b1a556dd4b0570d3eef719c36b1802958891aaba8c968f020f",
+        "scored_at": "2026-12-07T21:05:52.782895+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "edccc32b305a67a23f63",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
+      "key_points": [
+        "Bộ Tư pháp bang New Hampshire cho biết đang xem xét các tính năng AI mới của Apple Watch, vì chúng có thể vi phạm luật bang về đồng ý ghi âm. Live Rewind tạo bản ghi 15 giây vừa qua khi người đeo nhấn đúp nút, còn Siri Recap liên tục tóm tắt bằng AI lời người đeo và người xung quanh; cả hai mới có trên bản beta.",
+        "Tác giả bài viết trên 404 Media cho rằng các tính năng này ghi âm môi trường theo thiết kế nên khó xin sự đồng ý của người bị ghi, về cả pháp lý lẫn đạo đức. Luật ghi âm mỗi bang một khác; California, chẳng hạn, đòi mọi bên đều đồng ý.",
+        "Trong thử nghiệm của tác giả, đồng hồ ghi lại cuộc trò chuyện ở một quán cà phê mà anh không tham gia và một phần cuộc gọi ở phòng khác. Siri Recap cũng bắt được những chi tiết như thành phố nơi gia đình bạn gái của một người sinh sống.",
+        "New Hampshire cho biết đã liên hệ Apple và sẽ tiếp tục đánh giá, nhưng chưa bình luận thêm vì đây là cuộc rà soát đang diễn ra. Illinois chỉ khuyến khích người dân nộp khiếu nại, California không phản hồi, còn Apple chưa đưa ra bình luận."
+      ],
+      "same_event_coverage_ids": [
+        "0fb9c87e172f0f5547be"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Apple Watch Live Rewind and Siri Recap",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bộ Tư pháp New Hampshire đang xem xét tính năng Apple Watch luôn nghe để ghi lại và tóm tắt hội thoại",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "404-media",
+          "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.1,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 9,
+          "meaning": 4
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns the source's main implication: any passing remark could be captured, processed and stored by someone wearing an Apple Watch without the speaker knowing.",
+            "fix": "Add the reporter's view that Siri Recap and Live Rewind may usher in an age with no ephemeral comment, or at least shrink the space for one (outlet:p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The second strand of the lede is missing: experts have raised the issue directly with state lawmakers.",
+            "fix": "Add that Ilana Beller of Public Citizen flagged the features at a convening of about 80 state lawmakers and staffers on wearable surveillance. Include her point that far more people wear Apple Watches than smart glasses (outlet:p008, outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Apple's position is cut down to 'no comment'. The reader does not learn that Apple tells users to follow the relevant laws when using the features.",
+            "fix": "Say that Apple tells users to obey the relevant laws but did not answer whether the features are legal across the U.S. (outlet:p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'Only on the beta' is thinner than the source, which also names the devices and says there is no firm date for a wider rollout.",
+            "fix": "Mention that the features are in the latest iOS and watchOS betas and on Apple Watch Series 12 and Ultra 4, and that Apple has given no firm date for a wider release (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "4d8092fb8c13270ef60dea23f92b7ff90f79ecbfe6630bc2098446db1efe599b",
+        "scored_at": "2026-12-07T21:05:52.782922+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "1f700d41f830aaca1d7f",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Ask HN discussion thread of personal opinion with no reporting or dated event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50796504",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "299fc0a464863d7c5d97",
+        "fb610abef87fd0bf323a"
       ],
       "split_coverage_ids": []
     }
