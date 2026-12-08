@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T11:11:41.928050+00:00",
-  "input_generated_at": "2026-12-08T10:46:45Z",
+  "generated_at": "2026-12-08T13:14:20.726741+00:00",
+  "input_generated_at": "2026-12-08T12:46:53Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -212291,10 +212291,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.11702",
       "key_points": [
-        "Các tác giả giới thiệu WorldRender, bộ dữ liệu ghép video RGB với khối 3D thô (proxy, do agent AI dựng) có màu và không màu ở ba mức chi tiết. Bộ dữ liệu gồm cả những lần quay lại cùng chỗ và các chặng đi dài, ở góc nhìn người thứ nhất và thứ ba.",
-        "Theo các tác giả, bộ dữ liệu hiện có nhỏ, chỉ phủ ít mức chi tiết của proxy, và quỹ đạo ngắn, thiếu những lần quay lại để học tính nhất quán lâu dài.",
-        "Mỗi chuỗi còn có sẵn bản đồ độ sâu, pháp tuyến, luồng quang học và vật liệu; nhóm cũng làm cơ chế nhớ dẫn bằng hình học để lấy lại các góc nhìn cũ làm tham chiếu. Họ cho biết mô hình huấn luyện trên bộ dữ liệu này tạo video chất lượng cao và vượt các mô hình đóng nguồn hàng đầu về độ nhất quán khi quay lại cảnh.",
-        "Nhóm còn đưa ra một bài kiểm tra đo khả năng nhớ hình dạng qua nhiều cảnh và khoảng cách thời gian quay lại, để so sánh có hệ thống các mô hình dưới sự điều khiển của proxy."
+        "Các tác giả giới thiệu WorldRender, bộ dữ liệu ghép video RGB với proxy (mô hình 3D thô) có màu và dạng hộp trắng ở ba mức chi tiết. Dữ liệu gồm cả góc nhìn thứ nhất và thứ ba, mỗi chuỗi kèm độ sâu, pháp tuyến, luồng quang học và dữ liệu vật liệu.",
+        "Theo các tác giả, bộ dữ liệu hiện có còn nhỏ, chỉ phủ ít mức chi tiết proxy và ít loại dữ liệu, quỹ đạo ngắn và thiếu vòng khép kín để học tính nhất quán lâu dài.",
+        "Các tác giả cho biết mô hình huấn luyện trên WorldRender tạo video chất lượng cao và vượt các mô hình đóng nguồn hàng đầu về độ nhất quán khi quay lại cảnh cũ. Họ cũng phát triển cơ chế bộ nhớ dẫn hướng bằng hình học, lấy lại các góc nhìn cũ bổ sung làm tham chiếu cho các khung hình sau.",
+        "Các tác giả còn đưa ra một benchmark (bộ bài kiểm tra) đo trí nhớ ngoại hình qua nhiều cảnh và khoảng thời gian quay lại, để so sánh các mô hình giữ lại nội dung đã sinh tốt đến đâu khi được điều khiển bằng proxy."
       ],
       "same_event_coverage_ids": [
         "e80c90150b418349b1b4"
@@ -212308,7 +212308,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bộ dữ liệu WorldRender giúp mô hình video giữ cảnh nhất quán khi quay lại, tác giả nói vượt mô hình đóng nguồn",
+      "editorial_headline_vi": "WorldRender: bộ dữ liệu video mới, tác giả nói mô hình vượt mô hình đóng nguồn về độ nhất quán khi quay lại cảnh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -212321,30 +212321,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.2,
+        "value": 8.6,
         "answers": {
           "what": 8,
-          "why": 9,
+          "why": 8,
           "notable": 9,
-          "meaning": 6
+          "meaning": 10
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "đo khả năng nhớ hình dạng",
-            "explanation": "The source says the benchmark evaluates appearance memory (how well models retain generated content), not shape memory (outlet:p004)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The benchmark is described as measuring shape memory instead of appearance memory.",
-            "fix": "Describe it as evaluating appearance memory, meaning how well models retain generated content across scenes and revisit intervals (outlet:p004)."
+            "question": "what",
+            "problem": "The reader is not told what proxy-conditioned world modeling is for.",
+            "fix": "Add one clause: LLM-based 3D modeling lets agent-built coarse proxies be paired with video diffusion renderers to make interactive video world models, and WorldRender is meant to help scale this (p004)."
           },
           {
-            "question": "what",
-            "problem": "The Vietnamese says the dataset's proxies are built by an AI agent. The source mentions agent-built proxies only for the general hybrid paradigm.",
-            "fix": "Drop 'do agent AI dựng' from the dataset description, or attach it to the paradigm described in outlet:p004."
+            "question": "notable",
+            "problem": "The memory mechanism reads as a separate add-on rather than the means by which long-horizon consistency is improved.",
+            "fix": "Say the geometry-guided memory was developed to improve long-horizon consistency (p004), and mention that the dataset covers local revisits and long traversals."
           }
         ],
         "writer_boats": [
@@ -212352,8 +212346,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "09caee327ba31030c811fca80c83899f171b16fff4881a5b67b936c3ce43742f",
-        "scored_at": "2026-12-08T09:05:37.293499+00:00"
+        "prose_sha256": "f0065fa081090870b9d1178d333e38ca4da3399226f519dacb6244cce9c82d9c",
+        "scored_at": "2026-12-08T13:13:13.437840+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -212475,10 +212469,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark",
       "key_points": [
-        "AIM Research công bố Indic Token Tax, bộ đo xem 19 họ tokenizer (bộ tách chữ thành token, đơn vị mà mô hình AI đọc, viết và tính tiền) cần nhiều token hơn bao nhiêu lần so với tiếng Anh để xử lý cùng một câu ở 12 ngôn ngữ Ấn Độ.",
-        "Bài viết cho biết, theo giá niêm yết, phần lớn chênh lệch chi phí tính bằng rupee đến từ giá chứ không phải từ tokenizer. Bộ đo dùng 1.012 câu do người dịch chuyên nghiệp cho mỗi ngôn ngữ, và với GPT-6, Gemini, Claude thì số token được đếm qua API đếm token của từng hãng, không sinh văn bản nào.",
-        "Theo giá niêm yết, đọc và trả lời 1 lakh câu Odia tốn ₹134 trên Sarvam 105B và ₹91.213 trên Claude Fable 5.2. Claude Fable 5.2 cần khoảng 5,5 lần số token Odia của Sarvam, với giá niêm yết cao khoảng 72 lần cho đầu vào và 144 lần cho đầu ra.",
-        "Odia đắt nhất ở 14 trong 19 họ tokenizer, và Evon v3.3 của Gnani, thêm khoảng 32.000 token chữ Ấn, chỉ giảm mức chung xuống 1,91 lần còn Odia và Punjabi vẫn ở 12,87 và 2,97 lần. Kết quả, giá và mã nguồn được tải miễn phí, không cần đăng ký, kèm máy tính quy đổi rupee cho 22 mô hình có giá."
+        "AIM Research công bố Indic Token Tax, đo 19 họ tokenizer (bộ tách chữ thành token, đơn vị mô hình AI đọc và tính tiền) cần nhiều token hơn bao nhiêu lần tiếng Anh cho cùng một câu ở 12 ngôn ngữ Ấn Độ. Bộ đo dùng 1.012 câu dịch chuyên nghiệp mỗi ngôn ngữ, và số token của GPT-6, Gemini, Claude được đếm qua API đếm token của từng hãng, không sinh văn bản.",
+        "Cùng một câu bị tách thành nhiều token hơn thì tốn tiền hơn, trả lời chậm hơn và chiếm nhiều chỗ hơn trong cửa sổ ngữ cảnh của mô hình.",
+        "Chariot Indic Shift cần 1,17 lần số token tiếng Anh, Param-1 7B 1,18 lần, Param2 1,22 lần, Sarvam 30B và 105B 1,39 lần, GPT-4o đến GPT-6.2 của OpenAI 1,84 lần, còn Claude 5.x 2,82 lần. Ngược lại, Odia đắt nhất ở 14 trong 19 họ, lên 13,31 lần tiếng Anh trên các mô hình Param-1 nhỏ hơn của BharatGen.",
+        "Theo giá niêm yết, đọc và trả lời 1 lakh câu Odia tốn ₹134 trên Sarvam 105B và ₹91.213 trên Claude Fable 5.2, phần lớn chênh lệch đến từ giá hơn là tokenizer: Claude cần khoảng 5,5 lần token Odia của Sarvam nhưng giá cao khoảng 72 lần ở đầu vào và 144 lần ở đầu ra."
       ],
       "same_event_coverage_ids": [
         "bfb7136a8eb70259888a"
@@ -212492,7 +212486,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AIM Research: tokenizer Ấn Độ gần tiếng Anh nhất (1,17–1,22 lần), Claude 5.x cần 2,82 lần, Odia đắt nhất",
+      "editorial_headline_vi": "Ba tokenizer Ấn Độ dẫn đầu cần 1,17–1,22 lần token tiếng Anh, Claude 5.x cần 2,82 lần; Odia đắt nhất ở 14/19 họ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -212505,39 +212499,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.75,
+        "value": 9.1,
         "answers": {
-          "what": 7,
-          "why": 7,
-          "notable": 9,
+          "what": 10,
+          "why": 10,
+          "notable": 8,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The body never names the Indian tokenizers that lead the ranking, so the reader cannot tell which Indian models come closest to English. The 2.82x figure for Claude appears only in the headline, with no middle-of-the-field comparison.",
-            "fix": "Add a paragraph naming Chariot AI's Indic Shift (1.17x), BharatGen's Param-1 7B (1.18x) and Param2 (1.22x), followed by Sarvam 30B/105B (1.39x), OpenAI GPT-4o to GPT-6.2 (1.84x) and Claude 5.x (2.82x) (outlet:p013)."
-          },
-          {
-            "question": "why",
-            "problem": "The reader learns that tokens are billed, but not the other reasons the measure matters.",
-            "fix": "State that when a sentence splits into more tokens, it costs more, takes longer to answer and fills more of the model's context window (outlet:p011)."
+            "question": "meaning",
+            "problem": "The reader is not told that the results, prices, code and a rupee calculator for 22 priced models are freely available, so they miss the path they could take next.",
+            "fix": "Add that the data and code can be downloaded free, without sign-up, at aimresearch.co/benchmarks/indic-token-tax, and that the page includes a rupee calculator (p020)."
           },
           {
             "question": "notable",
-            "problem": "The extreme Odia figure and Chariot's flat profile are missing.",
-            "fix": "Mention that Odia reaches 13.31x English on BharatGen's smaller Param-1 models. Also say Chariot's costliest language is Urdu at only 1.29x, and that Chariot is the cheapest of all 19 families on Marathi, Telugu, Odia, Malayalam and Punjabi (outlet:p014, outlet:p015)."
+            "problem": "The reader misses that Chariot's tokenizer has the flattest profile: its costliest language, Urdu, is only 1.29x, and it is the cheapest family on Marathi, Telugu, Odia, Malayalam and Punjabi.",
+            "fix": "Add one sentence on Chariot's flat profile and the languages where it is cheapest (p014)."
           },
           {
-            "question": "meaning",
-            "problem": "The Evon v3.3 sentence says \"chỉ giảm\" (\"only cuts\") the overall multiple, which belittles a cut the source reports neutrally. It also leaves out what the roughly 32,000 tokens were added to.",
-            "fix": "Write that Evon v3.3 adds about 32,000 Indian-script tokens to NVIDIA's Nemotron tokenizer and cuts its overall multiple to 1.91x, while its Odia and Punjabi costs stay at 12.87x and 2.97x (outlet:p015)."
+            "question": "notable",
+            "problem": "The reader misses the Gnani Evon v3.3 case. It shows that adding Indian-script tokens lowered the overall multiple to 1.91x but left the Odia (12.87x) and Punjabi (2.97x) costs unchanged.",
+            "fix": "Mention Gnani Evon v3.3's roughly 32,000 added tokens and its unchanged Odia and Punjabi costs (p015)."
           },
           {
             "question": "what",
-            "problem": "The method description leaves out the named test set and the weighting, so the reader cannot judge how representative the multiples are.",
-            "fix": "Say the benchmark uses the FLORES-200 test set (1,012 sentences per language) weighted by first-language speakers in the 2011 Census, and that published tokenizers were run directly (outlet:p019)."
+            "problem": "The connector 'Ngược lại' ('by contrast') presents the Odia finding as a reversal of the ranking, but the source reports it as a separate finding.",
+            "fix": "Introduce the Odia result as a separate point, without a contrast connector (p015)."
           }
         ],
         "writer_boats": [
@@ -212545,8 +212534,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "cd1186c43aebf7c345b82169115c0bf41d34b2a748da6eccc43c2625c3a683d6",
-        "scored_at": "2026-12-08T11:07:52.375955+00:00"
+        "prose_sha256": "731d4102aa446245290ba62780f644ab4cd4c00856c1a63c2a9bcaaa405631bf",
+        "scored_at": "2026-12-08T13:14:20.712943+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -213022,10 +213011,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.11620",
       "key_points": [
-        "Nhóm tác giả đặt câu hỏi phần bù học được cho KV-cache (bộ nhớ khóa-giá trị mà mô hình lưu để nhớ ngữ cảnh) thực sự sửa điều gì, và thử bằng CalKV, phương pháp dùng hai mạng nhỏ để chỉnh khóa và giá trị trung bình của các token bị bỏ.",
-        "Theo nhóm tác giả, phần bù không cần huấn luyện giúp rất ít, còn bản học được họ thiết kế chỉ có lợi khi hiệu chỉnh mọi tầng đã nén cùng lúc so với dự đoán của mô hình đầy đủ; hiệu chỉnh từng tầng riêng thì không có lợi ích.",
-        "Khi dùng thống kê của một tài liệu khác thay vì của chính nó, CalKV vẫn giữ 82-92% mức lợi, và một bộ chỉnh cùng cỡ không nhìn thấy thống kê nào cho kết quả tương đương trên cả hai mô hình được thử.",
-        "Nhóm tác giả kết luận phần được hiệu chỉnh chung sửa chủ yếu là một độ lệch hệ thống không phụ thuộc nội dung token bị bỏ, còn thống kê riêng của tài liệu chỉ thêm một phần nhỏ, lớn hơn trên Qwen3-8B so với Qwen3-0.6B và không lớn hơn trên Qwen3-14B."
+        "Với CalKV, phương pháp chỉnh khóa và giá trị trung bình của token bị bỏ, nhóm tác giả cho biết phần bù học được cho KV-cache (bộ nhớ ngữ cảnh của mô hình) chỉ có lợi khi hiệu chỉnh mọi tầng nén cùng lúc, chỉnh từng tầng thì không.",
+        "Họ cho rằng phần được sửa chủ yếu là độ lệch hệ thống không phụ thuộc nội dung bị bỏ, điều giải thích vì sao trạng thái hồi quy lưu nhiều hơn 65 lần cũng không tốt hơn.",
+        "Dùng thống kê của tài liệu khác, CalKV vẫn giữ 82-92% mức lợi, và bộ chỉnh cùng cỡ không thấy thống kê nào cho kết quả tương đương trên cả hai mô hình được thử. Trên Qwen3-8B, không chỉnh lại, CalKV giảm loss ở token cần ngữ cảnh dài 0.26 nats với RazorAttention giữ 25% cache.",
+        "Các tác giả cho rằng cách sửa này rẻ và áp dụng rộng: theo họ, CalKV cải thiện cả KVzip, bộ chọn token mạnh nhất họ thử, và chuyển sang Llama-3.1-8B, Llama-3.2-1B. Thống kê riêng của từng tài liệu chỉ thêm một phần nhỏ, lớn hơn ở Qwen3-8B so với Qwen3-0.6B và không lớn hơn ở Qwen3-14B."
       ],
       "same_event_coverage_ids": [
         "14035e1a0645ab98561b"
@@ -213039,7 +213028,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bù KV-cache học được chủ yếu sửa độ lệch hệ thống, không phụ thuộc nội dung bị bỏ, theo nghiên cứu CalKV",
+      "editorial_headline_vi": "Bù KV-cache học được chủ yếu sửa độ lệch hệ thống, giữ 82-92% mức lợi dù dùng thống kê tài liệu khác",
       "summary_sources": [
         {
           "id": "outlet",
@@ -213052,29 +213041,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.95,
+        "value": 8.7,
         "answers": {
-          "what": 10,
-          "why": 10,
+          "what": 9,
+          "why": 9,
           "notable": 8,
-          "meaning": 7
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn the source's practical conclusion: the repair is cheap, applies broadly, improves KVzip (the strongest selector tested) and carries over to Llama-3.1-8B and Llama-3.2-1B.",
-            "fix": "Add a sentence that the authors say the repair is cheap and transfers across selectors and to Llama models (outlet:p004)."
-          },
-          {
             "question": "notable",
-            "problem": "No practical gain is reported.",
-            "fix": "Mention that on Qwen3-8B, without re-tuning, CalKV lowers long-context loss by 0.26 nats for RazorAttention at 25% cache, a gain that replicated on a pre-registered held-out set, and adds 1.2-1.8 RULER points (outlet:p004)."
+            "problem": "The reader does not learn that the main gain was replicated on a preregistered held-out set and grows at longer context.",
+            "fix": "Add that the 0.26-nat gain replicates on a fresh preregistered held-out set and reaches 0.32 nats at 32K tokens, and that CalKV adds 1.2–1.8 RULER points for RazorAttention and CAKE (p004)."
           },
           {
-            "question": "meaning",
-            "problem": "The supporting evidence for the systematic-shift explanation is missing.",
-            "fix": "Note that this explains why a recurrent state storing 65 times more does no better (outlet:p004)."
+            "question": "why",
+            "problem": "The contrast with training-free compensation is missing.",
+            "fix": "Mention that training-free compensations help little and that layer-by-layer fitting gives no gain (p004)."
           }
         ],
         "writer_boats": [
@@ -213082,8 +213066,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "5d8106297e3b2ce43a22bcb6e3f26f9e0c7cbccc88378521d32753d203679a00",
-        "scored_at": "2026-12-08T11:06:07.107423+00:00"
+        "prose_sha256": "482f89602a96bfec5acef4f8787db7b06d3f17adab45978d07a401f0666faaef",
+        "scored_at": "2026-12-08T13:13:13.437892+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -213137,10 +213121,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.10823",
       "key_points": [
-        "Nhóm tác giả đề xuất TinyLoop, khung làm gọn Diffusion Transformer (DiT, mô hình sinh ảnh) bằng cách cắt bớt khối theo cấu trúc rồi cho một số khối được giữ chạy lặp lại với cùng trọng số.",
-        "Theo tác giả, các cách cắt tầng hiện có bỏ thẳng các khối Transformer thừa và thường làm giảm chất lượng ảnh sinh ra. Họ quan sát rằng các khối được giữ có độ nhạy khác nhau với việc chạy lặp, nên TinyLoop học số lần chạy cho từng khối rồi tinh chỉnh bằng chưng cất đặc trưng trung gian từ mô hình gốc.",
-        "Trên ImageNet 256x256, TinyLoop giảm 49.6% số tham số của DiT-XL/2, trong khi FID-50K (chỉ số đánh giá ảnh sinh ra) tăng từ 2.27 lên 2.76.",
-        "Như vậy tác giả báo cáo giảm gần một nửa tham số nhưng chỉ số FID-50K thay đổi; con số cụ thể chỉ nêu cho DiT-XL/2. Nhóm cũng cho biết đã thử trên DiT, JiT và Qwen-Image, nhưng phần tóm tắt không đưa kết quả cho hai mô hình sau."
+        "Nhóm tác giả đề xuất TinyLoop, khung làm gọn Diffusion Transformer (DiT, mô hình sinh ảnh) bằng cách cắt bớt khối rồi cho một số khối được giữ chạy lặp với cùng trọng số.",
+        "Theo họ, DiT sinh ảnh mạnh nhưng số tham số lớn làm hạn chế hiệu quả triển khai, còn cách cắt khối thẳng thường làm giảm chất lượng ảnh. Vì các khối giữ lại nhạy khác nhau với việc chạy lặp, TinyLoop học số lần chạy riêng cho từng khối rồi tinh chỉnh bằng đặc trưng trung gian của mô hình gốc.",
+        "Trên ImageNet 256x256, TinyLoop giảm 49.6% tham số của DiT-XL/2, còn FID-50K (chỉ số chất lượng ảnh sinh ra, càng thấp càng tốt) tăng từ 2.27 lên 2.76.",
+        "Theo kết quả tác giả báo cáo, giảm gần một nửa tham số trên DiT-XL/2 đi kèm FID-50K tăng. Nhóm cũng thử DiT và JiT cho sinh ảnh theo lớp, Qwen-Image cho sinh ảnh từ văn bản, nhưng phần tóm tắt không nêu kết quả hai mô hình sau."
       ],
       "same_event_coverage_ids": [
         "36bbb610448295661a2a"
@@ -213154,7 +213138,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "TinyLoop giảm 49.6% tham số DiT-XL/2 bằng cách lặp lại có chọn lọc các khối, FID-50K tăng từ 2.27 lên 2.76",
+      "editorial_headline_vi": "TinyLoop cắt 49.6% tham số DiT-XL/2 nhưng FID-50K tăng từ 2.27 lên 2.76 trên ImageNet 256x256",
       "summary_sources": [
         {
           "id": "outlet",
@@ -213167,38 +213151,22 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.6,
+        "value": 9.65,
         "answers": {
           "what": 9,
-          "why": 7,
+          "why": 10,
           "notable": 10,
-          "meaning": 7
+          "meaning": 10
         },
         "hard_errors": [],
-        "findings": [
-          {
-            "question": "meaning",
-            "problem": "The reader is told that FID-50K 'thay đổi' (changes) and that it is an 'image evaluation index'. Nothing says that a higher FID means worse quality, so the reader cannot tell that the 2.27 to 2.76 rise is a small quality loss traded for the parameter cut.",
-            "fix": "State that a lower FID is better, so the rise from 2.27 to 2.76 means a slight drop in quality in exchange for 49.6% fewer parameters (outlet:p004)."
-          },
-          {
-            "question": "why",
-            "problem": "The source's stated motivation, that large parameter counts limit how efficiently DiTs can be deployed, is missing.",
-            "fix": "Add that DiTs generate strongly but their large parameter counts limit deployment efficiency (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The test settings are blurred: the reader is not told that DiT and JiT were tested on class-conditional image generation and Qwen-Image on text-to-image generation.",
-            "fix": "Mention the two task types: class-conditional generation for DiT/JiT and text-to-image for Qwen-Image (outlet:p004)."
-          }
-        ],
+        "findings": [],
         "writer_boats": [
           "claude"
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "8e74f30613dd99e322617ad73da725f6cf225702fcf7e432059f272cba62c695",
-        "scored_at": "2026-12-08T11:06:07.107447+00:00"
+        "prose_sha256": "81f21867e6c71a00e15801d2ab58ac68e914e1d14f579e8e16ef6a75bd3f34d6",
+        "scored_at": "2026-12-08T13:13:13.437929+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -213269,6 +213237,730 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "f01ce398009a4052b3ff",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/08/2026/banks-take-on-the-ai-agents",
+      "key_points": [
+        "Bank Policy Institute, một trong những nhóm vận động hành lang quyền lực nhất của ngành ngân hàng, đưa ra các nguyên tắc để cho phép AI agent (phần mềm AI hành động thay khách hàng) truy cập, theo bản ghi nhớ Semafor nhận được đầu tiên.",
+        "CEO JPMorgan Jamie Dimon nói hồi tháng 10 rằng ngân hàng sẽ không cho agent bên ngoài vào tùy ý vì quá rủi ro cho khách hàng và cho JPMorgan.",
+        "Theo bản ghi nhớ, công ty AI đứng sau agent phải chịu trách nhiệm nếu lỗi tài chính do agent gây ra, còn khách hàng chịu trách nhiệm với hành động agent mà họ đã duyệt. Nhóm cũng muốn ngân hàng được từ chối agent, buộc agent dùng kênh an toàn để giám sát thời gian thực và gắn mã nhận diện phân biệt agent với người.",
+        "Semafor nhận xét các ngân hàng lớn đang phản đối việc cho agent của khách hàng toàn quyền truy cập, và nhắc lại cuộc đối đầu JPMorgan–Plaid thập niên 2010."
+      ],
+      "same_event_coverage_ids": [
+        "8dbb2432ca4d4328a2c0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Bank Policy Institute",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Charlie Scharf",
+          "Jamie Dimon"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm vận động ngân hàng đề xuất: công ty AI chịu trách nhiệm nếu agent gây lỗi tài chính, ngân hàng được quyền từ chối agent",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/08/2026/banks-take-on-the-ai-agents"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that customer liability for approved agent actions mirrors the current rule for customer-authorized transactions, so the proposal can seem new for customers.",
+            "fix": "Add that this matches how regular customer-authorized transactions are treated today (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Plaid reference has no context, so the reader cannot see why it matters.",
+            "fix": "Explain that agents like Muse and Instinct can use third-party credentials such as Plaid to access accounts, and that JPMorgan once clamped down on Plaid (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text leaves out the group's demand that AI providers give customers far more disclosure of risks, and that BPI is chaired by Wells Fargo CEO Charlie Scharf.",
+            "fix": "Add the disclosure demand (outlet:p002) and the Scharf chairmanship (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "6b344de7139eda45a20460a6fe470b3f7979c299d11511e0fd9dc0fa6d5366e2",
+        "scored_at": "2026-12-08T13:07:12.129302+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "b6046f142775c56f054d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/infosys-partners-with-titan-group-on-ai-led-digital-transformation",
+      "key_points": [
+        "Infosys ký hợp tác dài hạn với TITAN Group, công ty vật liệu xây dựng đăng ký tại Bỉ, để đưa AI và tự động hóa vào hoạt động toàn cầu, gồm sản xuất, chuỗi cung ứng và các chức năng giao tiếp khách hàng. Thỏa thuận diễn ra khi TITAN theo đuổi mục tiêu hiệu quả 100 triệu euro trong chiến lược Forward 2029, khởi động năm 2025.",
+        "Antonis Kyrkos, giám đốc số và chiến lược của TITAN, nói AI là trung tâm của tầm nhìn này và hợp tác với Infosys giúp xây lõi số hiện đại, bền vững để mở rộng cải tiến nhờ AI nhanh hơn.",
+        "Infosys dùng bộ Topaz gồm dịch vụ và nền tảng AI, trong đó có AI tạo sinh và agentic AI (AI tự thực hiện chuỗi tác vụ). Hai bên cũng lập trung tâm năng lực số toàn cầu với nền tảng và dịch vụ dữ liệu dùng chung, và cung cấp dịch vụ vận hành do AI quản lý.",
+        "Mitrankur Majumdar của Infosys cho rằng ngành vật liệu xây dựng đang ở điểm bước ngoặt, khi tăng trưởng nhờ AI, giảm phát thải và dẫn đầu về chi phí đòi hỏi cách vận hành thông minh hơn."
+      ],
+      "same_event_coverage_ids": [
+        "e126e924efb6561a4235"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Infosys and TITAN Group",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Infosys hợp tác dài hạn với TITAN Group của Bỉ đưa AI vào sản xuất và chuỗi cung ứng, chưa công bố giá trị hợp đồng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/infosys-partners-with-titan-group-on-ai-led-digital-transformation"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "A reader may assume the €100 million target is what this deal delivers, because the text does not say that its contribution to the target was not disclosed.",
+            "fix": "State in the body that neither company disclosed the deal's value or its expected contribution to TITAN's €100 million efficiency target (outlet:p016)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text omits the new operating model, in which product-centric delivery teams work with TITAN's operational processes.",
+            "fix": "Add one clause on the product-centric delivery teams supported by shared platforms and data services (outlet:p011)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "3cb282c27abff1769a2ef260c75e3badf3dcef51ec88c02c48250ff7605cddd4",
+        "scored_at": "2026-12-08T13:07:12.129357+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "c4bb6df5780c86bf0104",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/enterprises-got-serious-about-putting-ai-to-work-in-2026-14-deployments-that-prove-it",
+      "key_points": [
+        "Analytics India Magazine điểm 14 triển khai AI doanh nghiệp nổi bật năm 2026 và cho rằng các công ty đã đi từ thử nghiệm chatbot, copilot sang đưa AI vào quy trình nghiệp vụ chuyên biệt. Tác giả nhận xét xu hướng này đặc biệt rõ ở Ấn Độ, nơi ngân hàng, công ty dịch vụ IT, sàn thương mại điện tử và nhà cung cấp thanh toán đưa AI vào hoạt động quy mô lớn.",
+        "Theo bài, nhiều tổ chức dùng mô hình nhỏ hơn và mô hình mở trọng số (open-weight, cho phép tự chạy) để giảm chi phí suy luận, tức chi phí chạy mô hình, đồng thời gắn AI agent vào hệ thống sẵn có.",
+        "Coinbase đưa ra mô hình mặc định rẻ hơn, tự động định tuyến yêu cầu và dùng bộ nhớ đệm, còn việc khó vẫn dùng mô hình cao cấp; bài cho biết chi tiêu AI nội bộ giảm gần 50%. HDFC Bank dùng AI nén hồ sơ tín dụng dài thành bản tóm tắt hai đến ba trang, và bài viết nói thời gian xử lý tín dụng giảm khoảng 40% theo báo cáo.",
+        "Cần đọc các con số này cùng nguồn của chúng: số của HDFC được bài nêu là theo báo cáo, còn việc Rakuten rút thời gian ra thị trường từ 24 ngày xuống năm ngày là theo Anthropic."
+      ],
+      "same_event_coverage_ids": [
+        "d1cdf4b6c9235bd577d5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Enterprise AI deployments in 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo AIM, Coinbase giảm gần 50% chi tiêu AI, HDFC rút ngắn khoảng 40% thời gian xử lý tín dụng trong 14 ca năm 2026",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/enterprises-got-serious-about-putting-ai-to-work-in-2026-14-deployments-that-prove-it"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.85,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Only three of the 14 cases appear, so the reader misses the largest cost figures.",
+            "fix": "Add one or two more, such as DoorDash's search costs cut by more than 98% at equal accuracy (outlet:p018) or Docusign's 90% lower processing cost on more than a million agreements a day (outlet:p024)."
+          },
+          {
+            "question": "why",
+            "problem": "The concrete operational problems that motivated the deployments are missing.",
+            "fix": "Briefly add the examples from outlet:p007: an engineer spending nearly an hour finding a part drawing, and bank staff sifting through long credit files."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "00b159c8be82b35a602de86b3703acd56aece92b8391782f1dc6a6b930f2bfa8",
+        "scored_at": "2026-12-08T13:07:12.129384+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "73ac8aa766c25f6d22df",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e271acd1195a886dc66c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "85fc31e855ff47713be7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "top",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/08/2026/scrutiny-of-nvidia-intensifies-from-all-sides",
+      "key_points": [
+        "A newly released transcript showed Nvidia's general counsel appeared to repeatedly contradict CEO Jensen Huang's congressional testimony.",
+        "An Nvidia investor sued the company's board, arguing it breached its duties by reinstating Huang.",
+        "Semafor first reported that Nvidia was mulling delaying an already-postponed quarterly filing to address internal-controls concerns.",
+        "Citi cut its Nvidia price target by 20%."
+      ],
+      "same_event_coverage_ids": [
+        "1c5a6fec25ce1e777a95",
+        "7a1e029d75633d992d5b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia and Jensen Huang",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "067f96a5b27e4c9a74b8",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/08/2026/ai-drives-booming-east-asian-exports-despite-analysts-warnings-that-a-cooling-looms",
+      "key_points": [
+        "China's exports jumped by almost a third last month compared with a year earlier, driven by semiconductors, data center servers and routers.",
+        "South Korea's exports passed $1 trillion for the year, the fourth country ever to reach that milestone.",
+        "The tech-heavy Nasdaq had its worst November in almost two decades."
+      ],
+      "same_event_coverage_ids": [
+        "2804d3cd40339f50b71c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "East Asian exports",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "4f9ef55b05c1f84c4491",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/08/2026/beijing-backed-a-global-ai-safety-framework-but-analysts-remain-skeptical-of-collaboration-with-washington",
+      "key_points": [
+        "Trung Quốc cho biết ủng hộ một khuôn khổ toàn cầu về an toàn AI, nhưng các nhà phân tích và giám đốc điều hành nghi ngờ Bắc Kinh có thể đạt thỏa thuận với Washington.",
+        "Nhà Trắng vẫn ngần ngại đặt giới hạn cho AI, với lập luận rằng mọi hạn chế sẽ có lợi cho Trung Quốc.",
+        "Dario Amodei, giám đốc điều hành của Anthropic, nói các công ty Mỹ không nên tạm dừng phát triển AI trừ khi các đối thủ Trung Quốc cũng dừng.",
+        "Chủ đề này nhiều khả năng được nêu trong cuộc gặp giữa lãnh đạo hai nước tuần tới, nhưng tiến triển có vẻ khó xảy ra. Bình luận viên đối ngoại hàng đầu của Financial Times viết rằng một quan chức Anh nhận xét Mỹ và Trung Quốc có chung lợi ích về sự sinh tồn của nhân loại, nhưng điều đó có thể chưa đủ để hai bên hợp tác."
+      ],
+      "same_event_coverage_ids": [
+        "dc322b41e8868e8f644b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "China and AI safety framework",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Dario Amodei"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trung Quốc ủng hộ khuôn khổ an toàn AI toàn cầu, nhưng giới phân tích hoài nghi khả năng thỏa hiệp với Mỹ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/08/2026/beijing-backed-a-global-ai-safety-framework-but-analysts-remain-skeptical-of-collaboration-with-washington"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "9cc2e0e8d3473aa0989710481ddef24caedd95f576154cd699bd4867ef145499",
+        "scored_at": "2026-12-08T13:07:12.129407+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "97c3fffc736522d00af3",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-08/macron-fears-biased-ai-bots-may-influence-french-election",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "77a167f14a5ea449aa07"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "32a70949230be9549477",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9cf7f05dc9eb86ccf533"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Microsoft",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "9cd2986684464d60be7a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-08/nvidia-lawyer-testimony-counters-huang-s-memory-failures-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "84bd5fbc86b37db271b4"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "98f6b37d8224c59bd761",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "key_points": [
+        "Lập trình viên Mikael thử Qwen4 35B A3B (mô hình chạy trên máy cá nhân, 35 tỷ tham số) so với GPT Terra 6.1 do Copilot chọn, trên một tác vụ thật ở chỗ làm gồm cả giao diện và máy chủ. Khi lập kế hoạch, Qwen4 mất 4 phút 30 giây còn GPT mất 5 phút, và kế hoạch của Qwen4 gần bằng GPT nhưng thiếu một số phần bảo mật.",
+        "Tác giả nói dân lập trình muốn chạy cục bộ vì lo quyền riêng tư và giá token đang được trợ giá, còn ông thấy mô hình đắt hơn không cải thiện kết quả của mình. Theo ông, Qwen4 không kém ở viết mã mà kém ở đoán phần yêu cầu còn thiếu, nên phải sửa nhiều hơn.",
+        "Khi triển khai, Qwen4 mất 89 phút và 10 lần sửa, còn GPT mất 58 phút và 4 lần sửa. Copilot Review báo 2 lỗi bảo mật ở mã Qwen4 vì kế hoạch bỏ sót chúng, không lỗi nào ở mã GPT, nhưng công cụ này chạy trên GPT nên có thể thiên lệch.",
+        "Ông trả lời 'có, nhưng': trong quy trình của mình có thể thay GPT bằng Qwen4 nếu viết yêu cầu đầy đủ hơn, và đề xuất GPT lập kế hoạch, Qwen4 triển khai, mà ông cho là có thể giảm 80% chi tiêu token."
+      ],
+      "same_event_coverage_ids": [
+        "d99eaa7d615c3a4646b2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Local LLM development with Qwen4",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Một lập trình viên thử Qwen4 chạy cục bộ: triển khai mất 89 phút, GPT chỉ 58 phút, nhưng chi phí GPT khoảng 2 USD",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told that Qwen4 is 'free' only because it ran on a $6000 laptop, so the cost comparison in the headline is one-sided.",
+            "fix": "Add that the local run was 'free' only if you ignore the $6000 laptop it needed (outlet:p032)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The author's stated preference is missing: he would gladly pay $2 to save 30 minutes a day.",
+            "fix": "Add that, cost aside, he would pay the $2 for the time saved, and that the question was only whether replacement is possible (outlet:p033)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The 80% saving is presented as his firm estimate. The source frames it as the reader's excited reaction and ties its importance to a future rise in token prices.",
+            "fix": "Soften it to 'could cut token spend by about 80%', and add that this would matter once token prices rise (outlet:p036)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "c504dd1246fba858069127aebf514f1c5156f229f401338d1991202c0e3f03b8",
+        "scored_at": "2026-12-08T13:08:59.529676+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "cff1e90886ec8d02e0f2",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-08/o-hanley-ai-investment-should-go-beyond-infrastructure-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2069f95c676b073a176b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e84d7ab23838314e1f5a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "key_points": [
+        "The New York Times sued SpaceX for copyright infringement in a San Francisco federal court, claiming it unlawfully used Times articles to train and run Grok.",
+        "The lawsuit says Grok regurgitates or closely paraphrases Times content and includes examples of verbatim extracts.",
+        "The Times says SpaceX neither sought permission nor paid for the use of its content.",
+        "The suit follows the Times' earlier lawsuits against OpenAI, Microsoft and Perplexity."
+      ],
+      "same_event_coverage_ids": [
+        "ce11af0514e30dd93e16"
+      ],
+      "split_coverage_ids": [],
+      "subject": "New York Times v. SpaceX",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Elon Musk"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "c4d6317d007cf62f3387",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-08/china-targets-us-ai-lead-with-new-humanoid-robot-export-controls",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ea7470f31427085cc7ec"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8d2bce3764eb07437ea1",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/bofa-s-raedler-says-market-is-starting-to-sense-ai-boom-s-peak",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0f12e004059e67183828"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fc5913f7f1cd927b00fd",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "key_points": [
+        "Inco AI, startup ở Palo Alto do hai cựu sinh viên MIT lập khoảng sáu tháng trước, huy động 45 triệu USD vốn hạt giống do B Capital, E14 và Tectonic dẫn đầu. Công ty chạy khối lượng công việc AI của khách trên máy chủ riêng và tối ưu chúng như một dịch vụ.",
+        "TechCrunch cho biết tối ưu suy luận (chạy mô hình AI để ra câu trả lời) không có công thức chung, vì phụ thuộc thiết kế mô hình, chip và bộ nhớ. Inco dựa trên DFlash, khung mã nguồn mở của phòng lab Zhijian Liu ở UC San Diego, để tăng tốc speculative decoding (mô hình nhỏ đoán trước token, mô hình lớn kiểm tra), nói đã cải tiến thêm và dùng agent AI chỉnh cách phục vụ theo thời gian thực.",
+        "Inco nói với một khách hàng robot, công ty giúp đẩy thông lượng xử lý video từ vài trăm giờ mỗi tuần lên hơn một nghìn giờ mỗi ngày. Công ty tự nhận phục vụ khoảng 4 nghìn tỷ token mỗi ngày; CEO Liebenwein nói doanh thu định kỳ gần gấp đôi mỗi tháng từ tháng 8 nhưng không công bố doanh thu.",
+        "Ông đặt cược khách hàng sẽ coi trọng hiệu năng hơn sự tiện lợi của các hãng đám mây lớn, dù thừa nhận mở rộng tốn nhiều tiền máy chủ và chip."
+      ],
+      "same_event_coverage_ids": [
+        "fad44a66e945be2f62c0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Inco",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Inco AI huy động 45 triệu USD, dùng agent AI tối ưu suy luận; tự nhận xử lý 4 nghìn tỷ token mỗi ngày",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.45,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 10,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that Inco's research base is freely available, or that the CEO sees the moat as engineering expertise built up by serving customers.",
+            "fix": "Add that, since much of the research is open, Liebenwein expects accumulated engineering expertise to be the advantage (outlet:p012-p013)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn what the $45M will pay for.",
+            "fix": "Add that most of the money goes to expanding computing capacity and hiring engineers, while staying as asset-light as possible (outlet:p019)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The competition is missing, so Inco looks unique in this niche.",
+            "fix": "Mention that AutoInference and Asari AI pursue similar ideas, and that Fireworks AI and AWS offer automated optimization tools (outlet:p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "'Inco nói với một khách hàng robot' can be read as Inco speaking to a customer, rather than as a result Inco claims for one.",
+            "fix": "Rephrase as 'Inco cho biết, với một khách hàng robot, ...' (outlet:p008)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "9fd07652311fe32f68d34979d13b8a5d5925d1cac2167c3e20c8b27c27fbfb0c",
+        "scored_at": "2026-12-08T13:08:59.529719+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
     }
   ]
 }
