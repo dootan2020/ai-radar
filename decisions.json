@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T05:14:32.869071+00:00",
-  "input_generated_at": "2026-12-08T04:46:59Z",
+  "generated_at": "2026-12-08T07:11:17.831333+00:00",
+  "input_generated_at": "2026-12-08T06:47:16Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -210627,10 +210627,10 @@
       "use_original_title": false,
       "source_url": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
       "key_points": [
-        "Alibaba ra mắt HappyWan, mô hình tạo video AI thế hệ mới do ATH Multimodal Generation Lab phát triển, có thể tạo video dài tới 45 giây trong một lần chạy. Theo TechNode, các mô hình phổ biến thường chỉ tạo clip từ vài giây đến khoảng 15 giây.",
-        "TechNode cho rằng độ dài này giúp giảm việc phải tạo rồi ghép nhiều clip riêng lẻ.",
-        "Giá API chuẩn tính theo độ phân giải: 0,3 nhân dân tệ (0,045 USD) mỗi giây ở 480P, 0,6 nhân dân tệ ở 720P và 1,2 nhân dân tệ ở 1080P, nên video 45 giây ở 1080P tốn 54 nhân dân tệ (khoảng 8,1 USD). TechNode lưu ý chi phí thực tế của một dự án còn phụ thuộc số lần tạo, số lần chỉnh sửa và công đoạn hậu kỳ.",
-        "TechNode nhận định giá trị của các mô hình như HappyWan có thể nằm ở việc rút ngắn thời gian và chi phí làm bản nháp đầu tiên, chứ chưa chắc thay thế biên tập viên hay đội sản xuất truyền thống. Bài cũng cho rằng video dài hơn không tự động đồng nghĩa chất lượng hay khả năng kiểm soát tốt hơn."
+        "Alibaba ra mắt HappyWan, mô hình tạo video AI do ATH Multimodal Generation Lab phát triển, có thể tạo video dài tới 45 giây trong một lần chạy. TechNode cho biết các mô hình phổ biến thường chỉ tạo clip từ vài giây đến khoảng 15 giây.",
+        "TechNode cho biết trước đây người làm video dài thường phải tạo nhiều clip riêng rồi ghép lại, dễ khiến nhân vật không nhất quán và chuyển cảnh gượng. Theo TechNode, HappyWan hướng tới để mô hình tự xử lý một phần công việc này.",
+        "Theo Alibaba, HappyWan nhận tới 70 tư liệu tham chiếu mỗi lần (50 ảnh, 10 video, 10 file âm thanh), và cho sửa riêng từng đoạn theo mốc thời gian mà không phải tạo lại cả clip. API chuẩn tính 0,3 nhân dân tệ mỗi giây ở 480P, 0,6 ở 720P và 1,2 ở 1080P, nên video 45 giây ở 1080P tốn 54 nhân dân tệ (khoảng 8,1 USD), chưa tính số lần tạo lại, chỉnh sửa và hậu kỳ.",
+        "Alibaba thừa nhận vẫn còn chỗ cải thiện về nhất quán không gian và vị trí nhân vật giữa các cảnh, và khuyên dùng phác thảo bố cục làm tham chiếu để giảm lỗi. TechNode lưu ý hiệu năng với cảnh quay dài liên tục hoặc nhiều nhân vật chưa được xác lập, và video dài hơn không tự động có chất lượng hay khả năng kiểm soát tốt hơn."
       ],
       "same_event_coverage_ids": [
         "55f3e9e452d6b74a5370",
@@ -210645,7 +210645,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Alibaba ra mắt HappyWan tạo video AI dài tới 45 giây một lần, giá từ 0,3 nhân dân tệ mỗi giây",
+      "editorial_headline_vi": "Alibaba ra mắt HappyWan: tạo video AI tới 45 giây một lần, API từ 0,3 nhân dân tệ mỗi giây",
       "summary_sources": [
         {
           "id": "outlet",
@@ -210658,34 +210658,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.2,
+        "value": 8.9,
         "answers": {
           "what": 9,
-          "why": 8,
-          "notable": 8,
+          "why": 10,
+          "notable": 9,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "meaning",
+            "problem": "The reader gets only the limits. They do not learn the source's conclusion about what the model is useful for.",
+            "fix": "Add that the source sees HappyWan's value in cutting the time and cost of making a first draft, especially for small teams and independent creators, rather than in replacing editors or production teams (outlet:p016-p017)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's view of where AI video competition is heading is missing.",
+            "fix": "Add briefly that the next stage of competition may depend less on clip length and more on reducing manual correction and fitting into real production workflows (outlet:p022)."
+          },
+          {
             "question": "notable",
-            "problem": "Two of the headline upgrades are missing: multimodal references and localized editing.",
-            "fix": "Add that HappyWan accepts up to 70 references (50 images, 10 videos, 10 audio) per task (outlet:p007) and allows timestamp-based localized editing without regenerating the whole clip (outlet:p011)."
+            "problem": "Alibaba's claimed realism improvements are not mentioned.",
+            "fix": "Mention that Alibaba says it improved skin textures, material reflections, facial expressions and complex body movements to reduce the plastic look. Note that this still needs real-world testing (outlet:p009-p010)."
           },
           {
-            "question": "meaning",
-            "problem": "The reader does not learn that Alibaba itself acknowledges limits.",
-            "fix": "Add that Alibaba admits room for improvement in spatial consistency and character positioning between shots, and recommends rough composition sketches as references (outlet:p015)."
-          },
-          {
-            "question": "why",
-            "problem": "The problem that stitching created is not stated.",
-            "fix": "Note that stitching clips often caused inconsistent character appearance and awkward transitions (outlet:p006)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The performance limits in complex scenes are not mentioned.",
-            "fix": "Mention that its performance on long continuous shots and multi-character scenes is not yet established (outlet:p014)."
+            "question": "what",
+            "problem": "The model's lineage is omitted.",
+            "fix": "Note that HappyWan is an architectural upgrade based on Wan and HappyHorse (outlet:p001)."
           }
         ],
         "writer_boats": [
@@ -210693,8 +210693,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "b5112f20545fd084cea9e3a3615ae0e2a7b510ff06ccc49e5622312560d48248",
-        "scored_at": "2026-12-08T05:05:35.530202+00:00"
+        "prose_sha256": "32f0c81c2dcd32bded05b6b39f04880584889fc9878b193c4494d4c54c772957",
+        "scored_at": "2026-12-08T07:10:36.112682+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -210889,6 +210889,697 @@
         "3054e24567eb246d1af4"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "e8f1eb072945c94ed439",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A daily stock-market wrap. AI appears only as a background factor in index moves.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261208005700320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "af174a093f06263346fd"
+      ],
+      "split_coverage_ids": [
+        "2dc84ba32454530a1856"
+      ]
+    },
+    {
+      "id": "e09d1b7d258c37521410",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7ebf5a6b6583097d5c3c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d81e783ef858d17316af",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding/",
+      "key_points": [
+        "Kairos Materials raised nearly $100 million in a Pre-A round led by the Beijing Artificial Intelligence Fund and the Beijing New Materials Industry Fund.",
+        "Participants include funds affiliated with CICC, Sinovation Ventures, Oriza Holdings and GLP's Hidden Hill Capital.",
+        "Existing investors Monolith, Vision Plus Capital and Baidu Ventures also participated.",
+        "Kairos's Prophet model predicts atomic-level properties, and its Creator model explores new crystal structures.",
+        "Kairos has a joint venture with Beijing Yiqing Holdings, and its Shanghai laboratory is operational."
+      ],
+      "same_event_coverage_ids": [
+        "0ce68b49c969c562525b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Kairos Materials",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "2604b0449bbd0d5a79ff",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/08/deepseek-takes-stake-in-shanghai-robotics-startup/",
+      "key_points": [
+        "Theo hồ sơ doanh nghiệp do The Beijing News dẫn lại, DeepSeek đã nắm khoảng 1,25% cổ phần của Wenyu Wali, startup robot có trụ sở ở Thượng Hải. Khoản đầu tư được ghi nhận trong vòng gọi vốn thiên thần hoàn tất ngày 3/12.",
+        "Wenyu Wali được thành lập ngày 31/8, với hoạt động đăng ký gồm phát triển robot thông minh và phần mềm AI. Khoản đầu tư diễn ra khi DeepSeek đang tuyển nhà nghiên cứu về trí tuệ hiện thân (AI điều khiển robot trong thế giới thật).",
+        "Một vị trí nghiên cứu đa phương thức gần đây bao gồm bộ mã hóa hình ảnh, tiền huấn luyện đa phương thức, đánh giá và robot. Ứng viên cần hiểu dữ liệu hiện thân, huấn luyện mô hình và điều khiển robot, với kinh nghiệm về trình diễn robot, bắt chuyển động, mô phỏng hoặc thử robot thật.",
+        "Báo cáo không công bố số tiền đầu tư hay sản phẩm cụ thể của startup."
+      ],
+      "same_event_coverage_ids": [
+        "23df272b4fcf0e8a2207"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek and Wenyu Wali",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DeepSeek nắm khoảng 1,25% cổ phần startup robot Wenyu Wali ở Thượng Hải, chưa rõ số tiền",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/08/deepseek-takes-stake-in-shanghai-robotics-startup/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "fff897becb8500057a7c146771c2a43bced97175add604ced061135c7ffe5929",
+        "scored_at": "2026-12-08T07:06:27.149131+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "718178cc1a4bb6bb0fb7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/08/minimax-open-sources-mflashkv-shifting-ai-inference-cache-from-hbm-to-ssds/",
+      "key_points": [
+        "MiniMax đã mở mã nguồn MFlashKV, thành phần hạ tầng mà mô hình M4 dùng để lưu dữ liệu suy luận ngữ cảnh dài trên SSD thay vì giữ toàn bộ cache trong bộ nhớ băng thông cao (HBM) đắt đỏ.",
+        "Hệ thống nhắm tới các phiên agent (trợ lý AI tự thực hiện chuỗi tác vụ) kéo dài, nơi lịch sử hội thoại có thể chiếm nhiều bộ nhớ của bộ tăng tốc và hạn chế số yêu cầu đồng thời.",
+        "Trong bài thử phát lại với 768 phiên đồng thời, cấu hình dùng SSD đạt 99,3% thông lượng của cấu hình toàn HBM, với thời gian đầu ra trung vị như nhau là 14,2 mili giây mỗi token.",
+        "MiniMax ước tính SSD có giá 1,25 USD mỗi gigabyte so với 220 USD của HBM, tức giảm khoảng 99,4% chi phí lưu trữ trên mỗi đơn vị. Bản triển khai theo giấy phép MIT và hỗ trợ cả bộ tăng tốc Nvidia lẫn nền tảng Ascend của Huawei."
+      ],
+      "same_event_coverage_ids": [
+        "1a6eed75742f005a0688"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MiniMax MFlashKV",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "MiniMax mở mã nguồn MFlashKV, lưu cache suy luận trên SSD đạt 99,3% thông lượng của HBM trong bài thử",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/08/minimax-open-sources-mflashkv-shifting-ai-inference-cache-from-hbm-to-ssds/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.25,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn how the SSD setup keeps up with HBM.",
+            "fix": "Add that the system picks the cache blocks it needs two model layers in advance and fetches them from SSD while computation continues (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Ascend support detail is thinner than in the source.",
+            "fix": "Mention direct SSD access through Ascend AIV and UDMA (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "c97b675b076300933f29c01cfd0c8692bf844ce63b4b84e6b74bd00392ab44db",
+        "scored_at": "2026-12-08T07:06:27.149182+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "eb8d0ce036d1b965d6ef",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261208004700315",
+      "key_points": [
+        "Bộ Quốc phòng Hàn Quốc cho biết hôm thứ Ba rằng nước này sẽ tăng sức mạnh quốc phòng bằng một sáng kiến xoay quanh AI, không gian và hệ thống tác chiến có người phối hợp với thiết bị không người lái. Sáng kiến được công bố tại cuộc họp chiến lược quốc phòng tương lai lần thứ hai.",
+        "Theo Yonhap, Seoul muốn hiện đại hóa quân đội trong bối cảnh xu hướng chiến trường thay đổi và số quân nhân tại ngũ giảm. Bộ cho biết mục tiêu là theo kịp môi trường chiến tranh đang biến đổi do drone và công nghệ mạng.",
+        "Quân đội dự kiến xây hệ thống chỉ huy và điều khiển dựa trên AI và đám mây, phát triển robot bốn chân, xe không người lái và nâng cấp tên lửa Hyunmoo cùng tên lửa siêu thanh. Trên biển sẽ có \"tàu sân bay drone\" có người-không người lái, còn trên không là máy bay chiến đấu phối hợp với drone tác chiến.",
+        "Bộ trưởng Quốc phòng Kang Shin-chul nói quân đội cần xây dựng cơ cấu lực lượng quanh AI và các hệ thống phối hợp có người-không người lái (MUM-T). Theo bộ, kế hoạch còn gồm nâng cấp vũ khí, thay vũ khí thông thường bằng tài sản tiên tiến và các nền tảng chi phí tương đối thấp như đạn lảng vảng dùng một lần và drone FPV."
+      ],
+      "same_event_coverage_ids": [
+        "d374c482b6f01be40664"
+      ],
+      "split_coverage_ids": [],
+      "subject": "South Korea defense ministry AI initiative",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Kang Shin-chul"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Hàn Quốc công bố kế hoạch xây sức mạnh quốc phòng quanh AI, không gian và hệ thống tác chiến có người-không người lái",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261208004700315"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 7,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The minister's call to overhaul acquisition and institutional frameworks so new technology arrives quickly is missing.",
+            "fix": "Add the second half of his quote and his call for close military-industry cooperation so technology becomes real capability in time (outlet:p005, outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The space and cyber pillars named in the headline get no specifics.",
+            "fix": "Mention the space-based communications and reconnaissance networks, cyber and electronic warfare (outlet:p007), and the satellite-based AI surveillance (outlet:p012)."
+          },
+          {
+            "question": "notable",
+            "problem": "The suicide-drone and air-defence parts are missing.",
+            "fix": "Add the faster mass production of suicide drones, including K-Lucas, and the multilayered integrated air defence against missiles and drones (outlet:p008, outlet:p013)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "a90433fa66c6c0ecb01e25e61c7f16698a33969e216450ae3b13f12fa7838767",
+        "scored_at": "2026-12-08T07:06:27.149216+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "6d914d35edbc7280c28c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/openai-microsoft-nvidia-back-initiative-to-make-ai-agents-work-together",
+      "key_points": [
+        "OpenAI, Microsoft, NVIDIA và Notion thúc đẩy sáng kiến Interoperable Context, nhằm xây dựng định dạng và giao thức chung để các tác nhân AI (chương trình AI tự làm việc thay người dùng) truy cập thông tin dùng chung. Các công ty mời thêm đơn vị khác vào nhóm làm việc để phát triển chuẩn chia sẻ ngữ cảnh giữa các hệ thống AI.",
+        "Analytics India Magazine cho biết khi tác nhân AI làm nhiều việc hơn, từ phát triển phần mềm đến marketing và chăm sóc khách hàng, việc đổi tác nhân có thể buộc người dùng làm lại chỉ dẫn, cơ sở kiến thức và quy trình đã xây. Các công ty nói sẽ dùng và mở rộng chuẩn sẵn có như MCP, AGENTS.md, Agent Skills và Agent Plugins, và cùng xây chuẩn mới ở chỗ chưa có.",
+        "Theo bài, nhóm kỹ sư có thể dùng một tác nhân lập trình mới đã tiếp cận sẵn chỉ dẫn về mã nguồn của họ. Các nhóm marketing và hỗ trợ khách hàng có thể dùng nhiều tác nhân nối với cùng một cơ sở kiến thức.",
+        "Tuy vậy, họ cho biết không phải thông tin nào cũng cần tương thích: lịch sử hội thoại, bộ nhớ và cá nhân hóa có thể vẫn riêng tư, và nhà cung cấp có thể cần bảo vệ thông tin mô hình, hệ thống độc quyền."
+      ],
+      "same_event_coverage_ids": [
+        "5f38135eab3b4c48a319",
+        "726e61abd7cbfa05e59d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Interoperable Context initiative",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI, Microsoft, NVIDIA và Notion lập nhóm làm chuẩn để các tác nhân AI dùng chung chỉ dẫn và dữ liệu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/openai-microsoft-nvidia-back-initiative-to-make-ai-agents-work-together"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told what the initiative is meant to change: more user control over the information agents access, and less dependence on individual AI platforms.",
+            "fix": "Add a sentence stating the broader goal from outlet:p017, and optionally the announcement line about customers being free to share information across the AI tools they choose (outlet:p009)."
+          },
+          {
+            "question": "why",
+            "problem": "The companies' own rationale, that individuals and organisations should be free to choose the best tool for the job, is missing. Only the switching-cost problem is given.",
+            "fix": "Add the companies' statement from outlet:p012 next to the switching-cost explanation."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "89faa07b37825c5844d4a4e26406062de2bf76d0dd7cf3e5d5c454cc810700cd",
+        "scored_at": "2026-12-08T07:08:08.283059+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "b8fd480fd9a94f4e51b2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; checker rejected claims; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "checker rejected claims",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4612e7ab150d5438692e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI and the Poincaré conjecture",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "da253181f16adeaea301",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://arxiv.org/abs/2612.10354",
+      "key_points": [
+        "The paper presents nanolize, which rewrites software repositories into compact, behavior-preserving implementations that cut coding-agent token cost.",
+        "Nanolize separates rewriting from verification, using frozen behavior checks built from tests and baseline outputs on the original repository.",
+        "It was evaluated on nine open-source repositories, including Detectron2."
+      ],
+      "same_event_coverage_ids": [
+        "e15d9706aa9fdea3f1e7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nanolize",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "9dccded95c260966da7b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.11222",
+      "key_points": [
+        "The paper presents Seoul Drive Model, a programmable driving world model that couples a city-scale traffic simulation with video generation.",
+        "An LLM server agent turns natural-language what-if requests into executable simulation programs."
+      ],
+      "same_event_coverage_ids": [
+        "6930cf6de03dac36016d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Seoul Drive Model",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "8adcfceea96b66015d4e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.11034",
+      "key_points": [
+        "Nhóm tác giả giới thiệu VibeShaping, một khung xử lý dựng lại cảnh 3D gồm nhiều vật thể từ một ảnh duy nhất, theo họ đạt cả độ giống hình ảnh lẫn độ hợp lý vật lý nhờ chỉnh hình học ngay trong cảnh.",
+        "Các tác giả mô tả một thế lưỡng nan: ưu tiên khớp với ảnh thì các vật thể xuyên vào nhau và mất ổn định, còn chỉ áp ràng buộc vật lý riêng lẻ thì hình dạng bị méo.",
+        "Quy trình gồm bốn mô-đun: xác định quan hệ phụ thuộc cấu trúc giữa các vật, tinh chỉnh hình dạng từ thô đến mịn để không va chạm, dựng lại để khôi phục cấu trúc, và một bước ổn định lưới 3D để cảnh sẵn sàng cho mô phỏng.",
+        "Các tác giả khẳng định thử nghiệm trên nhiều benchmark (bộ bài kiểm tra chuẩn) cho thấy độ chân thực về hình ảnh và vật lý vượt trội, nhưng phần tóm tắt không nêu con số hay đối thủ so sánh cụ thể."
+      ],
+      "same_event_coverage_ids": [
+        "3f91d2bf7c7447839939"
+      ],
+      "split_coverage_ids": [],
+      "subject": "VibeShaping",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "VibeShaping dựng cảnh 3D từ một ảnh, tránh vật thể xuyên nhau mà vẫn giữ hình dạng, theo nhóm tác giả",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.11034"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.7,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "c82a795e4f427fcb54f57c9064f43397bbd158bdbd820c0aedfd1ae9fe44a41f",
+        "scored_at": "2026-12-08T07:06:27.149280+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "7e44965ec26a7e3667d0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.10424",
+      "key_points": [
+        "Các tác giả giới thiệu ParaOmniAgent, một tác tử (chương trình AI tự thực hiện chuỗi bước) đa phương thức, chủ động khai thác hình và tiếng của video, đồng thời giao việc song song cho các tác tử phụ.",
+        "Theo các tác giả, hiểu video dài đòi hỏi tìm bằng chứng thưa thớt trong ngân sách ngữ cảnh hạn chế, trong khi nhiều tác tử video vẫn quét thô các khung hình ban đầu để xác định vùng cần xem. Các tác tử phụ chạy song song trong những ngữ cảnh riêng rồi chỉ trả về phát hiện ngắn bằng văn bản.",
+        "So với mô hình nền đầu-cuối, ParaOmniAgent đạt mức tăng tuyệt đối trung bình 8,3, 16,2, 5,8 và 12,4 điểm phần trăm, lần lượt trên các tác vụ VQA, TG, AVQA và L-AVQA, mà tổng số token dùng lại ít hơn, theo các tác giả.",
+        "Các tác giả khẳng định ParaOmniAgent đạt hiệu năng hàng đầu, vượt cả mô hình có tác tử lẫn mô hình tĩnh, nhưng đây là kết luận do chính nhóm tác giả đưa ra trong phần tóm tắt."
+      ],
+      "same_event_coverage_ids": [
+        "03d9f5014962f97dcd4f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ParaOmniAgent",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "ParaOmniAgent giao việc song song cho tác tử phụ khi xem video dài, tăng 5,8 đến 16,2 điểm phần trăm so với mô hình đầu-cuối",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.10424"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is not told that the SubAgent tool, which runs subtasks in isolated contexts, is designed to ease the context-memory bottleneck. The reader also misses the core trade-off between temporal coverage and sampling density.",
+            "fix": "State that the sub-agents run in isolated contexts to relieve the context-memory bottleneck, and that the agent adjusts sampling density and spatial resolution to reasoning needs, addressing the coverage-versus-density trade-off (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The training approach is missing. The source credits joint optimization of the main agent and sub-agents, via mixed agentic SFT plus JMS-GSPO without auxiliary subtask rewards.",
+            "fix": "Add one sentence on the training: mixed agentic supervised fine-tuning plus JMS-GSPO, which passes trajectory-level advantages from the main agent to train orchestration and sub-agent perception together without auxiliary subtask rewards (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "87a3001ee53ceede899ec4b3882b439e0c38468d997d619cbdc8c13135cedeaa",
+        "scored_at": "2026-12-08T07:06:27.149304+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "27d3f745f51e0b5fd905",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.10365",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f3a2758ac1ba28444c99"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Omni-H3-AV",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "0633613088e0edba5428",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.10531",
+      "key_points": [
+        "On PisaBench, objects generated by Wan2.2-I2V-A14B take a median of 1.60 s to fall half of the real drop, against 0.23 s in real videos.",
+        "Five open-source image-to-video models show three further failures: Inertia (ignoring opposite prompts), Confabulation (inventing hands or objects) and Entanglement (coupling camera and object motion).",
+        "The authors attribute these failures to one missing decision: no component explicitly decides which object moves and where it goes.",
+        "MoPlan's first stage predicts a motion plan, the displacement of every first-frame object over four seconds in first-frame coordinates without camera motion.",
+        "The first stage learns from measured real motion, simulated motion and counterfactual pairs in which only the text decides which object moves.",
+        "The second stage fine-tunes a video generator to follow the measured motion plans."
+      ],
+      "same_event_coverage_ids": [
+        "8e7df4a17318d2352e7d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MoPlan motion planning for image-to-video generation",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
     }
   ]
 }
