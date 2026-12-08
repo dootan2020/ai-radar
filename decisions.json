@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T21:19:33.047709+00:00",
-  "input_generated_at": "2026-12-08T20:46:27Z",
+  "generated_at": "2026-12-08T23:12:40.375086+00:00",
+  "input_generated_at": "2026-12-08T22:46:43Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -215531,10 +215531,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
       "key_points": [
-        "Canva ra mắt Cora, một agent AI (phần mềm AI tự thực hiện nhiều bước) tạo bài thuyết trình, tài liệu, bảng tính, website, bài mạng xã hội và video ngay trong nền tảng của hãng, và cho phép chỉnh kết quả bằng lời nhắc hoặc trong trình chỉnh sửa của Canva. Cora thay thế trợ lý AI mà Canva tung ra hồi tháng 4.",
-        "Canva nay dùng một agent duy nhất chạy trên toàn nền tảng, thay vì các agent phụ kém hiệu quả hơn.",
-        "Trong ví dụ do Canva chia sẻ, Cora biến các bài đăng mạng xã hội thành bản thuyết trình bảy trang. Chỉ từ một lời nhắc, Cora cũng tạo nhiều thiết kế như poster, bài LinkedIn, bảng tính và bài Instagram.",
-        "Theo Cameron Adams, đồng sáng lập kiêm giám đốc sản phẩm của Canva, Cora nắm được thương hiệu, hình ảnh, mẫu, âm thanh và phông chữ nên giữ được sự đồng bộ giữa các loại tài liệu. Theo bài báo, Cora rẻ hơn hơn 90 phần trăm để Canva vận hành so với trợ lý hồi tháng 4, và Canva dự định mở rộng phạm vi cung cấp dần."
+        "Canva ra mắt Cora, một agent AI (phần mềm tự thực hiện chuỗi tác vụ) tạo thuyết trình, tài liệu, bảng tính, website, bài đăng mạng xã hội và video trên nền tảng của hãng, thay cho trợ lý AI ra mắt hồi tháng 4. Cora đang được triển khai cho người dùng miễn phí và trả phí tại Mỹ, Canada, Anh, Úc và New Zealand.",
+        "The Verge cho biết Canva tạm dừng triển khai bản cập nhật tháng 4 ngay sau đó vì lo ngại chi phí và tải máy chủ, và nay làm Cora thành một agent duy nhất thay vì các agent phụ kém hiệu quả hơn. Theo The Verge, Cora rẻ hơn hơn 90 phần trăm để Canva vận hành so với trợ lý ra mắt tháng 4.",
+        "Trong các ví dụ do Canva chia sẻ, Cora biến bài đăng mạng xã hội thành bản thuyết trình bảy trang và tạo nhiều thiết kế từ một lời nhắc, gồm poster, bài LinkedIn và bài Instagram. Canva cho biết Cora làm theo chỉ dẫn nhiều bước tốt hơn và có thể thiết kế ngầm khi người dùng rời máy tính.",
+        "Canva cho biết sẽ mở rộng phạm vi của Cora theo thời gian, ngoài năm quốc gia hiện nay."
       ],
       "same_event_coverage_ids": [
         "ac312765632186811f46"
@@ -215550,7 +215550,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Canva ra mắt Cora, trợ lý AI thiết kế thay bản tháng 4 và rẻ hơn hơn 90% để vận hành",
+      "editorial_headline_vi": "Canva ra mắt Cora, agent AI thay trợ lý tháng 4, tạo thiết kế trên cả nền tảng và rẻ hơn hơn 90% để vận hành",
       "summary_sources": [
         {
           "id": "outlet",
@@ -215563,34 +215563,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.85,
+        "value": 8.55,
         "answers": {
-          "what": 10,
-          "why": 6,
+          "what": 9,
+          "why": 9,
           "notable": 8,
-          "meaning": 5
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader does not learn why the April assistant was replaced.",
-            "fix": "State that Canva paused the April assistant's rollout over cost and server-load concerns (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Availability is vague.",
-            "fix": "Say Cora is rolling out to free and paid users in the US, Canada, the UK, Australia and New Zealand, with expansion planned (outlet:p008)."
-          },
-          {
             "question": "notable",
-            "problem": "Two distinctive features are missing.",
-            "fix": "Mention that Cora suggests templates as users type, with creators paid through the 'fund for human creativity', and that it can work in the background (outlet:p006, outlet:p007)."
+            "problem": "The reader does not learn that Cora builds designs from individual elements that can be edited in Canva's editor, or that it suggests templates whose creators Canva pays through its fund for human creativity.",
+            "fix": "Add a sentence that Cora's designs can be edited element by element (colours, fonts, graphics) and that Canva pays creators when Cora uses their templates (outlet:p006, outlet:p007)."
           },
           {
             "question": "meaning",
-            "problem": "The launch lacks context.",
-            "fix": "Note that it comes weeks after Canva's first in-house image model, Craft, and its vision-language model, Brush (outlet:p008)."
+            "problem": "Canva's stated benefit, that Cora keeps design consistent across docs, websites and presentations because it understands brand, templates and fonts, is missing. So is the context of the Craft and Brush models.",
+            "fix": "Mention Cameron Adams's point that Cora keeps design consistent across formats (outlet:p005), and optionally that it follows Canva's in-house models Craft and Brush (outlet:p008)."
           }
         ],
         "writer_boats": [
@@ -215598,8 +215588,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "508873d83a54870f3426cc1c44f5bedb24f3f769eb100093a13fef5de4d7cf93",
-        "scored_at": "2026-12-08T19:11:13.696646+00:00"
+        "prose_sha256": "a1e346572b36ec0d9736cf9a7fecbec3ce525ab3ee5854227255f568713fb1e6",
+        "scored_at": "2026-12-08T23:12:40.368206+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -215958,10 +215948,10 @@
       "use_original_title": false,
       "source_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "key_points": [
-        "Niantic Spatial, công ty tách ra từ Niantic (hãng làm Pokémon Go), giới thiệu Vega, mô hình AI biến ảnh và dữ liệu cảm biến thành bản đồ 3D của thế giới thực. Công ty nói Vega giúp máy móc định hướng ngoài đời thực và dựng cảnh từ một phút video 360 độ nhanh hơn khoảng 25 lần hệ thống trước.",
-        "Các mô hình thế giới tạo sinh (AI học từ video bằng cách đoán khung hình kế tiếp) dễ bị ảo giác, còn MIT Technology Review cho biết Vega được thiết kế để giải bài toán đó bằng dữ liệu thật. Ông Dave Citron, giám đốc sản phẩm của Niantic Spatial, nói bản đồ này không phải thứ AI tưởng tượng ra mà là thực tế mặt đất của thế giới vật lý.",
-        "Với Vega, một nhà máy chỉ cần quay đi bộ bằng camera 360 độ thông thường để có bản dựng sau vài phút, thay vì nhiều tháng quét lidar. Trong thí điểm với hãng robot Flexion, Niantic Spatial cho biết mô hình điều hướng học từ dữ liệu của họ thành công 98%, so với 94% khi học từ dữ liệu tổng hợp.",
-        "Ông Neil Barbour, nhà phân tích của S&P Global, cho rằng AI còn thiếu dữ liệu thời gian thực về thế giới thật và Vega giống một bản sao số cập nhật liên tục, có những lớp dữ liệu trước đây chưa có."
+        "Niantic Spatial, công ty tách ra từ hãng làm Pokémon Go, giới thiệu Vega, mô hình AI biến ảnh và dữ liệu cảm biến thành bản đồ 3D chính xác của thế giới thực nhanh hơn nhiều so với trước đây; công ty nói mô hình sẽ giúp máy móc định hướng. Vega hiện dành cho khách dùng sớm qua API và sẽ mở rộng hơn vào tháng 1, trong nhóm dùng sớm có chính phủ Singapore và thành phố Rancho Cordova ở California.",
+        "MIT Technology Review cho biết các mô hình thế giới tạo sinh học từ video dễ bị ảo giác, trong khi robot hình người sau này cần biết chính xác vật ở đâu chứ không phải vật có thể ở đâu. Ông Dave Citron, giám đốc sản phẩm của Niantic Spatial, nói bản đồ của Vega không phải điều AI tưởng tượng mà là thực tế mặt đất của thế giới vật lý.",
+        "Trong thử nghiệm với hãng robot Flexion, Niantic Spatial nói mô hình điều hướng huấn luyện bằng dữ liệu của họ thành công 98% số lần, so với 94% khi huấn luyện bằng dữ liệu tổng hợp.",
+        "Niantic Spatial chào Vega cho các hãng robot để huấn luyện trong mô phỏng dựng từ bản đồ và định hướng không cần GPS, và bài báo nói đây có thể là một cách thu hẹp khoảng cách giữa mô phỏng và thực tế."
       ],
       "same_event_coverage_ids": [
         "0da822c27ae1ae885410"
@@ -215975,7 +215965,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Niantic Spatial ra mắt Vega, AI dựng bản đồ 3D thật từ video 360 độ trong vài phút, nhanh gấp khoảng 25 lần theo hãng",
+      "editorial_headline_vi": "Niantic Spatial ra mắt Vega, AI dựng bản đồ 3D thật nhanh hơn trước; thử nghiệm với robot Flexion đạt 98% thành công",
       "summary_sources": [
         {
           "id": "outlet",
@@ -215988,34 +215978,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.5,
+        "value": 8.15,
         "answers": {
-          "what": 9,
-          "why": 8,
-          "notable": 9,
+          "what": 10,
+          "why": 9,
+          "notable": 6,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn that Vega is available now or who can get it.",
-            "fix": "Add that Vega is available to early-access customers through an API and will roll out more widely in January, with the Singapore government and Rancho Cordova among early users (outlet:p011)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The Flexion figure has no context, so the reader cannot tell what the 98% shows.",
-            "fix": "Frame it as an approach to the robotics 'sim-to-real gap' and mention GPS-free robot navigation (outlet:p007, outlet:p008)."
-          },
-          {
-            "question": "why",
-            "problem": "The reason exact maps matter for machines is missing.",
-            "fix": "Add that robots need to know exactly where things are, not where they plausibly might be (outlet:p002)."
+            "question": "notable",
+            "problem": "The headline says Vega is faster but the text never says by how much, so the reader cannot judge the speed claim.",
+            "fix": "Add that a site walk-through from a 360-degree camera is reconstructed in minutes instead of months of lidar scanning, that Vega is about 25 times faster than the previous system, and that San Francisco was built over a weekend (outlet:p004, outlet:p005)."
           },
           {
             "question": "notable",
-            "problem": "Two concrete capabilities are left out.",
-            "fix": "Mention plain-text search of scans (e.g. 'fire extinguisher') and photo localization to within 17 cm on average (outlet:p004, outlet:p005)."
+            "problem": "The 17 cm average photo-localisation accuracy and the plain-text search of scans are missing.",
+            "fix": "Mention 17 cm average accuracy even across weather, angles or years, and plain-text search such as 'fire extinguisher' (outlet:p004, outlet:p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that Citron calls industrial infrastructure the most obvious use.",
+            "fix": "Add the uses at refineries, construction sites and data centres, and regular re-scans that show change over time (outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The headline credits the 98% to Vega itself, but the source says it was a navigation model trained on Niantic Spatial's data in a pilot.",
+            "fix": "Phrase it as a navigation model trained on Vega's data reaching 98% against 94% with synthetic data in the Flexion pilot (outlet:p008)."
           }
         ],
         "writer_boats": [
@@ -216023,8 +216013,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "34be6375f5a43d0b71848808af0161018e53a5fccffb43659963c7ab699cd7b2",
-        "scored_at": "2026-12-08T21:17:50.284995+00:00"
+        "prose_sha256": "a52cc54d6b879a7e1cc533ee43eef115b4549dcc5ae593a3fc30128f67661e69",
+        "scored_at": "2026-12-08T23:12:40.368246+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -216044,10 +216034,10 @@
       "use_original_title": false,
       "source_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "key_points": [
-        "Google giới thiệu Ask Advisor trong Google Analytics, một trải nghiệm hội thoại kiểu agentic (cách Google gọi) xây dựng bằng năng lực của Gemini, và mô tả nó là đối tác rà soát cuối năm. Google nói công cụ giúp rút ra những bài học và nhận định rõ ràng trước khi chốt kế hoạch 2027.",
-        "Người dùng đặt câu hỏi bằng lời thường, rồi hỏi tiếp để tìm hiểu thêm; Google nói Ask Advisor chẩn đoán sự thay đổi thay vì chỉ báo cáo.",
-        "Với kế hoạch năm tới, Google gợi ý hỏi cách tạo đối tượng hay đang có bao nhiêu luồng dữ liệu.",
-        "Ask Advisor mới ở bản beta và chỉ có cho thuộc tính Google Analytics dùng tiếng Anh, nên phạm vi dùng còn hạn chế; các khả năng trên là mô tả của Google."
+        "Google giới thiệu Ask Advisor trong Google Analytics, trải nghiệm hội thoại mà hãng gọi là agentic (có thể tự làm nhiều bước), xây bằng năng lực của Gemini. Công cụ hiện ở bản beta và chỉ có cho thuộc tính Google Analytics dùng tiếng Anh.",
+        "Google mô tả đây là đối tác rà soát cuối năm, giúp biết điều gì thực sự hiệu quả trong 2026 và vì sao, trước khi chốt kế hoạch 2027. Google nói Ask Advisor chẩn đoán sự thay đổi chứ không chỉ báo cáo số liệu, và người dùng có thể hỏi tiếp nhiều lần.",
+        "Với kế hoạch năm tới, Google gợi ý hỏi cách tạo đối tượng hoặc đang có bao nhiêu luồng dữ liệu.",
+        "Khả năng chẩn đoán nêu trên là lời mô tả của Google về công cụ còn ở bản beta. Hiện công cụ chỉ dùng được với thuộc tính tiếng Anh, và Google chỉ dẫn thêm mẹo đặt câu hỏi trong Help Center."
       ],
       "same_event_coverage_ids": [
         "de47604f8674c7aa12c8"
@@ -216061,7 +216051,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google Analytics ra Ask Advisor dùng Gemini: hỏi doanh thu 2026, vì sao chuyển đổi giảm; mới có bản beta tiếng Anh",
+      "editorial_headline_vi": "Google Analytics thêm Ask Advisor dùng Gemini để hỏi đáp và chẩn đoán số liệu 2026, mới có bản beta tiếng Anh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -216085,8 +216075,8 @@
         "findings": [
           {
             "question": "notable",
-            "problem": "The body never gives the concrete diagnostic example, so the reader does not see what 'diagnoses rather than reports' looks like in practice.",
-            "fix": "Add the sample questions: 2026 revenue by month, which age groups convert best, and why full-funnel conversion fell during Cyber Week and where shoppers dropped off (outlet:p002)."
+            "problem": "The reader does not see what 'diagnosing' means in practice, because the concrete analysis example is missing.",
+            "fix": "Add Google's example: ask for 2026 revenue by month and the best-converting age groups, then ask why full-funnel conversion fell during Cyber Week and where shoppers dropped off (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -216094,8 +216084,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "ce628b11abfb9e2496e458a03966318adba1f2e36ec346e1194e8d6e5a793528",
-        "scored_at": "2026-12-08T21:19:33.040868+00:00"
+        "prose_sha256": "37d264f3b42cd9f9042e380d1b88b6b630da9973affe2bbf5d4d69d1c27ff858",
+        "scored_at": "2026-12-08T23:12:40.368273+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -216344,10 +216334,10 @@
       "use_original_title": false,
       "source_url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "key_points": [
-        "Theo một bài blog, Donald Knuth có buổi giảng Giáng sinh thường niên mang tên “Claude and The Art of Computer Programming”, phần lớn là dòng thời gian các lần ông tiếp xúc với mô hình ngôn ngữ lớn (LLM, chương trình AI sinh văn bản). Tác giả cho biết phần đầu mang thái độ hoài nghi, gồm bản in lời trách riêng Knuth gửi Stephen Wolfram năm 2022 sau khi Wolfram nhờ ông sửa một chương trình MMIX do GPT tạo ra.",
-        "Tác giả kể Knuth thấy thế giới đổi khác từ tháng 12/2025, và ông cho xem trên máy chiếu số báo cáo lỗi về sách của mình tăng dần thành một đợt tăng vọt. Ông cũng trình chiếu những lần chatbot bịa thông tin, chẳng hạn Gemini khẳng định đã tìm thấy bản tiếng Tây Ban Nha của một cuốn sách mà Knuth biết chưa từng hoàn thành.",
-        "Theo tác giả, các báo cáo do LLM tạo ra về sau không chỉ nêu lỗi mà còn tự đưa lời giải cho những câu hỏi “nghiên cứu tương lai” ở cuối chương, dù không ai yêu cầu.",
-        "Đây chỉ là ghi chú và cảm nhận của một người viết blog, và trong phần bình luận, một người nói không quen thể loại pha nonfiction với fiction, người khác hỏi liệu toàn bộ có thật không."
+        "Theo một bài blog của người đi nghe, Donald Knuth, tác giả bộ sách The Art of Computer Programming (TAOCP), có buổi giảng Giáng sinh thường niên mang tên “Claude and The Art of Computer Programming”. Phần còn lại của buổi giảng là dòng thời gian các lần ông tiếp xúc với mô hình ngôn ngữ lớn (LLM, chương trình AI sinh văn bản), mở đầu bằng thái độ hoài nghi.",
+        "Việc nhận báo lỗi chỉ mở lại theo từng đợt, sau khi các lỗi đã gửi được xử lý và công bố.",
+        "Knuth chiếu cho khán giả xem các lần chatbot bịa thông tin, như Gemini khẳng định đã tìm thấy bản tiếng Tây Ban Nha của một cuốn sách mà ông biết chưa từng hoàn thành. Tác giả blog kể rằng sau đợt báo lỗi do AI gửi đầu tiên, các báo cáo của LLM không chỉ có lỗi mà còn kèm lời giải không ai yêu cầu cho những câu hỏi “nghiên cứu tương lai” ở cuối chương.",
+        "Tác giả blog, người thừa nhận chưa hiểu nhiều các bài giảng của Knuth, đặt câu hỏi mở là liệu Knuth, người viết TAOCP từ năm 1962 và chưa bắt đầu các tập năm đến bảy, có sống đến lúc hoàn thành bộ sách hay không."
       ],
       "same_event_coverage_ids": [
         "ae8ff3336f0d973d79b6"
@@ -216363,7 +216353,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Theo một blog, Knuth kể trong bài giảng Giáng sinh: báo cáo lỗi sách tăng vọt, LLM tự giải câu hỏi cuối chương",
+      "editorial_headline_vi": "Knuth tạm ngừng nhận báo lỗi sách vì không theo kịp, và nói suy nghĩ “không khó như ta tưởng”, theo một blog",
       "summary_sources": [
         {
           "id": "outlet",
@@ -216378,34 +216368,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 7.55,
         "answers": {
-          "what": 9,
+          "what": 7,
           "why": 9,
-          "notable": 9,
-          "meaning": 4
+          "notable": 8,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader never learns Knuth's own conclusion, which is the point of the lecture's arc from scepticism to being drawn in.",
-            "fix": "Add Knuth's quoted remarks from the notes: \"I can only conclude that thinking isn't as hard as we thought it was\" (p024), and that there has been a sea change since September and \"this is not the end of it\" (p027)."
-          },
-          {
-            "question": "why",
-            "problem": "The bug-report spike is not explicitly tied to AI, so a reader may not realise that the surge was LLM-generated errata.",
-            "fix": "Say that the spike was the \"first wave of AI-errata\" (p013), linking the December 2025 shift (p008) to LLM-submitted reports."
+            "problem": "Paragraph 2 says error reports will reopen only in batches, but the body never says Knuth called a moratorium, when he did it, or why. The headline alone carries this.",
+            "fix": "In the body, state that Knuth said he called a moratorium on errata at Thanksgiving because he would never be able to catch up, and that submissions will now open only in batches after earlier errata are processed and published (p029)."
           },
           {
             "question": "meaning",
-            "problem": "The blogger's framing, that Knuth has yet to start volumes five to seven and that his time to finish TAOCP is limited, is missing. That framing gives the story its stakes.",
-            "fix": "Briefly note that Knuth has worked on TAOCP since 1962 and has not started volumes 5–7, and that the blogger wonders whether he will finish it (p004, p017)."
+            "problem": "The body omits the forward-looking remarks: the 'thinking isn't as hard' line and the sea change since September. Both are presented in the source as rough notes, not verbatim quotes.",
+            "fix": "Add the conclusion 'thinking isn't as hard as we thought it was' (p024) and his remark about a sea change since September, with more coming (p027). Note that these come from an attendee's rough notes (p021), not an exact transcript."
           },
           {
-            "question": "notable",
-            "problem": "The hallucination examples are placed after the December 2025 shift, although the source places them earlier, as part of Knuth being drawn in by the models.",
-            "fix": "Put the Gemini hallucination with the earlier stage of Knuth's experiments with the models, before the December 2025 spike (p007, p008)."
+            "question": "what",
+            "problem": "The headline leads with a secondary point, the errata pause, rather than the main event: a Knuth lecture tracing how he went from LLM sceptic to being drawn in.",
+            "fix": "Lead the headline with Knuth's Christmas lecture 'Claude and The Art of Computer Programming' and his shift on LLMs (p005-p007, p013). The errata moratorium can be the secondary point."
+          },
+          {
+            "question": "what",
+            "problem": "The body says the lecture began in scepticism but gives no example, so readers don't see how sharp the turnaround was.",
+            "fix": "Mention the 2022 printout in which Knuth rebuked Stephen Wolfram for sending him a GPT-generated MMIX program to debug (p006)."
           }
         ],
         "writer_boats": [
@@ -216413,8 +216403,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "9d7e74be3c7442581964a7729a99395e892c602a6ebcfff779c684adbfb9fe79",
-        "scored_at": "2026-12-08T19:14:23.738168+00:00"
+        "prose_sha256": "65069eca766895288d9f22ed41a00f7c81ed70e7863baa817002cdcde6e51d4c",
+        "scored_at": "2026-12-08T23:12:40.368300+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -216728,10 +216718,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "key_points": [
-        "Startup Concept vừa ra mắt hôm thứ Ba với 18 triệu USD vốn hạt giống, do Andreessen Horowitz dẫn đầu vòng gọi vốn. Sản phẩm của hãng là Operator, một AI agent (phần mềm AI tự thực hiện công việc) được thiết kế để thay thế một nhân viên, và đã được triển khai ở một số startup giai đoạn đầu, nổi bật là công ty dữ liệu robot Mecka.",
-        "Theo cách nhìn của Concept, các agent doanh nghiệp hiện nay thất bại vì thiếu kỹ năng và bối cảnh để hiểu công ty. CEO TK Kong nói với TechCrunch rằng việc nắm sứ mệnh, mục tiêu và phạm vi vai trò trong doanh nghiệp là mắt xích còn thiếu của agent hiện nay.",
-        "Khác với các agent chạy ngay khi cài, Operator cần một quy trình onboarding (hướng dẫn nhập việc) đầy đủ như với nhân viên mới. Ông Kong cho biết người dùng giao cho nó sứ mệnh, bản mô tả công việc, công cụ và quyền truy cập, rồi nêu những thành quả mong muốn trong tuần đầu.",
-        "TechCrunch nhận xét rằng, như mọi sản phẩm agent doanh nghiệp, bằng chứng nằm ở hiệu quả Operator mang lại cho người dùng, dù hướng tiếp cận của Concept đáng chú ý và hãng có đủ vốn để thử nghiệm."
+        "Startup Concept ra mắt hôm thứ Ba với 18 triệu USD vốn hạt giống do Andreessen Horowitz dẫn đầu. Sản phẩm của công ty là Operator, một AI agent (phần mềm AI tự thực hiện công việc) được thiết kế để thay thế một nhân viên.",
+        "Theo cách nhìn của Concept, việc thiếu kỹ năng và bối cảnh để hiểu công ty là lý do các agent doanh nghiệp hiện nay thất bại. CEO TK Kong nói họ cho rằng đó là mắt xích còn thiếu lớn của các agent hiện nay.",
+        "Khác với agent cài đặt là chạy ngay, Operator cần onboarding đầy đủ như nhân viên mới: CEO TK Kong cho biết người dùng giao sứ mệnh, mô tả công việc, công cụ và quyền truy cập. Operator đã được triển khai ở một số startup giai đoạn đầu, nổi bật là công ty dữ liệu robot Mecka.",
+        "TechCrunch nhận xét rằng cách tiếp cận của Concept đáng chú ý, nhưng bằng chứng sẽ nằm ở hiệu quả Operator mang lại cho người dùng."
       ],
       "same_event_coverage_ids": [
         "9d2fcd87c9897ff29469"
@@ -216748,7 +216738,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Concept huy động 18 triệu USD, ra mắt AI agent Operator phải onboarding như nhân viên mới",
+      "editorial_headline_vi": "Concept huy động 18 triệu USD để mở rộng Operator, AI agent phải được onboarding như nhân viên mới",
       "summary_sources": [
         {
           "id": "outlet",
@@ -216761,24 +216751,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.05,
+        "value": 8.5,
         "answers": {
           "what": 9,
-          "why": 7,
-          "notable": 10,
-          "meaning": 10
+          "why": 8,
+          "notable": 8,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "why",
-            "problem": "The reader learns why agents fail, but not how Concept tries to fix it. The method, which is what makes the startup distinctive, is missing.",
-            "fix": "Add that Concept uses alignment training for 'corporate alignment' and pre-trained Operator with an emphasis on communication skills, with a harness built to catch subtle feedback and remember small details (p006, p008)."
+            "problem": "The reader is not told how Concept tries to fix the missing context: through corporate alignment, using alignment-training tools.",
+            "fix": "Add that Concept uses alignment training to give agents the skills and context to understand a company (outlet:p006)."
           },
           {
-            "question": "what",
-            "problem": "The stated purpose of the funding is missing.",
-            "fix": "Add that Concept's main goal with the new funding is to expand Operator's reach (p003)."
+            "question": "notable",
+            "problem": "The text leaves out what is technically different about Operator: communication-focused pre-training and a harness that picks up subtle feedback and small details.",
+            "fix": "Add one sentence on the communication-focused pre-training and the feedback-sensitive harness (outlet:p008)."
           }
         ],
         "writer_boats": [
@@ -216786,8 +216776,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "0384627f8f543e51042c7ea5da590ba474a257235acc729ab6754cc5587290f2",
-        "scored_at": "2026-12-08T21:10:52.803706+00:00"
+        "prose_sha256": "9a5b169f7dce195234566e6226f96c834f34eb41d7c3a3aa1504fc1ce9503139",
+        "scored_at": "2026-12-08T23:10:56.649878+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -217709,10 +217699,10 @@
       "use_original_title": false,
       "source_url": "https://github.com/erkamyaman/sleepytoken",
       "key_points": [
-        "Theo mô tả của dự án, sleepytoken do erKam Yaman làm sẽ đọc ghi chú và phiên làm việc của người dùng, chọn ý tưởng chưa làm rồi để các agent lập trình (phần mềm AI tự viết mã) xây qua đêm mà không hỏi lại. Mỗi ý tưởng được \"grill\": agent tự trả lời từng câu hỏi dựa trên ghi chú của người dùng để ra tệp SPEC.md trước khi xây.",
-        "Dự án nêu rằng các gói như Claude Pro/Max, ChatGPT Plus/Pro, Gemini, Cursor hay Copilot đều reset lượt dùng và phần còn dư sẽ mất, nên công cụ biến phần dư đó thành việc. Công cụ chạy các agent và đăng nhập sẵn có, không dùng API key riêng, nên theo dự án không tốn thêm nếu tính năng trả phí vượt mức đang tắt.",
-        "Trong đêm ví dụ của dự án, Claude chạm giới hạn lúc 02:14 sau khi lưu grok-adapter, Codex nhận tiếp và báo xong lúc 05:12. Báo cáo sáng của ví dụ đó ghi 2 việc xong, 1 việc đang làm, 14 lượt chạy và 3 lần chạm giới hạn.",
-        "Mỗi sáng người dùng nhận một báo cáo cho biết công cụ đã chọn gì và vì sao, việc nào xong và kết quả nằm ở đâu. Việc đọc ghi chú chạy trên máy người dùng, còn bản sửa cho kho mã được làm trên nhánh cục bộ và không bao giờ được đẩy lên."
+        "Theo mô tả của dự án sleepytoken do erKam Yaman làm, công cụ đọc ghi chú và phiên làm việc của người dùng, chọn ý tưởng chưa làm rồi để các agent lập trình (phần mềm AI tự viết mã) xây qua đêm. Mỗi ý tưởng được \"grill\": agent tự trả lời từng câu hỏi bằng chính ghi chú của người dùng để ra tệp SPEC.md, sau đó các agent xây song song.",
+        "Dự án nêu rằng các gói như Claude Pro và Max, ChatGPT Plus và Pro, Gemini, Cursor hay Copilot đều reset lượt dùng và phần còn dư sẽ mất, nên sleepytoken biến phần dư đó thành việc. Công cụ chạy các agent và đăng nhập sẵn có, không dùng API key riêng, nên theo dự án không tốn thêm nếu phí vượt mức đang tắt.",
+        "Trong đêm ví dụ của dự án, Claude chạm giới hạn lúc 02:14 sau khi lưu grok-adapter với 6 tệp thay đổi, Codex nhận tiếp và báo xong lúc 05:12 với 14 tệp thay đổi. Theo dự án, khi agent chạm giới hạn thì việc quay lại hàng đợi kèm ghi chú trong NOTES.md để agent khác làm tiếp, còn agent cũ quay lại khi cửa sổ reset nếu trước giờ thức dậy.",
+        "Theo dự án, bản sửa cho kho mã được làm trên nhánh cục bộ và không đẩy lên, còn trước khi ý tưởng tới agent chọn việc, khóa, mật khẩu và email bị thay bằng [redacted] và chỉ có đoạn trích ngắn được gửi đi."
       ],
       "same_event_coverage_ids": [
         "d98fdeac7f23d26da548"
@@ -217726,7 +217716,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "sleepytoken cho agent lập trình dùng nốt lượt thuê bao còn dư để tự xây ý tưởng qua đêm, theo mô tả của tác giả",
+      "editorial_headline_vi": "sleepytoken cho agent AI dùng nốt lượt thuê bao còn dư để tự xây ý tưởng qua đêm, theo mô tả của dự án",
       "summary_sources": [
         {
           "id": "outlet",
@@ -217741,34 +217731,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.95,
+        "value": 9.7,
         "answers": {
           "what": 10,
           "why": 10,
-          "notable": 8,
-          "meaning": 7
+          "notable": 10,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "'Việc đọc ghi chú chạy trên máy người dùng' can read as no data leaving the machine. The source says short snippets are sent to the picking agent after redaction.",
-            "fix": "Add that before ideas go to the picking agent, keys, tokens, passwords and email addresses are replaced with [redacted] and only short snippets are sent (outlet:p062, outlet:p063)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader does not learn how the handoff works: agents run in parallel, and when one hits its limit the next takes over from NOTES.md.",
-            "fix": "Say that agents work in parallel, a stopped agent's task returns to the queue with its notes in NOTES.md for another agent, and the agent returns when its window resets (outlet:p006, outlet:p053)."
-          },
-          {
-            "question": "notable",
-            "problem": "The text does not say which agents it runs or how much access they get.",
-            "fix": "Mention that every agent CLI on PATH runs headless, with permissions such as Gemini in yolo mode and git push blocked for Claude Code and Copilot (outlet:p042-p051)."
+            "problem": "Readers do not learn that the output arrives as a single morning report saying what was picked, why, what got done and where.",
+            "fix": "Add the morning REPORT.md described in p007 and p069."
           },
           {
             "question": "meaning",
-            "problem": "The text leaves out that output need not be code and that nothing is ever posted or sent for the user.",
-            "fix": "Add that posts, docs or demo videos end up as files in the task folder and nothing is posted or sent for the user (outlet:p035)."
+            "problem": "The safety point that nothing is ever posted or sent on the user's behalf is missing.",
+            "fix": "Add the statement from p035 that non-code output, such as posts or videos, stays as files and is never posted."
           }
         ],
         "writer_boats": [
@@ -217776,8 +217756,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "1deb745b6901d977290261ece3664a84bc0c764b76b1b0e644bfac37eb4fef39",
-        "scored_at": "2026-12-08T21:13:21.486827+00:00"
+        "prose_sha256": "ca838453c1a3da4310ec3c1b6dad647a626543f54c8548687dd54e58a60f4d6c",
+        "scored_at": "2026-12-08T23:10:56.650104+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -218125,6 +218105,703 @@
       "writer_models": [
         "sonnet"
       ]
+    },
+    {
+      "id": "a541966ecc3032087e4e",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1216cbdc0a573e3258a6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8f8838da31a89253606b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/08/2026/microsoft-urges-lawmaker-action-to-prevent-ai-catastrophe",
+      "key_points": [
+        "Chủ tịch Microsoft Brad Smith cảnh báo hôm thứ Ba rằng Mỹ đang tiến tới một “thảm họa” AI nếu các nhà lập pháp và doanh nghiệp không khẩn trương hành động để công nghệ này luôn nằm dưới sự kiểm soát của con người.",
+        "Trong bài đăng trên blog, ông Smith nói các tiến bộ về mật mã (kỹ thuật mã hóa dữ liệu) của các hãng AI đe dọa tài khoản ngân hàng, lưới điện, nguồn cấp nước và chuỗi cung ứng thực phẩm.",
+        "Phóng viên Ashley Gold của Semafor nhận định Microsoft, nhà đầu tư lớn vào cả OpenAI lẫn Anthropic, đang tự định vị là điểm trung dung an toàn trong thảo luận chính sách AI và muốn định hình cuộc tranh luận trước khi Quốc hội khóa tới họp. Theo Ashley Gold, câu hỏi thực sự là liệu con đường trung dung ấy có đủ nghị sĩ sẵn sàng đi theo vào năm tới hay không."
+      ],
+      "same_event_coverage_ids": [
+        "32aa1b9fe7d2ded7ba88"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Microsoft",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Brad Smith"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Chủ tịch Microsoft cảnh báo Mỹ đối mặt “thảm họa” AI nếu giới lập pháp và doanh nghiệp không sớm hành động",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/08/2026/microsoft-urges-lawmaker-action-to-prevent-ai-catastrophe"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "227fd866340da02c6699b50d5098a0306e3679afe29277872dc7a20fea0aec58",
+        "scored_at": "2026-12-08T23:05:27.341196+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "34057c599ff23d4fbd9b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://fedscoop.com/does-ai-agents-need-a-shared-scientific-learning-system/",
+      "key_points": [
+        "Trong bài quan điểm, tác giả Gleb Tsipursky cho rằng mạng lưới tác tử AI (chương trình AI tự làm chuỗi việc) mà Bộ Năng lượng Mỹ đang lập cho các phòng thí nghiệm quốc gia cần một hệ thống học chung. Tuần trước DOE công bố tối đa 20 triệu USD cho hợp tác nghiên cứu củng cố nền tảng Genesis Mission.",
+        "Tác giả hình dung hai phòng thí nghiệm: nhóm thứ nhất thấy tác tử xử lý sai một số giả định khi dịch bài báo thành mã và lập quy trình kiểm tra, nhóm thứ hai gặp lỗi tương tự nhiều tháng sau mà không hay biết.",
+        "Theo tác giả, mỗi quy trình dùng lại cần ghi rõ bài toán, đầu vào, môi trường đã đánh giá, cách bắt lỗi và lúc nào người làm phải can thiệp. Chẳng hạn tác tử lấy tham số thí nghiệm từ tài liệu để chuẩn bị mô phỏng có thể chạy tốt với một họ vật liệu quen thuộc nhưng kém khi tài liệu theo quy ước khác.",
+        "Tác giả bài quan điểm cho rằng các cơ quan liên bang nên kỳ vọng nền tảng AI tích lũy tri thức làm việc tốt hơn, chứ không chỉ cấp quyền dùng hệ thống mạnh hơn, và DOE có cơ hội làm mẫu ở quy mô quốc gia. Tác giả cũng cảnh báo rằng nếu không thay đổi cách khuyến khích, các nhà khoa học giỏi nhất có thể đóng góp ít cho thư viện chung."
+      ],
+      "same_event_coverage_ids": [
+        "f0e50bc5e3bbea1a0fd1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DOE Genesis Mission AI agents",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Dario Gil"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả bài quan điểm: tác tử AI của DOE cần hệ thống học chung để các phòng thí nghiệm khỏi lặp lại sai sót",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "fedscoop",
+          "url": "https://fedscoop.com/does-ai-agents-need-a-shared-scientific-learning-system/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.5,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn how the author would judge success: by measuring how knowledge travels between labs instead of counting agents added.",
+            "fix": "Add the proposed measures: workflows independently validated by a second group, time saved through reuse, and the share of reported issues that lead to updated tests or documentation (outlet:p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The concrete proposals for maintaining the library are missing.",
+            "fix": "Mention the shared evaluation record for each workflow, based on the NIST profile (outlet:p007), and the named owner, version, last validation date and failure reporting for each agent (outlet:p009)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told that DOE has already taken a first step, so the proposal reads as if it starts from nothing.",
+            "fix": "Note that DOE released Genesis Agent Skills in October as reusable resources, and that the author wants this extended to carry practical expertise (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The risk of over-trust is missing.",
+            "fix": "Add that a library showing impressive outputs without validation evidence invites researchers to trust unfamiliar systems too much (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "3a692d02f86e70a9fa8083d942163154c3d407d0cd8e56f9b74e916cb847c15a",
+        "scored_at": "2026-12-08T23:05:27.341265+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "5d289432e4950ce999bd",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-08/ai-shakes-the-technology-protecting-the-world-s-secrets-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "bf1a08ec12d9131b99cb"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "cb4edde44b0a6d16853c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "General crypto show with several unrelated segments. AI is only one topic among them.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-crypto-12-7-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7770f76529d836a45bb6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "aa09e4830182a400b834",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "AWS blog case study about Odyssey migrating its inference from H100 to B200.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "501bb919ed13fadb22cc"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "dbbca72cae11f6bb20b8",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier; event or original publication is older than seven days",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier",
+        "event or original publication is older than seven days"
+      ],
+      "use_original_title": false,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "key_points": [
+        "Amazon cho biết ngày 20/11/2026 hãng ra API đồng bộ của Amazon Transcribe tên TranscribeAudio: gửi trọn một tệp âm thanh trong một yêu cầu và nhận toàn bộ bản chép lời trong một phản hồi, trong vài giây. Trước đó dịch vụ chỉ có chép lời theo lô (tải lên Amazon S3, tạo công việc rồi chờ) và chép lời trực tiếp (giữ kết nối, gửi âm thanh từng đoạn).",
+        "Theo Amazon, API mới lấp khoảng trống giữa hai cách cũ cho ứng dụng tương tác đã có sẵn cả tệp, như thư thoại hay ghi âm cuộc gọi cần có chữ ngay khi người dùng đang chờ.",
+        "Theo Amazon, API nhận âm thanh từ 0,5 giây đến 1 giờ, tối đa 25 MB gửi trực tiếp hoặc 500 MB từ S3, hỗ trợ 11 ngôn ngữ. Tệp dài hơn 1 giờ hoặc xử lý hàng loạt vẫn nên dùng chép lời theo lô, còn ứng dụng phải phản ứng khi người dùng đang nói, như ngắt lời, nên dùng chép lời trực tiếp.",
+        "Để chính xác nhất, Amazon khuyên dùng định dạng không nén như FLAC hoặc WAV PCM 16-bit khi có thể."
+      ],
+      "same_event_coverage_ids": [
+        "e5eded17a459c127fefa"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Amazon Transcribe",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Amazon ra API đồng bộ TranscribeAudio: gửi tệp âm thanh tới 1 giờ, nhận bản chép lời trong vài giây",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "amazon",
+          "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.45,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "định dạng không nén như FLAC",
+            "explanation": "The source recommends 'lossless formats such as FLAC or 16-bit PCM WAV' (outlet:p037). 'Không nén' means uncompressed, but FLAC is a compressed lossless format. The correct term is 'không mất dữ liệu' (lossless)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that the existing Transcribe features work in a single synchronous request.",
+            "fix": "List the main supported features: word-level timestamps, speaker diarization (2-30 speakers), channel identification, custom vocabulary and filtering, and PII redaction (outlet:p021-p030)."
+          },
+          {
+            "question": "notable",
+            "problem": "'Không nén' mistranslates 'lossless' and says FLAC is uncompressed.",
+            "fix": "Write 'định dạng không mất dữ liệu (lossless) như FLAC hoặc WAV PCM 16-bit' (outlet:p037)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The path for existing users is missing.",
+            "fix": "Add that batch users with short audio (voicemail, recordings under 15 minutes) can switch: most settings carry over, and there is no job to manage or poll (outlet:p050-p056)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "dbf3823d7aa448d9d91c176d66f6143ea00ebf8fdd4d5ff8bff905a9e8e41c92",
+        "scored_at": "2026-12-08T23:05:27.341309+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "a311c0e0da68aab44af3",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "podcast",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-claude-aided-alleged-heist-of-startup-s-codebase-big-take-podcast",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "859b1d7c93bb60b8c69d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1031f0a35c1217841e83",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "CEO interview on company growth targets. Agentic AI is only one topic among several.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-08/broadridge-ceo-on-growth-targets-ai-and-tokenization-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "066f7e1766b4680d40c6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c065b1239f22ca6f3462",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "key_points": [
+        "Theo Financial Times ngày 4/12, NSA đã đề nghị các phòng thí nghiệm AI hàng đầu tạm dừng nghiên cứu mật mã và giới hạn công việc trong các nhóm nhỏ hợp tác với cơ quan này. Ngày 5/12, OpenAI và Anthropic cùng thừa nhận có điểm yếu chưa công bố trong mật mã đang được triển khai, đồng thời hạn chế truy cập kết quả và thêm biện pháp bảo vệ cho mô hình.",
+        "Tác giả bài tiểu luận cho rằng các lo ngại an toàn đứng sau những hạn chế này là chính đáng, nhưng các hạn chế đang được cân nhắc có thể gây tai hoạ cho nghiên cứu mật mã công khai. Theo tác giả, nhà mật mã học phải hiểu sâu cách các hệ thống mật mã bị phá thì mới thiết kế được hệ thống không bị phá.",
+        "Tác giả nhận định trước mắt, các biện pháp bảo vệ mô hình thiết kế kém gần như chắc chắn sẽ cản trở việc khắc phục chính những phát hiện phá mã đã dẫn tới chúng. Về lâu dài, tác giả ngờ rằng Google và Oracle sẽ thương lượng được bản mô hình ít hạn chế hơn, còn công ty nhỏ, startup và nhà nghiên cứu độc lập thì không.",
+        "Đây là quan điểm của tác giả: ông lo rằng về lâu dài NSA có thể bóp nghẹt nghiên cứu mật mã độc lập, nhất là ở đại học, chỉ nhân danh an toàn AI."
+      ],
+      "same_event_coverage_ids": [
+        "b3fd78183b55ec9c6512"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Restrictions on LLM use for cryptography research",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Paul Grubbs"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả cảnh báo: hạn chế LLM trong nghiên cứu mật mã có thể làm nghẹt nghiên cứu công khai, có lợi cho NSA",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.5,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns what the author wants done instead, so the essay reads as pure alarm.",
+            "fix": "Add the author's proposals: a framework for model safeguards developed with academic and industry cryptographers, with narrowly tailored restrictions, and access programs for independent researchers that do not require US citizenship, a clearance or personal ties to lab staff (outlet:p070). Mention the call to build AI-assisted research capacity on open-weight models (outlet:p080)."
+          },
+          {
+            "question": "why",
+            "problem": "One of the author's central arguments is missing: model safeguards cannot reliably tell legitimate research from harmful use.",
+            "fix": "State that the author considers any argument that relies on safeguards making these distinctions reliably to be not grounded in the present reality of AI safety (outlet:p059)."
+          },
+          {
+            "question": "what",
+            "problem": "The context drops the reported NSA options and the industry endorsement that make the stakes concrete.",
+            "fix": "Add that Reuters reported the NSA is weighing security clearances for sensitive AI-assisted crypto research, limits on commercial users' cryptanalytic capabilities and privileged NSA access to discoveries, and that Sam Altman endorsed government authority over such research (outlet:p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "The predicted effects on the field itself are absent.",
+            "fix": "Mention the author's prediction that cryptographers may leave for European universities or secretive lab research, and that the field will publish less, raise less money and attract fewer students (outlet:p023, outlet:p027)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The final paragraph says 'chỉ nhân danh an toàn AI' ('merely in the name of AI safety') and refers to the author as 'ông' ('he'). The source does not say 'merely', and it never states the author's gender.",
+            "fix": "Follow the source more closely: the NSA could win the next Crypto War 'without firing a shot, all in the name of AI safety' (outlet:p007). Use a neutral reference such as 'tác giả' (the author)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "5e99bc6e0aaffa816d00cc8ca885f025d64a026401fac161da966b8a53d74d17",
+        "scored_at": "2026-12-08T23:05:27.341360+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "5e5b58e995a79a2561f4",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "abedbfffc7ba08c75902"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI systems communicating in their own language",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "aa8488450a99ac269ca7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "key_points": [
+        "Bộ Tư pháp Mỹ cáo buộc Shuwei “Sam” Shao, một giám đốc người Trung Quốc, làm việc cho Megaspeed để mua máy chủ gắn chip Nvidia và điều phối việc chuyển chúng sang Trung Quốc.",
+        "Megaspeed là công ty đặt tại Singapore.",
+        "Nhà thầu Ting-Wei “Willy” Sun, có liên hệ với Super Micro và bị truy tố hồi tháng 3, sau đó đã nhận tội.",
+        "Semafor cho biết cáo trạng làm tăng sự soi xét của Washington với quan hệ của Nvidia tại Trung Quốc, và The New York Times đưa tin lãnh đạo Megaspeed từng liên lạc với cơ quan tình báo hàng đầu Trung Quốc; các điều trên mới là cáo buộc của công tố, chưa phải phán quyết."
+      ],
+      "same_event_coverage_ids": [
+        "1386c1f7a030eec6529b",
+        "8a506b4128905dd143e3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Megaspeed and Nvidia chip smuggling",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Shuwei Shao",
+          "Yih-Shyan Liaw",
+          "Jensen Huang",
+          "Alice Huang"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Mỹ cáo buộc giám đốc Trung Quốc Shuwei Shao giúp Megaspeed chuyển máy chủ chứa chip Nvidia sang Trung Quốc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/08/2026/us-charges-chinese-executive-with-conspiring-to-divert-nvidia-chips"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.55,
+        "answers": {
+          "what": 7,
+          "why": 10,
+          "notable": 4,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn the strongest specific: prosecutors say the chips went to Megaspeed's customers in China, including some with ties to the Chinese military, in 'massive quantities'.",
+            "fix": "Add the US attorney's statement (Jamie McDonald, SDNY) that the defendants diverted massive quantities of US technology to Megaspeed and its Chinese customers, including some with ties to the Chinese military (outlet:p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The alleged co-conspirators are missing: Super Micro cofounder Wally Liaw and Super Micro employee Steven Chang. So is the fact that this is a superseding indictment in an existing export-law case. Without them, the Sun paragraph has no context.",
+            "fix": "State that Shao allegedly conspired with Liaw and Chang, who were indicted in March, in violation of US export laws, and that this indictment extends that case (outlet:p001, p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn why Megaspeed matters to Nvidia: it is at the center of Jensen Huang's scandal, and Huang told Congress he believed Megaspeed had not diverted chips to China.",
+            "fix": "Add one sentence on Huang's congressional testimony that he believed Megaspeed had not diverted chips, while admitting smuggling was possible (outlet:p005), and on Megaspeed's link to the Huang scandal (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The closing hedge 'các điều trên mới là cáo buộc của công tố' covers the NYT report too, but that report is journalism, not a prosecution allegation.",
+            "fix": "Attach the 'allegations, not a verdict' hedge only to the DOJ charges, and keep the NYT report credited to the NYT (outlet:p005, p007)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "f4266a2ea664bbd5958dce75d98603a1334ea855c3ddebbbacc0da82b11094a6",
+        "scored_at": "2026-12-08T23:06:52.237477+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "ed1489c8631c87b39cf4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "key_points": [
+        "OpenAI cho biết nhà nghiên cứu Adam Kues của Searchlight Cyber đã dùng Codex và các mô hình Daybreak của hãng để phát hiện lỗ hổng nghiêm trọng tên NemesIIS trong .NET trên Windows. Theo OpenAI, đó là chuỗi lỗi logic trong phần mềm dùng chung của Microsoft Exchange Server và SharePoint Server.",
+        "OpenAI giải thích hai sản phẩm dùng phần mềm đó theo cách khác nhau, nên xác nhận một bên bị lỗi cho biết khá ít về rủi ro của bên kia. Hãng cho biết đã dùng Codex phân tích mã nhị phân của cả hai sản phẩm và tự kiểm chứng trong môi trường nghiên cứu có kiểm soát, trên hệ thống do hãng sở hữu.",
+        "OpenAI nói trên máy chủ Exchange đã thử, kẻ tấn công chạy được mã mà không cần đăng nhập (thực thi mã từ xa không xác thực), còn trên SharePoint đã thử thì cần tài khoản có quyền thêm hoặc sửa nội dung site. Hãng cho rằng sự khác biệt này có thể đổi việc đội bảo mật ưu tiên máy chủ nào, và đã báo cáo cùng Searchlight Cyber cho Microsoft và CISA, cơ quan an ninh mạng Mỹ.",
+        "OpenAI dự đoán những phát hiện như vậy sẽ ngày càng phổ biến khi AI giúp xem lại phần mềm hàng chục năm tuổi, và cho rằng kẻ tấn công cũng sẽ dùng được các khả năng này."
+      ],
+      "same_event_coverage_ids": [
+        "ef0fba710d4eb59539b4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI Codex vulnerability response",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Adam Kues"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI: Codex giúp phân tích lỗ hổng NemesIIS ở Exchange và SharePoint, mức rủi ro hai máy chủ khác nhau",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "openai",
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.3,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 10,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn OpenAI's conclusion that defenders have a narrowing window, or what it is doing about it: wider Daybreak access for trusted security researchers, companies and maintainers, plus Patch the Planet.",
+            "fix": "Add that OpenAI sees a narrowing window for defenders and has expanded Daybreak access to trusted researchers, security firms, open-source maintainers and essential-service organisations (outlet:p014, p018-p019)."
+          },
+          {
+            "question": "what",
+            "problem": "The story leaves out that OpenAI used Codex to design and test temporary protections while Microsoft was building the patch.",
+            "fix": "Mention the interim protections tested in the lab, which matter for organisations that need time to deploy the update (outlet:p012)."
+          },
+          {
+            "question": "meaning",
+            "problem": "OpenAI's stated measure of progress, shortening the time between discovering a flaw and getting a fix deployed, is absent.",
+            "fix": "Add OpenAI's stated goal of cutting the time from discovery to deployed fix (outlet:p022)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "2ea547d4ec026c15ac228473ea6ca5503120dc32a1f9a7b7a136048c018812db",
+        "scored_at": "2026-12-08T23:05:27.341417+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "f0137577712d0f09b41b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bare Hugging Face space with no announcement or readable content.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://huggingface.co/spaces/alesha-pro/moe-blogpost-ru",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7972658149f264b7784d"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
