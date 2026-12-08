@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T03:15:20.618599+00:00",
-  "input_generated_at": "2026-12-08T02:46:37Z",
+  "generated_at": "2026-12-08T05:14:32.869071+00:00",
+  "input_generated_at": "2026-12-08T04:46:59Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -209749,10 +209749,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "key_points": [
-        "DoorDash và Instinct, startup làm một trợ lý AI tự thực hiện việc thay người dùng (agent), hợp tác để người dùng nhắn tin cho agent đặt đồ từ nhà hàng, cửa hàng tạp hóa và cửa hàng bán lẻ.",
-        "TechCrunch nhận xét lợi ích rõ nhất là người dùng không cần mở ứng dụng DoorDash mà chỉ nhắn tin cho agent, và có lẽ tiết kiệm được vài giây bấm, cuộn. Shinn nói thêm rằng khi đặt hàng, agent có thể lấy chi tiết từ phần còn lại của đời sống số của người dùng đưa vào đơn.",
-        "Theo Shinn, nếu nhờ gửi chai rượu tới tiệc của bạn, agent sẽ lấy ngày và địa chỉ từ thiệp mời. Ông cũng nói người dùng sẽ nhắn được ảnh chụp danh sách mua sắm hoặc công thức để agent điền giỏ hàng theo hình.",
-        "Instinct ra mắt dạng chỉ mời từ tháng 8 và có định giá hàng tỉ USD, nhưng TechCrunch cho biết công ty vẫn đang tìm chỗ đứng với người tiêu dùng."
+        "Instinct, startup làm trợ lý AI tự thực hiện việc thay người dùng (agent), hợp tác với DoorDash, và CEO Noah Shinn công bố việc này trên mạng hôm thứ Hai. Instinct ra mắt bản chỉ dành cho người được mời từ tháng 8 và đạt định giá nhiều tỷ USD, nhưng theo TechCrunch vẫn đang tìm chỗ đứng với người tiêu dùng.",
+        "Shinn viết rằng người dùng chỉ cần kết nối tài khoản DoorDash một lần rồi nhắn tin cho agent những thứ cần đặt từ nhà hàng, cửa hàng tạp hóa và cửa hàng bán lẻ, giao tận nhà.",
+        "Shinn nói agent lấy chi tiết từ đời sống số của người dùng đưa vào đơn, chẳng hạn nhờ gửi chai rượu tới tiệc của bạn bè thì agent sẽ lấy ngày và địa chỉ từ thiệp mời.",
+        "Tin đến sau vụ DoorDash bị lộ dữ liệu của hơn 273 triệu khách theo Have I Been Pwned, và DoorDash nói tin tặc dùng công cụ AI để truy cập."
       ],
       "same_event_coverage_ids": [
         "8f2734a6ce757f2af86a"
@@ -209768,7 +209768,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "DoorDash cho đặt hàng qua tin nhắn với agent Instinct; Uber: chỉ 500 khách trong 320 triệu chuyến và đơn dùng agent",
+      "editorial_headline_vi": "Instinct hợp tác DoorDash đặt đồ bằng tin nhắn; Uber: chỉ 500 khách từng dùng agent trong 320 triệu chuyến và đơn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -209781,10 +209781,10 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.1,
+        "value": 8.2,
         "answers": {
-          "what": 8,
-          "why": 10,
+          "what": 10,
+          "why": 7,
           "notable": 8,
           "meaning": 6
         },
@@ -209792,23 +209792,28 @@
         "findings": [
           {
             "question": "meaning",
-            "problem": "The Uber figure appears only in the headline, with no context, so the reader doesn't know who said it or why it matters.",
-            "fix": "Add a body paragraph: Uber CFO Balaji Krishnamurthy said on last month's Q3 earnings call that only 500 of 320 million trips and orders across Uber and Uber Eats were placed through an agent. TechCrunch reads this as a sign that demand for this kind of service may not be large (p008)."
+            "problem": "The Uber statistic appears only in the headline. Readers are not told that it came from Uber CFO Balaji Krishnamurthy on the Q3 earnings call, that it covers Uber and Uber Eats, or that the source uses it to suggest there may not be a large audience for what DoorDash and Instinct offer.",
+            "fix": "Add a body paragraph from p008: Uber CFO Balaji Krishnamurthy said on last month's Q3 earnings call that of 320 million trips and orders across Uber and Uber Eats, only 500 customers had used an agent to place an order. TechCrunch cites this to suggest demand for this kind of service may be small."
           },
           {
-            "question": "what",
-            "problem": "Shinn is quoted without being identified, and the reader isn't told who announced the deal or when.",
-            "fix": "Say that Instinct CEO Noah Shinn announced the partnership online on Monday and that users connect their DoorDash account once, then text what they need (p002)."
+            "question": "why",
+            "problem": "The reader is not told the main practical benefit the source names, or the broader context of DoorDash's automation push.",
+            "fix": "State that users won't need to open the DoorDash app at all (p003). Add that DoorDash is pushing more automation and announced an expanded drone-delivery partnership with Google-owned Wing on the same day (p005)."
           },
           {
             "question": "notable",
-            "problem": "The context of DoorDash's push for automation is missing, including the expanded drone-delivery partnership with Wing announced the same day.",
-            "fix": "Add one sentence: DoorDash is pushing more automation into its business and on the same day announced a bigger drone-delivery partnership with Google-owned Wing (p005)."
+            "problem": "The second concrete feature Shinn described is missing.",
+            "fix": "Add that users can text the agent a screenshot of a grocery list or recipe and it will fill the cart from the image (p004)."
           },
           {
             "question": "meaning",
-            "problem": "The reader doesn't learn that the news comes right after a DoorDash data breach affecting more than 273 million customers, which hackers reportedly carried out with AI tools.",
-            "fix": "Briefly mention that last month's breach exposed names, emails, phone numbers and addresses of more than 273 million customers, according to Have I Been Pwned, and that DoorDash said hackers used AI tools (p006)."
+            "problem": "The context that agents have grown more popular, and that Instinct is well positioned to expand, is dropped.",
+            "fix": "Mention that consumer agent apps such as Meta's Muse and OpenAI's dots have made agents more popular over the past year, which leaves Instinct well positioned to grow (p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The breach paragraph leaves out what data was exposed and when the breach happened.",
+            "fix": "Say the breach happened last month and exposed customers' names, email addresses, phone numbers and physical addresses (p006)."
           }
         ],
         "writer_boats": [
@@ -209816,8 +209821,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "4d3127cffd42e52633000f807ee394b7ef50b0a33ac6a020b285c60d56cdfdc2",
-        "scored_at": "2026-12-08T03:15:20.611200+00:00"
+        "prose_sha256": "6e4032af88bea8673bb827c1fef9ba375f8c2ca6eb91f4f80f86dff8a0adba76",
+        "scored_at": "2026-12-08T05:14:32.862970+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -209946,9 +209951,9 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/07/2026/nato-chief-rutte-says-alliances-encryption-threatened-by-ai-advances",
       "key_points": [
-        "Theo Semafor, Tổng thư ký NATO Mark Rutte nói chuẩn mã hóa của liên minh có thể bị phá sớm hơn dự tính vì những tiến bộ AI gần đây.",
-        "Đồng sáng lập CrowdStrike nói với Financial Times rằng các cảnh báo đang gây ra \"rất nhiều hoảng loạn\".",
-        "Semafor cho biết các doanh nghiệp đang vật lộn với chi phí và độ phức tạp khi chuyển sang chuẩn hậu lượng tử, bên cạnh việc đưa AI vào kinh doanh và xử lý rủi ro an ninh mạng. Một chuyên gia ví tình trạng này với amiăng: để lâu thì có hại, còn thay thế thì cực kỳ tốn kém."
+        "Theo Semafor, người đứng đầu NATO Mark Rutte nói chuẩn mã hóa của liên minh có thể bị phá sớm hơn dự tính vì những tiến bộ AI gần đây. Semafor đặt đây là thêm một cảnh báo trong chuỗi cảnh báo về an ninh của các hệ thống trọng yếu.",
+        "Lời của ông Rutte được đưa ra vài ngày sau khi Cơ quan An ninh Quốc gia Mỹ cảnh báo rằng tiến bộ AI có thể đe dọa mật mã học. Semafor cho biết cơ quan này được cho là đang cân nhắc hạn chế nghiên cứu mật mã của các phòng thí nghiệm.",
+        "Đồng sáng lập CrowdStrike nói với Financial Times rằng các cảnh báo này đang gây ra “rất nhiều hoảng loạn”, khi doanh nghiệp phải lo chi phí và độ phức tạp của việc chuyển sang chuẩn mật mã hậu lượng tử. Một chuyên gia ví tình trạng này với amiăng: để lâu thì có hại, còn thay thế thì cực kỳ tốn kém."
       ],
       "same_event_coverage_ids": [
         "2c8584b2cbfac090a322"
@@ -209977,24 +209982,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.3,
+        "value": 9.7,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
-          "notable": 6,
-          "meaning": 9
+          "notable": 10,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader misses that the NSA warned days earlier that AI could threaten cryptography and reportedly weighs curbing labs' cryptography research, so Rutte's remark looks isolated.",
-            "fix": "Add the NSA warning and the reported research curbs (outlet:p002)."
-          },
-          {
-            "question": "notable",
-            "problem": "The CrowdStrike quote appears without saying which warnings caused the panic.",
-            "fix": "Link the quote to the series of warnings from NATO and the NSA (outlet:p001-p003)."
+            "question": "meaning",
+            "problem": "The reader misses that the post-quantum migration adds to firms' existing efforts to adopt AI and manage cyber concerns, and that the asbestos analogy refers to those concerns.",
+            "fix": "Say the migration comes on top of existing work to bring AI into the business and manage cyber concerns, which one expert likened to asbestos (p003)."
           }
         ],
         "writer_boats": [
@@ -210002,8 +210002,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "3fe73831c0f84f4005ba1e3df59d011d1a4a4d3013ac98cffebfa3cd4a417aec",
-        "scored_at": "2026-12-08T01:06:07.994592+00:00"
+        "prose_sha256": "49898a98a0f0be6f923b58536b7519b3904ebca030826abb6f6f4e06b41cba66",
+        "scored_at": "2026-12-08T05:12:59.683409+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -210465,6 +210465,430 @@
         "availability": "global",
         "is_leak": false
       }
+    },
+    {
+      "id": "3bec31fedd48f2cf9563",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/08/chinas-ai-wellness-tech-is-looking-overseas-can-it-meet-overseas-standards/",
+      "key_points": [
+        "NIQ's 2025 survey of nearly 19,000 consumers in 19 countries found 74% prefer tech products with health features.",
+        "25% of respondents distrust the effectiveness of wellness products, and 82% want clearer labels.",
+        "The US FDA's 2026 guidance distinguishes low-risk general-wellness products from products intended to diagnose or treat disease.",
+        "Shanghai startup Minucon AI's rPPG-based mirror estimates 25 health indicators in about 30 seconds and has sold devices in Malaysia and Ghana."
+      ],
+      "same_event_coverage_ids": [
+        "b51f92cc5a053f30a6d6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chinese AI wellness tech expanding overseas",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Anzhong Xiong"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "9a72f098b2c353ebd1a2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/simaai-says-it-can-cut-physical-ai-development-from-months-to-a-day",
+      "key_points": [
+        "SiMa.ai, công ty có trụ sở ở Mỹ, cho biết sẽ tăng khoảng 50% nhân sự ở Ấn Độ trong 24 tháng tới, sau khi đội ở Bengaluru đã tăng hơn 80% trong năm qua. Công ty nói bộ phần mềm Palette có thể rút thời gian phát triển cho robot, drone và trợ lý AI xuống còn một ngày.",
+        "CEO Krishna Rangasayee cho biết ngành đang chuyển trọng tâm từ hiệu năng, điện năng, độ trễ và chi phí sang việc đưa sản phẩm vào sản xuất nhanh đến đâu. Đợt mở rộng diễn ra sau khoản vốn Series C 150 triệu USD, nguồn tiền công ty dùng để phát triển Palette và nền tảng chip thế hệ ba.",
+        "Ông Rangasayee nói việc từng mất sáu, chín tháng để dựng môi trường robot, drone hay trợ lý AI nay công ty đã rút còn một ngày. Công ty sẽ tuyển người ở các mảng kỹ thuật silicon, thiết kế phần cứng, kiểm chứng, kỹ thuật ứng dụng và phần mềm.",
+        "Nền tảng thế hệ ba dự kiến có trong nửa đầu năm 2028, theo ông sẽ nâng từ kiến trúc 50 TOPS hiện nay lên hướng 1.000 TOPS (một TOPS là một nghìn tỷ phép tính cơ bản mỗi giây), còn con số một ngày là tuyên bố của chính công ty."
+      ],
+      "same_event_coverage_ids": [
+        "8a5a2c0ff098e86f6147"
+      ],
+      "split_coverage_ids": [],
+      "subject": "SiMa.ai",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SiMa.ai nói phần mềm Palette rút phát triển physical AI từ vài tháng còn một ngày, tăng 50% nhân sự Ấn Độ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/simaai-says-it-can-cut-physical-ai-development-from-months-to-a-day"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.15,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that SiMa.ai is expanding into humanoid robots and ADAS with pilot customers, or that India is becoming a bigger commercial market.",
+            "fix": "Add a sentence on the humanoid and ADAS work with pilot customers (p016) and on demand from Indian drone companies and ISVs (p017)."
+          },
+          {
+            "question": "why",
+            "problem": "The demand side behind the India push is missing.",
+            "fix": "Mention that the CEO links the demand to cheaper autonomous drone systems for security and defence in markets such as India, Ukraine, Israel and the US (p018)."
+          },
+          {
+            "question": "what",
+            "problem": "The new Bengaluru facility that supports the expansion is omitted.",
+            "fix": "Add the 22,000 sq ft Bengaluru engineering and R&D facility, which holds more than 160 employees (p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The platform's efficiency target is dropped.",
+            "fix": "Add that the company aims to keep a target of 10 TOPS per watt (p014)."
+          },
+          {
+            "question": "notable",
+            "problem": "The India team's role is not described.",
+            "fix": "Note that the India team handles applications engineering and builds drone and other physical AI demos for global customers, with no split between Indian and US teams (p012-p013)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "af87e5f632db48b18db41115efe79eaf981386cd07cc6306f2ee8f29b19dffe3",
+        "scored_at": "2026-12-08T05:07:07.795157+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "476347249ea5f47b52d3",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a general national economic assessment by KDI. AI-related investment is a driver mentioned in it, but the main subject is the South Korean economy and consumption.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261208002300320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "75c8038991a555483d48"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fc95ffd045a278a6326c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
+      "key_points": [
+        "Alibaba ra mắt HappyWan, mô hình tạo video AI thế hệ mới do ATH Multimodal Generation Lab phát triển, có thể tạo video dài tới 45 giây trong một lần chạy. Theo TechNode, các mô hình phổ biến thường chỉ tạo clip từ vài giây đến khoảng 15 giây.",
+        "TechNode cho rằng độ dài này giúp giảm việc phải tạo rồi ghép nhiều clip riêng lẻ.",
+        "Giá API chuẩn tính theo độ phân giải: 0,3 nhân dân tệ (0,045 USD) mỗi giây ở 480P, 0,6 nhân dân tệ ở 720P và 1,2 nhân dân tệ ở 1080P, nên video 45 giây ở 1080P tốn 54 nhân dân tệ (khoảng 8,1 USD). TechNode lưu ý chi phí thực tế của một dự án còn phụ thuộc số lần tạo, số lần chỉnh sửa và công đoạn hậu kỳ.",
+        "TechNode nhận định giá trị của các mô hình như HappyWan có thể nằm ở việc rút ngắn thời gian và chi phí làm bản nháp đầu tiên, chứ chưa chắc thay thế biên tập viên hay đội sản xuất truyền thống. Bài cũng cho rằng video dài hơn không tự động đồng nghĩa chất lượng hay khả năng kiểm soát tốt hơn."
+      ],
+      "same_event_coverage_ids": [
+        "55f3e9e452d6b74a5370",
+        "ca30be7da48c090c2cfe"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Alibaba HappyWan",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Alibaba ra mắt HappyWan tạo video AI dài tới 45 giây một lần, giá từ 0,3 nhân dân tệ mỗi giây",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Two of the headline upgrades are missing: multimodal references and localized editing.",
+            "fix": "Add that HappyWan accepts up to 70 references (50 images, 10 videos, 10 audio) per task (outlet:p007) and allows timestamp-based localized editing without regenerating the whole clip (outlet:p011)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that Alibaba itself acknowledges limits.",
+            "fix": "Add that Alibaba admits room for improvement in spatial consistency and character positioning between shots, and recommends rough composition sketches as references (outlet:p015)."
+          },
+          {
+            "question": "why",
+            "problem": "The problem that stitching created is not stated.",
+            "fix": "Note that stitching clips often caused inconsistent character appearance and awkward transitions (outlet:p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The performance limits in complex scenes are not mentioned.",
+            "fix": "Mention that its performance on long continuous shots and multi-character scenes is not yet established (outlet:p014)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "b5112f20545fd084cea9e3a3615ae0e2a7b510ff06ccc49e5622312560d48248",
+        "scored_at": "2026-12-08T05:05:35.530202+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "86d19c19004e5efbf76c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A Show HN pitch and product landing page made of demo content and sales copy, with no independent reporting or substantive release.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://getfrostbyte.dev/?via=hn",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d897184ca7df653ceec2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "397140404077dcd9ccf4",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A boilerplate game mod and trainer repository with no announcement, and it is not about AI.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/kubernetes75/hoi4-eu4-ironman-console-mod",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6f908200835545eb31b2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5b479bf56a9be6146446",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A boilerplate game mod and trainer repository with no announcement, and it is not about AI.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/muhammad19830/lethal-company-imperium-mod",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7f41bc2e3107acfe2193"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "96d1c033486ae4d853c4",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A boilerplate game mod and trainer repository with no announcement, and it is not about AI.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/kelvin6087/seedcrackerx-structure-finder-mod",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9d76e649fe446ff47a19"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "495a8c17ff7d8d8c99ef",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A boilerplate game mod and trainer repository with no announcement, and it is not about AI.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/cheesehypervisor/repo-bepinex-mod-menu-mod",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "402adae00e0d8dfd243e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "65b94f499bcece6e34aa",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A boilerplate game cheat and trainer repository with no announcement, and it is not about AI.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/fluentbitswagger724/liars-bar-card-trainer",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c715764553f4cd78b0a0"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "06a70f4e9f6f62209095",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A boilerplate game mod and trainer repository with no announcement, and it is not about AI.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/KentaBailey/fallout-4-f4se-nextgen-mod",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1f1d7a09184dd444c2f0"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "77611f3fbad3fa5bf128",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A boilerplate game cheat and trainer repository with no announcement, and it is not about AI.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/cassandrariverbed/dawn-war-4-trainer",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c04317df120b94b56efb"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f9bd1e3a0628dccfdc53",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A boilerplate game mod and trainer repository with no announcement, and it is not about AI.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/crustpaxos/dale-dawson-role-mod",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "570fc5aab05f98d2d8f3"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3868eece40100b729768",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A boilerplate game cheat and trainer repository with no announcement, and it is not about AI.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/acorndnssec265/backrooms-escape-trainer",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3054e24567eb246d1af4"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
