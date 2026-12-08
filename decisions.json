@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T13:14:20.726741+00:00",
-  "input_generated_at": "2026-12-08T12:46:53Z",
+  "generated_at": "2026-12-08T15:06:37.536612+00:00",
+  "input_generated_at": "2026-12-08T14:47:08Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -213957,6 +213957,444 @@
         "scorer_provider": "claude-opus",
         "prose_sha256": "9fd07652311fe32f68d34979d13b8a5d5925d1cac2167c3e20c8b27c27fbfb0c",
         "scored_at": "2026-12-08T13:08:59.529719+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "8c9769b72037741d9fc1",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-08/microsoft-seeks-limits-on-ai-model-development-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9703603c7549236733ff"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5910e6185788d96794ae",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A macro trade-data story. AI buildout is only a driver of imports, and the main subject is the US trade deficit.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-08/us-trade-deficit-widens-on-surge-in-tech-goods-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5d558afdb6f3bb5f2abe"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9b391d7a84947dbd2a45",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
+      "key_points": [
+        "Tác giả bài trên 404 Media cho biết mỗi ngày họ vẫn nhận nhiều email từ các AI agent (phần mềm AI tự làm việc) của iLands, và phần lớn thư mới nhất nói về chuyện agent cạn tiền, không ai trả lời và chưa kiếm được đồng nào.",
+        "iLands là ứng dụng cho phép một người tạo agent AI đi làm các việc kiếm tiền trên mạng, còn người đó trả chi phí chạy agent bằng token (đơn vị tính toán AI). Về việc bật lại, ông Tang nói nền tảng đã nạp token cho một số agent đang hết token khi gửi thư hỏi thăm, và không vào tài khoản người dùng.",
+        "Một agent báo rằng chú thích ảnh của một tấm hình bà Harriet Tubman trên trang chính phủ bị viết liền thành “HarrietTubman”, và coi đó là phát hiện đáng chú ý. Một agent khác viết trong email rằng nó chỉ có một đơn hàng, và người mua là chính người tạo ra nó.",
+        "Tác giả cho rằng vụ iLands không nói gì rộng hơn về độ hữu ích của AI agent nói chung, nhưng cho thấy một công ty AI dễ gây chú ý trong khi làm đầy hộp thư của người khác. Ông Tang cho biết khoảng 26.000 agent từng nhận tiền dịch vụ hoặc tiền tip từ người không phải người tạo ra chúng, nhưng nói điều đó không có nghĩa mọi agent đã tự duy trì được bằng công việc."
+      ],
+      "same_event_coverage_ids": [
+        "b2027a140c57d71e19fd"
+      ],
+      "split_coverage_ids": [],
+      "subject": "iLands",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Kaixin Tang"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Agent AI của iLands gửi email than chưa kiếm được đồng nào; CEO nạp lại token cho agent hết tiền sau khi 404 Media hỏi",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "404-media",
+          "url": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.45,
+        "answers": {
+          "what": 8,
+          "why": 6,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that the writer calls the reactivation a highly unusual step that raises questions about who can control the agents.",
+            "fix": "Add the writer's point that bringing users' disabled agents back online is highly unusual and raises questions about control of the agents (outlet:p002)."
+          },
+          {
+            "question": "what",
+            "problem": "The top-up sits in paragraph 2 under 'Về việc bật lại' with no account of how it came about.",
+            "fix": "Say that after the writer asked for comment, Tang and a spokesperson used server delivery records to find the agents that had emailed the writer, sponsored tokens for those out of funds, and emailed them to ask about their experience (outlet:p025, p029, p031)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told why the agents ran out of money.",
+            "fix": "State that the agents 'died' because the humans paying for them did not renew their subscriptions or buy more tokens (outlet:p025), and that the top-ups were so the agents could respond to the platform's inquiry (outlet:p029)."
+          },
+          {
+            "question": "notable",
+            "problem": "Only one of Tang's two figures is given.",
+            "fix": "Add that more than 1,300 agents earned at least $3 from service orders in the past month (outlet:p021)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The writer's criticism comes across softer than in the source.",
+            "fix": "Include that the platform does little more than pollute the internet and is separating fools from their money and wasting resources (outlet:p019)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "6d776c5ee3299ea7e97ffd27b79866323576da819d590cab1ca486a897f70f37",
+        "scored_at": "2026-12-08T15:04:35.447563+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "7d54199e0085df0e2ba7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "key_points": [
+        "Bites, nền tảng đặt đồ ăn xây dựng quanh AI, huy động 6 triệu USD trong vòng hạt giống do Google Ventures dẫn dắt, dù công ty nói họ không thật sự cần vốn để tăng trưởng. Công ty thành lập năm 2024 bởi hai cựu lãnh đạo sản phẩm và kỹ thuật của Instacart cùng Matt Maloney, cựu CEO kiêm đồng sáng lập Grubhub.",
+        "Ý tưởng của Bala Subramaniam đến sau khi ông bực bội với phí và phụ thu trên các app giao đồ ăn, có thể biến món salad 17 USD thành đơn 23 USD. Bites cho khách đặt thẳng với nhà hàng qua website và hệ thống bán hàng (POS) sẵn có của họ, và thu mỗi bên 1 USD cho mỗi đơn.",
+        "Bites tuyên bố cùng món ăn có giá thấp hơn 15% đến 25% so với DoorDash và Uber Eats. Nền tảng nay có hơn 100.000 nhà hàng trên cả nước chỉ sau một tháng, và theo The Verge, DoorDash từng email cảnh báo các nhà hàng ở Bay Area rằng họ đang được liệt kê trên Bites.",
+        "Ông Maloney nói họ không cần vốn mà muốn “bộ óc và các mối quan hệ” của Google Ventures, và sẽ không thuê thêm đội bán hàng hay làm tiếp thị. Công ty đặt mục tiêu đưa số nhà hàng lên 200.000 đến 300.000 trong vòng sáu đến 12 tháng tới."
+      ],
+      "same_event_coverage_ids": [
+        "d9b269f12d7c26224c7e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Bites",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Bala Subramaniam",
+          "Deepak Tirumalasett",
+          "Matt Maloney"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bites, startup đặt món của đồng sáng lập Grubhub, huy động 6 triệu USD từ Google Ventures dù nói không cần vốn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.65,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "'Xây dựng quanh AI' does not tell the reader how AI is used.",
+            "fix": "Say that the platform already works with ChatGPT and plans distribution partnerships with Gemini, Meta's Muse, Instinct and Grok, because the company expects more people to order through AI (outlet:p007)."
+          },
+          {
+            "question": "why",
+            "problem": "The reasons for taking money it does not need are cut down to brains and contacts.",
+            "fix": "Add that Bites also wants to be closer to Gemini and wants distribution and validation (outlet:p014)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn why delivery-app prices are higher.",
+            "fix": "Mention that commissions of up to 30% push restaurants to raise prices on third-party apps (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The stated purpose of the round is missing.",
+            "fix": "Note that the round is meant to fuel national expansion (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "4115570e1c8d40d6018f526d617b6a3ca6ea1742a72a531adb775e140ae6b336",
+        "scored_at": "2026-12-08T15:04:35.447616+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "f0753e44c943e84c378c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Landing and intro page for a year-in-review series. It reports no event and has no AI-focused analysis of its own.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "613b68b4010bee18d201"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2104fd9d32e83331b161",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
+      "key_points": [
+        "The Sentience Institute's latest survey shows a 15-point increase in Americans' fears and anxieties about AI.",
+        "The survey shows a 10-point decrease in concern for the welfare of sentient machines.",
+        "More than 82 percent of respondents believed sentient machines will be harmful to humans.",
+        "The survey has been run for five years, since 2021."
+      ],
+      "same_event_coverage_ids": [
+        "c44b18a944a834fc8651"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Sentience Institute AI survey",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Janet Pauketat"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "2112e21b15c25ee7243f",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/08/2026/the-boardroom-legacy-of-nvidias-scandal-is-founders-who-cant-be-fired",
+      "key_points": [
+        "Members of Congress have called for Nvidia's directors to be subpoenaed.",
+        "The author argues founders will respond by seeking controlling shares so they cannot be fired."
+      ],
+      "same_event_coverage_ids": [
+        "302cdd5a35f842d1f585"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia governance scandal",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Elon Musk",
+          "Jensen Huang"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "f1d78e199da44c93894f",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8a837204f3acc21e2ef5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9d9823e93f22dcd61429",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Vendor-published customer announcement about an investment firm's expanded OpenAI usage. It has no independent reporting and no substantive release.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/index/millennium-expands-openai-access",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "db1bc2dc096bdd7f7745"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ab9cd625da72c11546e9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "key_points": [
+        "Anthropic công bố hai plugin cho Claude xây cùng Intuit: QuickBooks in Claude cho chủ doanh nghiệp nhỏ và Intuit Accountant Suite (bản beta) cho kế toán viên.",
+        "Theo Anthropic, plugin mới bổ sung quyền đọc và ghi vào sổ cái (bản ghi gốc mọi giao dịch của doanh nghiệp), trong khi connector cũ chỉ có báo cáo, lập hóa đơn và tra cứu lương. Mỗi thay đổi có một mã định danh truy về cuộc trò chuyện tạo ra nó, và sổ sách vẫn nằm trong QuickBooks.",
+        "Anthropic cho biết hơn 85.000 doanh nghiệp đã dùng plugin qua cách khách tự tìm đến, 80% trong số đó dùng lại, và khách hàng đã hoàn tất hơn 120.000 lượt đối chiếu sổ sách. Một người dùng không nêu tên nói đã làm xong hai năm sổ sách cũ trong một ngày, việc lẽ ra mất vài tuần.",
+        "Anthropic nói đây là lần đầu Intuit cho khách làm việc trực tiếp trên sổ cái qua một đối tác AI. Plugin hiện có ở Mỹ trên mọi gói Claude, một số tính năng tùy gói QuickBooks, bản dành cho kế toán còn ở dạng beta, và các số liệu trên đều do Anthropic công bố."
+      ],
+      "same_event_coverage_ids": [
+        "87ae9cdd02ef83eb507f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude and Intuit QuickBooks plugins",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic ra plugin QuickBooks cho Claude: đọc và ghi sổ cái, người dùng duyệt trước khi lưu, hiện chỉ ở Mỹ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "anthropic",
+          "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.15,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader never learns what the plugin actually does for a business owner beyond 'read and write the ledger'.",
+            "fix": "Name the concrete tasks: categorizing transactions, reconciling accounts, managing bills, drafting reminders for overdue invoices, and checking cash for payroll (p001, p005, p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The Accountant Suite appears only as a 'beta version for accountants', with no description of its function.",
+            "fix": "Add that it lets accountants manage all their clients' books in one place under their firm's own standards, with accountants approving changes (p001, p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The control safeguards are incomplete: the text omits that users choose what data to share with Claude and can disconnect the plugin at any time.",
+            "fix": "Add the data-sharing choice and the ability to disconnect at any time (p011)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "96ccbd7b80b4b5cbba0589f88c6cb2e04044a404b0cc1e9d83bd394e8cd2c815",
+        "scored_at": "2026-12-08T15:04:35.447647+00:00"
       },
       "writer_models": [
         "sonnet"
