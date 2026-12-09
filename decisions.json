@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T09:14:39.292051+00:00",
-  "input_generated_at": "2026-12-09T08:46:52Z",
+  "generated_at": "2026-12-09T11:12:22.009419+00:00",
+  "input_generated_at": "2026-12-09T10:46:44Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -220849,10 +220849,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.12434",
       "key_points": [
-        "RiboLoop là họ mô hình nền tảng cho RNA (mô hình học từ chuỗi RNA chưa gắn nhãn để dự đoán cấu trúc, tương tác, chức năng), lặp lại các lớp Transformer dùng chung.",
-        "Tóm tắt của các tác giả nêu chưa rõ các loại thông tin sinh học hình thành ra sao trong quá trình tính toán; lặp lớp dùng chung tăng độ sâu mà không thêm tham số và cho phép lần theo biểu diễn qua từng vòng.",
-        "Theo các tác giả, khi dùng cùng các bộ dự đoán nhỏ huấn luyện trên biểu diễn đóng băng của từng mô hình, RiboLoop dự đoán cấu trúc bậc hai tốt nhất ở ba trong bốn bộ kiểm tra chuẩn.",
-        "Các tác giả cho rằng kết quả cho thấy RiboLoop tiết kiệm tham số khi dự đoán tính chất RNA, với tiềm năng trong tìm thuốc và thiết kế liệu pháp. Dự đoán chức năng gần đạt mức cuối sau vài vòng đầu, còn cấu trúc bậc hai cải thiện dần hơn."
+        "RiboLoop là họ mô hình nền tảng cho RNA (mô hình học từ chuỗi RNA chưa gắn nhãn), lặp lại các lớp Transformer dùng chung để tăng độ sâu tính toán mà không thêm tham số.",
+        "Các tác giả nêu rằng chưa rõ các loại thông tin sinh học hình thành ra sao trong quá trình tính toán của mô hình ngôn ngữ RNA. Cách lặp lớp cho phép lần theo biểu diễn qua từng vòng, và phân tích bằng sparse autoencoder (bộ mã hóa tự động thưa) tìm ra các đặc trưng gắn với chức năng, cấu trúc và tương tác của RNA.",
+        "Trong thử nghiệm đó, mô hình RiboLoop đứng đầu vượt Evo 2 (40B) với khoảng 1/260 số tham số và vẫn giữ thông lượng suy luận cao.",
+        "Khi lần theo các vòng lặp, dự đoán chức năng gần đạt mức cuối trong vài vòng đầu, còn dự đoán cấu trúc bậc hai cải thiện chậm hơn. Các tác giả kết luận RiboLoop tiết kiệm tham số khi dự đoán tính chất RNA và hữu ích để tìm hiểu thông tin hình thành ra sao qua tính toán lặp, với tiềm năng trong tìm thuốc và thiết kế liệu pháp."
       ],
       "same_event_coverage_ids": [
         "11557000c6f5457e2294"
@@ -220866,7 +220866,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "RiboLoop, mô hình RNA lặp lớp, vượt Evo 2 (40B) với khoảng 1/260 tham số khi dự đoán đột biến zero-shot",
+      "editorial_headline_vi": "RiboLoop xếp đầu trên 31 thử nghiệm RNA zero-shot, vượt Evo 2 (40B) dù chỉ khoảng 1/260 số tham số",
       "summary_sources": [
         {
           "id": "outlet",
@@ -220879,29 +220879,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.7,
+        "value": 8.15,
         "answers": {
           "what": 7,
           "why": 9,
           "notable": 8,
-          "meaning": 7
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The body never states the main result. The reader does not learn that RiboLoop models ranked first and second across 31 non-coding RNA assays, or that the task was predicting mutation effects on RNA activity.",
-            "fix": "Add a sentence saying that, across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The interpretability side is missing: sparse autoencoder analysis found features tied to RNA function, structure and interactions. It is half of the paper's framing.",
-            "fix": "Mention the sparse autoencoder findings and that the authors present RiboLoop as a tool for studying how functional and structural information emerges (outlet:p004)."
+            "problem": "The body never introduces the main benchmark result, so 'trong thử nghiệm đó' has no referent. The headline's 'xếp đầu trên 31 thử nghiệm' could be read as winning every assay.",
+            "fix": "Say that across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity (p004)."
           },
           {
             "question": "notable",
-            "problem": "The other downstream wins are left out: protein binding on 22 datasets, ncRNA classification, splicing prediction, and the high inference throughput.",
-            "fix": "Briefly add that RiboLoop also led in protein-binding prediction (22 datasets), ncRNA classification and splicing-event prediction, and kept high inference throughput (outlet:p004)."
+            "problem": "The broader downstream results are missing.",
+            "fix": "Add that, with identical small predictors on frozen representations, RiboLoop was best on secondary structure in three of four test sets and led on protein binding (22 datasets), ncRNA classification and splicing prediction (p004)."
           }
         ],
         "writer_boats": [
@@ -220909,8 +220904,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "b8a4fdfc0a34547fd2119c56856f8e5c4a251dba73cf53037c38e9eac96439db",
-        "scored_at": "2026-12-09T07:09:36.088451+00:00"
+        "prose_sha256": "4689e9ad03ca6ea8f07a164fff6b89c855906dd37c14020a15e5ffa689e7c1d0",
+        "scored_at": "2026-12-09T11:10:37.021455+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -221178,10 +221173,10 @@
       "use_original_title": false,
       "source_url": "https://technode.com/2026/12/09/bytedance-reorganizes-for-ai-and-bets-on-homegrown-models/",
       "key_points": [
-        "Ngày 8 tháng Mười Hai, CEO Liang Rubo của ByteDance trực tiếp nắm Seed, đơn vị mô hình nền tảng (mô hình AI lớn làm gốc cho nhiều sản phẩm). Công ty cũng gộp các đội chiến lược sản phẩm, kỹ thuật và thuật toán của Douyin, TikTok, Toutiao, Tomato Novel và Hongguo Short Drama.",
+        "Ngày 8 tháng Mười Hai, CEO Liang Rubo của ByteDance trực tiếp nắm Seed, đơn vị mô hình nền tảng (mô hình AI lớn làm gốc cho nhiều sản phẩm), và công ty gộp đội chiến lược sản phẩm, kỹ thuật và thuật toán của Douyin, TikTok, Toutiao, Tomato Novel và Hongguo Short Drama. Zhi Ying phụ trách chiến lược sản phẩm, Liang Yuming dẫn đầu mảng kỹ thuật và R&D tập trung, còn Liu Zuotao đứng đầu đội thuật toán chung.",
         "Theo IT Home, ByteDance nói các thay đổi giúp dùng lại công nghệ và hạ tầng giữa các sản phẩm, giảm chi phí biên, trong khi các mảng kinh doanh vẫn tương đối độc lập.",
-        "Doubao Work, sản phẩm năng suất AI xây quanh Feishu ra mắt tháng Tám, đến ngày 18 tháng Mười Một có hơn 8 triệu người dùng hoạt động mỗi ngày và hơn 2 tỷ nhân dân tệ doanh thu định kỳ hằng năm từ doanh nghiệp. Dù vậy, Doubao 2.2, dự kiến ra từ tháng Tám, vẫn chưa ra mắt tính đến ngày 7 tháng Mười Hai theo The Paper, và TechNode ghi nhận ByteDance còn cạnh tranh với Tencent, Alibaba trong phần mềm văn phòng AI.",
-        "TechNode nhận xét rằng sức tiếp cận của hệ sinh thái sản phẩm không đủ để giữ khách, và khi đã từ chối đường tắt chưng cất mô hình đối thủ, ByteDance phải chứng minh mô hình tự xây đáng để chờ."
+        "Ở mảng nhà phát triển, doanh thu API của Seedance đã vượt doanh thu từ các ứng dụng tự phát triển như Jimeng, và khoảng một nửa doanh thu Seedance đến từ thị trường nước ngoài, theo TechNode.",
+        "TechNode nhận xét ByteDance đang đưa hệ sinh thái sản phẩm đồ sộ vào phục vụ AI, nhưng riêng sức tiếp cận thì không giữ được khách hàng. Cái giá của việc tự xây mô hình là thời gian: Doubao 2.2, dự kiến ra từ tháng Tám, vẫn chưa ra mắt tính đến ngày 7 tháng Mười Hai, theo The Paper."
       ],
       "same_event_coverage_ids": [
         "2dc82fffee3eb1aa53a6"
@@ -221202,7 +221197,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "ByteDance tái cơ cấu vì AI: CEO trực tiếp nắm Seed, gộp đội sản phẩm và kỹ thuật, cược vào mô hình tự phát triển",
+      "editorial_headline_vi": "ByteDance gộp đội sản phẩm, CEO nắm Seed; Doubao Work đạt 8 triệu người dùng/ngày nhưng Doubao 2.2 còn chậm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -221215,34 +221210,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.4,
+        "value": 7.75,
         "answers": {
           "what": 9,
-          "why": 9,
-          "notable": 8,
-          "meaning": 7
+          "why": 8,
+          "notable": 7,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader meets 'từ chối đường tắt chưng cất' only in the last paragraph, with no explanation of what it is or why ByteDance chose it.",
-            "fix": "Add Zhu Wenjia's Dec. 3 reasoning: distilling stronger rivals' outputs would boost performance quickly but mask weaknesses in Seed's own pretraining. He also admitted a gap with leading labs (p010-p011)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The text presents the Doubao 2.2 delay with 'Dù vậy' after the Doubao Work figures, not as the time cost of building its own models.",
-            "fix": "Frame the delay as the trade-off the source names: 'The trade-off is time' (p013), following the no-distillation choice."
+            "problem": "The reader is told that building its own models costs time but not that ByteDance chose not to distill rival models. The reader also does not get Zhu Wenjia's reason: distillation would mask weaknesses in Seed's own pretraining.",
+            "fix": "Add that Seed executive Zhu Wenjia acknowledged a gap with leading labs but defended not distilling rival models, because doing so would hide pretraining weaknesses (p010-p011). Also add that Seed trains on Chinese-made chips (p012)."
           },
           {
             "question": "notable",
-            "problem": "The reader misses the consumer and developer side of the strategy.",
-            "fix": "Mention Doubao's estimated 419 million MAU in September (p018) and that Seedance API revenue has passed in-house apps such as Jimeng, with about half coming from overseas (p019-p020)."
+            "problem": "The Doubao Work figure appears only in the headline, without context, and drops 'more than' and the RMB 2 billion ARR.",
+            "fix": "In the body, say that Doubao Work, a Feishu-based AI productivity product launched in August, had more than 8 million DAU and over RMB 2 billion in enterprise ARR by Nov. 18, and that it faces Tencent and Alibaba (p016)."
           },
           {
             "question": "what",
-            "problem": "The text does not say who now leads the consolidated units.",
-            "fix": "Name Zhi Ying (product strategy), Liang Yuming (engineering and R&D) and Liu Zuotao (algorithms) (p004)."
+            "problem": "The enterprise-sales side of the reorganization is missing.",
+            "fix": "Mention that Tan Dai, head of the Creativity Service Platform that handles enterprise AI sales, will also report to Liang (p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The consumer reach behind the 'reach alone' conclusion is missing.",
+            "fix": "Add QuestMobile's estimate of 419 million Doubao MAU in September and its use as a shopping entry point (p017-p018)."
           }
         ],
         "writer_boats": [
@@ -221250,8 +221245,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "0940ed66f8146af50f0f80b50132c05dde374e57b728f9401a6234150fce74b3",
-        "scored_at": "2026-12-09T09:06:25.598364+00:00"
+        "prose_sha256": "c2863754122866202e1091cc74bd5cc62f92bcc58bc0f123c82d8469d2582aad",
+        "scored_at": "2026-12-09T11:10:37.021364+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -221454,10 +221449,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.12298",
       "key_points": [
-        "Nhóm tác giả giới thiệu UpBeat, mô hình tạo cử chỉ cho tác nhân ảo (agent, phần mềm tương tác) khi đang nói và nghe, chỉ dùng phần lời nói đã xảy ra mà không nhìn trước âm thanh nào. Họ cũng đề xuất phép kiểm tra nhìn trước: thay âm thanh sau một điểm cắt bằng nhiễu rồi tìm khung đầu ra đầu tiên bị thay đổi.",
-        "Theo các tác giả, nhiều phương pháp hiện có làm lộ thông tin tương lai qua bước mã hóa lời nói và giải mã chuyển động, chẳng hạn bộ mã hóa hai chiều HuBERT cho mọi khung truy cập lời nói đến sau. UpBeat được huấn luyện chưng cất từ một mô hình thầy nhìn được lời nói tương lai, trong khi UpBeat chỉ thấy phần lời nói đã qua.",
-        "UpBeat cũng xóa độ trễ 67 ms của mô hình trực tuyến cơ sở của nhóm khi không chưng cất.",
-        "Đây là kết quả do các tác giả tự báo cáo trên benchmark của họ và trên BEAT2."
+        "Các tác giả giới thiệu UpBeat, mô hình tạo cử chỉ cho tác nhân ảo (agent, phần mềm tương tác) khi nói và nghe, chỉ dựa trên lời nói đã quan sát, không nhìn trước âm thanh nào. Theo họ, nhiều phương pháp hiện có làm lộ thông tin tương lai, chẳng hạn bộ mã hóa hai chiều như HuBERT khiến mỗi khung truy cập lời nói đến sau dù đã có mặt nạ nhân quả.",
+        "UpBeat được huấn luyện chưng cất từ mô hình thầy nhìn được lời nói tương lai trong khi chính nó chỉ thấy phần đã qua, và khi suy luận, cơ chế hướng dẫn thích ứng theo độ bất định giúp nó dựa nhiều hơn vào lời nói khi chưa chắc điều gì đến tiếp.",
+        "UpBeat cũng xóa độ trễ 67 ms của mô hình trực tuyến cơ sở không chưng cất của nhóm.",
+        "Trên BEAT2, UpBeat vượt StreamTalk chạy không nhìn trước về chỉ số FGD, và độ nhất quán nhịp của nó gần chuyển động thật hơn EMAGE và LoM chạy ngoại tuyến. Đây là kết quả thí nghiệm do các tác giả tự báo cáo trên E3D-Online và BEAT2, nên chưa cho biết gì về việc dùng ngoài thực tế."
       ],
       "same_event_coverage_ids": [
         "67bdaa53aedc5bef03a2"
@@ -221471,7 +221466,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "UpBeat tạo cử chỉ theo lời nói mà không nhìn trước âm thanh, gấp đôi độ chính xác truy xuất của EMAGE trên E3D-Online",
+      "editorial_headline_vi": "UpBeat tạo cử chỉ không nhìn trước lời nói, gấp đôi EMAGE (33,2% so 16,6%) trên bộ đo E3D-Online của nhóm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -221484,40 +221479,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.5,
+        "value": 7.25,
         "answers": {
           "what": 7,
           "why": 9,
-          "notable": 5,
-          "meaning": 5
+          "notable": 6,
+          "meaning": 8
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "UpBeat cũng xóa độ trễ 67 ms của mô hình trực tuyến cơ sở của nhóm khi không chưng cất.",
-            "explanation": "p004: UpBeat removes the 67 ms lag of 'our online baseline without distillation'. 'Without distillation' describes the baseline. The Vietnamese places the condition on UpBeat removing the lag, which changes the scope."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The body never gives the headline result's numbers or its key condition.",
-            "fix": "State 33.2% vs 16.6% speech-motion retrieval accuracy on E3D-Online, achieved even though EMAGE observes 2 s of future speech (p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "The 67 ms sentence misplaces 'without distillation'.",
-            "fix": "Rephrase so that the baseline is the model without distillation, and UpBeat removes that baseline's 67 ms lag (p004)."
+            "problem": "The text says UpBeat doubles EMAGE's score but never tells the reader that EMAGE had 2 s of future speech while UpBeat had none. That condition is the core of the result.",
+            "fix": "Add in the body that EMAGE observes 2 s of future speech, yet UpBeat reaches 33.2% retrieval accuracy against EMAGE's 16.6% on E3D-Online (outlet:p004)."
           },
           {
             "question": "what",
-            "problem": "The audit's main finding is missing: the reader does not learn that existing causal models actually depend on future speech.",
-            "fix": "Add that the audit showed even state-of-the-art causal models depend on future speech, one by at least 6.9 s (p004)."
+            "problem": "The look-ahead audit is missing, along with its finding that state-of-the-art causal models depend on future speech, one of them by at least 6.9 s.",
+            "fix": "Mention the audit, which replaces the audio after a cut point with noise and finds the first output frame that changes, and its 6.9 s finding (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "E3D-Online is named only in the headline, as the group's benchmark. The reader never learns that it is an online conversational benchmark with speaking and listening subsets and a signed lead/lag timing metric.",
+            "fix": "Briefly describe E3D-Online and its lead/lag timing metric (outlet:p004)."
           },
           {
             "question": "meaning",
-            "problem": "BEAT2 is mentioned but no result is given, and E3D-Online is never introduced.",
-            "fix": "Add that on BEAT2 UpBeat beats zero-look-ahead StreamTalk in FGD and has beat consistency closer to real motion than offline EMAGE and LoM. Introduce E3D-Online as the authors' online conversational benchmark with speaking and listening subsets (p004)."
+            "problem": "The 67 ms lag removal stands alone, without its cause. The source attributes it to the comparison with the online baseline that has no distillation.",
+            "fix": "Say that distillation removes the 67 ms lag of the online baseline trained without it (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -221525,8 +221514,360 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "f6a28dc1aabddd06fb9221164c0f5fcece07b839545cd7b4814a8f38e4bde256",
-        "scored_at": "2026-12-09T09:06:25.598524+00:00"
+        "prose_sha256": "592668975ad6660b0ce9c39c1df8670959ab8ffc8a09535fbcbb03e1d2e374af",
+        "scored_at": "2026-12-09T11:12:22.003115+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "93d1197b7ec636a5347c",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-09/our-reporter-tested-ai-agents-here-s-how-they-compare",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "aa890e60163e38c71536"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "560faa935648391cf445",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3377427/china-wont-achieve-scale-memory-chips-ai-until-least-2028-research-firm-says",
+      "key_points": [
+        "TrendForce analysts say China's push to scale shipments of advanced HBM for AI systems will stay constrained until at least 2028.",
+        "The constraints are technical hurdles and the threat of tighter US export controls.",
+        "Chinese memory makers still trail SK Hynix, Samsung Electronics and Micron Technology in performance and manufacturing yield.",
+        "Local players still rely on front-end wafer processes at the 17-nanometre node, while global leaders have moved to fifth- and sixth-generation 10-nanometre-class nodes."
+      ],
+      "same_event_coverage_ids": [
+        "af353e3bb4f52d5ee68f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "TrendForce forecast that China won't scale AI memory (HBM) chips until at least 2028",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Avril Wu"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "a3fe59b272f1d4c8190c",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/chatgpt-muse-gemini-compete-as-personal-assistants-best-ai-agents-for-you",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "24afadfd5092fa3eb800"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2d39b858737326dde8ff",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/bhashini-signs-mou-with-lic-to-bring-indic-language-ai-to-insurance",
+      "key_points": [
+        "The Digital India BHASHINI Division signed an MoU with state-owned insurer LIC on December 7 to bring multilingual AI to the insurance sector.",
+        "BHASHINI will bring its language technology to LIC's digital ecosystem through the National Hub for Language Technology.",
+        "The technologies include speech-to-text, text-to-speech and machine translation for customer support and onboarding.",
+        "The partnership will also cover document processing and domain-specific language resources."
+      ],
+      "same_event_coverage_ids": [
+        "9a982e58a0dd2c244c1d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "BHASHINI and LIC sign an MoU for Indic-language AI in insurance",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Amitabh Nag",
+          "Girija S. Sukumaran",
+          "R Doraiswamy"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "64ca722f5bcdcbec5283",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/tcs-selected-to-build-ai-powered-digital-platform-for-bis",
+      "key_points": [
+        "Tata Consultancy Services (TCS) được Cục Tiêu chuẩn Ấn Độ (BIS) chọn để hiện đại hoá Manakonline, cổng số tập trung của BIS, bằng các tính năng AI. Dự án sẽ gộp các dịch vụ xây dựng tiêu chuẩn, chứng nhận, đóng dấu kim hoàn và phòng thí nghiệm, hiện chạy trên nhiều nền tảng khác nhau.",
+        "TCS sẽ xây cổng trên DigiBOLT của hãng, kết hợp ứng dụng web và di động với tự động hoá quy trình, phân tích dữ liệu và hệ thông tin địa lý. TCS dự kiến cổng nâng cấp phục vụ gần 7,5 lakh người dùng, gồm nhà sản xuất, phòng thí nghiệm, người nộp hồ sơ chứng nhận, tiệm kim hoàn và người tiêu dùng.",
+        "TCS cho biết các tính năng AI sẽ giúp đơn giản hoá quy trình chứng nhận, giảm lỗi và chậm trễ không cần thiết, và giúp cán bộ BIS ưu tiên hồ sơ cần xem xét kỹ hơn. Thông cáo không nói rõ mô hình hay ứng dụng AI nào sẽ đảm nhiệm các việc này.",
+        "Tổng giám đốc BIS Sanjay Garg nói nền tảng Manakonline thế hệ mới sẽ giúp BIS mang lại trải nghiệm tích hợp, minh bạch và thân thiện hơn cho các bên liên quan."
+      ],
+      "same_event_coverage_ids": [
+        "8a980e341ef0660c1aa8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "TCS selected to build BIS's AI-powered Manakonline portal",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "TCS được Cục Tiêu chuẩn Ấn Độ chọn nâng cấp cổng Manakonline bằng AI, chưa công bố giá trị hợp đồng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/tcs-selected-to-build-ai-powered-digital-platform-for-bis"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader learns only that the contract value is undisclosed, and only from the headline. The reader is not told that there is also no implementation schedule or expected launch date, so they cannot judge when the portal will arrive.",
+            "fix": "Add a body sentence saying TCS and BIS have not disclosed the contract value, the implementation schedule or the expected launch date of the upgraded portal (p014)."
+          },
+          {
+            "question": "notable",
+            "problem": "'7,5 lakh' is an Indian unit that most Vietnamese readers will not understand, so the scale of the user base is lost.",
+            "fix": "Write the figure as about 750,000 users ('khoảng 750.000 người dùng'). Keeping '7,5 lakh' in brackets is optional (p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not see that this project is part of a wider push to bring AI into Indian government digital services.",
+            "fix": "Optionally add one sentence: MeitY chose CoRover and Kyndryl to build an agentic AI platform for DigiLocker, and the CAG launched CAG-BHASHINI Anuvaad to translate official documents (p012, p013)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "1da814cd2405b4d9aca48a1d9e9adccb02b20454f49932ad77f3869caad0c430",
+        "scored_at": "2026-12-09T11:07:23.806563+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "4c75b82226e7c5bf280d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use",
+      "key_points": [
+        "Reps. Josh Gottheimer and John Moolenaar are introducing the TRACE Act, a 'know your customer' proposal for open-source AI.",
+        "Platforms like Hugging Face and GitHub would have to verify the identity of customers who upload or download powerful AI models and hacking tools developed by foreign adversaries.",
+        "The Commerce Department would write and enforce the rules.",
+        "The bill includes fines of up to $50,000 for non-compliant platforms and penalties of up to $10,000 for user violations.",
+        "Microsoft President Brad Smith alluded to a similar idea in a Washington speech on Tuesday."
+      ],
+      "same_event_coverage_ids": [
+        "3d26b4736b10902b132e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "TRACE Act: bipartisan 'know your customer' bill for open-source AI model platforms",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Josh Gottheimer",
+          "John Moolenaar",
+          "Brad Smith"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "cb71f6a4c2587b3c22c1",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "676b0f1eb8c7683853fe"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "63bb0cdcb4f41dff6a95",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.13444",
+      "key_points": [
+        "DoZero is a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization.",
+        "Each model is a single mixture-of-experts encoder with a mean-pooled single vector and 128-dimensional per-token vectors scored with MaxSim.",
+        "Training distills Qwen3-Embedding-8B on 800k Portuguese texts, then trains on up to 690k synthetic query-passage pairs.",
+        "On MTEB-BR the 1.5M and 7.5M models reach 48.6 and 50.0 macro when search tasks use the MaxSim view.",
+        "No model below 97M parameters on the MTEB-BR leaderboard scores higher."
+      ],
+      "same_event_coverage_ids": [
+        "959e8a44895de8b2678e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DoZero: tiny Brazilian-Portuguese embedding models trained from scratch",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "288a13d1e51252c7b803",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.13496",
+      "key_points": [
+        "Các tác giả giới thiệu Sample&Fuse, công cụ nâng cấp ảnh dựng từ 3D Gaussian Splatting feed-forward (dựng cảnh 3D từ vài ảnh trong một lượt). Theo họ, công cụ này đạt PSNR cao nhất trong các bộ nâng cấp được đánh giá trên cùng các ảnh dựng.",
+        "Các tác giả cho rằng dọc mỗi tia, trọng số tổng hợp của các Gaussian tạo ra phân bố độ sâu ứng viên chứa nhiều thông tin hơn một độ sâu đơn lẻ, và Sample&Fuse lấy mẫu ảnh đầu vào ở nhiều độ sâu từ phân bố đó rồi học cách trộn màu với ảnh dựng.",
+        "Theo các tác giả, một mạng huấn luyện trên ảnh dựng của một mô hình feed-forward cải thiện các mô hình nền chưa từng thấy mà không cần huấn luyện lại, giảm LPIPS trung bình 38% với sáu ảnh đầu vào.",
+        "Các tác giả cho biết công cụ chuyển sang bộ dữ liệu mới và ảnh 4K theo kiểu zero-shot (không huấn luyện thêm)."
+      ],
+      "same_event_coverage_ids": [
+        "21da94c3a161811e85f8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Sample&Fuse: per-ray depth distributions to enhance feed-forward 3D Gaussian Splatting renders",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Sample&Fuse giảm trung bình 38% LPIPS cho ảnh dựng 3D Gaussian Splatting khi dùng sáu ảnh đầu vào",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.13496"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.5,
+        "answers": {
+          "what": 9,
+          "why": 5,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is not told what problem the method solves or why earlier enhancers fall short, so the advance has no context.",
+            "fix": "Add that feed-forward 3DGS renders often miss fine details visible in nearby input views, and that existing enhancers either use generative priors prone to hallucination or rely on image matching or a single depth per pixel, which fails where the reconstruction is inaccurate (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The source stresses that the enhancer itself is single-pass and feed-forward. The Vietnamese gives this only for the 3DGS backbone.",
+            "fix": "Note that Sample&Fuse is a single-pass, feed-forward enhancer (p004)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "59c811a5063123912aabe9b362a335da3402fef9c0189d5a9b93d0f5eb716851",
+        "scored_at": "2026-12-09T11:06:13.732151+00:00"
       },
       "writer_models": [
         "sonnet"
