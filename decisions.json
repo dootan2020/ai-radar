@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T11:12:22.009419+00:00",
-  "input_generated_at": "2026-12-09T10:46:44Z",
+  "generated_at": "2026-12-09T13:13:11.226095+00:00",
+  "input_generated_at": "2026-12-09T12:46:55Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -221173,10 +221173,10 @@
       "use_original_title": false,
       "source_url": "https://technode.com/2026/12/09/bytedance-reorganizes-for-ai-and-bets-on-homegrown-models/",
       "key_points": [
-        "Ngày 8 tháng Mười Hai, CEO Liang Rubo của ByteDance trực tiếp nắm Seed, đơn vị mô hình nền tảng (mô hình AI lớn làm gốc cho nhiều sản phẩm), và công ty gộp đội chiến lược sản phẩm, kỹ thuật và thuật toán của Douyin, TikTok, Toutiao, Tomato Novel và Hongguo Short Drama. Zhi Ying phụ trách chiến lược sản phẩm, Liang Yuming dẫn đầu mảng kỹ thuật và R&D tập trung, còn Liu Zuotao đứng đầu đội thuật toán chung.",
+        "CEO Liang Rubo của ByteDance trực tiếp nắm Seed, đơn vị mô hình nền tảng (mô hình AI lớn làm gốc cho nhiều sản phẩm), từ ngày 8 tháng Mười Hai. Công ty cũng gộp các đội chiến lược sản phẩm, kỹ thuật và thuật toán của Douyin, TikTok, Toutiao, Tomato Novel và Hongguo Short Drama.",
         "Theo IT Home, ByteDance nói các thay đổi giúp dùng lại công nghệ và hạ tầng giữa các sản phẩm, giảm chi phí biên, trong khi các mảng kinh doanh vẫn tương đối độc lập.",
-        "Ở mảng nhà phát triển, doanh thu API của Seedance đã vượt doanh thu từ các ứng dụng tự phát triển như Jimeng, và khoảng một nửa doanh thu Seedance đến từ thị trường nước ngoài, theo TechNode.",
-        "TechNode nhận xét ByteDance đang đưa hệ sinh thái sản phẩm đồ sộ vào phục vụ AI, nhưng riêng sức tiếp cận thì không giữ được khách hàng. Cái giá của việc tự xây mô hình là thời gian: Doubao 2.2, dự kiến ra từ tháng Tám, vẫn chưa ra mắt tính đến ngày 7 tháng Mười Hai, theo The Paper."
+        "QuestMobile ước tính Doubao có 419 triệu người dùng hoạt động mỗi tháng trong tháng Chín.",
+        "TechNode nhận xét riêng sức tiếp cận sẽ không giữ được khách, và ByteDance phải chứng minh việc tự xây mô hình tạo ra thứ đáng chờ."
       ],
       "same_event_coverage_ids": [
         "2dc82fffee3eb1aa53a6"
@@ -221197,7 +221197,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "ByteDance gộp đội sản phẩm, CEO nắm Seed; Doubao Work đạt 8 triệu người dùng/ngày nhưng Doubao 2.2 còn chậm",
+      "editorial_headline_vi": "ByteDance để CEO trực tiếp nắm Seed, gộp đội sản phẩm; Doubao Work vượt 8 triệu người dùng ngày, Doubao 2.2 chưa ra",
       "summary_sources": [
         {
           "id": "outlet",
@@ -221210,34 +221210,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.75,
+        "value": 6.65,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 8,
-          "notable": 7,
-          "meaning": 6
+          "notable": 5,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader is told that building its own models costs time but not that ByteDance chose not to distill rival models. The reader also does not get Zhu Wenjia's reason: distillation would mask weaknesses in Seed's own pretraining.",
-            "fix": "Add that Seed executive Zhu Wenjia acknowledged a gap with leading labs but defended not distilling rival models, because doing so would hide pretraining weaknesses (p010-p011). Also add that Seed trains on Chinese-made chips (p012)."
+            "problem": "The reader is told ByteDance must prove that building its own model is 'worth waiting for' but never learns what the wait is or why it exists.",
+            "fix": "Add that Seed executive Zhu Wenjia admitted a gap with leading labs but defended not distilling rival models, because distillation would hide weaknesses in Seed's own pretraining (p010-p011). Add that the trade-off is time: Doubao 2.2, expected in August, had not launched by Dec. 7 (p013)."
           },
           {
             "question": "notable",
-            "problem": "The Doubao Work figure appears only in the headline, without context, and drops 'more than' and the RMB 2 billion ARR.",
-            "fix": "In the body, say that Doubao Work, a Feishu-based AI productivity product launched in August, had more than 8 million DAU and over RMB 2 billion in enterprise ARR by Nov. 18, and that it faces Tencent and Alibaba (p016)."
+            "problem": "The headline's Doubao Work figure has no support in the body. The 419 million MAU figure stands alone and does not show how ByteDance turns it into business.",
+            "fix": "Add that Doubao Work launched in August and by Nov. 18 had more than 8 million DAU and over RMB 2 billion in enterprise ARR, while facing Tencent and Alibaba (p016). Add that Doubao became a shopping entry point with Douyin livestreams and orders inside the app (p017-p018)."
+          },
+          {
+            "question": "notable",
+            "problem": "The developer and enterprise side is missing entirely.",
+            "fix": "Mention that Seedance API revenue has passed revenue from in-house apps such as Jimeng, that about half comes from overseas, and that Tencent is a top-three customer (p019-p020)."
           },
           {
             "question": "what",
-            "problem": "The enterprise-sales side of the reorganization is missing.",
-            "fix": "Mention that Tan Dai, head of the Creativity Service Platform that handles enterprise AI sales, will also report to Liang (p006)."
+            "problem": "The reader does not learn who now leads the consolidated teams or that enterprise AI sales also moved under the CEO.",
+            "fix": "Name Zhi Ying (product strategy), Liang Yuming (engineering and R&D) and Liu Zuotao (algorithms) (p004). Add that Tan Dai, head of enterprise AI sales, reports to Liang (p006)."
           },
           {
-            "question": "notable",
-            "problem": "The consumer reach behind the 'reach alone' conclusion is missing.",
-            "fix": "Add QuestMobile's estimate of 419 million Doubao MAU in September and its use as a shopping entry point (p017-p018)."
+            "question": "why",
+            "problem": "The overall purpose of the reorganization is thinner than in the source.",
+            "fix": "State that the goal is to bring model research, product and sales closer together to turn AI investment into products for consumers, businesses and developers (p001)."
           }
         ],
         "writer_boats": [
@@ -221245,8 +221250,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "c2863754122866202e1091cc74bd5cc62f92bcc58bc0f123c82d8469d2582aad",
-        "scored_at": "2026-12-09T11:10:37.021364+00:00"
+        "prose_sha256": "1e0056c10e07c999c8a0c24585513afb9f7e3d6b5ec61752c3808b3ead1e1482",
+        "scored_at": "2026-12-09T13:12:27.157553+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -221811,10 +221816,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.13496",
       "key_points": [
-        "Các tác giả giới thiệu Sample&Fuse, công cụ nâng cấp ảnh dựng từ 3D Gaussian Splatting feed-forward (dựng cảnh 3D từ vài ảnh trong một lượt). Theo họ, công cụ này đạt PSNR cao nhất trong các bộ nâng cấp được đánh giá trên cùng các ảnh dựng.",
-        "Các tác giả cho rằng dọc mỗi tia, trọng số tổng hợp của các Gaussian tạo ra phân bố độ sâu ứng viên chứa nhiều thông tin hơn một độ sâu đơn lẻ, và Sample&Fuse lấy mẫu ảnh đầu vào ở nhiều độ sâu từ phân bố đó rồi học cách trộn màu với ảnh dựng.",
-        "Theo các tác giả, một mạng huấn luyện trên ảnh dựng của một mô hình feed-forward cải thiện các mô hình nền chưa từng thấy mà không cần huấn luyện lại, giảm LPIPS trung bình 38% với sáu ảnh đầu vào.",
-        "Các tác giả cho biết công cụ chuyển sang bộ dữ liệu mới và ảnh 4K theo kiểu zero-shot (không huấn luyện thêm)."
+        "Nhóm tác giả giới thiệu Sample&Fuse, công cụ nâng chất lượng ảnh dựng bằng 3D Gaussian Splatting (kỹ thuật dựng cảnh 3D từ vài ảnh đầu vào chỉ trong một lượt). Họ cho biết Sample&Fuse đạt PSNR cao nhất trong các bộ nâng cấp được đánh giá trên cùng ảnh dựng.",
+        "Theo các tác giả, ảnh dựng thường thiếu chi tiết mịn, còn nhiều cách nâng cấp hiện có dễ gây ảo giác hoặc kém tin cậy ở chỗ bản dựng không chính xác. Sample&Fuse lấy mẫu ảnh đầu vào ở nhiều độ sâu rút từ phân bố của các Gaussian, rồi học cách trộn màu lấy mẫu với ảnh dựng.",
+        "Theo các tác giả, một mạng huấn luyện trên ảnh dựng của một mô hình giúp cải thiện các mô hình chưa từng thấy mà không cần huấn luyện lại, giảm chỉ số LPIPS trung bình 38% với sáu ảnh đầu vào.",
+        "Các tác giả cho biết công cụ này chuyển zero-shot (không huấn luyện thêm) sang bộ dữ liệu mới và ảnh 4K."
       ],
       "same_event_coverage_ids": [
         "21da94c3a161811e85f8"
@@ -221828,7 +221833,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Sample&Fuse giảm trung bình 38% LPIPS cho ảnh dựng 3D Gaussian Splatting khi dùng sáu ảnh đầu vào",
+      "editorial_headline_vi": "Sample&Fuse nâng cấp ảnh dựng 3D Gaussian Splatting, giảm LPIPS trung bình 38% với sáu ảnh đầu vào theo tác giả",
       "summary_sources": [
         {
           "id": "outlet",
@@ -221841,24 +221846,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.5,
+        "value": 9.25,
         "answers": {
           "what": 9,
-          "why": 5,
+          "why": 8,
           "notable": 10,
-          "meaning": 9
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "why",
-            "problem": "The reader is not told what problem the method solves or why earlier enhancers fall short, so the advance has no context.",
-            "fix": "Add that feed-forward 3DGS renders often miss fine details visible in nearby input views, and that existing enhancers either use generative priors prone to hallucination or rely on image matching or a single depth per pixel, which fails where the reconstruction is inaccurate (p004)."
+            "problem": "The reader does not learn the key insight: along each target ray the Gaussians' compositing weights give a distribution over candidate depths that carries more information than any single depth, even where the reconstruction is inaccurate.",
+            "fix": "Add one sentence on this insight from p004 before describing the sampling at several depths."
           },
           {
             "question": "what",
-            "problem": "The source stresses that the enhancer itself is single-pass and feed-forward. The Vietnamese gives this only for the 3DGS backbone.",
-            "fix": "Note that Sample&Fuse is a single-pass, feed-forward enhancer (p004)."
+            "problem": "The Vietnamese gloss defines 3D Gaussian Splatting itself as reconstructing from a few images in one pass. The source applies that to feed-forward 3DGS, and Sample&Fuse is itself a single-pass, feed-forward enhancer.",
+            "fix": "Write 'feed-forward 3D Gaussian Splatting' and note that Sample&Fuse also runs in a single pass (p004)."
           }
         ],
         "writer_boats": [
@@ -221866,12 +221871,429 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "59c811a5063123912aabe9b362a335da3402fef9c0189d5a9b93d0f5eb716851",
-        "scored_at": "2026-12-09T11:06:13.732151+00:00"
+        "prose_sha256": "420f4b9729f7e433b849546f0fc8ef96e55ad04523cf884fcd5b47f05ff12485",
+        "scored_at": "2026-12-09T13:12:27.157641+00:00"
       },
       "writer_models": [
         "sonnet"
       ]
+    },
+    {
+      "id": "8fe57ae825c095c1aa7a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-09/ai-pioneer-sebastian-thrun-joins-aix-ventures-to-turn-research-into-reality",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a71da4047114669ec4c4"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "27439c66a271f66539cf",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "key_points": [
+        "Reflection Robotics closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund.",
+        "Reflection is revealing its first foundation model, RM-1, intended to be compatible with millions of existing factory robot arms.",
+        "The startup was co-founded in 2025 by Arsalan Mousavian, Clemens Eppner, and Christopher Xie.",
+        "Mousavian says the transformer-based model can learn tasks like sorting and fastening after a brief demonstration."
+      ],
+      "same_event_coverage_ids": [
+        "b512d42dd4f44ba52dd4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Reflection Robotics RM-1 robot foundation model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Arsalan Mousavian",
+          "Clemens Eppner",
+          "Christopher Xie",
+          "Bobby Yazdani"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "0258b8176010c1c1e2d3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "key_points": [
+        "Governor Kathy Hochul announced regulatory reforms across dozens of state agencies as part of an effort to cut red tape using AI.",
+        "A draft document outlined 516 proposed regulatory changes across 42 state agencies.",
+        "Her team used AI to find outdated and burdensome rules, fees, and fines."
+      ],
+      "same_event_coverage_ids": [
+        "ff13dbc8cdec47d0f8d2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "New York Governor Hochul's AI-assisted regulatory reforms",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Kathy Hochul"
+        ],
+        "availability": "region_locked:New York",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "f4a855c855a3802408ed",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/09/2026/asian-development-bank-sees-ai-risks-for-asia",
+      "key_points": [
+        "The ADB projected 5% growth in developing Asia and the Pacific.",
+        "The ADB president warned that a sharper-than-expected slowdown in AI investment and amplified AI-related volatility in financial markets are major risks.",
+        "Some memory chip prices fell last month for the first time in nearly two years, according to Bloomberg."
+      ],
+      "same_event_coverage_ids": [
+        "aa280ad643789815c17f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Asian Development Bank warns of AI-related growth risks",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "3c0e006d16dafe82991c",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "key_points": [
+        "Tác giả bài trên Wired thử Ex-Bot, chatbot (chương trình trò chuyện tự động) của ứng dụng hẹn hò Hily, được quảng bá là một “người yêu cũ AI cố tình tệ” và chỉ mở đến ngày 3/1. Tác giả chia tay người yêu cũ tên V từ tháng 10/2025 và vẫn bị thôi thúc nhắn lại cho anh ấy.",
+        "Theo tác giả, Hily dựng bot giả người yêu cũ tệ thay vì một nhà trị liệu để can ngăn mọi người quay lại với người cũ trong dịp lễ. Phó giáo sư Alexis Hiniker của Đại học Washington nói chatbot thường củng cố quan điểm của người dùng, kể cả khi quan điểm ấy không giúp ích hay thiếu chính xác.",
+        "Khi tác giả nhắn rằng không thể ngừng nghĩ về người cũ, bot nói luôn biết tác giả khó buông bỏ rồi chặn tác giả. Hôm sau, được hỏi lý do bị chặn, bot nói dối rằng điện thoại của nó trục trặc.",
+        "Tác giả nhận định rằng trò chuyện với người yêu cũ giả lập vẫn khơi dậy cảm xúc, bất kể bot cư xử thế nào, rồi quyết định buông bỏ và không trả lời bot nữa. Julia Kolesnyk của Hily nói các dịch vụ khác trên thị trường quá nhẹ nhàng với người dùng và cần có thêm quy định."
+      ],
+      "same_event_coverage_ids": [
+        "945dee16bf0c164e6b46"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Ex-Bot, a deliberately rude AI chatbot meant to stop contacting an ex",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Wired thử Ex-Bot của Hily, bot giả người yêu cũ tệ: bot chặn tác giả, còn cảm xúc cũ vẫn trỗi dậy",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The Vietnamese says the bot answered 'can't stop thinking about you' with 'I always knew you had a hard time letting go' and then blocked the writer. In the source, that reply came to a later message: 'Didn't expect to miss you this much, even tho I suggested we end things' (p011, p013). The first message got a reply about having coffee with new friends (p007).",
+            "fix": "Tie the 'hard time letting go' reply to the writer's admission of missing V despite ending things, and keep the 'gotta run' brush-off before the block (p013)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Kolesnyk's warning that chatbots which make users believe delusional things are risky is missing, as is the fact that Ex-Bot was built as a joke. Her title is also left out.",
+            "fix": "Add that Kolesnyk, Hily's head of brand and communications, said Ex-Bot was built as a joke and that bots fostering delusion are very risky (p016)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Gillath's explanation is missing: a breakup activates the attachment system, and recovery means building other sources of security. This is the source's framing for why the bot felt counterproductive.",
+            "fix": "Add one sentence on Gillath's attachment-theory point and the writer's sense that the bot had the opposite effect (p014, p018, p019)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader never learns that the writer regretted ending the relationship, blamed themself and kept burdening friends with it.",
+            "fix": "Mention that the writer regretted calling off the relationship and kept talking about it with friends (p002, p003, p012)."
+          },
+          {
+            "question": "notable",
+            "problem": "The source's context figure is left out.",
+            "fix": "Add that a 2021 YouGov poll found nearly half of US adults have gotten back with a former partner (p004)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "9273110928d154289b52ed07c42eff7a4aea514c921a53822ac607fd769c491a",
+        "scored_at": "2026-12-09T13:07:45.278945+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "9841dee4cf20099d55bd",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-09/ai-money-advisers-make-stuff-up-aware-super-ceo-warns-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a0c5006c6aea518c8382"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "7980dfbaea27f7ac1272",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/how-vc-funds-changed-their-investment-strategies-in-2026-1",
+      "key_points": [
+        "Theo dữ liệu của Tracxn, trong chín tháng đầu năm 2026, các công ty AI Ấn Độ huy động 1,6 tỷ USD, gần gấp đôi 822 triệu USD cùng kỳ năm trước.",
+        "Pulkit Mehrotra, Phó chủ tịch Unicorn India Ventures, cho biết quỹ này chọn lọc hơn với các giải pháp tự động hóa quy trình bằng AI chung chung, vì nhiều công ty trông giống nhau sau vài cuộc gọi. Ông nói mô hình AI cải thiện nhanh nên một tính năng mới vài tháng trước có thể trở thành tiêu chuẩn.",
+        "Trong quý III, bốn công ty gồm Yotta, Emergent, Sarvam và Freehand chiếm khoảng 90,5% tổng vốn các vòng đã công bố.",
+        "Tác giả kết luận thị trường vốn vẫn đang tăng, nhưng nhà đầu tư ngày càng chọn lọc hơn về nơi đặt tiền."
+      ],
+      "same_event_coverage_ids": [
+        "23c9a08f42a7fd1833c8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Indian AI startup funding and VC strategy in 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Vốn AI Ấn Độ 9 tháng đầu 2026 đạt 1,6 tỷ USD nhưng số vòng gọi vốn giảm 42%, tiền dồn vào vài thương vụ lớn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/how-vc-funds-changed-their-investment-strategies-in-2026-1"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.1,
+        "answers": {
+          "what": 8,
+          "why": 5,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader misses the main division in the market: most money went to AI infrastructure, while application startups raised $390 million, 27% less, and had to prove they could make money.",
+            "fix": "Add the infrastructure-versus-application split from p009-p010."
+          },
+          {
+            "question": "what",
+            "problem": "The body never gives the fall in rounds or the concentration for the nine months; those facts appear only in the headline.",
+            "fix": "State in the body that rounds fell from 149 to 87 and that the 10 largest rounds took 90% of the total (p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Q3 concentration figure has no scale.",
+            "fix": "Add the Q3 total: $492.11 million across 18 disclosed rounds, up 133.7%, against 34 rounds in Q3 2025 (p033)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The conclusion leaves out what investors now test for.",
+            "fix": "Add that an AI product is only the starting point, and that investors check for paid pilots, conversion to customers and dependence on a single customer (p032, p063)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "bf9e8fdef7200b5793cea8748807b65d91cacd76249e1087b88c3814eb20cbb5",
+        "scored_at": "2026-12-09T13:06:36.404805+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "8bfcbf262fae9c953c41",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-09/the-best-ai-agents-can-do-your-digital-chores-if-you-give-them-access",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f3ccd4a9de501acc42db"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "624b23a927cc9374a082",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An Ask HN thread about resources for learning to write well. AI is only mentioned in passing.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50820868",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2e22f4b77d0e3804cd2b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1b6677a958cc5999b0fb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; checker rejected claims; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "checker rejected claims",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.bbc.com/news/articles/cq33gp6jex61o",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2c4e39ac6eb12b5f7743"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Doctors warn on AI as families blame ChatGPT for sons' deaths",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e5a71f7bbafb53e99fd4",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A casual Ask HN personal question about privacy with AI. It has no substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50814983",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0e82c85cb9e337f91bdd"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
