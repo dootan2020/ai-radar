@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T03:12:15.799242+00:00",
-  "input_generated_at": "2026-12-09T02:46:50Z",
+  "generated_at": "2026-12-09T05:15:22.422346+00:00",
+  "input_generated_at": "2026-12-09T04:46:56Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -217953,10 +217953,10 @@
       "use_original_title": false,
       "source_url": "https://www.zerohedge.com/ai/outrage-erupts-after-anthropic-ceo-admits-pushing-ai-laws-behind-scenes-never-read-his-own",
       "key_points": [
-        "Ông Dario Amodei, người đứng đầu Anthropic, viết trong bài đăng dài khoảng 2.200 từ rằng với dự luật SB 1047 của California năm 2024, ông tự viết ra nhiều phương án thay thế, viết phần lớn thư đề xuất sửa đổi gửi cơ quan lập pháp và gọi điện cho thống đốc. Ông cũng cho biết Anthropic thúc đẩy các dự luật mạnh hơn SB 53 ở FL, TN, UT, LA và MA, còn ở Illinois ông tin công ty đã góp phần quan trọng vào đạo luật mạnh nhất nước.",
-        "Bài đăng là phản hồi ông Charlie Bullock, giám đốc chính sách cấp cao của LawAI, người lập luận rằng Anthropic phải được đánh giá qua hành động. Về văn bản liên bang bị lộ hồi tháng 10, ông Amodei cho biết đó chỉ là nỗ lực chuyển khung AAIF của Anthropic thành ngôn ngữ luật sau khi một số văn phòng quốc hội yêu cầu.",
-        "Ông cho biết nếu là nỗ lực thật, ông sẽ đọc từng chữ hai lần như với SB 1047.",
-        "Dân biểu Thomas Massie cho rằng lĩnh vực AI đang ở khoảng bước 3 trong chuỗi sáu bước dẫn tới việc ngành chiếm quyền điều tiết mà ông nêu. Ông Amodei bác cáo buộc này, nói giới phê bình dùng khái niệm đó cho điều tiết AI theo cách vô nghĩa, và hứa sẽ trực tiếp vận động cho các rào chắn an toàn mạnh ở cấp bang lẫn liên bang."
+        "Trong bài đăng khoảng 2.200 từ, thu hút gần 1,9 triệu lượt xem theo outlet, ông Dario Amodei của Anthropic kể đã tự viết nhiều phương án thay thế cho dự luật SB 1047 của California năm 2024, viết phần lớn thư đề xuất sửa đổi gửi cơ quan lập pháp và gọi điện cho thống đốc. Ông cũng thừa nhận chưa đọc văn bản luật liên bang do nhóm của mình soạn.",
+        "Theo ông Amodei, văn bản liên bang bị rò rỉ hồi tháng 10 chỉ là nỗ lực biến Khung AI tiên tiến (AAIF) của Anthropic thành ngôn ngữ luật, sau khi một số văn phòng quốc hội yêu cầu. Ông nói không đọc vì đây không phải nỗ lực thật sự để thông qua một dự luật, và nếu là nỗ lực thật thì ông đã đọc từng chữ hai lần.",
+        "Ông Alexey Fateev phản ứng bằng câu hỏi vì sao giám đốc một công ty AI tư nhân lại trực tiếp viết luật Mỹ.",
+        "Ông Amodei cho rằng giới chỉ trích áp dụng khái niệm \"chiếm quyền điều tiết\" vào luật AI theo cách vô nghĩa, nhưng Dân biểu Thomas Massie viết rằng AI đang ở khoảng bước 3 trong chuỗi sáu bước, mở đầu bằng việc các CEO tự viết luật điều tiết chính mình."
       ],
       "same_event_coverage_ids": [
         "ae6ce5b91740de8d0e82"
@@ -217974,7 +217974,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "CEO Anthropic thừa nhận tự soạn phương án cho luật AI California, nhưng chưa đọc dự thảo liên bang",
+      "editorial_headline_vi": "Dario Amodei của Anthropic nói đã tự soạn phương án luật AI ở nhiều bang, thừa nhận chưa đọc dự thảo liên bang",
       "summary_sources": [
         {
           "id": "outlet",
@@ -217987,34 +217987,45 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.25,
+        "value": 5.65,
         "answers": {
-          "what": 7,
-          "why": 9,
-          "notable": 7,
-          "meaning": 6
+          "what": 6,
+          "why": 5,
+          "notable": 6,
+          "meaning": 5
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "đã tự soạn phương án luật AI ở nhiều bang",
+            "explanation": "The source says Amodei personally wrote alternative architectures only for California's SB 1047 (p007). For FL, TN, UT, LA, MA and IL, it says Anthropic advanced or helped enact bills (p008). It does not say Amodei personally drafted options for those states."
+          }
+        ],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "Paragraph 4 puts Massie's claim first and then says 'Ông Amodei bác cáo buộc này', so the reader thinks Amodei was rebutting Massie.",
-            "fix": "Say that Amodei's post dismissed the regulatory-capture charge as nonsensical and that Massie then answered with his six-step list (outlet:p021)."
+            "question": "what",
+            "problem": "The headline says Amodei personally drafted legal options in many states, but the source says that only about California's SB 1047.",
+            "fix": "Say he personally drafted alternative architectures for California's SB 1047 (p007) and that Anthropic pushed stronger bills in five other states and Illinois (p008)."
           },
           {
             "question": "notable",
-            "problem": "The reader does not learn that Amodei admitted several mistakes with the federal text, said they were all his fault, and said it was too broad on preemption.",
-            "fix": "Add his admission: 'several mistakes … all are ultimately my fault', and the text was 'too broad on preemption', which he did not read himself (outlet:p009-p010)."
+            "problem": "The six-state push and the Illinois 'strongest law in the nation' claim are missing.",
+            "fix": "Name FL, TN, UT, LA and MA as states where Anthropic advanced bills stronger than SB 53, and add Amodei's claim that Anthropic was instrumental in enacting Illinois's strongest law (p008)."
           },
           {
-            "question": "what",
-            "problem": "The story leaves out the scale of the reaction and the core criticism: nearly 1.9 million views and a pile-on over a private company's CEO personally steering US law.",
-            "fix": "Mention the view count and the backlash, for example Alexey Fateev's criticism (outlet:p001, p003)."
+            "question": "why",
+            "problem": "The reader is not told the post was a reply to criticism.",
+            "fix": "Add that Amodei was responding to Charlie Bullock, senior policy director at LawAI, who said Anthropic must be judged on its actions (p006)."
           },
           {
             "question": "meaning",
-            "problem": "The five policy elements Amodei pledged Anthropic will support are missing.",
-            "fix": "List the five elements: internal risk assessments, mandatory testing and auditing, embedded evaluators, a waiting period on recursive self-improvement, and safety-blocking-based pacing (outlet:p030)."
+            "problem": "Amodei's pledge and his commitment to future involvement are missing.",
+            "fix": "Add his pledge to back the five elements of his pacing essay (p030), his statement that the mistakes were 'ultimately my fault' (p009), and his promise to be personally very involved in state and federal legislation (p034)."
+          },
+          {
+            "question": "what",
+            "problem": "Amodei's role is not stated, which weakens the core point that a private company's CEO is shaping law.",
+            "fix": "Identify him as Anthropic's CEO (p001)."
           }
         ],
         "writer_boats": [
@@ -218022,8 +218033,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "982796973d796780f8ad7668aa95bf21d86a98f3cb65d0ea23432a6586fc1f58",
-        "scored_at": "2026-12-08T21:10:52.804403+00:00"
+        "prose_sha256": "2e25bfe1ef15fa89f8bc6f1e78246cb0a13ae3616bbf4258a02f24eb3da3138f",
+        "scored_at": "2026-12-09T05:15:22.358391+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -218196,10 +218207,10 @@
       "use_original_title": false,
       "source_url": "https://fedscoop.com/does-ai-agents-need-a-shared-scientific-learning-system/",
       "key_points": [
-        "Trong bài quan điểm, tác giả Gleb Tsipursky cho rằng mạng lưới tác tử AI (chương trình AI tự làm chuỗi việc) của Bộ Năng lượng Mỹ cần giúp kinh nghiệm của phòng thí nghiệm này cải thiện hoạt động của phòng khác. DOE đã phát hành Genesis Agent Skills hồi tháng 10, và tác giả muốn mở rộng nó để truyền cả kinh nghiệm thực tế.",
-        "Tác giả hình dung hai phòng thí nghiệm: nhóm đầu thấy tác tử xử lý sai một số giả định khi dịch bài báo thành mã và lập quy trình kiểm tra, nhóm sau gặp lỗi tương tự nhiều tháng sau mà không hay biết. Theo tác giả, thư viện chỉ trưng kết quả ấn tượng mà thiếu bằng chứng kiểm chứng sẽ khiến nhà nghiên cứu tin quá mức vào hệ thống lạ.",
-        "Tác giả đề xuất mỗi quy trình ghi rõ bài toán, đầu vào, môi trường đã đánh giá, cách bắt lỗi và lúc nào người làm phải can thiệp. Ví dụ, tác tử lấy tham số thí nghiệm từ tài liệu để chuẩn bị mô phỏng có thể chạy tốt với một họ vật liệu quen thuộc nhưng kém khi tài liệu theo quy ước khác.",
-        "Ông cũng cảnh báo rằng nếu không đổi cách khuyến khích, các nhà khoa học giỏi nhất có thể đóng góp ít cho thư viện chung."
+        "Bộ Năng lượng Mỹ (DOE) đang lập mạng lưới tác tử AI (chương trình AI tự làm chuỗi việc) cho các phòng thí nghiệm quốc gia, và công bố tối đa 20 triệu USD cho hợp tác củng cố nền tảng Genesis Mission. Thứ trưởng Dario Gil mô tả tác tử có thể phối hợp các hoạt động nghiên cứu ngày càng phức tạp.",
+        "Trong bài quan điểm, tác giả Gleb Tsipursky hình dung một phòng thí nghiệm tìm ra cách kiểm tra lỗi tác tử dịch sai giả định khoa học thành mã, còn phòng kia nhiều tháng sau gặp lại lỗi ấy mà không hay biết.",
+        "Theo ví dụ của tác giả, tác tử lấy tham số thí nghiệm từ tài liệu để chuẩn bị mô phỏng có thể chạy tốt với một họ vật liệu quen thuộc nhưng kém khi tài liệu theo quy ước khác. Vì thế ông cho rằng mục thư viện hữu ích cần ghi rõ giới hạn đó.",
+        "Tác giả đề xuất đo hiệu quả bằng số quy trình được nhóm thứ hai kiểm chứng độc lập, thời gian tiết kiệm nhờ dùng lại và số báo lỗi dẫn tới cập nhật, thay vì đếm số tác tử. Ông cảnh báo nếu không đổi cách khuyến khích, các nhà khoa học giỏi nhất có thể đóng góp ít cho thư viện chung."
       ],
       "same_event_coverage_ids": [
         "f0e50bc5e3bbea1a0fd1"
@@ -218215,7 +218226,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bài quan điểm: tác tử AI của DOE cần hệ thống học chung để các phòng thí nghiệm không lặp lại lỗi của nhau",
+      "editorial_headline_vi": "DOE công bố tối đa 20 triệu USD cho Genesis Mission; bài quan điểm đề xuất lab chia sẻ bài học về tác tử AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -218228,34 +218239,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 8.2,
         "answers": {
-          "what": 8,
-          "why": 10,
-          "notable": 9,
-          "meaning": 5
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn the author's proposed measures of success: workflows independently validated by a second group, time saved by reuse, and issues that lead to updated tests. The author contrasts these with counting agents.",
-            "fix": "Add the measurement proposal from outlet:p010."
+            "problem": "The third metric is given as a count of bug reports leading to updates. The source specifies the proportion of reported issues that lead to updated tests or documentation.",
+            "fix": "Say 'tỷ lệ báo lỗi dẫn tới cập nhật kiểm thử hoặc tài liệu' (p010)."
           },
           {
             "question": "meaning",
-            "problem": "The upkeep proposals are missing: a named owner per agent, version and validation date, blame-free failure reporting, and notifying teams that use an affected version.",
-            "fix": "Summarize outlet:p009, and the shared evaluation record from outlet:p007."
+            "problem": "The reader does not learn what the shared library should contain beyond limits. The source lists the problem solved, expected inputs, tested environments, error checks and when a researcher should intervene, and warns that without validation evidence researchers trust too much.",
+            "fix": "Add one sentence summarising p005's required documentation and the overtrust risk."
           },
           {
             "question": "meaning",
-            "problem": "The incentive point is given without the author's remedy: managers should count contributions to reusable workflows as research accomplishments and set aside time for them.",
-            "fix": "Add the remedy from outlet:p008."
+            "problem": "The October release of Genesis Agent Skills is missing. The author presents it as the existing step that the proposal builds on.",
+            "fix": "Mention that DOE released Genesis Agent Skills in October as reusable resources, and the author wants it extended to carry practical lessons (p004)."
           },
           {
             "question": "what",
-            "problem": "The news hook is missing: Dario Gil's description of coordinating agents and the up to $20 million in Genesis Mission partnership funding.",
-            "fix": "Mention the Gil remarks and the funding from outlet:p002."
+            "problem": "Gil's title is shortened to 'Thứ trưởng', which drops 'for Science'.",
+            "fix": "Use 'Thứ trưởng phụ trách khoa học Dario Gil' (p002)."
           }
         ],
         "writer_boats": [
@@ -218263,8 +218274,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "7e87ade10aec9bb422af917514e818aa59c28c19657949fff5de9a83c3c98439",
-        "scored_at": "2026-12-09T03:10:20.151444+00:00"
+        "prose_sha256": "04c858f10981b91b0cd2bf6a3c371b5d286ead6908d597573178fdad9ed06ce2",
+        "scored_at": "2026-12-09T05:13:41.369228+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -218694,10 +218705,10 @@
       "use_original_title": false,
       "source_url": "https://openai.com/index/vulnerability-response-with-ai",
       "key_points": [
-        "OpenAI cho biết nhà nghiên cứu Adam Kues của Searchlight Cyber đã dùng Codex và các mô hình Daybreak của hãng để phát hiện lỗ hổng nghiêm trọng tên NemesIIS trong .NET trên Windows. Theo OpenAI, đó là chuỗi lỗi logic trong phần mềm dùng chung của Microsoft Exchange Server và SharePoint Server.",
-        "OpenAI giải thích hai sản phẩm dùng phần mềm đó theo cách khác nhau, nên xác nhận một bên bị lỗi cho biết tương đối ít về rủi ro của bên kia. Hãng cho biết đã dùng Codex phân tích mã nhị phân của cả hai sản phẩm và tự kiểm chứng trong môi trường nghiên cứu có kiểm soát, trên hệ thống do hãng sở hữu.",
-        "OpenAI nói trên máy chủ Exchange đã thử, kẻ tấn công chạy được mã mà không cần đăng nhập, còn trên máy chủ SharePoint đã thử thì cần tài khoản có quyền thêm hoặc sửa nội dung site. Trong lúc Microsoft làm bản vá, hãng cho biết đã dùng Codex thiết kế và thử các biện pháp bảo vệ tạm thời trong phòng thí nghiệm của mình.",
-        "OpenAI cho rằng sự khác biệt giữa hai máy chủ có thể đổi việc đội bảo mật ưu tiên máy chủ nào, và nói kẻ tấn công cũng sẽ ngày càng dùng được các khả năng này nên người phòng thủ có khoảng thời gian hẹp dần."
+        "OpenAI cho biết Adam Kues của nhóm nghiên cứu Searchlight Cyber đã dùng Codex và các mô hình Daybreak của OpenAI để tìm ra một lỗ hổng nghiêm trọng trong .NET trên Windows. Lỗ hổng có tên NemesIIS là chuỗi lỗi logic trong phần mềm dùng chung của Microsoft Exchange Server và SharePoint Server, và OpenAI cùng Searchlight Cyber tìm hiểu mức độ ảnh hưởng của nó.",
+        "OpenAI giải thích rằng hai sản phẩm dùng phần mềm chung theo cách khác nhau, nên xác nhận một bên có lỗ hổng cho biết khá ít về rủi ro của bên kia. OpenAI nói đã dùng Codex phân tích mã nhị phân của cả hai sản phẩm và tự kiểm chứng kết quả trong môi trường nghiên cứu có kiểm soát, trên hệ thống do hãng sở hữu.",
+        "Theo OpenAI, trên máy chủ Exchange được thử nghiệm, kẻ tấn công có thể chạy mã mà không cần đăng nhập (thực thi mã từ xa không xác thực, gọi tắt là RCE). Trên máy chủ SharePoint được thử nghiệm, việc này đòi hỏi một tài khoản có quyền thêm hoặc sửa nội dung trang.",
+        "OpenAI nhận định sự khác biệt giữa hai máy chủ có thể đổi việc đội bảo mật ưu tiên máy chủ nào và bảo vệ chúng ra sao. OpenAI dự báo những phát hiện kiểu này sẽ ngày càng phổ biến, nhưng kẻ tấn công cũng sẽ dần có các năng lực này, nên người phòng thủ có khoảng thời gian hẹp dần để đi trước."
       ],
       "same_event_coverage_ids": [
         "ef0fba710d4eb59539b4"
@@ -218713,7 +218724,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI dùng Codex lần ra lỗ hổng NemesIIS ở Exchange và SharePoint, thử biện pháp bảo vệ tạm thời trước bản vá",
+      "editorial_headline_vi": "Searchlight Cyber dùng Codex tìm ra lỗ hổng NemesIIS; OpenAI giúp xác định phạm vi ảnh hưởng ở Exchange, SharePoint",
       "summary_sources": [
         {
           "id": "outlet",
@@ -218733,33 +218744,22 @@
           "notable": 10,
           "meaning": 7
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "OpenAI dùng Codex lần ra lỗ hổng NemesIIS",
-            "explanation": "The source says Adam Kues of Searchlight Cyber found the vulnerability using Codex and Daybreak (outlet:p005). OpenAI joined after Searchlight shared the finding, to assess how far it reached. The headline credits the discovery to OpenAI."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The headline says OpenAI found NemesIIS, which contradicts the body and the source.",
-            "fix": "Credit the discovery to Searchlight Cyber researcher Adam Kues using Codex/Daybreak, with OpenAI helping to assess its reach (outlet:p005)."
-          },
-          {
-            "question": "what",
-            "problem": "The reader never learns how the disclosure was handled.",
-            "fix": "Add that OpenAI and Searchlight Cyber reported jointly to Microsoft and notified CISA (outlet:p011)."
+            "problem": "The reader does not learn that the flaw was reported jointly to Microsoft, that CISA was notified, or that temporary protections were tested while Microsoft developed a patch.",
+            "fix": "Add that OpenAI and Searchlight Cyber reported it to Microsoft and notified CISA (p011), and that Codex was used to design and test temporary protections pending the patch (p012)."
           },
           {
             "question": "meaning",
-            "problem": "OpenAI's stated conclusions are missing: it expects more AI-driven discoveries in decades-old software and has widened Daybreak access for defenders.",
-            "fix": "Add the expectation of more discoveries (outlet:p013) and the wider Daybreak access for trusted researchers, maintainers and organisations protecting essential services (outlet:p018)."
+            "problem": "OpenAI's stated response to the narrowing window is missing.",
+            "fix": "Mention the expanded Daybreak access for trusted researchers, security firms, open source maintainers and essential-service operators (p018), and the aim of shortening the time between discovery and fix (p022)."
           },
           {
             "question": "why",
-            "problem": "The reason for the temporary protections is not given.",
-            "fix": "Say they matter for organisations that need time to test and deploy a security update (outlet:p012)."
+            "problem": "OpenAI's purpose of making Codex useful to the defenders who receive vulnerability reports is not conveyed.",
+            "fix": "Add a short clause on OpenAI's stated goal (p002)."
           }
         ],
         "writer_boats": [
@@ -218767,8 +218767,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "7af4e5511773c8e2073b558130b57724f0165093719db013b5c19e46df2bafc3",
-        "scored_at": "2026-12-09T03:10:20.151614+00:00"
+        "prose_sha256": "1eb84bec87dd233ce50f051a60ecfcea3c80c47394b332e1998c8a75d9c6b7a6",
+        "scored_at": "2026-12-09T05:13:41.369350+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -219273,6 +219273,742 @@
         "availability": "global",
         "is_leak": false
       }
+    },
+    {
+      "id": "49f6a0dd31e77ab16c05",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/09/li-auto-reportedly-considers-spinning-off-ai-glasses-business-for-independent-fundraising/",
+      "key_points": [
+        "Theo báo cáo của Leiphone do ITHome dẫn lại, Li Auto đang cân nhắc tách mảng kính AI và gọi vốn độc lập từ đầu năm 2027. Cũng theo báo cáo này, Fan Haoyu sẽ dẫn dắt mảng kính.",
+        "Mảng kính dự kiến mở rộng sang nhóm người tiêu dùng rộng hơn, không chỉ chủ xe Li Auto.",
+        "Kính Livis thế hệ đầu được cho là đã bán ra hơn 100.000 chiếc. Bản cập nhật phần mềm tháng 11 đã thêm cho kính các tính năng như âm lượng thích ứng và dấu mốc khi ghi hình.",
+        "Nếu việc tách ra diễn ra, mảng kính sẽ có đường huy động vốn riêng thay vì phụ thuộc hoàn toàn vào hãng xe, khi phát triển sản phẩm kế tiếp. Sản phẩm đó được cho là Livis thế hệ hai, chuẩn bị ra mắt cuối năm 2027 với chip mới và khả năng hiển thị mới; Li Auto trước đó nói đang đánh giá công nghệ hiển thị trong tròng kính cùng Zeiss để cân bằng trọng lượng và hiệu năng."
+      ],
+      "same_event_coverage_ids": [
+        "8bc4cfa7892b8ac9947d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Li Auto AI glasses business",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Fan Haoyu"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Li Auto được cho là cân nhắc tách mảng kính AI Livis, gọi vốn độc lập từ đầu năm 2027",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/09/li-auto-reportedly-considers-spinning-off-ai-glasses-business-for-independent-fundraising/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.85,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "f51fbaab256b9d0f8b1da24247557d7c228516813460e13de912be5809f6dda6",
+        "scored_at": "2026-12-09T05:09:20.582644+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "eaaaea4a8d174e009804",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://technode.com/2026/12/09/colossal-ai-developer-hpc-ai-tech-reaches-roughly-1-billion-valuation-in-new-funding/",
+      "key_points": [
+        "HPC-AI Tech, developer of Colossal-AI and Open-Sora, completed a financing round valuing it at RMB 7.1 billion, roughly $1 billion.",
+        "Eleven institutions participated, including OPPO, Sinnet and COL Group.",
+        "The amount raised was not disclosed.",
+        "The company plans to focus on infrastructure built around Chinese chips.",
+        "Founder Yang You said the priority is helping domestic computing platforms produce tokens reliably and support private AI models."
+      ],
+      "same_event_coverage_ids": [
+        "2d371c4d41ffae01dd0b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "HPC-AI Tech",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Yang You"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "1f38e0122908a303921b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/09/tencent-workbuddy-can-now-edit-apple-keynote-pages-and-numbers-files/",
+      "key_points": [
+        "Trợ lý AI WorkBuddy của Tencent vừa thêm kết nối tới Keynote, Pages và Numbers của Apple, cho phép người dùng Mac đọc và sửa tài liệu bằng lệnh hội thoại. Thay đổi hiện thẳng trong cửa sổ ứng dụng gốc, kết nối qua hỗ trợ Model Context Protocol (giao thức để AI kết nối với công cụ) của Apple.",
+        "Với Keynote, WorkBuddy tóm tắt slide, dịch đoạn văn bản được chọn và tìm số liệu không nhất quán hoặc ngày đã cũ. Với Pages, nó thay đoạn văn, thêm chữ và chuẩn hóa định dạng như ngày tháng.",
+        "Với Numbers, nó lọc bản ghi, tìm mục thiếu hoặc trùng, tính tổng và ghi kết quả hoặc công thức vào ô được chỉ định.",
+        "Các kết nối chỉ làm việc với tệp đang mở sẵn trong ứng dụng. Chúng không tạo được tài liệu mới hay tự lưu thay đổi, nên người dùng vẫn phải tự mở, lưu và xuất tệp trong ứng dụng của Apple."
+      ],
+      "same_event_coverage_ids": [
+        "ab1e7d8708a4f3a21dac"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tencent WorkBuddy",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tencent WorkBuddy sửa được tệp Keynote, Pages, Numbers đang mở trên Mac, nhưng không tự lưu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/09/tencent-workbuddy-can-now-edit-apple-keynote-pages-and-numbers-files/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "40445fa6e5430427bbcf24b7fc55a415ceb97f6dfea3d331492167426c04f707",
+        "scored_at": "2026-12-09T05:06:40.207963+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "c6f5b759406be64dcfae",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/09/ant-merges-lingguang-and-abao-development-teams-to-focus-on-personal-ai-agents/",
+      "key_points": [
+        "Theo STAR Market Daily, Ant Group đã sáp nhập đội sản phẩm và kỹ thuật của hai trợ lý AI Lingguang và Abao. Đội Lingguang sau sáp nhập do Cai Wei, người đang đứng đầu Lingguang, dẫn dắt và tập trung vào tác tử AI cá nhân (AI tự quản lý và thực hiện công việc cho người dùng).",
+        "Lingguang là trợ lý độc lập, còn Abao nằm trong Alipay và kết nối với hệ sinh thái dịch vụ của Alipay. Bài viết mô tả việc này gom nguồn lực phát triển của hai bên khi Ant mở rộng từ trả lời hội thoại sang quản lý tác vụ liên tục.",
+        "Theo báo cáo, Lingguang đã vượt 20 triệu người dùng, và bản 2.0 ghi nhận hơn 11 triệu lượt thực hiện tác vụ trong hai tuần sau khi ra mắt.",
+        "Điều chỉnh được báo cáo này chỉ liên quan đến các đội phát triển, Ant chưa công bố ngừng hay gộp hai sản phẩm dành cho người dùng."
+      ],
+      "same_event_coverage_ids": [
+        "933c538944f9c890b5c9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Ant Group Lingguang and Abao teams",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Cai Wei"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Ant Group sáp nhập đội phát triển Lingguang và Abao, tập trung vào tác tử AI cá nhân",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/09/ant-merges-lingguang-and-abao-development-teams-to-focus-on-personal-ai-agents/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "b3f9f838662c6cce7f73e2d6bc0b8f649d869669d755fecf875ff796339418b7",
+        "scored_at": "2026-12-09T05:06:40.208077+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "876e35f2e701c95ba6b3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/09/bytedance-ceo-liang-rubo-takes-charge-of-ai-models-in-major-restructuring/",
+      "key_points": [
+        "CEO ByteDance Liang Rubo sẽ trực tiếp lãnh đạo bộ phận Seed Model trong đợt tái cơ cấu. Các nhà nghiên cứu AI cấp cao như Wu Yonghui, Xiang Liang, Shi Guang và Zhu Wenjia sẽ báo cáo cho ông, đưa việc phát triển mô hình nền tảng về dưới sự giám sát trực tiếp của CEO.",
+        "Trong email nội bộ, Liang nói ByteDance cần tăng cường năng lực kỹ thuật dùng chung khi AI phát triển nhanh. Bài viết cho biết các thay đổi nhằm giúp hạ tầng tính toán, mô hình, dữ liệu và hệ thống lõi dùng lại được nhiều hơn ở các sản phẩm gợi ý, AI hội thoại, lập trình và công việc văn phòng.",
+        "Các chức năng chung của Douyin, TikTok, Toutiao, Tomato Novel và phim ngắn Hongguo được gộp lại: Zhi Ying phụ trách chiến lược sản phẩm, Liang Yuming dẫn kỹ thuật, Liu Zuotao quản lý thuật toán.",
+        "Douyin và TikTok giữ tuyến báo cáo sản phẩm hiện có, chỉ thêm quan hệ báo cáo gián tiếp tới Zhi."
+      ],
+      "same_event_coverage_ids": [
+        "2a92551c0ad2b1cdb6f5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ByteDance AI restructuring",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Liang Rubo",
+          "Wu Yonghui",
+          "Xiang Liang",
+          "Shi Guang",
+          "Zhu Wenjia",
+          "Zhi Ying",
+          "Liang Yuming",
+          "Liu Zuotao"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "CEO ByteDance Liang Rubo trực tiếp lãnh đạo bộ phận Seed Model trong đợt tái cơ cấu lớn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/09/bytedance-ceo-liang-rubo-takes-charge-of-ai-models-in-major-restructuring/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "8ed70549eb45bdcedee2205db1d347b60ae04c92eb2b30ba58483ac42cadb16a",
+        "scored_at": "2026-12-09T05:06:40.208126+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "1b2e9111c57cbac5ca5a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "67f3fb103ec384b82dea"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c0a6756d73be9445fe86",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "22c7bab4df20ba96ad74"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "03d32ce1fd9925b6e2f8",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6b5ada87e9fc8f65f4a9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI shopping agents and retailer access",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "68ae7f5bad093d443256",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "key_points": [
+        "Canva ra mắt Cora, trợ lý AI hoạt động xuyên các tính năng của nền tảng để tạo thiết kế, và nói Cora sẽ giảm mạnh chi phí AI của hãng. Việc này diễn ra sau khi công ty sa thải 22% nhân viên và cắt dự báo tăng trưởng năm nay; Cora được tung ra cho người dùng gói miễn phí và trả phí từ tuần này, với ba bậc Standard, Premium và Ultra để chọn mô hình.",
+        "Canva cho biết bản làm mới trợ lý AI hồi tháng 4 đẩy mức dùng AI và chi phí tăng vọt, buộc hãng tạm dừng việc triển khai một số tính năng AI. Cora chạy trên các mô hình tạo ảnh và chỉnh sửa thiết kế do Canva tự phát triển, và hãng nói cách này giảm chi phí 90%, rẻ hơn dùng mô hình tiên tiến của hãng khác.",
+        "Cora có thể dựng poster, website, bảng tính, bài thuyết trình và biểu đồ; Danny Wu, trưởng mảng sản phẩm AI của Canva, nói Cora gộp các trải nghiệm AI vốn còn tách rời của hãng. Canva nói hơn 80 triệu người, gồm hai phần ba số người dùng trả phí, đã dùng tính năng AI của hãng.",
+        "Canva còn nói người dùng đăng tỷ lệ thiết kế cao hơn, nhưng TechCrunch nhận xét riêng con số này chưa cho thấy AI là nguyên nhân."
+      ],
+      "same_event_coverage_ids": [
+        "8f1e21e6cfcc8c6f428a",
+        "b5099db344c826923394",
+        "dad361ce15b9172da5a2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Canva Cora",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Canva ra mắt Cora sau khi sa thải 22% nhân sự, nói cách làm mới giảm 90% chi phí AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.15,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 10,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that Canva faces growing competition from general-purpose chatbots (Gemini, ChatGPT, Claude) and design rivals (Adobe, Figma, Gamma). This is the stakes context for the launch.",
+            "fix": "Add one sentence on the competition named in outlet:p008, optionally with Wu's hope that Cora makes users realise they can design anything in Canva (outlet:p009)."
+          },
+          {
+            "question": "why",
+            "problem": "Cora's design goal is not stated. Canva aimed for top design intelligence first and then affordability at scale, unlike the earlier 'mid-intelligence and mid-cost' approach that proved expensive.",
+            "fix": "Briefly add Wu's explanation from outlet:p006 that the earlier mid-cost approach turned out to be expensive."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "9985c63c57bc612d3ae1bfb84ef9525bee461075735c079ebfef8c8a9ac58558",
+        "scored_at": "2026-12-09T05:09:20.582911+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "e0831aa74737ee14fe42",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.13700",
+      "key_points": [
+        "Nhóm tác giả giới thiệu WearAct, một khung thử đồ ảo trên video theo thời gian thực (streaming), chất lượng cao và có mô hình hóa tương tác.",
+        "Theo nhóm tác giả, ngoài độ trễ thấp và hiển thị trang phục chân thực, thử đồ ảo còn cần mô hình hóa tương tác giữa người dùng và trang phục, như mở áo khoác hay kéo mũ trùm đầu, để phản ánh cách người ta thử đồ trong thực tế.",
+        "Nhóm cũng giới thiệu WearAct-Bench, một bộ đề đo (benchmark) về độ chân thực của trang phục, tính nhất quán dài hạn và độ đúng của tương tác.",
+        "Nhóm tác giả báo cáo rằng kết quả thực nghiệm cho thấy WearAct đạt hiệu năng tốt nhất (state-of-the-art) trên cả các bộ đánh giá công khai lẫn bộ đánh giá do chính họ đề xuất."
+      ],
+      "same_event_coverage_ids": [
+        "292bec63798aec5b5add"
+      ],
+      "split_coverage_ids": [],
+      "subject": "WearAct video virtual try-on",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "WearAct: khung thử đồ ảo trên video thời gian thực, mô hình hóa cả thao tác như mở áo, kéo mũ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.13700"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.15,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 5,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader gets no idea how WearAct achieves interaction modelling.",
+            "fix": "Add the event-guided streaming reinforcement learning, which explores forked rollouts near interaction events and rewards future trajectories (outlet:p004). Briefly mention the triplet data pipeline and the multi-task training."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "8a809e9dd351629df833eed46ac213f02afea175d16f9aec746423be50a3d4f4",
+        "scored_at": "2026-12-09T05:06:40.208226+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "da48207bdce5b0597aee",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.12517",
+      "key_points": [
+        "Nhóm tác giả giới thiệu Sophon-Realtime v2, một mô hình âm thanh–ngôn ngữ song công (vừa nghe vừa nói) cỡ 27B chạy trên một GPU. Mô hình tự xác định khi người dùng nói xong, suy luận riêng từ giọng nói với vai nhà sản xuất điều hành (EP) và nói từng mệnh đề với vai người dẫn.",
+        "Theo các tác giả, trợ lý giọng nói phải bắt đầu trả lời trong vòng một giây, nhưng câu hỏi khó cần vài giây suy luận. Chính sách cam kết của họ cho người dẫn nói tự do nhưng chưa được nêu kết luận hay con số cho tới khi EP xác nhận, vì lời đã nói ra chỉ có thể rút lại.",
+        "Trên cùng trọng số và 1.000 câu Big Bench Audio (bộ câu hỏi dùng để đo mô hình), khi việc nghĩ trong lúc nói đã có sẵn, riêng chính sách này nâng độ chính xác của câu trả lời nói ra từ 83,1% lên 97,6% và giảm tỷ lệ rút lại lời từ 11,6% xuống 2,2%.",
+        "Theo các tác giả, hệ thống 29B đã phát hành đạt 97,1% khi chấm trên phần âm thanh thực sự được nói ra, cao hơn mọi mô hình realtime của OpenAI trên bảng xếp hạng công khai. Trọng số, mã và script đánh giá được phát hành theo giấy phép Apache-2.0, và các tác giả cũng mô tả cả chỗ cấu trúc này giúp lẫn chỗ không giúp."
+      ],
+      "same_event_coverage_ids": [
+        "c25783196a8e98b2eba7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Sophon-Realtime v2 anchor-producer architecture",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Mô hình giọng nói Sophon-Realtime v2 chỉ nêu kết luận khi có suy luận hỗ trợ, đạt 97,6% trên Big Bench Audio",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.12517"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.1,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn the cost of the commitment policy: 0.34 s of extra delay before the first sound, with 159 answers corrected and 14 lost.",
+            "fix": "Add the 0.34 s latency cost and the 159/14 breakdown from outlet:p004."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader gets no figures for the overall benefit of the full structure: Big Bench Audio 52.7% to 97.6% against direct answering, and speaking 4.4 s earlier than thinking first.",
+            "fix": "Add the full-structure comparison and the 4.4 s earlier speech from outlet:p004, optionally with the VoiceBench BBH (68.0 to 88.5) and MMSU (59.2 to 82.3) gains."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "bff4e3e77ad7940c73188d4bdb24e859d8ca195b295a9d66454c710ac95bcd03",
+        "scored_at": "2026-12-09T05:09:20.583040+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "41dec3d4d9ce78b6ebd7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.12838",
+      "key_points": [
+        "RSI-Exam 1.0 is a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks.",
+        "Agents get up to 12 hours to improve a working method, and a verifier then runs it once on hidden inputs.",
+        "Tasks were contributed by more than 130 domain experts from 50 institutions."
+      ],
+      "same_event_coverage_ids": [
+        "8ae78c9410d9368d1ba6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "RSI-Exam 1.0 benchmark",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "2af8481806b1d70121b7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.13684",
+      "key_points": [
+        "AmphionLive is an open-source full-duplex voice interaction agent releasing data, models and a live agent harness.",
+        "EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue.",
+        "The AmphionLive-1.0 suite comes in 1.7B, 4B and 9B sizes, adapted from public text LLMs via lightweight LoRA training.",
+        "The frontend makes turn-taking and barge-in decisions every 80 ms."
+      ],
+      "same_event_coverage_ids": [
+        "d1706a709e65bb34ada3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AmphionLive",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "0135d7ed37d840466641",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/07/2026/us-scrutiny-of-nvidias-china-ties-is-reshaping-the-chip-trade",
+      "key_points": [
+        "Theo Semafor, sự soi xét của Mỹ đối với quan hệ giữa Nvidia và Trung Quốc khiến nhiều công ty công nghệ giảm phụ thuộc vào hãng chip này, và các hãng Trung Quốc đi đầu bằng việc chuyển sang mua từ nhà sản xuất trong nước. Nomura ước tính bước chuyển này có thể làm khoảng 20 tỷ USD chi tiêu hằng năm đổi hướng.",
+        "Semafor cho biết các công ty hành động như vậy vì lo ngại Mỹ sẽ áp thêm hạn chế.",
+        "Theo Financial Times, SK Hynix của Hàn Quốc và TSMC của Đài Loan dựa vào Nvidia cho một phần năm doanh thu. Theo một ước tính, Nvidia chiếm gần 80% thị trường chip AI.",
+        "Bình luận viên kinh tế trưởng của The Wall Street Journal viết rằng Nvidia không nên lớn đến mức không thể để sụp đổ, và Semafor cho biết ở Mỹ cũng ngày càng có nhiều lời kêu gọi giảm sự thống trị của hãng."
+      ],
+      "same_event_coverage_ids": [
+        "37c1692111a83025761b",
+        "709325c4cb882b9be9de",
+        "ba8b248a849b06f6cbae"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nomura ước tính 20 tỷ USD chi hằng năm có thể rời Nvidia khi các hãng Trung Quốc chuyển sang chip nội địa",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/07/2026/us-scrutiny-of-nvidias-china-ties-is-reshaping-the-chip-trade"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "b9c87394f35b095e132c96e4d82bd34df15abc4ef3a6afdef2f6726bb8ee069a",
+        "scored_at": "2026-12-09T05:06:40.208308+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
     }
   ]
 }
