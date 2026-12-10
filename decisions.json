@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T13:20:49.217959+00:00",
-  "input_generated_at": "2026-12-10T12:46:48Z",
+  "generated_at": "2026-12-10T15:25:11.872593+00:00",
+  "input_generated_at": "2026-12-10T14:47:11Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -227815,10 +227815,10 @@
       "use_original_title": false,
       "source_url": "https://claude.com/resources/articles/explore-artifacts",
       "key_points": [
-        "Anthropic cho biết từ hôm nay, người dùng có thể dùng hoặc làm bản riêng từ artifact (sản phẩm như bảng điều khiển, tạo bằng cách mô tả cho Claude) mà đồng nghiệp chia sẻ trên trang Explore. Explore đang ở dạng beta trên web và desktop, mặc định tắt ở Enterprise, còn trang công khai chưa có ở EU và Anh.",
-        "Anthropic mô tả rằng thứ ai đó làm với Claude thường chỉ nằm ở họ và những người họ chia sẻ trực tiếp, nên nhóm khác có thể làm trùng.",
-        "Ví dụ Anthropic nêu: một nhóm dùng nguyên bộ theo dõi công việc, còn nhóm khác cần giai đoạn hoặc khâu duyệt khác thì chọn “Make your own” để có bản sao riêng rồi nói với Claude điểm khác. Theo bài của Anthropic, các nhóm ở Klaviyo đã làm hơn 7.000 artifact trong năm nay, gồm bảng điều khiển theo dõi Black Friday, Cyber Monday và quy trình xử lý khiếu nại khách hàng.",
-        "Theo Anthropic, người dùng giờ có thể xem Explore trước rồi làm tiếp từ bản gốc thay vì bắt đầu lại từ đầu. Trang Explore của công ty chỉ hiện những artifact người xem vốn đã mở được, còn bản làm lại của đồng nghiệp có thể kèm tệp gốc và dữ liệu đã lưu mà họ xem được, nên Anthropic khuyên kiểm tra trước khi chia sẻ."
+        "Anthropic mở Explore để mọi người dùng hoặc làm phiên bản riêng từ artifact (sản phẩm tạo bằng cách mô tả với Claude) được chia sẻ. Explore đang beta trên web và desktop; doanh nghiệp dùng Team và Enterprise có trang riêng, còn trang công khai không khả dụng ở EU và Anh.",
+        "Theo Anthropic, sản phẩm nhân viên tạo thường chỉ đến tay người được chia sẻ trực tiếp, nên nhóm khác có thể làm trùng; Explore cho họ tìm và phát triển từ bản gốc.",
+        "Một nhóm có thể chọn “Make your own” để lấy bản sao riêng của công cụ theo dõi công việc, rồi yêu cầu Claude chỉnh các giai đoạn hoặc bước phê duyệt. Anthropic cho biết các nhóm tại Klaviyo đã tạo hơn 7.000 artifact trong năm nay, gồm bảng theo dõi chỉ số Black Friday và Cyber Monday.",
+        "Theo Anthropic, bản sao từ trang công khai không kèm dữ liệu đã lưu; công ty lưu ý chưa xác minh mọi chức năng của các artifact này và khuyên kiểm tra quyền truy cập trước khi kết nối tài khoản. Với trang Explore của doanh nghiệp, bản sao do đồng nghiệp tạo có thể kèm tệp gốc và dữ liệu đã lưu mà người sao chép nhìn thấy, theo Anthropic."
       ],
       "same_event_coverage_ids": [
         "3de1e2fc451ea169e497",
@@ -227833,7 +227833,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic mở trang Explore để đồng nghiệp dùng lại hoặc tạo bản riêng từ artifact, tính năng đang ở beta",
+      "editorial_headline_vi": "Anthropic mở Explore để chia sẻ và làm lại artifact; trang công khai cho phép xem không cần đăng nhập",
       "summary_sources": [
         {
           "id": "outlet",
@@ -227844,37 +227844,9 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": {
-        "version": "cham-4-cau-1",
-        "value": 8.35,
-        "answers": {
-          "what": 7,
-          "why": 10,
-          "notable": 9,
-          "meaning": 8
-        },
-        "hard_errors": [],
-        "findings": [
-          {
-            "question": "what",
-            "problem": "The reader does not learn that there is a public Explore page, curated by Anthropic and browsable without logging in, alongside the company pages.",
-            "fix": "Add that Team and Enterprise companies get their own page and that anyone can browse a curated public page, which needs a Claude account only to make a copy (p001, p011, p015)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The safety caveat for the public page is missing.",
-            "fix": "Note that copies from the public page exclude saved data and that Anthropic has not verified what these artifacts do, so users should check access before connecting accounts (p016)."
-          }
-        ],
-        "writer_boats": [
-          "claude"
-        ],
-        "scorer_boat": "claude-opus",
-        "scorer_provider": "claude-opus",
-        "prose_sha256": "71bab652495e890aafef1cf282152e2c634ff2372e08f323724252cbeaf9c328",
-        "scored_at": "2026-12-10T03:17:08.701313+00:00"
-      },
+      "score": null,
       "writer_models": [
+        "gpt-6-sol",
         "sonnet"
       ]
     },
@@ -227923,10 +227895,10 @@
       "use_original_title": false,
       "source_url": "https://claude.com/resources/articles/async-tools",
       "key_points": [
-        "Anthropic ra mắt async tools (công cụ bất đồng bộ), đã phổ biến rộng rãi trong Messages API và đang thử nghiệm công khai trong Claude Managed Agents. Tính năng dùng được trên Claude Opus 4.8 và các mô hình mới hơn.",
-        "Theo Anthropic, nếu không có async tools, Claude phải chờ kết quả của mọi lệnh gọi công cụ rồi mới làm tiếp. Với async tools, ứng dụng của nhà phát triển báo rằng kết quả sẽ đến sau, nên Claude chuyển sang việc khác.",
-        "Ví dụ Anthropic nêu: khi được giao chạy bộ test mất 20 phút và viết ghi chú phát hành không liên quan, Claude viết ghi chú trong lúc test chạy. Khi test xong, ứng dụng gửi kết quả và Claude có thể xem các lỗi.",
-        "Anthropic cho rằng việc chờ một công cụ không còn giữ chân phần còn lại của tác vụ, nhưng cách này hợp khi Claude còn việc khác để làm trong lúc công cụ chạy."
+        "Anthropic chính thức phát hành async tools (cách nhận kết quả công cụ sau) trong Messages API; tính năng cũng có trong Claude Managed Agents, sản phẩm đang beta công khai. Tính năng dùng được với Claude Opus 4.8 và các mô hình mới hơn.",
+        "Theo Anthropic, trước đây Claude phải chờ kết quả mỗi lần gọi công cụ rồi mới làm tiếp; nay ứng dụng có thể báo kết quả sẽ đến sau để Claude chuyển sang việc khác.",
+        "Chẳng hạn, Claude có thể viết ghi chú phát hành trong lúc bộ test 20 phút chạy, rồi xem lỗi khi ứng dụng gửi kết quả. Nhà phát triển vẫn dùng định nghĩa công cụ hiện có và chọn riêng cho từng lần gọi xem kết quả nào sẽ gửi sau.",
+        "Anthropic nói cách này hữu ích khi Claude còn việc khác để làm trong lúc công cụ chạy. Trên Amazon Bedrock, Claude Models on Google Cloud do Google quản lý và Microsoft Foundry, async tools chỉ có trong Messages API."
       ],
       "same_event_coverage_ids": [
         "31b6d942771e8525707c"
@@ -227940,7 +227912,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic ra mắt công cụ bất đồng bộ: Claude làm việc khác trong lúc chờ chạy test hay build",
+      "editorial_headline_vi": "Anthropic chính thức phát hành async tools trong Messages API để Claude làm việc khi chờ công cụ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -227951,53 +227923,9 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": {
-        "version": "cham-4-cau-1",
-        "value": 7.9,
-        "answers": {
-          "what": 7,
-          "why": 10,
-          "notable": 8,
-          "meaning": 7
-        },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "đã phổ biến rộng rãi trong Messages API",
-            "explanation": "The source says async tools are 'generally available' in the Messages API (outlet:p001), which is a release status. 'Phổ biến rộng rãi' tells the reader the feature is already widely used, which the source does not report."
-          }
-        ],
-        "findings": [
-          {
-            "question": "what",
-            "problem": "'Generally available' is mistranslated as 'widely popular', so the reader gets a claim about adoption instead of the release status.",
-            "fix": "Write 'chính thức phát hành (GA) trong Messages API' (outlet:p001)."
-          },
-          {
-            "question": "what",
-            "problem": "The text can be read as saying async tools are in public beta, when the source says Managed Agents as a product is in public beta.",
-            "fix": "Write 'cũng có trong Claude Managed Agents (sản phẩm đang beta công khai)' (outlet:p001)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader does not learn that existing tool definitions still work and that developers choose, call by call, which results arrive later.",
-            "fix": "Add this practical detail from outlet:p005."
-          },
-          {
-            "question": "meaning",
-            "problem": "The platform limits are missing. On Bedrock, Google-managed Google Cloud and Microsoft Foundry, async tools work only in the Messages API.",
-            "fix": "Add a short availability note based on outlet:p008."
-          }
-        ],
-        "writer_boats": [
-          "claude"
-        ],
-        "scorer_boat": "claude-opus",
-        "scorer_provider": "claude-opus",
-        "prose_sha256": "d22f67cd32b1a4de0094a6c7fb445e9a0e0147febf8482716c5623279e290299",
-        "scored_at": "2026-12-10T03:17:08.701451+00:00"
-      },
+      "score": null,
       "writer_models": [
+        "gpt-6-sol",
         "sonnet"
       ]
     },
@@ -228018,10 +227946,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
       "key_points": [
-        "Bộ Tư pháp Mỹ cáo buộc Shuwei “Sam” Shao, một lãnh đạo công nghệ người Trung Quốc, làm việc cho Megaspeed để chuyển chip AI của Nvidia sang Trung Quốc.",
-        "Công tố cáo buộc Shao giúp Megaspeed mua máy chủ gắn chip Nvidia và điều phối việc chuyển chúng sang Trung Quốc.",
-        "Ông Jamie McDonald, công tố viên liên bang (US Attorney) quận Nam New York, nói theo cáo trạng bổ sung, chip được chuyển cho Megaspeed và khách hàng ở Trung Quốc, gồm cả bên có quan hệ với quân đội nước này. Nhà thầu Ting-Wei “Willy” Sun, có quan hệ với Super Micro, cũng bị truy tố hồi tháng 3 và sau đó đã nhận tội.",
-        "Cùng ngày, New York Times đưa tin lãnh đạo Megaspeed từng liên lạc với cơ quan gián điệp hàng đầu của Trung Quốc, còn việc Shao chuyển chip hiện vẫn là cáo buộc của công tố."
+        "Bộ Tư pháp Mỹ cáo buộc Shuwei “Sam” Shao thông đồng với Yih-Shyan “Wally” Liaw và Ruei-Tsang “Steven” Chang trong vụ chuyển chip Nvidia sang Trung Quốc. Cáo trạng bổ sung mới công bố gắn cáo buộc này với Megaspeed; Liaw và Chang đã bị truy tố hồi tháng 3.",
+        "Theo công tố liên bang, Shao giúp Megaspeed mua máy chủ gắn chip Nvidia và điều phối việc chuyển chúng sang Trung Quốc.",
+        "Công tố viên Jamie McDonald nói cáo trạng cáo buộc nhóm này chuyển lượng lớn công nghệ Mỹ cho Megaspeed và khách hàng ở Trung Quốc, gồm những bên có quan hệ với quân đội Trung Quốc.",
+        "Semafor nhận định cáo trạng làm Washington xem xét sâu hơn mối liên hệ của Nvidia với Trung Quốc."
       ],
       "same_event_coverage_ids": [
         "1386c1f7a030eec6529b",
@@ -228044,58 +227972,26 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Công tố Mỹ cáo buộc Shuwei Shao giúp Megaspeed đưa chip Nvidia sang Trung Quốc cùng đồng sáng lập Super Micro",
+      "editorial_headline_vi": "Mỹ cáo buộc Shao giúp Megaspeed chuyển chip Nvidia sang Trung Quốc; Jensen Huang từng nói ông không tin điều đó",
       "summary_sources": [
         {
           "id": "outlet",
           "role": "outlet",
           "name": "the-verge",
           "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/08/2026/us-charges-chinese-executive-with-conspiring-to-divert-nvidia-chips"
         }
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": {
-        "version": "cham-4-cau-1",
-        "value": 7.95,
-        "answers": {
-          "what": 8,
-          "why": 10,
-          "notable": 8,
-          "meaning": 5
-        },
-        "hard_errors": [],
-        "findings": [
-          {
-            "question": "meaning",
-            "problem": "The reader never learns that Megaspeed is at the center of Jensen Huang's scandal, or that Huang told Congress he believed Megaspeed had not diverted chips. That leaves out the main stakes for Nvidia.",
-            "fix": "Add the outlet:p004–p005 context: Huang's scandal involved Megaspeed, and his testimony denied that Megaspeed diverted chips."
-          },
-          {
-            "question": "what",
-            "problem": "The body does not name the co-conspirators or explain that this is a superseding indictment building on the March case.",
-            "fix": "State that Shao allegedly conspired with Super Micro cofounder Wally Liaw and employee Steven Chang, who were indicted in March, and that this is an updated indictment (outlet:p001, outlet:p006)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The broader significance, deeper Washington scrutiny of Nvidia's China ties, is missing.",
-            "fix": "Note that the indictment deepened scrutiny of Nvidia's China ties (coverage1:p002), and that the case concerns US export-law violations (outlet:p001)."
-          },
-          {
-            "question": "notable",
-            "problem": "McDonald's 'massive quantities' framing is dropped.",
-            "fix": "Keep his wording that the defendants diverted massive quantities of US technology (outlet:p007)."
-          }
-        ],
-        "writer_boats": [
-          "claude"
-        ],
-        "scorer_boat": "claude-opus",
-        "scorer_provider": "claude-opus",
-        "prose_sha256": "3a7f2aba6c45f1a31c2b1fb38f963b94f8e41614fc72b64ea56bb6a148eff93c",
-        "scored_at": "2026-12-10T03:22:39.416330+00:00"
-      },
+      "score": null,
       "writer_models": [
+        "gpt-6-sol",
         "sonnet"
       ]
     },
@@ -231033,10 +230929,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-features/freshers-got-a-smaller-share-of-gcc-jobs-in-2026",
       "key_points": [
-        "Phân tích của Analytics India Magazine (AIM) cho thấy tỷ trọng tin tuyển cấp đầu vào tại các trung tâm năng lực toàn cầu (GCC) giảm từ 6,6% trong tháng 3–6 xuống 4,3% trong tháng 8–11/2026. Trong cùng giai đoạn, số tin cấp đầu vào giảm 37%, còn số tin tuyển vị trí cấp cao, điều hành và trưởng nhóm lần lượt tăng 13%, 11% và 10%.",
-        "AIM nhận định các GCC đang tổ chức lại công việc quanh AI và ưu tiên tuyển người có kinh nghiệm dẫn dắt sự thay đổi đó.",
-        "Trong ba tháng gần nhất của mẫu, chỉ 2,8% tin tuyển dữ liệu và AI dành cho cấp đầu vào, so với 6,9% ở mảng vận hành. Tin tuyển cấp đầu vào có mức yêu cầu kinh nghiệm trung vị là hai năm; cả năm chỉ khoảng 1.200 tin yêu cầu một năm trở xuống, chiếm dưới 1% tổng số tin.",
-        "AIM cho rằng thị trường không đòi người mới phải là chuyên gia AI, nhưng cần họ chứng minh khả năng làm việc ngay qua Python, SQL, một dự án có thể giải thích và hiểu biết nhất định về công cụ AI. Các tỷ lệ kỹ năng trong phân tích của AIM dựa trên từ khóa ở tiêu đề và mô tả tin tuyển dụng, nên phản ánh nội dung tin đăng."
+        "AIM phân tích tin tuyển của các trung tâm năng lực toàn cầu (GCC) và ghi nhận số tin cấp đầu vào giảm 37% từ giai đoạn tháng Ba–Sáu đến tháng Tám–Mười Một năm 2026. Trong các tin có nêu số năm kinh nghiệm, tỷ trọng vị trí cấp đầu vào giảm từ 6,6% xuống 4,3%; cùng kỳ, tổng số tin giảm 4% còn số tin tuyển vị trí cấp cao tăng 13%.",
+        "AIM cho biết các GCC chịu áp lực đổi cách làm việc; báo cáo Nasscom-Zinnov nhận thấy chưa trung tâm nào đạt mức AI-native (vận hành lấy AI làm nền tảng). Theo AIM, những trung tâm đang thiết kế lại công việc quanh AI tuyển người có kinh nghiệm dẫn dắt thay đổi trước.",
+        "Trong ba tháng gần nhất của mẫu, cấp đầu vào chiếm 2,8% tin tuyển dữ liệu và AI, so với 6,9% ở vận hành; mức kinh nghiệm trung vị của tin cấp đầu vào là hai năm. Một phần tư tin cấp đầu vào nhắc AI, khoảng 6% nêu AI tạo sinh, LLM hoặc agent (tác nhân AI); Python và SQL được nhắc nhiều nhất trong các kỹ năng kỹ thuật, lần lượt 13% và 12%.",
+        "AIM nhận xét người mới cần chứng minh khả năng làm việc ngay qua Python, SQL, một dự án có thể giải thích và hiểu biết về công cụ AI, chứ không cần là chuyên gia AI."
       ],
       "same_event_coverage_ids": [
         "5244fa8ed19cd9488133"
@@ -231050,7 +230946,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AIM: Tin tuyển cấp đầu vào tại GCC giảm 37% từ tháng 3–6 đến tháng 8–11/2026",
+      "editorial_headline_vi": "AIM: Tin tuyển cấp đầu vào tại GCC giảm 37% từ tháng 3–6 đến tháng 8–11/2026, tổng số tin giảm 4%",
       "summary_sources": [
         {
           "id": "outlet",
@@ -231063,29 +230959,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.75,
+        "value": 8.95,
         "answers": {
           "what": 9,
-          "why": 7,
-          "notable": 10,
-          "meaning": 8
+          "why": 8,
+          "notable": 9,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The claim that GCCs as a whole are reorganizing around AI overstates p015, which says GCCs are under pressure (none is AI-native) and that the centres redesigning work hire experienced leaders first.",
-            "fix": "Phrase it as: GCCs face pressure to change, none qualifies as AI-native per Nasscom-Zinnov, and centres redesigning work around AI hire experienced people first (p015)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The text refers to skill shares but gives none.",
-            "fix": "Add that a quarter of entry-level ads mentioned AI, about 6% named generative AI/LLMs/agents, and Python (13%) and SQL (12%) were the most-named skills (p022)."
-          },
-          {
             "question": "what",
-            "problem": "Missing scale and context for the 37% fall.",
-            "fix": "Add the sample (148,617 ads, Jan–Nov 2026, GCC Explorer) and that total ads dipped 4% (p014, p028)."
+            "problem": "The Vietnamese never says these are India's global capability centres. The setting is lost, and a Vietnamese reader could even read GCC as the Gulf Cooperation Council.",
+            "fix": "State that the data covers GCCs in India: the source frames the Indian fresher market and refers to India's centres (outlet:p010, outlet:p015)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader misses the wider cause the source gives for the shrinking pool of fresher jobs.",
+            "fix": "Add that a Cognizant and Pearson study found AI already performs 37% of entry-level tasks in India, and that tech openings hit a 28-month low in June per Xpheno (outlet:p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "Saying 'entry level' meant two years is thinner than the source's sharper point: genuinely fresher-friendly ads were almost absent.",
+            "fix": "Add that only about 1,200 ads in the whole year, under 1% of all ads, asked for one year of experience or less (outlet:p020)."
           }
         ],
         "writer_boats": [
@@ -231093,8 +230989,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ec0079d0191c799cec0421d11a41b14f6f5530ebbe74306938ad09bc2ab1f9f4",
-        "scored_at": "2026-12-10T11:16:16.274257+00:00"
+        "prose_sha256": "3841d312d1ea4f4af3860153a5d90fda04cab96624a754a31d7ec7542cdc072d",
+        "scored_at": "2026-12-10T15:23:04.058605+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -231712,10 +231608,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-news/spacex-gets-first-major-nod-for-50-billion-arizona-data-centre",
       "key_points": [
-        "Ngày 9/12, Ủy ban Quy hoạch và Phân vùng hạt Cochise chấp thuận giấy phép sử dụng đất đặc biệt cho Colossus 3, trung tâm dữ liệu 6 GW trị giá 50 tỷ USD do SpaceX đề xuất tại Arizona.",
-        "Analytics India Magazine nhận định dự án nằm trong hướng mở rộng hạ tầng điện toán của Elon Musk, khi SpaceX tìm chỗ đứng trong lĩnh vực AI và trung tâm dữ liệu.",
-        "Theo bài báo, quyết định được đưa ra sau phiên điều trần gần 10 giờ, nơi người dân nêu lo ngại về nhu cầu điện, nước và tác động tới động vật hoang dã. Trước lo ngại về điện, Riley Trettel, người phụ trách phát triển năng lượng và trung tâm dữ liệu của SpaceX, nói công ty sẽ đầu tư 3,6 tỷ USD nâng cấp lưới điện; SpaceX nói cơ sở sẽ làm mát khô, không dự tính dùng nước ngầm cho công nghiệp và kỳ vọng giảm 10–40% chi phí điện cho thành viên Sulphur Springs Valley Electric Cooperative.",
-        "Việc duyệt sử dụng đất mới là một bước: dự án vẫn cần Hội đồng Giám sát hạt Cochise chấp thuận và Arizona Corporation Commission phê duyệt hạ tầng điện trước khi khởi công. SpaceX được cho là hy vọng hoàn tất xây dựng trước cuối năm 2028, tùy các phê duyệt còn lại."
+        "Ngày 9/12, Ủy ban Quy hoạch và Phân vùng hạt Cochise chấp thuận cho SpaceX sử dụng đất xây Colossus 3 tại Arizona, trung tâm dữ liệu 6 GW được đề xuất với vốn 50 tỷ USD.",
+        "Analytics India Magazine nhận định dự án nằm trong nỗ lực mở rộng hạ tầng điện toán của Elon Musk, khi SpaceX tìm chỗ đứng trong lĩnh vực AI và trung tâm dữ liệu. Theo bài báo, tại phiên điều trần được cho là kéo dài gần 10 giờ, cư dân lo về nhu cầu điện, nước và tác động tới động vật hoang dã.",
+        "SpaceX dự tính chi phí điện của thành viên Sulphur Springs Valley Electric Cooperative giảm 10–40%; công ty nói cơ sở sẽ làm mát khô, không dự tính dùng nước ngầm cho công nghiệp.",
+        "Việc chấp thuận sử dụng đất chưa cho phép khởi công: dự án còn cần Hội đồng Giám sát hạt Cochise chấp thuận và Arizona Corporation Commission phê duyệt hạ tầng điện. SpaceX dự tính dự án tạo khoảng 5.500 việc làm xây dựng và 1.000 việc làm lâu dài tại hạt Cochise."
       ],
       "same_event_coverage_ids": [
         "11e70e29eb2e374e4a3b"
@@ -231731,7 +231627,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "SpaceX được duyệt sử dụng đất cho trung tâm dữ liệu 50 tỷ USD ở Arizona, vẫn chờ phê duyệt",
+      "editorial_headline_vi": "SpaceX được duyệt sử dụng đất cho trung tâm dữ liệu 50 tỷ USD ở Arizona, nhưng chưa thể khởi công",
       "summary_sources": [
         {
           "id": "outlet",
@@ -231744,34 +231640,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.55,
+        "value": 8.1,
         "answers": {
-          "what": 9,
-          "why": 9,
-          "notable": 7,
-          "meaning": 10
+          "what": 10,
+          "why": 8,
+          "notable": 6,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader never learns the projected local economic benefits, which the source gives a key takeaway and its own paragraph.",
-            "fix": "Add SpaceX's estimates of about 5,500 construction jobs, 1,000 permanent jobs, up to $250 million in one-time county sales tax and $103 million in annual property tax (outlet:p013)."
+            "problem": "The reader learns of residents' power concerns but not SpaceX's main response to them: the $3.6 billion grid investment and the pledge to cover its own power and grid costs.",
+            "fix": "Add that SpaceX executive Riley Trettel said the company would invest $3.6 billion in grid upgrades, including substations, transmission lines and battery storage, and that the company says it fully covers the costs of the power it generates or draws, including interconnection and upgrades (p010-p011)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The timeline is missing.",
+            "fix": "State that SpaceX reportedly hopes to complete construction by end-2028, subject to the remaining approvals (p014)."
           },
           {
             "question": "notable",
-            "problem": "The grid pledge is thinner than the source: it does not say what the $3.6 billion covers or that SpaceX says it pays for its own power and interconnection.",
-            "fix": "Mention substations, transmission lines and battery storage, and SpaceX's statement that it fully covers the costs of the power it generates or draws, including interconnection and upgrades (outlet:p010, outlet:p011)."
-          },
-          {
-            "question": "what",
-            "problem": "The approval and the 10-hour hearing are reported second-hand through Bloomberg, but the Vietnamese attributes them only to 'the article'.",
-            "fix": "Attribute the vote and hearing details to a Bloomberg report, as cited by the outlet (outlet:p007, outlet:p009)."
+            "problem": "The tax-revenue estimates and the context of SpaceX's existing facilities are absent.",
+            "fix": "Optionally add the estimates of up to $250 million in one-time county sales tax and $103 million in annual property tax (p013), and mention the existing Colossus centres near Memphis and the planned $24 billion Starbase facility (p015)."
           },
           {
             "question": "why",
-            "problem": "The positioning context leaves out who SpaceX is compared with.",
-            "fix": "Add that the source says SpaceX positions itself alongside Anthropic and Google in the AI and data centre ecosystem (outlet:p008)."
+            "problem": "The source's positioning comparison is dropped.",
+            "fix": "Mention that SpaceX positions itself alongside Anthropic and Google in the AI and data-centre ecosystem (p008)."
           }
         ],
         "writer_boats": [
@@ -231779,8 +231675,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "abb400ecc3f534e5a399ff24b3f69cf80734f10daeb533c5bf5cc3b066e3f784",
-        "scored_at": "2026-12-10T13:07:10.619204+00:00"
+        "prose_sha256": "52141635566b773bdd743df0528c7c3455a145293f03eec5150980f1e1266caf",
+        "scored_at": "2026-12-10T15:24:51.636454+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -231874,6 +231770,505 @@
         "882f5cc91c76e45808b6"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "466b4df932d6994302bf",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The report centers on Indian IT firms taking over multinational capability centres; AI is one factor affecting the economics.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/it-services/indian-it-wants-gcc-talenteven-if-it-comes-with-a-mild-headache",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5ec14a265b1e2354a70c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "cf030aa2cfc262793e89",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "OpenAI's Human Rights Day post recognizes defenders and points to existing resources without reporting a substantive new development.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/index/honoring-human-rights-defenders",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7111231a01bc354c784d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "68e169364fed64d1d81b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "key_points": [
+        "The glasses integrate Gemini, Google apps and a 12MP camera.",
+        "During the review, Gemini interrupted a conversation and gave late or incorrect walking directions."
+      ],
+      "same_event_coverage_ids": [
+        "7c15555124d03ebbf822"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google Android XR smart glasses",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "62eadcbed8c67aa080e5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "key_points": [
+        "WIRED cho biết Flora ra mắt Ivy, tác nhân AI (phần mềm thực hiện nhiều bước theo yêu cầu) điều phối các mô hình và công cụ sáng tạo. Ivy có thể thao tác trong Photoshop và Figma; khi được yêu cầu sửa dự án Photoshop đang mở, nó trả lại tệp còn chỉnh sửa được.",
+        "Theo WIRED, Flora kết nối các công cụ AI để người làm sáng tạo tại doanh nghiệp không phải chuyển qua nhiều ứng dụng cho cùng một việc. Tạp chí mô tả Ivy dùng khung làm việc trống thay ô nhập lệnh của chatbot, vì cách làm việc của nhà thiết kế thiên về hình ảnh.",
+        "WIRED cho biết các nhóm sáng tạo tại Nike và Netflix đã dùng Flora; trong một ví dụ khác, nhà thiết kế đưa bảng hình tham khảo vào Ivy để phân nhóm, rồi tạo ảnh bằng Flora và hoàn thiện bằng Photoshop, Figma. Wong gợi ý thử làm chuyển động từ vài ảnh tĩnh, góp ý cho Ivy rồi mới giao nó xử lý 20 ảnh; ông tin nhà thiết kế vẫn kiểm soát ý tưởng và khâu cuối.",
+        "WIRED nhận xét căng thẳng giữa tốc độ và sự chăm chút vẫn còn nếu nhân viên phải điều phối nhiều mô hình AI mỗi ngày. Wong nói nhiều nhà thiết kế cảm thấy sức ép phải làm nhanh, nhưng ông hy vọng tác phẩm được đầu tư thời gian và chủ ý sẽ thắng thế giữa lượng lớn nội dung tầm thường."
+      ],
+      "same_event_coverage_ids": [
+        "24c95b921f382c4a3ac2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Flora Ivy",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Weber Wong"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Flora ra mắt Ivy điều phối Photoshop và Figma; Nike và Netflix đã dùng Flora",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/flora-ai-ivy-agent/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.85,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Wong is quoted and paraphrased with no introduction, so the reader does not know who he is.",
+            "fix": "Introduce him as Weber Wong, cofounder and CEO of Flora (p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The 'harness' idea, which is the framing of the whole article, is reduced to 'điều phối'. The reader misses Wong's two-layer point: users work at the harness level but can still go into each tool.",
+            "fix": "Add that startups call this scaffolding a 'harness' that guides models through multi-step tasks (p002), and that users can still open each tool directly (p006)."
+          },
+          {
+            "question": "why",
+            "problem": "The timing context is missing: Ivy launches as underlying models, such as Google's newly launched Nano Banana 3, get better at precise image edits.",
+            "fix": "Add one clause on better underlying image models, citing Nano Banana 3 (p009)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "560074d5513431788e6c187d63995509322697b266b5858985f3b1ed9915a4c5",
+        "scored_at": "2026-12-10T15:11:04.279652+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f3b98ebd5cc3efb04e7a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "fd08b92dfa42c375cbc1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AlphaFold Kinome",
+      "video_labels": null
+    },
+    {
+      "id": "fde4d272639b6cb430c2",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "513b0bab3eeec8ebb46a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "408cccb7afb5eb705384",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The story concerns a crypto-linked fintech; AI appears in the company's name rather than as the subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/trump-crypto-empire-s-troubles-hit-a-once-1-billion-fintech",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "543be6cef0adb2459d84"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ad08e696a00cce2c43d0",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-10/china-vows-retaliation-over-potential-us-chip-ai-curbs-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e2f66884994c9da10f88"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2d8e578f4056f5a1dd7c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The main subject is the outlook for the overall stock market; AI risk is one factor in that outlook.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/fund-managers-see-bull-market-surviving-even-as-ai-risks-mount",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2ce29a11fa9889507caa"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "338c4c1d8c84edade84d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "key_points": [
+        "Conduct huy động 100 triệu USD trong vòng gọi vốn do Iconiq dẫn đầu; sau đầu tư, startup do ba cựu lãnh đạo Palantir sáng lập được định giá 1,35 tỷ USD.",
+        "CEO Jan Philipp Haas cho rằng nút thắt khi sửa phần mềm doanh nghiệp nằm ở khâu trước khi viết mã; theo ông, việc viết mã chỉ chiếm khoảng 10–20% công việc và thời gian. Conduct kết nối với các hệ thống sẵn có như SAP, Oracle và Salesforce, dùng AI phân tích mã, cấu hình, tài liệu rồi chỉ ra những hệ thống cần cập nhật khi doanh nghiệp thay đổi hoạt động.",
+        "Theo Haas, các nhóm tại Rio Tinto dùng Conduct tìm ra trong vài phút vấn đề phần mềm đằng sau trục trặc xếp lịch bảo trì kéo dài nhiều năm.",
+        "TechCrunch cho biết một nguồn nhu cầu lớn với Conduct là các doanh nghiệp chuyển phần mềm ERP (hệ thống quản lý mua sắm, sản xuất và kế toán) từ hệ thống cũ sang hệ thống mới. Haas nói những dự án chuyển đổi này có thể kéo dài nhiều năm và tốn hàng trăm triệu USD; theo TechCrunch, đó là cơ hội để Conduct tiếp cận doanh nghiệp trước khi mở rộng sang công việc IT hằng ngày."
+      ],
+      "same_event_coverage_ids": [
+        "f28364f2544b4c4a4fbf"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Conduct funding",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jan Philipp Haas"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Conduct huy động 100 triệu USD và được định giá 1,35 tỷ USD sau vòng đầu tư do Iconiq dẫn đầu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader doesn't learn how Conduct positions itself against AI coding tools such as Cursor and Claude Code: it targets the work before coding, and Haas calls coding itself undifferentiated.",
+            "fix": "Add the contrast with Cursor and Claude Code and Haas's remark that Conduct can write code but doesn't see that as a differentiator (outlet:p009, outlet:p010)."
+          },
+          {
+            "question": "what",
+            "problem": "The pace and size of the jump are missing: a 4.5-fold rise from a $300M valuation less than six months after a $60M Series A, with Index Ventures and Creandum also investing.",
+            "fix": "Add the earlier $60M Series A, the $300M valuation and the 4.5-fold jump, plus the existing investors (outlet:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader misses the scale of traction: customers DHL, Daimler Truck and Continental, growth from a handful to several dozen paying customers with contracts often worth millions, and SAP's naming of Conduct as a strategic AI partner.",
+            "fix": "Add the customer list, the growth in paying customers and the SAP partnership (outlet:p012, outlet:p013, outlet:p014)."
+          },
+          {
+            "question": "why",
+            "problem": "The founding motivation is missing: a German defense manufacturer faced delays of up to several years on tank production for Ukraine because of software updates.",
+            "fix": "Briefly add the defense-manufacturer example as the origin of Conduct (outlet:p006, outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c41a4a4fa2d5545c80315ec5263d0cd09c4b42d92174b4e7e74031eb49fdb456",
+        "scored_at": "2026-12-10T15:09:15.004491+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1b956cec47508f6fc124",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "662c34d9d25c8d9d0698"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5085980f99ddc5d7ba29",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The repository describes and demonstrates Qwen-SVG but provides no dated release announcement.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/QwenLM/Qwen-SVG",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f11bb7206924777f3068"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "18eeb68f7bf765c230d8",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "24c94dfef2fb2d0a7ce6",
+        "a2c0a99f1977977931ad",
+        "c9e0d45984551a51e487"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4457066178c461b974ff",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+      "key_points": [
+        "DeepSeek is reportedly seeking a valuation of about US$250 billion for a planned Shanghai IPO.",
+        "The company reportedly aims to file listing documents by early February 2027."
+      ],
+      "same_event_coverage_ids": [
+        "8d04504bebf476bae141",
+        "e1eb82e98e1a1f04520b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek's reported Shanghai IPO plans",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      }
+    },
+    {
+      "id": "32e0c508bc36e4f12d1f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.techspot.com/news/114827-japanese-developer-creates-deliberately-vulnerable-website-filled-600.html",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "202a712bb4cd693dc66b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Deliberately vulnerable website with AI records",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "361e2de483d07cc46886",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8d2e40ffa0d273f2c681"
+      ],
+      "split_coverage_ids": [],
+      "subject": "EU AI Office harmful manipulation evaluations",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
