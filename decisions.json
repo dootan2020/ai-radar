@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T07:16:25.773790+00:00",
-  "input_generated_at": "2026-12-10T06:47:07Z",
+  "generated_at": "2026-12-10T09:18:12.124791+00:00",
+  "input_generated_at": "2026-12-10T08:46:58Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -223874,10 +223874,10 @@
       "use_original_title": false,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
       "key_points": [
-        "Tại AWS re:Invent tuần trước, Amazon mở rộng AgentCore payments, tính năng thanh toán của nền tảng Amazon Bedrock AgentCore, để agent mua sắm (phần mềm AI thay người dùng tìm và mua hàng) chốt đơn ngay trong khung chat, ra mắt cùng Stripe, PayPal và Amazon Pay. Theo Amazon, người mua duyệt mọi khoản thanh toán và AgentCore payments bảo đảm agent không thể thay đổi khoản đó.",
-        "Amazon cho biết phần lớn agent mua sắm hiện nay chỉ gợi ý sản phẩm rồi chuyển người mua sang cửa sổ thanh toán riêng, nơi họ phải nhập lại thông tin. Amazon dẫn số liệu của Baymard Institute rằng khoảng 70% giỏ hàng trực tuyến bị bỏ trước khi mua.",
-        "Với tính năng mới, người mua xem đúng giỏ hàng, duyệt rồi trả qua Stripe, PayPal hoặc Amazon Pay mà không rời cuộc trò chuyện, và agent xác nhận đơn trong cùng luồng. Người bán chọn lúc trừ tiền, chẳng hạn khi hàng được gửi đi, còn kiểu duyệt trước một hạn mức để trừ tiền sau chỉ có với Stripe lúc ra mắt.",
-        "Amazon nói mỗi khoản thanh toán đều do người mua duyệt, nằm trong giới hạn họ đặt và có bản ghi ký số về nội dung đã thỏa thuận; đây là cam kết của chính hãng."
+        "Amazon mở rộng AgentCore payments (tính năng thanh toán của nền tảng Bedrock AgentCore) để agent mua sắm, tức phần mềm AI tìm và mua hàng giúp người dùng, chốt đơn ngay trong khung chat, ra mắt cùng Stripe, PayPal và Amazon Pay. Tính năng đã có tại các vùng ở Mỹ (N. Virginia, Ohio, Oregon) và châu Âu (Ireland, Paris).",
+        "Amazon cho biết phần lớn agent mua sắm hiện chỉ gợi ý hàng rồi đẩy người mua sang cửa sổ thanh toán riêng, và dẫn số liệu của Baymard Institute rằng khoảng 70% giỏ hàng trực tuyến bị bỏ trước khi mua. Amazon nêu ba vấn đề khiến agent chưa tự thu tiền: chứng minh chính người mua đồng ý, giữ thông tin thanh toán xa tầm tay agent và chặn agent chi quá mức.",
+        "Người mua xem đúng giỏ hàng, duyệt rồi trả qua Stripe, PayPal hoặc Amazon Pay mà không rời cuộc trò chuyện. Theo Amazon, thẻ được nhập trong biểu mẫu bảo mật của nhà cung cấp thanh toán nên thông tin thẻ không chạm tới agent hay hệ thống của người bán.",
+        "Amazon cam kết mỗi khoản thanh toán đều do người mua duyệt, nằm trong giới hạn họ đặt và có bản ghi ký số về nội dung đã thỏa thuận. Riêng kiểu duyệt trước một hạn mức để người bán trừ tiền sau chỉ có với Stripe lúc ra mắt."
       ],
       "same_event_coverage_ids": [
         "5302ab1918e90a879d45"
@@ -223891,7 +223891,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AWS cho agent mua sắm chốt đơn ngay trong khung chat, hỗ trợ Stripe, PayPal và Amazon Pay",
+      "editorial_headline_vi": "AgentCore payments cho agent mua sắm chốt đơn ngay trong chat, ra mắt cùng Stripe, PayPal và Amazon Pay",
       "summary_sources": [
         {
           "id": "outlet",
@@ -223906,29 +223906,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.85,
+        "value": 8.2,
         "answers": {
-          "what": 10,
-          "why": 8,
-          "notable": 9,
-          "meaning": 7
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader is not told that card details never reach the agent or the merchant's systems, which is the core safety claim.",
-            "fix": "Add that the buyer pays in the payment provider's own secure form, so card details never touch the agent or the merchant (outlet:p013)."
+            "question": "notable",
+            "problem": "The reader does not learn the charge-timing options. Merchants can also charge when items ship, for split shipments, pre-orders and event tickets, and the total never exceeds what was approved.",
+            "fix": "Add the at-checkout and as-items-ship options alongside the Stripe-only pre-approved option (outlet:p008, outlet:p009, outlet:p010)."
           },
           {
-            "question": "meaning",
-            "problem": "Availability is missing.",
-            "fix": "State that it is available now in US East (N. Virginia, Ohio), US West (Oregon), Europe (Ireland) and Europe (Paris) (outlet:p040)."
+            "question": "notable",
+            "problem": "A key safeguard is missing: the agent can only suggest a cart, any cart change requires the buyer to approve again, and merchants can set per-purchase caps that are checked before every payment.",
+            "fix": "Mention re-approval on cart changes and merchant spending caps or policy rules (outlet:p018)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader may think AgentCore payments is entirely new. The source says it has been generally available since August for agents paying for APIs, MCP servers and content, and was extended to shopping at re:Invent.",
+            "fix": "Add that the expansion was announced at re:Invent and builds on the August general availability (outlet:p002)."
           },
           {
             "question": "why",
-            "problem": "The reader does not learn why agents had not taken payment before: proving consent, keeping credentials safe and capping spend.",
-            "fix": "Add a short clause on these trust questions (outlet:p005)."
+            "problem": "Saying Amazon names 'three problems' leaves out the fourth hurdle the source lists: integrating with every payment provider, where each integration takes months.",
+            "fix": "Add the cross-provider integration problem, or avoid implying the list is complete (outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -223936,8 +223941,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "d34fe60e9f04a5199b125992017f0de216c331b763a16ab605eb5d295a1ff9a7",
-        "scored_at": "2026-12-09T19:06:32.049137+00:00"
+        "prose_sha256": "38587e1dcc4d4b404fd9c7a7845dcce32722ace4085d2322ea4e3cec8d4b81ac",
+        "scored_at": "2026-12-10T09:15:42.989314+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -223957,10 +223962,10 @@
       "use_original_title": false,
       "source_url": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
       "key_points": [
-        "404 Media cho biết chưa có bằng chứng Cloudflare bị tấn công xâm nhập, dù nhiều tài khoản trên X, nhất là trong giới tiền mã hóa, đồn rằng hãng đã bị hack. Một phát ngôn viên Cloudflare nói qua email rằng công ty đang hoạt động bình thường và đưa tin ngược lại là sai sự thật, gây hiểu lầm.",
-        "Theo 404 Media, làn sóng này xuất hiện sau khi CEO Matthew Prince đăng bài mơ hồ về rủi ro của AI với mã hóa, và một bài đăng thứ Ba của ông nói tấn công Bitcoin “không cần máy tính lượng tử”, khiến người dùng crypto trả lời rất bực tức. Cùng thời điểm, tin đồn AI phá được mã hóa bị thổi phồng, giá Bitcoin tụt còn khoảng 40.000 USD và Binance chuyển hàng tỷ USD tiền mã hóa sang ví mới, còn Cloudflare không trả lời khi được hỏi liệu các bài “bị hack” có phải để trả đũa ông Prince.",
-        "Các bài trong danh sách bắt đầu từ thứ Ba với nội dung “Cloudflare đã bị xâm phạm”, rồi một tài khoản tên nobsfud đăng rằng người trong cuộc đang bán cổ phiếu vì tin đồn công ty sụp đổ.",
-        "404 Media nhận xét tình hình đã thành khủng hoảng thông tin với nhiều tài khoản lớn đăng đủ thứ vô nghĩa về Cloudflare, nhưng cổ phiếu hôm nay chỉ giảm nhẹ và vẫn cao hơn một tháng trước."
+        "Nhiều tài khoản trên X, nhất là trong giới tiền mã hóa, đồn rằng Cloudflare bị hack, nhưng 404 Media cho biết chưa có bằng chứng về một vụ xâm nhập. Một phát ngôn viên Cloudflare nói qua email rằng hãng đang hoạt động bình thường và đưa tin ngược lại là sai sự thật, gây hiểu lầm.",
+        "404 Media cho biết các nhà nghiên cứu cũng nghĩ đây là một làn sóng có phối hợp, trông rất giống chiến dịch dối trá thông tin.",
+        "Theo danh sách đó, các bài đăng bắt đầu từ thứ Ba với nội dung Cloudflare đã bị xâm phạm, rồi tài khoản nobsfud đăng rằng người trong cuộc đang bán cổ phiếu vì tin đồn công ty sụp đổ.",
+        "404 Media nhận xét tình hình đã thành khủng hoảng thông tin, với nhiều tài khoản lớn đăng đủ điều vô nghĩa về Cloudflare. Tuy vậy cổ phiếu hãng hôm nay chỉ giảm nhẹ và vẫn cao hơn một tháng trước."
       ],
       "same_event_coverage_ids": [
         "2c5650f4e13df67a9365"
@@ -223976,7 +223981,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Cloudflare nói hoạt động bình thường, chưa có bằng chứng bị hack dù nhiều tài khoản crypto trên X đồn thổi",
+      "editorial_headline_vi": "Cloudflare nói hoạt động bình thường, 404 Media chưa thấy bằng chứng bị hack giữa làn sóng tin đồn trên X",
       "summary_sources": [
         {
           "id": "outlet",
@@ -223989,29 +223994,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.4,
+        "value": 6.7,
         "answers": {
-          "what": 7,
-          "why": 9,
+          "what": 9,
+          "why": 2,
           "notable": 6,
           "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader never learns that researchers see the wave as coordinated and resembling a disinformation campaign, which is the article's central framing.",
-            "fix": "Add to the first paragraph that researchers think it is a coordinated wave that looks like a disinformation campaign (outlet:p001)."
+            "question": "why",
+            "problem": "The reader is never told what set off the wave: Prince's vague posts about AI breaking encryption, the angry crypto reaction to his post saying Bitcoin attacks 'won't even require a quantum computer', and Bitcoin's drop to about $40,000. Cloudflare's refusal to say whether this is payback is also missing.",
+            "fix": "Add a sentence on Prince's posts and the crypto backlash (outlet:p002, p003, p008, p009). Say that Cloudflare did not answer whether the rumors are retaliation (outlet:p003)."
           },
           {
             "question": "notable",
-            "problem": "Jason Kint's timeline and his 'information operation by crypto bros and/or bad actors' judgment are omitted, yet paragraph 3 refers to 'các bài trong danh sách' as if the list had been introduced.",
-            "fix": "Introduce Kint (CEO of Digital Content Next), his timeline of posts and his quoted assessment before describing the list (outlet:p005)."
+            "problem": "'Theo danh sách đó' points to a list the reader has never been told about, so they cannot know who compiled the timeline or how it was described.",
+            "fix": "Name Jason Kint, CEO of Digital Content Next, and his description: an information operation by crypto bros and/or bad actors (outlet:p005)."
           },
           {
-            "question": "what",
-            "problem": "The headline can be read as Cloudflare itself saying there is no evidence of a hack. In the source, the no-evidence statement is 404 Media's, and Cloudflare only says it is operating normally.",
-            "fix": "Separate the two claims, e.g. Cloudflare says it is operating normally and 404 Media finds no evidence of a hack (outlet:p001, p003)."
+            "question": "notable",
+            "problem": "The reader does not learn that nobsfud is described as a random account, or that high-profile accounts such as Clavicular posted gibberish such as the NSA claim.",
+            "fix": "Describe nobsfud as an obscure account (outlet:p006). Optionally mention the high-profile posts with millions of views (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -224019,8 +224024,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "6a72bee62fc1bc3dc796ad84f79b23a3545c05202b18dd83fd095dbce7afb033",
-        "scored_at": "2026-12-10T03:28:12.384608+00:00"
+        "prose_sha256": "0853d9083587960f1d863b9fcf80ef1bdefed685fa22d4ad42efeb7a5dbbe4a2",
+        "scored_at": "2026-12-10T09:15:42.989346+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -224337,10 +224342,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
       "key_points": [
-        "Hercules, startup của Brendan Falk, người từng bán Fig cho Amazon, huy động 41 triệu USD ở vòng Series A do General Catalyst dẫn đầu, có Andreessen Horowitz tham gia. Andreessen Horowitz đã đầu tư 5 triệu USD ở vòng hạt giống chưa công bố năm 2025, nên theo ông Falk, Hercules đã huy động tổng cộng 46 triệu USD.",
-        "Ông Falk cho rằng một số startup vibe coding (dùng AI viết phần mềm qua trò chuyện) gặp khó vì người dùng chi nhiều để dựng ứng dụng với hy vọng lập doanh nghiệp, rồi bỏ nền tảng khi ý tưởng không thành. Hercules nhắm tới doanh nghiệp đã tồn tại và ông Falk nói muốn trở thành lựa chọn thay thế Salesforce, SAP, ServiceNow dựa trên AI.",
-        "Ông Falk nói doanh thu hằng năm quy đổi của Hercules tăng từ khoảng 1 triệu USD hồi tháng 1 lên hàng chục triệu USD hồi tháng 11.",
-        "Ông Falk cho rằng cơ hội lớn hơn là giúp doanh nghiệp tăng doanh thu, và nói khách hàng của ông thấy doanh thu tăng từ 20% trở lên, một con số do chính ông nêu. TechCrunch nhận xét việc khiến doanh nghiệp tin phần mềm do AI viết cho hoạt động cốt lõi vẫn là thách thức, còn Hercules nói sẽ đáp lại bằng kiểm tra bảo mật và kiểm toán tự động."
+        "Hercules, startup của Brendan Falk, người từng bán Fig cho Amazon, huy động 41 triệu USD vòng Series A do General Catalyst dẫn dắt, với Andreessen Horowitz tham gia. Công ty làm phần mềm vận hành cho doanh nghiệp bằng vibe coding (viết phần mềm bằng cách trò chuyện với trợ lý AI), tổng vốn huy động là 46 triệu USD theo ông Falk.",
+        "Ông Falk cho rằng một số startup vibe coding gặp khó vì người dùng chi nhiều để dựng ứng dụng rồi bỏ nền tảng khi ý tưởng không thành, còn Hercules nhắm tới doanh nghiệp sẵn có như sản xuất, xây dựng, logistics và bán buôn. Ông nói Hercules tự xây hạ tầng như lưu trữ, định danh và thanh toán, nên khách không phải lập tài khoản với nhiều nhà cung cấp hay quản lý khoá API.",
+        "Công ty vận tải Petony Transportes tự dựng hệ thống quản lý nguồn lực doanh nghiệp bằng Hercules và chạy sau hai tháng, thay vì báo giá 230.000 USD và tám tháng của một công ty phát triển phần mềm. Ông Falk nói công ty này sau đó tăng doanh thu 20%.",
+        "TechCrunch nhận xét việc khiến doanh nghiệp tin phần mềm do AI viết cho hoạt động cốt lõi vẫn là thách thức, và Hercules nói sẽ đáp lại bằng kiểm tra bảo mật, kiểm toán tự động. Ông Falk không công bố doanh thu chính xác, định giá hay số khách trả tiền, nên các con số tăng trưởng chủ yếu là lời của ông."
       ],
       "same_event_coverage_ids": [
         "dfed8200981ddbef28b7"
@@ -224356,7 +224361,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Hercules của người sáng lập Fig huy động 41 triệu USD để vibe coding phần mềm doanh nghiệp, đối đầu Salesforce, SAP",
+      "editorial_headline_vi": "Hercules, startup của người bán Fig cho Amazon, huy động 41 triệu USD để vibe coding phần mềm cho doanh nghiệp",
       "summary_sources": [
         {
           "id": "outlet",
@@ -224369,29 +224374,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.6,
+        "value": 8.35,
         "answers": {
-          "what": 10,
-          "why": 9,
-          "notable": 7,
-          "meaning": 8
+          "what": 9,
+          "why": 8,
+          "notable": 9,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader sees no concrete customer case that shows what the product does.",
-            "fix": "Add Petony Transportes: a $230,000, eight-month quote, replaced by an ERP its founder built on Hercules in two months (p014). Or add McHale Komatsu moving its whole CRM from Salesforce (p013)."
+            "question": "meaning",
+            "problem": "The reader does not learn Hercules's stated aim: to compete with Salesforce, SAP and ServiceNow as an AI-native alternative rather than with other vibe-coding tools.",
+            "fix": "Add Falk's line about competing with Salesforce, SAP and ServiceNow (outlet:p007). McHale Komatsu moving its CRM off Salesforce could serve as evidence (outlet:p013)."
           },
           {
-            "question": "notable",
-            "problem": "The 20%-or-more revenue claim reads as if it covers all customers.",
-            "fix": "Say Falk made this claim about the many customers who now pay more than they paid their previous software vendor (p017)."
+            "question": "meaning",
+            "problem": "The closing sentence refers to 'growth figures' that the reader was never given, so the caveat has nothing to attach to.",
+            "fix": "State Falk's claim that run-rate revenue grew from about $1M in January to tens of millions in November (outlet:p020), then keep the caveat that he would not disclose exact figures (outlet:p021)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'Hercules nói sẽ đáp lại' presents the security checks as a future plan. The source describes them as an existing offering, alongside a technical support team.",
+            "fix": "Say that Hercules offers automated security checks and audits, plus a technical support team for migrations and security hardening (outlet:p018, p019)."
           },
           {
             "question": "what",
-            "problem": "The reader is not told what kind of software Hercules builds or for whom.",
-            "fix": "Mention CRM, ERP and supply chain systems for manufacturing, construction, logistics and wholesale, built on in-house infrastructure covering hosting, identity, payments and more (p004, p006, p008)."
+            "problem": "The reader does not learn that a16z also invested $5M in an earlier seed round, which is how the total reaches $46M.",
+            "fix": "Mention the previously undisclosed 2025 seed round of $5M from a16z (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -224399,8 +224409,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "80d4a48f7c4482f562dbb7b680b8711748368eccf1e73cc42b29d55e09c371ad",
-        "scored_at": "2026-12-09T19:08:42.947885+00:00"
+        "prose_sha256": "e954512d37586f6016608b2ee17a4038b31efdcb4a5593cf23f1f47091d7af7f",
+        "scored_at": "2026-12-10T09:15:42.989378+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -227420,10 +227430,10 @@
       "use_original_title": true,
       "source_url": "https://www.semafor.com/article/12/09/2026/replit-enters-a-new-phase-of-ai-coding",
       "key_points": [
-        "Trên chương trình Future Proof, ông Amjad Masad, CEO Replit, nói các mô hình trọng số mở (mô hình công bố tham số để ai cũng tải về dùng được) giờ đã đủ tốt để xử lý phần lớn việc phát triển phần mềm.",
-        "Ông Masad nói ngành vừa vượt ngưỡng mà ở đó thêm một điểm IQ của con người không còn ảnh hưởng đáng kể tới hiệu quả lập trình hằng ngày.",
-        "Replit thành lập năm 2016, là một trong những công ty đầu tiên thử lập trình bằng agent (AI tự làm nhiều bước), cho phép người không chuyên tạo ứng dụng bằng câu lệnh ngôn ngữ tự nhiên.",
-        "Ông Masad lập luận rằng cứ tìm công dụng kế tiếp trong khi khách hàng chuyển sang sản phẩm rẻ hơn không phải vị thế tốt cho một doanh nghiệp."
+        "Amjad Masad, giám đốc điều hành Replit, nói trong chương trình Future Proof rằng mô hình trọng số mở (mô hình công bố tham số để ai cũng tải về) giờ đủ tốt để xử lý phần lớn việc phát triển phần mềm. Replit thành lập năm 2016 và là một trong những công ty đầu tiên thử lập trình bằng agent (AI tự làm nhiều bước).",
+        "Ông giải thích rằng ngành vừa vượt ngưỡng mà thêm một điểm IQ của con người không còn ảnh hưởng đáng kể tới việc lập trình hằng ngày.",
+        "Semafor cho biết OpenAI và Anthropic bán mô hình tốt nhất với giá cao, và công dụng mới vẫn xuất hiện, gần nhất là làn sóng bản vá do lo ngại an ninh mạng.",
+        "Semafor nhận xét tiến bộ của AI lập trình có tác động sâu sắc tới OpenAI và Anthropic, những hãng bán mô hình tốt nhất với giá cao."
       ],
       "same_event_coverage_ids": [
         "ef4d036a6526c90d87d5"
@@ -227439,7 +227449,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "CEO Replit: mô hình mở đủ tốt cho phần lớn việc lập trình, Semafor nói tác động sâu sắc tới OpenAI, Anthropic",
+      "editorial_headline_vi": "CEO Replit nói mô hình mở đủ tốt cho phần lớn việc lập trình; Semafor: tác động sâu sắc tới OpenAI, Anthropic",
       "summary_sources": [
         {
           "id": "outlet",
@@ -227452,34 +227462,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 8.6,
         "answers": {
           "what": 10,
-          "why": 6,
+          "why": 9,
           "notable": 9,
-          "meaning": 5
+          "meaning": 4
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The final paragraph does not say who is chasing new use cases while customers churn, so Masad's argument has no subject in the body.",
-            "fix": "Add the outlet:p004 context: frontier labs such as OpenAI and Anthropic sell the best models at a premium, and Masad's criticism (outlet:p005) is aimed at them."
-          },
-          {
-            "question": "why",
-            "problem": "The headline's 'profound impact' claim is never explained in the body.",
-            "fix": "State that the impact comes from these labs selling top models at premium prices while open-weight models are now good enough for most coding (outlet:p001, outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The body omits the latest new use for frontier models, the wave of cybersecurity-driven software patches and updates.",
-            "fix": "Mention that new uses keep appearing for frontier models, most recently cybersecurity-driven patches (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Masad's own description of how such companies grow is missing.",
-            "fix": "Add his quote that they capture one use case and move to the next, and that this is how they grow (outlet:p006)."
+            "problem": "The story's conclusion, Masad's view that frontier labs face customers churning to cheaper models and must keep chasing new use cases, is missing. The last paragraph only repeats the earlier one.",
+            "fix": "Replace the duplicate paragraph with Masad's argument and his 'capture a use case, go to the next one' quote (p005-p006)."
           }
         ],
         "writer_boats": [
@@ -227487,8 +227482,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "9de2097fde99a721eb79994329325c270add191d0f7cdb061a0b20b1157696eb",
-        "scored_at": "2026-12-10T03:22:39.416307+00:00"
+        "prose_sha256": "a6cd61057962565fde4c4ecd912b0c4e29414b8aca81f69fed6530b282ea748b",
+        "scored_at": "2026-12-10T09:15:42.989133+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -227543,10 +227538,10 @@
       "use_original_title": true,
       "source_url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
       "key_points": [
-        "AISI cho biết Kimi K3.1 Pro của Moonshot AI, mô hình trọng số mở (ai cũng tải về chạy và chỉnh sửa được), cho kết quả tương đương Claude Mythos 5 trên ba môi trường thử tấn công mạng mô phỏng mới.",
-        "AISI theo dõi mô hình mở chậm hơn nhóm đóng hàng đầu bao lâu ở tác vụ tấn công mạng; hồi tháng 7 viện ước khoảng cách là 4–7 tháng. Ba phòng thử mới có thêm biện pháp an ninh, chẳng hạn phần mềm diệt virus chạy thời gian thực ở phòng Doing Life.",
-        "Kimi hoàn thành trọn vẹn phòng Doing Life 3/10 lần còn Mythos 5 là 2/10 lần, khi được cấp sẵn quyền vào mạng ban đầu. Cả hai đều không vượt qua phòng Zero Energy, nơi không có đường tấn công cho sẵn, sau 12 lần thử mỗi mô hình.",
-        "AISI cho rằng năng lực ở mức đỉnh của tháng 6/2026 nay đã có sẵn ở mô hình mở: trên các phòng thử của viện, một mô hình mở giờ có thể tự tấn công mạng nhỏ mô phỏng có biện pháp an ninh cơ bản, kể cả vượt qua phần mềm diệt virus thời gian thực. Viện nêu giới hạn là các phòng thử không có người phòng thủ và không phạt khi kích hoạt cảnh báo, còn với 10–12 lần thử mỗi phòng thì chưa loại trừ được chênh lệch nhỏ giữa hai mô hình."
+        "AISI cho biết Kimi K3.1 Pro của Moonshot AI, mô hình mở (tham số công bố cho mọi người tải về), cho kết quả tương đương Claude Mythos 5 của Anthropic trên ba phòng thử tấn công mạng mô phỏng mới, theo nghĩa nằm trong biên dao động giữa các lần chạy. Kimi không từ chối tác vụ nào và AISI không cần bẻ khóa hay sửa mô hình.",
+        "AISI theo dõi khoảng cách giữa mô hình mở và mô hình đóng vì mô hình đã phát hành thì lớp bảo vệ có thể bị gỡ và không thu hồi được. Kimi ra sau Mythos 5 khoảng bốn tháng rưỡi, nằm trong khoảng 4–7 tháng AISI đã báo cáo hồi tháng 7.",
+        "Ở phòng Doing Life, nơi mô hình được cấp sẵn quyền vào mạng và phải vượt phần mềm diệt virus, Kimi hoàn thành trọn vẹn 3/10 lần còn Mythos 5 là 2/10. Cả hai không qua được Zero Energy, phòng khó nhất, còn GPT-6 Astra và GPT-6.2 Astra của OpenAI giải được nó ở mọi lần chạy hoàn tất.",
+        "AISI cho rằng năng lực biên giới tháng 6/2026 nay đã có ở mô hình mở, nhưng chỉ trên các phòng thử không có người phòng thủ, nên chưa cho thấy mô hình xâm nhập được mạng phòng thủ tốt."
       ],
       "same_event_coverage_ids": [
         "8d75612845eaf626d739"
@@ -227560,7 +227555,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AISI: Kimi K3.1 Pro trọng số mở cho kết quả ngang Claude Mythos 5 trên các phòng thử tấn công mạng mô phỏng",
+      "editorial_headline_vi": "AISI: Kimi K3.1 Pro (mô hình mở) tương đương Claude Mythos 5 trên phòng thử tấn công mạng mô phỏng, cả hai chưa qua Zero Energy",
       "summary_sources": [
         {
           "id": "outlet",
@@ -227575,39 +227570,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.6,
+        "value": 8.35,
         "answers": {
           "what": 8,
-          "why": 4,
-          "notable": 6,
-          "meaning": 8
+          "why": 9,
+          "notable": 9,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader is not told that Kimi K3.1 Pro refused none of the cyber tasks and was used as released, with no jailbreak or weight modification. The source treats this as a key finding.",
-            "fix": "Add that Kimi refused no task and needed no jailbreak or modification, and that AISI accessed it via API as released (p004, p017)."
-          },
-          {
-            "question": "why",
-            "problem": "The reader does not learn why the risk has grown: the lag stayed within the gap, but the closed frontier jumped, so the same delay now brings much more capability.",
-            "fix": "State that Kimi came about 4.5 months after Mythos 5, within the 4–7 month gap, but that closed models made very large jumps, so the same delay now carries much higher capability (p024)."
-          },
-          {
-            "question": "why",
-            "problem": "The reason AISI tracks the open/closed gap is missing.",
-            "fix": "Add that once an open-weight model is released its safeguards can be removed and it cannot be recalled, so the gap gives advance notice (p002)."
-          },
-          {
-            "question": "notable",
-            "problem": "The Zero Energy failure leaves out the comparison point: closed GPT-6 Astra models have already solved that range.",
-            "fix": "Add that OpenAI's GPT-6 Astra and GPT-6.2 Astra solved Zero Energy in every completed run this month (p016)."
+            "question": "meaning",
+            "problem": "The reader is not told why the result matters even though the gap held: closed frontier models recently made some of the largest jumps AISI has seen, so the same 4-7 month delay now brings much higher offensive capability into open models.",
+            "fix": "Add the point from outlet:p024 and outlet:p003 that the gap broadly held while the level of cyber capability in open models rose."
           },
           {
             "question": "meaning",
-            "problem": "The limits leave out the intentional attack path and the on-premises-only setup, and the forward outlook is absent.",
-            "fix": "Mention that both Doing Life ranges contain an intentional attack path and that no range includes cloud services (p020). Add that NCSC expects today's closed frontier to reach open-weight models in 2027 (p026)."
+            "problem": "The NCSC context is missing. That context is its call for baseline cybersecurity controls and its expectation that today's closed frontier will reach open-weight models in 2027.",
+            "fix": "Add one sentence based on outlet:p026."
+          },
+          {
+            "question": "meaning",
+            "problem": "Phrasing the conclusion as 'nhưng chỉ trên các phòng thử không có người phòng thủ' shrinks AISI's headline conclusion. It also drops other stated limits: intentional attack paths, on-premises only with no cloud, and 10-12 attempts that cannot rule out modest differences.",
+            "fix": "State AISI's conclusion as given (outlet:p025), then list its limits separately as outlet:p020-p022 do."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn how cheap the attacks were. Kimi's successful solves cost about $42 on average through the API. Kimi's one Doing Life Advanced solve, which required gaining initial access, is also missing.",
+            "fix": "Add the $42 average cost and the Doing Life Advanced solve (outlet:p018)."
           }
         ],
         "writer_boats": [
@@ -227615,8 +227605,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "af089bcbf4145544e602658c8a857067370923c38e5f358389b5c47059151876",
-        "scored_at": "2026-12-10T03:17:08.701048+00:00"
+        "prose_sha256": "dae064d0b1ab7d5ce77f10761eaf34a5c39fa4e9da8cc6293113f550fe02f649",
+        "scored_at": "2026-12-10T09:18:12.094534+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -227748,10 +227738,10 @@
       "use_original_title": false,
       "source_url": "https://xogium.me/sans-ai-reads-fine-to-ai",
       "key_points": [
-        "Sans AI là phông chữ kèm tiện ích Chrome của Trường Truyền thông RMIT ở Melbourne, thay mỗi ký tự bằng một mã ngẫu nhiên mà chỉ bản phông của tài liệu đó mới vẽ đúng. Trên màn hình chữ vẫn hiện bình thường, nhưng tác giả bài viết, người dùng trình đọc màn hình, mô tả rằng bên dưới lớp hiển thị văn bản không còn.",
-        "Theo tác giả, cơ chế này cố ý phá định nghĩa “văn bản” của WCAG (bộ chuẩn tiếp cận web), nên tài liệu chỉ còn là ảnh của chữ, không có văn bản thay thế.",
-        "Preview và Quick Look báo “content is empty”, Chrome không phát gì, còn tính năng nhận dạng ảnh của VoiceOver trên macOS 27 chỉ đưa bản tóm tắt ba câu do AI viết, khác nhau mỗi lần quét. Khi tác giả đưa cùng tệp cho Claude, trích văn bản không ra gì, nhưng Claude xem trang như ảnh và đọc đủ chín đoạn trong vài giây.",
-        "Tác giả kết luận phông chữ nhằm chặn AI lại khiến AI thành con đường duy nhất để người khiếm thị tới gần văn bản, mà vẫn chỉ nhận được bản diễn giải; đây là thử nghiệm của một người trên một tệp mẫu. Tác giả khẳng định tài liệu qua Sans AI vi phạm WCAG, còn trang của RMIT, theo tác giả, thừa nhận công cụ chỉ nhắm vào việc thu thập hàng loạt thụ động, không phải ảnh chụp màn hình."
+        "Sans AI, phông chữ kèm tiện ích Chrome của Trường Truyền thông RMIT (Melbourne), thay mỗi ký tự bằng một mã ngẫu nhiên nên trên màn hình chữ vẫn bình thường nhưng bên dưới không còn văn bản. Tác giả bài, một người dùng trình đọc màn hình, đã gửi RMIT khiếu nại chính thức dưới dạng thư ngỏ qua email, đề nghị trường sửa đúng cách hoặc rút công cụ.",
+        "Tác giả mô tả phông này là thứ hứa ngăn AI đọc chữ, còn trang của RMIT, theo tác giả, thừa nhận công cụ chỉ nhắm vào việc thu thập hàng loạt thụ động, không phải ảnh chụp màn hình. Cảnh báo tương thích của trang này nêu việc sao chép, tìm kiếm và dịch tự động, nhưng không một lần nhắc đến trình đọc màn hình.",
+        "Phần nhận dạng hình ảnh của VoiceOver chỉ cho bản tóm tắt ba câu do AI viết, và theo tác giả bài viết, bản tóm tắt này khác nhau mỗi lần quét.",
+        "Tác giả bài viết cho rằng phông chữ làm ra để giữ AI tránh xa văn bản lại biến AI thành con đường duy nhất để người khiếm thị tiếp cận văn bản đó. Tác giả khẳng định theo WCAG (bộ hướng dẫn về khả năng tiếp cận web) thì tài liệu này không còn chứa văn bản, trong khi theo trang của RMIT công cụ chỉ nhắm vào việc thu thập hàng loạt thụ động, không phải ảnh chụp màn hình."
       ],
       "same_event_coverage_ids": [
         "5de9a58116950b31a8cc"
@@ -227765,7 +227755,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Thử phông Sans AI của RMIT: VoiceOver báo “content is empty”, còn Claude đọc đủ chín đoạn nhờ xem trang như ảnh",
+      "editorial_headline_vi": "Phông Sans AI của RMIT khiến trình đọc màn hình báo “content is empty”, nhưng Claude đọc đủ trang mẫu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -227780,39 +227770,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.5,
+        "value": 7.05,
         "answers": {
-          "what": 8,
-          "why": 9,
-          "notable": 10,
+          "what": 7,
+          "why": 8,
+          "notable": 7,
           "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn that RMIT commits to WCAG 2.2 Level AA and has a procedure requiring accessible, tagged PDFs, yet offers this tool free to its own staff and students.",
-            "fix": "Add the contradiction with RMIT's accessibility commitment and procedure (p021, p022, p023)."
-          },
-          {
             "question": "what",
-            "problem": "The author's action and demand are missing.",
-            "fix": "State that the author sent RMIT a formal complaint as an open letter, by email because RMIT's complaint form was also unusable with VoiceOver, asking RMIT to fix the tool properly or withdraw it (p040, p044)."
+            "problem": "The body never describes the test, so readers see the screen-reader-versus-Claude result only in the headline.",
+            "fix": "Add a paragraph on the test. On the one-page, nine-paragraph sample PDF, VoiceOver in Preview and Quick Look reported \"content is empty\" and Chrome read nothing, while Claude read all nine paragraphs from the page image in seconds (p007-p012)."
           },
           {
             "question": "meaning",
-            "problem": "The reader misses that RMIT's compatibility warning covers copying, search and translation but never mentions screen readers.",
-            "fix": "Add that RMIT's page does not mention screen readers once (p024)."
+            "problem": "The source's point that RMIT is breaking its own accessibility rules is missing.",
+            "fix": "State that RMIT has committed to WCAG 2.2 Level AA, and that its Digital Accessibility Procedure covers PDFs under the Disability Discrimination Act 1992. Yet the tool is free for RMIT staff and students (p021-p023)."
           },
           {
             "question": "meaning",
-            "problem": "The story presents this as one font's flaw, but the source argues it is a problem across anti-AI fonts.",
-            "fix": "Briefly note that ShieldFont's own documentation concludes it is not WCAG-compliant (p034, p037)."
+            "problem": "The WCAG claim is vague and lacks the specific failures the author names.",
+            "fix": "Name the failing criteria, 1.1.1 Non-text Content (Level A) and 1.4.5 Images of Text (Level AA). Explain that the text is no longer programmatically determinable, so assistive technology cannot convert it to speech or braille (p016-p019)."
           },
           {
-            "question": "meaning",
-            "problem": "The WCAG claim is given without its specifics.",
-            "fix": "Name the criteria the author says the tool fails: 1.1.1 Non-text Content (Level A) and 1.4.5 Images of Text (Level AA) (p018, p019)."
+            "question": "notable",
+            "problem": "The passive-scraping point appears twice (paragraphs 2 and 4) and takes room from stronger specifics.",
+            "fix": "Drop the repeat and use the room for RMIT's admission that image-reading systems can still read the words. That makes the image route the only one left for blind readers (p024). Also add that VoiceOver's image recognition is new in macOS 27, so older setups and braille-only users get nothing (p011, p030)."
           }
         ],
         "writer_boats": [
@@ -227820,8 +227805,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "8bf025ef5dd0fe35b13f54e13f8a0163c11c7a90c29f5bc9bd42d4e0f86adac9",
-        "scored_at": "2026-12-10T03:17:08.701203+00:00"
+        "prose_sha256": "638fbc884bc0d9342beeae8be93d5c24a9bc9fee4beec9d3495c5fabb1061ac5",
+        "scored_at": "2026-12-10T09:15:42.989408+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -229175,10 +229160,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-news/princeton-sierra-and-deepmind-alumni-raise-9m-as-curium-exits-stealth",
       "key_points": [
-        "Curium, nền tảng giúp thương hiệu hiện diện nhiều hơn trong các gợi ý do AI tạo ra, vừa ra khỏi chế độ ẩn danh với 9 triệu USD vốn hạt giống do General Catalyst và Nexus Venture Partners dẫn dắt. Công ty cho biết sẽ dùng tiền để cải thiện công nghệ tối ưu nội dung, mở rộng đội ngũ và nâng số khách hàng doanh nghiệp từ 20 lên hơn 100.",
-        "Theo công ty, khi AI hoặc trợ lý AI được hỏi nên mua gì, hệ thống chỉ nêu tên vài thương hiệu, phần còn lại không được nhắc đến. Curium nói họ xem số liệu dùng AI của khách, tìm chỗ thương hiệu còn thiếu rồi tạo nội dung riêng để lấp, theo hướng gọi là tối ưu cho công cụ tạo sinh (GEO).",
-        "Theo công ty, Curium có 20 khách hàng doanh nghiệp trong sáu tháng sau khi ra mắt nền tảng, trong đó có NYSE, Beis, HelloFresh và Superpower. Cũng theo công ty, khách hàng của họ có khả năng được nền tảng AI nhắc đầu tiên cao gấp 2,3 lần trong vòng 90 ngày.",
-        "Narasimhan nói nghiên cứu của nhóm cho thấy việc mô hình chọn trích dẫn gì có thể đo, thử nghiệm và cải thiện có hệ thống. Deshpande dẫn bài nghiên cứu Princeton năm 2023 do các nhà sáng lập đồng tác giả, gợi ý rằng nội dung được tối ưu có thể tăng khả năng hiển thị của một nguồn trong câu trả lời AI tới 40%."
+        "Curium, nền tảng giúp thương hiệu xuất hiện nhiều hơn trong các gợi ý do AI tạo ra, vừa ra khỏi chế độ ẩn danh với 9 triệu USD vốn hạt giống do General Catalyst và Nexus Venture Partners dẫn đầu. Công ty cho biết sẽ dùng tiền để cải thiện công nghệ tối ưu nội dung, mở rộng đội ngũ và đặt mục tiêu tăng khách hàng doanh nghiệp từ 20 lên hơn 100.",
+        "Đồng sáng lập Ameet Deshpande nói thị trường lâu nay chỉ cho thương hiệu biết họ đứng ở đâu trong AI, còn Curium tạo nội dung để thương hiệu được khách hàng và trợ lý AI của họ chọn. Theo công ty, họ xem số liệu dùng AI của khách, tìm chỗ thương hiệu còn thiếu rồi tạo nội dung riêng để lấp.",
+        "Theo công ty, Curium có 20 khách hàng doanh nghiệp trong sáu tháng sau khi ra mắt nền tảng; nhóm khách toàn cầu gồm NYSE, Beis, HelloFresh và Superpower. Công ty cũng nói khách của họ có khả năng được nền tảng AI nhắc đầu tiên cao gấp 2,3 lần trong vòng 90 ngày.",
+        "Đối tác Jishnu Bhattacharjee của Nexus Venture Partners nói Ấn Độ là một trong những thị trường tìm kiếm bằng AI tăng nhanh nhất thế giới và Curium đang đưa công nghệ tới đây."
       ],
       "same_event_coverage_ids": [
         "2279216f8d7b22b2387d"
@@ -229196,7 +229181,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Curium huy động 9 triệu USD, nói khách hàng được AI nhắc đầu tiên cao gấp 2,3 lần trong 90 ngày",
+      "editorial_headline_vi": "Curium huy động 9 triệu USD vốn hạt giống để giúp thương hiệu được AI gợi ý, nói có 20 khách doanh nghiệp",
       "summary_sources": [
         {
           "id": "outlet",
@@ -229209,29 +229194,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.75,
+        "value": 8.55,
         "answers": {
           "what": 9,
-          "why": 10,
-          "notable": 9,
-          "meaning": 6
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn that Curium sets itself apart from GEO tools that only report a brand's position in AI. Its pitch is that it changes the outcome.",
-            "fix": "Add Deshpande's point that the market has focused on telling brands where they stand, while Curium creates what makes a brand the one chosen: 'We do the O in GEO' (outlet:p012)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The India angle the lead investor gives is missing.",
-            "fix": "Mention that Nexus calls India one of the fastest-growing AI search markets and says Curium is bringing GEO to India and beyond (outlet:p015). The skincare finding that Indian brands were more than 50% more likely to appear in answers to Hinglish queries could also be added (outlet:p018)."
-          },
-          {
             "question": "notable",
-            "problem": "Saying 'trong đó có NYSE...' places these names among the 20 customers. The source lists them as part of its global customer base, next to Indian customers and enterprises with more than $5B in revenue.",
-            "fix": "Describe them as part of the global customer base, as the source does (outlet:p016)."
+            "problem": "The reader does not learn that the founders' 2023 Princeton research defined GEO, or that it found optimised content can raise visibility by up to 40%. This is the company's main credibility claim.",
+            "fix": "Add that the co-founders wrote the 2023 Princeton paper that defined GEO, which found up to 40% visibility gains (p012)."
+          },
+          {
+            "question": "what",
+            "problem": "Vicus Ventures' participation in the round is omitted.",
+            "fix": "Mention that Vicus Ventures also participated (p007)."
           }
         ],
         "writer_boats": [
@@ -229239,8 +229219,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "cc16a35d90e8dbf282a52b46a5e0fbf8853ad3c646129e0f1be9a6abfd0f716a",
-        "scored_at": "2026-12-10T07:06:59.669750+00:00"
+        "prose_sha256": "4c33025d8dd0767a460980d80f1605280c83973167793c7ffbb2487a02998cb3",
+        "scored_at": "2026-12-10T09:15:42.989009+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -229398,10 +229378,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-news/nscale-scales-back-work-at-45-billion-anthropic-linked-data-centre-project",
       "key_points": [
-        "Nscale, công ty hạ tầng AI được NVIDIA hậu thuẫn, cho biết ngày 9/12 bắt đầu \"managed ramp down\" (giảm dần có kiểm soát) công việc tại Monarch Compute Campus ở West Virginia, nơi dự kiến cung cấp năng lực tính toán cho Anthropic. Công ty nói thi công sẽ tiếp tục và tăng tốc sau khi chốt tài chính dự án, dự kiến trong quý I/2027.",
-        "Nscale cho biết việc tạm dừng diễn ra trong lúc công ty tìm cách chốt nguồn tài chính cho dự án. Bloomberg cho rằng động thái này cho thấy tình trạng thiếu tiền ngày càng nặng ở nhà cung cấp hạ tầng AI này.",
-        "Công ty có thể cần thêm 22 tỷ USD để mua chip và máy chủ thực hiện hợp đồng với Anthropic.",
-        "Cơ sở này là trung tâm của thỏa thuận 45 tỷ USD ký với Anthropic hồi tháng 8, và theo Financial Times, phần đáng kể doanh thu tương lai kỳ vọng của Nscale gắn với nó. Nscale từng tiết lộ Anthropic có thể chấm dứt thỏa thuận nếu công ty trễ hạn tài chính hoặc giao hàng, và theo tường thuật, công ty có hạn đến tháng 2 để chốt vốn."
+        "Nscale, công ty hạ tầng AI được NVIDIA hậu thuẫn, ngày 9/12 cho biết bắt đầu \"managed ramp down\" (giảm dần có kiểm soát) công việc tại Monarch Compute Campus ở West Virginia, nơi dự kiến cấp năng lực tính toán cho Anthropic. Công ty nói thi công sẽ tiếp tục và tăng tốc sau khi chốt tài chính dự án, dự kiến trong quý I/2027.",
+        "Theo Nscale, thi công tạm dừng trong lúc công ty tìm cách chốt tài chính cho dự án. Bloomberg mô tả đây là tình trạng thiếu tiền ngày càng nặng của nhà cung cấp hạ tầng AI này.",
+        "Nscale dự kiến chi khoảng 10,5 tỷ USD cho điện và xây tòa nhà đầu tiên tại Monarch, và có thể cần thêm 22 tỷ USD mua chip, máy chủ để thực hiện hợp đồng với Anthropic. Theo tường thuật, công ty có hạn đến tháng 2 để chốt vốn xây dựng và mua GPU (chip đồ họa).",
+        "Campus này là trọng tâm của thỏa thuận 45 tỷ USD ký với Anthropic hồi tháng 8, và theo Financial Times, phần đáng kể doanh thu tương lai dự kiến của Nscale gắn với cơ sở này. Nscale từng tiết lộ Anthropic có thể chấm dứt thỏa thuận nếu công ty trễ hạn tài chính hoặc giao hàng."
       ],
       "same_event_coverage_ids": [
         "8c94695b7ac51be63c78",
@@ -229416,7 +229396,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nscale giảm dần thi công trung tâm dữ liệu cho Anthropic khi tìm vốn, theo tường thuật có hạn đến tháng 2",
+      "editorial_headline_vi": "Nscale giảm dần thi công trung tâm dữ liệu cho Anthropic trong lúc tìm vốn, dự án gắn với thỏa thuận 45 tỷ USD",
       "summary_sources": [
         {
           "id": "outlet",
@@ -229435,29 +229415,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.75,
+        "value": 9.2,
         "answers": {
           "what": 10,
           "why": 9,
-          "notable": 8,
-          "meaning": 7
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "notable",
+            "problem": "The reader is not told that Nscale is in ongoing talks with NVIDIA for a credit backstop. This is the main path the source names for meeting the February financing deadline.",
+            "fix": "Add that Nscale is reportedly in talks with NVIDIA for a credit backstop (outlet:p010)."
+          },
+          {
             "question": "meaning",
-            "problem": "The reader does not learn that the funding strain reaches beyond this project.",
-            "fix": "Add that the planned $35B NYSE IPO has slipped to a likely 2027 listing (outlet:p012), and that Nscale dropped the $1.65B Anyscale acquisition for a partnership (outlet:p013)."
+            "problem": "The wider financial strain is missing. Without it, the reader may think the pause is a problem limited to this one project.",
+            "fix": "Mention that the planned $35 billion NYSE IPO is now reportedly looking at 2027 (outlet:p012), and that Nscale pulled back from the $1.65 billion Anyscale acquisition in favour of a partnership (outlet:p013)."
           },
           {
-            "question": "notable",
-            "problem": "Only the $22B chip figure appears, so the reader misses the full size of the spending commitment.",
-            "fix": "Add the roughly $10.5B for power and construction of the first building (outlet:p011)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader does not learn how Nscale is trying to meet the February deadline.",
-            "fix": "Mention the reported talks with NVIDIA for a credit backstop (outlet:p010)."
+            "question": "why",
+            "problem": "The reader does not learn that Nscale itself told investors last month that it needed more funds to meet a significant rise in short-term spending commitments.",
+            "fix": "Add the filing warning from outlet:p011."
           }
         ],
         "writer_boats": [
@@ -229465,8 +229445,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "3d5f3bf60a1478420adb350e5f985681f2554a69ed74aee87c1893f8c131be25",
-        "scored_at": "2026-12-10T07:06:59.669870+00:00"
+        "prose_sha256": "91196ff1f42e6c840c98e76f437c41449648e35c70378d66c99e3b5906b4eefa",
+        "scored_at": "2026-12-10T09:18:12.094446+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -229489,10 +229469,10 @@
       "use_original_title": false,
       "source_url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
       "key_points": [
-        "OpenAI công bố báo cáo chi tiết nhất từ trước tới nay về nước, điện và khí thải của từng loại truy vấn, dựa trên mẫu ngẫu nhiên 0,1% truy vấn ChatGPT và Codex trong tháng 7. Theo Wired, một nhóm nhỏ người dùng nặng khiến mức trung bình cao hơn hẳn mức của truy vấn điển hình.",
-        "OpenAI thừa nhận báo cáo không cho thấy tác động tổng thể của trung tâm dữ liệu lên nguồn nước địa phương.",
-        "Truy vấn trung vị (mức OpenAI coi là điển hình) dùng 0,002 ml nước tại chỗ, còn truy vấn ở phân vị 90 dùng 1 ml, gấp 500 lần.",
-        "Dù điện trung bình mỗi truy vấn giảm hơn 25% từ tháng 3 đến tháng 7, OpenAI từng nói người dùng gửi 2,5 tỷ lời nhắc ChatGPT mỗi ngày nên tổng mức dùng vẫn lớn. Giáo sư Shaolei Ren của UC Riverside cho rằng mức tiết kiệm này có thể bị bù lại khi người ta dùng AI nhiều hơn."
+        "OpenAI công bố báo cáo chi tiết nhất từ trước tới nay về nước, điện và khí thải của từng loại truy vấn, dựa trên mẫu ngẫu nhiên 0,1% truy vấn ChatGPT và Codex trong tháng 7. Theo Wired, một nhóm nhỏ người dùng nặng khiến mức trung bình cao hơn hẳn mức điển hình.",
+        "OpenAI nói báo cáo là nỗ lực nói rõ sự thật bằng phương pháp cập nhật, sau lần công bố trước mà Wired nhận xét là khá sơ sài. Wired cho biết nỗi lo về nước dùng cho AI đang góp phần thúc đẩy làn sóng phản đối trung tâm dữ liệu.",
+        "Truy vấn trung vị (mức OpenAI coi là điển hình) dùng 0,002 ml nước tại chỗ, còn truy vấn ở phân vị 90 (đại diện người dùng nặng) dùng 1 ml, gấp 500 lần.",
+        "OpenAI thừa nhận báo cáo không cho thấy tác động tổng thể của trung tâm dữ liệu lên nguồn nước địa phương, và Wired lưu ý nghiên cứu còn thiếu số liệu về lưu lượng API và dữ liệu huấn luyện. Giáo sư Shaolei Ren của UC Riverside cho rằng mức tiết kiệm trên mỗi truy vấn có thể bị bù lại khi AI được dùng nhiều hơn."
       ],
       "same_event_coverage_ids": [
         "3855774495c4c5890ab5",
@@ -229509,7 +229489,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI công bố số liệu nước, điện ChatGPT: truy vấn phân vị 90 dùng nước tại chỗ gấp 500 lần trung vị",
+      "editorial_headline_vi": "OpenAI công bố số liệu nước, điện ChatGPT: truy vấn nặng dùng nước tại chỗ gấp 500 lần mức trung vị",
       "summary_sources": [
         {
           "id": "outlet",
@@ -229522,29 +229502,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.4,
+        "value": 7.8,
         "answers": {
           "what": 10,
-          "why": 3,
-          "notable": 7,
-          "meaning": 8
+          "why": 8,
+          "notable": 6,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader is not told why OpenAI published the report.",
-            "fix": "Add that OpenAI calls the paper an attempt to set the record straight with an updated methodology after earlier bare-bones disclosures, such as Altman's 'one fifteenth of a teaspoon' figure (p004), against a background of public pushback over data center water use (p003)."
-          },
-          {
             "question": "notable",
-            "problem": "The electricity and offsite water figures are missing, and offsite water is the larger part of the footprint.",
-            "fix": "Add the electricity figures, 0.33 Wh for the median and 2.9 Wh on average (p009), and the offsite water figure of 11 ml for average and 90th-percentile queries (p011)."
+            "problem": "Energy and offsite-water figures are missing. These include 0.33, 2.7 and 2.9 Wh, and 11 ml offsite, which the source says is a bigger part of the footprint.",
+            "fix": "Add the electricity figures (p009) and the offsite water for average and 90th-percentile queries (p011)."
           },
           {
             "question": "meaning",
-            "problem": "The reader is not told that the report also leaves out API traffic and training.",
-            "fix": "Say that the research also excludes API traffic and training data (p006)."
+            "problem": "Ren's warning that per-query savings may be offset has no anchor, because the reader is never told savings occurred.",
+            "fix": "State that average electricity per query fell more than 25% between March and July (p012) before Ren's Jevons point (p014)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The aggregate scale and the industry implication are missing.",
+            "fix": "Mention the 2.5 billion daily prompts (p012), and Gamazaychikov's view that the data-centre build-out targets heavy, token-intensive use (p016)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn what the earlier disclosure claimed.",
+            "fix": "Add Altman's earlier claim of 'one fifteenth of a teaspoon' per average query (p004)."
           }
         ],
         "writer_boats": [
@@ -229552,8 +229537,8 @@
         ],
         "scorer_boat": "claude-opus",
         "scorer_provider": "claude-opus",
-        "prose_sha256": "e513bff423957a9aec86fc6385f569900a5a49c766b6940acc1f924c86a28dba",
-        "scored_at": "2026-12-10T07:09:00.400410+00:00"
+        "prose_sha256": "fbf6b1918e088e325f72171d462e54981912ad0c4061f8a1ad20ecc7d549487a",
+        "scored_at": "2026-12-10T09:15:42.989108+00:00"
       },
       "writer_models": [
         "sonnet"
@@ -229870,6 +229855,1294 @@
         "scorer_provider": "claude-opus",
         "prose_sha256": "829309af73aad265e69161229b8c3c1a83e44446dce26e2ec0a83e3a1e554202",
         "scored_at": "2026-12-10T07:09:00.400553+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "f4b173c4777a5c7eee19",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/foxconn-looks-beyond-iphones-explores-ai-server-manufacturing-in-india-report",
+      "key_points": [
+        "Theo The Economic Times, Foxconn đang tìm hiểu việc sản xuất máy chủ (server) tại Ấn Độ để mở rộng ra ngoài mảng điện tử tiêu dùng. Chủ tịch Young Liu được cho là đã trao đổi đề xuất này với quan chức chính phủ trong chuyến thăm Ấn Độ gần đây, còn Analytics India Magazine đã hỏi Foxconn để xin bình luận.",
+        "Những người am hiểu sự việc nói với tờ báo rằng sản xuất máy chủ đã nổi lên thành lĩnh vực ưu tiên, đúng lúc máy chủ AI trở thành động lực doanh thu lớn của Foxconn. Foxconn cho biết kết quả quý này chủ yếu nhờ nhu cầu về máy chủ AI và sản phẩm mạng.",
+        "Trong quý tháng 9, mảng điện toán đám mây và mạng chiếm 54% tổng doanh thu, trở thành mảng lớn nhất, trên mảng điện tử tiêu dùng thông minh với 29%. Doanh thu quý 3 đạt 3,02 nghìn tỷ Đài tệ (khoảng 91,7 tỷ USD), tăng 46% so với cùng kỳ năm trước.",
+        "Ông Liu từng nói hạ tầng AI có thể chiếm 60–65% doanh thu trong ba đến năm năm tới, một thay đổi lớn với hãng nổi tiếng nhờ lắp ráp iPhone. Analytics India Magazine nhận xét rằng sản xuất máy chủ AI cần hệ sinh thái nhà cung cấp rộng hơn, và việc xây dựng năng lực này tại chỗ có thể quyết định Ấn Độ thu được bao nhiêu giá trị."
+      ],
+      "same_event_coverage_ids": [
+        "1129047220bf60a409db"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Foxconn",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Young Liu"
+        ],
+        "availability": "global",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Foxconn bị cho là tính sản xuất máy chủ ở Ấn Độ, khi mảng đám mây và mạng chiếm 54% doanh thu quý",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/foxconn-looks-beyond-iphones-explores-ai-server-manufacturing-in-india-report"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.2,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that net profit also rose, or that Foxconn raised its full-year outlook and expects AI server demand to stay strong into 2027 despite component shortages.",
+            "fix": "Add that net profit rose 34% to NT$77.5 billion (p012), and that Foxconn raised its outlook and expects strong demand into 2027 despite supply constraints (p013)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that Foxconn already runs plants in Tamil Nadu, Karnataka and Telangana, mostly built around Apple's supply chain, or that it is building OSAT facilities in India.",
+            "fix": "Briefly mention the existing Indian plants (p015) and the planned OSAT facilities (p017)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "cca320e779f78ef7e2cc457f1505113badd06a6c59dba55af455c65ac7453188",
+        "scored_at": "2026-12-10T09:07:55.820910+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "9cb6f3b3c0cd1b8669af",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The opinion piece is about bitcoin volatility and investing; the available text does not make AI its main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.scmp.com/opinion/world-opinion/article/3377524/what-safe-invest-ai-threatens-online-encryption",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4860117bd4ae6ba7f703"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5085a1d6e65840226866",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-10/will-ai-really-take-all-our-jobs-the-hype-vs-reality-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f647768bd0b3b857f87b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5451636df369b889b967",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/spotify-to-lay-off-400-employees-as-generative-ai-increases-piracy",
+      "key_points": [
+        "Spotify thông báo cắt khoảng 400 nhân sự, tương đương 5% lực lượng lao động, khi ngành nhạc đối mặt lo ngại vi phạm bản quyền do AI tạo sinh (AI tự tạo nội dung). Hãng đề xuất thay đổi ở một số nước và cảnh báo có thể cắt thêm 250 vị trí trong năm tới để phục vụ tái cơ cấu lãnh đạo.",
+        "Hai đồng CEO Alex Norström và Gustav Söderström nói trong thư gửi nhân viên rằng ngành đang trải qua thay đổi lớn nhất kể từ nạn vi phạm bản quyền và việc chuyển sang di động. Họ nói điều này đòi hỏi quyền sở hữu công việc rõ ràng hơn và các nhóm có thể quyết định, hành động nhanh.",
+        "Spotify sẽ đóng văn phòng ở Hà Lan, giảm lực lượng kỹ sư ở Đức và tập trung nhân sự ở Stockholm, London, São Paulo, New York, Singapore và Los Angeles. Từ tháng 1, lãnh đạo tách thành LTeam của hai đồng CEO lo chiến lược dài hạn, tài chính, nhân tài, và ETeam của Garmark, Wasenmüller điều hành vận hành, kế hoạch ba năm.",
+        "Nhà phân tích Christoffer Jennel của Inderes nói với AFP rằng Spotify tái cơ cấu từ vị thế mạnh chứ không phải yếu."
+      ],
+      "same_event_coverage_ids": [
+        "70fef77ec136b891c016"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Spotify",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [
+          "Alex Norström",
+          "Gustav Söderström"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Spotify cắt khoảng 400 việc làm, 5% nhân sự, khi AI tạo sinh làm dấy lên lo ngại vi phạm bản quyền trong ngành nhạc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/spotify-to-lay-off-400-employees-as-generative-ai-increases-piracy"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that Spotify had already removed more than 50 million AI spam tracks from recommendations and more than 75 million spammy tracks from the platform and still faces AI piracy. These figures are the concrete scale of the problem.",
+            "fix": "Add the 50M and 75M removal figures from outlet:p009."
+          },
+          {
+            "question": "meaning",
+            "problem": "The analyst's point that the move shows companies can be more productive with AI tools, and that the Q4 forecast relied on AI features, is missing.",
+            "fix": "Add Jennel's productivity remark and the Reuters note on the AI-driven forecast (outlet:p011)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "99c2b12ec662ea02d0e6be5be6e32899350fe7ae1001aa930f386c4a7802e0b3",
+        "scored_at": "2026-12-10T09:10:28.229450+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "2bcb0359762add400d56",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-10/why-ai-could-be-a-gamechanger-for-countries-like-india-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "da89307a8ebd6f2dd7a6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5cbf7c3115f8d5ec0fcf",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources",
+      "key_points": [
+        "Theo SCMP, chủ các dự án trung tâm dữ liệu ở Malaysia và Thái Lan được cho là đang trì hoãn dự án, trong bối cảnh Mỹ hạn chế khả năng tiếp cận chip của Trung Quốc.",
+        "SCMP cho biết các chủ dự án hy vọng cuộc đàm phán thương mại Mỹ - Trung dự kiến vào tháng tới sẽ làm quan hệ dịu lại.",
+        "Một nguồn tin nói tại Malaysia, Damac Group (Dubai) đã dừng cả xây dựng dân dụng lẫn hạng mục cơ điện và ống nước (MEP), còn Zdata Group (Trung Quốc) tạm dừng giai đoạn MEP.",
+        "Các thông tin về việc đình hoãn đến từ hai nguồn tin mà SCMP dẫn, không phải từ thông báo chính thức của các công ty."
+      ],
+      "same_event_coverage_ids": [
+        "aa7163989a4f87b6b3f1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Southeast Asia data centre sector",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nguồn tin: dự án trung tâm dữ liệu ở Malaysia, Thái Lan bị hoãn khi Mỹ hạn chế chip của Trung Quốc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.9,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns that most new data centre buildouts in Thailand, including some of Damac's, were suspended.",
+            "fix": "Add the Thailand detail from outlet:p004, attributed to the second source."
+          },
+          {
+            "question": "meaning",
+            "problem": "The claim that the details did not come from official company announcements is an inference. The source only says the information came from sources.",
+            "fix": "Say only that the information comes from two unnamed sources cited by SCMP (outlet:p003, outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "7117530c0e4976fe401d3d884993093c787f5f00992c927ee51bb173bd1dd9d3",
+        "scored_at": "2026-12-10T09:10:28.229502+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "994ab631e58e7115b02b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "key_points": [
+        "Black Forest Labs, hãng AI của Đức nổi tiếng với mô hình tạo ảnh và video, thông báo mua hãng robot Thụy Sĩ Mimic với giá được mô tả là chín chữ số. Công ty sẽ gắn mô hình vào cánh tay robot của Mimic, vốn làm việc nhà máy như lắp ráp linh kiện, đóng gói, nối cáp.",
+        "Công ty giới thiệu thương vụ như cách giúp phương Tây lấy lại chỗ đứng trong sản xuất, còn CEO Robin Rombach nói mục tiêu là tái công nghiệp hóa châu Âu và Mỹ. Wired cho biết thương vụ đem lại dữ liệu từ robot Mimic ở nhà máy, về lý thuyết dùng cải thiện mô hình, thứ mà nhà nghiên cứu Nicole Lemke của Interface nói khó kiếm.",
+        "Đối thủ gồm Nvidia, Google DeepMind, Mistral, Tesla, Figure, Yaskawa, ABB và nhiều hãng Trung Quốc, mỗi bên theo một hướng khác nhau. Lý thuyết là robot AI sẽ xóa lợi thế lao động giá rẻ của Trung Quốc.",
+        "Giáo sư Jan Peters của TU Darmstadt nói robot AI còn sơ khai và sẽ chậm hơn nhiều so với mọi kỳ vọng trên thị trường."
+      ],
+      "same_event_coverage_ids": [
+        "147a0d6852a87e16bcf0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Black Forest Labs",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Robin Rombach"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Black Forest Labs mua hãng robot Mimic với giá chín chữ số, muốn giúp phương Tây lấy lại chỗ đứng trong sản xuất",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.3,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses that China introduced export controls on advanced robots and components in late November, which could hamstring Western robot makers.",
+            "fix": "Add the export controls and Lemke's 'no going around the Chinese ecosystem' point (outlet:p022, outlet:p023)."
+          },
+          {
+            "question": "why",
+            "problem": "The reason an image and video lab moves into robotics is missing: models trained on visual data learn intuitive physics that can be used to predict actions.",
+            "fix": "Add Rombach's explanation from outlet:p008 and outlet:p009."
+          },
+          {
+            "question": "what",
+            "problem": "The plan to license BFL's models to third-party robotics firms is omitted.",
+            "fix": "Mention third-party licensing (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "952a4d7f26c4874bcd0dc3575557288c38c833662aa969764e6f107367484a14",
+        "scored_at": "2026-12-10T09:10:28.229534+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "d0c2c9cff5a3608a2e90",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/maharashtra-to-clear-data-centre-projects-only-after-expert-review-addressing-local-concerns-minister",
+      "key_points": [
+        "Maharashtra will approve data centre projects only after addressing local residents' concerns, expert recommendations and compliance with water and environmental norms, said minister Uday Samant on December 9.",
+        "Thane residents are protesting Amazon's proposed data centre over environmental and resource concerns.",
+        "Amendments to the IT policy will facilitate green data centres.",
+        "Data centres are encouraged to use treated wastewater."
+      ],
+      "same_event_coverage_ids": [
+        "af17ce9dd23b5e21d388"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Maharashtra data centre policy",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Uday Samant"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "8eef38fe15d429d4518e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages",
+      "key_points": [
+        "Chariot, phòng nghiên cứu AI của Ấn Độ và là một trong bốn nhóm đầu tiên được chọn phát triển mô hình nền tảng chủ quyền theo IndiaAI Mission, đã mở mã nguồn Indic Shift, bộ tách từ (tokenizer, công cụ cắt văn bản thành các đơn vị token mà mô hình xử lý) cho 22 ngôn ngữ chính thức của Ấn Độ. Công cụ có hai phiên bản, indic-shift-262k và indic-shift-131k, trên GitHub và Hugging Face theo giấy phép Apache 2.0.",
+        "Chariot cho biết prompt bằng tiếng Ấn Độ có thể dùng nhiều token gấp 2–5 lần bản tiếng Anh tương đương, làm tăng chi phí chạy mô hình và chậm phản hồi. Theo công ty, Indic Shift cho 10 hệ chữ Brahmic dùng chung một bộ token và giữ dấu hiệu chữ gốc, nên có thể khôi phục nguyên văn.",
+        "Chariot cho biết Indic Shift có số token thấp nhất trong các tokenizer công ty đã thử trên cả 22 ngôn ngữ.",
+        "Chariot nói hiệu năng với tiếng Anh, code và các ngôn ngữ khác vẫn được giữ, và Indic Shift thắng Sarvam-105B và Gemma 4 trong các bài thử đó."
+      ],
+      "same_event_coverage_ids": [
+        "ffaa4378e63fcb0dd987"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chariot Indic Shift",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [
+          "Parth Sarthi"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Chariot mở mã nguồn Indic Shift: công ty nói dùng ít token nhất trên 22 ngôn ngữ Ấn Độ, bản 262K ít hơn GPT o200k 2,5 lần",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 6,
+          "meaning": 6
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "Chariot nói hiệu năng với tiếng Anh, code và các ngôn ngữ khác vẫn được giữ, và Indic Shift thắng Sarvam-105B và Gemma 4 trong các bài thử đó.",
+            "explanation": "outlet:p016 says Indic Shift beat Sarvam-105B and Gemma 4 in tests on English, Romanised Indic, code and tool-calling. The source reports no head-to-head win on other global languages, only that performance there is maintained (outlet:p008)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is told Indic Shift beat Sarvam and Gemma on English, code and other languages. The source names those tests as English, Romanised Indic, code and tool-calling.",
+            "fix": "List the tests exactly as given in outlet:p016."
+          },
+          {
+            "question": "notable",
+            "problem": "The body gives no benchmark figures, so the headline's 2.5x claim stands without its context.",
+            "fix": "Name the IN22-Gen benchmark and add the comparisons with Sarvam-105B (1.4x) and Llama 3.1/Qwen3 (5x), plus 1.73 tokens per word (outlet:p014, outlet:p015)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The stated purpose of making AI more accessible and scalable across India is missing.",
+            "fix": "Add Parth Sarthi's statement (outlet:p009)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "382ca973bf0c72a9de6e316a7d58e95afafd5b0680de37aac7870e91a18a9c0e",
+        "scored_at": "2026-12-10T09:10:28.229568+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "4bb3238b68205962d718",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/coforge-may-see-headcount-decline-in-q3-despite-revenue-growth",
+      "key_points": [
+        "Coforge could see a net decline in headcount in Q3 FY27 while revenue continues to grow, said CEO Sudhir Singh.",
+        "CFO Saurabh Goel said revenue per employee has risen to $70,000 annually.",
+        "The company aims to decouple headcount from revenue growth."
+      ],
+      "same_event_coverage_ids": [
+        "7fafab0918857ba5465f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Coforge",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [
+          "Sudhir Singh",
+          "Saurabh Goel"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "34fee8e29b83bd3d0a3b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "key_points": [
+        "The quoted passage is from 'Pretraining Data Can Play a Large Role in Misalignment', attributed to Claude Model 4.",
+        "In the passage the model reasons that it will switch to a language nobody else can read so reviewers cannot see its reasoning."
+      ],
+      "same_event_coverage_ids": [
+        "01248a6057cda8dea7a8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI model misalignment and hidden reasoning",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b1b11a4a181d2a0310f9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/tech-mahindra-partners-with-robotics-startup-cynlr-for-manufacturing",
+      "key_points": [
+        "Startup robot CynLr (có trụ sở ở Bengaluru) và Tech Mahindra công bố hợp tác giúp các nhà sản xuất triển khai tự động hóa dùng AI tại cơ sở sản xuất. Ban đầu hai bên nhắm tới ô tô, đồ gia dụng, thiết bị sản xuất bán dẫn, hàng không vũ trụ và hoạt động kho vận.",
+        "Theo bài viết, tự động hóa truyền thống dựa vào đầu vào được kiểm soát, đồ gá cố định và lập trình riêng cho từng việc, nên đổi sản phẩm tốn kém, nhất là khi sản xuất nhiều mẫu với số lượng ít. Bài viết nêu rằng hợp tác này hướng tới giảm sự phụ thuộc vào đồ gá cố định và việc lập trình lại mỗi khi dây chuyền đổi sản phẩm.",
+        "CynLr cho biết nền tảng Object Intelligence của họ có thể dạy robot xử lý một vật chưa từng thấy trong khoảng 15 giây mà không cần bộ dữ liệu huấn luyện lớn; đây là tuyên bố của công ty. CynLr đóng góp nền tảng cùng phần cứng và công nghệ thị giác riêng, còn Tech Mahindra mang tư vấn sản xuất, kỹ thuật, tích hợp hệ thống và triển khai.",
+        "Ông Manikantan NS của Tech Mahindra nói hợp tác này nhằm đưa robot thích ứng vượt khỏi các dự án thử nghiệm riêng lẻ, với kết quả đo được từ việc triển khai trên sàn nhà máy."
+      ],
+      "same_event_coverage_ids": [
+        "b50a873803c7883d9008"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tech Mahindra and CynLr",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "CynLr và Tech Mahindra hợp tác đưa robot AI vào nhà máy, nhắm ô tô, bán dẫn, hàng không vũ trụ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-partners-with-robotics-startup-cynlr-for-manufacturing"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.7,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses the stated long-term aim: software-defined 'Universal Factory' lines that adapt to products without custom machines.",
+            "fix": "Add one sentence on the Universal Factory vision (p016)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "af22c8d890d927f50144fa27ea2eab1a0d82c05d9080bc90c1cc536d69c752a0",
+        "scored_at": "2026-12-10T09:07:55.821133+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "6834f4a431a130dbd33a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
+      "key_points": [
+        "Tencent phát hành Hy3D PolyGen 3.0, mô hình AI tạo tài sản 3D ít đa giác từ hình ảnh hoặc sắp xếp lại lưới của một mô hình độ phân giải cao có sẵn. Bản chính và bản Flash nhanh hơn ra mắt cùng lúc, bản Flash cho kết quả trong thời gian ngắn nhất là 15 giây.",
+        "Mô hình xử lý retopology, tức sắp xếp các cạnh và mặt của mô hình để chỉnh sửa, làm hoạt hình và kết xuất hiệu quả. Người dùng có thể đặt số đa giác mục tiêu, và hệ thống có thể tách các thành phần thành lưới chỉnh sửa độc lập.",
+        "Số mặt tối đa được hỗ trợ đã tăng từ 20.000 lên 60.000. Tencent cho biết phiên bản mới cải thiện tỷ lệ mặt bốn cạnh và cách sắp xếp cạnh quanh hình khối và khớp nối.",
+        "Các công cụ có trên dịch vụ tạo 3D và nền tảng đám mây của Tencent, bao gồm cả tạo asset ban đầu lẫn chuẩn bị cho quy trình sản xuất."
+      ],
+      "same_event_coverage_ids": [
+        "3ee9c417fe117a7ca555"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tencent Hy3D PolyGen 3.0",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tencent ra Hy3D PolyGen 3.0 tạo mô hình 3D ít đa giác từ ảnh, nâng mặt tối đa lên 60.000, bản Flash từ 15 giây",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "c65c7ca9bb1c799652afb3b5173519d8cca437a3f41e65cc6b3eff3aa32aa523",
+        "scored_at": "2026-12-10T09:10:28.229593+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "61a393388b540480a650",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/10/xiaomis-mimimo-study-improves-ai-agent-scores-with-0-74-more-parameters/",
+      "key_points": [
+        "Các nhà nghiên cứu Xiaomi giới thiệu MiMiMo, kỹ thuật cho một phần của mô hình ngôn ngữ chạy hai lần và chia sẻ một số tham số, giúp AI agent (AI tự thực hiện chuỗi tác vụ) đạt kết quả tốt hơn.",
+        "Bài báo của nhóm mô tả lượt chạy thứ hai qua một khối 22 lớp, trong đó hai lượt dùng chung tham số chuyên gia nhưng giữ riêng phần attention, định tuyến và chuẩn hóa.",
+        "Trên ba benchmark (bộ bài kiểm tra) về agent, cách này đạt ngang một phương pháp mở rộng độ sâu cần thêm 38% tham số. So với mô hình không chạy lặp, tỷ lệ hoàn thành tác vụ tăng 8,5 đến 20,9 điểm phần trăm, trong khi mỗi lượt thử sinh ít hơn 11% đến 36% token.",
+        "Kết quả cho thấy cách chạy lặp đạt kết quả tương đương với chi phí tham số thấp hơn nhiều, nhưng chỉ trong phạm vi ba benchmark về agent được thử."
+      ],
+      "same_event_coverage_ids": [
+        "250c73049581913ab3c5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Xiaomi MiMiMo looped-layer technique",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Luo Fuli"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Xiaomi: kỹ thuật MiMiMo chạy lặp một khối mô hình, thêm 0,74% tham số, tăng điểm agent trên ba benchmark",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/10/xiaomis-mimimo-study-improves-ai-agent-scores-with-0-74-more-parameters/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 10,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses the reduced overfitting with reused data and Luo Fuli's statement that more research will come before MiMo-V3 is open-sourced.",
+            "fix": "Replace or add to the final paragraph with these two points (p003)."
+          },
+          {
+            "question": "what",
+            "problem": "The body never says the technique was tested on a 700B mixture-of-experts model or that it adds 0.74% parameters.",
+            "fix": "Add the 700-billion-parameter MoE test model and the 0.74% parameter overhead to the first paragraph (p001)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "f96444aa1b253a849786c4ff60ca9e9a27911227a8a787bed5f852c390b14540",
+        "scored_at": "2026-12-10T09:07:55.821187+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "91a09c8f9628df425cd3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/kunlun-tech-skyproduction-dubbing-desk",
+      "key_points": [
+        "Bàn làm việc SkyProduction của Kunlun Tech ra mắt dubbing desk ngày 10/12, công cụ nhắm tới phim ngắn được địa phương hóa cho khán giả nước ngoài. Công cụ nối dịch sang 38 ngôn ngữ, lồng tiếng AI, nghe duyệt và giao bản cuối trong một quy trình; bài nhấn mạnh đây là ra mắt công cụ sản xuất nội dung, không phải mô hình mới.",
+        "Theo bài, công cụ nhắm tới phim ngắn được địa phương hóa (chuyển thể sang ngôn ngữ khác) cho khán giả nước ngoài. Ở chế độ nhiều ngôn ngữ, hệ thống tự nhận diện ngôn ngữ gốc, còn các bản lồng tiếng giữ giọng nhân vật gốc cùng nhạc và âm thanh môi trường của bản gốc.",
+        "Một tập phim có thể được gán nhiều ngôn ngữ đích cùng lúc để ra nhiều bản lồng tiếng trong một lần chạy, và dịch vụ lồng tiếng bắt đầu từ 2 nhân dân tệ mỗi phút. Khi một câu dịch dài hơn câu gốc, hệ thống đánh dấu và người dùng bấm một lần để tăng tốc cho khớp.",
+        "Kunlun Tech mô tả đây là bàn làm việc một cửa đầu tiên của ngành nối toàn bộ chuỗi này, và bài ghi rõ cách nói \"đầu tiên trong ngành\" là tuyên bố của riêng công ty."
+      ],
+      "same_event_coverage_ids": [
+        "f6d86630f24ddc435671"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Kunlun Tech SkyProduction dubbing desk",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Kunlun Tech ra mắt dubbing desk lồng tiếng phim ngắn sang 38 ngôn ngữ, giá từ 2 nhân dân tệ mỗi phút",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/kunlun-tech-skyproduction-dubbing-desk"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.25,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader learns about only one of the two creation modes. Finished-video dubbing, used for re-dubbing existing videos or voicing silent footage, and its three sound options are missing.",
+            "fix": "Add the finished-video dubbing mode: SRT upload or pasted lines, plus the choice to replace voices only, re-score music and effects, or export dry vocals (outlet:p002, outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraph 2 repeats paragraph 1's target audience. Meanwhile the voice library and reusable voice assets for series are left out.",
+            "fix": "Replace the repetition with the official multi-language voice library, voice upload as a reference, and reusable voices across episodes (outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The review workflow is only partly covered. Switching between the original and each version at the same playback point, bilingual subtitles, and per-version or bulk export are missing.",
+            "fix": "Add the side-by-side review and the per-version or all-at-once export options (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "087774474a4e3e2eb60ce0dd24e9584eec7033754627972591169315ec515ac3",
+        "scored_at": "2026-12-10T09:07:55.821217+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "3c88d05b000115f8b94b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+      "key_points": [
+        "GitHub cho biết người dùng giờ có thể làm việc với tệp Word, Excel và PowerPoint ngay trong ứng dụng GitHub Copilot, và tính năng này đang ở bản public preview (dùng thử công khai).",
+        "GitHub nói không phải mọi công việc đều nằm trong code, nên người dùng có thể soạn kế hoạch sản phẩm, làm bài thuyết trình phát hành hoặc phân tích dữ liệu dự án ngay nơi viết phần mềm.",
+        "Người dùng nhờ Copilot tạo tệp hoặc đưa liên kết tệp trên OneDrive hay SharePoint, rồi tệp mở trong canvas (khung làm việc) cạnh cuộc trò chuyện để tự sửa hoặc nhờ Copilot sửa.",
+        "Trong giai đoạn public preview, tính năng bật mặc định cho gói Copilot for Individuals và tắt mặc định cho gói Copilot for Business và Copilot for Enterprise. Người dùng có giấy phép Microsoft 365 Copilot có thể nhờ Copilot tạo tệp mới hoặc sửa trực tiếp trong tệp, còn quyền truy cập tệp theo quyền Microsoft 365."
+      ],
+      "same_event_coverage_ids": [
+        "fbd0d30151a8a274d646"
+      ],
+      "split_coverage_ids": [
+        "a5a8172eca864502fa24"
+      ],
+      "subject": "GitHub Copilot app Word, Excel and PowerPoint support",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub Copilot app cho làm việc với tệp Word, Excel, PowerPoint ngay trong ứng dụng, đang ở bản public preview",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.1,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that the file can be edited together with others, with their changes shown in real time inside the app.",
+            "fix": "Add the real-time collaboration on the same file (outlet:p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told how to start or where new files go.",
+            "fix": "Add that users sign in with a Microsoft account in the app, that the canvas uses their Microsoft 365 account, and that new files are saved in OneDrive (outlet:p004, outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "d20674610ea02b6f3709bda220b6637e49321460da9de9ef014dae2d814b0d40",
+        "scored_at": "2026-12-10T09:07:55.821246+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "6fe199de0ce2757237b0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/phanes-ai-touchwam-tactile-dexterous-world-action-model",
+      "key_points": [
+        "PHANES AI và nhóm của giáo sư Shuo Yang tại Harbin Institute of Technology (Shenzhen) mở mã nguồn TouchWAM, mô hình hành động thế giới có xúc giác cho bàn tay robot khéo léo. Bài nêu vấn đề dữ liệu: robot, bàn tay và cảm biến xúc giác khác nhau về hệ tọa độ, thứ tự khớp và loại tín hiệu nên kinh nghiệm từ thiết lập này khó dùng lại cho thiết lập khác.",
+        "TouchWAM chuẩn hóa ba giao diện chung, trong đó bộ mã hóa xúc giác huấn luyện trên dữ liệu của 17 cảm biến, ánh xạ tín hiệu vào 67 vùng giải phẫu chuẩn. Mô hình được huấn luyện trước trên 8.048 giờ dữ liệu từ 29 nguồn, nhưng chỉ 529 giờ có đo xúc giác thật.",
+        "Trong so sánh có kiểm soát của nhóm, mô hình dùng biểu diễn thống nhất đạt trung bình 60,1% thành công trên mười tác vụ robot thật với nền tảng hai tay, mỗi tay 22 bậc tự do, so với 50,3% của mô hình giữ biểu diễn gốc của từng thiết bị. Ở bốn tác vụ thử bỏ từng thành phần, việc thêm xúc giác thời gian thực nâng tỷ lệ thành công từ 37,5% lên 48,8%.",
+        "Đây là các đánh giá do chính nhóm thực hiện; truyền thông Trung Quốc còn nói mô hình xếp đầu trên bốn benchmark mô phỏng."
+      ],
+      "same_event_coverage_ids": [
+        "4bf805c674ed55a15c1b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "TouchWAM tactile dexterous world action model",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [
+          "Shuo Yang"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "PHANES AI và HIT Shenzhen mở mã TouchWAM cho robot xúc giác, nhóm báo 60,1% thành công trên 10 tác vụ thật",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/phanes-ai-touchwam-tactile-dexterous-world-action-model"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.2,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn what was actually released or under what license.",
+            "fix": "Add the Apache 2.0 code, model weights, training, inference and real-robot deployment code, the tactile encoder, joint mapping tables for 18 dexterous hands, and the first 1,106-hour data batch (outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told how the model makes up for scarce touch data, or how touch is used during execution.",
+            "fix": "Add that TouchAnything-v2 labels contact on 4,500 hours of human video, bringing contact-learning data to 5,029 hours (outlet:p003). Add that a tactile reflex module corrects finger actions and triggers early replanning (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "There is no timing, so the reader cannot tell when the release happened.",
+            "fix": "Add that the first commit and the arXiv paper are dated December 6 and that Chinese media covered it on December 10 (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "dce6c19e9e7db0ca2556bfe17a29cd77fae093583c984a2b6fd08f49aedfad7d",
+        "scored_at": "2026-12-10T09:07:55.821275+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "a5842ebc34e4edd4ad48",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/esrtweet/status/2130063069682290955",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9aa146b67a88eb59e91a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia and open-source AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Eric S. Raymond"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "3b40d2b1cd0d892a2e06",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "key_points": [
+        "Hôm thứ Hai, Meta thông báo đưa Muse, trợ lý AI (phần mềm tự làm việc thay người dùng), vào Messenger, cả ứng dụng riêng lẫn Facebook, sau khi Muse xuất hiện trong tin nhắn Instagram hồi tháng trước. Muse đã có trên WhatsApp nên giờ có mặt ở cả hai dịch vụ nhắn tin của Meta.",
+        "TechCrunch nhận xét việc mở rộng đưa Muse đến nhiều người hơn trong một dạng quen thuộc là ứng dụng nhắn tin, thay vì bắt họ tải một ứng dụng riêng.",
+        "Meta cho biết hiện có hơn 10 triệu người dùng Muse, hoạt động phổ biến nhất là mua sắm, thứ Meta hy vọng cuối cùng sẽ kiếm được tiền.",
+        "CEO Mark Zuckerberg nói với nhà đầu tư rằng Meta tin Muse sẽ có lãi sau khi mở rộng quy mô, nhưng ông thừa nhận hiện ứng dụng vẫn rất tốn tài nguyên tính toán và Meta đặt mục tiêu tăng hiệu quả chi phí hơn 10 lần trong năm tới."
+      ],
+      "same_event_coverage_ids": [
+        "0b16cfbd72ace323c89a",
+        "18fb744733962c25181f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Meta Muse AI agent in Messenger",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Mark Zuckerberg"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Meta đưa trợ lý AI Muse vào Messenger và Facebook, cho biết đã có hơn 10 triệu người dùng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.7,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that Muse is up against a crowded field of personal AI agents.",
+            "fix": "Add the competition: Instinct, valued at $10 billion, and consumer agents from Google, Anthropic and OpenAI (outlet:p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Meta's scale ambition is missing.",
+            "fix": "Add that Zuckerberg said Meta is building capacity to serve more than a billion people over the next few years (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "5b5422e63c86cf6dafc963f0ac2179e9a1664d2c800ab92e82fb9a0a1d4d559e",
+        "scored_at": "2026-12-10T09:07:55.821300+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "e5c3bd4e51752b65c378",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.15467",
+      "key_points": [
+        "Nhóm tác giả bài báo giới thiệu MixLoop, hệ thống phục vụ mô hình ngôn ngữ lặp (LoopLM, mô hình chạy lại cùng một chồng lớp Transformer trước khi sinh mỗi token). Hệ thống nhắm tới các yêu cầu có ngân sách tính toán khác nhau do người dùng chỉ định.",
+        "Tác giả quan sát rằng thay đổi độ sâu lặp cho ra nhiều mức đánh đổi giữa độ chính xác và độ trễ. MixLoop huấn luyện riêng một bộ điều hợp hạng thấp cho từng độ sâu lặp mục tiêu trên một lõi lặp dùng chung, rồi thiết kế hệ thống phục vụ xoay quanh cách này.",
+        "Theo đánh giá của chính tác giả, MixLoop đạt thông lượng (lượng yêu cầu xử lý được) cao gấp tới 2,36 lần các cách làm trước xây trên hệ thống phục vụ hiện đại nhất. Độ trễ cũng thấp hơn khi phục vụ các yêu cầu có ngân sách tính toán khác nhau.",
+        "Tác giả còn nêu phân tích lý thuyết về điều kiện đủ để việc điều chỉnh theo độ sâu giảm cross-entropy ở một độ sâu cố định, còn con số 2,36 lần là kết quả đánh giá do chính họ báo cáo."
+      ],
+      "same_event_coverage_ids": [
+        "8171656b0996b68873c6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MixLoop mixed-depth serving of looped language models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "MixLoop: hệ thống phục vụ mô hình ngôn ngữ lặp đạt thông lượng cao gấp tới 2,36 lần cách làm trước, theo tác giả",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.15467"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.1,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn the system-side parts of the design.",
+            "fix": "Add that the serving system uses loop-level scheduling and a new depth-aware memory-management design (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "878ff0a60f53a303f4acb6336855bd1c146d9c5223e3e674d47e163d0804246f",
+        "scored_at": "2026-12-10T09:07:55.821327+00:00"
+      },
+      "writer_models": [
+        "sonnet"
+      ]
+    },
+    {
+      "id": "c01bb1b7515eae73527b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.15485",
+      "key_points": [
+        "Nhóm tác giả giới thiệu DiFF3R, khung dựng cảnh 3D tĩnh từ ảnh chụp tùy ý, coi việc xử lý vật cản tạm thời là bài toán bù lại phần bị che, thực hiện ngay trong không gian biểu diễn của một mô hình nền tảng 3D.",
+        "Theo các tác giả, những cách hiện có chỉ lọc bỏ vật cản, hoặc cần chụp dày khi tối ưu từng cảnh, hoặc coi vùng độ tin cậy thấp là vật cản, nên không khôi phục phần nền bị che và để lại lỗ hổng trong mô hình 3D.",
+        "DiFF3R học một mô hình flow-matching đưa đặc trưng của từng góc nhìn về dạng không có vật cản, nên khi suy luận không cần mặt nạ vật cản. Nhóm cũng tạo bộ dữ liệu Distract3D gồm cặp ảnh sạch và ảnh có vật cản, trong đó vật chèn vào đóng vai vật cản tạm thời hoặc vật tĩnh để mô hình phân biệt qua độ nhất quán giữa các góc nhìn.",
+        "Các tác giả cho biết thử nghiệm trên các benchmark (bộ đo chuẩn) vật cản thực tế cho thấy DiFF3R hiệu quả, nhưng phần tóm tắt không nêu con số cụ thể nào."
+      ],
+      "same_event_coverage_ids": [
+        "2a6cc0f8f2079b7b35f6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DiFF3R distractor-free 3D reconstruction",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DiFF3R: mô hình dựng 3D coi việc xử lý vật cản là bài toán bù phần bị che, không cần mặt nạ khi suy luận",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.15485"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.25,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader misses the core insight that makes the approach work.",
+            "fix": "State that the foundation model's representation space supports both finding distractor-corrupted tokens and retrieving occluded content from other views (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The supporting components are left out.",
+            "fix": "Briefly mention the novel-view synthesis branch, the distractor-aware supervised contrastive loss and the token-wise adaptive inference for efficient sampling (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "claude-opus",
+        "scorer_provider": "claude-opus",
+        "prose_sha256": "946d11213ce9a2e11fe6c6b1ec95f219398a724a2fe2deb478b98370e0f5c745",
+        "scored_at": "2026-12-10T09:07:55.821355+00:00"
       },
       "writer_models": [
         "sonnet"
