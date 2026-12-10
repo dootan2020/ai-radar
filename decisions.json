@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T11:38:04.311731+00:00",
-  "input_generated_at": "2026-12-10T10:46:53Z",
+  "generated_at": "2026-12-10T13:20:49.217959+00:00",
+  "input_generated_at": "2026-12-10T12:46:48Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -228645,10 +228645,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.14317",
       "key_points": [
-        "Nhóm tác giả đề xuất thêm một tiêu chí cho biểu diễn giọng nói mà máy sinh giọng dùng, gọi là writability: một bộ sinh huấn luyện với ngân sách cố định tiến gần mức tái tạo tham chiếu của chính biểu diễn đó tới đâu.",
-        "Theo nhóm, các bộ sinh giọng nói thường dựa trên biểu diễn được chọn vì tái tạo âm thanh trung thực, như token codec âm học hoặc token ngữ nghĩa.",
-        "Với cùng một mô hình nói 350M và khi mức tái tạo tham chiếu chênh nhau trong 0,4 điểm CER (tỷ lệ lỗi ký tự), khoảng cách writability trên câu trả lời dài tiếng Trung và tiếng Anh là +0,4 đến +0,8 cho không gian bộ mã hóa âm thanh của một speech LLM, +1,9 cho token ngữ nghĩa S3 và +2,9 cho token codec, qua hai lần huấn luyện. Trên câu đọc ngắn, chỉ các đích dạng token còn tụt rõ, và trong thử nghe, đường codec bị chấm kém tự nhiên nhất.",
-        "Nhóm cho rằng tính rời rạc giải thích một phần lớn khoảng cách của codec, nhưng tính liên tục cũng chưa đủ: đặc trưng Whisper có sẵn khó viết ngang token ngữ nghĩa (+2,2)."
+        "Nhóm tác giả thử cùng mô hình nói 350M trên mười kiểu biểu diễn: với câu trả lời dài tiếng Trung và Anh, không gian mã hóa âm thanh của mô hình ngôn ngữ xử lý tiếng nói (speech LLM) dễ sinh hơn token codec (mã âm thanh rời rạc).",
+        "Theo nhóm, chọn biểu diễn theo độ trung thực tái tạo chưa đủ; writability (độ dễ sinh) đo mức bộ sinh với ngân sách huấn luyện cố định tiến gần bản tái tạo tham chiếu của chính biểu diễn đó.",
+        "Khi các bản tham chiếu chênh trong 0,4 điểm CER (tỷ lệ lỗi ký tự), khoảng cách độ dễ sinh trên câu trả lời dài qua hai lần huấn luyện là 0,4–0,8 điểm với không gian mã hóa, 1,9 với token ngữ nghĩa S3 cùng tốc độ khung và 2,9 với token codec. Với cùng codec và bộ giải mã, dùng biểu diễn liên tục hạ khoảng cách còn 0,9–1,2 điểm, nhưng các bộ nhận dạng độc lập vẫn xếp nó sau không gian mã hóa.",
+        "Trong hệ thống nói hai chiều mà nhóm tác giả mô tả, mô hình nói 350M tạo biểu diễn âm thanh đầu vào của speech LLM với CER 2,6%; âm thanh đầu tiên xuất hiện sau 0,24 s trên một H100. Cũng trong hệ thống đó, speech LLM đọc đầu ra của chính mình mà không cần mã hóa lại âm thanh."
       ],
       "same_event_coverage_ids": [
         "2e7a2fc0756f1b268484"
@@ -228662,7 +228662,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Biểu diễn dễ tái tạo chưa chắc dễ sinh: token codec tụt xa nhất trong thử nghiệm writability giọng nói",
+      "editorial_headline_vi": "Thử nghiệm mô hình nói 350M: không gian mã hóa âm thanh dễ sinh hơn token codec trên câu trả lời dài",
       "summary_sources": [
         {
           "id": "outlet",
@@ -228673,42 +228673,9 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": {
-        "version": "cham-4-cau-1",
-        "value": 8.9,
-        "answers": {
-          "what": 9,
-          "why": 10,
-          "notable": 10,
-          "meaning": 5
-        },
-        "hard_errors": [],
-        "findings": [
-          {
-            "question": "meaning",
-            "problem": "The full-duplex system, the paper's applied result, is missing.",
-            "fix": "Add the system: a 350M talker writes the LLM's audio-input embedding at 2.6% CER, a streaming decoder renders it with a prompted voice, the frozen LLM reads its own output without re-encoding, and first audio arrives in 0.24 s on one H100 (p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The point that continuity is not enough lacks its contrast, so the reader cannot see what does make a target easy to write.",
-            "fix": "Add that Whisper-initialised encoders trained inside audio LLMs (Qwen2-Audio +0.4, Kimi-Audio +0.8) are as easy to write as the authors' own, and that in-domain fine-tuning roughly halves Whisper's gap (p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The claim that discreteness explains much of the codec gap has no supporting figure.",
-            "fix": "Add that regressing the same codec's continuous latent lowers its gap to +0.9 to 1.2, though it still trails the encoder spaces (p004)."
-          }
-        ],
-        "writer_boats": [
-          "claude"
-        ],
-        "scorer_boat": "claude-opus",
-        "scorer_provider": "claude-opus",
-        "prose_sha256": "1f00b3409dc9b4ab45be685ba8cc0881fd079c205207bc90b7bc023847ca27b6",
-        "scored_at": "2026-12-10T05:07:03.640002+00:00"
-      },
+      "score": null,
       "writer_models": [
+        "gpt-6-sol",
         "sonnet"
       ]
     },
@@ -229541,10 +229508,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.15486",
       "key_points": [
-        "Nhóm tác giả giới thiệu CROSSBOW, một bộ điều hợp (adapter) nhẹ giúp mô hình tái tạo 3D, 4D đã huấn luyện và bị đóng băng trọng số tạo ra hình học độ phân giải cao chi tiết hơn.",
-        "Các tác giả cho rằng chất lượng tái tạo bị giới hạn bởi chất lượng biểu diễn, và CROSSBOW đưa đặc trưng từ một mô hình nền 2D đóng băng vào các khối trung gian của bộ mã hóa.",
-        "Khi áp dụng cho D4RT mà không cần giám sát độ phân giải cao bổ sung, CROSSBOW cải thiện độ chính xác của độ sâu video và bản đồ điểm, theo các tác giả. Các tác giả mô tả hình học thu được là rất sắc nét, giữ được cấu trúc mảnh và vạch rõ biên vật thể với bầu trời.",
-        "Theo các tác giả, bộ giải mã đóng băng nhờ đó đọc ra được hình học sắc nét mà không cần huấn luyện lại tốn kém, nhưng kết quả nêu trong tóm tắt này chỉ áp dụng cho D4RT."
+        "Khi áp dụng cho D4RT mà không thêm giám sát độ phân giải cao, nhóm tác giả cho biết CROSSBOW cải thiện độ chính xác của độ sâu video và bản đồ điểm.",
+        "Theo nhóm tác giả, bộ giải mã không thể phục hồi chi tiết mà bộ mã hóa chưa ghi nhận từ video. CROSSBOW tách chi tiết không gian độ phân giải cao khỏi việc xử lý nhiều khung hình bằng cách đưa đặc trưng từ mô hình nền 2D giữ nguyên trọng số vào bộ mã hóa.",
+        "Trên D4RT, nhóm tác giả cho biết hình học thu được thể hiện cấu trúc mảnh, tách các bề mặt trông giống nhau và vạch rõ biên vật thể với bầu trời.",
+        "Theo nhóm tác giả, cách này giúp bộ giải mã giữ nguyên trọng số tạo hình học sắc nét mà không phải huấn luyện lại tốn kém hoặc cần dữ liệu 3D/4D độ phân giải cao vốn khan hiếm và đắt đỏ."
       ],
       "same_event_coverage_ids": [
         "ce2e2e219dc5d5382e8b"
@@ -229558,7 +229525,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "CROSSBOW giúp mô hình tái tạo 3D/4D đóng băng cho hình học sắc nét hơn mà không cần huấn luyện lại",
+      "editorial_headline_vi": "CROSSBOW tăng độ chính xác độ sâu video, bản đồ điểm trên D4RT, không cần giám sát độ phân giải cao bổ sung",
       "summary_sources": [
         {
           "id": "outlet",
@@ -229569,42 +229536,9 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": {
-        "version": "cham-4-cau-1",
-        "value": 8.3,
-        "answers": {
-          "what": 9,
-          "why": 7,
-          "notable": 9,
-          "meaning": 7
-        },
-        "hard_errors": [],
-        "findings": [
-          {
-            "question": "why",
-            "problem": "The reader misses a key practical motive: the method avoids the need for scarce and expensive high-resolution 3D/4D training data.",
-            "fix": "State that CROSSBOW avoids the need for scarce, expensive high-resolution 3D and 4D data (p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The core innovation, separating high-resolution spatial detail from multi-frame reasoning, is not explained.",
-            "fix": "Add that the method separates high-resolution spatial detail from multi-frame reasoning (p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "The phrase saying the results 'chỉ áp dụng cho D4RT' reads like a limit the authors stated. The source only reports applying the method to D4RT.",
-            "fix": "Say that the reported results come from applying CROSSBOW to D4RT, without framing it as a stated limitation (p004)."
-          }
-        ],
-        "writer_boats": [
-          "claude"
-        ],
-        "scorer_boat": "claude-opus",
-        "scorer_provider": "claude-opus",
-        "prose_sha256": "a372d3888c0488cdff6dfb1ef2bdceccee9e224be0191e8fee241823f509eee9",
-        "scored_at": "2026-12-10T07:06:59.670053+00:00"
-      },
+      "score": null,
       "writer_models": [
+        "gpt-6-sol",
         "sonnet"
       ]
     },
@@ -229934,10 +229868,10 @@
       "use_original_title": false,
       "source_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
       "key_points": [
-        "Black Forest Labs, hãng AI của Đức nổi tiếng với mô hình tạo ảnh và video, thông báo mua hãng robot Thụy Sĩ Mimic với giá được mô tả là chín chữ số. Công ty sẽ gắn mô hình vào cánh tay robot của Mimic, vốn làm việc nhà máy như lắp ráp linh kiện, đóng gói, nối cáp.",
-        "Công ty giới thiệu thương vụ như cách giúp phương Tây lấy lại chỗ đứng trong sản xuất, còn CEO Robin Rombach nói mục tiêu là tái công nghiệp hóa châu Âu và Mỹ. Wired cho biết thương vụ đem lại dữ liệu từ robot Mimic ở nhà máy, về lý thuyết dùng cải thiện mô hình, thứ mà nhà nghiên cứu Nicole Lemke của Interface nói khó kiếm.",
-        "Đối thủ gồm Nvidia, Google DeepMind, Mistral, Tesla, Figure, Yaskawa, ABB và nhiều hãng Trung Quốc, mỗi bên theo một hướng khác nhau. Lý thuyết là robot AI sẽ xóa lợi thế lao động giá rẻ của Trung Quốc.",
-        "Giáo sư Jan Peters của TU Darmstadt nói robot AI còn sơ khai và sẽ chậm hơn nhiều so với mọi kỳ vọng trên thị trường."
+        "Black Forest Labs, hãng AI Đức chuyên tạo ảnh và video, công bố mua Mimic của Thụy Sĩ trong thương vụ công ty mô tả là chín chữ số. Nhóm Mimic sẽ mang tên Black Forest Labs Robotics.",
+        "Robin Rombach giải thích rằng mô hình được huấn luyện bằng nhiều dữ liệu hình ảnh có thể phục vụ cả việc tạo ảnh chân thực lẫn dự đoán hành động cho robot. Theo WIRED, vụ mua Mimic còn giúp Black Forest Labs tiếp cận dữ liệu từ robot làm việc trong nhà máy; về lý thuyết, dữ liệu này có thể cải thiện các phiên bản mô hình sau.",
+        "Black Forest Labs sẽ đưa mô hình vào tay robot Mimic làm việc lắp ráp, đóng gói, nối cáp và cấp phép mô hình cho các hãng robot khác. WIRED nêu ví dụ giả định: robot dùng AI có thể nhặt linh kiện rơi khỏi băng chuyền khi môi trường thay đổi.",
+        "WIRED nhận xét quy định kiểm soát xuất khẩu robot tiên tiến và linh kiện mà Trung Quốc đưa ra cuối tháng 11 có thể gây khó cho các hãng robot Mỹ và châu Âu. Nicole Lemke nói không thể tránh hệ sinh thái Trung Quốc khi làm robot; Jan Peters dự đoán robot dùng AI tiến chậm vì chưa rõ khi nào giải được bài toán thao tác vật thể."
       ],
       "same_event_coverage_ids": [
         "147a0d6852a87e16bcf0"
@@ -229953,7 +229887,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Black Forest Labs mua hãng robot Mimic với giá chín chữ số, muốn giúp phương Tây lấy lại chỗ đứng trong sản xuất",
+      "editorial_headline_vi": "Black Forest Labs mua Mimic trong thương vụ được mô tả là chín chữ số, đưa AI vào robot nhà máy",
       "summary_sources": [
         {
           "id": "outlet",
@@ -229964,42 +229898,9 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": {
-        "version": "cham-4-cau-1",
-        "value": 8.3,
-        "answers": {
-          "what": 9,
-          "why": 7,
-          "notable": 9,
-          "meaning": 7
-        },
-        "hard_errors": [],
-        "findings": [
-          {
-            "question": "meaning",
-            "problem": "The reader misses that China introduced export controls on advanced robots and components in late November, which could hamstring Western robot makers.",
-            "fix": "Add the export controls and Lemke's 'no going around the Chinese ecosystem' point (outlet:p022, outlet:p023)."
-          },
-          {
-            "question": "why",
-            "problem": "The reason an image and video lab moves into robotics is missing: models trained on visual data learn intuitive physics that can be used to predict actions.",
-            "fix": "Add Rombach's explanation from outlet:p008 and outlet:p009."
-          },
-          {
-            "question": "what",
-            "problem": "The plan to license BFL's models to third-party robotics firms is omitted.",
-            "fix": "Mention third-party licensing (outlet:p003)."
-          }
-        ],
-        "writer_boats": [
-          "claude"
-        ],
-        "scorer_boat": "claude-opus",
-        "scorer_provider": "claude-opus",
-        "prose_sha256": "952a4d7f26c4874bcd0dc3575557288c38c833662aa969764e6f107367484a14",
-        "scored_at": "2026-12-10T09:10:28.229534+00:00"
-      },
+      "score": null,
       "writer_models": [
+        "gpt-6-sol",
         "sonnet"
       ]
     },
@@ -230576,10 +230477,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/phanes-ai-touchwam-tactile-dexterous-world-action-model",
       "key_points": [
-        "PHANES AI và nhóm của giáo sư Shuo Yang tại Harbin Institute of Technology (Shenzhen) mở mã nguồn TouchWAM, mô hình hành động thế giới có xúc giác cho bàn tay robot khéo léo. Bài nêu vấn đề dữ liệu: robot, bàn tay và cảm biến xúc giác khác nhau về hệ tọa độ, thứ tự khớp và loại tín hiệu nên kinh nghiệm từ thiết lập này khó dùng lại cho thiết lập khác.",
-        "TouchWAM chuẩn hóa ba giao diện chung, trong đó bộ mã hóa xúc giác huấn luyện trên dữ liệu của 17 cảm biến, ánh xạ tín hiệu vào 67 vùng giải phẫu chuẩn. Mô hình được huấn luyện trước trên 8.048 giờ dữ liệu từ 29 nguồn, nhưng chỉ 529 giờ có đo xúc giác thật.",
-        "Trong so sánh có kiểm soát của nhóm, mô hình dùng biểu diễn thống nhất đạt trung bình 60,1% thành công trên mười tác vụ robot thật với nền tảng hai tay, mỗi tay 22 bậc tự do, so với 50,3% của mô hình giữ biểu diễn gốc của từng thiết bị. Ở bốn tác vụ thử bỏ từng thành phần, việc thêm xúc giác thời gian thực nâng tỷ lệ thành công từ 37,5% lên 48,8%.",
-        "Đây là các đánh giá do chính nhóm thực hiện; truyền thông Trung Quốc còn nói mô hình xếp đầu trên bốn benchmark mô phỏng."
+        "PHANES AI và nhóm của Giáo sư Shuo Yang tại Harbin Institute of Technology (Shenzhen) đã mở mã nguồn TouchWAM, mô hình giúp bàn tay robot sử dụng tín hiệu chạm. Commit đầu tiên của kho mã nguồn, mang tên phát hành TouchWAM, được ghi ngày 6/12.",
+        "Theo Pandaily, kinh nghiệm từ một hệ robot khó dùng lại trên hệ khác vì robot, bàn tay và cảm biến xúc giác khác hệ tọa độ, thứ tự khớp và kiểu tín hiệu. TouchWAM quy đổi tín hiệu từ 17 cảm biến về 67 vùng giải phẫu chung và căn chỉnh 24 vị trí khớp trên mỗi bàn tay.",
+        "Trong so sánh có đối chứng của nhóm trên 10 tác vụ robot thật, dùng hai bàn tay 22 bậc tự do, mô hình dùng biểu diễn chung đạt tỷ lệ thành công trung bình 60,1%, so với 50,3% khi giữ biểu diễn riêng của từng thiết bị. Trong bốn tác vụ thử nghiệm khác, gồm bấm nút nguồn điều khiển và mở nắp lọ thuốc, thêm tín hiệu chạm theo thời gian thực nâng tỷ lệ thành công từ 37,5% lên 48,8%.",
+        "Bản phát hành gồm mã Apache 2.0, trọng số mô hình, mã triển khai trên robot thật và bảng ánh xạ khớp cho 18 loại bàn tay. Đợt dữ liệu công khai đầu tiên có 10 tập con, tổng 1.106 giờ; Pandaily lưu ý các kết quả thử nghiệm kể trên là đánh giá của chính nhóm phát triển."
       ],
       "same_event_coverage_ids": [
         "4bf805c674ed55a15c1b"
@@ -230595,7 +230496,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "PHANES AI và HIT Shenzhen mở mã TouchWAM cho robot xúc giác, nhóm báo 60,1% thành công trên 10 tác vụ thật",
+      "editorial_headline_vi": "PHANES AI và nhóm HIT Shenzhen mở mã TouchWAM; thử nghiệm robot thật của nhóm đạt 60,1%",
       "summary_sources": [
         {
           "id": "outlet",
@@ -230606,42 +230507,9 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": {
-        "version": "cham-4-cau-1",
-        "value": 9.2,
-        "answers": {
-          "what": 9,
-          "why": 10,
-          "notable": 10,
-          "meaning": 7
-        },
-        "hard_errors": [],
-        "findings": [
-          {
-            "question": "meaning",
-            "problem": "The reader does not learn what was actually released or under what license.",
-            "fix": "Add the Apache 2.0 code, model weights, training, inference and real-robot deployment code, the tactile encoder, joint mapping tables for 18 dexterous hands, and the first 1,106-hour data batch (outlet:p006)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader is not told how the model makes up for scarce touch data, or how touch is used during execution.",
-            "fix": "Add that TouchAnything-v2 labels contact on 4,500 hours of human video, bringing contact-learning data to 5,029 hours (outlet:p003). Add that a tactile reflex module corrects finger actions and triggers early replanning (outlet:p004)."
-          },
-          {
-            "question": "what",
-            "problem": "There is no timing, so the reader cannot tell when the release happened.",
-            "fix": "Add that the first commit and the arXiv paper are dated December 6 and that Chinese media covered it on December 10 (outlet:p001)."
-          }
-        ],
-        "writer_boats": [
-          "claude"
-        ],
-        "scorer_boat": "claude-opus",
-        "scorer_provider": "claude-opus",
-        "prose_sha256": "dce6c19e9e7db0ca2556bfe17a29cd77fae093583c984a2b6fd08f49aedfad7d",
-        "scored_at": "2026-12-10T09:07:55.821275+00:00"
-      },
+      "score": null,
       "writer_models": [
+        "gpt-6-sol",
         "sonnet"
       ]
     },
@@ -231701,6 +231569,311 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "559b9a225831293d808b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-10/a-student-s-close-ties-to-an-ai-chatbot-shake-her-family",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d4f1f9b07414a28f5199"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e54fd42f4bd03ef79c36",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/12/10/2026/chinese-ai-companies-prioritize-efficiency-and-cost-effectiveness-to-compete-with-us-firms",
+      "key_points": [
+        "Nghiên cứu của một viện nhà nước Trung Quốc cho thấy chín mô hình AI tiên tiến nhất được công bố rộng rãi trên thế giới đều đến từ Mỹ. Theo Semafor, các hãng AI Trung Quốc thừa nhận tụt hậu về công nghệ so với đối thủ Mỹ.",
+        "Giám đốc điều hành MiniMax nói hãng thiết kế mô hình mới nhất theo giới hạn năng lực tính toán mà nhiều nhà phát triển Trung Quốc gặp phải, trong đó có chip nhớ đắt và hạn chế nhập bán dẫn Mỹ.",
+        "MiniMax là một ví dụ cho hướng chú trọng hiệu quả và chi phí mà Semafor ghi nhận ở các hãng Trung Quốc, dù nghiên cứu nói cả chín vị trí dẫn đầu về mô hình công bố đều thuộc về Mỹ.",
+        "Semafor nhận xét lợi thế chi phí đáng kể đã giúp các hãng Trung Quốc giành thị phần từ Anthropic và OpenAI, nên khoảng cách công nghệ hiện tại vẫn đi cùng sức cạnh tranh về giá."
+      ],
+      "same_event_coverage_ids": [
+        "b8d440886f2c3932b217"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chinese AI firms' position relative to US rivals",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Chín mô hình AI công bố tiên tiến nhất đều của Mỹ, nhưng hãng Trung Quốc giành thị phần nhờ lợi thế chi phí",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/10/2026/chinese-ai-companies-prioritize-efficiency-and-cost-effectiveness-to-compete-with-us-firms"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.35,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The source's main conclusion, that Chinese firms remain a threat to frontier firms despite lagging, is softened into a general remark about price competitiveness.",
+            "fix": "State that Semafor says their focus on efficiency and cost-effectiveness means Chinese AI firms remain a threat to US frontier firms (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e53f0a5974dbf647e4d54026bc8648b115f1a6b84bbccbb2c727dc787b7509b2",
+        "scored_at": "2026-12-10T13:05:38.734680+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "616c8a9857b571759f8d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a2c0a99f1977977931ad"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jensen Huang's congressional hearing on Nvidia and China",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "91225246bfe1140bc499",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/spacex-gets-first-major-nod-for-50-billion-arizona-data-centre",
+      "key_points": [
+        "Ngày 9/12, Ủy ban Quy hoạch và Phân vùng hạt Cochise chấp thuận giấy phép sử dụng đất đặc biệt cho Colossus 3, trung tâm dữ liệu 6 GW trị giá 50 tỷ USD do SpaceX đề xuất tại Arizona.",
+        "Analytics India Magazine nhận định dự án nằm trong hướng mở rộng hạ tầng điện toán của Elon Musk, khi SpaceX tìm chỗ đứng trong lĩnh vực AI và trung tâm dữ liệu.",
+        "Theo bài báo, quyết định được đưa ra sau phiên điều trần gần 10 giờ, nơi người dân nêu lo ngại về nhu cầu điện, nước và tác động tới động vật hoang dã. Trước lo ngại về điện, Riley Trettel, người phụ trách phát triển năng lượng và trung tâm dữ liệu của SpaceX, nói công ty sẽ đầu tư 3,6 tỷ USD nâng cấp lưới điện; SpaceX nói cơ sở sẽ làm mát khô, không dự tính dùng nước ngầm cho công nghiệp và kỳ vọng giảm 10–40% chi phí điện cho thành viên Sulphur Springs Valley Electric Cooperative.",
+        "Việc duyệt sử dụng đất mới là một bước: dự án vẫn cần Hội đồng Giám sát hạt Cochise chấp thuận và Arizona Corporation Commission phê duyệt hạ tầng điện trước khi khởi công. SpaceX được cho là hy vọng hoàn tất xây dựng trước cuối năm 2028, tùy các phê duyệt còn lại."
+      ],
+      "same_event_coverage_ids": [
+        "11e70e29eb2e374e4a3b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Zoning approval for SpaceX's proposed Arizona data center",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Elon Musk"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SpaceX được duyệt sử dụng đất cho trung tâm dữ liệu 50 tỷ USD ở Arizona, vẫn chờ phê duyệt",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/spacex-gets-first-major-nod-for-50-billion-arizona-data-centre"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 7,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns the projected local economic benefits, which the source gives a key takeaway and its own paragraph.",
+            "fix": "Add SpaceX's estimates of about 5,500 construction jobs, 1,000 permanent jobs, up to $250 million in one-time county sales tax and $103 million in annual property tax (outlet:p013)."
+          },
+          {
+            "question": "notable",
+            "problem": "The grid pledge is thinner than the source: it does not say what the $3.6 billion covers or that SpaceX says it pays for its own power and interconnection.",
+            "fix": "Mention substations, transmission lines and battery storage, and SpaceX's statement that it fully covers the costs of the power it generates or draws, including interconnection and upgrades (outlet:p010, outlet:p011)."
+          },
+          {
+            "question": "what",
+            "problem": "The approval and the 10-hour hearing are reported second-hand through Bloomberg, but the Vietnamese attributes them only to 'the article'.",
+            "fix": "Attribute the vote and hearing details to a Bloomberg report, as cited by the outlet (outlet:p007, outlet:p009)."
+          },
+          {
+            "question": "why",
+            "problem": "The positioning context leaves out who SpaceX is compared with.",
+            "fix": "Add that the source says SpaceX positions itself alongside Anthropic and Google in the AI and data centre ecosystem (outlet:p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "abb400ecc3f534e5a399ff24b3f69cf80734f10daeb533c5bf5cc3b066e3f784",
+        "scored_at": "2026-12-10T13:07:10.619204+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "edcf7f32ff42b0e40d9b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f16dbaad3214fc4a0cf3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "The consequences of framing AI as a zero-sum US-China race",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "bb9e7a9c270f27325c8b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-s-huang-to-be-pressed-by-congress-on-chinese-spying-risks",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "24c94dfef2fb2d0a7ce6",
+        "c9e0d45984551a51e487"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ce1d7c0a73397e249e2a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5e109efa27588069d2fa"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1e5ca9055bf2c43d513a",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a forum question seeking ideas about skill verification, without substantive reporting or a news event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50821360",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "882f5cc91c76e45808b6"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
