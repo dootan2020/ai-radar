@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T21:36:04.899457+00:00",
-  "input_generated_at": "2026-12-10T20:47:00Z",
+  "generated_at": "2026-12-10T23:32:08.268667+00:00",
+  "input_generated_at": "2026-12-10T22:46:41Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -233402,10 +233402,10 @@
       "use_original_title": false,
       "source_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "key_points": [
-        "Google công bố hai mẫu phiên âm Gemini Transcribe Live 1 và Gemini Transcribe 1. Mẫu Live dành cho cuộc gọi và âm thanh truyền trực tiếp, còn Transcribe 1 xử lý bản ghi dài tối đa 8 giờ.",
-        "Google nêu lý do cần nhận đúng thuật ngữ: trong tài chính, pháp lý và hỗ trợ khách hàng, một từ chép sai có thể làm đổi nghĩa bản ghi. Cả hai mẫu cho phép cung cấp tối đa 1.000 thuật ngữ chuyên ngành trong một yêu cầu.",
-        "Theo Google, trên Artificial Analysis, Gemini Transcribe 1 đạt tỷ lệ lỗi từ 2,2% khi chép âm thanh ghi sẵn, so với 2,6% của mẫu tiền nhiệm; tỷ lệ này đo số từ được chép sai. Gemini Transcribe Live 1 đạt tỷ lệ lỗi từ 2,6% ở bài thử truyền trực tiếp, đứng thứ ba chung cuộc.",
-        "Google cho biết cả hai mẫu cải thiện độ chính xác so với các mẫu trước trên những bài thử bên ngoài, ở cả âm thanh truyền trực tiếp lẫn ghi sẵn. Kết quả vẫn tùy bài thử: trên Voice Arena, mẫu Live đứng đầu ở truyền trực tiếp nhưng đứng thứ ba với âm thanh ghi sẵn."
+        "Google công bố Gemini Transcribe Live 1 cho phiên âm trực tiếp trên cuộc gọi và Gemini Transcribe 1 cho bản ghi dài tối đa 8 giờ. Theo Google, mẫu Live hỗ trợ 88 ngôn ngữ, mẫu còn lại 93; Transcribe 1 có mốc thời gian từng từ và phân biệt tối đa 8 người nói với bản ghi dưới 15 phút.",
+        "Google giải thích rằng trong tài chính, pháp lý và hỗ trợ khách hàng, một thuật ngữ chép sai có thể đổi nghĩa bản ghi. Hai mẫu cho phép đưa tối đa 1.000 thuật ngữ chuyên ngành vào một yêu cầu để cải thiện việc ghi đúng những từ được nói.",
+        "Trong bài thử Artificial Analysis, Google cho biết Gemini Transcribe 1 đạt tỷ lệ lỗi từ (WER) 2,2% trên âm thanh ghi sẵn, so với 2,6% của mẫu tiền nhiệm Gemini 3.5 Transcribe. Mẫu Live đạt WER 2,6% khi truyền trực tiếp trên cùng bài thử, xếp thứ ba chung cuộc; trên Voice Arena, mẫu này đứng đầu ở bài truyền trực tiếp nhưng thứ ba với âm thanh ghi sẵn.",
+        "Theo Google, hai mẫu đã có qua Gemini API, Google AI Studio và Gemini for business; chúng cũng có trên ứng dụng Gemini và YouTube để tạo phụ đề tự động cho video, kể cả Shorts. Google cho biết Pipecat, Agora, LiveKit và Stream đang tích hợp mẫu Live, còn việc đưa các mẫu lên Chrome và Google Antigravity vẫn đang được triển khai."
       ],
       "same_event_coverage_ids": [
         "990ac215003c015b82e3",
@@ -233420,7 +233420,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google công bố hai mẫu phiên âm; Gemini Transcribe 1 đạt tỷ lệ lỗi từ 2,2% với bản ghi trên Artificial Analysis",
+      "editorial_headline_vi": "Google công bố hai mẫu phiên âm Gemini; Transcribe 1 đạt tỷ lệ lỗi từ 2,2% trên Artificial Analysis",
       "summary_sources": [
         {
           "id": "outlet",
@@ -233433,29 +233433,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.75,
+        "value": 8.65,
         "answers": {
           "what": 9,
           "why": 8,
-          "notable": 8,
-          "meaning": 4
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn where or when the models can be used.",
-            "fix": "Add that the models are available today via the Gemini API, Google AI Studio and Gemini for business, and power automatic captions in the Gemini app and on YouTube, with Chrome and Antigravity rolling out (p029-p031)."
+            "problem": "The reader does not learn what Live 1 is specifically good at: noisy 8kHz phone audio, short spoken replies, alphanumeric account codes, and rapid turn-taking that does not cut speakers off.",
+            "fix": "Add one sentence on telephony robustness and alphanumeric capture (outlet:p003, outlet:p013)."
           },
           {
             "question": "notable",
-            "problem": "Language coverage and the use-case specifics are missing.",
-            "fix": "Mention that Live 1 supports 88 languages and Transcribe 1 supports 93 (p010). Mention that Transcribe 1 offers word-level timestamps and separates up to 8 speakers on recordings under 15 minutes (p004)."
+            "problem": "The speed gain is missing.",
+            "fix": "Mention that Transcribe 1 processes pre-recorded audio about 30% faster than Gemini 3.5 Transcribe (outlet:p016)."
           },
           {
-            "question": "meaning",
-            "problem": "The reader misses that voice-agent platforms are already adopting the live model.",
-            "fix": "Note that Pipecat, Agora, LiveKit and Stream are integrating Gemini Transcribe Live 1 (p025)."
+            "question": "why",
+            "problem": "The accuracy-on-real-world-audio framing, including noisy conditions and the SVQ benchmark across 12 locales, is absent.",
+            "fix": "Note that Google says Live 1 stays close to its clean-speech accuracy under background noise (outlet:p008)."
           }
         ],
         "writer_boats": [
@@ -233463,8 +233463,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "5047eb9cd44a59adffbfb28270fca837f14deceb8c1642120db543fb363c83e8",
-        "scored_at": "2026-12-10T21:33:14.288773+00:00"
+        "prose_sha256": "6907500b5307a536080d110521f215956ad1a9949eea6de7ab9b8ca7ae4b7de2",
+        "scored_at": "2026-12-10T23:26:41.146488+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -234106,10 +234106,10 @@
       "use_original_title": false,
       "source_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
       "key_points": [
-        "Nhóm phát triển công bố ZAYA1.5-8B-Diffusion đạt 61,1% trên SWE-bench Verified, một bộ đánh giá tác vụ lập trình. Theo phép đo của nhóm với một yêu cầu, mô hình sinh token nhanh hơn khoảng 2,1 lần so với chính nó khi tạo từng token một.",
-        "Nhóm phát triển nói ZAYA1 trước đó thường đoán hoặc lặp lại trong phiên lập trình dài, nên họ thay đổi giai đoạn huấn luyện tiếp theo để bổ sung cách sinh văn bản mới và cải thiện phiên làm việc dài. Cách mới dự đoán nhiều token cùng lúc rồi dùng chính mô hình kiểm tra từng token trước khi chấp nhận.",
-        "Theo nhóm, trên SWE-bench Verified, mức 61,1% của mô hình cao hơn LFM2.5-24B-A2B và Nemotron 3.5 Lightning, đồng thời ngang Laguna XS 2.1. Trong các bản trình diễn của nhóm, mô hình giải được 87 trong 100 tác vụ mô phỏng và tái hiện 132 trong 171 lỗi phần mềm có thật.",
-        "Các phép thử của nhóm cho thấy lợi thế tốc độ phụ thuộc số yêu cầu chạy đồng thời và được đo so với chính mô hình đó khi tạo từng token một. Kết quả benchmark cũng không đồng đều: nhóm cho biết mô hình thua Qwen3.5-4B và Ling-3.0-Tiny trên AA-LCR."
+        "Nhóm phát triển báo cáo ZAYA1.5-8B-Diffusion đạt 61,1% trên SWE-bench Verified (bộ đánh giá sửa lỗi phần mềm) và trung bình 49,5% qua 16 bài đánh giá lập trình, tác vụ AI tự xử lý và suy luận, ngang Nemotron 3.5 Lightning dù nhỏ chưa tới một phần ba. Mô hình có 8,8 tỷ tham số, trong đó 1,3 tỷ tham số hoạt động.",
+        "Theo nhóm phát triển, ZAYA1 thường đoán hoặc lặp trong phiên lập trình, nên họ thay đổi giai đoạn huấn luyện tiếp theo để phiên bản mới theo được các phiên kéo dài. Theo nhóm, cùng bộ trọng số vừa phác thảo nhiều token (đơn vị văn bản) vừa kiểm tra chúng trong một lượt xử lý; mô hình chỉ giữ token được chấp nhận để đầu ra có cùng phân phối như cách giải mã tạo từng token.",
+        "Với một yêu cầu, thời gian giải mã nhanh khoảng 2,1 lần so với chính bộ trọng số chạy kiểu tạo từng token; ở 128 yêu cầu đồng thời, mức này là 1,4 lần.",
+        "Nhóm phát triển định vị mô hình cho tác vụ chạy hàng loạt: đủ nhanh làm trợ lý phụ cho mô hình lớn và đủ nhỏ để chạy trên phần cứng tại chỗ. Tuy vậy, theo nhóm, mô hình xếp sau cả Qwen3.5-4B và Ling-3.0-Tiny trên bài đánh giá AA-LCR."
       ],
       "same_event_coverage_ids": [
         "2ef22877f7cd6786ede4"
@@ -234123,7 +234123,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "ZAYA1.5 đạt 61,1% trên SWE-bench Verified, sinh văn bản nhanh hơn trong phép thử cùng trọng số",
+      "editorial_headline_vi": "Nhóm phát triển báo cáo ZAYA1.5-8B-Diffusion đạt 61,1% trên SWE-bench Verified",
       "summary_sources": [
         {
           "id": "outlet",
@@ -234138,34 +234138,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.6,
+        "value": 7.05,
         "answers": {
           "what": 7,
           "why": 8,
-          "notable": 6,
-          "meaning": 5
+          "notable": 7,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The SWE-bench comparison loses its significance because the reader is not told the rival models are roughly three to four times larger.",
-            "fix": "State that the models it beats or matches are roughly three to four times its size (outlet:p003)."
-          },
-          {
             "question": "meaning",
-            "problem": "The release terms and intended use are missing.",
-            "fix": "Add that the model is open source under Apache 2.0 with day-0 vLLM support and is meant to run bulk agent tasks as a subagent or on local hardware (outlet:p001, outlet:p003)."
+            "problem": "The reader is not told that the model is openly released under Apache 2.0 with day-0 vLLM support, which is what makes it usable by readers.",
+            "fix": "Add that the model is open source under Apache 2.0 and supported in vLLM from day one (outlet:p001)."
           },
           {
             "question": "what",
-            "problem": "The reader is not told the model's size or that the faster decoding keeps the same output distribution as autoregressive decoding.",
-            "fix": "Mention 8.8B total and 1.3B active parameters, and that the output distribution is unchanged (outlet:p001)."
+            "problem": "The core news, a released diffusion model that decodes faster than autoregressive decoding, is reduced to a benchmark headline. The diffusion drafting is only implied.",
+            "fix": "State early that it is a self-speculative diffusion language model that drafts a block of tokens by masked diffusion and verifies it in the same pass, decoding up to 2.1x faster (outlet:p001, outlet:p002)."
           },
           {
-            "question": "meaning",
-            "problem": "The text says the speedup depends on concurrency but gives no range.",
-            "fix": "Give the range: about 2.1x for a single request, 1.7-1.8x from 4 to 64 concurrent requests, and 1.4x at 128 (outlet:p023)."
+            "question": "notable",
+            "problem": "The concrete throughput figures are missing.",
+            "fix": "Add that on one NVIDIA B200 it decodes about 1,200 tokens/s for one request and over 25,000 tokens/s across 128 concurrent requests, measured on 478 prompts of up to 32k tokens (outlet:p001, outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The only head-to-head detail given against Qwen3.5-4B and Ling-3.0-Tiny is a loss, so the reader misses where the model leads.",
+            "fix": "Mention that it is 8-23 points ahead of Qwen3.5-4B and Ling-3.0-Tiny on WorkBuddy Coding/Office and beats them on HMMT, LiveCodeBench and IFBench before noting the AA-LCR weakness (outlet:p003, outlet:p022)."
+          },
+          {
+            "question": "notable",
+            "problem": "The bulk-agent demo results that back the bulk-task positioning are absent.",
+            "fix": "Add the demo results: 87/100 simulation tasks, 132/171 real bugs reproduced in 18 minutes, 17/20 month-end closes (outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -234173,8 +234178,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "d4ae64a3fd031b9de63e72256737ba1375fa4d0d225c75713d283fca031c22b6",
-        "scored_at": "2026-12-10T21:18:31.403412+00:00"
+        "prose_sha256": "4134d70dfa8bd33648f6e096941959c04ceafa3f96f913a7c16cfc25033efcbe",
+        "scored_at": "2026-12-10T23:32:08.254192+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -234194,10 +234199,10 @@
       "use_original_title": false,
       "source_url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
       "key_points": [
-        "GitHub mở bản xem trước công khai tính năng gọi công cụ bằng chương trình cho Copilot CLI, ứng dụng Copilot và Copilot SDK; người dùng phải tự bật tính năng.",
-        "Theo GitHub, Copilot có thể viết một đoạn JavaScript để nối các lệnh gọi công cụ, lặp qua nhiều mục và chỉ trả về kết quả cuối. GitHub nói việc giảm số lần quay lại mô hình có thể rút ngắn tác vụ nhiều bước và giảm lượng token dùng cho quy trình có thể dự đoán.",
-        "Người dùng Copilot CLI có thể bật tính năng trong phần cài đặt bằng lệnh /settings programmaticToolCalling on, rồi khởi động lại CLI theo hướng dẫn của GitHub. Trong ứng dụng Copilot, công tắc nằm ở Settings → Experimental; với Copilot SDK, người dùng đặt tools.programmaticToolCalling.enabled thành true trong tùy chọn phiên.",
-        "Trong bản xem trước này, chương trình vẫn chạy trong môi trường JavaScript bị giới hạn và mọi lệnh gọi vẫn phải qua cơ chế cấp quyền, hook và sandbox thông thường của Copilot."
+        "GitHub mở bản xem trước công khai tính năng gọi công cụ bằng chương trình trong Copilot CLI, ứng dụng Copilot và Copilot SDK; người dùng phải tự bật tính năng này.",
+        "Theo bài đăng của GitHub, giảm số lần trao đổi với mô hình giúp tác vụ nhiều bước nhanh hơn, bớt chiếm chỗ trong ngữ cảnh và tốn ít token hơn. Mô hình có thể viết chương trình JavaScript ngắn để nối các lệnh gọi công cụ, lọc kết quả lớn và chỉ trả về kết quả cuối.",
+        "Với Copilot CLI từ v1.0.123, người dùng chạy /settings programmaticToolCalling on rồi khởi động lại CLI.",
+        "Bản xem trước có trên mọi gói Copilot nhưng mặc định tắt; quyền truy cập của Copilot Business và Enterprise vẫn theo chính sách của tổ chức. Chương trình vẫn chịu các bước xin quyền và thiết lập bảo vệ thông thường, đồng thời không thể truy cập trực tiếp tệp, mạng hoặc shell ngoài những công cụ Copilot đã có."
       ],
       "same_event_coverage_ids": [
         "733e41dfa4672440658b"
@@ -234211,7 +234216,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "GitHub cho dùng thử cách gọi nhiều công cụ bằng chương trình trong Copilot, mặc định vẫn tắt",
+      "editorial_headline_vi": "GitHub mở thử nghiệm gọi công cụ bằng JavaScript trong Copilot, mặc định tắt trên mọi gói",
       "summary_sources": [
         {
           "id": "outlet",
@@ -234224,29 +234229,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.2,
+        "value": 8.7,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 8,
-          "notable": 8,
-          "meaning": 7
+          "notable": 7,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn who can use the preview.",
-            "fix": "Add that it is available on all Copilot plans and that on Business and Enterprise access follows organization policy (outlet:p009)."
+            "question": "notable",
+            "problem": "Only the CLI activation path is given.",
+            "fix": "Add the app path (v1.7.0+, Settings → Experimental, new sessions only) and the SDK path (v2.0.11+, tools.programmaticToolCalling.enabled = true) (p007, p008)."
+          },
+          {
+            "question": "why",
+            "problem": "The savings are presented as general, but the source limits lower token spend to predictable workflows.",
+            "fix": "Say the token savings apply to predictable workflows (p003)."
           },
           {
             "question": "notable",
-            "problem": "Minimum versions are missing, so readers on older versions may not find the setting.",
-            "fix": "Add CLI v1.0.123+, app v1.7.0+ (applies to new sessions), and SDK v2.0.11+ (outlet:p006-p008)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The safety limits are vaguer than the source.",
-            "fix": "State that programs have no direct access to the filesystem, network or shell outside Copilot's existing tools (outlet:p004)."
+            "problem": "The reader is not told where programs run.",
+            "fix": "Say programs run locally in a restricted JavaScript environment built into the Copilot runtime (p004)."
           }
         ],
         "writer_boats": [
@@ -234254,8 +234259,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "f0ca57646a8ed9208254332e97cfad7f5e7cd81e98229f96295cb8adcf2f1868",
-        "scored_at": "2026-12-10T21:18:31.403445+00:00"
+        "prose_sha256": "e296085f78ce86659dcf74364d3635c272a626fa50636f053bae7ffa34b6ca7a",
+        "scored_at": "2026-12-10T23:26:41.146394+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -234419,10 +234424,10 @@
       "use_original_title": false,
       "source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "key_points": [
-        "NVIDIA cho biết 72 bộ dữ liệu dùng huấn luyện bảy mẫu Nemotron 3 và 3.5 đã được công khai trên Hugging Face, gồm dữ liệu trước và sau huấn luyện.",
-        "Nhóm viết bài cho biết khả năng tạo dữ liệu tổng hợp chất lượng cao ở quy mô lớn là một lý do họ có thể chia sẻ nhiều dữ liệu huấn luyện.",
-        "Một bộ được công khai là Nemotron-CC, gồm văn bản web tiếng Anh lọc từ Common Crawl và chiếm 9,1 nghìn tỷ token (đơn vị văn bản) trong hỗn hợp huấn luyện Nemotron 3 Ultra. Trên Hugging Face, thẻ của từng bộ dữ liệu NVIDIA cho biết mẫu Nemotron nào đã dùng bộ đó, cùng thông tin về cách tạo và giấy phép.",
-        "NVIDIA xem dữ liệu và cách tạo được công bố là ví dụ thực hành để nhà phát triển học hỏi, thử nghiệm và xây dựng tiếp. Giới hạn là NVIDIA chỉ công khai một phần dữ liệu huấn luyện; đối với ảnh, phần được chia sẻ là chú thích và đường dẫn tới ảnh gốc."
+        "NVIDIA cho biết 72 bộ dữ liệu dùng huấn luyện bảy mẫu Nemotron 3 và 3.5 đã được công khai trên Hugging Face, gồm dữ liệu học kiến thức nền (tiền huấn luyện) và dữ liệu rèn kỹ năng cụ thể (hậu huấn luyện).",
+        "Tác giả bài viết trên Hugging Face cho biết khả năng tạo dữ liệu tổng hợp chất lượng cao ở quy mô lớn là một lý do họ chia sẻ được nhiều dữ liệu huấn luyện.",
+        "Theo bài viết của NVIDIA, trong báo cáo tháng 9/2026 khảo sát 16 đợt phát hành mô hình mở đáng chú ý, Mozilla xác định Nemotron là dòng duy nhất công khai dữ liệu huấn luyện. Một bộ được công khai là Nemotron-CC: văn bản web tiếng Anh lọc từ Common Crawl, chiếm 9,1 nghìn tỷ token (đơn vị văn bản) trong hỗn hợp tiền huấn luyện Nemotron 3 Ultra.",
+        "Hãng dự kiến đầu tư 26 tỷ USD trong năm năm, phần lớn cho phát triển mô hình mở, và đặt mục tiêu công bố thêm dữ liệu huấn luyện."
       ],
       "same_event_coverage_ids": [
         "a5df8466c76d756af469"
@@ -234436,7 +234441,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "NVIDIA công khai 72 bộ dữ liệu huấn luyện của bảy mẫu Nemotron 3 và 3.5, nhưng chỉ là một phần dữ liệu",
+      "editorial_headline_vi": "Mozilla: Nemotron là dòng duy nhất chia sẻ dữ liệu huấn luyện trong 16 đợt phát hành mô hình mở",
       "summary_sources": [
         {
           "id": "outlet",
@@ -234449,29 +234454,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.8,
+        "value": 8.25,
         "answers": {
-          "what": 9,
-          "why": 9,
-          "notable": 6,
+          "what": 10,
+          "why": 8,
+          "notable": 7,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader does not learn what sets Nemotron apart. Mozilla's review of 16 open model releases found Nemotron to be the only family making any training data available, and four Nemotron models score 83/100 on the Artificial Analysis Openness Index.",
-            "fix": "Add Mozilla's September 2026 finding (p009) and the 83/100 openness score (p008), credited to those sources."
-          },
-          {
             "question": "meaning",
-            "problem": "The reader sees only the limitation. They miss NVIDIA's stated plan to invest $26B over five years, mostly in open model development, and to release more training data.",
-            "fix": "Add NVIDIA's stated $26B five-year plan and its aim to release more of the underlying training data (p012)."
+            "problem": "Readers may think all of the training data was released.",
+            "fix": "Say the released datasets are a subset of the data used to train Nemotron, and that image data comes as annotations and pointers only (p011)."
           },
           {
-            "question": "what",
-            "problem": "The phrase 'dữ liệu trước và sau huấn luyện' can read as 'data before and after training' rather than the pretraining and post-training (SFT and RL) stages.",
-            "fix": "Use 'dữ liệu tiền huấn luyện (pretraining) và hậu huấn luyện (post-training, gồm SFT và RL)' (p005, p015-p018)."
+            "question": "notable",
+            "problem": "The independent openness rating is missing.",
+            "fix": "Add that Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each score 83/100 on the Artificial Analysis Openness Index (p002, p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The quality controls on synthetic data are not mentioned.",
+            "fix": "Mention the structural checks, automated verification, and filters that remove outputs aligned with political entities or nationalistic narratives (p022-p025)."
+          },
+          {
+            "question": "why",
+            "problem": "Only one motive for releasing the data is given.",
+            "fix": "Add that NVIDIA releases data so others can build on its work and as an educational resource (p007, p027)."
           }
         ],
         "writer_boats": [
@@ -234479,8 +234489,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e514341ac47fef6d92a4cd4a6db46a1b5264828aa69355d81adb7b8b531bd6f2",
-        "scored_at": "2026-12-10T21:18:31.403495+00:00"
+        "prose_sha256": "83ec6faadbb18209ec5b436e78ee75187e073bb3f4243b759993d6b4db2ad57e",
+        "scored_at": "2026-12-10T23:26:41.146429+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -234665,10 +234675,10 @@
       "use_original_title": false,
       "source_url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
       "key_points": [
-        "TIME chọn Dario Amodei làm Nhân vật của năm 2026, trong khi một đơn kiện bản quyền cáo buộc CEO Anthropic trực tiếp duyệt việc lấy dữ liệu LibGen bằng torrent tại công ty. Đơn kiện cũng nêu vai trò của ông trong việc đưa sách LibGen vào dữ liệu huấn luyện AI khi còn làm ở OpenAI.",
-        "Theo đơn kiện, Amodei chấp thuận tải qua torrent thay vì mua sách, một phần để tránh quy trình pháp lý, thực hành và kinh doanh rườm rà.",
-        "Theo đơn kiện, Benjamin Mann báo tiến độ tải LibGen cho Amodei và được ông hướng dẫn kết hợp dữ liệu này với Common Crawl để huấn luyện AI ở OpenAI. Tại Anthropic, đơn kiện thuật lại rằng Amodei và Mann đã thừa nhận việc trao đổi, trong đó Amodei chấp thuận lấy LibGen bằng torrent trước khi Mann thực hiện.",
-        "404 Media đặt những hồ sơ về việc lấy sách cho AI cạnh sự vinh danh của TIME; TIME nói họ chọn Amodei vì vai trò của ông trong cuộc đua AI. Ở Anthropic, mức độ tham gia của ông được trình bày qua cáo buộc trong đơn kiện và những lời thừa nhận mà đơn kiện thuật lại."
+        "Theo 404 Media, hồ sơ vụ kiện do các công ty lớn ngành âm nhạc khởi xướng cho thấy Dario Amodei trực tiếp tham gia lấy nội dung qua torrent ở OpenAI và Anthropic. TIME chọn ông làm Nhân vật của năm 2026; đơn kiện còn cáo buộc ông xâm phạm bản quyền tác phẩm âm nhạc của các nhà xuất bản trên diện rộng và tiếp diễn.",
+        "Ở Anthropic, đơn kiện nói Amodei duyệt tải LibGen qua torrent thay vì mua sách, một phần để tránh quy trình pháp lý và kinh doanh rườm rà.",
+        "Theo 404 Media, nhóm Archive Team của Anthropic từng coi cách lấy dữ liệu này là vi phạm bản quyền trắng trợn, nhưng hãng vẫn tải hàng triệu sách từ LibGen và PiLiMi, trang sao chép Z-Library. Hồ sơ vụ OpenAI ghi Amodei gọi LibGen là nguồn hơi đáng ngờ rồi chọn nhãn Books1/Books2; bản công bố dữ liệu huấn luyện do ông đồng tác giả không nhắc LibGen.",
+        "404 Media đối chiếu việc Amodei được TIME vinh danh, gắn với một IPO nhiều nghìn tỷ USD mà chưa đối mặt tố tụng hình sự, với Aaron Swartz từng đứng trước nguy cơ 35 năm tù. Đơn kiện cáo buộc đế chế kinh doanh Anthropic được xây trên việc xâm phạm bản quyền."
       ],
       "same_event_coverage_ids": [
         "db2297b91c6b79bb81a2"
@@ -234686,7 +234696,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "TIME vinh danh Dario Amodei giữa cáo buộc ông duyệt tải sách LibGen qua torrent tại Anthropic",
+      "editorial_headline_vi": "TIME chọn Dario Amodei làm Nhân vật của năm giữa cáo buộc ông duyệt tải LibGen qua torrent",
       "summary_sources": [
         {
           "id": "outlet",
@@ -234699,39 +234709,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.95,
+        "value": 7.4,
         "answers": {
           "what": 8,
           "why": 8,
           "notable": 6,
-          "meaning": 5
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader gets only a neutral juxtaposition and misses the outlet's central argument.",
-            "fix": "Add that 404 Media contrasts Amodei's reward (Person of the Year and a multitrillion-dollar IPO, with no criminal proceedings) with Aaron Swartz, who faced 35 years in prison for less commercial piracy (p002-p003). Also add the lawsuit's allegation that Anthropic's empire was 'built on piracy' (p008)."
-          },
-          {
             "question": "notable",
-            "problem": "The text leaves out the scale and the internal warning.",
-            "fix": "Add that Anthropic's internal Archive Team had judged the downloading a 'blatant violation of copyright', yet the company still downloaded millions of books from LibGen and from PiLiMi, a Z-Library mirror (p013)."
+            "problem": "The reader gets only allegations and does not learn that Amodei and Mann admitted, in requests for admission, that Amodei personally approved torrenting LibGen.",
+            "fix": "Add that both admitted Amodei approved obtaining LibGen by torrenting before Mann proceeded (outlet:p012)."
           },
           {
             "question": "what",
-            "problem": "The plaintiff is not identified.",
-            "fix": "Say the suit was brought by major music-industry publishers and accuses Amodei himself of 'brazen and ongoing mass infringement' (p007)."
+            "problem": "Amodei is never identified as Anthropic's CEO, and the evidence is presented as coming from one lawsuit rather than several.",
+            "fix": "Identify him as Anthropic's CEO and say the documents come from several copyright lawsuits, including one against OpenAI (outlet:p002, outlet:p004)."
           },
           {
             "question": "why",
-            "problem": "The OpenAI-era motive is missing.",
-            "fix": "Add that, according to the court documents, OpenAI priced lawful book purchases at about $10-15 per book and chose LibGen instead (p004)."
+            "problem": "The reader misses that OpenAI costed a lawful purchase (about $10-15 per book) and chose LibGen instead.",
+            "fix": "Add the court document's line that OpenAI priced lawful acquisition and chose LibGen (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Swartz comparison loses 404 Media's point that Amodei's conduct was more brazen and more commercially self-interested.",
+            "fix": "State that 404 Media calls Amodei's piracy more brazen and commercially self-interested than what Swartz faced 35 years for (outlet:p002)."
           },
           {
             "question": "notable",
-            "problem": "The OpenAI-era evidence of concealment is missing.",
-            "fix": "Mention that Amodei called LibGen 'slightly sketchy' in Slack, then had it labelled 'Books1/Books2'. LibGen was left out of the public data writeup he coauthored (p004)."
+            "problem": "The concrete OpenAI evidence is missing: the 'register libgen' commit and Amodei guiding Mann to combine LibGen with Common Crawl.",
+            "fix": "Add the November 8, 2019 'register libgen' commit and his instruction to 'prioritize making it possible' to combine LibGen and Common Crawl (outlet:p004, outlet:p009)."
           }
         ],
         "writer_boats": [
@@ -234739,8 +234749,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "63ebd8fb45f5ff0c65566ab4d9e10f9fb1660fa59787a492fd811d7d52a98b0d",
-        "scored_at": "2026-12-10T21:18:31.403545+00:00"
+        "prose_sha256": "0504d041930da26e4f45f5e6205d29b20521cc5d973e5f65c092d2627f7d40f0",
+        "scored_at": "2026-12-10T23:26:41.146459+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -235298,10 +235308,10 @@
       "use_original_title": false,
       "source_url": "https://huggingface.co/blog/recall-eval",
       "key_points": [
-        "Trong recall-eval, nhóm tác giả trên Hugging Face ghi nhận 30 kết quả BM25 đầu tiên bỏ sót đáp án ở 19%–33% câu hỏi từ bản ghi agent lập trình (AI làm việc qua công cụ). Bộ kiểm tra (bộ câu hỏi dùng để đánh giá) gồm 676 câu hỏi thuộc sáu tập bằng tiếng Anh, tiếng Trung và tiếng Bồ Đào Nha.",
-        "Theo nhóm tác giả, LongMemEval không phù hợp vì dựa trên lịch sử chat, trong khi phiên agent lập trình chủ yếu gồm lệnh gọi công cụ và kết quả. Họ xây recall-eval từ bản ghi phiên thật để đo khả năng công cụ ghi nhớ tìm ra đáp án.",
-        "Với các cuộc chat lập trình ShareGPT không có lệnh gọi công cụ, nhóm tác giả ghi nhận 30 kết quả BM25 đầu chứa đáp án cho gần như mọi câu hỏi; bước xếp hạng lại đưa đáp án vào tám kết quả đầu.",
-        "Trong thử nghiệm funes 1.14.0, nhóm tác giả cho biết việc kèm ngữ cảnh lượt trao đổi làm found@8 (tỷ lệ câu hỏi có đáp án trong tám kết quả đầu) tăng rõ trên các tập bản ghi agent lập trình, nhưng gần như không đổi trên ShareGPT. Nhóm cũng lưu ý funes đã được tinh chỉnh trên chính bộ dữ liệu này, nên công cụ có lợi thế trong phép thử."
+        "Trên bản ghi phiên agent lập trình (trợ lý AI dùng công cụ khi lập trình), nhóm tác giả Hugging Face thấy BM25 (tìm kiếm theo từ khóa) bỏ sót đáp án trong 30 kết quả đầu ở 19%–33% câu hỏi. Họ công bố recall-eval, bộ kiểm thử cách công cụ ghi nhớ tìm lại đáp án trong các phiên thật, gồm 676 câu hỏi trên sáu tập.",
+        "Theo nhóm tác giả, LongMemEval không phù hợp vì dựa trên lịch sử chat, còn phiên agent lập trình chủ yếu gồm lời gọi công cụ và kết quả. Trong recall-eval, các cuộc chat ShareGPT không có lời gọi công cụ được dùng làm nhóm đối chứng với bản ghi phiên agent lập trình.",
+        "Trên bốn tập bản ghi agent lập trình, nhóm tác giả báo funes đạt 71%–86% found@8 (đáp án xuất hiện trong tám kết quả đầu) khi kết hợp tìm kiếm từ khóa, ngữ nghĩa và ngữ cảnh trao đổi, dù tắt bộ xếp hạng lại. Trên chat ShareGPT, 30 kết quả BM25 đầu chứa đáp án cho gần như mọi câu hỏi.",
+        "Nhóm tác giả cho biết thay bộ xếp hạng lại có thể cải thiện thứ tự kết quả, nhưng không tìm lại được những đáp án BM25 đã bỏ sót. Họ lưu ý funes được tinh chỉnh trên chính bộ dữ liệu này nên có lợi thế trong phép thử."
       ],
       "same_event_coverage_ids": [
         "622527535fb8e9efec42"
@@ -235317,7 +235327,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Recall-eval: 30 kết quả BM25 đầu tiên bỏ sót đáp án ở 19%–33% câu hỏi từ phiên agent lập trình",
+      "editorial_headline_vi": "Thử nghiệm recall-eval: 30 kết quả BM25 đầu bỏ sót đáp án ở 19%–33% câu hỏi về agent lập trình",
       "summary_sources": [
         {
           "id": "outlet",
@@ -235332,34 +235342,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.2,
+        "value": 7.95,
         "answers": {
           "what": 8,
-          "why": 9,
+          "why": 7,
           "notable": 9,
-          "meaning": 6
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader is not told why the 19%-33% BM25 miss matters: the reranker never sees those answers, and swapping in other cross-encoders cannot recover them.",
-            "fix": "Add that, because the answer is not in BM25's top 30, the reranker never sees it, and that other rerankers improve the ranking but cannot recover those misses (p063-p064)."
+            "question": "why",
+            "problem": "Funes appears in paragraph 3 without being introduced, so the reader does not know it is the authors' own open-source memory tool, or that the benchmark was built to improve it.",
+            "fix": "Say that funes is Hugging Face's open-source memory tool for coding agents and that the team built recall-eval to improve it (outlet:p001, outlet:p067)."
           },
           {
             "question": "meaning",
-            "problem": "The fix the source credits is missing. Hybrid semantic and keyword search alone reaches 71%-86% found@8 on the four coding-agent sets, even with the reranker off.",
-            "fix": "Mention that funes fuses semantic search with BM25 and reaches 71%-86% found@8 on coding-agent sets before reranking, and that hybrid search plus exchange framing push past the single-message ceiling (p067, p070)."
+            "problem": "The practical path for readers is missing.",
+            "fix": "Add that the dataset ships with a zero-dependency scorer and a baseline, so builders can point their tool at the session lists and run score.py (outlet:p003, outlet:p074)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that the scorer reports reply size alongside recall, which stops a tool from inflating found@8 by dumping whole transcripts.",
+            "fix": "Mention the median reply-size metric and its purpose (outlet:p055)."
           },
           {
             "question": "what",
-            "problem": "The reader does not learn that the release is an open toolkit: Parquet traces, message-level ground truth, a zero-dependency scorer and a baseline, meant for anyone to evaluate their own memory tool.",
-            "fix": "State what the dataset ships with and that builders can clone it, point their tool at the session lists and run score.py (p003, p074)."
-          },
-          {
-            "question": "meaning",
-            "problem": "funes appears without explanation, so the reader cannot see that it is the authors' own open-source memory tool, which makes the tuning caveat harder to weigh.",
-            "fix": "Say that funes is the open-source memory tool Hugging Face built for coding agents and the reason the benchmark was made (p001, p067)."
+            "problem": "The three languages are not stated.",
+            "fix": "Note that the 676 questions are in English, Chinese and Portuguese (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -235367,12 +235377,740 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "525ff304096c2ccee4ad3a4a2ecc06c60f33070b0f93f406b360d0faf2ca179a",
-        "scored_at": "2026-12-10T21:18:31.403734+00:00"
+        "prose_sha256": "baf1e7ebd86892a36a01c98a445e6fb82dec88e5315232835d249933c1adc19c",
+        "scored_at": "2026-12-10T23:26:41.146514+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "ae4497ba088416032c89",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-10/sebastian-mallaby-on-ai-development-safety-concerns-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9a9cad96331f299ace5a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f1ced45513c8b7d64e73",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "AWS describes how its customer Jamf built and scaled an assistant using AWS services.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7ce3d4747637678a364a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "50560131fa1a1ec0f726",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The interview focuses on board oversight and filing compliance; the card does not make AI its main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-10/fmr-intel-clo-on-what-boards-can-learn-from-nvidia-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b8bdb19c7e635edb7f6d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5396ecb75b7f3e80b13b",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/china-s-strategy-in-the-race-for-ai-chip-supremacy",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7aa348289b30a0df73be"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5b5943f9cbbc96cb48b0",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This podcast promotion mentions a Nvidia filing and testimony without establishing AI as the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-10/big-take-nvidia-10-q-filing-flags-new-risks-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4cceac5316c78048d280"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5d6474dfa47aa493c2ee",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-10/oaktree-s-milwood-hobbs-on-2027-credit-outlook-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "fbc888fc7735dcea5ed4"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "46448983df056ffc3441",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/10/2026/huang-vows-to-limit-nvidia-chip-sales-pledges-loyalty-to-us-government",
+      "key_points": [
+        "Sau cuộc họp mật kéo dài hai giờ với CEO Jensen Huang hôm thứ Năm, các thành viên Ủy ban Tình báo Hạ viện Mỹ chỉ trích ông thiếu thẳng thắn với nghị sĩ, theo Semafor. Nghị sĩ Pat Fallon nói cuộc họp khiến ông lo hơn; nghị sĩ Dan Crenshaw cũng nói ông vẫn chưa bớt quan ngại.",
+        "Chủ tịch sắp nhậm chức của ủy ban, Jim Himes, nói khả năng bảo vệ chuỗi cung ứng rất lỏng lẻo và gọi tình hình là thảm họa phản gián.",
+        "Theo bản phát biểu chuẩn bị cho buổi điều trần mà Semafor xem được, Huang hứa Nvidia sẽ hạn chế bán các chip Vera Rubin tiên tiến nhất trong sự phối hợp với chính phủ Mỹ. Ông cũng thừa nhận chip Nvidia đã bị chuyển sang Trung Quốc và hứa rà soát quy trình cấp, duy trì quyền tiếp cận thông tin mật.",
+        "Semafor nhận định các diễn biến này có thể khiến Nvidia tiếp tục bị giám sát tại Quốc hội khóa mới, khi phe Dân chủ có quyền ra trát đòi tài liệu và muốn chất vấn chính quyền Trump cùng hội đồng quản trị công ty về vụ việc."
+      ],
+      "same_event_coverage_ids": [
+        "86a18d3e5733af27d95f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jensen Huang's House Intelligence Committee hearing",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang",
+          "Pat Fallon",
+          "Jim Himes"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Sau họp mật hai giờ, nghị sĩ Mỹ chỉ trích Jensen Huang dù ông hứa hạn chế bán chip Vera Rubin",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/10/2026/huang-vows-to-limit-nvidia-chip-sales-pledges-loyalty-to-us-government"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.45,
+        "answers": {
+          "what": 8,
+          "why": 6,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "Huang is called only 'CEO' and Nvidia is never named, so a reader may not know which company is involved.",
+            "fix": "Name him as Nvidia CEO Jensen Huang (p002)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn the core of the scandal: Huang's affair with a suspected Chinese intelligence asset and the diversion of Nvidia chips to China.",
+            "fix": "Add this context (p011, p012, p015)."
+          },
+          {
+            "question": "why",
+            "problem": "Himes's criticism is aimed partly at the government's own failure (no defensive briefing, devices never checked), and the summary drops it.",
+            "fix": "Add Himes's point from p006."
+          },
+          {
+            "question": "meaning",
+            "problem": "Next week's public Senate Banking Committee hearing with Commerce Secretary Lutnick is missing.",
+            "fix": "Add one sentence from p016."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a3a014200fea0d58753707e67b4727c5681b11dead4eda969616d89c44ad7824",
+        "scored_at": "2026-12-10T23:11:45.399528+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "705fbd8507a3f32d85dc",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261210010000320",
+      "key_points": [
+        "Kevin Janzen, CEO Games & EdTech AI Studio của Globant, nói với Yonhap rằng công ty xem Hàn Quốc là một trong những nơi hấp dẫn nhất để mở rộng hiện diện trong kế hoạch phát triển tại châu Á.",
+        "Theo Janzen, Hàn Quốc có thể là thị trường quan trọng cho dịch vụ chuyển đổi bằng AI của Globant vì nước này cởi mở với công nghệ mới. Nền tảng Glob.AI ra mắt tháng 8 dùng các tác nhân AI (phần mềm thực hiện nhiệm vụ) theo nhóm AI Pods để xử lý việc kỹ thuật phần mềm và chuyển đổi số dưới sự giám sát của kỹ sư Globant.",
+        "Ông cho biết Globant đã bắt đầu trao đổi với các doanh nghiệp, đặc biệt là hãng game, về cách giúp họ đưa sản phẩm ra thị trường toàn cầu.",
+        "Theo Janzen, khả năng lập đội ngũ tại Hàn Quốc phụ thuộc vào việc Globant tìm được thêm khách hàng; một khách hàng lớn từng tạo điều kiện để công ty mở văn phòng và tuyển hàng trăm người ở Madrid."
+      ],
+      "same_event_coverage_ids": [
+        "ced8770250ca36a5064c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Globant's AI expansion in South Korea",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Kevin Janzen"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Globant xem Hàn Quốc là thị trường AI tiềm năng, đã bắt đầu trao đổi với doanh nghiệp game",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261210010000320"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "Globant is never introduced, so the reader does not know it is an Argentine tech outsourcing company listed on the NYSE whose clients include Disney, Google and Riot Games.",
+            "fix": "Add a short description (p002, p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The concrete uses of AI in gaming are missing.",
+            "fix": "Mention test automation, remastering old games and faster prototyping (p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The stated ambition to open offices and eventually build large teams in Korea is left out.",
+            "fix": "Add Janzen's quote from p013."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c0a32f8a8ab0fdb7e39dc9156eef571dbf12c7dfdb997f41274e0ad74e62138f",
+        "scored_at": "2026-12-10T23:11:45.399585+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "4dfacc4bd7cd14d5cbca",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-slides-on-ai-funding-fears-closing-bell-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5660bd6d8beb86f44700"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3baa282a83f6b37a867c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The post teaches readers to build a voice agent with Amazon services.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4aa0cf05e35c6a298b92"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "46bdec8276a7df424f3d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "key_points": [
+        "Jeff Klinger, kỹ sư làm việc 14 năm tại Google, công khai từ chức hôm thứ Năm vì lo ngại an toàn AI. Klinger nói Google đã phá cam kết không phát triển AI cho vũ khí tự hành và ông lo tốc độ phát triển AI tại Google cùng các phòng thí nghiệm khác quá liều lĩnh.",
+        "Klinger nói ông ngày càng mất lòng tin vào Google và thấy tiếng nói của mình không hiệu quả trong việc thay đổi công ty. Dù không còn làm việc sát mảng nghiên cứu AI, ông cho biết cộng đồng an toàn AI nội bộ mà mình tham gia chỉ bàn luận, không tạo khác biệt đáng kể.",
+        "TechCrunch ghi nhận Google từng cam kết năm 2018 không xây AI cho vũ khí có mục đích chính là gây thương tích, nhưng nguyên tắc AI mới công bố năm 2025 không còn điều khoản cấm phát triển vũ khí AI. Google cũng ký hợp đồng cung cấp AI cho Lầu Năm Góc trước đó trong năm, theo TechCrunch.",
+        "TechCrunch nhận xét Klinger gia nhập nhóm nhân viên phòng thí nghiệm AI rời đi trong năm nay vì lo các công ty đẩy vượt giới hạn an toàn. Klinger nói ông nghỉ việc để đứng cùng những người ưu tiên an toàn AI và kêu gọi người khác làm như vậy."
+      ],
+      "same_event_coverage_ids": [
+        "0122d5cec36b90125800",
+        "c722d5e26a929d8e349e",
+        "e23c4f6362e206855df7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jeff Klinger's resignation from Google",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jeff Klinger",
+          "Gavin Weinberg",
+          "Jacob Coxon"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Kỹ sư Google 14 năm từ chức, nói hãng bỏ cam kết về AI cho vũ khí tự hành và phát triển quá vội",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Klinger's inside observation is missing: Google invested heavily in agentic coding, gave the best models to the Gemini teams, and is racing toward self-improving AI.",
+            "fix": "Add the gist of p006."
+          },
+          {
+            "question": "why",
+            "problem": "His specific fears are left out.",
+            "fix": "Mention AI improving AI faster than people can manage, engineered pandemics, and economic and social impact (p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The wave of departures is described with no examples.",
+            "fix": "Name Coxon's 'gambling with our lives' warning, and add Bengio's call as the frame for Klinger's solidarity (p004-p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b14199a94c097ae0820e72ea9c062a551a6eca9db024adfd1bc6a47cd920d59c",
+        "scored_at": "2026-12-10T23:11:45.399617+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "0abf05e1da176cf60d6b",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-10/ai-encryption-fears-drive-new-era-of-government-oversight",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2cb70ff7aa98785b285c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "dd523436350266dd7732",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is an open forum question with casual replies, not substantive reporting or a reported AI analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50842911",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "267ec32363411fa0c481"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9c743260f6f46f7223ce",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "key_points": [
+        "Nvidia dự kiến giữ quyền sở hữu suốt vòng đời các hệ thống AI hoàn chỉnh cung cấp cho nhà cung cấp đám mây khu vực, theo phát biểu Jensen Huang chuẩn bị cho phiên điều trần kín trước Ủy ban Tình báo Hạ viện Mỹ. Huang nói hãng dự kiến chỉ cung cấp chip Vera Rubin mới nhất cho nhóm khách hàng này theo khuôn khổ đó, bắt đầu ngay và phối hợp với chính phủ Mỹ.",
+        "Huang nói thay đổi này nhằm ngăn chip bị chuyển khỏi nơi sử dụng được phép; theo ông, các tin gần đây dường như xác nhận chip Nvidia đã bị chuyển sang Trung Quốc.",
+        "Huang nói Nvidia dự kiến chỉ cung cấp Vera Rubin cho các nhà cung cấp đám mây khu vực theo khuôn khổ mới. Theo khuôn khổ này, nhà cung cấp phải khai báo người dùng cuối với Nvidia và có giấy phép cần thiết của Bộ Thương mại Mỹ trước khi cấp quyền truy cập.",
+        "Huang cho rằng nếu mô hình sở hữu này đã tồn tại, nó sẽ giải quyết lo ngại về Megaspeed, bởi nhà cung cấp đám mây không thể bán lại hệ thống mà mình không sở hữu."
+      ],
+      "same_event_coverage_ids": [
+        "65d5012bd2d722ad64a2",
+        "d44f56e5dd141bc3d939"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia's AI chip control policy",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nvidia dự kiến giữ quyền sở hữu hệ thống AI cung cấp cho đám mây khu vực để ngăn chuyển hướng chip",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.1,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 7,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Megaspeed is mentioned with no explanation, so the counterfactual is opaque to the reader.",
+            "fix": "Explain that federal prosecutors tied Megaspeed to an alleged scheme to funnel Nvidia chips to China, and that its former executive Alice Huang is accused of being a Chinese spy (p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The enforcement tools are missing.",
+            "fix": "Add the periodic physical inspections, Fleet Intelligence for GPU identity and location, and the visibility into where every system is and who uses it (p004, p012)."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 repeats the Vera Rubin sentence already given in paragraph 1 and takes space the enforcement details need.",
+            "fix": "Remove the duplicate and use the space for the p012 details."
+          },
+          {
+            "question": "meaning",
+            "problem": "The likely industry-wide impact and the plan to refine the model with the Committee, Commerce and the Intelligence Community are not mentioned.",
+            "fix": "Add one sentence (coverage1:p002, p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ec913ce01d9e354acda9b00c94b824e08d65795974f57e51f232338516297654",
+        "scored_at": "2026-12-10T23:11:45.399643+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "262bf506e3e1dae9622e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a standing privacy information page for Australian users, not a reported AI event or analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/policies/au-privacy-information",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "25f42dbec02a834cb7a2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "664562867faf077c58ea",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions",
+      "key_points": [
+        "Jensen Huang trở lại điều trần kín trước Ủy ban Tình báo Hạ viện Mỹ, trong lúc Nvidia công bố hồ sơ tài chính và dự báo khoản phạt đáng kể liên quan các vi phạm tiềm tàng về kiểm soát xuất khẩu của Mỹ.",
+        "Semafor đặt phiên điều trần trong bối cảnh các nghị sĩ ngày càng cứng rắn sau bê bối quanh quan hệ của hãng chip với Trung Quốc.",
+        "Nvidia cho biết hãng đối mặt nhiều thách thức pháp lý và cuộc điều tra, đồng thời đánh giá các yếu tố rủi ro đã tăng đáng kể. Semafor cũng đưa tin mức thù lao của Huang đã bị cắt xuống còn 1 USD.",
+        "Theo Semafor, áp lực với Nvidia còn hiện diện trên thị trường: đợt tăng giá cổ phiếu ngắn đã tan biến và các đối thủ cạnh tranh trong ngành bán dẫn ngày càng nhiều."
+      ],
+      "same_event_coverage_ids": [
+        "79990d937c0aae83c87f",
+        "a2c0a99f1977977931ad"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jensen Huang’s congressional hearing",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nvidia dự báo khoản phạt đáng kể về kiểm soát xuất khẩu khi Jensen Huang trở lại điều trần kín",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/jensen-huang-faces-house-intelligence-committee-nvidia-files-10-q"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not get the source's stated takeaway: the FT columnist's view that the share round trip showed how easy it is to pierce the image of the indispensable CEO.",
+            "fix": "Add one sentence crediting a Financial Times columnist with this view of the share round trip and Huang's image (outlet:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "'Dự báo khoản phạt đáng kể' is accurate, but the reader is not told that 'material' was Nvidia's own word in its disclosure.",
+            "fix": "Make clear that Nvidia itself said it expects 'material' fines, for example by putting the word in quotation marks or crediting the company's filing (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "cec05066668d19295c4d77361dc49093cae6448bc12be0232d0012a9fd5e7eb9",
+        "scored_at": "2026-12-10T23:11:45.399692+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "4009cd96dd7293702503",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "df2e8132aadb5205c22b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "CryoAnalysisBench",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "239eb0f2751ab3ac549a",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "key_points": [
+        "The authors examine when acceleration in AI progress might continue and what its consequences could be.",
+        "The article says recent estimates suggest AI may be doubling Anthropic’s rate of capabilities progress."
+      ],
+      "same_event_coverage_ids": [
+        "9ce1417090d3c1181134"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Acceleration in AI capabilities",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Charles I. Jones",
+          "Johannes Hermle",
+          "Benjamin F. Jones",
+          "Anton Korinek",
+          "Christopher Tonetti",
+          "Peter McCrory",
+          "Demis Hassabis",
+          "Dario Amodei"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
