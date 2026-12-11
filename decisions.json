@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T13:27:03.786578+00:00",
-  "input_generated_at": "2026-12-11T12:46:52Z",
+  "generated_at": "2026-12-11T15:16:38.387966+00:00",
+  "input_generated_at": "2026-12-11T14:47:16Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -239305,10 +239305,10 @@
       "use_original_title": false,
       "source_url": "https://www.anthropic.com/research/working-papers/2026-04",
       "key_points": [
-        "Trong mô hình kinh tế về AI tự cải thiện, nhóm tác giả dự báo AECI, chỉ số đo hiệu năng AI tổng thể theo phiên bản Anthropic, vượt 300 vào cuối năm 2028 trong 69% trường hợp họ xét nếu không có nỗ lực điều tiết nhịp tiến bộ AI.",
-        "Theo mô hình của nhóm tác giả, năng lực tăng tốc khi nguồn lực nghiên cứu tăng và tác động từ AI tự động hóa nghiên cứu lớn hơn trở ngại do ý tưởng mới ngày càng khó tìm.",
-        "Chỉ số AECI, thước đo hiệu năng AI tổng thể, ở khoảng 186 hiện nay; mức vượt 300 là dự báo cho cuối năm 2028 trong 69% trường hợp mô hình xét, với giả định không có nỗ lực điều tiết nhịp phát triển.",
-        "Nhóm tác giả so khoảng cách từ mức AI hàng đầu hiện nay đến mức AECI dự báo với khoảng cách từ GPT-2 đến mức hàng đầu hiện nay; đó là phép so sánh trong mô hình, không phải kết quả đã xảy ra."
+        "Dùng mô hình kinh tế về AI tự cải thiện lặp lại, nhóm tác giả dự báo AECI vượt 300 cuối năm 2028 trong 69% trường hợp họ xét, nếu không có biện pháp điều tiết nhịp tiến bộ AI.",
+        "Theo mô hình, năng lực AI tăng tốc khi nguồn lực nghiên cứu tăng và tác động từ việc AI tự động hóa nghiên cứu vượt trở ngại ý tưởng mới ngày càng khó tìm.",
+        "AECI, phiên bản chỉ số đo hiệu năng AI tổng thể của Anthropic, hiện khoảng 186; mức vượt 300 chỉ là dự báo cho 69% trường hợp được xét khi không điều tiết nhịp tiến bộ AI.",
+        "Nhóm tác giả so sánh mức dự báo ấy với năng lực AI hàng đầu hiện nay: khoảng cách ít nhất bằng khoảng cách từ GPT-2 đến năng lực hiện nay, nhưng kết quả vẫn thuộc các trường hợp mô hình đã xét."
       ],
       "same_event_coverage_ids": [
         "b6a9a908e47ddb0e2c82"
@@ -239322,7 +239322,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Mô hình nghiên cứu dự báo chỉ số năng lực AI vượt 300 cuối năm 2028 trong 69% trường hợp được xét",
+      "editorial_headline_vi": "Mô hình nghiên cứu dự báo chỉ số AECI vượt 300 cuối 2028 trong 69% trường hợp được xét",
       "summary_sources": [
         {
           "id": "outlet",
@@ -239335,29 +239335,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.9,
+        "value": 8.55,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 10,
-          "notable": 10,
-          "meaning": 5
+          "notable": 8,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader learns that a comparison was made but not what it shows.",
-            "fix": "State that a score above 300 would sit at least as far above today's frontier as today's frontier is above GPT-2 (outlet:p002)."
-          },
-          {
-            "question": "meaning",
-            "problem": "GPT-2 is not explained, so the scale of the comparison is lost.",
-            "fix": "Add that GPT-2 is a 2019 model that could barely string together a few coherent sentences (outlet:p002)."
+            "question": "notable",
+            "problem": "The GPT-2 comparison carries no weight for a reader who does not know what GPT-2 was.",
+            "fix": "Add that GPT-2 is a 2019 model that could barely string together a few coherent sentences (p002)."
           },
           {
             "question": "what",
-            "problem": "The paper's framing as an interpretation of the recent acceleration in AECI is missing, and the full index name is not given.",
-            "fix": "Say the paper uses the model to interpret the recent acceleration in Anthropic's version of the Epoch Capabilities Index (outlet:p002)."
+            "problem": "The index is presented as Anthropic's own measure, and the paper's purpose of explaining the recent acceleration is missing.",
+            "fix": "Describe AECI as Anthropic's version of the Epoch Capabilities Index, and say the paper uses the model to interpret its recent acceleration (p002)."
           }
         ],
         "writer_boats": [
@@ -239365,8 +239360,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8b7382bb5734dc143c653d8acfe06df4d5e2be3b0b8dba8763065b38e36c3b64",
-        "scored_at": "2026-12-11T09:12:16.574877+00:00"
+        "prose_sha256": "c8e7446863362476026c772cc6e2ac934d7bef1d9f30016d4eacfa8ef63d6a37",
+        "scored_at": "2026-12-11T15:15:32.144075+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -239760,10 +239755,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/11/2026/ai-assisted-cyberattacks-continue-with-a-us-insurer-and-australian-businesses-targeted",
       "key_points": [
-        "Theo Semafor, nhiều vụ tấn công mạng làm nổi bật nguy cơ từ hoạt động xâm nhập có AI hỗ trợ ở cả các nền kinh tế giàu và đang phát triển.",
+        "Một công ty bảo hiểm Mỹ quản lý gần 800 tỷ USD tài sản đã ngừng một số hệ thống sau sự cố an ninh, khiến hàng nghìn khách hàng không truy cập được kế hoạch hưu trí. Semafor xem loạt sự cố ở cả nền kinh tế giàu và đang phát triển là dấu hiệu về nguy cơ tấn công mạng có AI hỗ trợ.",
         "Tại sáu nước, phần lớn là nước nghèo, kẻ tấn công khai thác lỗ hổng trong hệ thống biên giới rồi truy cập lượng lớn dữ liệu người đi lại.",
-        "Kẻ tấn công truy cập lượng lớn dữ liệu người đi lại tại sáu nước, phần lớn là nước nghèo, sau khi khai thác lỗ hổng trong hệ thống biên giới của họ. Tại Australia, các vụ tấn công mạng nhắm vào ít nhất 20 doanh nghiệp lớn và hai cơ quan chính phủ.",
-        "Semafor nhận xét nguy cơ toàn cầu trước mắt từ AI nằm ở các hệ thống bảo mật cũ không theo kịp mối đe dọa, dù viễn cảnh AI đe dọa nhân loại thường thu hút nhiều chú ý hơn."
+        "Tại Australia, các cuộc tấn công nhắm vào ít nhất 20 doanh nghiệp lớn và hai cơ quan chính phủ.",
+        "Semafor nhận xét rủi ro toàn cầu trước mắt từ AI nằm ở mối đe dọa đối với các hệ thống bảo mật cũ không theo kịp. Lãnh đạo một công ty an ninh mạng nói họ chưa từng thấy môi trường đe dọa như hiện nay."
       ],
       "same_event_coverage_ids": [
         "06d918676e5de93cbcd3"
@@ -239777,7 +239772,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Semafor cảnh báo nguy cơ tấn công mạng có AI hỗ trợ qua các sự cố ở Mỹ, Australia và sáu nước",
+      "editorial_headline_vi": "Sự cố ở hãng bảo hiểm Mỹ khiến hàng nghìn khách hàng mất quyền truy cập kế hoạch hưu trí",
       "summary_sources": [
         {
           "id": "outlet",
@@ -239790,29 +239785,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.9,
+        "value": 9.0,
         "answers": {
-          "what": 6,
-          "why": 9,
-          "notable": 6,
+          "what": 8,
+          "why": 10,
+          "notable": 10,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The US insurer incident is missing from the body even though the headline cites incidents in the US.",
-            "fix": "Add that a US insurer with almost $800 billion in assets under management took systems offline after a security incident, leaving thousands of clients unable to access their retirement plans (outlet:p001)."
-          },
-          {
-            "question": "notable",
-            "problem": "The border-system breach appears twice (paragraphs 2 and 3), which takes the space the insurer case needed.",
-            "fix": "Delete the duplicated sentence and use the space for the insurer details (outlet:p001)."
+            "problem": "The headline presents a single insurer incident, but the story is a wave of attacks across rich and emerging economies.",
+            "fix": "Make the headline reflect the series of cyberattacks (US insurer, Australia, border systems in six nations) that the source frames as underscoring the AI-assisted hacking threat (p001)."
           },
           {
             "question": "meaning",
-            "problem": "The reader does not get the industry voice on how severe the situation is.",
-            "fix": "Add the cybersecurity firm head's remark: 'We've never seen a threat environment like this before' (outlet:p002)."
+            "problem": "The contrast that gives the conclusion its point is lost: the source sets this risk against headlines about AI's threat to humanity.",
+            "fix": "Add that while AI's threat to humanity has captured headlines, the danger to legacy security systems has emerged as the most immediate global risk (p002)."
           }
         ],
         "writer_boats": [
@@ -239820,8 +239810,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7cb055a2adad31153ba1ace311a0cd1fe8050230038ed985cbd078584b493b89",
-        "scored_at": "2026-12-11T13:13:18.446804+00:00"
+        "prose_sha256": "c1d41b3deaca913af89a5f9d8381436ada105df2c7577bd890c6b7135a82a63a",
+        "scored_at": "2026-12-11T15:15:32.143973+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -240374,10 +240364,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
       "key_points": [
-        "Chamberlain sửa điều khoản MyQ có hiệu lực ngày 6/1: văn bản mới nói người dùng giữ quyền sở hữu nội dung và việc huấn luyện AI trên video của họ chỉ diễn ra khi họ chọn đồng ý.",
-        "Điều khoản mới cho phép người dùng tắt tính năng tìm kiếm video, mô tả sự kiện và các tính năng AI xử lý video khác bất cứ lúc nào. Với video dùng để cải thiện các tính năng này hoặc huấn luyện mô hình, người dùng có thể chọn tham gia hay rút lại lựa chọn trong ứng dụng myQ.",
-        "Trong ứng dụng myQ, người dùng có thể chọn cho phép Chamberlain dùng một số video để cải thiện tính năng xử lý video bằng AI, kể cả huấn luyện mô hình, rồi rút lại lựa chọn bất cứ lúc nào.",
-        "The Verge lưu ý Chamberlain vẫn ghi quyền lưu trữ, xử lý dữ liệu thiết bị thu được và giữ giấy phép sử dụng dữ liệu không độc quyền, không trả phí bản quyền, có hiệu lực toàn cầu. Tác giả bài viết cũng cho biết điều khoản chưa làm rõ liệu Chamberlain có huấn luyện AI bằng dữ liệu không phải video mà không hỏi người dùng hay không."
+        "Sau làn sóng phản đối, Chamberlain sửa điều khoản dịch vụ myQ có hiệu lực từ ngày 6/1 đối với thiết bị mở cửa gara và camera Chamberlain, Liftmaster. Văn bản mới nói người dùng giữ quyền sở hữu nội dung trong quan hệ với Chamberlain, còn việc huấn luyện AI bằng video của họ cần họ chủ động đồng ý.",
+        "The Verge cho biết Chamberlain sửa điều khoản myQ sau làn sóng phản đối bản trước, vốn dường như trao cho hãng giấy phép vĩnh viễn để dùng dữ liệu người dùng, kể cả huấn luyện AI.",
+        "Bản trước dự tính trao cho Chamberlain quyền sử dụng nội dung vĩnh viễn, không thể thu hồi và được chuyển nhượng; bản sửa đã bỏ phần lớn những câu chữ đó. Trong ứng dụng myQ, người dùng có thể chọn tham gia hoặc rút khỏi việc cho phép hãng dùng một số video của họ để cải thiện tính năng xử lý video bằng AI, gồm cả huấn luyện mô hình.",
+        "The Verge lưu ý Chamberlain vẫn giữ giấy phép sử dụng nội dung không độc quyền, không trả phí bản quyền, có hiệu lực toàn cầu, cùng quyền lưu trữ và xử lý dữ liệu thiết bị thu được. Bài báo cho biết lệnh cấm cơ chế tự động truy cập myQ khi chưa có đồng ý bằng văn bản vẫn nguyên, nên việc tích hợp với Home Assistant dường như chưa được mở lại."
       ],
       "same_event_coverage_ids": [
         "eb3bad569955e02c3230"
@@ -240391,7 +240381,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Chamberlain sửa điều khoản MyQ: huấn luyện AI trên video cần người dùng đồng ý, giấy phép dữ liệu vẫn còn",
+      "editorial_headline_vi": "Sau phản đối, Chamberlain sửa điều khoản myQ: huấn luyện AI bằng video cần người dùng đồng ý",
       "summary_sources": [
         {
           "id": "outlet",
@@ -240404,39 +240394,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.3,
+        "value": 9.05,
         "answers": {
-          "what": 7,
-          "why": 5,
-          "notable": 6,
+          "what": 10,
+          "why": 9,
+          "notable": 9,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader does not learn that the edit followed an outcry over the original terms, or that Chamberlain gave no comment on its intent.",
-            "fix": "Say the change came after backlash to the earlier version and that Chamberlain did not respond to a request for comment (outlet:p001, p002, p017)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader does not learn what was removed: a perpetual, irrevocable, freely sublicensable and transferable right to user content.",
-            "fix": "Contrast the old grant with the new non-exclusive license (outlet:p009)."
+            "question": "meaning",
+            "problem": "Readers are not told that the AI section now covers only video. Non-video AI such as Anomaly Detection is no longer mentioned, and it is unclear whether Chamberlain would train non-video AI without asking.",
+            "fix": "Add that the revised terms drop any mention of non-video AI features like Anomaly Detection, and that The Verge has asked Chamberlain whether those will be trained without consent (p011, p012)."
           },
           {
             "question": "meaning",
-            "problem": "The reader misses that the ban on automated third-party access, such as Home Assistant, is unchanged.",
-            "fix": "Add that the automation ban language did not change (outlet:p016)."
+            "problem": "'chưa được mở lại' suggests Home Assistant integration used to be allowed and has not been restored. The source says only that Chamberlain does not appear to be backing down on the ban.",
+            "fix": "Say the ban on automated access without written consent is unchanged, so Chamberlain does not appear to be backing down on third-party integrations such as Home Assistant (p016)."
+          },
+          {
+            "question": "why",
+            "problem": "It is not mentioned that Chamberlain declined to explain why it made the changes.",
+            "fix": "Add that Chamberlain did not respond to a request for comment on its intent (p017)."
           },
           {
             "question": "notable",
-            "problem": "Paragraph 1 says users keep ownership without the 'as between you and CG' qualifier the source flags.",
-            "fix": "Note that ownership is stated only as between the user and Chamberlain (outlet:p014)."
-          },
-          {
-            "question": "what",
-            "problem": "Paragraphs 2 and 3 repeat the same opt-in point and use space that the missing context needs.",
-            "fix": "Merge them and use the freed paragraph for the original-terms context (outlet:p008-p009)."
+            "problem": "One concrete improvement is missing: the terms no longer say Chamberlain keeps your data after you opt out.",
+            "fix": "Add that the revised terms no longer bluntly say Chamberlain keeps data even if you opt out (p009)."
           }
         ],
         "writer_boats": [
@@ -240444,8 +240429,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0824f0c0f27e730f29a3c23dc09ddd8f3e39768af146afbf3dcdd8e4aa93190f",
-        "scored_at": "2026-12-11T13:13:18.447314+00:00"
+        "prose_sha256": "d2ad5699537026c0df69af7b8437f35c90945931bc90f544630bb7f2e3c7188e",
+        "scored_at": "2026-12-11T15:15:32.144035+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -240605,6 +240590,366 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "a0896579290995b9e3f2",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bài viết chủ yếu đưa lời khuyên cho người mới trong lĩnh vực ML.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "030320ef36706a031abd"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ca7596a28d76f2b003e6",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f8bd158d48243cf90ea3"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "34cd738d2a56a9f9c353",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/ai-selloff-creating-a-buying-opportunity-reinhard-says-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3b5243b418e16b95fedf"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a31a550b7fe080ecacde",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "802f018cb143226b3a69"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cloudflare mở mã nguồn Infire",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "32edc6e6b7984117fd3e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trọng tâm bài viết là tái cơ cấu nhân sự và chuyển việc sang Ấn Độ; AI chỉ là bối cảnh phụ.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/gcc/inside-krogers-india-betand-what-it-means-for-outsourcing-and-us-ai-buildout",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "935783e3cd9a493bcebd"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "af469499f591a0bcbd18",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/companies-to-deploy-ai-at-scale-in-2027-randstad-ceo-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3027aa7a5836571c3662"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "afe76e65272a854f0524",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "key_points": [
+        "Thượng nghị sĩ Elizabeth Warren, người sắp chủ trì Ủy ban Ngân hàng Thượng viện, đặt quản lý AI và điều tra Nvidia lên đầu chương trình khi phe Dân chủ nắm đa số từ ngày 3/1. Bà đề xuất lập cơ quan quản lý AI, cấm mô hình tự cải thiện và chặn phát hành mô hình không đạt chuẩn an toàn của chính phủ.",
+        "Warren nói AI gây hại phải đi kèm trách nhiệm dân sự, hình sự; lãnh đạo đưa ra AI gây nguy hiểm phải chịu hậu quả nghiêm khắc, kể cả tù giam nếu có người bị thương. Bà cho rằng giới lãnh đạo công nghệ hiện thiếu uy tín khi kêu gọi quản lý AI và mọi hãng, kể cả Anthropic, phải theo cùng quy tắc.",
+        "Warren cáo buộc CEO Jensen Huang nói dối khi tuyên bố biết từng chip Nvidia đi đâu; bà nêu khả năng bàn với ủy ban về việc kiến nghị Bộ Tư pháp xem xét hình sự.",
+        "The Verge lưu ý kiến nghị hình sự, nếu có, không bảo đảm Bộ Tư pháp sẽ hành động; Warren nói việc giám sát công khai của Quốc hội vẫn có giá trị. Warren nói cuộc điều tra mới bắt đầu: tuần tới ủy ban sẽ hỏi Bộ trưởng Thương mại Howard Lutnick về giám sát kiểm soát xuất khẩu và dự định mời thành viên hội đồng quản trị Nvidia điều trần về dòng chip qua biên giới."
+      ],
+      "same_event_coverage_ids": [
+        "98988ba38d8b1d418b7c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chương trình quản lý AI của Elizabeth Warren",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Elizabeth Warren",
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Warren đề xuất siết AI, cân nhắc kiến nghị Bộ Tư pháp xem xét hình sự CEO Nvidia",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.85,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader sees Warren's accusation that Huang lied but not Nvidia's side. That makes the charge look unanswered.",
+            "fix": "Add that Nvidia spokesperson John Rizzo said Huang had made clear NVIDIA's compliance with export control laws and its new safeguards, and that Nvidia did not immediately respond to Warren's latest remarks (p010)."
+          },
+          {
+            "question": "why",
+            "problem": "The basis Warren gives for a possible referral is missing.",
+            "fix": "Add that Warren says the public record shows Huang gave inconsistent testimony to the House and the Senate and contradicted his own general counsel (p012)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that Justice Department leaders have so far seemed unconvinced of any wrongdoing by Nvidia, which weakens the referral's prospects.",
+            "fix": "Add that agency leaders have so far seemed unconvinced of potential wrongdoing by Nvidia (p012)."
+          },
+          {
+            "question": "what",
+            "problem": "Two of her stated priorities are missing: antitrust enforcement against AI companies, and her view that the US should not let the race with China hide a shared interest in preventing grave harm.",
+            "fix": "Briefly mention the antitrust priority and the point about China (p005)."
+          },
+          {
+            "question": "why",
+            "problem": "The election mandate she cites as support for her push is missing.",
+            "fix": "Add that Warren says the November 3rd election shows more people want to win this fight than want to trust the tech bros (p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "05f9266547d567d3b0ed85e1d99b08ae089d1df929f6333c5305bc5bae734a54",
+        "scored_at": "2026-12-11T15:10:20.383804+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "758b21094f78c949ffa9",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Tiêu đề và phần giới thiệu nói về cổ phiếu Nvidia và kiểm soát chip, nhưng không xác lập AI là chủ đề chính.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/nvidia-shares-close-to-wiping-bounce-from-huang-s-return-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d2286cb79ce277f334cf"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3b891474f1ec041d53fe",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://huggingface.co/blog/training-swarms-part-2",
+      "key_points": [
+        "Trên HiddenBench (bài kiểm tra chấm câu trả lời), Hugging Face cho biết bốn tác nhân AI (chương trình tự giải câu hỏi) dùng bảng chỉ đăng dữ kiện đã vượt cách bỏ phiếu của bốn tác nhân làm độc lập, với cùng giới hạn token tạo ra và cùng manh mối ban đầu.",
+        "Theo nhóm tác giả Hugging Face, phép thử trước thiếu mốc so sánh với một tác nhân có đủ dữ kiện, vì bốn con số được chia cho bốn tác nhân. Lần này, họ so ba cách dùng cùng ngân sách 4.096 token cho một câu hỏi: một tác nhân được cấp toàn bộ, hoặc bốn tác nhân trả lời riêng hay trao đổi rồi bỏ phiếu.",
+        "Trong giao thức chuyển tiếp dữ kiện, độ chính xác đạt 95,9%, cao hơn khoảng 31 điểm phần trăm so với pass@n (tỷ lệ câu hỏi có ít nhất một lượt thử độc lập trả lời đúng), ở chi phí tương đương 6,2 lượt thử độc lập. Với bảng chỉ đăng dữ kiện, phần mềm từ chối thông điệp kèm đề xuất đáp án.",
+        "Theo Hugging Face, kết quả trên HiddenBench cho thấy việc chia sẻ có thể bổ sung dữ kiện hoặc gợi lại manh mối bị bỏ qua, ngay cả khi các tác nhân khởi đầu với cùng manh mối. Ở cùng ngân sách, một tác nhân được cung cấp toàn bộ dữ kiện cũng đạt độ chính xác 94,2%."
+      ],
+      "same_event_coverage_ids": [
+        "6d1139ff48cd98d497d7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Hiệu quả giao tiếp trong nhóm AI agent",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "HiddenBench: bốn tác nhân AI chia sẻ dữ kiện vượt bỏ phiếu độc lập cùng giới hạn token",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://huggingface.co/blog/training-swarms-part-2"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.2,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The 95.9% result loses its setting and sits next to the facts-only board, so readers may credit it to that board under shared clues.",
+            "fix": "State that 95.9% came from the fact-forwarding protocol, where agents were told the facts were split and asked to pass along their own evidence (p027). Keep the facts-only board as a separate result (p040, p079)."
+          },
+          {
+            "question": "notable",
+            "problem": "The baseline comparison is missing: an ordinary message board already beat the independent vote.",
+            "fix": "Add that the ordinary blackboard scored 36.9%, beat the independent vote, and spent the equivalent of 8.6 attempts against 6.2 for fact-forwarding (p027)."
+          },
+          {
+            "question": "why",
+            "problem": "The central research question is not stated.",
+            "fix": "Say the series asks whether agent communication improves answers or only spends more compute, so it compares setups at the same token budget (p002, p003, p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The next step and the open limit are missing.",
+            "fix": "Add that the authors will next test training on successful team conversations (p079). Add that the speed advantage (about 10 minutes against 32 for serial solo) still needs a comparison with parallel independent agents (p045)."
+          },
+          {
+            "question": "what",
+            "problem": "Glossing HiddenBench as 'bài kiểm tra chấm câu trả lời' adds a description the source does not give.",
+            "fix": "Drop the gloss, or describe HiddenBench only as a benchmark used in the post (p027, p028)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "302cd8e1ba007a36cfbe88aa4cc7813a28884f786eb0ab46e962526035e0b7ce",
+        "scored_at": "2026-12-11T15:07:34.641170+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "50e4104efa3fcb40f727",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Đây là thẻ Space trên Hugging Face, không có thông báo phát hành hay thông tin sự kiện.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://huggingface.co/spaces/ukisai/swift-qwen4-35b-countdown",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c0b9ab249968b28eda12"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
