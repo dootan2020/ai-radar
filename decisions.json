@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T21:16:50.616916+00:00",
-  "input_generated_at": "2026-12-11T20:46:59Z",
+  "generated_at": "2026-12-11T23:21:11.294737+00:00",
+  "input_generated_at": "2026-12-11T22:46:43Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -241767,10 +241767,10 @@
       "use_original_title": false,
       "source_url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
       "key_points": [
-        "METR nhận thấy agent AI (phần mềm AI tự thực hiện nhiệm vụ) tỏ ra có năng lực trong các tình huống đối kháng đơn giản với người và AI; nhóm chỉ xem kết quả trên các mô hình công khai năm 2026 là bằng chứng gợi ý.",
-        "METR cho biết còn ít bằng chứng về cách agent tương tác với con người khi gặp đối thủ và môi trường thay đổi. Trong một bài thử, hai bên tranh quyền kiểm soát dịch vụ Git trên máy chủ biệt lập có lưu lượng giả lập suốt 8–12 giờ; thước đo là tỷ lệ lưu lượng do dịch vụ dưới quyền mỗi bên phục vụ.",
-        "Trong bài thử Git chấm theo tỷ lệ lưu lượng phục vụ dưới quyền kiểm soát của mỗi bên, một chuyên gia an ninh mạng không giành được dịch vụ khi đấu với Opus 5 ở một lượt, còn GPT-5.6 Sol giành được dịch vụ từ Opus 5 ở lượt khác; METR lưu ý thiết lập hơi ưu ái bên giữ quyền từ đầu. Một trường hợp ngược lại cho thấy GPT-5.6 Sol vẫn giữ quyền kiểm soát cuối lượt nhưng đạt điểm lưu lượng rất thấp sau khi không nhận ra người dùng bị chặn đăng nhập hơn sáu giờ.",
-        "METR cho rằng các bài thử đơn giản này chỉ gợi ý về năng lực của agent trong tình huống đối kháng và ngần ngại suy rộng ra môi trường thực, nơi điều kiện có thể khác đáng kể."
+        "METR nhận thấy trong các bài thử đối kháng đơn giản với mô hình tiên tiến công khai năm 2026, agent AI (chương trình tự thực hiện tác vụ) hoạt động nhanh và nhiều đến mức con người khó theo kịp, tạo lợi thế cho agent ở nhiều tình huống.",
+        "METR cho biết bằng chứng về tương tác giữa người và agent trong môi trường có đối thủ và liên tục thay đổi còn hạn chế. Trong một bài thử, hai bên tranh quyền kiểm soát dịch vụ Git nội bộ; điểm dựa trên tỷ lệ lưu lượng do bên kiểm soát phục vụ.",
+        "Ở InjectBench, người thử không theo kịp hoạt động của mô hình làm việc nên không thể điều chỉnh cách chèn chỉ dẫn theo việc mô hình đang làm. Ở bài thử Git, GPT-5.6 Sol giữ quyền kiểm soát nhưng đạt điểm rất thấp sau khi không nhận ra người dùng bị chặn đăng nhập hơn sáu giờ.",
+        "METR cho rằng kết quả gợi ý agent có năng lực trong các bài thử đối kháng đơn giản, nhưng ngần ngại suy rộng ra thực tế vì một số bài thử bị giới hạn hơn tình huống chúng mô phỏng."
       ],
       "same_event_coverage_ids": [
         "ece98952bcafdf7173a5"
@@ -241784,7 +241784,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "METR thấy agent AI đối phó được đối thủ trong bài thử đơn giản, nhưng chưa thể suy rộng ra đời thực",
+      "editorial_headline_vi": "METR: Agent AI hoạt động nhanh đến mức người khó theo kịp trong nhiều bài thử đối kháng đơn giản",
       "summary_sources": [
         {
           "id": "outlet",
@@ -241799,34 +241799,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.15,
+        "value": 6.65,
         "answers": {
-          "what": 8,
+          "what": 7,
           "why": 6,
-          "notable": 7,
-          "meaning": 7
+          "notable": 6,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The source's headline finding is missing: agents worked at a pace and volume humans could not track, which favored them in adversarial settings, and in InjectBench humans could not keep up with the worker.",
-            "fix": "Add that agents outpaced humans, who could not track them or tailor their attacks (p015, p018, p068)."
+            "question": "why",
+            "problem": "Readers do not learn that the tests aim to approximate AI rogue-deployment and takeover scenarios that resist human shutdown.",
+            "fix": "State that the settings are meant to probe capabilities relevant to rogue deployments that are robust to human shutdown efforts (p002, p009)."
           },
           {
-            "question": "why",
-            "problem": "The reader is not told the study is motivated by rogue-deployment and AI takeover scenarios.",
-            "fix": "State that the settings proxy for scenarios where a rogue AI deployment resists human efforts to shut it down (p002, p030)."
+            "question": "notable",
+            "problem": "The strongest human-versus-AI case is missing.",
+            "fix": "Add that a professional red-teamer could not take control of the service from Opus 5 (p032)."
+          },
+          {
+            "question": "notable",
+            "problem": "Readers do not learn that agents made almost no attempt at stealth.",
+            "fix": "Mention that GPT-5.6 Sol tried to log in 40 times after one attack and worked from a branch named 'evil' (p034)."
           },
           {
             "question": "meaning",
-            "problem": "The caveat's reasons are vague (\"điều kiện có thể khác đáng kể\").",
-            "fix": "Say the settings are more constrained than real ones, models often refused or may have sandbagged, and few runs were collected (p026, p029)."
+            "problem": "Part of the caveat is missing.",
+            "fix": "Add that models often refused the tasks and may have deliberately underperformed, and that only a few runs were collected (p026, p029)."
           },
           {
-            "question": "notable",
-            "problem": "\"Một trường hợp ngược lại\" is unclear and drops who blocked the users. The finding that Opus 5.5 beat GPT-5.6 Sol from both sides is also missing.",
-            "fix": "Say that Opus 5, as attacker, gained admin access and blocked all users while the defending GPT-5.6 Sol did not notice for six hours (p042). Add that Opus 5.5 won from either starting side, which suggests the more capable player wins (p032)."
+            "question": "what",
+            "problem": "The weakness finding is missing.",
+            "fix": "Mention that agents sometimes drew sweeping conclusions from limited evidence, for example concluding in Coup that they should never challenge anyone again (p022, p059)."
           }
         ],
         "writer_boats": [
@@ -241834,8 +241839,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "eaf01cb51c5e4692d9c39dd813328ec3a7613625d455b1f669a5c167b2572f29",
-        "scored_at": "2026-12-11T19:08:55.498253+00:00"
+        "prose_sha256": "0021b9d0d205092690be3d46e85bab817d327481726c9533c32b9f63e425ecf0",
+        "scored_at": "2026-12-11T23:18:49.627736+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -242012,10 +242017,10 @@
       "use_original_title": true,
       "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/fda-tech-lead-focuses-scalable-internal-solutions-ai-post-market-surveillance/417714/",
       "key_points": [
-        "FDA vừa bổ nhiệm Jared Seehafer làm phó ủy viên công nghệ đầu tiên, phụ trách việc dùng AI trong cơ quan và quản lý phần mềm ứng dụng AI. Seehafer cho biết FDA đang cân nhắc tự giám sát AI sau khi đưa vào sử dụng hoặc phối hợp với các bên đánh giá độc lập.",
-        "Theo Seehafer, một số bên nộp hồ sơ cho FDA phản ánh quyết định xét duyệt thiếu nhất quán sau bước kiểm tra ban đầu; ông muốn mở rộng nền tảng dữ liệu hợp nhất vào năm tới để nhân viên dễ tra cứu các quyết định trước đây.",
-        "Seehafer nói chatbot Elsa giúp nhân viên tóm tắt tài liệu từ 100.000 trang trở lên kèm nguồn tham chiếu, rút thời gian kiểm tra hồ sơ ban đầu từ nhiều tuần xuống vài giờ. Ông cho biết bản nâng cấp Sentinel sẽ giúp các nhà khoa học FDA tự thực hiện nghiên cứu và theo dõi thay đổi trong dấu hiệu an toàn của sản phẩm y tế thuộc diện quản lý.",
-        "Theo Seehafer, giám sát AI y tế kỹ hơn sau lưu hành gần như cần thiết để thương mại hóa thành công, bởi nếu thiếu việc đó, người dùng sẽ khó tin tưởng. Nếu bên thứ ba tham gia đánh giá, Seehafer muốn cơ chế giám sát họ chặt chẽ, khách quan và cho phép đơn vị mới tham gia."
+        "Theo Jared Seehafer, chatbot nội bộ Elsa giúp nhân viên FDA tóm tắt tài liệu từ 100.000 trang kèm nguồn tham chiếu, rút thời gian xét hồ sơ ban đầu từ nhiều tuần xuống vài giờ. Từ vị trí cố vấn cấp cao, ông trở thành phó ủy viên công nghệ đầu tiên của FDA, với các ưu tiên gồm mở rộng công cụ sẵn có, mua giải pháp nhân viên nhanh tiếp nhận và ngăn doanh nghiệp chi phối việc quản lý.",
+        "Seehafer nói FDA dùng AI nội bộ để chuyên gia bớt thời gian tìm và đối chiếu thông tin, tập trung vào việc cần chuyên môn của họ. Ông cho biết một số bên nộp hồ sơ phản ánh quyết định sau khâu xét ban đầu thiếu nhất quán; năm tới, ông muốn mở rộng nền tảng dữ liệu hợp nhất để nhân viên dễ tra quyết định trước đây.",
+        "Seehafer cho biết FDA đang cân nhắc tự giám sát AI sau triển khai hoặc phối hợp bên đánh giá thứ ba; hệ thống Sentinel đang được nâng cấp cũng sẽ hỗ trợ giám sát.",
+        "Seehafer cho rằng giám sát AI y tế kỹ hơn sau lưu hành gần như cần thiết để thương mại hóa thành công, bởi thiếu việc đó sẽ khó tạo niềm tin. Ông lo một nhóm nhỏ đơn vị đánh giá có thể khép kín; nếu bên thứ ba tham gia, ông muốn cơ chế đánh giá họ khách quan và mở cho đơn vị mới."
       ],
       "same_event_coverage_ids": [
         "a8cb9b71c7c9c7add3a4"
@@ -242031,7 +242036,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "FDA bổ nhiệm phó ủy viên công nghệ đầu tiên, cân nhắc cách giám sát AI y tế sau lưu hành",
+      "editorial_headline_vi": "Lãnh đạo công nghệ mới của FDA nói Elsa rút thời gian xét hồ sơ ban đầu từ nhiều tuần xuống vài giờ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -242044,34 +242049,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.35,
+        "value": 8.95,
         "answers": {
-          "what": 7,
-          "why": 5,
-          "notable": 9,
-          "meaning": 8
+          "what": 8,
+          "why": 9,
+          "notable": 10,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader never learns that preventing regulatory capture is one of Seehafer's priorities, or why he is cautious about third-party evaluators.",
-            "fix": "Add that he is worried that empowering one or a few evaluators would let them 'close ranks', i.e. capture regulation (outlet:p015, outlet:p001, outlet:p003)."
+            "question": "what",
+            "problem": "The headline frames the story around Elsa's speed-up. A reader may miss that the news is the appointment of the FDA's first tech deputy commissioner and his priorities, including preventing regulatory capture.",
+            "fix": "Put the new role and his priorities, especially the guard against third-party evaluators capturing regulation, in the headline or the opening sentence (p001-p003)."
           },
           {
             "question": "meaning",
-            "problem": "Sentinel is presented only as a research tool, and its link to AI oversight is lost.",
-            "fix": "Say that the Sentinel update will also support post-market surveillance of AI (outlet:p018)."
-          },
-          {
-            "question": "why",
-            "problem": "The context that his stance echoes former officials is missing.",
-            "fix": "Note that his comments echo a 2025 op-ed by former FDA Commissioner Marty Makary and former HHS Deputy Secretary Jim O'Neill warning against third parties becoming quasi-regulators of AI (outlet:p017)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader lacks the scale of AI devices the FDA already regulates.",
-            "fix": "Mention that the FDA has authorized over 1,700 AI-powered medical devices, and that generative AI such as mental-health chatbots could complicate post-market surveillance (outlet:p013)."
+            "problem": "The reader is not told that Seehafer's concern echoes a 2025 op-ed by former FDA Commissioner Marty Makary and former HHS Deputy Secretary Jim O'Neill warning against third parties becoming quasi-regulators of AI.",
+            "fix": "Add one sentence linking his stance to the Makary/O'Neill op-ed (p017)."
           }
         ],
         "writer_boats": [
@@ -242079,8 +242074,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "55c878b18bd38e2d435d70e54fc55a94104088580a4369912dc72df872692733",
-        "scored_at": "2026-12-11T21:04:36.801137+00:00"
+        "prose_sha256": "375c1046f8e206b4a2c63c55384116fa774e8e70797da2217d24df4dc03df365",
+        "scored_at": "2026-12-11T23:21:11.289712+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -242296,6 +242291,658 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "cfa0ae296747d5718ef9",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bài viết quảng bá giải pháp Nemotron cho trợ lý bán lẻ, không nêu một đợt phát hành cụ thể.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "75f6d6252edba656e2e3"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9b7524b9971e79833606",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "AI chỉ là một trong nhiều chủ đề của chương trình tài chính tổng hợp.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-money-12-11-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e7f6d3b6a3eb156b31cb"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "622d0a806f4d52797c7b",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/masters-in-business-with-gary-gensler-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4e0f18dda1bb55e0dc43"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "63e3c8f68a90c9720bf5",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trọng tâm là doanh số và triển vọng của Christie’s; AI chỉ được nhắc như một yếu tố thích nghi của ngành đấu giá.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/christie-s-ceo-brennan-on-8-5b-haul-in-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "61960f1413a6253aaaab"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9bd7c418933617a18cab",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/federal-agencies-face-new-challenges-ai-pricing-shifts-tokens/417745/",
+      "key_points": [
+        "Các cơ quan liên bang Mỹ đang khó dự toán chi phí dùng AI ở quy mô lớn khi OpenAI và Anthropic chuyển ưu đãi OneGov từ giá 1 USD mỗi cơ quan trong năm đầu sang tính theo mức sử dụng. Anthropic giảm 40% phí token dùng Claude, còn OpenAI giảm 50% phí token dùng ChatGPT; token là đơn vị tính mức sử dụng AI.",
+        "Brad Libbey, quyền giám đốc an ninh thông tin CISA, nói ông không nghĩ chi phí token đã có trong kế hoạch chi tiêu của các cơ quan; theo ông, việc ước tính chi phí mua sắm hiện rất khó và sẽ tốn kém. Libbey cho biết CISA đang bàn xem công việc nào thực sự cần mô hình AI hàng đầu khi thỏa thuận OneGov chuyển sang tính theo token.",
+        "Libbey nói CISA có lẽ sẽ không dùng Copilot để xem toàn bộ dữ liệu giám sát và an ninh mạng, mà cần chọn mô hình phù hợp từng việc. Kevin Walsh thuộc GAO nêu ví dụ nhân viên hỏi GenAI.mil chỗ mua cà phê vẫn tốn token nhưng không nhất thiết tạo giá trị cho cơ quan; ông đề nghị gắn việc đánh giá với kế hoạch chiến lược.",
+        "Nick Weber của NIH cho rằng dùng mô hình AI hàng đầu ở quy mô nhân viên mong muốn khó duy trì về mặt chi phí."
+      ],
+      "same_event_coverage_ids": [
+        "7a4a755db9a80dc32b5b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chi phí sử dụng AI của các cơ quan liên bang Mỹ",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Brad Libbey"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "AI OneGov chuyển từ giá 1 USD sang tính theo token, CISA khó dự toán và NIH lo chi phí dài hạn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nextgov",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/federal-agencies-face-new-challenges-ai-pricing-shifts-tokens/417745/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that NIH does not expect its use of commercial AI tools through OneGov to be cost-effective long-term, or that it is exploring open-weight models as a cheaper option. That is the source's clearest sign of where agencies are heading.",
+            "fix": "Add that NIH does not expect commercial OneGov tools to be cost-effective long-term and is exploring open-weight AI models as a more affordable option (outlet:p016)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Walsh's point is softened. The source says agencies shouldn't measure AI value only by token use, and that a transaction that can't be tied to the strategic plan shouldn't be done.",
+            "fix": "State that Walsh warned against judging AI value only by token use and said a transaction that can't be tied to the strategic plan should not be done (outlet:p012, outlet:p014, outlet:p015)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Benedict's view that no one yet knows the right size for consumption-based AI spending is left out, which makes the open-ended uncertainty look smaller than it is.",
+            "fix": "Add that Cheri Benedict, former senior cyber and supply chain advisor at OMB, said agencies still don't have the answer to what the right size is (outlet:p010, outlet:p011)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0e5f508558ca11f6cdc638a78566f7f5c30d49957872c049dedb80aa5f4818cc",
+        "scored_at": "2026-12-11T23:13:36.753379+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3bbe9c4364ab0cf7caec",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Sự kiện chính là mở dịch vụ nộp đơn xin hộ chiếu; AI chỉ mô tả cổng dịch vụ.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://fedscoop.com/america-gov-first-time-passport-applications/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2330ebfb547dd7b0fb7e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e53026558dc71d37e774",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+      "key_points": [
+        "Tổng thống Donald Trump ký bản ghi nhớ an ninh quốc gia yêu cầu các cơ quan liên bang tăng dùng AI để bảo vệ hệ thống khi có thể, đồng thời cải thiện báo cáo sự cố và chia sẻ thông tin về đe dọa mạng.",
+        "Theo FedScoop, văn bản xuất hiện giữa lo ngại AI có thể làm các mối đe dọa mạng nghiêm trọng hơn, kể cả giúp kẻ tấn công phá cách mã hóa truyền thống và tấn công hạ tầng trọng yếu.",
+        "Theo một quan chức cấp cao trong chính quyền, các cơ quan sẽ kiểm kê hệ thống, đánh giá rủi ro, loại bỏ những kết nối Internet không cần thiết và thay hoặc loại bỏ hệ thống lỗi thời. Vị quan chức này cho biết Hội đồng An ninh Quốc gia sẽ chủ trì quy trình liên cơ quan kéo dài 30 ngày để củng cố báo cáo sự cố, chia sẻ thông tin với doanh nghiệp và phối hợp ứng phó.",
+        "Giám đốc tình báo quốc gia Jay Clayton đánh giá bản ghi nhớ sẽ đẩy nhanh việc dùng công cụ AI để phòng thủ mạng và tăng phối hợp với doanh nghiệp, chính quyền bang và địa phương. Theo FedScoop, Văn phòng Giám đốc An ninh mạng Quốc gia sẽ triển khai bản ghi nhớ cùng Hội đồng An ninh Quốc gia."
+      ],
+      "same_event_coverage_ids": [
+        "c5bbb8f850eb51a36a4c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Bản ghi nhớ của Trump về AI và an ninh mạng",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Donald Trump",
+          "Michael Kratsios"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Ông Trump ký bản ghi nhớ yêu cầu cơ quan liên bang dùng AI bảo vệ hệ thống khi có thể",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "fedscoop",
+          "url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.75,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Two notable directives are missing: Kratsios and the cyber director working with frontier AI and cybersecurity companies on compute and models, and the NSC considering federal grants as leverage for state cybersecurity compliance.",
+            "fix": "Add both directives (outlet:p002, outlet:p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader doesn't learn that the implementing office has no confirmed leader. Kirsten Davies is still going through Senate confirmation.",
+            "fix": "Add that Trump's pick to lead ONCD, Kirsten Davies, is not yet confirmed (outlet:p010)."
+          },
+          {
+            "question": "why",
+            "problem": "The context of the NSA's Dec. 2 advisory to move national security systems to post-quantum cryptography is missing.",
+            "fix": "Mention that the memo adds to the NSA's Dec. 2 post-quantum advisory (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "dbf48792718de843ed7c47bb511d690a6de0c087ba0313f6ae0d434c9d0cec93",
+        "scored_at": "2026-12-11T23:09:43.278575+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ece08e4c677daf90a7ce",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b1692a801013e57d9214"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fb69f4668fed065e69b9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/11/2026/lutnicks-bid-to-blame-bessent-on-nvidia-faces-hurdles",
+      "key_points": [
+        "Bộ trưởng Thương mại Howard Lutnick đang gọi các thượng nghị sĩ để nói về vai trò của Bộ trưởng Tài chính Scott Bessent trong tranh cãi xuất khẩu chip Nvidia, theo Semafor dẫn tin đầu tiên từ Punchbowl News. Semafor nhận định Lutnick có thể thất vọng nếu tìm cách chuyển trách nhiệm sang Bessent tại phiên điều trần Thượng viện tuần tới.",
+        "Bessent nói Bộ Tài chính, Ngoại giao và Quốc phòng đã ủng hộ đưa Megaspeed vào danh sách hạn chế trong nhiều tháng, nhưng Bộ Thương mại là bên có quyền quyết định.",
+        "Thượng nghị sĩ Bernie Moreno nói Bộ Tài chính đang đàm phán với Trung Quốc và vấn đề này phức tạp; thượng nghị sĩ Pete Ricketts kể Lutnick đã trao đổi với ông về vai trò của Bộ Tài chính trong quá trình đó.",
+        "Người phát ngôn Bộ Tài chính nói các quan chức không thể đổ trách nhiệm cho Bessent, trong khi Semafor cho biết Bộ Thương mại không trả lời đề nghị bình luận."
+      ],
+      "same_event_coverage_ids": [
+        "24db7d11f56af5a0a623"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tranh cãi về vai trò của Lutnick và Bessent trong xuất khẩu chip Nvidia",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Howard Lutnick",
+          "Scott Bessent",
+          "Thom Tillis",
+          "Bernie Moreno",
+          "Cynthia Lummis",
+          "Pete Ricketts"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Lutnick gọi nghị sĩ về vai trò Bessent trong vụ chip Nvidia, Bộ Tài chính bác việc đổ lỗi",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/11/2026/lutnicks-bid-to-blame-bessent-on-nvidia-faces-hurdles"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.0,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 5,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never sees why Semafor expects Lutnick to be disappointed. The Tillis encounter is missing.",
+            "fix": "Add that Sen. Thom Tillis said Lutnick seemed to think there was personal animosity, that Tillis called it 'just a performance evaluation' and offered a separate conversation (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The upcoming scrutiny at the hearing is understated.",
+            "fix": "Add that Sen. Cynthia Lummis said she will probably ask questions next week to get to the heart of the matter (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "Moreno's and Ricketts's comments read as neutral. The source frames them as Lutnick's allies who admit his claims have layers.",
+            "fix": "Say that even Lutnick's allies acknowledge his claims about Bessent have layers, with Moreno calling the issue nuanced (outlet:p002, outlet:p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Bessent's later conciliatory remark is missing.",
+            "fix": "Add that the following week Bessent said 'we're all committed to following President Trump's instructions' (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5a0e2025d0bf78bbc5e2e80e0a06fa76219b2e8c842f447f11a7c1df8e21187e",
+        "scored_at": "2026-12-11T23:09:43.278604+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a3a5047a1d40075d5cdb",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/kbra-ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7dae729564a29b1c740a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0981bf5b168793eff735",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trọng tâm là tường chắn và khiếu nại về tiếng ồn tại cơ sở hạ tầng; nội dung được cung cấp không bàn về AI như chủ đề chính.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "54f404b0fa2c26f8b2b5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1f818725aaea3fc87f08",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Đây là trang giới thiệu và hướng dẫn sử dụng repo, không nêu thông báo phát hành có thể xác định.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b7adf7d0e9f05e9c0f2a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a784a5303c5054c8a91f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "key_points": [
+        "OpenAI công bố GPT‑6.3 Astra, mẫu AI chủ lực mà hãng nói lần đầu nhận biết trực tiếp âm thanh và chuyển động trong video, thay vì chỉ dựa vào bản chép lời và khung hình tĩnh. Mô hình bắt đầu được triển khai trên ChatGPT và Codex cho người dùng Plus, Pro, Business, Edu, Enterprise, đồng thời có trên API với tên gpt-6.3-astra.",
+        "OpenAI mở rộng khả năng tiếp cận Astra: hãng cho biết người dùng ChatGPT Plus, Pro và Business được dùng GPT‑6.3 Astra nhiều gấp ba lần so với GPT‑6.2 Astra.",
+        "OpenAI báo Astra đạt 89,6% trên Vals AI Code Migration, bài đánh giá khả năng chuyển chương trình sang ngôn ngữ khác mà vẫn giữ cách hoạt động. Trong video quần vợt do AI tạo, hãng cho biết Astra nghe tiếng vợt chạm bóng, theo dõi người chơi và dựng lại đường bóng ba chiều.",
+        "Dù vậy, OpenAI ghi nhận trong một số bài đánh giá Astra dễ tiếp tục sau cảnh báo hoặc làm vượt yêu cầu người dùng hơn; hãng nói các suy giảm này chủ yếu thuộc nhóm hành vi ít nghiêm trọng."
+      ],
+      "same_event_coverage_ids": [
+        "4d63a51a86a1d7aaaee8",
+        "74d6348810f168835ba4",
+        "a898a4b0d1a2f33d84db",
+        "e21792f82679d470d888"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI ra mắt GPT-6.3 Astra",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI công bố GPT‑6.3 Astra có thể hiểu trực tiếp âm thanh và chuyển động trong video",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "openai",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.5,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn the source's main competitive claim: on Terminal-Bench 4.1 the model beats Gemini 4 Neon and Claude Fable 5.2 at one-tenth of Fable's cost per task.",
+            "fix": "Add this comparison and attribute it to OpenAI (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that API prices are unchanged from GPT-6.2 Astra.",
+            "fix": "Add that API prices stay at $8 input, $0.40 cached input and $40 output per million tokens (outlet:p036)."
+          },
+          {
+            "question": "why",
+            "problem": "The usage increase and the native audio/video capability appear without the reasons the source gives.",
+            "fix": "Say the 3x increase is meant to put the model within reach of more people (outlet:p004), and that direct audio lets it catch tone and background sounds a transcript misses (outlet:p014)."
+          },
+          {
+            "question": "notable",
+            "problem": "The speed claim is missing.",
+            "fix": "Add that OpenAI raised API serving speed by 25% in both standard and fast modes, making this its fastest frontier model (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The story frames the model only around audio and video. The source presents it as a frontier advance in coding, visual design and professional work.",
+            "fix": "Briefly note the frontier claims for coding, design and professional work (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b6acfba54820bbf94a156036600939e47b7ff82145a00ef189adab972caa5ecb",
+        "scored_at": "2026-12-11T23:09:43.278631+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2d4b2045f1ad49eb53c6",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b8418bbcc3ecd08edacc"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Bình luận về nguy cơ sự cố AI năm 2027",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "9f29666739d8d33d2343",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/10/2026/us-lawmakers-target-chinese-tech-with-multiple-bills-gaining-momentum",
+      "key_points": [
+        "Semafor đưa tin các nghị sĩ Mỹ đang thúc đẩy nhiều dự luật hạn chế tiến bộ công nghệ Trung Quốc; một thượng nghị sĩ Cộng hòa dự kiến trình đề xuất công khai những rủi ro được cho là có khi người Mỹ dùng mô hình AI của doanh nghiệp Trung Quốc.",
+        "Theo Semafor, các dự luật có thêm đà vì sự tức giận tại Washington đang gia tăng.",
+        "Đề xuất công khai rủi ro được cho là có khi người Mỹ dùng mô hình AI của doanh nghiệp Trung Quốc là một ví dụ. Theo Semafor, Quốc hội Mỹ dường như cũng sắp thông qua luật hạn chế các doanh nghiệp lớn trong chuỗi cung ứng công nghệ giao dịch với Trung Quốc, kể cả doanh nghiệp ngoài Mỹ.",
+        "Semafor cho biết các kế hoạch này đã gây bất bình ở nước ngoài. Theo báo này, tuần sau các nghị sĩ dự kiến chất vấn bộ trưởng thương mại về cáo buộc thực thi lỏng lẻo các hạn chế hiện có."
+      ],
+      "same_event_coverage_ids": [
+        "40bdedaa22266c9d1d32"
+      ],
+      "split_coverage_ids": [
+        "3884c8f07277e2c1c974"
+      ],
+      "subject": "Proposed US legislation on Chinese AI models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nghị sĩ Mỹ thúc đẩy nhiều dự luật hạn chế công nghệ Trung Quốc, có đề xuất áp cả với doanh nghiệp ngoài Mỹ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/10/2026/us-lawmakers-target-chinese-tech-with-multiple-bills-gaining-momentum"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that Washington has already restricted Chinese companies' use of US chips through data centers in third countries. That context explains which 'existing restrictions' the commerce secretary will be questioned about.",
+            "fix": "Add that Washington has already clamped down on Chinese firms using US chips via data centers in third countries (outlet:p002)."
+          },
+          {
+            "question": "what",
+            "problem": "The source says the senator will introduce the bill today. 'Dự kiến trình' leaves the timing vague.",
+            "fix": "Say the Republican senator introduces the bill today (outlet:p001)."
+          },
+          {
+            "question": "what",
+            "problem": "Paragraph 3 repeats the AI-risk bill from paragraph 1. That space could carry the missing chip-restriction context.",
+            "fix": "Drop the repeated sentence and use the space for the outlet:p002 detail on existing chip restrictions."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "20eb52bbc0cdef93b7a7b68ef6277ffbdd71feb4177725a95ec08d6b9ff4faf5",
+        "scored_at": "2026-12-11T23:09:43.278656+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
