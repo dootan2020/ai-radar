@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T03:24:44.786438+00:00",
-  "input_generated_at": "2026-12-11T02:47:02Z",
+  "generated_at": "2026-12-11T05:19:45.459698+00:00",
+  "input_generated_at": "2026-12-11T04:46:45Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -236923,10 +236923,10 @@
       "use_original_title": false,
       "source_url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
       "key_points": [
-        "Microsoft cho biết các nhà nghiên cứu của hãng và cộng sự có 175 bài được nhận tại NeurIPS 2026, trong đó bảy bài được chọn thuyết trình.",
-        "Microsoft nói tham vọng của hãng là phát triển AI có thể thay đổi cách con người làm việc, doanh nghiệp vận hành và chính phủ phục vụ cộng đồng.",
-        "Lựa chọn cách đánh giá đã làm thay đổi kết luận về thiên lệch giới và chủng tộc khi AI tạo sinh sàng lọc hồ sơ xin việc trong 38% đến 81% số lần thử, theo 762 thí nghiệm dựa trên lựa chọn từ 40 nghiên cứu. Ở hướng khác, nhóm nghiên cứu khảo sát các mô hình có từ 14 triệu đến 600 triệu tham số và thấy giá trị của dữ liệu huấn luyện được dùng lại hoặc diễn đạt lại phụ thuộc vào kích thước mô hình, lượng dữ liệu trên mỗi tham số và lượng dữ liệu đã dùng lại.",
-        "Microsoft nhận định việc đưa các phát hiện vào sử dụng rộng rãi cần đi cùng đánh giá nghiêm ngặt, bảo mật và cân nhắc hệ quả của AI ngày càng có năng lực hơn."
+        "Microsoft cho biết các nhà nghiên cứu của hãng cùng cộng sự có 175 bài được nhận tại NeurIPS 2026, trong đó bảy bài được chọn thuyết trình. Theo Microsoft, loạt nghiên cứu đề cập đến cách AI nhận biết, suy luận và cách đánh giá hiệu năng của hệ thống một cách đáng tin cậy.",
+        "Microsoft nói họ muốn phát triển AI có thể thay đổi cách con người làm việc, doanh nghiệp vận hành và chính quyền phục vụ cộng đồng. Ở một nghiên cứu về lọc hồ sơ xin việc bằng AI, nhóm nghiên cứu xem xét 40 công trình về thiên lệch giới và chủng tộc, rồi thực hiện 762 thử nghiệm bằng cách thay đổi các lựa chọn đánh giá.",
+        "Theo Microsoft, việc thay một lựa chọn đánh giá, như tên trên hồ sơ hoặc mô hình được thử, làm đổi kết luận về thiên lệch trong 38% đến 81% số lần thử. Các công trình được xem xét đặt gần như cùng câu hỏi và dùng cùng phương pháp cơ bản, nhưng lại đi đến những kết luận rất khác nhau.",
+        "Microsoft nhận định kết quả này cho thấy việc đánh giá độ công bằng của AI trong các quyết định quan trọng phải đủ tin cậy để những lựa chọn thử nghiệm tưởng nhỏ không định đoạt kết luận. Sự khác biệt không hoàn toàn ngẫu nhiên: trong một số bối cảnh, nhóm nghiên cứu có thể dự đoán kết quả của những thử nghiệm chưa tiến hành, theo Microsoft."
       ],
       "same_event_coverage_ids": [
         "7e7af891d6a0b7187aeb"
@@ -236940,7 +236940,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Microsoft và cộng sự có 175 bài được nhận tại NeurIPS 2026; cách thử có thể đổi kết luận về công bằng AI",
+      "editorial_headline_vi": "Nghiên cứu Microsoft: đổi cách thử làm đổi kết luận về công bằng AI trong 38% đến 81% số lần",
       "summary_sources": [
         {
           "id": "outlet",
@@ -236955,29 +236955,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.2,
+        "value": 7.9,
         "answers": {
-          "what": 9,
-          "why": 8,
+          "what": 8,
+          "why": 9,
           "notable": 8,
-          "meaning": 7
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The headline's fairness finding is left without its implication, so the reader does not learn what it changes.",
-            "fix": "Add that fairness assessments must be reliable enough that seemingly minor testing choices do not decide whether a system is judged fair. Also add that the variation followed patterns the researchers could partly predict (outlet:p016)."
+            "problem": "The reader learns only the fairness study's takeaway and not the overall conclusion Microsoft draws from its NeurIPS work.",
+            "fix": "Add one sentence on the bigger picture: the research addresses how AI understands the world, how it can be evaluated reliably, and how to make progress with less data and compute (outlet:p034)."
           },
           {
             "question": "notable",
-            "problem": "The data-reuse finding lacks the context that gives it weight.",
-            "fix": "Add that scaling laws assume unlimited fresh data, while computing power is now growing faster than the supply of good training data (outlet:p027)."
+            "problem": "The other six oral papers are not mentioned, so the reader may think the fairness paper was the only highlighted work.",
+            "fix": "Briefly name a few other orals, such as instruction-following navigation from a single view (outlet:p008), the value of reused training data (outlet:p028) and extreme-event prediction from limited data (outlet:p022)."
           },
           {
             "question": "what",
-            "problem": "The reader is not told that the fairness result comes from one of the seven papers highlighted for oral presentation.",
-            "fix": "Link the fairness study to the seven oral papers the post highlights (outlet:p005, outlet:p014-p015)."
+            "problem": "The headline presents the story as a single Microsoft fairness study, but the source is a roundup of seven oral papers out of 175 accepted papers.",
+            "fix": "Make clear that the fairness result is one of seven oral papers Microsoft highlighted at NeurIPS 2026 (outlet:p003, outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -236985,8 +236985,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "2399363a3deee15ceed78425e9241f82ca183f5bc70ad34b9d9c14eb68e05c69",
-        "scored_at": "2026-12-11T03:11:28.946550+00:00"
+        "prose_sha256": "e836d3e22a1f3701e4254d29fb6d07ff6f0274997bc81615bd8d06ac0c4b1e10",
+        "scored_at": "2026-12-11T05:18:25.272016+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -237321,10 +237321,10 @@
       "use_original_title": false,
       "source_url": "https://en.yna.co.kr/view/AEN20261210004751315",
       "key_points": [
-        "Văn phòng An ninh Quốc gia thuộc phủ tổng thống Hàn Quốc đã lập bộ chiến lược an ninh mạng quốc gia trước các mối đe dọa dựa trên AI ngày càng tinh vi, theo văn phòng tổng thống.",
-        "Cheong Wa Dae nói cơ quan này cùng các bộ khoa học, ngoại giao và quốc phòng soạn kế hoạch vì cần phối hợp trong chính phủ để bảo vệ người dân và an ninh quốc gia trước đe dọa mạng dựa trên AI.",
-        "Theo chiến lược, chính phủ sẽ tìm cách phát triển hệ thống AI tự động phát hiện, phân tích và ứng phó đe dọa mạng, cùng mô hình an ninh mạng cấp quốc gia dựa trên AI. Văn phòng An ninh Quốc gia sẽ điều phối việc xây dựng các biện pháp cụ thể để phát hiện sớm và ngăn chặn đe dọa.",
-        "Tổng thống Lee Jae Myung yêu cầu kiểm tra an ninh các cơ sở thuộc 10 lĩnh vực công nghệ chiến lược quốc gia, đồng thời kêu gọi bảo vệ chặt nhà máy điện và mạng phát sóng, viễn thông. Theo chiến lược được Yonhap thuật lại, chính phủ cũng sẽ tìm cách tăng bảo vệ hạ tầng trọng yếu và giám sát thường xuyên khả năng vận hành của các cơ sở này khi xảy ra tấn công mạng."
+        "Hàn Quốc đã lập chiến lược an ninh mạng quốc gia; theo văn phòng tổng thống, chính phủ sẽ tìm cách xây dựng hệ thống AI tự động phát hiện, phân tích và ứng phó đe dọa mạng, cùng mô hình an ninh mạng quốc gia dựa trên AI. Văn phòng An ninh Quốc gia sẽ điều phối việc xây dựng biện pháp phát hiện sớm và ngăn chặn đe dọa.",
+        "Cheong Wa Dae cho biết cơ quan an ninh cùng các bộ khoa học, ngoại giao và quốc phòng soạn kế hoạch vì cần phối hợp trong chính phủ để bảo vệ người dân và an ninh quốc gia trước đe dọa mạng dựa trên AI ngày càng tăng.",
+        "Tổng thống Lee Jae Myung yêu cầu kiểm tra an ninh các cơ sở liên quan đến 10 lĩnh vực công nghệ chiến lược quốc gia, đồng thời kêu gọi bảo vệ chặt nhà máy điện và mạng phát sóng, viễn thông. Chính phủ cũng sẽ tìm cách bảo vệ hạ tầng trọng yếu, giám sát thường xuyên, đầu tư cho doanh nghiệp an ninh mạng nhỏ, startup và công nghiệp quốc phòng, đồng thời mở rộng hợp tác quốc tế.",
+        "Ông Lee nói cần ứng phó sớm với tác động AI có thể gây ra cho hệ thống an ninh, và hành động càng sớm càng tốt vì công nghệ phát triển nhanh."
       ],
       "same_event_coverage_ids": [
         "1bd39817456b819943bf",
@@ -237339,7 +237339,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Hàn Quốc lập chiến lược an ninh mạng, dự kiến phát triển AI tự động phát hiện và ứng phó đe dọa",
+      "editorial_headline_vi": "Hàn Quốc sẽ tìm cách dùng AI ứng phó đe dọa mạng, ông Lee yêu cầu kiểm tra cơ sở thuộc 10 lĩnh vực",
       "summary_sources": [
         {
           "id": "outlet",
@@ -237352,24 +237352,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.4,
+        "value": 9.35,
         "answers": {
           "what": 9,
-          "why": 9,
-          "notable": 8,
-          "meaning": 7
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "Lee's rationale is missing: AI's impact on the overall security system calls for a preemptive response, and sooner is better given how fast the technology moves.",
-            "fix": "Add Lee's statement that a preemptive response is needed and should come quickly (outlet:p009, outlet:p010)."
+            "question": "notable",
+            "problem": "'đầu tư cho doanh nghiệp an ninh mạng nhỏ' suggests the government will invest money in small firms. The source says it will invest in cybersecurity experts and technology to strengthen the capabilities of small firms, startups and the defense industry.",
+            "fix": "Say the investment goes to cybersecurity experts and technology, as a way to strengthen small firms, startups and the defense industry (outlet:p007)."
           },
           {
-            "question": "notable",
-            "problem": "Two strategy pillars are missing: investment to strengthen small security firms, startups and the defense industry, and expanded cooperation with like-minded countries.",
-            "fix": "Add one sentence on these measures (outlet:p007)."
+            "question": "meaning",
+            "problem": "The infrastructure goals are thinner than the source: the review of all critical facilities and the aim of fast recovery after attacks are missing, and the partners are not described as like-minded countries.",
+            "fix": "Add that the government will review all critical state facilities, improve their capacity to recover quickly from attacks (outlet:p006), and cooperate with like-minded countries (outlet:p007)."
           }
         ],
         "writer_boats": [
@@ -237377,8 +237377,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e93428ce10342985d26a3ed9a27303459e81117e7917bb5b4560ee72e43ff2e9",
-        "scored_at": "2026-12-11T03:11:28.946761+00:00"
+        "prose_sha256": "81ed4fd750b2a3f41a4ff16995c4efb67ca08020646d43c853370634cbaf898b",
+        "scored_at": "2026-12-11T05:18:25.272071+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -237467,6 +237467,563 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "ed2e37ae0d933af00e6c",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/smbc-mulls-1-billion-srt-to-hedge-asian-infrastructure-ai-risk",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "423ab5f2fedae1ac903c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "7583ae5e685ffe43692a",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/how-voice-ai-grew-up-in-india-in-2026",
+      "key_points": [
+        "AI giọng nói Ấn Độ năm 2026 chuyển từ nhận dạng ngôn ngữ sang đối thoại và xử lý tác vụ, theo Analytics India Magazine; Gnani.ai giới thiệu Inya VoiceOS tại India AI Impact Summit tháng 2. Theo Tracxn được bài viết dẫn lại, vốn cổ phần cho startup AI ngôn ngữ Ấn Độ tăng 17 lần, lên 399 triệu USD qua chín vòng tính đến tháng 10, từ 23 triệu USD năm 2025.",
+        "Analytics India Magazine cho biết dịch vụ số lâu nay chủ yếu dùng tiếng Anh, khiến người quen dùng tiếng địa phương phải đọc hướng dẫn bằng ngôn ngữ khác hoặc nhờ người hỗ trợ. Bài viết nói các mô hình tiếng nói cần nhiều dữ liệu bản địa để hiểu giọng, phương ngữ và cách nói khác nhau.",
+        "Gnani.ai nói Inya VoiceOS hỗ trợ hơn 15 ngôn ngữ Ấn Độ; BHASHINI ra mắt VoicERA, bộ công cụ mã nguồn mở kết hợp nhận dạng, dịch và tạo giọng nói.",
+        "Analytics India Magazine nhận xét thị trường vẫn đang phát triển: báo cáo của Nasscom và Krisp cho thấy 31% tổ chức được khảo sát mới vận hành AI giọng nói ở quy mô hạn chế, còn 13% đã mở rộng qua nhiều hành trình khách hàng. Trong số tổ chức báo cáo kết quả, 61% nói chi phí trên mỗi tương tác đủ điều kiện giảm hơn 20%, theo cùng báo cáo."
+      ],
+      "same_event_coverage_ids": [
+        "3bdce85d820de8be6936"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Voice AI in India",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "AI giọng nói Ấn Độ chuyển sang đối thoại trong năm 2026, vốn startup tăng 17 lần",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/how-voice-ai-grew-up-in-india-in-2026"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.75,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader sees a 17-fold funding surge without knowing that one company, Sarvam, took 87% of it, so the jump looks like it spread across the whole sector.",
+            "fix": "Add that Sarvam AI accounted for 87% of the $399M, while the rest of the ecosystem more than doubled to $54M (outlet:p035)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's main conclusion, that native-language voice is extending access to AI to people previously left out, is not stated outright.",
+            "fix": "State that voice in native languages began extending access to people previously left out of digital services (outlet:p009), with an example such as Odia advisories by phone for farmers or banks speaking to customers in their own language (outlet:p008)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline says 'vốn startup tăng 17 lần', which reads as voice AI startups or startups in general. The figure actually covers Indian-language AI startups.",
+            "fix": "Scope the headline figure to Indian-language AI startups, as the body already does (outlet:p034)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "51ecea5fdb50649ebd15fa6059cc73c7d7623c69dc28b14b0dc13566427be0e4",
+        "scored_at": "2026-12-11T05:12:26.336171+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a6f9ba9d4a15e6b29585",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The company profile chiefly concerns pet-care technology; AI is one component rather than the main subject of a reported AI development.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://technode.com/2026/12/11/petkit-wants-to-be-the-dji-of-pet-tech-by-making-pet-care-smarter-with-hard-to-replicate-technology/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3117d1c779f908144183"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "05cc5248a1205be26cd9",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "387f7f2dabd4fb6f77ac"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia and Microsoft's opposition to open-weight AI rules",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "ff5432ff1ab8b4d6e5cd",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An unsupported social-media allegation with no substantive reporting available in the card.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2a38462929a73fbfa966",
+        "58e08aa6cc839b3467cb"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "34d64d32db789ed05cca",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+      "key_points": [
+        "Theo Reuters được TechNode và Bloomberg dẫn lại, DeepSeek đang nhắm mức định giá khoảng 250 tỷ USD cho kế hoạch chào bán cổ phiếu lần đầu ra công chúng (IPO) tại Thượng Hải.",
+        "TechNode dẫn Reuters và những người thạo tin cho biết DeepSeek đặt mục tiêu nộp hồ sơ trước ngày 6/2.",
+        "SCMP nhận xét nếu đạt được, mức định giá này sẽ cao gần ba lần so với vài tháng trước, giữa lúc cổ phiếu công nghệ Trung Quốc giảm giá trước lo ngại về nhu cầu AI và khả năng tiếp cận chip."
+      ],
+      "same_event_coverage_ids": [
+        "25e5c6256bf78d39ebb0",
+        "2fb212dff4ed2906a6e5",
+        "8d04504bebf476bae141",
+        "e1eb82e98e1a1f04520b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek's reported Shanghai IPO plan",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Reuters: DeepSeek nhắm định giá khoảng 250 tỷ USD cho kế hoạch IPO tại Thượng Hải",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/11/deepseek-reportedly-targets-250-billion-valuation-in-ipo-planned-for-mid-2027/"
+        },
+        {
+          "id": "coverage2",
+          "role": "coverage",
+          "name": "bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.25,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn when or where the shares would list.",
+            "fix": "Add that DeepSeek aims to debut on Shanghai's STAR Market around mid-2027 (outlet:p002, coverage1:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'Khả năng tiếp cận chip' loses the point that others are acting to restrict China's chip access, and the 'defying concerns' framing is gone.",
+            "fix": "Say that tech valuations fell amid demand concerns and moves to curb China's access to AI chips, so the target defies those concerns (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The comparison point is vague.",
+            "fix": "Say the target is nearly three times the valuation set in October (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "99faf95f08fa2ca66739dfc0f5fb7ef6a05faf5a0bbc807e05f2a56befdbe1f3",
+        "scored_at": "2026-12-11T05:10:22.669082+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9d67717fbaabbb562cf7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.16984",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "667f38777d7b3ebc06ab"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Search-Engine Bench",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "53ae18519ce43ab017db",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.16893",
+      "key_points": [
+        "C³-Edit Bench contains 1,300 image-editing tasks across four difficulty tiers.",
+        "The authors report that the top-performing model fully satisfied 41.38% of the benchmark's Extreme tasks."
+      ],
+      "same_event_coverage_ids": [
+        "02e009bc4572765f64dc"
+      ],
+      "split_coverage_ids": [],
+      "subject": "C³-Edit Bench",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "41927271c5ed3c2ffab4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.16321",
+      "key_points": [
+        "Nhóm tác giả cho biết JoyAI-Retail-VL đang phục vụ hàng chục đơn vị kinh doanh và hàng trăm nhóm, xử lý hàng tỷ yêu cầu trên nền tảng dùng chung. Trong JoyAI-Retail-VLBench, bộ bài đo thương mại điện tử do chính nhóm xây dựng, bản 27B đứng đầu xếp hạng tổng thể ở cả chế độ suy luận và không suy luận.",
+        "Theo nhóm tác giả, bán lẻ trực tuyến cần mô hình xử lý cảnh thực tế nhiều nhiễu và hiểu nhu cầu chuyên ngành, trong khi giới hạn về độ trễ và chi phí khiến mô hình hàng trăm tỷ tham số khó dùng ở quy mô lớn. Họ giới thiệu ba bản 27B Dense, 35B-A3B MoE và 4B Dense để cân bằng năng lực chuyên ngành, khả năng tổng quát và hiệu quả.",
+        "Theo nhóm tác giả, JoyAI-Retail-VL đang xử lý hàng tỷ yêu cầu trên nền tảng dùng chung, với phạm vi triển khai ở hàng chục đơn vị kinh doanh và hàng trăm nhóm.",
+        "Nhóm tác giả còn báo cáo cả ba cỡ mô hình vượt các mô hình mã nguồn mở cùng quy mô trên bài đo tổng quát và tác vụ thương mại điện tử sau tinh chỉnh; kết luận so sánh này chỉ dựa trên các phép thử được nêu."
+      ],
+      "same_event_coverage_ids": [
+        "0e38c164136c4d6b2627"
+      ],
+      "split_coverage_ids": [],
+      "subject": "JoyAI-Retail-VL",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo nhóm tác giả, JoyAI-Retail-VL xử lý hàng tỷ yêu cầu, bản 27B dẫn đầu bài đo nội bộ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.16321"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "Paragraph 3 repeats paragraph 1's deployment claim word for word in substance and uses space the method needed.",
+            "fix": "Replace it with how the models were built: a three-level capability-to-task data hierarchy; mid-training, iterative fine-tuning, reinforcement learning and multi-business on-policy distillation; and training adapted to domestic AI accelerators (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader cannot judge how large the in-house benchmark is.",
+            "fix": "Add the benchmark's size: 11 categories, 59 test sets, 13,109 questions (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The roles of the three sizes are not explained.",
+            "fix": "Say the 27B is the flagship and the 4B is built for low-latency, high-concurrency serving (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "7fda12853079e0c441fca46f8474ae7ff0b4a4dcdebe393e66e927d6d8c09b4d",
+        "scored_at": "2026-12-11T05:10:22.669119+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "352262881df0ff7e96c7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.16310",
+      "key_points": [
+        "The authors present SC-dLLM as a method for converting pretrained autoregressive language models to blockwise continuous-state generation.",
+        "Their 7B conversion uses approximately 1.1 billion additional training tokens."
+      ],
+      "same_event_coverage_ids": [
+        "bc26022d84901981eab4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Semi-Continuous Diffusion Language Model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "1c3047b9d4e886e7e6b2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.17346",
+      "key_points": [
+        "Nhóm tác giả báo cáo Code as Pixels dẫn đầu nhóm mã nguồn mở trên sáu trong bảy bộ bài đo (bộ kiểm tra năng lực) tạo ảnh từ chữ trong một lượt, với kết quả tổng thể vượt Qwen-Image và Nano-Banana-Pro.",
+        "Theo nhóm tác giả, câu lệnh bằng ngôn ngữ tự nhiên khó chỉ định chính xác hình chữ, số lượng và tọa độ. Code as Pixels cho một tác nhân viết mã (chương trình xem và sửa điểm ảnh) chỉnh ảnh giữa quá trình tạo ảnh, rồi chỉ xử lý lại vùng đã sửa.",
+        "Theo nhóm tác giả, trong tối đa ba lượt tinh chỉnh, Code as Pixels giúp các mô hình tạo ảnh không được huấn luyện thêm sửa ảnh qua một hoặc nhiều lượt mà không bị trôi lệch, với kết quả vượt Nano-Banana-2 và GPT-Image-2.",
+        "Theo nhóm tác giả, cách tiếp cận này kết hợp mã để kiểm soát chi tiết với mô hình khuếch tán để tạo và sửa ảnh chân thực; các kết quả họ nêu thuộc bài đo tạo ảnh một lượt và thử nghiệm chỉnh sửa trong tối đa ba lượt tinh chỉnh."
+      ],
+      "same_event_coverage_ids": [
+        "1e99d101ebb385d999c2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Code as Pixels",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Code as Pixels dẫn đầu sáu trên bảy bài đo tạo ảnh một lượt trong nhóm mô hình mã nguồn mở",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.17346"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.65,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The test-time compute scaling result is missing.",
+            "fix": "Add that more test-time compute lifts the frozen MiniMax-H3-Image past the proprietary Nano-Banana-3 (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told the framework needs no training at all; this appears only for editing.",
+            "fix": "Say in the method paragraph that Code as Pixels is training-free (p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The case against controlling diffusion in latent space is missing.",
+            "fix": "Add that earlier latent-space steering methods struggle because entangled latent representations are hard to control, so the authors move control into pixel space (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2150508a57513f1a4b4759bba08cac771e79cf718efc58802b5f8e17d65475ff",
+        "scored_at": "2026-12-11T05:10:22.669145+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "0e5d51fc8f87a4309f18",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.17172",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7e2ba70d0b4267a53af6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "PyRUA-Coder 1.0",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
