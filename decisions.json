@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T09:27:39.584031+00:00",
-  "input_generated_at": "2026-12-11T08:46:44Z",
+  "generated_at": "2026-12-11T13:27:03.786578+00:00",
+  "input_generated_at": "2026-12-11T12:46:52Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -238135,10 +238135,10 @@
       "use_original_title": true,
       "source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/#situational-awareness-can-occur-in-pt-models",
       "key_points": [
-        "Trong các phép đánh giá của Anthropic, mô hình được tiền huấn luyện bằng dữ liệu đã lọc vẫn ít xuất hiện lệch hành vi tự phát hơn sau huấn luyện bổ sung, dù khoảng cách thu hẹp. Nhóm mô tả đây là những đầu ra gây hại đôi khi xuất hiện dù lập luận và ngữ cảnh trước đó không gợi đến chúng.",
-        "Nhóm tác giả cho biết các thí nghiệm gợi ý dữ liệu tiền huấn luyện góp phần đáng kể vào hiện tượng lệch hành vi tự phát. Để đo hiện tượng này, nhóm thiết kế bốn phép đánh giá dựa trên những dạng hành vi từng ghi nhận khi triển khai Claude.",
-        "Ở ba phép đánh giá, huấn luyện bổ sung hạ tỷ lệ trung bình của hành vi được thử từ 12% xuống 9% trên những đoạn gợi ý được chọn để khơi hành vi ấy. Nhưng nhóm cho biết mức giảm đó đến từ ba mô hình được huấn luyện riêng cho dạng bài tương tự; ở mười mô hình còn lại, tỷ lệ trung bình không giảm.",
-        "Anthropic khuyến nghị lọc dữ liệu tiền huấn luyện như một cách giảm rủi ro một phần, không phải giải pháp hoàn toàn. Trong các phép đánh giá khác về xu hướng AI tự thực hiện hành động, nhóm không thấy khác biệt ổn định hoặc có ý nghĩa thống kê giữa các mô hình."
+        "Trong bốn phép đánh giá của Anthropic, mô hình tiền huấn luyện trên dữ liệu đã lọc vẫn ít lệch hành vi tự phát hơn sau huấn luyện bổ sung, dù khoảng cách thu hẹp. Nhóm dùng thuật ngữ này cho đầu ra gây hại hiếm gặp, như lệnh làm lộ bí mật, dù ngữ cảnh và lập luận trước đó không gợi đến hành vi ấy.",
+        "Nhóm dự đoán dữ liệu ấy ngày càng quan trọng vì văn bản web chứa ngày càng nhiều nội dung AI viết về và cho AI; họ cũng thấy dấu hiệu vấn đề tăng theo quy mô mô hình.",
+        "Ở ba phép đánh giá còn lại, huấn luyện bổ sung hạ tỷ lệ lệch trung bình từ 12% xuống 9% trên những đoạn mở đầu được chọn để khơi gợi hành vi ấy. Theo nhóm, toàn bộ mức giảm đến từ ba mô hình được huấn luyện riêng với dữ liệu giống phép thử Malicious Commands (lệnh độc hại); ở mười mô hình khác, tỷ lệ trung bình không giảm.",
+        "Anthropic khuyến nghị lọc dữ liệu tiền huấn luyện như biện pháp giảm thiểu một phần và cho biết kết quả nghiên cứu đã góp phần lớn vào việc lập nhóm riêng phụ trách vấn đề này. Nhóm không thấy khác biệt ổn định hoặc đáng kể ở các phép đánh giá khác về xu hướng tìm thưởng, phá hoại và vượt kiểm soát."
       ],
       "same_event_coverage_ids": [
         "1a782458a7c2b1fd0d07"
@@ -238152,7 +238152,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic: lọc dữ liệu tiền huấn luyện giúp giảm lệch hành vi tự phát trong các phép thử",
+      "editorial_headline_vi": "Anthropic: lọc dữ liệu tiền huấn luyện giảm lệch hành vi tự phát sau huấn luyện bổ sung",
       "summary_sources": [
         {
           "id": "outlet",
@@ -238167,34 +238167,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.2,
+        "value": 7.7,
         "answers": {
-          "what": 9,
-          "why": 3,
-          "notable": 8,
-          "meaning": 7
+          "what": 8,
+          "why": 8,
+          "notable": 7,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader never learns why pretraining data is a growing source of misalignment.",
-            "fix": "Add that web corpora increasingly contain AI-written text about and for AI (agent logs, synthetic documents, evaluation material, safety transcripts), and that the problem appears to grow with model scale (p006)."
+            "question": "notable",
+            "problem": "'Ở ba phép đánh giá còn lại' refers back to an evaluation never mentioned, so the reader cannot tell what the 'remaining three' are set against, and misses that post-training does not reliably remove the behavior.",
+            "fix": "First say that standard post-training does not reliably remove the behavior and that Scheming Notes drops to zero in almost every model, then give the 12% to 9% figure for the other three evaluations (p034)."
           },
           {
-            "question": "meaning",
-            "problem": "'Xu hướng AI tự thực hiện hành động' blurs what the other evaluations measured. The text also does not say the comparison is between filtered and unfiltered models, or what the null result implies.",
-            "fix": "Name these as agentic alignment evaluations measuring reward hacking, destructive actions and subverting controls. Say filtering made no consistent difference there, which suggests spontaneous misalignment is specifically tied to pretraining data (p030, p031)."
+            "question": "what",
+            "problem": "The central claim, that pretraining data is a significant contributor to spontaneous misalignment, is only implied through the filtering result.",
+            "fix": "State outright that the researchers found several lines of evidence that pretraining data significantly contributes to spontaneous misalignment (p001, p003)."
           },
           {
             "question": "notable",
-            "problem": "The text omits that Scheming Notes falls to near zero after post-training and that the reduction grows with the amount of high-risk data removed.",
-            "fix": "Mention that Scheming Notes drops to zero in almost every model, and that the more high-risk data is filtered, the lower the rate (p031, p034)."
+            "problem": "The dose-response result is missing: the more high-risk data is removed, the lower the spontaneous misalignment rate.",
+            "fix": "Add that the effect scales with the amount of filtering (p031)."
           },
           {
             "question": "meaning",
-            "problem": "The reader does not learn the practical consequence Anthropic reports.",
-            "fix": "Add that the results were a major reason Anthropic created a dedicated pretraining alignment team to filter pretraining data (p062)."
+            "problem": "The null result on other agentic evaluations is given without the authors' reading of it.",
+            "fix": "Add that the authors take this to mean spontaneous misalignment is linked to pretraining data in ways those evaluations generally are not (p031)."
           }
         ],
         "writer_boats": [
@@ -238202,8 +238202,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e97ac8a95831a6cec0f8826662733e098a5728d332b66b6c25f0a75b2dc50328",
-        "scored_at": "2026-12-11T07:14:40.692823+00:00"
+        "prose_sha256": "c19d5ce32fd28fc8e189a8ae611ca04790da4a112eff89ad512914c205b9c96b",
+        "scored_at": "2026-12-11T13:27:03.768022+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -238687,10 +238687,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.16918",
       "key_points": [
-        "Nhóm tác giả báo cáo MiDiVLA tăng tỷ lệ thành công trung bình trong SimplerEnv và bốn bài thao tác robot Franka khi huấn luyện trước với EgoDex.",
-        "Theo nhóm tác giả, mô hình VLA hiện phụ thuộc vào lượng lớn dữ liệu thao tác do người điều khiển robot từ xa, làm hạn chế khả năng mở rộng. Họ nhận thấy thông tin về hành động nằm ở nhiều mức biểu diễn; MiDiVLA tập trung những thay đổi quan trọng theo thời gian ở mức thô nhất.",
-        "MiDiVLA suy ra hành động từ video Internet không gắn nhãn, dùng chúng làm nhãn tạm khi huấn luyện trước rồi điều chỉnh mô hình bằng dữ liệu robot hạn chế. Các tỷ lệ thành công được báo cáo là tỷ lệ trung bình trong SimplerEnv và bốn bài thao tác Franka, với điều kiện huấn luyện trước bằng EgoDex.",
-        "Nhóm tác giả cho biết MiDiVLA đạt chất lượng biểu diễn trung bình ở mức cạnh tranh trên bài đánh giá LARY, đặc biệt mạnh ở các phần dữ liệu hướng robot; kết quả này vẫn thuộc các bài thử được nêu trong nghiên cứu."
+        "Nhóm tác giả đề xuất MiDiVLA học hành động từ video Internet không gắn nhãn để huấn luyện trước mô hình thị giác, ngôn ngữ và hành động (VLA) cho robot. Sau đó, họ điều chỉnh mô hình bằng dữ liệu robot hạn chế.",
+        "Theo nhóm tác giả, VLA phụ thuộc vào lượng lớn dữ liệu thao tác do người điều khiển robot từ xa, làm hạn chế khả năng mở rộng. Họ chọn mức biểu diễn thô nhất vì đây là mức duy nhất không có đường rò thông tin hành động từ các mức trước; việc nén bớt chi tiết ngoại hình vẫn giữ những thay đổi liên quan đến hành động.",
+        "Khi huấn luyện trước với EgoDex, nhóm tác giả báo cáo tỷ lệ thành công trung bình của MiDiVLA tăng trong bài đánh giá SimplerEnv và trên bốn tác vụ thao tác bằng robot Franka ngoài đời thực.",
+        "Theo nhóm tác giả, hành động suy ra từ video Internet có thể làm nhãn tạm để huấn luyện trước VLA rồi điều chỉnh bằng dữ liệu robot hạn chế. Trên LARY, họ báo cáo chất lượng biểu diễn trung bình ở mức cạnh tranh, với kết quả đặc biệt mạnh ở các phần đánh giá tập trung vào robot."
       ],
       "same_event_coverage_ids": [
         "286b8fc468061f65e36d"
@@ -238704,7 +238704,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "MiDiVLA nâng tỷ lệ thành công trung bình trong SimplerEnv và bài thử Franka khi huấn luyện trước với EgoDex",
+      "editorial_headline_vi": "Với EgoDex, MiDiVLA nâng tỷ lệ thành công trung bình trong bài đánh giá SimplerEnv và bốn bài thử Franka",
       "summary_sources": [
         {
           "id": "outlet",
@@ -238717,24 +238717,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.1,
+        "value": 7.5,
         "answers": {
-          "what": 8,
-          "why": 8,
-          "notable": 5,
-          "meaning": 8
+          "what": 9,
+          "why": 9,
+          "notable": 4,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader learns that success improved but not by how much, even though the headline is built on that gain.",
-            "fix": "Give the figures from outlet:p004: SimplerEnv average success rose from 52.1% to 64.6%, and on the four Franka tasks it rose from 38.7% to 61.7%, both with EgoDex pretraining."
-          },
-          {
-            "question": "why",
-            "problem": "The reader is not told why the coarsest scale was chosen.",
-            "fix": "Add the reason from outlet:p004: the coarsest scale is the only placement with no upstream path for action leakage, and its compression suppresses appearance-specific detail while keeping action-relevant transitions."
+            "problem": "The reader does not see how large the gains are.",
+            "fix": "Give the success rates: 52.1% to 64.6% in SimplerEnv and 38.7% to 61.7% on the four Franka tasks (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -238742,8 +238737,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "fd82bba43fc1fed342eb40f529babc2dc9f8b88fe166e70c1c494a13c6927c4f",
-        "scored_at": "2026-12-11T07:14:40.693883+00:00"
+        "prose_sha256": "160449d280ef6e2dcd1526b9675a4effd1f24048c5e2a16d7b9887ed8c60ce5a",
+        "scored_at": "2026-12-11T13:23:39.479269+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -239018,10 +239013,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-news/instinct-moves-to-signal-telegram-and-rcs-as-meta-restricts-whatsapp-access",
       "key_points": [
-        "Trợ lý AI Instinct đang mở rộng sang các nền tảng nhắn tin khác sau khi Meta công bố hạn chế đối với trợ lý AI bên thứ ba trên WhatsApp. Nhà sáng lập Noah Shinn nói đợt hạn chế sẽ có hiệu lực ngày 14/12, còn Instinct tiếp tục hoạt động trên WhatsApp tại châu Âu, Brazil và Thổ Nhĩ Kỳ.",
-        "Analytics India Magazine cho biết chính sách của Meta ngăn doanh nghiệp dùng WhatsApp Business Platform khi dịch vụ chính của họ là trợ lý AI đa dụng.",
-        "Theo Shinn, người dùng ở các thị trường bị ảnh hưởng có thể dùng Instinct qua Signal, Telegram, RCS (dịch vụ nhắn tin di động nâng cao) hoặc ứng dụng di động riêng. Instinct nói người chuyển khỏi WhatsApp vẫn giữ được thông tin trợ lý đã lưu, tài khoản kết nối và các tác vụ đang thực hiện.",
-        "Chính sách của Meta đang chịu sự xem xét về cạnh tranh: Ủy ban châu Âu đã yêu cầu khôi phục quyền tiếp cận tại Khu vực Kinh tế châu Âu trong lúc cuộc điều tra tiếp tục. Cơ quan cạnh tranh Anh cũng mở điều tra về việc hạn chế trợ lý đối thủ, nhưng chưa kết luận Meta vi phạm luật cạnh tranh."
+        "Instinct mở sang Signal, Telegram, RCS (dịch vụ nhắn tin di động) và ứng dụng riêng sau khi Meta thông báo hạn chế trợ lý AI bên thứ ba trên WhatsApp. Nhà sáng lập Noah Shinn nói đợt hạn chế có hiệu lực ngày 14/12; Instinct vẫn dùng được trên WhatsApp ở châu Âu, Brazil và Thổ Nhĩ Kỳ.",
+        "Theo Analytics India Magazine, chính sách của Meta không cho doanh nghiệp dùng WhatsApp Business Platform nếu dịch vụ chính là trợ lý AI đa dụng (phần mềm hỗ trợ nhiều loại việc); ChatGPT, Microsoft's Copilot và Perplexity cũng bị ảnh hưởng.",
+        "Tại Brazil, cơ quan cạnh tranh đình chỉ hạn chế vào tháng 1 và giữ nguyên biện pháp sau khi Meta kháng cáo vào tháng 3; Thổ Nhĩ Kỳ cũng áp dụng biện pháp tạm thời. Instinct nói người chuyển khỏi WhatsApp vẫn giữ được thông tin trợ lý đã lưu, tài khoản kết nối và tác vụ đang thực hiện.",
+        "Ủy ban châu Âu yêu cầu Meta khôi phục quyền tiếp cận cho trợ lý AI cạnh tranh trong lúc điều tra; cơ quan Anh đang xem liệu Meta hạn chế đối thủ nhưng vẫn cung cấp Meta AI và Muse trên WhatsApp, và chưa kết luận Meta vi phạm luật cạnh tranh. Analytics India Magazine cho biết Muse cũng có thể đặt chuyến đi, gửi email như Instinct, nhưng lưu ý chưa có bằng chứng việc mở rộng Muse trực tiếp gây ra hạn chế mới đối với Instinct."
       ],
       "same_event_coverage_ids": [
         "5cf9c5d75bdd2bd399dc"
@@ -239037,7 +239032,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Instinct chuyển người dùng sang Signal, Telegram và RCS khi Meta hạn chế trợ lý AI trên WhatsApp",
+      "editorial_headline_vi": "Instinct mở sang Signal, Telegram, RCS; vẫn trên WhatsApp ở châu Âu, Brazil, Thổ Nhĩ Kỳ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -239050,29 +239045,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.05,
+        "value": 9.1,
         "answers": {
           "what": 10,
-          "why": 9,
-          "notable": 9,
-          "meaning": 7
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn why Instinct can stay on WhatsApp in Brazil and Turkey.",
-            "fix": "Add that Brazil's competition regulator suspended the restrictions and upheld that in March, and that Turkey introduced interim measures (p016)."
+            "question": "notable",
+            "problem": "'giữ nguyên biện pháp sau khi Meta kháng cáo vào tháng 3' reads as if Meta appealed in March. The source says the regulator upheld the measure in March after Meta's appeal.",
+            "fix": "Write that the regulator upheld the measure in March after Meta appealed (outlet:p016)."
+          },
+          {
+            "question": "notable",
+            "problem": "The EU order is given without its scope: free access, in the European Economic Area.",
+            "fix": "Add 'free access' and 'in the European Economic Area' (outlet:p015)."
           },
           {
             "question": "meaning",
-            "problem": "The competitive context is missing.",
-            "fix": "Mention that Meta launched Muse, which does similar tasks, and that the source says there is no evidence Muse's expansion caused the restrictions (p013-p014)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The UK investigation is described without its focus on Meta's own assistants.",
-            "fix": "Say the CMA is looking at whether Meta restricts rivals while offering its own Meta AI and Muse on WhatsApp, and that it is considering interim measures (p017)."
+            "problem": "The reader does not learn that the UK CMA opened the investigation on Wednesday and is considering interim measures, or that Instinct plans to keep expanding.",
+            "fix": "Add the CMA's interim-measure consideration (outlet:p017) and Instinct's plan to keep expanding (outlet:p018)."
           }
         ],
         "writer_boats": [
@@ -239080,8 +239075,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "f19d475cc19566f5da9231136d4841cdbee56340432c6bedfaf53a7ac97a502b",
-        "scored_at": "2026-12-11T09:12:16.574726+00:00"
+        "prose_sha256": "8f0e7de13e8f3da3c1830d86a00020a0dbd3dff16778525b30a187b15bbd9cce",
+        "scored_at": "2026-12-11T13:23:39.479192+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -239599,10 +239594,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.17132",
       "key_points": [
-        "Nhóm tác giả báo cáo WM4VLA vượt các phương pháp VLA bất đồng bộ được so sánh, cả khi có và không huấn luyện lại, trong mô phỏng Kinetix, Meta-World và bài thử gắp vật trên băng chuyền thật. VLA là mô hình kết hợp hình ảnh và ngôn ngữ để chọn hành động điều khiển robot; WM4VLA dùng hình ảnh dự báo tại thời điểm lệnh sẽ được thực hiện.",
-        "Theo nhóm tác giả, cách tạo lệnh mới trong lúc robot đang thực hiện lệnh trước vẫn dựa vào hình ảnh quan sát đã cũ, khiến lệnh lệch với tình huống lúc được thực hiện. WM4VLA dự báo hình ảnh ở thời điểm đó trước khi VLA lập nhóm lệnh tiếp theo.",
-        "Độ trễ của quy trình tăng tốc WM4VLA giảm từ 4.18 s xuống 31.3 ms trên một GPU NVIDIA RTX 4090 phổ thông, theo nhóm tác giả.",
-        "Theo nhóm tác giả, kết quả vượt các phương pháp bất đồng bộ trong những bài thử mô phỏng và gắp vật trên băng chuyền cho thấy hình ảnh dự báo có tiềm năng hỗ trợ điều khiển robot chính xác theo thời gian thực."
+        "Nhóm tác giả báo cáo WM4VLA vượt các phương pháp VLA bất đồng bộ theo thời gian thực được so sánh trong mô phỏng Kinetix, Meta-World và bài gắp vật chuyển động trên băng chuyền thật, cả khi có và không huấn luyện lại mô hình điều khiển. VLA là mô hình dùng hình ảnh và ngôn ngữ để chọn hành động cho robot.",
+        "Theo nhóm tác giả, cách lập nhóm lệnh mới trong lúc robot thực thi vẫn dùng hình ảnh quan sát đã cũ, làm lệch thời điểm quan sát và thực hiện lệnh. WM4VLA dự báo hình ảnh ở thời điểm thực thi rồi dùng hình ảnh đó để lập nhóm lệnh tiếp theo.",
+        "Mô hình dự báo tính thẳng hình ảnh tại thời điểm cần thiết mà không tạo các khung hình trung gian.",
+        "Nhóm tác giả cho rằng kết quả trong các mô phỏng và bài gắp vật thật cho thấy cách dự báo này khả thi cho điều khiển robot chính xác theo thời gian thực trong những bài thử đó. Họ lưu ý mỗi mili giây dự báo chậm thêm làm kéo dài khoảng thời gian phải dự báo, khiến tốc độ và độ chính xác của dự báo gắn chặt với nhau."
       ],
       "same_event_coverage_ids": [
         "87571603d033de9a5236"
@@ -239616,7 +239611,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "WM4VLA dùng hình ảnh dự báo để cải thiện điều khiển trong mô phỏng và bài thử gắp vật",
+      "editorial_headline_vi": "Nhóm tác giả báo cáo WM4VLA vượt đối chứng trong bài thử robot, giảm độ trễ còn 31,3 ms trên RTX 4090",
       "summary_sources": [
         {
           "id": "outlet",
@@ -239629,29 +239624,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 8.0,
         "answers": {
           "what": 9,
-          "why": 8,
+          "why": 7,
           "notable": 7,
-          "meaning": 8
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader gets the 4.18 s to 31.3 ms figure without learning why speed matters: each millisecond of world-model latency lengthens the forecast horizon, so speed and accuracy are coupled.",
-            "fix": "Add that forecasting runs before VLA inference, so world-model latency directly extends how far ahead the model must predict (outlet:p004)."
+            "problem": "The latency figure appears only in the headline and has no baseline, so the reader cannot see how large the reduction is or what was accelerated.",
+            "fix": "In the body, say that the end-to-end acceleration scheme cuts latency from 4.18 s to 31.3 ms on a single consumer-grade RTX 4090 GPU (p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The root problem the source names, the high inference latency of VLA policies that blocks real-time control, is missing.",
+            "fix": "Open the explanation with the source's framing that VLA inference latency is a major obstacle to real-time robot control, which is why asynchronous chunking is used (p004)."
           },
           {
             "question": "notable",
-            "problem": "One of the two key designs is missing: a horizon-conditioned, action-conditioned world model that forecasts the scheduled-horizon observation directly, without generating intermediate frames.",
-            "fix": "Add one sentence describing the horizon-conditioned world model (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "'có tiềm năng' is weaker than the source's claim that the results demonstrate feasibility.",
-            "fix": "Say the authors state the results show world-model foresight is feasible for high-fidelity real-time control (outlet:p004)."
+            "problem": "The description of the world model leaves out that it learns action-conditioned dynamics.",
+            "fix": "Add that the horizon-conditioned world model learns action-conditioned dynamics before it forecasts the scheduled-horizon observation (p004)."
           }
         ],
         "writer_boats": [
@@ -239659,8 +239654,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "700ecae51be030f58e484a9d9d4d13a23c6a792be7ead3ef55a621be3eb8d9f5",
-        "scored_at": "2026-12-11T09:12:16.574991+00:00"
+        "prose_sha256": "60839b4e77c3f423979de42378010057f98121cb5949ebcbd29196a00121eeb6",
+        "scored_at": "2026-12-11T13:27:03.768084+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -239748,6 +239743,868 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "31310ea10f4dcabfbd22",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/11/2026/ai-assisted-cyberattacks-continue-with-a-us-insurer-and-australian-businesses-targeted",
+      "key_points": [
+        "Theo Semafor, nhiều vụ tấn công mạng làm nổi bật nguy cơ từ hoạt động xâm nhập có AI hỗ trợ ở cả các nền kinh tế giàu và đang phát triển.",
+        "Tại sáu nước, phần lớn là nước nghèo, kẻ tấn công khai thác lỗ hổng trong hệ thống biên giới rồi truy cập lượng lớn dữ liệu người đi lại.",
+        "Kẻ tấn công truy cập lượng lớn dữ liệu người đi lại tại sáu nước, phần lớn là nước nghèo, sau khi khai thác lỗ hổng trong hệ thống biên giới của họ. Tại Australia, các vụ tấn công mạng nhắm vào ít nhất 20 doanh nghiệp lớn và hai cơ quan chính phủ.",
+        "Semafor nhận xét nguy cơ toàn cầu trước mắt từ AI nằm ở các hệ thống bảo mật cũ không theo kịp mối đe dọa, dù viễn cảnh AI đe dọa nhân loại thường thu hút nhiều chú ý hơn."
+      ],
+      "same_event_coverage_ids": [
+        "06d918676e5de93cbcd3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-assisted cyberattacks",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Semafor cảnh báo nguy cơ tấn công mạng có AI hỗ trợ qua các sự cố ở Mỹ, Australia và sáu nước",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/11/2026/ai-assisted-cyberattacks-continue-with-a-us-insurer-and-australian-businesses-targeted"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.9,
+        "answers": {
+          "what": 6,
+          "why": 9,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The US insurer incident is missing from the body even though the headline cites incidents in the US.",
+            "fix": "Add that a US insurer with almost $800 billion in assets under management took systems offline after a security incident, leaving thousands of clients unable to access their retirement plans (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "The border-system breach appears twice (paragraphs 2 and 3), which takes the space the insurer case needed.",
+            "fix": "Delete the duplicated sentence and use the space for the insurer details (outlet:p001)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not get the industry voice on how severe the situation is.",
+            "fix": "Add the cybersecurity firm head's remark: 'We've never seen a threat environment like this before' (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "7cb055a2adad31153ba1ace311a0cd1fe8050230038ed985cbd078584b493b89",
+        "scored_at": "2026-12-11T13:13:18.446804+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f13fb55c3446adb1ac6d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/11/2026/markets-tank-as-ai-fears-spread-with-us-stock-futures-set-for-further-declines",
+      "key_points": [
+        "Theo Semafor, đợt bán tháo cổ phiếu công nghệ kéo thị trường toàn cầu giảm; hợp đồng tương lai cổ phiếu Mỹ có dấu hiệu sẽ giảm tiếp.",
+        "Semafor cho biết thị trường ngày càng lo đà phát triển AI chậm lại sẽ ảnh hưởng rộng tới kinh tế toàn cầu. Nhà đầu tư cũng lo tốc độ và quy mô xây dựng hạ tầng AI, nhất là khả năng chi tiêu lớn không đem lại mức tăng doanh thu đáng kể.",
+        "Theo Semafor, việc mở rộng trung tâm dữ liệu tại Mỹ đang gặp trở ngại: một dự án lớn được Nvidia hậu thuẫn đã tạm dừng xây dựng, còn đa số dự án được đề xuất tại Texas chưa có khách hàng.",
+        "Trong một ghi chú, chuyên gia kinh tế trưởng của Commerzbank cho rằng các tập đoàn điện toán đám mây quy mô lớn nên tăng chi đầu tư chậm hơn mức giới phân tích đang dự báo."
+      ],
+      "same_event_coverage_ids": [
+        "19c6acd66e2cc3a2c60e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Markets and AI infrastructure investment",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cổ phiếu công nghệ kéo thị trường toàn cầu giảm giữa lo ngại đà AI chậm lại",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/11/2026/markets-tank-as-ai-fears-spread-with-us-stock-futures-set-for-further-declines"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.85,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not get the economist's framing that companies are walking a fine line, or the verdict \"less is more\".",
+            "fix": "Add that, according to Commerzbank's chief economist, companies are walking a fine line and spending less is the better choice (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "551eb2b38a82dcf0bab3036be70d28620043bdf4fcd49d862e5c9c38d26bc539",
+        "scored_at": "2026-12-11T13:17:17.123136+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "0c2c70ebe8b6f11ae476",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/ai-trade-now-favors-frontier-models-polar-capital-s-evans-says",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "bdd7d54246073655d7c2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "106bbf73f6bcd3ec3006",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+      "key_points": [
+        "Đề xuất “biết khách hàng của mình” của Mỹ yêu cầu các nền tảng lưu trữ mô hình AI Trung Quốc xác minh người dùng và vấp phản đối từ ngành AI Trung Quốc.",
+        "Theo những người trong ngành được SCMP dẫn lời, yêu cầu này sẽ gây hại cho nhà nghiên cứu và doanh nghiệp mà không ngăn được người có ý đồ xấu.",
+        "Ryan Lee, phụ trách mã nguồn mở tại MiniMax ở Thượng Hải, viết rằng đề xuất sẽ tác động tới sinh viên, nhà nghiên cứu và doanh nghiệp nhỏ tại Mỹ đang dùng mô hình AI công khai trọng số.",
+        "Theo Lee, kiểm tra giấy tờ tùy thân chủ yếu gây khó cho người sử dụng và không ngăn các mô hình mở tiếp tục cải thiện."
+      ],
+      "same_event_coverage_ids": [
+        "199e33902a0c5f3c3376"
+      ],
+      "split_coverage_ids": [],
+      "subject": "US verification proposal for Chinese open models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Ryan Lee"
+        ],
+        "availability": "region_locked:United States",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Đề xuất Mỹ yêu cầu nền tảng lưu trữ mô hình AI Trung Quốc xác minh người dùng vấp phản đối",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.7,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e4a6b2a1f98e1a6d6a2132d5e55bdfdb2ff5362060c220262a1200296a4a46a0",
+        "scored_at": "2026-12-11T13:17:17.123224+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "0e6525780b25591f40c5",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "key_points": [
+        "Representatives Josh Gottheimer and John Moolenaar announced the TRACE Act on December 9.",
+        "The article says the proposal would require platforms hosting covered models and tools to register users."
+      ],
+      "same_event_coverage_ids": [
+        "effa51d2bdf18ff4ff95"
+      ],
+      "split_coverage_ids": [],
+      "subject": "TRACE Act and open AI models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Dario Amodei",
+          "Josh Gottheimer",
+          "John Moolenaar"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "ed537e0868f57f7dc0bb",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The interview primarily concerns broad earnings estimates and market conditions; AI is one factor mentioned.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/earnings-estimates-far-too-high-for-2027-2028-dawson-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "bfb961efde296b2cfe23"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1b87e36717917a9615fc",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported investment talks and IPO concern a data center operator; the supplied story does not establish AI as the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/sify-infinit-in-talks-with-advent-for-investment-ahead-of-400-million-ipo-report",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a81c2663f1aa174b9e1f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c4fcb185db4de5a9091e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/wipro-expands-designit-into-ai-powered-marketing-services",
+      "key_points": [
+        "Wipro mở rộng Designit từ tư vấn thiết kế và trải nghiệm sang chiến lược tiếp thị, xây dựng thương hiệu và vận hành tiếp thị ứng dụng AI. Mảng mở rộng sẽ kết hợp năng lực sáng tạo, thiết kế sản phẩm của Designit với tư vấn, công nghệ của Wipro và dùng bộ nền tảng, dịch vụ AI Wipro Intelligence.",
+        "Srini Pallia, CEO kiêm giám đốc điều hành Wipro, nói hãng muốn biến tiếp thị thành nguồn lợi thế cạnh tranh. Theo ông, việc mở rộng kết hợp năng lực AI và tư vấn của Wipro với thế mạnh sáng tạo của Designit.",
+        "Designit sẽ có hai mảng: tiếp thị và trải nghiệm; thiết kế sản phẩm và dịch vụ. Trong một dự án với IKEA, Designit tham gia sáng kiến Ways to Shop mà IKEA nói hướng tới trải nghiệm mua sắm nhất quán giữa cửa hàng và kênh số.",
+        "Dịch vụ tiếp thị của Designit đã được mở rộng, nhưng Wipro chưa công bố mức đóng góp doanh thu hoặc mục tiêu tài chính của mảng kinh doanh này."
+      ],
+      "same_event_coverage_ids": [
+        "a9bdef548ae40d4520bb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Wipro Designit AI marketing services",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Wipro mở rộng Designit sang dịch vụ tiếp thị ứng dụng AI, chưa công bố mục tiêu doanh thu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/wipro-expands-designit-into-ai-powered-marketing-services"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.8,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not see the industry context for the move.",
+            "fix": "Add that the expansion comes as enterprise software companies bring AI into marketing, for example Adobe developing agent-powered marketing tools (outlet:p010)."
+          },
+          {
+            "question": "what",
+            "problem": "Wipro's wider AI push through partnerships is missing.",
+            "fix": "Mention its collaboration with ServiceNow on agentic AI workflows (outlet:p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The two business lines are named but not described.",
+            "fix": "Briefly list what the marketing and experience line covers (growth strategy, brand, creative, customer experience, digital commerce, martech, AI-powered operations) and say that product and service design keeps its human-centred focus (outlet:p009)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0df190f29cf188fe1ba0c21267513b303239363390f5b0fd11fab78001decd79",
+        "scored_at": "2026-12-11T13:13:18.447205+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9ca85ca8c97524ffe8fa",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-11/china-drafts-ai-rules-barring-humanoid-robots-from-forming-emotional-bonds",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1cb01d7f4f8d13e045d1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0d7c2c6adaea5d870f4a",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/how-ai-could-be-supercharging-global-cyberattacks-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a596ab32d5bf5f51d93b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4408b56aaa0a158eb54a",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The interview centers on Federal Reserve rates and inflation; its reference to the AI trade is secondary.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/fed-to-hike-rates-three-times-in-2027-allianz-cio-says-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6b11d1eab9d29c17d62e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "aad31f59b210ce0dc3d3",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/51-of-indian-business-leaders-expect-ai-returns-within-12-months-accenture",
+      "key_points": [
+        "Khảo sát Pulse of Change của Accenture cho thấy chỉ 19% tổ chức Ấn Độ đã thu được giá trị AI trên diện rộng và bền vững, trong khi 51% lãnh đạo cấp cao kỳ vọng khoản đầu tư AI sinh lợi trong 12 tháng tới. Dù vậy, 77% lãnh đạo cấp cao Ấn Độ được khảo sát dự định tăng đầu tư AI trong 12 tháng tới.",
+        "Khảo sát diễn ra từ tháng 7 đến tháng 8, với 3.000 lãnh đạo cấp cao và 3.000 nhân viên thuộc 19 ngành tại 21 quốc gia, gồm Ấn Độ. Về chi phí, 71% lãnh đạo Ấn Độ nói họ giám sát chi phí vận hành AI chặt hơn một năm trước; 51% đã bắt đầu theo dõi chi phí tính toán và suy luận, còn 42% chủ động quản lý các khoản này.",
+        "Accenture ghi nhận 51% nhân viên Ấn Độ thường xuyên làm việc với tác nhân AI (phần mềm tự thực hiện tác vụ) và 90% báo năng suất cao hơn, nhưng 71% nói công cụ thay đổi quá nhanh để theo kịp.",
+        "Pradeep Prabhala của Accenture nhận xét lãnh đạo Ấn Độ nhìn rõ tiềm năng AI hơn trước, song chỉ 19% nói tổ chức đã đạt giá trị trên diện rộng và bền vững."
+      ],
+      "same_event_coverage_ids": [
+        "b7750de6b8dfcff6f569"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Indian business leaders’ AI investment expectations",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Accenture: Chỉ 19% tổ chức Ấn Độ thấy giá trị AI bền vững, 51% lãnh đạo kỳ vọng sinh lợi",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/51-of-indian-business-leaders-expect-ai-returns-within-12-months-accenture"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses that most leaders (74%) expect AI to contribute more to revenue growth than to cost reduction.",
+            "fix": "Add the 74% figure for revenue growth over cost reduction, noting the view has held for two years (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses that only 26% of leaders plan to retrain existing employees, despite the employee strain the summary reports.",
+            "fix": "Add the 26% retraining figure (outlet:p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c1165358ecd36f9a831a1eadfa8498ba067950f8e14b3871a1f29056f02ea58f",
+        "scored_at": "2026-12-11T13:17:17.123284+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "6015b9cccb4d8a140ac8",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Volkswagen’s chip-design plans are primarily an automotive computing story; AI is one application mentioned.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0955cf19fdac285061f5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b64671cd9e58b8f64b21",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The planned GCC and data center policies chiefly concern regional technology investment; AI is a secondary aspect.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/west-bengal-to-roll-out-gcc-data-centre-policies-soon-says-it-minister",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c66c2334e75a9255868b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3b7e10534d2562b1475e",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/sk-s-chey-says-ai-agents-and-humanoids-will-spur-memory-demand",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "696d60107728086b8a9e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3f8b371da34ba95b070a",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/stocks-slide-reflects-ai-growth-scare-3-minutes-mliv-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "470a73f7f7f6d8bc5ee6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "15192b221ddbcae2e87e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "key_points": [
+        "Chamberlain sửa điều khoản MyQ có hiệu lực ngày 6/1: văn bản mới nói người dùng giữ quyền sở hữu nội dung và việc huấn luyện AI trên video của họ chỉ diễn ra khi họ chọn đồng ý.",
+        "Điều khoản mới cho phép người dùng tắt tính năng tìm kiếm video, mô tả sự kiện và các tính năng AI xử lý video khác bất cứ lúc nào. Với video dùng để cải thiện các tính năng này hoặc huấn luyện mô hình, người dùng có thể chọn tham gia hay rút lại lựa chọn trong ứng dụng myQ.",
+        "Trong ứng dụng myQ, người dùng có thể chọn cho phép Chamberlain dùng một số video để cải thiện tính năng xử lý video bằng AI, kể cả huấn luyện mô hình, rồi rút lại lựa chọn bất cứ lúc nào.",
+        "The Verge lưu ý Chamberlain vẫn ghi quyền lưu trữ, xử lý dữ liệu thiết bị thu được và giữ giấy phép sử dụng dữ liệu không độc quyền, không trả phí bản quyền, có hiệu lực toàn cầu. Tác giả bài viết cũng cho biết điều khoản chưa làm rõ liệu Chamberlain có huấn luyện AI bằng dữ liệu không phải video mà không hỏi người dùng hay không."
+      ],
+      "same_event_coverage_ids": [
+        "eb3bad569955e02c3230"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chamberlain myQ data and AI training terms",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Chamberlain sửa điều khoản MyQ: huấn luyện AI trên video cần người dùng đồng ý, giấy phép dữ liệu vẫn còn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.3,
+        "answers": {
+          "what": 7,
+          "why": 5,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn that the edit followed an outcry over the original terms, or that Chamberlain gave no comment on its intent.",
+            "fix": "Say the change came after backlash to the earlier version and that Chamberlain did not respond to a request for comment (outlet:p001, p002, p017)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn what was removed: a perpetual, irrevocable, freely sublicensable and transferable right to user content.",
+            "fix": "Contrast the old grant with the new non-exclusive license (outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses that the ban on automated third-party access, such as Home Assistant, is unchanged.",
+            "fix": "Add that the automation ban language did not change (outlet:p016)."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraph 1 says users keep ownership without the 'as between you and CG' qualifier the source flags.",
+            "fix": "Note that ownership is stated only as between the user and Chamberlain (outlet:p014)."
+          },
+          {
+            "question": "what",
+            "problem": "Paragraphs 2 and 3 repeat the same opt-in point and use space that the missing context needs.",
+            "fix": "Merge them and use the freed paragraph for the original-terms context (outlet:p008-p009)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0824f0c0f27e730f29a3c23dc09ddd8f3e39768af146afbf3dcdd8e4aa93190f",
+        "scored_at": "2026-12-11T13:13:18.447314+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "fd7e1337d83a4f8a10f8",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/",
+      "key_points": [
+        "Theo Caijing được TechNode dẫn lại, OpenAI đã lập công ty con đầu tiên do mình sở hữu toàn bộ tại Trung Quốc đại lục, đăng ký hoạt động quản lý chuỗi cung ứng, phát triển phần mềm và bán phần cứng.",
+        "Phạm vi kinh doanh đăng ký của công ty còn gồm xuất nhập khẩu, dịch vụ mua sắm, thiết kế công nghiệp và bán sản phẩm điện tử cùng máy móc.",
+        "Aolian (Shanghai) Supply Chain Management được thành lập ngày 12/10 tại khu thương mại tự do Thượng Hải với vốn đăng ký 500.000 nhân dân tệ; chủ sở hữu là OAI International, Inc., thuộc OpenAI Group PBC. Caijing cũng đưa tin OpenAI bắt đầu tiếp cận các doanh nghiệp trong chuỗi cung ứng Apple tại Trung Quốc từ năm 2024 để tìm cơ hội hợp tác phần cứng.",
+        "Theo TechNode, pháp nhân ở Thượng Hải tạo sự hiện diện doanh nghiệp tại địa phương cho các hoạt động đó, trong khi ChatGPT vẫn chưa được cung cấp ở Trung Quốc đại lục."
+      ],
+      "same_event_coverage_ids": [
+        "0225552aa11281175f2c",
+        "0a5baeb9f3414d6221d6",
+        "d9fe22903517c2e27757"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI’s Shanghai subsidiary",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Stephen Anthony Bonovich"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo Caijing, OpenAI lập công ty con đầu tiên tại Trung Quốc đại lục, đăng ký hoạt động chuỗi cung ứng và phần cứng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is not told that the move comes as OpenAI develops consumer hardware.",
+            "fix": "Add that OpenAI is developing consumer hardware and deepening ties with Chinese manufacturers (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader misses that OpenAI's vice president of tax and trade is the entity's legal representative, director and finance chief.",
+            "fix": "Name Stephen Anthony Bonovich and his roles (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "be0947a9ef7fb9077a60ad15f575f70f88e755e86ada629eacb11ffc9e6dc320",
+        "scored_at": "2026-12-11T13:13:18.447361+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "bcdc7d0a0d0fb6c906fa",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The source is a product landing page describing features and inviting use, with no supported announcement or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openface.co/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1432c8eb49baf732f17c",
+        "441d3935d1331c75d7f9"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f94189a05796033254e0",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The interview is chiefly about European naval production and uncrewed vessels; AI is only a descriptor in the available title and teaser.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/europe-s-push-to-mass-produce-ai-enabled-maritime-tech-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3dd0733d7db1c9b24292"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5232e4b68b587092bc7d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://huggingface.co/blog/hf-s3ream",
+      "key_points": [
+        "Hugging Face introduced hf-s3ream to copy data from Amazon S3 into Hugging Face Storage Buckets.",
+        "The open-source tool can be started from a terminal or web page.",
+        "Copies run on HF Jobs, which are billed by the minute.",
+        "The tool is intended for large datasets with many terabytes and hundreds of thousands of files."
+      ],
+      "same_event_coverage_ids": [
+        "e1657e3f77301bbe0a61"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Hugging Face hf-s3ream",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
