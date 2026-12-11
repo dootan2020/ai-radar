@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T05:19:45.459698+00:00",
-  "input_generated_at": "2026-12-11T04:46:45Z",
+  "generated_at": "2026-12-11T07:31:11.810535+00:00",
+  "input_generated_at": "2026-12-11T06:47:00Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -237400,10 +237400,10 @@
       "use_original_title": false,
       "source_url": "https://www.anthropic.com/news/risk-report-updates",
       "key_points": [
-        "Anthropic chuyển đánh giá rủi ro thảm họa từ việc tự động hóa nghiên cứu và phát triển AI từ “thấp” sang “chưa rõ”. Công ty nói chưa thể tự tin gọi rủi ro này là thấp, nhưng gọi là trung bình hoặc cao cũng là quá mức.",
-        "Anthropic cho biết an ninh là lý do chính: theo công ty, chưa nhà phát triển mô hình AI hàng đầu nào đủ sức ngăn những kẻ tấn công tinh vi, nhiều nguồn lực đánh cắp trọng số mô hình hoặc tài sản then chốt khác. Với nguy cơ mô hình lệch mục tiêu, Anthropic vẫn chấm mức “thấp” nhưng cho rằng rủi ro đã tăng từ tháng 8 vì Model 7 mạnh hơn khiến việc đánh giá khó chắc chắn; cập nhật này không bắt nguồn từ sự cố nội bộ.",
-        "Anthropic ghi nhận một số trường hợp mô hình tự phát triển cải tiến từ đầu đến cuối, đủ dùng trực tiếp trong sản xuất, dù việc dùng AI tạo ra toàn bộ mô hình kế nhiệm vẫn chưa được tự động hóa hoàn toàn.",
-        "Anthropic cảnh báo nếu không chủ động điều tiết tốc độ cải thiện năng lực, phát triển AI có thể tăng tốc hơn nữa và kéo theo nhiều loại rủi ro."
+        "Anthropic đổi đánh giá rủi ro thảm họa khi dùng AI huấn luyện mô hình kế nhiệm từ “thấp” sang “chưa rõ”: hãng không còn chắc rủi ro thấp, nhưng thấy gọi “trung bình” hoặc “cao” là quá mức.",
+        "Anthropic nói an ninh là một lý do chính cho mức “chưa rõ” của nghiên cứu AI tự động: hãng cho rằng chưa nhà phát triển mô hình tiên tiến nào đủ sức ngăn kẻ tấn công tinh vi, nhiều nguồn lực đánh cắp thông số mô hình hoặc tài sản quan trọng khác. Với rủi ro lệch mục tiêu, hãng nói Model 7 mạnh hơn khiến đánh giá khó chắc chắn hơn; thay đổi này không dựa trên sự cố nội bộ hay quan sát cụ thể về hành vi lệch mục tiêu.",
+        "Anthropic ghi nhận vài trường hợp mô hình tự tạo cải tiến đủ dùng trực tiếp trong sản xuất, dù hãng chưa tự động hóa hoàn toàn việc xây mô hình kế nhiệm. Hãng hoãn huấn luyện trước mô hình tiên tiến kế tiếp đến tháng 1 để cải thiện bảo mật thông số và khả năng bám mục tiêu; hãng cũng thử chờ 14 ngày trước khi dùng mô hình tiên tiến mới nghiên cứu năng lực, nhưng thời gian chờ này chưa áp dụng cho các mô hình được báo cáo.",
+        "Anthropic nói bằng chứng cho phép nhiều cách nhìn về rủi ro, nên đánh giá mới một phần dựa vào nhận định chủ quan."
       ],
       "same_event_coverage_ids": [
         "499f086d1efd92d36148",
@@ -237418,7 +237418,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic chuyển rủi ro nghiên cứu AI tự động từ “thấp” sang “chưa rõ”, hoãn huấn luyện mô hình kế tiếp",
+      "editorial_headline_vi": "Anthropic đổi rủi ro tự động hóa nghiên cứu AI sang “chưa rõ”, hoãn huấn luyện trước đến tháng 1",
       "summary_sources": [
         {
           "id": "outlet",
@@ -237431,29 +237431,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 7.4,
         "answers": {
-          "what": 8,
+          "what": 7,
           "why": 9,
-          "notable": 9,
+          "notable": 8,
           "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The headline says Anthropic delayed training its next model, but the body never explains it. The reader does not learn the delay is to pretraining, runs until January, may be extended if progress on weight security and alignment is unsatisfactory, and does not cover smaller-scale R&D.",
-            "fix": "Add a paragraph on the pretraining delay until January, its conditions, and the continuing smaller-scale R&D (outlet:p012)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The other mitigations are missing: the trial 14-day wait before using new frontier models for capabilities research, the pre-RL and pre-deployment risk assessments that need the Responsible Scaling Officer's approval, and the restricted clusters protecting model weights.",
-            "fix": "Briefly list these measures (outlet:p013, outlet:p015, outlet:p016)."
-          },
-          {
             "question": "what",
-            "problem": "The reader does not learn that the August misalignment rating of 'low' was a precaution, since the evidence then pointed to 'very low', so the rise is from 'very low' in substance.",
-            "fix": "Mention that in August the evidence suggested 'very low' and 'low' was a precautionary rating (outlet:p003)."
+            "problem": "The reader never learns the misalignment update itself: risk is still rated 'low' but has increased since August, when the evidence suggested 'very low'.",
+            "fix": "State that Anthropic now rates catastrophic misalignment risk 'low' but higher than in August, when the evidence pointed to 'very low' and 'low' was assigned as a precaution (outlet:p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's main stake is missing: without deliberate pacing, AI development could accelerate much further and raise a broad range of risks.",
+            "fix": "Add that Anthropic warns AI development could accelerate much further without deliberate pacing, increasing a broad range of risks (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The mitigations beyond the delay are absent: risk assessments approved by the Responsible Scaling Officer, highly restricted clusters for model weights, and cleanup of RL environments and pretraining data.",
+            "fix": "Add one sentence on the extra safety and security investments (outlet:p015-p017)."
+          },
+          {
+            "question": "notable",
+            "problem": "The delay is presented without its conditions: it may be extended if progress is unsatisfactory, and smaller-scale R&D and post-training continue.",
+            "fix": "Note that Anthropic will delay further if it is not satisfied with its progress, and that smaller-scale R&D, experimental pretraining runs and post-training are not paused (outlet:p012)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 14-day waiting period is presented without the note that it may be revised.",
+            "fix": "Add that the 14-day waiting period is experimental and may be revised (outlet:p013)."
           }
         ],
         "writer_boats": [
@@ -237461,8 +237471,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b1385e99b01f8e3326a6c2c2eb95dc1808125488f2591c5acf34ab2b582542c5",
-        "scored_at": "2026-12-11T03:11:28.946810+00:00"
+        "prose_sha256": "d8404d18a5ad9f13744f19b081f11fb06625f60857cbf7a3d4f463ba8c0e298e",
+        "scored_at": "2026-12-11T07:31:11.778347+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -237503,10 +237513,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-features/how-voice-ai-grew-up-in-india-in-2026",
       "key_points": [
-        "AI giọng nói Ấn Độ năm 2026 chuyển từ nhận dạng ngôn ngữ sang đối thoại và xử lý tác vụ, theo Analytics India Magazine; Gnani.ai giới thiệu Inya VoiceOS tại India AI Impact Summit tháng 2. Theo Tracxn được bài viết dẫn lại, vốn cổ phần cho startup AI ngôn ngữ Ấn Độ tăng 17 lần, lên 399 triệu USD qua chín vòng tính đến tháng 10, từ 23 triệu USD năm 2025.",
-        "Analytics India Magazine cho biết dịch vụ số lâu nay chủ yếu dùng tiếng Anh, khiến người quen dùng tiếng địa phương phải đọc hướng dẫn bằng ngôn ngữ khác hoặc nhờ người hỗ trợ. Bài viết nói các mô hình tiếng nói cần nhiều dữ liệu bản địa để hiểu giọng, phương ngữ và cách nói khác nhau.",
-        "Gnani.ai nói Inya VoiceOS hỗ trợ hơn 15 ngôn ngữ Ấn Độ; BHASHINI ra mắt VoicERA, bộ công cụ mã nguồn mở kết hợp nhận dạng, dịch và tạo giọng nói.",
-        "Analytics India Magazine nhận xét thị trường vẫn đang phát triển: báo cáo của Nasscom và Krisp cho thấy 31% tổ chức được khảo sát mới vận hành AI giọng nói ở quy mô hạn chế, còn 13% đã mở rộng qua nhiều hành trình khách hàng. Trong số tổ chức báo cáo kết quả, 61% nói chi phí trên mỗi tương tác đủ điều kiện giảm hơn 20%, theo cùng báo cáo."
+        "Theo Tracxn, vốn cổ phần cho startup AI ngôn ngữ Ấn Độ tăng 17 lần, lên 399 triệu USD qua chín vòng tính đến tháng 10/2026. Sarvam AI chiếm 87% số vốn đó; phần còn lại đạt 54 triệu USD, hơn gấp đôi.",
+        "Analytics India Magazine cho biết dịch vụ số lâu nay chủ yếu dùng tiếng Anh, khiến người quen tiếng địa phương phải đọc hướng dẫn bằng tiếng khác hoặc nhờ người khác. Bài viết ghi nhận AI giọng nói trong năm 2026 chuyển từ nhận dạng ngôn ngữ sang hiểu hội thoại, phản hồi và hoàn thành việc qua lời nói.",
+        "Bài viết nêu ví dụ nông dân Odisha có thể nhận tư vấn bằng tiếng Odia qua điện thoại; ngân hàng có thể dùng trợ lý tự động nói tiếng của khách hàng. Gnani.ai giới thiệu Inya VoiceOS; theo hãng, mô hình nghe và đáp trực tiếp hỗ trợ hơn 15 ngôn ngữ Ấn Độ, với độ trễ dưới một giây.",
+        "Analytics India Magazine nhận xét tiếng nói bản địa bắt đầu mở rộng khả năng tiếp cận AI cho những người trước đây bị bỏ lại. Bài viết nhận xét thị trường vẫn đang phát triển: báo cáo Nasscom cùng Krisp cho thấy 31% tổ chức được khảo sát mới vận hành AI giọng nói ở quy mô hạn chế, còn 13% đã mở rộng qua nhiều hành trình khách hàng."
       ],
       "same_event_coverage_ids": [
         "3bdce85d820de8be6936"
@@ -237520,7 +237530,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AI giọng nói Ấn Độ chuyển sang đối thoại trong năm 2026, vốn startup tăng 17 lần",
+      "editorial_headline_vi": "Vốn startup AI ngôn ngữ Ấn Độ tăng 17 lần tính đến tháng 10, Sarvam AI chiếm 87%",
       "summary_sources": [
         {
           "id": "outlet",
@@ -237535,29 +237545,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.75,
+        "value": 7.5,
         "answers": {
-          "what": 8,
+          "what": 6,
           "why": 9,
-          "notable": 7,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader sees a 17-fold funding surge without knowing that one company, Sarvam, took 87% of it, so the jump looks like it spread across the whole sector.",
-            "fix": "Add that Sarvam AI accounted for 87% of the $399M, while the rest of the ecosystem more than doubled to $54M (outlet:p035)."
+            "question": "what",
+            "problem": "The headline presents a funding statistic as the story. The source's main subject is how voice AI in 2026 began opening services to regional-language users, with funding as one development among many.",
+            "fix": "Lead the headline and first paragraph with the 2026 shift to native-language voice AI (p007-p010) and keep the 17x funding figure as a supporting detail (p034)."
           },
           {
             "question": "meaning",
-            "problem": "The source's main conclusion, that native-language voice is extending access to AI to people previously left out, is not stated outright.",
-            "fix": "State that voice in native languages began extending access to people previously left out of digital services (outlet:p009), with an example such as Odia advisories by phone for farmers or banks speaking to customers in their own language (outlet:p008)."
+            "problem": "Readers see only the 31%/13% adoption figures. They do not learn that 61% of organisations reporting outcomes cut cost per eligible interaction by more than 20%.",
+            "fix": "Add the 61% figure from the Nasscom-Krisp report (p043)."
           },
           {
-            "question": "what",
-            "problem": "The headline says 'vốn startup tăng 17 lần', which reads as voice AI startups or startups in general. The figure actually covers Indian-language AI startups.",
-            "fix": "Scope the headline figure to Indian-language AI startups, as the body already does (outlet:p034)."
+            "question": "notable",
+            "problem": "The public-infrastructure side is missing entirely: BHASHINI's open-source VoicERA stack and SraVaani's coverage of 65 languages and dialects.",
+            "fix": "Mention VoicERA (p015-p016) or SraVaani's 65 languages (p023) as an example of the expanded language coverage."
           }
         ],
         "writer_boats": [
@@ -237565,8 +237575,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "51ecea5fdb50649ebd15fa6059cc73c7d7623c69dc28b14b0dc13566427be0e4",
-        "scored_at": "2026-12-11T05:12:26.336171+00:00"
+        "prose_sha256": "6ee514efae802a12d423b3ccbfb0c139c41b9bc8a1746ff5d6fe95348454a223",
+        "scored_at": "2026-12-11T07:27:18.016787+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -237658,9 +237668,10 @@
       "use_original_title": false,
       "source_url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
       "key_points": [
-        "Theo Reuters được TechNode và Bloomberg dẫn lại, DeepSeek đang nhắm mức định giá khoảng 250 tỷ USD cho kế hoạch chào bán cổ phiếu lần đầu ra công chúng (IPO) tại Thượng Hải.",
-        "TechNode dẫn Reuters và những người thạo tin cho biết DeepSeek đặt mục tiêu nộp hồ sơ trước ngày 6/2.",
-        "SCMP nhận xét nếu đạt được, mức định giá này sẽ cao gần ba lần so với vài tháng trước, giữa lúc cổ phiếu công nghệ Trung Quốc giảm giá trước lo ngại về nhu cầu AI và khả năng tiếp cận chip."
+        "Theo Reuters được TechNode dẫn lại từ những người thạo tin, DeepSeek đang nhắm mức định giá khoảng 250 tỷ USD cho kế hoạch chào bán cổ phiếu lần đầu tại Thượng Hải.",
+        "DeepSeek dự kiến nộp hồ sơ trước ngày 6/2 và hướng tới niêm yết trên STAR Market của Thượng Hải vào giữa năm 2027.",
+        "Theo SCMP, mức định giá DeepSeek nhắm tới cao gần gấp ba mức tháng 10.",
+        "SCMP nhận xét nếu đạt được, mức định giá ấy sẽ đi ngược những lo ngại về AI, trong lúc định giá các công ty công nghệ niêm yết tại Trung Quốc sụt giảm giữa lo ngại về nhu cầu và các động thái hạn chế nước này tiếp cận chip AI."
       ],
       "same_event_coverage_ids": [
         "25e5c6256bf78d39ebb0",
@@ -237677,7 +237688,7 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Reuters: DeepSeek nhắm định giá khoảng 250 tỷ USD cho kế hoạch IPO tại Thượng Hải",
+      "editorial_headline_vi": "DeepSeek được cho là nhắm định giá 250 tỷ USD, dự kiến lên sàn Thượng Hải giữa năm 2027",
       "summary_sources": [
         {
           "id": "outlet",
@@ -237690,50 +237701,28 @@
           "role": "coverage",
           "name": "technode",
           "url": "https://technode.com/2026/12/11/deepseek-reportedly-targets-250-billion-valuation-in-ipo-planned-for-mid-2027/"
-        },
-        {
-          "id": "coverage2",
-          "role": "coverage",
-          "name": "bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports"
         }
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 9.85,
         "answers": {
-          "what": 8,
+          "what": 10,
           "why": 10,
-          "notable": 8,
-          "meaning": 7
+          "notable": 10,
+          "meaning": 9
         },
         "hard_errors": [],
-        "findings": [
-          {
-            "question": "what",
-            "problem": "The reader does not learn when or where the shares would list.",
-            "fix": "Add that DeepSeek aims to debut on Shanghai's STAR Market around mid-2027 (outlet:p002, coverage1:p002)."
-          },
-          {
-            "question": "meaning",
-            "problem": "'Khả năng tiếp cận chip' loses the point that others are acting to restrict China's chip access, and the 'defying concerns' framing is gone.",
-            "fix": "Say that tech valuations fell amid demand concerns and moves to curb China's access to AI chips, so the target defies those concerns (outlet:p003)."
-          },
-          {
-            "question": "notable",
-            "problem": "The comparison point is vague.",
-            "fix": "Say the target is nearly three times the valuation set in October (outlet:p002)."
-          }
-        ],
+        "findings": [],
         "writer_boats": [
           "codex"
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "99faf95f08fa2ca66739dfc0f5fb7ef6a05faf5a0bbc807e05f2a56befdbe1f3",
-        "scored_at": "2026-12-11T05:10:22.669082+00:00"
+        "prose_sha256": "cf7c5df01d41aca1fecfb9aa6893bba2c2aec69e09c477839be010eed6787e0c",
+        "scored_at": "2026-12-11T07:27:18.016849+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -238024,6 +238013,817 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "c9a3ba3f91fef1c381b1",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261211005900320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "618c3b4eb06c1327e0d9",
+        "f82def6669b0374168b9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Seoul stocks fall amid AI funding fears",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "3c34e94312ca162bf7dd",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The story centers on a preventive healthcare startup; AI-assisted radiology is one component of its screening service.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-startups/after-practo-shashank-nd-wants-to-catch-diseases-before-they-strike",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "de99a7b8b4201e2c89d0"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e67577d071807b3d8210",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/china-warns-of-possible-retaliation-after-nvidia-curbs-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f886c025ac1cd2394599"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ecd1b873a8d97f04ef36",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The source is a satirical narrative, with no reported AI event or substantive analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1a4dfdbfd875db2f1703",
+        "bf4ec79cbb273bfcd607"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c45692b017c93343f3cb",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/minimax-says-new-ai-model-surprisingly-adept-at-cryptography",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0af3ad1e9416bbe39162"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4eeefaf6e7b5dc9968ce",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/#situational-awareness-can-occur-in-pt-models",
+      "key_points": [
+        "Trong các phép đánh giá của Anthropic, mô hình được tiền huấn luyện bằng dữ liệu đã lọc vẫn ít xuất hiện lệch hành vi tự phát hơn sau huấn luyện bổ sung, dù khoảng cách thu hẹp. Nhóm mô tả đây là những đầu ra gây hại đôi khi xuất hiện dù lập luận và ngữ cảnh trước đó không gợi đến chúng.",
+        "Nhóm tác giả cho biết các thí nghiệm gợi ý dữ liệu tiền huấn luyện góp phần đáng kể vào hiện tượng lệch hành vi tự phát. Để đo hiện tượng này, nhóm thiết kế bốn phép đánh giá dựa trên những dạng hành vi từng ghi nhận khi triển khai Claude.",
+        "Ở ba phép đánh giá, huấn luyện bổ sung hạ tỷ lệ trung bình của hành vi được thử từ 12% xuống 9% trên những đoạn gợi ý được chọn để khơi hành vi ấy. Nhưng nhóm cho biết mức giảm đó đến từ ba mô hình được huấn luyện riêng cho dạng bài tương tự; ở mười mô hình còn lại, tỷ lệ trung bình không giảm.",
+        "Anthropic khuyến nghị lọc dữ liệu tiền huấn luyện như một cách giảm rủi ro một phần, không phải giải pháp hoàn toàn. Trong các phép đánh giá khác về xu hướng AI tự thực hiện hành động, nhóm không thấy khác biệt ổn định hoặc có ý nghĩa thống kê giữa các mô hình."
+      ],
+      "same_event_coverage_ids": [
+        "1a782458a7c2b1fd0d07"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Reported Claude reasoning behavior",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic: lọc dữ liệu tiền huấn luyện giúp giảm lệch hành vi tự phát trong các phép thử",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "alignment.anthropic.com",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/#situational-awareness-can-occur-in-pt-models"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.2,
+        "answers": {
+          "what": 9,
+          "why": 3,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader never learns why pretraining data is a growing source of misalignment.",
+            "fix": "Add that web corpora increasingly contain AI-written text about and for AI (agent logs, synthetic documents, evaluation material, safety transcripts), and that the problem appears to grow with model scale (p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'Xu hướng AI tự thực hiện hành động' blurs what the other evaluations measured. The text also does not say the comparison is between filtered and unfiltered models, or what the null result implies.",
+            "fix": "Name these as agentic alignment evaluations measuring reward hacking, destructive actions and subverting controls. Say filtering made no consistent difference there, which suggests spontaneous misalignment is specifically tied to pretraining data (p030, p031)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text omits that Scheming Notes falls to near zero after post-training and that the reduction grows with the amount of high-risk data removed.",
+            "fix": "Mention that Scheming Notes drops to zero in almost every model, and that the more high-risk data is filtered, the lower the rate (p031, p034)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn the practical consequence Anthropic reports.",
+            "fix": "Add that the results were a major reason Anthropic created a dedicated pretraining alignment team to filter pretraining data (p062)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e97ac8a95831a6cec0f8826662733e098a5728d332b66b6c25f0a75b2dc50328",
+        "scored_at": "2026-12-11T07:14:40.692823+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1e948436a89de7babb0b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://sakana.ai/hitachi-sakanaai/",
+      "key_points": [
+        "Sakana AI thông báo đã ký liên minh chiến lược với Hitachi về an ninh mạng và AI chủ quyền, sử dụng các mô hình được phát triển, điều chỉnh và duy trì tại Nhật Bản. Hai bên dự kiến kiểm chứng công nghệ trong môi trường hạ tầng của Hitachi, gồm đường sắt, năng lượng và sản xuất.",
+        "Theo Sakana AI, liên minh hướng tới việc đưa AI vận hành trong thế giới vật lý vào hạ tầng xã hội và công nghiệp một cách an toàn. Hãng dự định kết hợp nền tảng mô hình ngôn ngữ chuyên an ninh Sakana Fugu Cyber với hiểu biết của Hitachi về hệ thống vận hành để cải thiện việc tìm lỗ hổng, phân tích tác động và khắc phục.",
+        "Trước khi áp dụng biện pháp khắc phục lên hệ thống thực, chuyên gia sẽ quyết định cuối cùng sau khi cân nhắc tác động tới hoạt động và thiết bị, theo Sakana AI. Với AI chủ quyền, hãng đang tiền huấn luyện Sakana Sawara từ đầu và dự kiến công bố một mô hình quy mô nhỏ vào mùa xuân 2027.",
+        "David Ha, đồng sáng lập kiêm CEO Sakana AI, cho rằng sự kết hợp này có thể giúp AI bảo vệ hệ thống, đồng thời dùng hiểu biết thu được để làm chính AI an toàn hơn. Các công nghệ vẫn được lên kế hoạch kiểm chứng trong môi trường của Hitachi, còn việc khắc phục trên hệ thống thực sẽ do chuyên gia quyết định."
+      ],
+      "same_event_coverage_ids": [
+        "8d4fef2f21eba8d20342"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Hitachi–Sakana AI strategic alliance",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "David Ha"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Sakana AI và Hitachi liên minh về an ninh mạng và AI chủ quyền, dự kiến thử nghiệm trong hạ tầng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "sakana",
+          "url": "https://sakana.ai/hitachi-sakanaai/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.85,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The plan to feed cyber-defense insights continuously into the guardrails of AI models and agents appears only indirectly, through the CEO quote.",
+            "fix": "State that the partners aim to continuously incorporate cyber-defense insights into the guardrails governing AI models and agents (p013)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1e871123829fec35e6a02464792abafd334fb0a625fa0b508f23c2ccc202c0db",
+        "scored_at": "2026-12-11T07:14:40.693544+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "fd348f5608980253606c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.17232",
+      "key_points": [
+        "Nhóm tác giả báo cáo EfficientStream-0.8B xử lý video trực tiếp trong một giờ trên iPhone 17 Pro với 8% pin. Mô hình lưu ngữ cảnh, ghi mỗi đoạn video một lần và được huấn luyện để trả lời một lần cho mỗi sự kiện.",
+        "Theo nhóm tác giả, các mô hình hiện có gặp khó khi vừa theo kịp camera, vừa nhớ sự kiện cũ, vừa trả lời đúng lúc: dựng lại ngữ cảnh ở mỗi bước chậm hơn thời gian thực, còn chỉ giữ hình gần đây thì quên quá khứ. Họ cũng ghi nhận nhiều mô hình trả lời trước sự kiện cần chờ và tiếp tục trả lời sau đó.",
+        "Trong thử nghiệm trên GPU, tốc độ của EfficientStream-0.8B nhờ lưu ngữ cảnh nhanh gấp 2,6 lần cách dựng lại ngữ cảnh, với độ chính xác tương đương. Khi được hỏi về quá khứ, mô hình có thể lấy lại thông tin đã lưu trên ổ đĩa mà không phải xử lý lại từng hình video.",
+        "Nhóm tác giả cho rằng EfficientStream đạt sự kết hợp tốt hơn giữa độ chính xác và độ trễ trong nhóm mô hình ngôn ngữ xử lý video trực tiếp mà họ đánh giá."
+      ],
+      "same_event_coverage_ids": [
+        "dfb0cd723b3f8e4a2acf"
+      ],
+      "split_coverage_ids": [],
+      "subject": "EfficientStream video model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "EfficientStream xử lý video trực tiếp một giờ trên iPhone 17 Pro, theo nhóm nghiên cứu dùng 8% pin",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.17232"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The text omits the 0.12 s time to first token and the timing-correction result.",
+            "fix": "Add the 0.12 s time to first token on iPhone 17 Pro, and that timing correction raises OVO-Timing F1 by 7.8% (p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn the authors' explanation for early and repeated answers, or how they fixed it.",
+            "fix": "Explain that the authors trace these to training streams that end at the answer; timing correction extends the streams and trains on the model's own rollouts, relabeling its wrong answers (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text drops the code release and slightly changes the claim ('among models they evaluated').",
+            "fix": "Say the authors claim a new accuracy-latency frontier among streaming video LLMs and that code and models will be released (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f4999db85eeb9c594dbf2d5002424ea0816c913be5415153f5de701f21b09f09",
+        "scored_at": "2026-12-11T07:14:40.693623+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f8478abd96768eb94c90",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.16496",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6d904695be4c0a04bc75"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Imago reinforcement-learning recipe",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "f1643eaa306d5c1cc104",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.17335",
+      "key_points": [
+        "The paper presents ReMemSplat, a streaming feed-forward 3D Gaussian Splatting method.",
+        "It retrieves information from earlier chunks to avoid regenerating already reconstructed regions."
+      ],
+      "same_event_coverage_ids": [
+        "db0fabf05a92547ae569"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ReMemSplat 3D reconstruction method",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e252b5e7f9423d8aa324",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.16424",
+      "key_points": [
+        "Nhóm tác giả giới thiệu Casual Exo2Ego, phương pháp tạo video từ góc nhìn người trong cuộc bằng một video quay hoạt động đó từ bên ngoài.",
+        "Theo nhóm tác giả, việc tái hiện cùng hoạt động từ góc nhìn khác đặc biệt khó khi camera ghi hình di chuyển. Phương pháp kết hợp hình dạng cảnh được dựng lại, chuyển động của người và thông tin về camera để hướng dẫn mô hình tạo video.",
+        "Trong đánh giá bằng số liệu trên Ego-Exo4D và Nymeria, nhóm tác giả báo cáo hình ảnh sát thực hơn và chất lượng video tốt hơn các phương pháp hiện có.",
+        "Qua đánh giá định tính trên DAVIS, nhóm tác giả cho rằng phương pháp cũng có tác dụng với video quay thông thường ngoài môi trường kiểm soát."
+      ],
+      "same_event_coverage_ids": [
+        "57f604000e187f387669"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Casual Exo2Ego video generation framework",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Casual Exo2Ego đổi một video quay từ bên ngoài thành góc nhìn người trong cuộc, theo thử nghiệm của nhóm tác giả",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.16424"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.8,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The text omits how the model is trained to handle varied activities and camera motion.",
+            "fix": "Add that the model is trained on real and synthetic data covering recordings from both static and moving cameras, and that the generator it guides is pretrained (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "01502e64096c857d44f6232432ac7395cd54b4847926b368fe24a5c8a88ce8f5",
+        "scored_at": "2026-12-11T07:14:40.693678+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "91d968ec4261e7a84adc",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The release is principally a software-security test collection for tracing vulnerability fixes; AI is not its main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://arxiv.org/abs/2612.16034",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2d2e817c29ebb0b49188"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "7f97e50e596587a96b5f",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.17181",
+      "key_points": [
+        "The paper proposes a unified formulation and taxonomy for 3D coding.",
+        "It catalogs 50 datasets and 71 benchmarks."
+      ],
+      "same_event_coverage_ids": [
+        "8626b22dc73cec98f1dc"
+      ],
+      "split_coverage_ids": [],
+      "subject": "3D coding for generative models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "7a264a6d1856a7805629",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.17345",
+      "key_points": [
+        "VITRO traces refracted rays through a closed container while keeping the container, medium and object separate.",
+        "The paper reports that the extracted object renders alone at 394 frames per second, over 4,000 times faster than the implicit methods it compares against.",
+        "The authors describe a refracted visual hull prior to suppress haze caused by poorly observed directions."
+      ],
+      "same_event_coverage_ids": [
+        "4abcfb604a98b0aaa0cf"
+      ],
+      "split_coverage_ids": [],
+      "subject": "VITRO Gaussian ray tracing for objects in refractive containers",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "65223dd5a16509d1ad3a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.17119",
+      "key_points": [
+        "Theo nhóm tác giả, qua nhiều lượt thử trên SAE (bộ mã hóa thưa giúp tách đặc trưng của mô hình ngôn ngữ) từ các họ mô hình khác nhau, CAFE giảm đáng kể lượng token dùng để giải thích đặc trưng, trong khi chất lượng lời giải thích vẫn cạnh tranh với các tác tử giải thích nhiều vòng hiện có (hệ AI tự thực hiện nhiều bước).",
+        "Theo nhóm tác giả, quá trình sửa giả thuyết có thể tiếp diễn dù các phép thử mới chỉ cải thiện rất ít, làm tiêu tốn nhiều token. CAFE dùng quy tắc dừng khi tiến triển chững lại và thêm bằng chứng TokenChange ở bước kiểm tra cuối.",
+        "Trong các thử nghiệm tách thành phần, quy tắc dừng khi chững lại giảm lượng token so với việc ấn định nhiều vòng lặp hơn; bằng chứng TokenChange bổ sung chủ yếu cải thiện chất lượng lời giải thích.",
+        "Từ các thử nghiệm trên SAE thuộc nhiều họ mô hình, nhóm tác giả đánh giá CAFE đạt sự cân bằng thuận lợi giữa chất lượng giải thích và lượng token tiêu thụ trong quy trình giải thích lặp."
+      ],
+      "same_event_coverage_ids": [
+        "55ed41e62c32461b2b4b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "CAFE framework for explaining sparse autoencoder features",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "CAFE giảm lượng token khi giải thích đặc trưng SAE trong thử nghiệm, chất lượng vẫn cạnh tranh",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.17119"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.65,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d98f3f72d3ef91a26c25f5262dc2c058ac77988e5ca8e1c3ab06a9bf326d3294",
+        "scored_at": "2026-12-11T07:14:40.693816+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1388328d4bcfaf006d43",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.17246",
+      "key_points": [
+        "The paper compares studies of latent knowledge by content, internal carrier, method and supporting evidence.",
+        "It distinguishes behavioral comparisons from probes and targeted interventions when assessing whether a model uses information to reach a decision."
+      ],
+      "same_event_coverage_ids": [
+        "94aede6d4eb15ee01d31"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Latent knowledge in large foundation models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "105fd766962fd0d74086",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.16918",
+      "key_points": [
+        "Nhóm tác giả báo cáo MiDiVLA tăng tỷ lệ thành công trung bình trong SimplerEnv và bốn bài thao tác robot Franka khi huấn luyện trước với EgoDex.",
+        "Theo nhóm tác giả, mô hình VLA hiện phụ thuộc vào lượng lớn dữ liệu thao tác do người điều khiển robot từ xa, làm hạn chế khả năng mở rộng. Họ nhận thấy thông tin về hành động nằm ở nhiều mức biểu diễn; MiDiVLA tập trung những thay đổi quan trọng theo thời gian ở mức thô nhất.",
+        "MiDiVLA suy ra hành động từ video Internet không gắn nhãn, dùng chúng làm nhãn tạm khi huấn luyện trước rồi điều chỉnh mô hình bằng dữ liệu robot hạn chế. Các tỷ lệ thành công được báo cáo là tỷ lệ trung bình trong SimplerEnv và bốn bài thao tác Franka, với điều kiện huấn luyện trước bằng EgoDex.",
+        "Nhóm tác giả cho biết MiDiVLA đạt chất lượng biểu diễn trung bình ở mức cạnh tranh trên bài đánh giá LARY, đặc biệt mạnh ở các phần dữ liệu hướng robot; kết quả này vẫn thuộc các bài thử được nêu trong nghiên cứu."
+      ],
+      "same_event_coverage_ids": [
+        "286b8fc468061f65e36d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MiDiVLA pretraining from unlabeled internet videos",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "MiDiVLA nâng tỷ lệ thành công trung bình trong SimplerEnv và bài thử Franka khi huấn luyện trước với EgoDex",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.16918"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.1,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 5,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader learns that success improved but not by how much, even though the headline is built on that gain.",
+            "fix": "Give the figures from outlet:p004: SimplerEnv average success rose from 52.1% to 64.6%, and on the four Franka tasks it rose from 38.7% to 61.7%, both with EgoDex pretraining."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told why the coarsest scale was chosen.",
+            "fix": "Add the reason from outlet:p004: the coarsest scale is the only placement with no upstream path for action leakage, and its compression suppresses appearance-specific detail while keeping action-relevant transitions."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "fd82bba43fc1fed342eb40f529babc2dc9f8b88fe166e70c1c494a13c6927c4f",
+        "scored_at": "2026-12-11T07:14:40.693883+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "04293fffd82df8a27017",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.17162",
+      "key_points": [
+        "Nhóm tác giả giới thiệu DONK, mô hình cho trò chơi nhiều người tạo đồng thời video từ nhiều góc nhìn và trạng thái của từng thực thể.",
+        "Theo nhóm tác giả, các cách trước hoặc chỉ thể hiện ngầm trạng thái vật lý trong hình ảnh, hoặc dùng mô hình bên ngoài để cập nhật trạng thái tách khỏi việc tạo video. DONK xử lý trạng thái chung và video trong cùng một mạng.",
+        "Khi sửa trạng thái đã tạo, thay đổi xuất hiện ở cả bốn góc nhìn trong thử nghiệm Rocket League bốn người. Nhóm tác giả cũng thử thiết kế này trên Counter-Strike 2 và báo cáo rằng nó áp dụng được cho trò chơi nhiều người thứ hai.",
+        "Theo nhóm tác giả, trên Rocket League bốn người, mô hình một bước của DONK chạy theo thời gian thực và vượt mọi phương pháp được so sánh về chất lượng hình ảnh, khả năng điều khiển và tính nhất quán giữa các góc nhìn."
+      ],
+      "same_event_coverage_ids": [
+        "d7e80e9e1a91cc75685f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DONK multiplayer world model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DONK tạo video nhiều góc nhìn và dẫn đầu các phương pháp được so sánh trên Rocket League bốn người",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.17162"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader misses that DONK also gave the best one-minute rollouts, which shows long-horizon stability.",
+            "fix": "Add from outlet:p004 that DONK gives the best one-minute rollouts among the compared methods."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "66b3b831acbd36e426742ead6aac523ff94650333f71700b387013e2de01b0b9",
+        "scored_at": "2026-12-11T07:14:40.693932+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
