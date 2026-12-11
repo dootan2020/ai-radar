@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T17:22:29.606395+00:00",
-  "input_generated_at": "2026-12-11T16:46:26Z",
+  "generated_at": "2026-12-11T19:19:59.111449+00:00",
+  "input_generated_at": "2026-12-11T18:46:55Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -240848,10 +240848,10 @@
       "use_original_title": false,
       "source_url": "https://huggingface.co/blog/training-swarms-part-2",
       "key_points": [
-        "Trên HiddenBench (bài kiểm tra chấm câu trả lời), Hugging Face cho biết bốn tác nhân AI (chương trình tự giải câu hỏi) dùng bảng chỉ đăng dữ kiện đã vượt cách bỏ phiếu của bốn tác nhân làm độc lập, với cùng giới hạn token tạo ra và cùng manh mối ban đầu.",
-        "Theo nhóm tác giả Hugging Face, phép thử trước thiếu mốc so sánh với một tác nhân có đủ dữ kiện, vì bốn con số được chia cho bốn tác nhân. Lần này, họ so ba cách dùng cùng ngân sách 4.096 token cho một câu hỏi: một tác nhân được cấp toàn bộ, hoặc bốn tác nhân trả lời riêng hay trao đổi rồi bỏ phiếu.",
-        "Trong giao thức chuyển tiếp dữ kiện, độ chính xác đạt 95,9%, cao hơn khoảng 31 điểm phần trăm so với pass@n (tỷ lệ câu hỏi có ít nhất một lượt thử độc lập trả lời đúng), ở chi phí tương đương 6,2 lượt thử độc lập. Với bảng chỉ đăng dữ kiện, phần mềm từ chối thông điệp kèm đề xuất đáp án.",
-        "Theo Hugging Face, kết quả trên HiddenBench cho thấy việc chia sẻ có thể bổ sung dữ kiện hoặc gợi lại manh mối bị bỏ qua, ngay cả khi các tác nhân khởi đầu với cùng manh mối. Ở cùng ngân sách, một tác nhân được cung cấp toàn bộ dữ kiện cũng đạt độ chính xác 94,2%."
+        "Trên HiddenBench (bài kiểm tra bằng câu hỏi), nhóm tác giả bài viết trên Hugging Face ghi nhận bảng chỉ nhận dữ kiện giúp bốn tác nhân AI (các bản sao cùng giải câu hỏi) vượt cách bỏ phiếu độc lập ở cùng giới hạn token tạo ra, kể cả khi cả bốn cùng nhận các manh mối.",
+        "Nhóm tác giả muốn kiểm tra liệu trao đổi có cải thiện câu trả lời hay chỉ tốn thêm tính toán: thử nghiệm trước chia mỗi tác nhân một phần dữ kiện nên thiếu mốc so sánh với một tác nhân. Họ so sánh một tác nhân dùng toàn bộ ngân sách, bốn tác nhân trả lời riêng rồi bỏ phiếu, và bốn tác nhân trao đổi trước khi bỏ phiếu, trên cùng câu hỏi và ngân sách token.",
+        "Với cách chuyển tiếp dữ kiện bị chia, nhóm tác giả ghi nhận độ chính xác 95,9%, cao hơn khoảng 31 điểm phần trăm so với pass@n (tỷ lệ câu hỏi có ít nhất một lượt trả lời độc lập đúng), ở mức token tương đương 6,2 lượt độc lập. Trong cùng phép đối chiếu, một tác nhân được xem toàn bộ dữ kiện ở cùng ngân sách đạt 94,2%.",
+        "Theo nhóm tác giả, kết quả HiddenBench cho thấy chia sẻ dữ kiện có thể bổ sung thông tin còn thiếu hoặc gợi lại manh mối bị bỏ qua; kết quả được nêu cho bốn tác nhân ở cùng giới hạn token tạo ra."
       ],
       "same_event_coverage_ids": [
         "6d1139ff48cd98d497d7"
@@ -240865,7 +240865,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "HiddenBench: bốn tác nhân AI chia sẻ dữ kiện vượt bỏ phiếu độc lập cùng giới hạn token",
+      "editorial_headline_vi": "Trên HiddenBench, bảng chia sẻ dữ kiện giúp bốn tác nhân AI vượt bỏ phiếu độc lập ở cùng giới hạn token",
       "summary_sources": [
         {
           "id": "outlet",
@@ -240880,39 +240880,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.2,
+        "value": 8.4,
         "answers": {
-          "what": 8,
-          "why": 7,
-          "notable": 6,
-          "meaning": 8
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The 95.9% result loses its setting and sits next to the facts-only board, so readers may credit it to that board under shared clues.",
-            "fix": "State that 95.9% came from the fact-forwarding protocol, where agents were told the facts were split and asked to pass along their own evidence (p027). Keep the facts-only board as a separate result (p040, p079)."
-          },
-          {
-            "question": "notable",
-            "problem": "The baseline comparison is missing: an ordinary message board already beat the independent vote.",
-            "fix": "Add that the ordinary blackboard scored 36.9%, beat the independent vote, and spent the equivalent of 8.6 attempts against 6.2 for fact-forwarding (p027)."
-          },
-          {
-            "question": "why",
-            "problem": "The central research question is not stated.",
-            "fix": "Say the series asks whether agent communication improves answers or only spends more compute, so it compares setups at the same token budget (p002, p003, p006)."
+            "problem": "Without the ordinary blackboard's result, the reader may think any message board gives about 96%. The gain came from the fact-forwarding protocol.",
+            "fix": "Add that the ordinary blackboard scored 36.9% while spending 8.6 attempts, beating the independent vote but far below fact-forwarding (p027)."
           },
           {
             "question": "meaning",
-            "problem": "The next step and the open limit are missing.",
-            "fix": "Add that the authors will next test training on successful team conversations (p079). Add that the speed advantage (about 10 minutes against 32 for serial solo) still needs a comparison with parallel independent agents (p045)."
+            "problem": "The reader does not learn what the authors plan to test next.",
+            "fix": "Add that the next step is to test whether training on successful team conversations improves coordination on new tasks (p079)."
           },
           {
-            "question": "what",
-            "problem": "Glossing HiddenBench as 'bài kiểm tra chấm câu trả lời' adds a description the source does not give.",
-            "fix": "Drop the gloss, or describe HiddenBench only as a benchmark used in the post (p027, p028)."
+            "question": "meaning",
+            "problem": "The supporting DocSweep result and the speed comparison are missing.",
+            "fix": "Briefly note that on DocSweep the team beat pass@n at a matched budget (p042), and that the organisation reached serial solo's score in about 10 minutes against 32, with a parallel independent baseline still to be measured (p045)."
           }
         ],
         "writer_boats": [
@@ -240920,8 +240910,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "302cd8e1ba007a36cfbe88aa4cc7813a28884f786eb0ab46e962526035e0b7ce",
-        "scored_at": "2026-12-11T15:07:34.641170+00:00"
+        "prose_sha256": "2a68e32739409d6567db12598db56210357983f08fc0e954f8b3a752cfd63e5d",
+        "scored_at": "2026-12-11T19:17:28.766914+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -241116,10 +241106,10 @@
       "use_original_title": true,
       "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "key_points": [
-        "Karman Industries cho biết đã huy động 320 triệu USD, đạt định giá sau đầu tư 1,6 tỷ USD sau khi chuyển từ nhiệt công nghiệp sang làm mát trung tâm dữ liệu. Interlagos và Riot Ventures dẫn đầu vòng Series B, với Google, Microsoft và Jane Street tham gia.",
-        "TechCrunch cho biết tủ máy chủ ngày càng dày đặc làm việc tản nhiệt khó hơn; tủ Rubin Ultra của Nvidia được đưa tin sẽ tiêu thụ 600 kW khi ra mắt năm tới. Trong làn sóng trung tâm dữ liệu, Karman dùng kinh nghiệm chuyển nhiệt để ra mắt hệ thống HPU trước đó trong năm.",
-        "Hệ thống không dùng nước mà dùng CO2 đưa nhiệt từ GPU ra ngoài; TechCrunch cho biết chất làm lạnh R-134a làm nóng khí quyển gấp 1.430 lần cùng lượng CO2.",
-        "Theo TechCrunch, vốn mới sẽ hỗ trợ xây nhà máy Gigawerx-1 gần Los Angeles, nơi Karman dự kiến sản xuất những thiết bị thương mại đầu tiên vào hè 2027."
+        "Karman Industries cho biết đã huy động 320 triệu USD, đạt định giá sau đầu tư 1,6 tỷ USD sau khi chuyển từ nhiệt công nghiệp sang làm mát trung tâm dữ liệu. Tiền huy động sẽ hỗ trợ xây nhà máy Gigawerx-1 gần Los Angeles, nơi hãng dự kiến sản xuất thiết bị thương mại đầu tiên vào hè 2027.",
+        "Theo TechCrunch, tủ máy chủ ngày càng dày đặc làm việc tản nhiệt khó hơn.",
+        "Karman nói một HPU có thể thay năm máy làm lạnh thông thường và dùng ít điện hơn 10%. Hãng cũng nói thiết bị chiếm ít hơn 80% diện tích so với thiết bị thông thường.",
+        "TechCrunch nhận xét CO2 dùng trong HPU có thể là lợi thế cho nhà phát triển muốn chuẩn hóa thiết kế trung tâm dữ liệu toàn cầu, dù yếu tố môi trường có thể chưa quan trọng tại Mỹ hiện nay. Bài viết nêu CO2 có tác động làm nóng toàn cầu thấp, không bắt lửa và không chứa PFAS."
       ],
       "same_event_coverage_ids": [
         "47ae67e09453778171b9"
@@ -241133,7 +241123,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Karman huy động 320 triệu USD sau khi chuyển sang làm mát trung tâm dữ liệu; hãng nói HPU dùng ít điện hơn 10%",
+      "editorial_headline_vi": "Karman huy động 320 triệu USD; hãng nói một HPU thay được năm máy làm lạnh, dùng ít điện hơn 10%",
       "summary_sources": [
         {
           "id": "outlet",
@@ -241146,34 +241136,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.85,
+        "value": 8.0,
         "answers": {
-          "what": 10,
-          "why": 9,
-          "notable": 5,
-          "meaning": 7
+          "what": 8,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The headline's '10% less power' has no comparison point. A reader cannot tell what the HPU uses less power than.",
-            "fix": "State Karman's claim in full: one HPU, moving 10 MW of heat, can replace five conventional chillers while using 10% less power (outlet:p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader never learns the company's demand claim or the space advantage, which are the clearest evidence of traction and fit for data centers.",
-            "fix": "Add that Karman says it takes up 80% less space than conventional equipment (outlet:p005) and has customer demand for more than 3 GW of HPUs, about 3,000 units (outlet:p010)."
+            "question": "what",
+            "problem": "The reader doesn't learn that this is a Series B, or who invested.",
+            "fix": "Add that Interlagos and Riot Ventures led the Series B, with Google, Microsoft and Jane Street taking part (outlet:p009)."
           },
           {
             "question": "meaning",
-            "problem": "The R-134a figure appears without explaining why it matters. The source's conclusion about CO2 being a possible selling point for global designs is missing.",
-            "fix": "Say that CO2 has low global warming potential, is nonflammable and contains no PFAS. Add that this may not matter in the US today but could be a selling point for developers standardizing designs worldwide (outlet:p007, outlet:p008)."
+            "problem": "The claimed customer demand, which shows how big the market is, is missing.",
+            "fix": "Add that Karman says it has demand for more than 3 GW of HPUs, about 3,000 units (outlet:p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "Key specs are left out.",
+            "fix": "Say the HPU moves 10 MW of heat (outlet:p004) and uses CO2 instead of water as its working fluid (outlet:p006)."
           },
           {
             "question": "why",
-            "problem": "The pivot is described without where Karman started, so the change in direction is thinner than in the source.",
-            "fix": "Mention that Karman launched just over two years ago with a $4M pre-seed round, aiming to replace natural gas in industrial heat with turbomachinery heat pumps, before pivoting (outlet:p002)."
+            "problem": "The reason for the pivot is only implied.",
+            "fix": "State that Karman launched the HPU as the data center boom took hold, using its heat-moving expertise (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -241181,8 +241171,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "bffd01adb9788a787e35492364cb130c2068b686f4ee9e0ad3b8a875b758ff2c",
-        "scored_at": "2026-12-11T17:15:24.225715+00:00"
+        "prose_sha256": "e64dc50bc0415447e30db8ffec12efd9873a689228d22eec59ca14ab8dcf09ee",
+        "scored_at": "2026-12-11T19:17:28.766801+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -241295,10 +241285,10 @@
       "use_original_title": false,
       "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "key_points": [
-        "Google DeepMind cho biết hai mô hình học máy CANOS-PST và CANOS-Switch tìm phương án chuyển dòng điện quanh điểm nghẽn trong vài mili giây ở mô phỏng dựa trên lưới điện thực tế, nhanh hơn phương pháp truyền thống nhiều bậc độ lớn. Hãng thử nghiệm hai mô hình trên dữ liệu tổng hợp mô phỏng lưới truyền tải Mỹ và dữ liệu từ cuộc thi ARPA-E Grid Optimization Competition.",
-        "Theo Google DeepMind, lưới điện có thể đủ điện nhưng thiếu khả năng truyền tải tới nơi cần; một đường dây quá tải cũng có thể đe dọa an toàn toàn lưới. Hãng giải thích rằng các phương pháp chuyển hướng dòng điện thường quá chậm để dùng trong vận hành, nên nhà vận hành thường điều chỉnh sản lượng nhà máy điện vào phút chót.",
-        "Trên mạng tổng hợp tương tự có 15 công tắc, Google DeepMind báo cáo CANOS-Switch giảm 21% mức quá tải, so với 10% của bộ giải xấp xỉ nhanh và 20% của bộ tối ưu chính xác nhưng chậm.",
-        "Google DeepMind lưu ý hai mô hình vẫn cần được chuyên gia đánh giá bằng kiểm thử ngoại tuyến nghiêm ngặt và đối chiếu với hoạt động thực tế trước khi có thể dùng trong phòng điều khiển. Hãng cũng nêu rằng phòng điều khiển thực tế phối hợp nhiều loại thiết bị, trong khi hai mô hình hiện điều khiển riêng máy biến áp dịch pha hoặc công tắc."
+        "Google giới thiệu CANOS-PST và CANOS-Switch, hai mô hình học máy tìm cách điều hướng dòng điện quanh điểm nghẽn trên lưới điện. Trong mô phỏng trên các mạng dựa theo lưới điện thực tế, Google cho biết chúng tìm phương án trong vài mili giây, nhanh hơn phương pháp truyền thống nhiều bậc độ lớn.",
+        "Google giải thích lưới có thể đủ điện nhưng thiếu khả năng truyền tải tới nơi cần; công cụ truyền thống tính phương án chuyển dòng điện quá chậm nên nhà vận hành thường phải điều chỉnh sản lượng phát điện. Google nêu chi phí nghẽn lưới tại Mỹ vượt 17 tỷ USD năm 2025, còn chi phí xử lý tại châu Âu ước đạt 8,9 tỷ euro năm 2024 và người dùng thường phải gánh khoản này.",
+        "Trên mạng tương tự với 15 công tắc, CANOS-Switch giảm 21% mức quá tải, so với 10% của bộ giải xấp xỉ nhanh và 20% của bộ tối ưu chính xác nhưng chậm.",
+        "Google cho rằng tốc độ này có thể giúp xử lý nghẽn hằng ngày mà không tăng chi phí cho người dùng, đồng thời hỗ trợ sàng lọc dự án điện mặt trời và điện gió trong mô phỏng. Google lưu ý hai mô hình hiện điều khiển riêng từng loại thiết bị và phải được chuyên gia kiểm thử ngoại tuyến, đối chiếu với vận hành thực tế trước khi dùng trong phòng điều khiển."
       ],
       "same_event_coverage_ids": [
         "6a090bccd41a2dcf9605"
@@ -241312,7 +241302,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google DeepMind: CANOS-PST giảm 31% tổng mức quá tải đường dây trong mô phỏng lưới điện Mỹ",
+      "editorial_headline_vi": "Google: CANOS-PST giảm 31% tổng mức quá tải đường dây trên lưới tổng hợp, ngang bộ tối ưu truyền thống",
       "summary_sources": [
         {
           "id": "outlet",
@@ -241325,40 +241315,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.4,
+        "value": 9.25,
         "answers": {
-          "what": 8,
-          "why": 8,
-          "notable": 7,
-          "meaning": 6
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "name",
-            "summary_text": "Google DeepMind",
-            "explanation": "The source is published by Google and speaks as 'we' (outlet:p002). It never names Google DeepMind."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The models are credited to Google DeepMind, which the source does not name.",
-            "fix": "Attribute them to Google (outlet:p002)."
+            "question": "notable",
+            "problem": "The body's 'similar network' points to a PST result the body never gives. The reader misses the test network's size and the 2-3 orders of magnitude speedup.",
+            "fix": "Add to the body that on a synthetic network with over a thousand substations, thousands of lines and 29 PSTs, CANOS-PST cut overloads 31%, matching a traditional optimizer 2-3 orders of magnitude faster, and that CANOS-Switch reached similar speedups (outlet:p011)."
           },
           {
             "question": "notable",
-            "problem": "The headline's 31% figure is never explained in the body, and the comparison that gives it meaning is missing.",
-            "fix": "Add that on a synthetic network of over a thousand substations with 29 PSTs, CANOS-PST cut total overloads by 31%, matching a traditional optimizer while running 2–3 orders of magnitude faster (outlet:p011)."
+            "problem": "Where the test data came from is not stated.",
+            "fix": "Say the tests used synthetic datasets modeled on U.S. transmission networks and ARPA-E Grid Optimization Competition data (outlet:p011)."
           },
           {
             "question": "meaning",
-            "problem": "The reader gets only the limits, not what the source says the speed changes.",
-            "fix": "Add that the models could help clear daily bottlenecks without raising consumer costs and help screen new solar and wind projects for congestion (outlet:p015)."
-          },
-          {
-            "question": "why",
-            "problem": "The cost stakes of congestion are missing.",
-            "fix": "Add that US congestion costs exceeded $17 billion in 2025 and European congestion management reached about €8.9 billion in 2024, often borne by consumers (outlet:p004)."
+            "problem": "The short-term benefit leaves out not wasting clean power.",
+            "fix": "Add that the speed could help clear daily bottlenecks without wasting clean power (outlet:p015)."
           }
         ],
         "writer_boats": [
@@ -241366,8 +241345,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b3b7d1019514f7c8e0d52b4e37ed72984401be42d0cdcc7866ba2fa7a48b8b24",
-        "scored_at": "2026-12-11T17:11:59.620797+00:00"
+        "prose_sha256": "d2f4423cb84621d3f3598745699d0799a56082a42fccaaaeae5378e5975db5e0",
+        "scored_at": "2026-12-11T19:17:28.766857+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -241440,10 +241419,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
       "key_points": [
-        "Thượng nghị sĩ Elizabeth Warren, người sắp chủ trì Ủy ban Ngân hàng Thượng viện Mỹ, đề xuất lập cơ quan quản lý AI, cấm mô hình tự cải thiện và chặn phát hành mô hình không đạt chuẩn an toàn của chính phủ.",
-        "Warren nói doanh nghiệp và lãnh đạo phải chịu trách nhiệm dân sự, hình sự nếu mô hình AI của họ gây hại; theo bà, lãnh đạo đưa AI gây nguy hiểm ra sử dụng có thể chịu án tù nếu có người bị thương. Bà cũng cho rằng Mỹ không nên quá cuốn vào cuộc đua AI với Trung Quốc mà bỏ qua lợi ích chung trong việc ngăn tác hại nghiêm trọng từ công nghệ này.",
-        "Trong cuộc phỏng vấn với The Verge, Warren cáo buộc Jensen Huang đã nói dối về việc theo dõi nơi các chip Nvidia đến; Nvidia đáp lại rằng ông đã trình bày việc tuân thủ luật kiểm soát xuất khẩu và các biện pháp an ninh mới. Warren nêu khả năng kiến nghị Bộ Tư pháp xem xét hình sự vụ Huang, nhưng The Verge cho biết lãnh đạo cơ quan này đến nay dường như chưa tin Nvidia có sai phạm tiềm tàng.",
-        "The Verge lưu ý rằng dù ủy ban có kiến nghị xem xét hình sự Huang, Bộ Tư pháp không chắc sẽ hành động. Warren cho rằng việc công khai kết quả giám sát của Quốc hội vẫn có giá trị, ngay cả khi chưa dẫn tới hành động như mong muốn."
+        "Thượng nghị sĩ Elizabeth Warren đề xuất lập cơ quan quản lý AI và chặn phát hành các mô hình không đạt chuẩn an toàn của chính phủ, trong chương trình bà nêu trước khi phe Dân chủ nắm đa số Thượng viện ngày 3/1. Warren cũng ủng hộ cấm mô hình AI có khả năng tự cải thiện và muốn tăng thực thi luật chống độc quyền đối với ngành này.",
+        "Warren cho rằng công ty và lãnh đạo phải chịu trách nhiệm dân sự, hình sự về tác hại do mô hình AI gây ra; bà nói lãnh đạo đưa người khác vào nguy hiểm có thể phải ngồi tù nếu có người bị thương. Trong cuộc phỏng vấn với The Verge, bà đánh giá lời kêu gọi quản lý AI của các lãnh đạo công nghệ hiện có ít sức thuyết phục và nói cùng một bộ quy tắc phải áp dụng cho mọi công ty.",
+        "Bà nói sẽ trao đổi với các thành viên ủy ban về khả năng kiến nghị Bộ Tư pháp điều tra hình sự; The Verge lưu ý lãnh đạo các cơ quan liên quan đến nay dường như chưa tin Nvidia có hành vi sai trái.",
+        "The Verge lưu ý rằng ngay cả nếu ủy ban kiến nghị điều tra hình sự Huang, Bộ Tư pháp cũng không chắc sẽ hành động."
       ],
       "same_event_coverage_ids": [
         "0c72e44dd6e937b30831",
@@ -241461,7 +241440,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Elizabeth Warren đề xuất cấm AI tự cải thiện, bàn khả năng chuyển hồ sơ Jensen Huang",
+      "editorial_headline_vi": "Warren nêu khả năng kiến nghị điều tra hình sự Jensen Huang, đề xuất cấm AI tự cải thiện",
       "summary_sources": [
         {
           "id": "outlet",
@@ -241474,45 +241453,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.2,
+        "value": 6.05,
         "answers": {
           "what": 8,
-          "why": 7,
-          "notable": 7,
-          "meaning": 6
+          "why": 5,
+          "notable": 5,
+          "meaning": 5
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "Nvidia đáp lại rằng ông đã trình bày việc tuân thủ luật kiểm soát xuất khẩu và các biện pháp an ninh mới",
-            "explanation": "The Nvidia statement came from spokesperson John Rizzo after Huang's testimony last week, not in reply to Warren's accusation. The source says Nvidia did not immediately respond to a request for comment on Warren's remarks (outlet:p010)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader is told Nvidia replied to Warren's lying accusation, but it did not.",
-            "fix": "Say Nvidia's statement about export-control compliance followed Huang's testimony last week, and that Nvidia did not immediately respond to Warren's remarks (outlet:p010)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader does not learn that the investigation is continuing or what comes next.",
-            "fix": "Add that Commerce Secretary Lutnick will be questioned next week, that Nvidia board members may be called to testify, and that Warren says the investigation is 'only at the beginning' (outlet:p014)."
+            "question": "why",
+            "problem": "The reader is told of a possible criminal referral of Huang without the basis Warren gives.",
+            "fix": "Add Warren's claim that Huang lied about counting every chip and gave inconsistent testimony to the House and Senate, contradicting his general counsel (outlet:p010, outlet:p012)."
           },
           {
             "question": "notable",
-            "problem": "The basis for a possible referral is thinner than the source gives.",
-            "fix": "Add Warren's claim that the public record shows Huang gave inconsistent testimony to the House and the Senate and contradicted his own general counsel (outlet:p012)."
+            "problem": "Nvidia's side is missing, so the accusation reads as one-sided.",
+            "fix": "Add the statement from Nvidia spokesperson John Rizzo that Huang made clear the company complies with export control laws (outlet:p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Why Warren pursues this and what comes next are missing.",
+            "fix": "Add her view that public oversight builds a record for later accountability, and the plan to question Lutnick and Nvidia board members (outlet:p013, outlet:p014)."
           },
           {
             "question": "what",
-            "problem": "The reader does not know when Warren gains the chair's power or that antitrust is part of her agenda.",
-            "fix": "Say her priorities apply once Democrats take the majority on January 3rd, and add her intent to enforce antitrust law against the AI industry (outlet:p005)."
+            "problem": "Her role as incoming Senate Banking Committee chair, which gives her the power to act, is missing.",
+            "fix": "Identify Warren as incoming chair of the Senate Banking Committee (outlet:p001)."
           },
           {
-            "question": "why",
-            "problem": "The reader misses why Warren rejects tech executives' own calls for regulation.",
-            "fix": "Add that she says tech executives such as Microsoft's Brad Smith have 'low credibility', and that the same rules must apply to everyone, including Anthropic (outlet:p007)."
+            "question": "what",
+            "problem": "The jail-time line is softened from a normative 'should face' to a prediction ('có thể phải').",
+            "fix": "Render it as executives 'nên phải chịu hậu quả nghiêm trọng, kể cả ngồi tù' if someone is hurt (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -241520,8 +241493,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e12a0f6ffc3ab7aab7d1609bf30843e7f2ed9cafb571246380450fc9a0169a74",
-        "scored_at": "2026-12-11T17:11:59.620878+00:00"
+        "prose_sha256": "b05ad0f903b58b93b727df1fdbdc1fb36ba3356ddd5f0f38e13f3f644b1f70c9",
+        "scored_at": "2026-12-11T19:17:28.766889+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -241594,6 +241567,390 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "90d2f1a1b4243ae6f367",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/jim-chanos-warns-that-ai-adjacent-victims-are-coming-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7a4d11fa14743e7898c7"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8f968a7cc0f0dacf0604",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a general markets program covering technology stocks, oil and hiring; AI is only one topic.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-open-interest-12-11-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f763e5d7e8a9ede14652"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d141966b83ddbc8df1a5",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The discussion concerns a possible government equity stake in Nvidia, with no indication that AI is its main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/odd-lots-us-government-got-10-of-intel-is-nvidia-next-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "20fd0798f24c9995d108"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c364e58d94e1f36b7d75",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/opinion-ai-s-unusual-disconnect-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e22067b318d9b16e4451"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1dff474bfb30f1701671",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The linked arXiv item has a September 2025 identifier, and the card supplies no new revision or development for its December 2026 resurfacing.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://arxiv.org/abs/2509.24372",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3bf7b620dec74dc530bf"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "442bc106580c40be1879",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/11/2026/congress-is-trying-to-govern-ai-with-blunt-instruments",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c263793f5dcae00956d2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "US congressional approaches to AI governance",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Ashley Gold",
+          "Josh Gottheimer",
+          "John Moolenaar",
+          "Amjad Masad",
+          "Elizabeth Warren"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "f986328cddc459c91f58",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/11/2026/companies-torn-on-who-takes-the-blame-for-rogue-ai-agents",
+      "key_points": [
+        "In Aravo's survey of 200 senior executives, about a third said risk and compliance leaders own AI risk.",
+        "Nearly a third of the surveyed companies reported an AI-related problem in the past year."
+      ],
+      "same_event_coverage_ids": [
+        "8b05c41cd97bc2bb6f03"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Corporate responsibility for AI agent risks",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "5450c0df1f00af777c67",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "podcast",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/how-worried-should-we-be-about-ai-outsmarting-humans-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "55aed4bc715fd7acae7d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4f933c8173ae9a8d1a68",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+      "key_points": [
+        "METR nhận thấy agent AI (phần mềm AI tự thực hiện nhiệm vụ) tỏ ra có năng lực trong các tình huống đối kháng đơn giản với người và AI; nhóm chỉ xem kết quả trên các mô hình công khai năm 2026 là bằng chứng gợi ý.",
+        "METR cho biết còn ít bằng chứng về cách agent tương tác với con người khi gặp đối thủ và môi trường thay đổi. Trong một bài thử, hai bên tranh quyền kiểm soát dịch vụ Git trên máy chủ biệt lập có lưu lượng giả lập suốt 8–12 giờ; thước đo là tỷ lệ lưu lượng do dịch vụ dưới quyền mỗi bên phục vụ.",
+        "Trong bài thử Git chấm theo tỷ lệ lưu lượng phục vụ dưới quyền kiểm soát của mỗi bên, một chuyên gia an ninh mạng không giành được dịch vụ khi đấu với Opus 5 ở một lượt, còn GPT-5.6 Sol giành được dịch vụ từ Opus 5 ở lượt khác; METR lưu ý thiết lập hơi ưu ái bên giữ quyền từ đầu. Một trường hợp ngược lại cho thấy GPT-5.6 Sol vẫn giữ quyền kiểm soát cuối lượt nhưng đạt điểm lưu lượng rất thấp sau khi không nhận ra người dùng bị chặn đăng nhập hơn sáu giờ.",
+        "METR cho rằng các bài thử đơn giản này chỉ gợi ý về năng lực của agent trong tình huống đối kháng và ngần ngại suy rộng ra môi trường thực, nơi điều kiện có thể khác đáng kể."
+      ],
+      "same_event_coverage_ids": [
+        "ece98952bcafdf7173a5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "METR's adversarial AI agent case studies",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "METR thấy agent AI đối phó được đối thủ trong bài thử đơn giản, nhưng chưa thể suy rộng ra đời thực",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "metr",
+          "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.15,
+        "answers": {
+          "what": 8,
+          "why": 6,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The source's headline finding is missing: agents worked at a pace and volume humans could not track, which favored them in adversarial settings, and in InjectBench humans could not keep up with the worker.",
+            "fix": "Add that agents outpaced humans, who could not track them or tailor their attacks (p015, p018, p068)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told the study is motivated by rogue-deployment and AI takeover scenarios.",
+            "fix": "State that the settings proxy for scenarios where a rogue AI deployment resists human efforts to shut it down (p002, p030)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The caveat's reasons are vague (\"điều kiện có thể khác đáng kể\").",
+            "fix": "Say the settings are more constrained than real ones, models often refused or may have sandbagged, and few runs were collected (p026, p029)."
+          },
+          {
+            "question": "notable",
+            "problem": "\"Một trường hợp ngược lại\" is unclear and drops who blocked the users. The finding that Opus 5.5 beat GPT-5.6 Sol from both sides is also missing.",
+            "fix": "Say that Opus 5, as attacker, gained admin access and blocked all users while the defending GPT-5.6 Sol did not notice for six hours (p042). Add that Opus 5.5 won from either starting side, which suggests the more capable player wins (p032)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "eaf01cb51c5e4692d9c39dd813328ec3a7613625d455b1f669a5c167b2572f29",
+        "scored_at": "2026-12-11T19:08:55.498253+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e81222d1930030d56abf",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The linked source is an OpenAI customer story about Mozilla's use of its product.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1d5549f828ca9da73258"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "94c587d502ac6dc57170",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "key_points": [
+        "Trong thử nghiệm trước khi phát hành trên các lỗi đã vá của bộ máy JavaScript Firefox, khi không có đầy đủ cơ chế bảo vệ của trình duyệt, Anthropic cho biết Claude Mythos Preview tạo được mã khai thác hoạt động ở 72,4% lượt thử, so với dưới 1% của Claude Opus 4.6. Trong bài viết, Anthropic khuyến nghị đội phòng thủ bắt đầu bằng sáu bước có thể thực hiện ngay.",
+        "Theo Anthropic, nhiều vụ xâm nhập có AI hỗ trợ trong mùa thu này dựa vào những điểm yếu mà đội phòng thủ đã có công cụ khắc phục.",
+        "Một bước Anthropic đề xuất là tra tên miền và dải IP trong chỉ mục quét Internet công khai, đối chiếu kết quả với danh mục hệ thống nội bộ rồi tìm người phụ trách những hệ thống chưa có chủ. Hãng cũng khuyên đối chiếu các hệ thống mở ra Internet với danh mục lỗ hổng đã bị khai thác của CISA và xử lý khẩn cấp nếu có mục trùng khớp.",
+        "Anthropic dự báo về lâu dài AI sẽ tạo lợi thế cho bên phòng thủ, song thừa nhận cán cân giữa bên tấn công và phòng thủ vẫn có thể đổi chiều. Theo Anthropic, trở ngại hiện tại là đội phòng thủ phát hiện lỗ hổng nhanh hơn khả năng xác minh, xếp thứ tự ưu tiên và sửa chúng."
+      ],
+      "same_event_coverage_ids": [
+        "e42dc6b6d6d420c5b0d9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI's effect on cyber defenders and attackers",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Michael Moore"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Claude Mythos Preview tạo mã khai thác ở 72,4% lượt thử trên lỗi Firefox đã vá, khi thiếu lớp bảo vệ đầy đủ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "anthropic",
+          "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.25,
+        "answers": {
+          "what": 6,
+          "why": 7,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The headline and lead frame the story as a Mythos benchmark result, but the source is a defender guide whose main content is six steps to take now.",
+            "fix": "Lead with Anthropic's six-step defender guidance and keep the 72.4% figure as supporting context (p004, p018)."
+          },
+          {
+            "question": "what",
+            "problem": "Only two of the six steps reach the reader.",
+            "fix": "Briefly name the others: patch internet-facing systems fastest, use phishing-resistant authentication such as passkeys, remove stale application access, deploy EDR with pre-decided authority, and unify logs for agent analysis (p025–p046)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Vietnamese places the 72.4% Firefox test in \"thử nghiệm trước khi phát hành\". The source ties prerelease testing to the zero-day findings (p006) and describes the Firefox test separately (p007).",
+            "fix": "Describe the 72.4% result as a test on known, since-patched Firefox flaws, without calling it prerelease testing (p007)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn that AI is speeding up attackers, which is why the guidance is urgent.",
+            "fix": "Add that AI lets attackers operate at unprecedented scale, as in the PHP2Shell vulnerability found with AI (p001, p012, p017)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f4c4b648dc230fcb8f28bf35b583b4e2ea5deac83cd10e41af3e82df29d4f5eb",
+        "scored_at": "2026-12-11T19:08:55.498308+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
