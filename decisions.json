@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T11:17:35.876205+00:00",
-  "input_generated_at": "2026-12-12T10:47:07Z",
+  "generated_at": "2026-12-12T13:13:25.216689+00:00",
+  "input_generated_at": "2026-12-12T12:46:54Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -243828,10 +243828,10 @@
       "use_original_title": false,
       "source_url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
       "key_points": [
-        "Tác giả bài viết ghi nhận 119.449 tài khoản đạt ít nhất một sao ở bài đầu tiên của Advent of Code năm nay, so với 175.190 ở cùng thời điểm năm trước và 224.591 vào năm 2024. Advent of Code là chuỗi bài đố lập trình hằng ngày trong tháng 12; mỗi bài có hai sao để người chơi đạt được.",
-        "Tác giả dùng các bản lưu trang thống kê từ Internet Archive vào cùng giờ, cùng ngày mỗi năm, do số người giải bài cũ vẫn tăng theo thời gian.",
-        "Tác giả cũng nêu khả năng các bài giữa mùa năm nay khó hơn, nên mức giảm ở những bài đó chưa tự chứng minh người chơi bỏ cuộc nhiều hơn.",
-        "Tác giả nói trang thống kê không cho biết nguyên nhân sụt giảm, và chính tác giả cũng không xác định được nguyên nhân."
+        "Tác giả ghi nhận số tài khoản đạt ít nhất một sao ở bài đầu Advent of Code 2026 giảm khoảng một phần ba so với năm ngoái và gần một nửa so với năm 2024, khi đối chiếu thống kê vào cùng giờ, cùng ngày. Tại thời điểm kiểm tra, bài đầu có 119.449 tài khoản đạt ít nhất một sao, so với 175.190 của năm ngoái và 224.591 của năm 2024.",
+        "Tác giả so các bản lưu trang thống kê vào cùng giờ, cùng ngày mỗi năm, bởi số người giải bài cũ tiếp tục tăng theo thời gian.",
+        "Theo tác giả, số tài khoản đạt sao ở ba bài đầu giảm từ một phần năm đến một phần ba so với năm trước, còn từ bài ngày 4 giảm 43%–67%; tác giả không loại trừ khả năng các bài giữa mùa năm nay khó hơn. Trên GitHub, tác giả tìm thấy 3.988 kho mã có tên chứa “advent-of-code-2026” được tạo trong mười ngày đầu tháng 12, so với khoảng 7.000 năm 2025 và khoảng 12.000 ở mỗi năm 2022, 2023; kho đã bị xóa không xuất hiện trong kết quả tìm kiếm.",
+        "Tác giả nhận định việc rút xuống 12 bài không thể giải thích toàn bộ mức giảm: năm 2026 giữ định dạng 12 bài của năm 2025 nhưng vẫn giảm thêm khoảng một phần ba."
       ],
       "same_event_coverage_ids": [
         "3c4d32f71735541cf82d",
@@ -243846,7 +243846,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Cùng thời điểm thống kê, số tài khoản đạt sao ngày đầu Advent of Code 2026 tiếp tục giảm",
+      "editorial_headline_vi": "Advent of Code 2026 giảm khoảng một phần ba tài khoản đạt sao bài đầu dù giữ định dạng 12 bài",
       "summary_sources": [
         {
           "id": "outlet",
@@ -243859,39 +243859,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.65,
+        "value": 7.65,
         "answers": {
-          "what": 8,
-          "why": 8,
-          "notable": 5,
-          "meaning": 5
+          "what": 9,
+          "why": 6,
+          "notable": 8,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader misses the key conclusion: 2026 uses the same 12-puzzle format as 2025 and still fell by a third, so the format change does not explain the decline.",
-            "fix": "State that the 2025 drop coincided with the cut to 12 puzzles, but 2026 kept that format and lost another third (outlet:p015, outlet:p037)."
+            "question": "why",
+            "problem": "The reader is not told that the cause is unknown, or which explanations are being discussed.",
+            "fix": "Add that the author says the data cannot show why (p036). Mention the leading hypothesis that AI has made solving the puzzles meaningless, plus the other suggested causes (fewer puzzles, novelty wearing off, job prospects) (p036, p037)."
           },
           {
-            "question": "notable",
-            "problem": "Paragraph 3 gives the hedge without the finding it qualifies.",
-            "fix": "Say that days 1-3 are down by a fifth to a third and days 4 onward by 43-67%, suggesting starters drop off sooner, then add that harder mid-season puzzles cannot be ruled out (outlet:p032)."
+            "question": "meaning",
+            "problem": "The GitHub repo figures are given without their purpose, so the reader cannot tell they rule out a stats-page artefact.",
+            "fix": "Explain that the repo counts fell too, so the drop is not a change in counting, login options or account purges (p034, p035)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The author's conclusion that fewer people start and those who do quit sooner is missing.",
+            "fix": "State the conclusion from p032 alongside the harder-puzzles caveat already included."
           },
           {
             "question": "what",
-            "problem": "The size of the drop is left for the reader to work out.",
-            "fix": "Add that this is about a third down on last year and nearly half down on 2024, and was 32% behind 2025 on all three dates checked (outlet:p011)."
-          },
-          {
-            "question": "why",
-            "problem": "The reader is told only that the cause is unknown, with none of the explanations the source reports.",
-            "fix": "Mention the attributed explanations (Tensorust: AI made solving prove nothing; commenters: lost joy of programming, novelty, job prospects), and that the author ruled out counting or login changes and account purges (outlet:p034-p037)."
-          },
-          {
-            "question": "notable",
-            "problem": "The independent evidence that this is a real drop, not a stats artefact, is missing.",
-            "fix": "Add the GitHub data: 3,988 repos named advent-of-code-2026 in the first ten days, against about 12,000 for 2022 and 2023, 10,600 for 2024 and 7,000 for 2025 (outlet:p034)."
+            "problem": "The checkpoint is vague, and the consistency of the drop is not shown.",
+            "fix": "Say the count was taken 23 hours after day 10, and that the 32% gap appeared on 8, 9 and 11 December alike (p010, p011)."
           }
         ],
         "writer_boats": [
@@ -243899,8 +243894,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7fb787451b1dcd01381581a9a8371b76954cacc1c0c01b5cfb7504b346e616fa",
-        "scored_at": "2026-12-12T11:09:03.934055+00:00"
+        "prose_sha256": "7bf9531112bdc2180d527cd2c415c4a21d347527ad788710ceb044ec43d1f64c",
+        "scored_at": "2026-12-12T13:12:20.377452+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -243922,10 +243917,10 @@
       "use_original_title": false,
       "source_url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
       "key_points": [
-        "Huawei dự báo lượng chip AI Ascend xuất xưởng sẽ tăng gấp mười trong năm năm tới, sau khi vượt một triệu chiếc vào năm 2026.",
-        "Bài viết cho biết Mỹ lần đầu áp lệnh trừng phạt hoạt động điện thoại di động và kinh doanh quốc tế của Huawei trước khi công ty lập kỷ lục doanh thu năm 2020.",
-        "Theo bài phát biểu của Chủ tịch luân phiên Eric Xu Zhijun được đăng trên mạng nội bộ, Huawei đang trên đà đạt doanh thu hơn một nghìn tỷ nhân dân tệ, khoảng 150 tỷ USD, trong năm nay. Huawei ghi nhận doanh thu hơn 880 tỷ nhân dân tệ năm 2025; nếu dự báo năm nay thành hiện thực, công ty sẽ vượt kỷ lục 891 tỷ nhân dân tệ lập năm 2020.",
-        "SCMP nhận xét dự báo về chip Ascend cho thấy vai trò quan trọng của Huawei trong nỗ lực tự chủ công nghệ của Trung Quốc; mức tăng gấp mười vẫn là kỳ vọng của công ty."
+        "Huawei dự báo lượng chip AI Ascend xuất xưởng tăng gấp mười trong năm năm tới, sau khi vượt một triệu chiếc vào năm 2026, bất chấp các biện pháp kiểm soát xuất khẩu của Mỹ.",
+        "Theo SCMP, trong bài phát biểu đăng trên mạng nội bộ Huawei, Chủ tịch luân phiên Eric Xu Zhijun cho biết doanh thu năm nay đang trên đà vượt một nghìn tỷ nhân dân tệ, cao hơn dự báo trước đó; ông nói hãng đã vượt qua những thử thách nghiêm trọng nhất.",
+        "Nếu đạt mức dự kiến, doanh thu năm nay sẽ vượt kỷ lục 891 tỷ nhân dân tệ lập năm 2020; năm 2025, Huawei ghi nhận hơn 880 tỷ nhân dân tệ.",
+        "SCMP nhận định dự báo xuất xưởng chip cho thấy vai trò quan trọng của Huawei trong nỗ lực tự chủ công nghệ của Trung Quốc và thị trường AI đang tăng trưởng của nước này; mức tăng gấp mười vẫn là kỳ vọng của hãng."
       ],
       "same_event_coverage_ids": [
         "ac923ecfcf633363c950"
@@ -243941,7 +243936,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Huawei dự báo lượng chip AI Ascend xuất xưởng tăng gấp mười trong năm năm tới sau mốc một triệu chiếc",
+      "editorial_headline_vi": "Bất chấp kiểm soát xuất khẩu của Mỹ, Huawei dự báo lượng chip AI Ascend xuất xưởng tăng gấp mười",
       "summary_sources": [
         {
           "id": "outlet",
@@ -243954,29 +243949,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 9.25,
         "answers": {
-          "what": 9,
-          "why": 6,
-          "notable": 9,
-          "meaning": 8
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader is not told the growth is projected despite US export controls, which is the headline's framing.",
-            "fix": "Add that the forecast comes despite US export controls (outlet:p001)."
+            "question": "notable",
+            "problem": "The context of the 2020 revenue record is missing.",
+            "fix": "Add that the 891 billion yuan record of 2020 followed the first US sanctions on Huawei's phone and international business (p005)."
           },
           {
-            "question": "why",
-            "problem": "Xu's stated reason for the revenue result is missing, and so is the fact that it beat earlier projections.",
-            "fix": "Say revenue is beating earlier projections after the company 'withstood the most severe tests', per Eric Xu (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The source's point that Huawei is strengthening its role in China's fast-growing AI market is left out.",
-            "fix": "Mention Huawei's growing role in China's fast-growing AI market (outlet:p002)."
+            "question": "notable",
+            "problem": "The reader gets no dollar scale for the revenue figure.",
+            "fix": "Add the source's equivalent of about US$150 billion for 1 trillion yuan (p004)."
           }
         ],
         "writer_boats": [
@@ -243984,8 +243974,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "63dce97843a2acb57cbf4cdb5311dd236a62b3a40e258cea81b7a2c7e517cc6b",
-        "scored_at": "2026-12-12T11:13:17.690838+00:00"
+        "prose_sha256": "71d1f8cc5483b11f71e3fb982501e56cae65dd33d29e3a6f5813c55c20fb350b",
+        "scored_at": "2026-12-12T13:12:20.377506+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -244435,6 +244425,288 @@
         "scorer_provider": "claude-code",
         "prose_sha256": "b01e1904b457b52110311d4e010c8767404eb07f7ab8cb73769ba2c0b699efce",
         "scored_at": "2026-12-12T11:09:03.934264+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e15ad713cf19a0c126b3",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/11/2026/whos-afraid-of-the-big-bad-labs",
+      "key_points": [
+        "The author says data brokers have approached their company to buy data for AI model training.",
+        "The author argues that selling company data could erode a business's long-term advantage."
+      ],
+      "same_event_coverage_ids": [
+        "c3ec7131ca195379e48b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Company data and AI model training",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b72b439dd562c83bc7e5",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/11/2026/the-new-terms-for-data-center-investments",
+      "key_points": [
+        "Theo bài viết trên Semafor, Nscale tạm dừng xây khu trung tâm dữ liệu lớn ở West Virginia cho tới khi chốt được nguồn vốn, dù đã có hợp đồng mua dịch vụ trị giá 45 tỷ USD với Anthropic.",
+        "Nscale chưa chốt được nguồn vốn cho công trình; tác giả bài viết trên Semafor nhận xét việc đã ký hợp đồng với khách hàng không có nghĩa một trung tâm dữ liệu đã có tiền để xây.",
+        "Tháng 8, I Squared lập Saragon, cho doanh nghiệp thuê chỗ đặt thiết bị, điện và hệ thống làm mát tại các cơ sở nhỏ hơn, gần người dùng. Theo tác giả, nhu cầu xử lý yêu cầu AI từ các khách hàng rất lớn sẽ là phần tăng thêm nếu xuất hiện; nếu không, các tòa nhà vẫn có khách hàng và công dụng khác.",
+        "Tác giả cho rằng vẫn có thể đầu tư vào trung tâm dữ liệu, nhưng chỉ theo những điều kiện mình hiểu rõ và tiếp tục kiểm tra quan điểm thận trọng ban đầu."
+      ],
+      "same_event_coverage_ids": [
+        "638503c0600ce297e051"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Economics of AI data-center investment",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nscale tạm dừng dự án trung tâm dữ liệu dù có hợp đồng 45 tỷ USD với Anthropic",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/11/2026/the-new-terms-for-data-center-investments"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.15,
+        "answers": {
+          "what": 6,
+          "why": 6,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "Readers are not told this is an investor's column arguing that their own early refusal to join the data-center rush has been vindicated. The Nscale pause is only the author's example.",
+            "fix": "Open by saying the I Squared author declined to join the AI data-center rush in October last year and argues that the market now shares those doubts, with Nscale as the example (p001, p003)."
+          },
+          {
+            "question": "why",
+            "problem": "The author's reasons for declining are missing, as is the lender pressure behind the pause.",
+            "fix": "Add that demand was unproven, power and turbines were scarce, and the pace of the technology was unclear (p002), and that lenders are asking tougher questions (p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The author's investment tests, and why a single-tenant campus fails them, are absent.",
+            "fix": "Summarize the tests from p004 (decades of cash flow, a reliable counterparty, stable regulation, easy resale) and the point that a single-tenant campus for one chip generation fails several of them."
+          },
+          {
+            "question": "meaning",
+            "problem": "Saragon reads as an unrelated company; it is not identified as the author's firm's own alternative.",
+            "fix": "Say that I Squared, the author's firm, launched Saragon as its 'on our terms' approach to data centers (p005, p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0961b1f36ac7c57a516fe9b6b8978c966934bff8a402737fb23a9f82a1742e56",
+        "scored_at": "2026-12-12T13:04:44.462315+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ad85cd11fc3b4098e7c7",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/11/2026/how-ai-can-fix-not-only-expose-software-weaknesses",
+      "key_points": [
+        "Trong bài bình luận trên Semafor, tác giả cho rằng các tác nhân AI (phần mềm tự thực hiện một số bước công việc) hiện có thể đảm nhận phần đáng kể của quá trình phát triển phần mềm, giúp một số tổ chức có thêm khả năng hiện đại hóa hệ thống cũ.",
+        "Theo tác giả, lỗ hổng ngày nay liên tục thay đổi: mỗi tính năng, thành phần phụ thuộc hoặc kết nối hệ thống mới lại tạo thêm chỗ có thể hỏng. Tác giả cảnh báo người tấn công dùng AI có thể tìm và khai thác điểm yếu nhanh hơn tốc độ con người sửa chúng.",
+        "Tác giả nêu ngân hàng cộng đồng, bệnh viện nông thôn và đơn vị điện lực nhỏ là những nơi chịu mối đe dọa công nghệ tương tự tổ chức lớn nhưng có nguồn lực hạn chế. Tác giả đề xuất sáng kiến cấp quốc gia tập hợp cơ quan công, đơn vị vận hành hạ tầng thiết yếu và ngành công nghệ để xác định các hệ thống có rủi ro cao nhất nếu ngừng hoạt động.",
+        "Tác giả dự đoán bên phòng thủ về sau có thể giành lợi thế nhờ quyền tiếp cận mã nguồn và khả năng thay thế cả hệ thống, nhưng nhấn mạnh kết quả ấy sẽ không tự đến."
+      ],
+      "same_event_coverage_ids": [
+        "7315b13b0d1c3b749094"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI and software vulnerabilities",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả Semafor đề xuất dùng AI sửa phần mềm cũ, đồng thời cảnh báo lỗ hổng liên tục thay đổi",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/11/2026/how-ai-can-fix-not-only-expose-software-weaknesses"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.8,
+        "answers": {
+          "what": 7,
+          "why": 9,
+          "notable": 5,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The concrete evidence of urgency is missing: recent attacks that grounded airlines, took bank accounts offline and unnerved the NSA.",
+            "fix": "Add the recent disruptions described in p002."
+          },
+          {
+            "question": "what",
+            "problem": "The Y2K analogy, which is the column's central frame, is absent.",
+            "fix": "Explain that the author calls this a Y2K moment for software, but harder because there is no fixed date and fixes don't stay fixed (p002–p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The proposal loses its aim of putting AI repair and testing tools within reach of institutions of all sizes, and the call on the tech industry.",
+            "fix": "Add the accessibility goal (p008) and the tech-industry responsibility and 'no countdown clock' close (p009)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1e2b2d7eef7d02055dd25ade0f223cbbf6abc5e34b50f39e04855ecd7813e5f1",
+        "scored_at": "2026-12-12T13:04:44.462367+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a9c456a3b56e835a632b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "key_points": [
+        "Sujal Jaiswar, 23 tuổi, đăng loạt video Desi Batman dài 1–5 phút được tạo bằng AI; mỗi video được đưa tin là tốn 2.500–5.000 rupee để sản xuất. Trong bài đánh giá trên The Verge, tác giả cho rằng loạt video thiếu sự khéo léo và sức hút từ con người vốn khiến phim người hâm mộ tự làm đáng xem.",
+        "Theo tác giả The Verge, Desi Batman gợi dáng vẻ phim người hâm mộ kinh phí thấp, nhưng tạo cảm giác Jaiswar dùng AI để lấy phần hình ảnh mà không trải qua công việc làm một bộ phim như vậy.",
+        "Nhân vật chính là người hùng đeo mặt nạ bảo vệ một ngôi làng Ấn Độ, cưỡi bò lớn và nhận lời cầu cứu qua điện thoại Nokia cũ. Tác giả thấy nhân vật giống Iron Man xuất hiện bên cạnh Desi Batman có vẻ là trò đùa có chủ ý; vì loạt video không có lời thoại, tác giả khó nhận ra trò đùa ấy đóng góp gì cho câu chuyện.",
+        "Tác giả The Verge cho rằng Desi Batman đặt hình thức lên trên nội dung: hình ảnh có phần giống sản phẩm Hollywood, nhưng theo đánh giá của tác giả, điều đó tự nó không làm bộ phim hay."
+      ],
+      "same_event_coverage_ids": [
+        "55e38a68939537511fa2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-generated fan films",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Sujal Jaiswar"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "The Verge nhận xét Desi Batman dùng AI có hình ảnh lạ mắt nhưng thiếu sức hút của phim tự làm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.4,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The Supermen of Malegaon comparison, the critic's main illustration of what the AI series lacks, is missing.",
+            "fix": "Add that the critic contrasts Desi Batman with the Malegaon films, where human creativity and community effort made cheap fan films moving (p009–p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The critic's wider concern about creators choosing AI over genuinely creative work is omitted.",
+            "fix": "Mention the p008 point that people now skip the creative route in favor of 'AI slop machines'."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ccb6eb2693893fa09d2522c3e48e7a26ecc665d4cdf399bc12534d2a56a4af20",
+        "scored_at": "2026-12-12T13:04:44.462395+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
