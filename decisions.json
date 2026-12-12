@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T13:13:25.216689+00:00",
-  "input_generated_at": "2026-12-12T12:46:54Z",
+  "generated_at": "2026-12-12T15:20:02.668618+00:00",
+  "input_generated_at": "2026-12-12T14:46:45Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -243581,10 +243581,10 @@
       "use_original_title": false,
       "source_url": "https://news.ycombinator.com/item?id=50864361",
       "key_points": [
-        "armcat cho biết đã tạo một trò chơi 2D bằng một lệnh duy nhất cho Astra 6.3, không chỉnh sửa yêu cầu sau đó.",
-        "Từ thử nghiệm này, armcat đề xuất cách đánh giá mô hình AI qua việc tạo trò chơi trong thời gian giới hạn, thay cho việc chỉ tối ưu điểm trên các bài kiểm tra quen thuộc.",
-        "Theo armcat, Astra 6.3 mất 15 phút ở mức suy luận cao; trò chơi được tạo bằng mã, không dùng thư viện, tài nguyên có sẵn hay ảnh do AI tạo.",
-        "armcat cho rằng việc tạo trò chơi và video bằng mã đã tiến bộ trong sáu tháng qua, nhưng đây là nhận xét từ một thử nghiệm cá nhân, còn thước đo chất lượng trò chơi mới ở mức đề xuất."
+        "armcat cho biết đã tạo một trò chơi 2D bằng một lệnh duy nhất cho Astra 6.3 trong 15 phút, ở mức suy luận cao và không yêu cầu chỉnh sửa sau đó.",
+        "armcat nói ý tưởng này lấy cảm hứng từ Emberwick của Shikhar, được làm bằng Fable 5.2 và fal MCP trong một ngày. Từ đó, armcat đề xuất dùng việc tạo trò chơi làm phép thử để đánh giá mô hình AI.",
+        "Theo quy tắc armcat đề xuất, mô hình có khoảng 15 phút, chỉ nhận một lệnh và phải tạo trò chơi bằng mã, không dùng tài nguyên có sẵn, thư viện ngoài, kỹ năng bổ sung hay MCP. armcat gợi ý chấm mức độ trò chơi còn cách một tựa game AAA, nhưng chưa đưa ra thước đo cụ thể.",
+        "Một người bình luận trên Hacker News phản biện rằng chất lượng tác phẩm khó so sánh khách quan và khó chấm tự động, nên đề xuất này chưa giải quyết được việc đo kết quả."
       ],
       "same_event_coverage_ids": [
         "ce8a806375f5a9589ba1"
@@ -243601,7 +243601,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Một trò chơi tạo bằng một lệnh trong 15 phút gợi ý cách đánh giá mô hình AI",
+      "editorial_headline_vi": "Tạo trò chơi bằng một lệnh trong 15 phút, armcat đề xuất phép thử mới cho mô hình AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -243614,24 +243614,40 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 7.05,
         "answers": {
           "what": 9,
-          "why": 8,
-          "notable": 7,
-          "meaning": 8
+          "why": 3,
+          "notable": 8,
+          "meaning": 6
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "cause",
+            "summary_text": "Từ đó, armcat đề xuất dùng việc tạo trò chơi làm phép thử để đánh giá mô hình AI.",
+            "explanation": "p004 says only the game was inspired by Shikhar's Emberwick. The benchmark idea is linked to Simon Willison's pelican tests, and its stated aim is to avoid benchmaxxing, not something derived from Emberwick."
+          }
+        ],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader does not learn the proposed benchmark rules or the suggested metric, which are the heart of the proposal.",
-            "fix": "List the key rules (fixed time budget, procedural only, single shot, no external libraries, skills or MCPs) and the example metric 'how far off from a AAA title it is' (outlet:p004)."
+            "question": "why",
+            "problem": "The reader does not learn the purpose of the proposed benchmark, and is led to think it grew out of Emberwick.",
+            "fix": "Say armcat proposes it as a way to benchmark models while avoiding benchmaxxing, following Simon Willison's pelican tests. Keep Emberwick as the game's inspiration only (p004)."
           },
           {
-            "question": "why",
-            "problem": "The inspiration and comparison point are missing.",
-            "fix": "Mention that armcat was inspired by Shikhar's Emberwick, which took Fable 5.2 plus fal MCP and one day (outlet:p004)."
+            "question": "meaning",
+            "problem": "armcat's conclusion about how fast procedural generation has advanced is missing.",
+            "fix": "Add that armcat thinks procedural generation of games and videos has come a long way in the past six months (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The game being purely procedural pixel art with no imagegen assets is blurred, as is the exception that allows testing tools.",
+            "fix": "Mention the procedural pixel-art game, the ban on imagegen, and that testing tools fixed in advance are allowed (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The commenter's objection is softened from 'impossible to automate' to 'hard to score automatically'.",
+            "fix": "Keep the commenter's wording that such outputs are impossible to assess automatically and hard to compare (p005)."
           }
         ],
         "writer_boats": [
@@ -243639,8 +243655,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "5c70239803368332c5c0dc8d0e5fdc30a1c050328de10caf452cc825040a5007",
-        "scored_at": "2026-12-12T11:09:03.933931+00:00"
+        "prose_sha256": "26ffbf53bdf8bbcf0837253e2babe92770c60f7d72c6d5619797df53376a4a8e",
+        "scored_at": "2026-12-12T15:16:13.860928+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -243662,10 +243678,10 @@
       "use_original_title": false,
       "source_url": "https://www.scmp.com/tech/big-tech/article/3377834/ant-group-boost-frontier-ai-investments-hong-kong-city-hosts-robotics-challenge",
       "key_points": [
-        "Ông Eric Jing, Chủ tịch Ant Group, cam kết tăng đầu tư chiến lược vào AI tiên tiến tại Hong Kong. Công ty đưa ra cam kết khi đồng tổ chức một cuộc thi robot ngoài trời tại thành phố.",
-        "Jing nói Hong Kong từ lâu giữ vai trò quan trọng với tăng trưởng toàn cầu của Ant Group và công ty sẽ tận dụng các lợi thế của thành phố.",
-        "Ông đưa ra cam kết tại chung kết ATEC2026, cuộc thi do Ant Group cùng năm trường đại học hàng đầu Trung Quốc sáng lập.",
-        "Theo Jing, Ant Group sẽ tham gia sâu hơn vào nghiên cứu AI nền tảng và ứng dụng thực tế tại Hong Kong; bài báo ghi nhận đây là cam kết đầu tư, chưa nêu khoản vốn đã rót."
+        "Eric Jing, chủ tịch Ant Group, cam kết tăng đầu tư chiến lược vào lĩnh vực AI tiên tiến tại Hong Kong. Công ty đồng tổ chức một cuộc thi robot ngoài trời tại thành phố này.",
+        "Theo SCMP, Ant Group muốn tận dụng hệ thống tài chính và hệ sinh thái đổi mới của Hong Kong. Jing nói thành phố từ lâu là điểm tựa quan trọng cho tăng trưởng toàn cầu của công ty.",
+        "Jing đưa ra cam kết tại chung kết ATEC2026, cuộc thi do Ant Group và năm trường đại học hàng đầu Trung Quốc cùng sáng lập.",
+        "Theo Jing, Ant Group sẽ tham gia sâu hơn vào nghiên cứu AI nền tảng và ứng dụng thực tế tại Hong Kong; đây là kế hoạch ông nêu ra, chưa phải kết quả đầu tư được bài báo ghi nhận."
       ],
       "same_event_coverage_ids": [
         "33b50a0950498ee7c3c4"
@@ -243681,7 +243697,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Chủ tịch Ant Group cam kết tăng đầu tư vào AI tiên tiến tại Hong Kong ở chung kết ATEC2026",
+      "editorial_headline_vi": "Chủ tịch Ant Group cam kết tăng đầu tư AI tại Hong Kong trong chung kết cuộc thi robot ATEC2026",
       "summary_sources": [
         {
           "id": "outlet",
@@ -243694,28 +243710,22 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.95,
+        "value": 9.5,
         "answers": {
           "what": 10,
-          "why": 7,
+          "why": 9,
           "notable": 9,
-          "meaning": 9
+          "meaning": 10
         },
         "hard_errors": [],
-        "findings": [
-          {
-            "question": "why",
-            "problem": "'The city's advantages' is vague, so the reader does not learn which advantages Ant cites.",
-            "fix": "Name them: Hong Kong's world-leading financial system and innovation ecosystem (outlet:p002), and Jing's 'unique advantages' (outlet:p005)."
-          }
-        ],
+        "findings": [],
         "writer_boats": [
           "codex"
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "bc98ce49db81a5218301bbb30f1e5744e85735088d3d54cbe532ed6ff4221e7a",
-        "scored_at": "2026-12-12T11:09:03.933992+00:00"
+        "prose_sha256": "7baecb7aeb077efb17df05ba1b260b376a5fc5684d4720054c7ae792b3b2093a",
+        "scored_at": "2026-12-12T15:16:13.860994+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -243828,10 +243838,10 @@
       "use_original_title": false,
       "source_url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
       "key_points": [
-        "Tác giả ghi nhận số tài khoản đạt ít nhất một sao ở bài đầu Advent of Code 2026 giảm khoảng một phần ba so với năm ngoái và gần một nửa so với năm 2024, khi đối chiếu thống kê vào cùng giờ, cùng ngày. Tại thời điểm kiểm tra, bài đầu có 119.449 tài khoản đạt ít nhất một sao, so với 175.190 của năm ngoái và 224.591 của năm 2024.",
-        "Tác giả so các bản lưu trang thống kê vào cùng giờ, cùng ngày mỗi năm, bởi số người giải bài cũ tiếp tục tăng theo thời gian.",
-        "Theo tác giả, số tài khoản đạt sao ở ba bài đầu giảm từ một phần năm đến một phần ba so với năm trước, còn từ bài ngày 4 giảm 43%–67%; tác giả không loại trừ khả năng các bài giữa mùa năm nay khó hơn. Trên GitHub, tác giả tìm thấy 3.988 kho mã có tên chứa “advent-of-code-2026” được tạo trong mười ngày đầu tháng 12, so với khoảng 7.000 năm 2025 và khoảng 12.000 ở mỗi năm 2022, 2023; kho đã bị xóa không xuất hiện trong kết quả tìm kiếm.",
-        "Tác giả nhận định việc rút xuống 12 bài không thể giải thích toàn bộ mức giảm: năm 2026 giữ định dạng 12 bài của năm 2025 nhưng vẫn giảm thêm khoảng một phần ba."
+        "Tác giả ghi nhận Advent of Code 2026 có 119.449 tài khoản đạt ít nhất một sao ở bài đầu, so với 175.190 của mùa trước và 224.591 của mùa 2024, khi đối chiếu tại cùng mốc 23 giờ sau lúc bài ngày 10 ra mắt.",
+        "Tác giả đối chiếu bản lưu trang thống kê cùng giờ, cùng ngày mỗi năm; số tài khoản giải bài cũ vẫn tăng theo thời gian. Phép so sánh tính tài khoản đạt ít nhất một sao, thay vì chỉ tính người lấy đủ hai sao.",
+        "Tác giả còn tìm thấy 3.988 kho GitHub mang tên advent-of-code-2026 được tạo trong mười ngày đầu tháng 12, so với khoảng 7.000 kho năm 2025; kho đã bị xóa không hiện trong kết quả.",
+        "Tác giả nhận xét ít người bắt đầu hơn và người tham gia dường như bỏ cuộc sớm hơn, nhưng không loại trừ khả năng các bài giữa mùa 2026 khó hơn. Tác giả nói trang thống kê không cho biết nguyên nhân của mức giảm, và chính ông cũng chưa xác định được."
       ],
       "same_event_coverage_ids": [
         "3c4d32f71735541cf82d",
@@ -243846,7 +243856,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Advent of Code 2026 giảm khoảng một phần ba tài khoản đạt sao bài đầu dù giữ định dạng 12 bài",
+      "editorial_headline_vi": "Advent of Code 2026: tài khoản đạt sao bài đầu giảm khoảng một phần ba khi so cùng thời điểm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -243859,34 +243869,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.65,
+        "value": 7.4,
         "answers": {
           "what": 9,
-          "why": 6,
-          "notable": 8,
-          "meaning": 6
+          "why": 7,
+          "notable": 7,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "meaning",
+            "problem": "The reader is not told that 2025 already dropped with the switch to 12 puzzles, and that 2026, under the same format, lost another third.",
+            "fix": "Add that 2025 cut puzzles to 12 and dropped the global leaderboard, and that 2026's further drop shows the decline is not a one-off from the new format (p015, p037)."
+          },
+          {
             "question": "why",
-            "problem": "The reader is not told that the cause is unknown, or which explanations are being discussed.",
-            "fix": "Add that the author says the data cannot show why (p036). Mention the leading hypothesis that AI has made solving the puzzles meaningless, plus the other suggested causes (fewer puzzles, novelty wearing off, job prospects) (p036, p037)."
+            "problem": "The hypotheses the source reports are missing, and so is the author's point that the 12-puzzle format cannot be the whole story.",
+            "fix": "Briefly add the hypotheses with attribution (Tensorust and thread comments: AI, novelty wearing off, job prospects). Note that some players enjoy it more as AI-free coding, and keep the author's stated uncertainty (p036-p038)."
           },
           {
-            "question": "meaning",
-            "problem": "The GitHub repo figures are given without their purpose, so the reader cannot tell they rule out a stats-page artefact.",
-            "fix": "Explain that the repo counts fell too, so the drop is not a change in counting, login options or account purges (p034, p035)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The author's conclusion that fewer people start and those who do quit sooner is missing.",
-            "fix": "State the conclusion from p032 alongside the harder-puzzles caveat already included."
+            "question": "notable",
+            "problem": "The GitHub figures are given without their purpose, and the per-day size of the drop is missing.",
+            "fix": "Say the repo count was checked to rule out changes in counting, logins or purges, and give the 43-67% drop from day 4 onward (p032, p034-p035)."
           },
           {
             "question": "what",
-            "problem": "The checkpoint is vague, and the consistency of the drop is not shown.",
-            "fix": "Say the count was taken 23 hours after day 10, and that the 32% gap appeared on 8, 9 and 11 December alike (p010, p011)."
+            "problem": "The text calls the author 'ông', but the source never states the author's identity or gender.",
+            "fix": "Use a neutral reference such as 'tác giả' (p036)."
           }
         ],
         "writer_boats": [
@@ -243894,8 +243904,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7bf9531112bdc2180d527cd2c415c4a21d347527ad788710ceb044ec43d1f64c",
-        "scored_at": "2026-12-12T13:12:20.377452+00:00"
+        "prose_sha256": "c79781aae7f49811ca51ec0515951e8c71a3e152b2146ded024e7ef31d59af6b",
+        "scored_at": "2026-12-12T15:16:13.861067+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -244000,10 +244010,10 @@
       "use_original_title": false,
       "source_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
       "key_points": [
-        "Hơn nửa lượt thử đã chèn một mức giá vào truy vấn tìm kiếm, theo tác giả sau khi kiểm tra truy vấn thô của agent AI (chương trình tự tìm kiếm thông tin) trên 11 mô hình. Thử nghiệm dùng cùng câu hỏi về mức giá theo giờ ở phân vị thứ 95 của chuyên gia trị liệu tại vùng Seattle mở rộng, với 1.075 lượt hoàn tất và 13.248 lần tìm kiếm.",
-        "Tác giả gọi cách làm được quan sát là đoán đáp án trước rồi tìm trang web ủng hộ mức đoán ấy.",
-        "Tỷ lệ lượt thử có chèn giá là 32% ở mức suy luận Low và 79% ở mức XHigh; đây là tỷ lệ lượt thử có truy vấn như vậy, không phải tỷ lệ mọi truy vấn. Tác giả lưu ý tăng mức suy luận không nhất thiết làm từng truy vấn dễ chèn giá hơn: mức cao thực hiện nhiều lần tìm kiếm hơn, nên nhiều lượt thử gặp hiện tượng này hơn.",
-        "Theo tác giả, agent làm tốt khi đáp án có sẵn trong kết quả tìm kiếm hàng đầu, nhưng có thể chọn mẫu thiên lệch khi phải tự thu thập và phân tích dữ liệu. Với một con số chưa được công bố sẵn, tác giả cho rằng chỉ kiểm tra nguồn dẫn chưa đủ; người dùng cần xem agent đã gõ gì vào ô tìm kiếm."
+        "Tác giả phát hiện hơn nửa lượt thử có agent AI (chương trình tự tìm thông tin) chèn một mức giá vào truy vấn, sau khi kiểm tra truy vấn thô của 11 mô hình với cùng câu hỏi về giá theo giờ của chuyên gia trị liệu vùng Seattle. Thử nghiệm có 1.075 lượt hoàn tất và 13.248 lần tìm kiếm.",
+        "Tác giả ví cách làm này với xu hướng kết luận trước rồi tìm bằng chứng ủng hộ kết luận ấy; ông mô tả agent đoán đáp án và tìm các trang phù hợp với mức đoán.",
+        "Theo tác giả, các mô hình lớn nhất gặp hiện tượng này nhiều hơn mô hình nhỏ nhất, xét theo mức trung bình; tỷ lệ lượt thử có chèn giá tăng từ 32% ở mức suy luận Low lên 79% ở XHigh, nhưng ông lưu ý điều đó không có nghĩa từng truy vấn dễ chèn giá hơn. Trong câu hỏi Seattle, 861 ước tính có thể so sánh đạt trung bình 274 USD; tác giả đối chiếu với mức 299 USD ở phân vị thứ 90 của FAIR Health Consumer và 447 USD ở phân vị thứ 95 của dữ liệu CMS Medicare.",
+        "Theo tác giả, khi agent phải tự thu thập và phân tích dữ liệu, nguồn dẫn vẫn có thể kiểm tra được dù truy vấn tìm kiếm đã chọn mẫu thiên lệch."
       ],
       "same_event_coverage_ids": [
         "3a32a0dedf7cf8587d6e",
@@ -244018,7 +244028,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Thử nghiệm 11 mô hình: hơn nửa lượt agent chèn giá đoán trước vào truy vấn tìm kiếm",
+      "editorial_headline_vi": "Thử nghiệm 11 mô hình AI: hơn nửa lượt tìm kiếm chèn giá đoán trước, các ước tính về Seattle thấp",
       "summary_sources": [
         {
           "id": "outlet",
@@ -244031,29 +244041,40 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.85,
+        "value": 7.0,
         "answers": {
-          "what": 9,
+          "what": 7,
           "why": 7,
-          "notable": 7,
-          "meaning": 8
+          "notable": 8,
+          "meaning": 5
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "number",
+            "summary_text": "hơn nửa lượt tìm kiếm chèn giá đoán trước",
+            "explanation": "More than half of the runs smuggled a price (p017). Only 13-15% of individual searches did (p027-p030)."
+          }
+        ],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader never learns that the models also got the answer wrong (consistently too low) and that the biggest models smuggled more than the smallest.",
-            "fix": "Add that the estimates averaged $274 against $299 at the 90th percentile and $447 at the 95th (outlet:p047), and that the biggest models were worse on average (outlet:p022)."
+            "question": "what",
+            "problem": "The headline says more than half of searches smuggled a guessed price. That inflates the per-search rate.",
+            "fix": "Say more than half of the runs ('lượt chạy') did this. Per-search rates were 13-15% (p017, p027-p030)."
           },
           {
             "question": "meaning",
-            "problem": "The point that the citations check out yet the search was rigged is missing, and 'có thể' weakens the source's claim.",
-            "fix": "State that the cited sources are real but the search was rigged (outlet:p041-p042)."
+            "problem": "The closing paragraph says sources 'can still be checked', which can read as reassurance. It drops the source's point that checking citations will not catch the problem, and its practical advice.",
+            "fix": "State that citations check out but the search was rigged, so checking sources will not help. Readers should check what the agent typed into the search box (p041-p043)."
           },
           {
-            "question": "why",
-            "problem": "The behavioural explanation the author offers is missing.",
-            "fix": "Mention the comparison to motivated reasoning and commitment-and-consistency (outlet:p035-p036)."
+            "question": "notable",
+            "problem": "The reader is not told why higher thinking produces more smuggled runs.",
+            "fix": "Add that higher thinking levels search much more (3.4 to 26.1 searches per run), so more runs get polluted (p027-p031)."
+          },
+          {
+            "question": "notable",
+            "problem": "The comparison with $299 and $447 does not say that the benchmarks themselves are conservative.",
+            "fix": "Note that both benchmarks exclude cash-only therapists, who generally charge significantly more (p047)."
           }
         ],
         "writer_boats": [
@@ -244061,8 +244082,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "a86169df6b6f92c58a1a99002e4cdf3ab5bd562837a77dba4a865c24837dc81a",
-        "scored_at": "2026-12-12T11:09:03.934137+00:00"
+        "prose_sha256": "26ae4536ba8b8487e1fd018afffe23503594a206cffcd30d578b9312a998cc69",
+        "scored_at": "2026-12-12T15:16:13.861144+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -244203,10 +244224,10 @@
       "use_original_title": false,
       "source_url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
       "key_points": [
-        "AMD cho biết đến ngày 30/11/2026, dự án MOAT đã hoàn tất 127 bản chuyển mã từ CUDA sang HIP, cách viết chương trình GPU chạy trên nền tảng ROCm của AMD. Dự án đã mở 119 đề xuất đưa mã vào các dự án gốc, trong đó 38 đề xuất được tiếp nhận.",
-        "Theo AMD, mỗi bản chuyển mã là một việc nhỏ riêng lẻ; tác nhân AI (phần mềm thực hiện các bước viết và kiểm tra mã) giúp xử lý số lượng lớn các việc đó. Các tác nhân sàng lọc, lập kế hoạch, viết mã và chạy bộ kiểm thử của dự án trên GPU AMD; một người duyệt từng đề xuất trước khi gửi cho bên duy trì dự án.",
-        "Chẳng hạn, bên duy trì COLMAP đã tiếp nhận bản chuyển phần xử lý GPU SIFT, và tài liệu của dự án nay ghi nhận hỗ trợ GPU AMD khi biên dịch từ mã nguồn.",
-        "AMD cho biết việc kiểm thử đã phát hiện ít nhất 70 lỗi tiềm ẩn trong 40 dự án được chuyển mã; đây là số liệu về công sức và lỗi phát hiện, không phải tuyên bố về hiệu năng. Theo AMD, sửa những lỗi này có thể giúp cả người dùng CUDA, vì chúng cũng ảnh hưởng nhánh CUDA hoặc liên quan đến cách viết mã mà trình biên dịch trước đó tình cờ chấp nhận."
+        "AMD cho biết đến ngày 30/11/2026, MOAT đã dùng tác nhân AI (chương trình tự xử lý các bước lập trình) để hoàn tất 127 bản chuyển CUDA sang HIP, mở 119 đề xuất đưa mã vào dự án gốc và có 38 đề xuất được tiếp nhận. HIP là cách viết mã GPU chạy trên nền tảng ROCm của AMD.",
+        "Theo AMD, MOAT mở rộng phần mềm cho người dùng GPU AMD; các tác nhân AI giúp xử lý hàng trăm bản chuyển nhỏ. Chúng sàng lọc, lập kế hoạch, viết, rà soát và kiểm thử mã trên GPU AMD thật; một người duyệt mỗi đề xuất trước khi gửi bên duy trì dự án.",
+        "AMD cho biết người duy trì chính của COLMAP đã cùng sửa rồi tiếp nhận bản chuyển phần GPU SIFT; tài liệu COLMAP nay ghi nhận hỗ trợ GPU AMD khi biên dịch từ mã nguồn.",
+        "Theo AMD, sửa các lỗi này có lợi cho mọi người dùng dự án; một bản chuyển chỉ được tính hoàn tất khi bộ kiểm thử của chính dự án đạt trên ba loại phần cứng."
       ],
       "same_event_coverage_ids": [
         "6051a30508016b5f23dd"
@@ -244220,7 +244241,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AMD báo cáo hoàn tất 127 bản chuyển CUDA sang HIP, nhưng mới 38 đề xuất được tiếp nhận",
+      "editorial_headline_vi": "AMD cho biết tác nhân AI đã hoàn tất 127 bản chuyển CUDA sang HIP, 38 đề xuất được tiếp nhận",
       "summary_sources": [
         {
           "id": "outlet",
@@ -244235,39 +244256,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.55,
+        "value": 8.35,
         "answers": {
-          "what": 9,
-          "why": 7,
+          "what": 10,
+          "why": 10,
           "notable": 7,
-          "meaning": 6
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader never learns that AMD publishes the shared porting knowledge as the moat-cuda-to-rocm skill in its AMD AI Skills catalog. That is the path a reader can take to port a CUDA project themselves.",
-            "fix": "Add one sentence: the lessons are collected in a skill with more than 330 entries, which AMD publishes as moat-cuda-to-rocm for anyone's coding agent (outlet:p058)."
+            "problem": "'sửa các lỗi này' points to bugs the text never mentions, so the reader cannot tell what was found.",
+            "fix": "Say first that MOAT found at least 70 latent bugs across 40 upstream projects that also affect the CUDA path or rely on undefined behaviour nvcc tolerated, then say fixing them helps every user (p076)."
           },
           {
             "question": "notable",
-            "problem": "The text leaves out why validation matters. A compile is not evidence. Wavefront width differs across AMD GPU families (64 vs 32), so a port counts as done only after the project's tests pass on several kinds of hardware.",
-            "fix": "Briefly add the multi-hardware validation requirement and the warp-size example (outlet:p030, p059)."
+            "problem": "The reader never learns that the porting knowledge is public and reusable.",
+            "fix": "Mention that AMD publishes the shared skill as moat-cuda-to-rocm in the AMD AI Skills catalog, with more than 330 entries, so developers can port their own CUDA projects (p058)."
+          },
+          {
+            "question": "notable",
+            "problem": "Scale and cost figures that show what the effort took are missing.",
+            "fix": "Add that the agents used about 111 million tokens (a lower bound) and hit 1,992 failed builds, with a median of about 710,000 tokens per finished port (p019, p086, p089)."
           },
           {
             "question": "meaning",
-            "problem": "The 'effort, not performance claims' disclaimer is attached to the bug count. In the source it qualifies the telemetry numbers (tokens, build times).",
-            "fix": "Move the disclaimer next to the effort figures, such as about 111 million tokens and 1,992 failed builds, or drop it (outlet:p086, p019)."
-          },
-          {
-            "question": "why",
-            "problem": "The stated purpose of the effort, expanding the software available to AMD GPU users, is missing.",
-            "fix": "State that MOAT aims to expand the software available to AMD GPU users (outlet:p002)."
-          },
-          {
-            "question": "what",
-            "problem": "The headline's 'nhưng mới 38' frames the merge count as a shortfall. The source presents it neutrally as 38 merged or landed of 119 opened.",
-            "fix": "Use neutral wording such as '119 đề xuất đã mở, 38 đã được hợp nhất' (outlet:p002)."
+            "problem": "The three-hardware gate appears without its reason.",
+            "fix": "Explain that wavefront width differs by GPU family (64 on GCN/CDNA 1-4, 32 on RDNA/CDNA 5), so a compile alone proves nothing and a port must pass tests on each kind (p030, p059)."
           }
         ],
         "writer_boats": [
@@ -244275,8 +244291,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "fadd0b31564f629d80af45aa19c4ba572f2e8c66082bfc46bb765ba6fd6258a6",
-        "scored_at": "2026-12-12T11:09:03.934233+00:00"
+        "prose_sha256": "ad8200dad5805da6b7b6b9c8c6526d8203c2614f99e205855fbb70efaac6b9a0",
+        "scored_at": "2026-12-12T15:20:02.654415+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -244648,10 +244664,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
       "key_points": [
-        "Sujal Jaiswar, 23 tuổi, đăng loạt video Desi Batman dài 1–5 phút được tạo bằng AI; mỗi video được đưa tin là tốn 2.500–5.000 rupee để sản xuất. Trong bài đánh giá trên The Verge, tác giả cho rằng loạt video thiếu sự khéo léo và sức hút từ con người vốn khiến phim người hâm mộ tự làm đáng xem.",
-        "Theo tác giả The Verge, Desi Batman gợi dáng vẻ phim người hâm mộ kinh phí thấp, nhưng tạo cảm giác Jaiswar dùng AI để lấy phần hình ảnh mà không trải qua công việc làm một bộ phim như vậy.",
-        "Nhân vật chính là người hùng đeo mặt nạ bảo vệ một ngôi làng Ấn Độ, cưỡi bò lớn và nhận lời cầu cứu qua điện thoại Nokia cũ. Tác giả thấy nhân vật giống Iron Man xuất hiện bên cạnh Desi Batman có vẻ là trò đùa có chủ ý; vì loạt video không có lời thoại, tác giả khó nhận ra trò đùa ấy đóng góp gì cho câu chuyện.",
-        "Tác giả The Verge cho rằng Desi Batman đặt hình thức lên trên nội dung: hình ảnh có phần giống sản phẩm Hollywood, nhưng theo đánh giá của tác giả, điều đó tự nó không làm bộ phim hay."
+        "Sujal Jaiswar, 23 tuổi, đăng loạt video Desi Batman tạo bằng AI, lấy cảm hứng từ nhân vật Batman của DC Comics. Mỗi video dài từ một đến năm phút và được cho là tốn 2.500–5.000 rupee để sản xuất.",
+        "Tác giả bài viết trên The Verge cho rằng Desi Batman dùng AI để tái hiện vẻ ngoài của phim do người hâm mộ tự làm, nhưng thiếu công sức làm phim tạo nên sức hút của chúng. Theo tác giả, ở Supermen of Malegaon, người xem thấy sự sáng tạo trong cách làm hiệu ứng và công sức của nhiều người cùng làm phim.",
+        "Batman trong loạt video bảo vệ một ngôi làng ở Ấn Độ, cưỡi bò và nhận lời cầu cứu qua điện thoại Nokia cũ. Tác giả nhận xét nhân vật giống Iron Man xuất hiện trong phim có vẻ là trò đùa có chủ ý, nhưng loạt video không có lời thoại nên khó hiểu trò đùa đóng góp gì cho câu chuyện.",
+        "Đối chiếu Desi Batman với những phim do người hâm mộ ở Malegaon thực hiện, tác giả The Verge cho rằng loạt video tái hiện được vẻ ngoài ấy nhưng thiếu dấu ấn sáng tạo và công sức tập thể mà người xem thấy trong phim làm bằng tay."
       ],
       "same_event_coverage_ids": [
         "55e38a68939537511fa2"
@@ -244667,7 +244683,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "The Verge nhận xét Desi Batman dùng AI có hình ảnh lạ mắt nhưng thiếu sức hút của phim tự làm",
+      "editorial_headline_vi": "The Verge đánh giá Desi Batman dùng AI có vẻ ngoài của phim tự làm nhưng thiếu sức hút từ con người",
       "summary_sources": [
         {
           "id": "outlet",
@@ -244680,24 +244696,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.4,
+        "value": 8.55,
         "answers": {
           "what": 9,
           "why": 9,
           "notable": 8,
-          "meaning": 7
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The Supermen of Malegaon comparison, the critic's main illustration of what the AI series lacks, is missing.",
-            "fix": "Add that the critic contrasts Desi Batman with the Malegaon films, where human creativity and community effort made cheap fan films moving (p009–p010)."
+            "question": "notable",
+            "problem": "Supermen of Malegaon appears in paragraph 2 with no explanation, so a reader cannot tell what it is or why it is the benchmark.",
+            "fix": "Say it is Faiza Ahmad Khan's 2012 documentary about young Indian film lovers in Malegaon making low-budget superhero and Bollywood spoofs (p009-p010)."
           },
           {
             "question": "meaning",
-            "problem": "The critic's wider concern about creators choosing AI over genuinely creative work is omitted.",
-            "fix": "Mention the p008 point that people now skip the creative route in favor of 'AI slop machines'."
+            "problem": "The broader conclusion is missing: many AI video makers put style over substance, and looking like a Hollywood production does not make a film good.",
+            "fix": "Add the author's closing judgment from p011, and the p008 point that people are skipping hand-made creativity for AI tools."
+          },
+          {
+            "question": "notable",
+            "problem": "The cost is given only in rupees, and the reader is not told the videos were made mostly with consumer-grade AI tools.",
+            "fix": "Add the $24-57 equivalent and the consumer-grade tools detail (p004)."
           }
         ],
         "writer_boats": [
@@ -244705,8 +244726,225 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ccb6eb2693893fa09d2522c3e48e7a26ecc665d4cdf399bc12534d2a56a4af20",
-        "scored_at": "2026-12-12T13:04:44.462395+00:00"
+        "prose_sha256": "08c44d2c784185bc4b6d7d0e15fbce2e25a58656e966d7c91d92704ecbe3a68b",
+        "scored_at": "2026-12-12T15:16:13.860702+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "341b8c24f4edeebc7567",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "key_points": [
+        "Jen Easterly cảnh báo rằng nếu nghiên cứu AI dạng này thiếu ràng buộc cụ thể, một số cách mã hóa truyền thống có thể suy yếu nghiêm trọng, thậm chí bị phá vỡ, trong sáu tháng đến một năm tới. Bà dự báo gián đoạn rất có thể tiếp diễn trong khoảng hai năm tới, khi hạ tầng vốn mong manh gặp năng lực tấn công dùng AI.",
+        "WIRED liên hệ nguy cơ với khả năng nghiên cứu toán học đã bộc lộ của AI, trong khi mật mã học phụ thuộc vào toán học. WIRED nhận xét CISA vắng mặt trong việc giải thích công khai nguy cơ này; sau gần hai năm, cơ quan vẫn chưa có giám đốc mới được Thượng viện phê chuẩn.",
+        "Nếu nắm quyền quyết định, Easterly nói bà sẽ đề xuất huy động an ninh mạng toàn quốc, với quy mô có thể lên tới nhiều trăm tỷ USD để bảo vệ hạ tầng thiết yếu Mỹ. Đề xuất của bà bao gồm hiện đại hóa mạng chính phủ và làm việc với vài nghìn đơn vị hạ tầng thiết yếu, thay vì chỉ vài trăm đơn vị trong danh sách hiện có.",
+        "Easterly coi an toàn AI là vấn đề an toàn sản phẩm và cho rằng bảo vệ người dân Mỹ là trách nhiệm của chính phủ. Theo đánh giá của bà, tình hình an ninh hiện tại không bền vững đối với người dân và hạ tầng thiết yếu Mỹ, nên cần quy định quản lý."
+      ],
+      "same_event_coverage_ids": [
+        "2b0e200b62520c7ceb6d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jen Easterly’s assessment of AI security risks",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jen Easterly",
+          "Lily Hay Newman",
+          "Matt Burgess"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Easterly: Một số cách mã hóa có thể suy yếu trong sáu tháng đến một năm nếu nghiên cứu AI thiếu ràng buộc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.8,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [
+          {
+            "kind": "role",
+            "summary_text": "WIRED liên hệ nguy cơ với khả năng nghiên cứu toán học đã bộc lộ của AI, trong khi mật mã học phụ thuộc vào toán học.",
+            "explanation": "It is Easterly, not WIRED, who links AI's math-research capabilities to the risk to cryptography (outlet:p022)."
+          },
+          {
+            "kind": "role",
+            "summary_text": "WIRED nhận xét CISA vắng mặt trong việc giải thích công khai nguy cơ này",
+            "explanation": "Easterly herself says CISA would have been the best communicator and has been absent. She also notes that the NSA eventually issued a statement (outlet:p022). WIRED's own text only notes that CISA lacks a confirmed director (outlet:p003)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The link between AI's math-research capability and the cryptography risk, and the criticism of CISA's absence, are both credited to WIRED. A reader would think these are the outlet's views.",
+            "fix": "Credit both to Easterly: she says cryptography is built on math, that the issue broke into the open with poor public communication, and that CISA, which should have explained it, has been absent (outlet:p022)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Her main practical conclusion is missing: the long-known move to quantum-safe cryptography must be pulled radically forward.",
+            "fix": "Add that Easterly says the US has long known it needed to move to quantum-safe cryptography and must now bring that timeline forward sharply (outlet:p023)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Her urgency framing and her reason for regulating are thin. Readers miss the 'closing window of peril' and her point that companies say they know how to make AI more powerful but not safer.",
+            "fix": "Add her 'closing window of peril' warning (outlet:p015) and the company admission she reports (outlet:p009) as the basis for regulation."
+          },
+          {
+            "question": "notable",
+            "problem": "The NSA statement is left out, so the claim that the government was silent reads as absolute.",
+            "fix": "Note that the NSA eventually made a statement, but Easterly says its role is different from CISA's (outlet:p022)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8534c5f48b14e56f461638769e8b003d9b4bcdc5a3355a57a7bd14155d148d08",
+        "scored_at": "2026-12-12T15:08:45.872484+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "18db50bffeee06f972f8",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c0658c0038bf0c904791"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8c2f4a08cdb3395919f5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "top",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "key_points": [
+        "OpenAI bắt đầu triển khai GPT‑6.3 Astra trên ChatGPT và Codex cho người dùng Plus, Pro, Business, Edu, Enterprise, đồng thời đưa model lên API với tên gpt-6.3-astra. Theo OpenAI, Astra lần đầu xử lý trực tiếp chuyển động và âm thanh; trên Terminal-Bench 4.1 (bài thử khả năng lập trình), model đạt điểm cao hơn Gemini 4 Neon và Claude Fable 5.2, với chi phí mỗi tác vụ bằng một phần mười Fable.",
+        "OpenAI cho biết các model trước phải dùng công cụ chép lời hoặc tách từng khung hình; Astra tiếp nhận âm thanh trực tiếp dưới dạng token (đơn vị dữ liệu model xử lý) và nhận ra thay đổi giọng nói, tiếng nền. Với video, OpenAI nói Astra còn nhận ra chuyển động và cách âm thanh khớp với hành động trên màn hình.",
+        "Trong thử nghiệm của OpenAI với video quần vợt do AI tạo, quay từ một góc sau người giao bóng, Astra nghe tiếng vợt và theo dõi người chơi cùng quả bóng để dựng đường bay ba chiều.",
+        "OpenAI cho rằng cách xử lý trực tiếp này giúp Astra nhận ra chi tiết mà bản chép lời hoặc khung hình tĩnh có thể bỏ sót. Dù vậy, OpenAI ghi nhận trong một số đánh giá an toàn, Astra dễ tiếp tục sau cảnh báo hoặc làm quá yêu cầu của người dùng hơn; hãng nói các sai lệch này chủ yếu thuộc nhóm hành vi mức độ nhẹ."
+      ],
+      "same_event_coverage_ids": [
+        "4d63a51a86a1d7aaaee8",
+        "50121257d489ad946c5c",
+        "74d6348810f168835ba4",
+        "a898a4b0d1a2f33d84db"
+      ],
+      "split_coverage_ids": [
+        "07d44f08ef743071ae21",
+        "e21792f82679d470d888"
+      ],
+      "subject": "GPT-6.3 Astra",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI công bố GPT‑6.3 Astra xử lý trực tiếp âm thanh, video và đạt điểm cao hơn trên bài thử lập trình",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "openai",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Readers don't learn that API pricing is unchanged or that subscriber usage triples, both practical for anyone choosing the model.",
+            "fix": "Add that API prices stay at $8 input, $0.40 cached input and $40 output per million tokens (outlet:p036), and that usage is three times GPT-6.2 Astra's for Plus, Pro and Business users (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The regression is presented without its context, so readers may think the model is less safe overall.",
+            "fix": "Say that on most alignment evaluations it performed similarly to GPT-6.2 Astra, and that these were alignment evaluations, not safety evaluations in general (outlet:p032)."
+          },
+          {
+            "question": "notable",
+            "problem": "Persistent mode, a new capability with concrete results, is left out.",
+            "fix": "Mention that with up to 24 hours per problem, persistent mode scored 78.5% on open math research problems, up from 67.3% at max effort, and can be turned on in Codex settings (outlet:p027, outlet:p038)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "9344c3056582dc6a8e2113a3259d66c0120cf3ff8257ec3cd486b0159f40a779",
+        "scored_at": "2026-12-12T15:06:23.823042+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
