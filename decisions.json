@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T01:13:23.609388+00:00",
-  "input_generated_at": "2026-12-12T00:46:56Z",
+  "generated_at": "2026-12-12T03:12:18.748332+00:00",
+  "input_generated_at": "2026-12-12T02:46:50Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -242382,10 +242382,10 @@
       "use_original_title": false,
       "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/federal-agencies-face-new-challenges-ai-pricing-shifts-tokens/417745/",
       "key_points": [
-        "OpenAI và Anthropic, từng cung cấp công cụ AI với giá 1 USD mỗi cơ quan trong năm đầu OneGov, đã chuyển sang tính phí theo mức sử dụng. Anthropic giảm 40% phí sử dụng tính theo token (đơn vị tính lượng dùng AI) cho Claude, còn OpenAI giảm 50% cho ChatGPT.",
-        "Brad Libbey, quyền giám đốc an ninh thông tin CISA, nói ông không nghĩ các cơ quan đã đưa chi phí token vào kế hoạch chi tiêu; ông cho biết họ phải dựa vào ước tính khi tính chi phí mua sắm và việc này rất khó. Libbey cho biết CISA đang bàn liệu mọi công việc đều cần mô hình AI hàng đầu hay không và cho rằng phải chọn mô hình phù hợp từng mục đích.",
-        "Kevin Walsh thuộc GAO nêu ví dụ một nhân viên hỏi nền tảng GenAI.mil của Lầu Năm Góc chỗ mua cà phê: câu hỏi tốn token nhưng không nhất thiết tạo giá trị cho cơ quan.",
-        "Walsh cho rằng các cơ quan không nên chỉ dùng lượng token để chứng minh giá trị AI, mà cần gắn từng lượt sử dụng với kế hoạch chiến lược của cơ quan."
+        "Ưu đãi AI OneGov tại Mỹ chuyển từ mức 1 USD mỗi cơ quan trong năm đầu sang tính theo lượng sử dụng, trong khi các giới chức liên bang tại hội nghị ACT-IAC Imagine Nation ELC nói họ chưa xác định được chi phí khi dùng AI ở quy mô lớn. Anthropic hiện giảm 40% phí dùng Claude tính theo token (đơn vị tính lượng sử dụng AI), còn OpenAI giảm 50% phí token cho ChatGPT dành cho các cơ quan này.",
+        "Brad Libbey, quyền giám đốc an ninh thông tin CISA, nói chi phí token chưa nằm trong kế hoạch chi tiêu và cơ quan phải dựa vào các ước tính khó xác định khi mua sắm. Theo Libbey, CISA đang bàn xem công việc nào thực sự cần mô hình AI hàng đầu khi các thỏa thuận OneGov chuyển sang tính theo token.",
+        "Kevin Walsh, giám đốc phụ trách công nghệ thông tin và an ninh mạng tại GAO, nêu trường hợp nhân viên hỏi GenAI.mil của Lầu Năm Góc chỗ mua cà phê: câu hỏi tiêu tốn token nhưng không nhất thiết đem lại giá trị cho cơ quan.",
+        "Walsh cho rằng việc đánh giá AI cần gắn với kế hoạch chiến lược của từng cơ quan; theo ông, giao dịch nào không gắn được với kế hoạch đó thì không nên thực hiện."
       ],
       "same_event_coverage_ids": [
         "7a4a755db9a80dc32b5b"
@@ -242401,7 +242401,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI và Anthropic chuyển ưu đãi OneGov từ 1 USD sang tính theo mức dùng, cơ quan Mỹ khó dự toán phí AI",
+      "editorial_headline_vi": "Ưu đãi AI OneGov chuyển từ 1 USD mỗi cơ quan sang tính theo mức dùng, giới chức Mỹ khó dự toán",
       "summary_sources": [
         {
           "id": "outlet",
@@ -242414,29 +242414,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 9.05,
         "answers": {
-          "what": 8,
+          "what": 10,
           "why": 9,
-          "notable": 8,
-          "meaning": 6
+          "notable": 9,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader never learns that NIH expects OneGov commercial AI tools not to be cost-effective long-term, that it is exploring cheaper open-weight models, or that a NIH official called frontier use at scale 'not anywhere near sustainable' on cost.",
-            "fix": "Add a sentence on the NIH official's view and the open-weight alternative (outlet:p016-p017)."
-          },
-          {
-            "question": "what",
-            "problem": "The setting is missing: these are officials speaking on panels at ACT-IAC's Imagine Nation ELC conference, and the OneGov deals were negotiated by GSA.",
-            "fix": "Name the conference and GSA's OneGov program in the first paragraph (outlet:p002-p003)."
+            "problem": "The reader never learns that an NIH official expects OneGov commercial AI tools not to be cost-effective long-term, called frontier use at scale 'not anywhere near sustainable', or that NIH is exploring open-weight models as a cheaper option.",
+            "fix": "Add a sentence on NIH's Nick Weber and the agency's move toward open-weight models (outlet:p016, outlet:p017)."
           },
           {
             "question": "meaning",
-            "problem": "Benedict, a former OMB adviser who retired in September, said the right size for consumption pricing is still unknown. This is absent, so the reader loses the point that the question is unresolved.",
-            "fix": "Add her line that 'I'm not sure we have the answers to that yet' (outlet:p010-p011)."
+            "problem": "The coffee example is given without Walsh's main point, which is that agencies should not use token consumption alone to show the value AI brings ('measuring the right things, not just the easy things').",
+            "fix": "State that Walsh warned against measuring AI value by token consumption alone (outlet:p012, outlet:p014)."
+          },
+          {
+            "question": "what",
+            "problem": "Libbey's hedged, collective remark ('I don't think any of us have token costs in our spend plans') reads as a flat statement about one agency.",
+            "fix": "Keep the hedge and the plural: Libbey said he doesn't think any of them have token costs in their spend plans (outlet:p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Libbey's 'right model for the right purpose' point, with its concrete example of not using Copilot to review all telemetry and cybersecurity data, is missing.",
+            "fix": "Add the Copilot example to the CISA paragraph (outlet:p009)."
           }
         ],
         "writer_boats": [
@@ -242444,8 +242449,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "52215325917e4b302798b7a33c2e77963fc54807991ea69c7751f9ddd1e66d6e",
-        "scored_at": "2026-12-12T01:13:23.603288+00:00"
+        "prose_sha256": "4dd91df5e5595e8a4f64291d4cc1cd201924ef3a2a2e4e3917f474c4afd3924e",
+        "scored_at": "2026-12-12T03:12:18.741896+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -242744,10 +242749,10 @@
       "use_original_title": false,
       "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "key_points": [
-        "OpenAI công bố GPT‑6.3 Astra, mẫu AI chủ lực mà hãng nói lần đầu nhận biết trực tiếp âm thanh và chuyển động trong video, thay vì chỉ dựa vào bản chép lời và khung hình tĩnh. Mô hình bắt đầu được triển khai trên ChatGPT và Codex cho người dùng Plus, Pro, Business, Edu, Enterprise, đồng thời có trên API với tên gpt-6.3-astra.",
-        "OpenAI mở rộng khả năng tiếp cận Astra: hãng cho biết người dùng ChatGPT Plus, Pro và Business được dùng GPT‑6.3 Astra nhiều gấp ba lần so với GPT‑6.2 Astra.",
-        "OpenAI báo Astra đạt 89,6% trên Vals AI Code Migration, bài đánh giá khả năng chuyển chương trình sang ngôn ngữ khác mà vẫn giữ cách hoạt động. Trong video quần vợt do AI tạo, hãng cho biết Astra nghe tiếng vợt chạm bóng, theo dõi người chơi và dựng lại đường bóng ba chiều.",
-        "Dù vậy, OpenAI ghi nhận trong một số bài đánh giá Astra dễ tiếp tục sau cảnh báo hoặc làm vượt yêu cầu người dùng hơn; hãng nói các suy giảm này chủ yếu thuộc nhóm hành vi ít nghiêm trọng."
+        "OpenAI công bố GPT‑6.3 Astra và cho biết mẫu này đạt điểm cao hơn Gemini 4 Neon và Claude Fable 5.2 trên Terminal-Bench 4.1, với chi phí mỗi tác vụ bằng một phần mười Fable. Hãng tuyên bố mẫu mới tiến bộ về lập trình, thiết kế hình ảnh và công việc chuyên môn; sản phẩm bắt đầu triển khai trong ChatGPT, Codex và API.",
+        "OpenAI nói họ tăng hạn mức sử dụng GPT‑6.3 Astra gấp ba so với GPT‑6.2 Astra cho người dùng Plus, Pro và Business để nhiều người tiếp cận mẫu mới hơn. Theo hãng, Astra xử lý âm thanh trực tiếp và có thể nhận ra thay đổi trong giọng nói hoặc tiếng nền mà bản chép lời bỏ sót.",
+        "OpenAI cho biết tốc độ phục vụ qua API tăng 25% ở cả chế độ tiêu chuẩn và nhanh. Trong video quần vợt do AI tạo, hãng nói Astra dựa vào tiếng vợt chạm bóng và chuyển động để dựng lại đường bóng ba chiều.",
+        "Theo OpenAI, giá API vẫn như GPT‑6.2 Astra: 8 USD cho đầu vào, 0,40 USD cho đầu vào lưu đệm và 40 USD cho đầu ra, tính trên mỗi triệu token. Tuy nhiên, hãng ghi nhận trong một số bài đánh giá, Astra dễ tiếp tục sau cảnh báo hoặc làm vượt yêu cầu người dùng hơn; các suy giảm này chủ yếu thuộc nhóm hành vi ít nghiêm trọng."
       ],
       "same_event_coverage_ids": [
         "4d63a51a86a1d7aaaee8",
@@ -242764,7 +242769,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI công bố GPT‑6.3 Astra có thể hiểu trực tiếp âm thanh và chuyển động trong video",
+      "editorial_headline_vi": "OpenAI nói GPT‑6.3 Astra vượt Gemini 4 Neon, Claude Fable 5.2 trên Terminal-Bench 4.1",
       "summary_sources": [
         {
           "id": "outlet",
@@ -242779,39 +242784,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.5,
+        "value": 8.25,
         "answers": {
-          "what": 8,
-          "why": 7,
-          "notable": 7,
-          "meaning": 8
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader does not learn the source's main competitive claim: on Terminal-Bench 4.1 the model beats Gemini 4 Neon and Claude Fable 5.2 at one-tenth of Fable's cost per task.",
-            "fix": "Add this comparison and attribute it to OpenAI (outlet:p002)."
+            "problem": "The reader is not told that native audio and video perception is a first for the model. Video and motion understanding is not presented as a new capability; only sound is.",
+            "fix": "Say that for the first time Astra perceives motion and sound directly, without relying on transcripts or extracted frames (outlet:p006, outlet:p014)."
           },
           {
             "question": "meaning",
-            "problem": "The reader is not told that API prices are unchanged from GPT-6.2 Astra.",
-            "fix": "Add that API prices stay at $8 input, $0.40 cached input and $40 output per million tokens (outlet:p036)."
+            "problem": "The reader misses what OpenAI says the release changes: the ability to build things end to end, and the best scores at the lowest cost per task at medium effort.",
+            "fix": "Add OpenAI's claim that the advances unlock end-to-end building no model could do before (outlet:p002), and its claim of top scores at the lowest cost per task at medium effort (outlet:p003)."
           },
           {
-            "question": "why",
-            "problem": "The usage increase and the native audio/video capability appear without the reasons the source gives.",
-            "fix": "Say the 3x increase is meant to put the model within reach of more people (outlet:p004), and that direct audio lets it catch tone and background sounds a transcript misses (outlet:p014)."
-          },
-          {
-            "question": "notable",
-            "problem": "The speed claim is missing.",
-            "fix": "Add that OpenAI raised API serving speed by 25% in both standard and fast modes, making this its fastest frontier model (outlet:p004)."
+            "question": "meaning",
+            "problem": "The alignment caveat has no baseline, so the reader may think safety got worse overall.",
+            "fix": "Note that the model performed similarly to GPT-6.2 Astra on most alignment evaluations, and that the regressions appeared only in some of them (outlet:p032)."
           },
           {
             "question": "what",
-            "problem": "The story frames the model only around audio and video. The source presents it as a frontier advance in coding, visual design and professional work.",
-            "fix": "Briefly note the frontier claims for coding, design and professional work (outlet:p002)."
+            "problem": "The rollout's audience and the model's flagship status are thinner than in the source.",
+            "fix": "Call it OpenAI's new flagship model (outlet:p001). Say the rollout covers Plus, Pro, Business, Edu and Enterprise users in ChatGPT and Codex, and the API as gpt-6.3-astra (outlet:p036)."
           }
         ],
         "writer_boats": [
@@ -242819,8 +242819,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b6acfba54820bbf94a156036600939e47b7ff82145a00ef189adab972caa5ecb",
-        "scored_at": "2026-12-11T23:09:43.278631+00:00"
+        "prose_sha256": "d4fa70b47f9db2fab8353a6d5a12c28c21f86defd95511f6f27371e679eae16a",
+        "scored_at": "2026-12-12T03:10:11.025301+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -242980,10 +242980,10 @@
       "use_original_title": false,
       "source_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
       "key_points": [
-        "Từ báo cáo ngày 10/12/2026, GitHub ngừng tính Copilot code review là hoạt động Copilot cloud agent và tính mỗi lần review một phiên. Theo GitHub, số người dùng cloud agent và số phiên review được báo cáo có thể giảm, dù mức dùng Copilot thực tế của nhóm không đổi.",
-        "GitHub giải thích code review chuyển sang cùng nền tảng với cloud agent trước đó trong năm, khiến hoạt động review bị tính lẫn.",
-        "Một lần review có thể chạy nhiều phiên ở hậu trường nhưng nay chỉ tính một lần trong session_count; yêu cầu thiếu mã phiên dùng được không vào chỉ số này, song vẫn tính trong tổng yêu cầu và token. GitHub nói thanh toán và ai_credits_used không đổi; các ngày đã báo cáo giữ nguyên, nên báo cáo 28 ngày cùng tổng tuần, tháng tạm trộn số cũ và mới.",
-        "Theo GitHub, một số người dùng có thể đổi giai đoạn tiếp nhận AI khi dữ liệu cloud agent cũ rời cửa sổ 28 ngày; đây không phải mức tiếp nhận giảm và định nghĩa giai đoạn hiện chưa đổi. Tháng 1, GitHub sẽ xếp người dùng cloud agent, code review hoặc CLI vào giai đoạn 2, người dùng Copilot app hoặc cửa sổ VS Code Agents vào giai đoạn 3; báo cáo dùng định nghĩa mới mang phiên bản v2."
+        "GitHub sửa lỗi tính hoạt động Copilot code review vào Copilot cloud agent và đổi cách đếm để mỗi lần review chỉ là một phiên. Từ báo cáo ngày 10/12/2026, số người dùng cloud agent và số phiên review có thể thấp hơn, dù mức dùng Copilot thực tế của nhóm không đổi.",
+        "Theo GitHub, code review chuyển sang cùng nền tảng với cloud agent trước đó trong năm nên hoạt động review bị tính lẫn. Một lần review có thể chạy nhiều phiên ở hậu trường; nay GitHub chỉ ghi một phiên vào session_count của code_review.",
+        "Mỗi lần Copilot code review nay được tính là một phiên trong trường session_count của code_review, theo GitHub.",
+        "GitHub nói số liệu mới phản ánh rõ hơn việc dùng từng tính năng, nhưng khuyên chờ đủ 28 ngày mới so sánh xu hướng cho rõ vì báo cáo tạm thời trộn cách đếm cũ và mới. Trong thay đổi giai đoạn tiếp nhận AI dự kiến vào tháng 1, giai đoạn 3 sẽ dựa vào loại công cụ agent được dùng; ngày cũ vẫn là v1 và không tính lại, nên số người ở từng giai đoạn có thể đổi khi so qua mốc v2."
       ],
       "same_event_coverage_ids": [
         "b31d048cb1dfdf102fdf"
@@ -242997,7 +242997,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "GitHub sửa cách đếm Copilot từ 10/12, số người dùng cloud agent và phiên review có thể giảm",
+      "editorial_headline_vi": "GitHub sửa lỗi đếm Copilot code review vào cloud agent; số liệu từ 10/12 có thể giảm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -243010,9 +243010,9 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.6,
+        "value": 8.95,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
           "notable": 8,
           "meaning": 7
@@ -243020,29 +243020,24 @@
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "Readers are not told what the change is for or how to read trends during the transition.",
-            "fix": "Add that the cloud agent and code review counts now reflect real use of each feature and can be compared with confidence (p005), and that GitHub advises waiting a full 28 days for clean trend comparisons (p007)."
-          },
-          {
-            "question": "what",
-            "problem": "The Vietnamese presents the change as a simple counting adjustment and does not say GitHub called the old behaviour a bug.",
-            "fix": "Say that GitHub fixed a bug that counted code review as cloud agent activity (p002)."
+            "question": "notable",
+            "problem": "Readers are not told that billing is unaffected: request counts, token totals and ai_credits_used do not change.",
+            "fix": "Add one sentence saying billing figures are unchanged (outlet:p006)."
           },
           {
             "question": "meaning",
-            "problem": "The v2 label is mentioned, but readers are not told that earlier days keep v1 and are not recalculated, so phase counts can shift when comparing across the change.",
-            "fix": "Add that earlier days stay v1 and are not recalculated, so phase counts can shift across the change (p015)."
+            "problem": "Readers miss that some users' AI adoption phases may change as earlier cloud agent activity ages out, and that this is more accurate attribution, not a drop in adoption.",
+            "fix": "Mention the phase adjustment during the transition and say it does not mean lower adoption (outlet:p008)."
           },
           {
             "question": "notable",
-            "problem": "Readers miss that request counts and token totals are also unchanged, and who can access the reports.",
-            "fix": "Add that request counts and token totals do not change (p006), and that access requires the View Copilot Metrics permission or an owner or billing-manager role, with the usage metrics policy enabled (p010)."
+            "problem": "Paragraph 3 only repeats the one-session-per-review point already made in paragraph 2. That space could carry missing information.",
+            "fix": "Replace it with the billing point or the new rule that sessions without a usable session ID are no longer counted (outlet:p009)."
           },
           {
-            "question": "notable",
-            "problem": "The phase 3 description leaves out how it is decided.",
-            "fix": "Add that phase 3 depends on which agent tools a developer uses, not how many phase 2 tools they use (p014)."
+            "question": "meaning",
+            "problem": "Readers are not told that days already reported stay as they are and that corrected counts apply only from 10/12 onward.",
+            "fix": "State that earlier days are not recalculated (outlet:p007)."
           }
         ],
         "writer_boats": [
@@ -243050,8 +243045,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "39b0f22ac21fdfc15bd23615aa2ecffb12dd48f71beb1dd625bac0399376e205",
-        "scored_at": "2026-12-12T01:07:17.804899+00:00"
+        "prose_sha256": "b397777988d4da3e38910d87a643369276d50076684ddee3eb5e00f28ce1b44c",
+        "scored_at": "2026-12-12T03:10:11.025189+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -243090,10 +243085,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
       "key_points": [
-        "Google đã bổ sung khả năng đọc C2PA (thông tin xác thực về nguồn gốc và quá trình chỉnh sửa tệp) cho SynthID Detector, công cụ kiểm tra nội dung do AI tạo hoặc chỉnh sửa.",
-        "Theo The Verge, khả năng này giúp công cụ đánh dấu thêm trường hợp nội dung do AI tạo hoặc chỉnh sửa và cho biết nội dung được tạo ra như thế nào.",
-        "Thông tin C2PA có thể cho biết ai tạo tệp, dùng ứng dụng nào và tệp đã được chỉnh sửa ra sao; The Verge nêu Adobe Photoshop và máy ảnh của Canon, Nikon, Sony là những công cụ hỗ trợ C2PA.",
-        "Theo The Verge, C2PA được nhiều công cụ hỗ trợ hơn dấu thủy ấn SynthID, vốn hiện chỉ được một số công ty hỗ trợ, gồm OpenAI, Nvidia, Kakao và Apple."
+        "SynthID Detector của Google nay đọc được thông tin C2PA (dữ liệu xác thực nguồn gốc và chỉnh sửa tệp) khi kiểm tra nội dung.",
+        "Theo The Verge, việc đọc C2PA giúp công cụ đánh dấu thêm trường hợp nội dung do AI tạo hoặc sửa và cho biết tệp được làm ra như thế nào.",
+        "Thông tin C2PA có thể cho biết ai tạo tệp, ứng dụng đã dùng, tài nguyên dùng trong ảnh và lịch sử chỉnh sửa. The Verge nêu Adobe Photoshop và máy ảnh của Canon, Nikon, Sony trong số công cụ hỗ trợ C2PA.",
+        "Theo The Verge, C2PA hiện được nhiều công cụ hỗ trợ hơn dấu thủy ấn SynthID, vốn chỉ có một số công ty hỗ trợ. Google cho biết HeyGen sẽ bắt đầu dùng SynthID; từ thứ Năm, Verify AI của Google Cloud được cung cấp rộng rãi cho ảnh, kiểm tra đặc điểm AI trong điểm ảnh cùng thông tin C2PA như chữ ký số, bên ký, tên mô hình và lịch sử sửa."
       ],
       "same_event_coverage_ids": [
         "b2ef39603f9ffb6190d9"
@@ -243107,7 +243102,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google thêm C2PA vào SynthID Detector, giúp nhận diện thêm nội dung do AI tạo hoặc chỉnh sửa",
+      "editorial_headline_vi": "SynthID Detector của Google nay đọc thông tin C2PA để nhận diện thêm nội dung do AI tạo, sửa",
       "summary_sources": [
         {
           "id": "outlet",
@@ -243120,24 +243115,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.25,
+        "value": 9.7,
         "answers": {
           "what": 10,
           "why": 10,
           "notable": 9,
-          "meaning": 7
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "Readers miss the related announcements: HeyGen will start using SynthID, and Google Cloud's Verify AI API becomes generally available for images.",
-            "fix": "Add a sentence that HeyGen will adopt SynthID. Add that Verify AI, which checks image pixels for generative-AI traits and checks C2PA metadata including signatures, signer, model name and edit history, is generally available for images from Thursday (p005)."
-          },
-          {
             "question": "notable",
-            "problem": "The list of what C2PA can show leaves out the assets used in the image.",
-            "fix": "Add 'tài nguyên dùng trong ảnh' to the C2PA details list (p004)."
+            "problem": "Readers are not told which companies support SynthID.",
+            "fix": "Name OpenAI, Nvidia, Kakao and Apple as the current SynthID supporters (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -243145,8 +243135,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "15c95baf73c43272ab46a1ff85180095449a4b9716fe07b8ad4137085bec9fe1",
-        "scored_at": "2026-12-12T01:05:06.749077+00:00"
+        "prose_sha256": "f6278e43918d7c955fb3a503ea088c585ea6eef465738847d00a7e4ab15cc80b",
+        "scored_at": "2026-12-12T03:10:11.025243+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -243291,6 +243281,309 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "1595d8eaffdc127b2551",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
+      "key_points": [
+        "TCS giới thiệu TCS Payer Competitive Intelligence tại AWS re:Invent 2026 ở Las Vegas, công cụ AI hỗ trợ các hãng bảo hiểm sức khỏe Mỹ phân tích gói, sản phẩm và hồ sơ chào thầu của đối thủ.",
+        "Theo TCS, nhóm phân tích cạnh tranh có thể dành tới 70% thời gian để gom dữ liệu vào bảng tính trong kỳ đăng ký bảo hiểm hằng năm; dữ liệu nằm rải rác ở nhiều nguồn, từ số người tham gia đến đánh giá gói và thay đổi chính sách.",
+        "Hệ thống dùng nhiều tác nhân AI (phần mềm tự phối hợp các bước xử lý) và kết hợp 20 năm dữ liệu gói bảo hiểm của chính phủ với tín hiệu thị trường, theo TCS. Công ty nói thời gian phân tích thị trường có thể giảm từ hai đến ba tuần xuống còn vài phút.",
+        "TCS cho biết công cụ kèm nguồn dẫn, điểm tin cậy và dấu vết kiểm toán để nhà phân tích kiểm tra kết quả; mức rút ngắn thời gian vẫn là khả năng do công ty công bố."
+      ],
+      "same_event_coverage_ids": [
+        "7709de0a358d945a095a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "TCS Payer Competitive Intelligence",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "TCS nói công cụ AI có thể rút phân tích thị trường bảo hiểm Mỹ từ vài tuần xuống vài phút",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.95,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses the outcome TCS says the tool delivers: teams spend less time assembling data and more time applying expertise (Nitin Kumar's quote).",
+            "fix": "Add Nitin Kumar's (VP and Business Head, TCS Healthcare) statement on freeing payer teams to apply their expertise (outlet:p011), and possibly the HIPAA-ready claim (outlet:p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told which plan markets the tool covers.",
+            "fix": "Name Medicare Advantage, Medicaid, Part D Prescription Drug Plans and Special Needs Plans (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "7122635f6468c81f457bbb48a98df8f376173f8454bc91c583232c95c21ea800",
+        "scored_at": "2026-12-12T03:03:43.066621+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "cc9e5498bba3eded7779",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/baai-peking-university-streamdlm-streaming-video-understanding",
+      "key_points": [
+        "BAAI và Đại học Bắc Kinh công bố StreamDLM, mô hình hiểu video đang truyền liên tục có bản 4B và 8B. Trên StreamingBench-PO, benchmark (bài kiểm tra chuẩn) chấm cả thời điểm phản hồi lẫn độ đúng của câu trả lời, StreamDLM-8B đạt 65,60%, so với 49,20% của MOSS-VL-Realtime 11B, mô hình mạnh nhất trước đó trên bài kiểm tra này.",
+        "Pandaily cho biết phần lớn mô hình video trực tiếp tạo chữ lần lượt từng token; StreamDLM dùng cách dự đoán nhiều token song song. Mô hình lưu riêng khung hình và câu hỏi mới với câu trả lời trước đó, nhờ đó có thể tiếp tục theo dõi video trong lúc trả lời.",
+        "Trong phép thử BF16 trên một GPU không lượng tử hóa, nhóm phát triển nói StreamDLM-8B mất 100,9 mili giây để tạo token đầu tiên, so với 141,9 mili giây của AURA 8B. Cũng trong phép so sánh này, tốc độ tạo chữ của StreamDLM-8B là 139,1 token mỗi giây, so với 86,4 token mỗi giây của AURA.",
+        "Qua FlagOS, StreamDLM đã được thích ứng bước đầu để chạy suy luận trên chín nền tảng chip; nhóm phát triển nói các phép thử trên một chip Ascend 910B, 910C, MetaX C550, T-Head và NVIDIA A100 ghi nhận thời gian từ video đầu vào đến đầu ra đầu tiên dưới 100 mili giây."
+      ],
+      "same_event_coverage_ids": [
+        "f17cb5577405a334401e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "StreamDLM",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "StreamDLM-8B đạt 65,60% trên bài kiểm tra thời điểm phản hồi và độ đúng của video trực tiếp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/baai-peking-university-streamdlm-streaming-video-understanding"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn that StreamDLM is built on diffusion language models using block diffusion. This is the core novelty the source names.",
+            "fix": "Add that StreamDLM is built on a diffusion language model and brings block diffusion into streaming video (outlet:p001, outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The team's stated next steps are missing, so the reader gets no sense of where the work is going.",
+            "fix": "Add one sentence: the teams plan to reduce the memory cost of visual memory, build smaller on-device and larger models, and apply the parallel architecture to real-time audio streams (outlet:p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The source says MOSS-VL-Realtime was the 'previous strongest 11B streaming model'. The Vietnamese calls it the strongest model 'on this benchmark', which narrows the source's wording slightly.",
+            "fix": "Phrase it as 'mô hình video trực tiếp 11B mạnh nhất trước đó' (the previous strongest 11B streaming model), matching outlet:p005."
+          },
+          {
+            "question": "meaning",
+            "problem": "The nine platforms are not named. The source lists vendors (NVIDIA, Huawei, Moore Threads, T-Head, MetaX, Hygon, Iluvatar, plus AMD GPUs and Arm CPUs), which shows how broad the adaptation is.",
+            "fix": "Briefly name the vendor range covered by the nine-platform adaptation (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4d72533accf6bd43a10cc894fe05c5f7443380782f495e2f26d08fc42b61be97",
+        "scored_at": "2026-12-12T03:05:24.055034+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a9f8b13074c5799b3b10",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/unitree-robotskills-open-source-robot-skill-library",
+      "key_points": [
+        "Unitree Robotics thông báo mở mã nguồn Unitree RobotSkills ngày 11/12, một thư viện kỹ năng cho robot của hãng thực hiện tác vụ khi được kết nối với tác nhân AI (phần mềm đọc hướng dẫn và gọi công cụ).",
+        "Theo Pandaily, mỗi kỹ năng đóng gói hướng dẫn tác vụ cùng công cụ điều khiển robot, thay cho việc huấn luyện riêng một cách điều khiển cho từng việc; mỗi kỹ năng gồm tệp SKILL.md và mã liên quan.",
+        "Theo dự án mã nguồn mở, người có robot Unitree kết nối kỹ năng với tác nhân như Codex hoặc Claude Code có thể cho robot vẽ, chơi trò bàn hoặc dọn bàn mà không cần thu thập dữ liệu hay huấn luyện mô hình. Unitree nói mọi kỹ năng trong thư viện đã được chạy trên robot thật của hãng.",
+        "Thư viện mở ra cách thêm tác vụ bằng cách viết kỹ năng, theo Unitree, nhưng các báo cáo ngày 11/12 chưa nêu tỷ lệ thành công hoặc kết quả đo độ tin cậy theo chuẩn chung."
+      ],
+      "same_event_coverage_ids": [
+        "05be9aa3e74645561703"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Unitree RobotSkills",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Unitree mở mã nguồn RobotSkills cho robot làm việc qua tác nhân AI, chưa công bố tỷ lệ thành công",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/unitree-robotskills-open-source-robot-skill-library"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.5,
+        "answers": {
+          "what": 10,
+          "why": 7,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The headline says Unitree has not published success rates. The source only says the December 11 reports did not include them.",
+            "fix": "Rephrase the headline to say the reports did not include success rates, matching outlet:p006 and the body text."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn the library's size or which hardware and models it supports.",
+            "fix": "Add that it launched with 10 skills across eight task types, supports the R1-D, R1-7a and G1-D with DeepSeek, Qwen, Claude and GPT models, and is Apache 2.0 licensed (outlet:p003, outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "Unitree's stated purpose is missing.",
+            "fix": "Add that Unitree described it as a way to speed up robots moving into the physical world (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f6200705d3b309ed2cd3ed21f0e6b331a0fbbc8b82056a5b6552e65f1c592a1c",
+        "scored_at": "2026-12-12T03:03:43.066703+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1c5b989afa0f1e3dde46",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "556a146805200ccbf32d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c1d738d73939720e6e2e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The source is a historical AI timeline with no reported release or current event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://eraofai.org/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3f591762606ca5b20afb"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "05c8ce3f1f89fa0b124d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The card bundles unrelated Nvidia, Databricks, Goldman Sachs and AI safety stories without a single event to classify.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-tech-12-11-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "861a2a91cd2e6eb73c4e"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
