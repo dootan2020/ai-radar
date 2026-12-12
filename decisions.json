@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T21:07:34.292674+00:00",
-  "input_generated_at": "2026-12-12T20:46:24Z",
+  "generated_at": "2026-12-12T23:06:09.331392+00:00",
+  "input_generated_at": "2026-12-12T22:47:09Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -245182,10 +245182,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
       "key_points": [
-        "OpenAI công bố số liệu cho thấy mỗi truy vấn ChatGPT dùng mức trung vị 0,33 watt-giờ điện và 0,002 mililít nước. The Verge nhận xét các số liệu này đo từng truy vấn, chưa cho thấy tác động của các trung tâm dữ liệu đối với cộng đồng nơi chúng hoạt động.",
-        "OpenAI nói họ chưa có dữ liệu về tác động theo từng cộng đồng vì hiện thuê năng lực tính toán thay vì tự xây trung tâm dữ liệu. The Verge cũng chỉ ra số liệu do OpenAI công bố không tính điện dùng để huấn luyện mô hình, sản xuất chip và xây trung tâm dữ liệu.",
-        "Tại Memphis, một nghiên cứu của MIT phát hiện ô nhiễm từ thiết bị phát điện khí đốt cấp điện cho trung tâm dữ liệu Colossus 2 của xAI ở mức vệ tinh có thể phát hiện. Bài viết cũng ghi nhận OpenAI đưa cả lượng nước dùng để sản xuất điện cho trung tâm dữ liệu vào báo cáo, trong khi một số công ty khác bỏ qua khoản này.",
-        "Phóng viên môi trường của The Verge cho rằng cần xem tác động tại từng nơi mới biết các con số có ý nghĩa với ai; bài viết nhấn mạnh vấn đề nước phụ thuộc nhiều vào điều kiện địa phương."
+        "OpenAI công bố một truy vấn ChatGPT dùng trung vị 0,33 watt-giờ điện và 0,002 mililít nước. Số liệu điện dựa trên mẫu tại Mỹ vào tháng 7/2026; The Verge ghi nhận OpenAI còn tính cả nước dùng để sản xuất điện cho trung tâm dữ liệu, khoản mà một số hãng khác bỏ qua.",
+        "Theo OpenAI, hãng chưa có dữ liệu về tác động tại từng cộng đồng vì đang thuê năng lực tính toán thay vì tự xây trung tâm dữ liệu. The Verge lưu ý số liệu hãng tự báo cáo chưa gồm điện dùng để huấn luyện AI, sản xuất chip và xây trung tâm dữ liệu.",
+        "OpenAI tính riêng điện dùng để huấn luyện ban đầu một mô hình chủ lực gần đây là 2,43 watt-giờ cho mỗi truy vấn, nhưng không đưa mức này vào số liệu chính. Phép tính chia điện huấn luyện cho số truy vấn đến ngày 7/10 và chưa gồm giai đoạn tinh chỉnh; người phát ngôn Aaron McLear nói mức tính trên mỗi truy vấn sẽ giảm khi mô hình trả lời thêm truy vấn.",
+        "OpenAI thừa nhận nghiên cứu theo truy vấn chưa cho thấy tổng tác động môi trường hoặc ảnh hưởng của từng trung tâm dữ liệu tới nguồn nước và lưới điện cộng đồng. The Verge nhận xét tổng lượng nước sử dụng ít cho biết tác động tại địa phương nếu không rõ nước được lấy từ nơi dồi dào hay nơi đang hạn hán."
       ],
       "same_event_coverage_ids": [
         "206315130f2150588db7"
@@ -245199,7 +245199,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI công bố điện, nước cho mỗi truy vấn ChatGPT; The Verge nói số liệu chưa phản ánh tác động tại địa phương",
+      "editorial_headline_vi": "OpenAI công bố điện, nước cho mỗi truy vấn ChatGPT; hãng thừa nhận chưa đo được tác động tại cộng đồng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -245212,39 +245212,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.4,
+        "value": 8.45,
         "answers": {
           "what": 9,
-          "why": 9,
-          "notable": 8,
-          "meaning": 7
+          "why": 10,
+          "notable": 7,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn that OpenAI itself states the study 'measures queries, not communities' and does not show its total footprint.",
-            "fix": "Credit that caveat to OpenAI's post (outlet:p008)."
-          },
-          {
-            "question": "meaning",
-            "problem": "OpenAI's stated next steps are missing.",
-            "fix": "Add its pledge to share water and electricity data for future data centers it owns, and its claim to pay for the grid upgrades its projects need (outlet:p035)."
+            "question": "notable",
+            "problem": "The reader sees only the median figures and may think 0.33 Wh and 0.002 mL describe a typical query. The source's average and 90th-percentile figures are far higher.",
+            "fix": "Add the averages: 2.9 Wh of electricity (p013), 0.97 mL of water (p026), and 11 mL of water used to generate the electricity (p030)."
           },
           {
             "question": "notable",
-            "problem": "Training energy is described as excluded, but the reader gets no sense of its size.",
-            "fix": "Add OpenAI's separate estimate of 2.43 Wh per query for pretraining one recent flagship model, which OpenAI says falls as the model answers more queries (outlet:p021)."
-          },
-          {
-            "question": "notable",
-            "problem": "The xAI example arrives without the reason gas generators are used.",
-            "fix": "Explain that training causes rapid power swings, so data centers turn to faster-ramping but more polluting gas turbines (outlet:p022)."
+            "problem": "The per-query emissions figures are missing.",
+            "fix": "Mention the median of 0.15 g CO2e and the average of 1.5 g, for US sites only (p016-p017)."
           },
           {
             "question": "meaning",
-            "problem": "The context of the disclosure is missing.",
-            "fix": "Mention that it follows a human rights complaint about OpenAI's climate impact filed with the UN the week before (outlet:p036)."
+            "problem": "The commitments OpenAI says it is making about community impact are missing.",
+            "fix": "Add that OpenAI promises to share water and electricity data for data centers it will own and operate, and says it already pays for the grid upgrades its projects need (p035)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's concrete community risks are missing: sudden spikes in water demand, strain on small rural water systems, and costs that could shift to residents.",
+            "fix": "Briefly add the source's point that rural water systems can be strained and residents may end up paying if companies do not fund the infrastructure (p034)."
           }
         ],
         "writer_boats": [
@@ -245252,8 +245247,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "20320d51e35a0ca8ff4300c475723c6d61d6c679223f1ddd8dc3bdbba6f49ab1",
-        "scored_at": "2026-12-12T19:05:41.126372+00:00"
+        "prose_sha256": "e74ca49a360600bf77dcebf8639b4226621566a57cb81840fa32267d4c855c9d",
+        "scored_at": "2026-12-12T23:05:26.304891+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -245553,6 +245548,158 @@
         "04b3ad1250e592f5369b"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "02c96f58f133a1801376",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/kjaved_/status/2131425163702874339",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ccc4caeb1e449258ceb7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Recursive self-improvement in AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "03fade185dea7601f47b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "200f0f15206f9b590691"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI's claimed proof of Schanuel's conjecture",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "8954d4e45862300a272a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://100toolkit.com/blog/uvb-76/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5b0f683fd310b496c714",
+        "e4dd3c7d3df020d4422a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claim that AI decoded Russia's UVB-76 radio broadcasts",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "58333316475edd4ddfb6",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://claude.com/pricing",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c361e721cb45ed5d13bd"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude Ultra subscription pricing",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "f103eedf879afb15de54",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "02bd272c1c7daade3bf1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Disruption of AI-powered cyberattacks using games",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
