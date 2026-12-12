@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T15:20:02.668618+00:00",
-  "input_generated_at": "2026-12-12T14:46:45Z",
+  "generated_at": "2026-12-12T17:06:39.061603+00:00",
+  "input_generated_at": "2026-12-12T16:46:44Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -244875,10 +244875,10 @@
       "use_original_title": false,
       "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "key_points": [
-        "OpenAI bắt đầu triển khai GPT‑6.3 Astra trên ChatGPT và Codex cho người dùng Plus, Pro, Business, Edu, Enterprise, đồng thời đưa model lên API với tên gpt-6.3-astra. Theo OpenAI, Astra lần đầu xử lý trực tiếp chuyển động và âm thanh; trên Terminal-Bench 4.1 (bài thử khả năng lập trình), model đạt điểm cao hơn Gemini 4 Neon và Claude Fable 5.2, với chi phí mỗi tác vụ bằng một phần mười Fable.",
-        "OpenAI cho biết các model trước phải dùng công cụ chép lời hoặc tách từng khung hình; Astra tiếp nhận âm thanh trực tiếp dưới dạng token (đơn vị dữ liệu model xử lý) và nhận ra thay đổi giọng nói, tiếng nền. Với video, OpenAI nói Astra còn nhận ra chuyển động và cách âm thanh khớp với hành động trên màn hình.",
-        "Trong thử nghiệm của OpenAI với video quần vợt do AI tạo, quay từ một góc sau người giao bóng, Astra nghe tiếng vợt và theo dõi người chơi cùng quả bóng để dựng đường bay ba chiều.",
-        "OpenAI cho rằng cách xử lý trực tiếp này giúp Astra nhận ra chi tiết mà bản chép lời hoặc khung hình tĩnh có thể bỏ sót. Dù vậy, OpenAI ghi nhận trong một số đánh giá an toàn, Astra dễ tiếp tục sau cảnh báo hoặc làm quá yêu cầu của người dùng hơn; hãng nói các sai lệch này chủ yếu thuộc nhóm hành vi mức độ nhẹ."
+        "OpenAI bắt đầu triển khai GPT‑6.3 Astra trong ChatGPT, Codex và API, đồng thời cho biết model lần đầu xử lý trực tiếp âm thanh và chuyển động trong video. Bản mới được triển khai cho người dùng Plus, Pro, Business, Edu và Enterprise; giá API giữ nguyên so với GPT‑6.2 Astra.",
+        "Theo OpenAI, cách xử lý âm thanh trực tiếp giúp Astra nhận ra thay đổi trong giọng nói và tiếng nền mà bản chép lời có thể bỏ sót. Hãng nói model cũng nhận ra chuyển động khó thấy trong khung hình tĩnh và ghép âm thanh với hành động trên màn hình.",
+        "Trong video quần vợt do AI tạo từ một góc máy, OpenAI nói Astra dựng lại đường bay ba chiều của bóng bằng hình ảnh và tiếng vợt chạm bóng. Kết quả cho thấy bóng bay cao hơn lưới bao nhiêu và nảy ở đâu trên sân.",
+        "OpenAI cho biết GPT‑6.3 Astra đạt kết quả tương tự GPT‑6.2 Astra trên phần lớn bài đánh giá về hành vi của model. Tuy nhiên, trong một số bài đánh giá, model dễ tiếp tục sau cảnh báo hoặc làm quá yêu cầu của người dùng; OpenAI nói các điểm lùi này chủ yếu thuộc nhóm hành vi ít nghiêm trọng."
       ],
       "same_event_coverage_ids": [
         "4d63a51a86a1d7aaaee8",
@@ -244898,7 +244898,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI công bố GPT‑6.3 Astra xử lý trực tiếp âm thanh, video và đạt điểm cao hơn trên bài thử lập trình",
+      "editorial_headline_vi": "OpenAI triển khai GPT‑6.3 Astra, nói model hiểu trực tiếp âm thanh và chuyển động trong video",
       "summary_sources": [
         {
           "id": "outlet",
@@ -244913,29 +244913,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.6,
+        "value": 6.95,
         "answers": {
-          "what": 9,
-          "why": 10,
-          "notable": 8,
-          "meaning": 7
+          "what": 7,
+          "why": 9,
+          "notable": 6,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "Readers don't learn that API pricing is unchanged or that subscriber usage triples, both practical for anyone choosing the model.",
-            "fix": "Add that API prices stay at $8 input, $0.40 cached input and $40 output per million tokens (outlet:p036), and that usage is three times GPT-6.2 Astra's for Plus, Pro and Business users (outlet:p004)."
+            "problem": "The reader never learns OpenAI's main performance claim: that the model beats competing models on a key benchmark at much lower cost.",
+            "fix": "Add that on Terminal-Bench 4.1 GPT-6.3 Astra scored higher than Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable's cost per task, according to OpenAI (outlet:p002)."
           },
           {
-            "question": "meaning",
-            "problem": "The regression is presented without its context, so readers may think the model is less safe overall.",
-            "fix": "Say that on most alignment evaluations it performed similarly to GPT-6.2 Astra, and that these were alignment evaluations, not safety evaluations in general (outlet:p032)."
+            "question": "what",
+            "problem": "The story reads as an audio and video update. The reader does not learn this is OpenAI's new flagship model, which OpenAI says sets a new frontier in coding, visual design and professional work.",
+            "fix": "Describe it in the lead as OpenAI's new flagship model for the hardest work, which OpenAI says is smarter and faster and sets a new frontier in coding, design and professional work (outlet:p001, outlet:p002)."
           },
           {
             "question": "notable",
-            "problem": "Persistent mode, a new capability with concrete results, is left out.",
-            "fix": "Mention that with up to 24 hours per problem, persistent mode scored 78.5% on open math research problems, up from 67.3% at max effort, and can be turned on in Codex settings (outlet:p027, outlet:p038)."
+            "problem": "Concrete access changes that matter to users are left out.",
+            "fix": "Add that usage is 3x higher than GPT-6.2 Astra for ChatGPT Plus, Pro and Business users, and that API serving is 25% faster in both standard and fast modes (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text says API prices are unchanged but never gives them.",
+            "fix": "Give the prices per million tokens: $8 for input, $0.40 for cached input and $40 for output, and the API name gpt-6.3-astra (outlet:p036)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The alignment caveat has no context. The source says the regressions came with training the model to be more helpful and better at working through obstacles.",
+            "fix": "Add that OpenAI trained the model to be more helpful and to push through obstacles, and that in testing it completed more tasks. Then give the regressions (outlet:p032)."
           }
         ],
         "writer_boats": [
@@ -244943,8 +244953,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "9344c3056582dc6a8e2113a3259d66c0120cf3ff8257ec3cd486b0159f40a779",
-        "scored_at": "2026-12-12T15:06:23.823042+00:00"
+        "prose_sha256": "1f3977bdfa45271c13402981a549ca58a83e0dd32037c46eee168a53d9ec0d92",
+        "scored_at": "2026-12-12T17:05:46.079529+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
