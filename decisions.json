@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T23:21:11.294737+00:00",
-  "input_generated_at": "2026-12-11T22:46:43Z",
+  "generated_at": "2026-12-12T01:13:23.609388+00:00",
+  "input_generated_at": "2026-12-12T00:46:56Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -242382,10 +242382,10 @@
       "use_original_title": false,
       "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/federal-agencies-face-new-challenges-ai-pricing-shifts-tokens/417745/",
       "key_points": [
-        "Các cơ quan liên bang Mỹ đang khó dự toán chi phí dùng AI ở quy mô lớn khi OpenAI và Anthropic chuyển ưu đãi OneGov từ giá 1 USD mỗi cơ quan trong năm đầu sang tính theo mức sử dụng. Anthropic giảm 40% phí token dùng Claude, còn OpenAI giảm 50% phí token dùng ChatGPT; token là đơn vị tính mức sử dụng AI.",
-        "Brad Libbey, quyền giám đốc an ninh thông tin CISA, nói ông không nghĩ chi phí token đã có trong kế hoạch chi tiêu của các cơ quan; theo ông, việc ước tính chi phí mua sắm hiện rất khó và sẽ tốn kém. Libbey cho biết CISA đang bàn xem công việc nào thực sự cần mô hình AI hàng đầu khi thỏa thuận OneGov chuyển sang tính theo token.",
-        "Libbey nói CISA có lẽ sẽ không dùng Copilot để xem toàn bộ dữ liệu giám sát và an ninh mạng, mà cần chọn mô hình phù hợp từng việc. Kevin Walsh thuộc GAO nêu ví dụ nhân viên hỏi GenAI.mil chỗ mua cà phê vẫn tốn token nhưng không nhất thiết tạo giá trị cho cơ quan; ông đề nghị gắn việc đánh giá với kế hoạch chiến lược.",
-        "Nick Weber của NIH cho rằng dùng mô hình AI hàng đầu ở quy mô nhân viên mong muốn khó duy trì về mặt chi phí."
+        "OpenAI và Anthropic, từng cung cấp công cụ AI với giá 1 USD mỗi cơ quan trong năm đầu OneGov, đã chuyển sang tính phí theo mức sử dụng. Anthropic giảm 40% phí sử dụng tính theo token (đơn vị tính lượng dùng AI) cho Claude, còn OpenAI giảm 50% cho ChatGPT.",
+        "Brad Libbey, quyền giám đốc an ninh thông tin CISA, nói ông không nghĩ các cơ quan đã đưa chi phí token vào kế hoạch chi tiêu; ông cho biết họ phải dựa vào ước tính khi tính chi phí mua sắm và việc này rất khó. Libbey cho biết CISA đang bàn liệu mọi công việc đều cần mô hình AI hàng đầu hay không và cho rằng phải chọn mô hình phù hợp từng mục đích.",
+        "Kevin Walsh thuộc GAO nêu ví dụ một nhân viên hỏi nền tảng GenAI.mil của Lầu Năm Góc chỗ mua cà phê: câu hỏi tốn token nhưng không nhất thiết tạo giá trị cho cơ quan.",
+        "Walsh cho rằng các cơ quan không nên chỉ dùng lượng token để chứng minh giá trị AI, mà cần gắn từng lượt sử dụng với kế hoạch chiến lược của cơ quan."
       ],
       "same_event_coverage_ids": [
         "7a4a755db9a80dc32b5b"
@@ -242401,7 +242401,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AI OneGov chuyển từ giá 1 USD sang tính theo token, CISA khó dự toán và NIH lo chi phí dài hạn",
+      "editorial_headline_vi": "OpenAI và Anthropic chuyển ưu đãi OneGov từ 1 USD sang tính theo mức dùng, cơ quan Mỹ khó dự toán phí AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -242414,29 +242414,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.7,
+        "value": 7.9,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 9,
-          "notable": 9,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader is not told that NIH does not expect its use of commercial AI tools through OneGov to be cost-effective long-term, or that it is exploring open-weight models as a cheaper option. That is the source's clearest sign of where agencies are heading.",
-            "fix": "Add that NIH does not expect commercial OneGov tools to be cost-effective long-term and is exploring open-weight AI models as a more affordable option (outlet:p016)."
+            "problem": "The reader never learns that NIH expects OneGov commercial AI tools not to be cost-effective long-term, that it is exploring cheaper open-weight models, or that a NIH official called frontier use at scale 'not anywhere near sustainable' on cost.",
+            "fix": "Add a sentence on the NIH official's view and the open-weight alternative (outlet:p016-p017)."
+          },
+          {
+            "question": "what",
+            "problem": "The setting is missing: these are officials speaking on panels at ACT-IAC's Imagine Nation ELC conference, and the OneGov deals were negotiated by GSA.",
+            "fix": "Name the conference and GSA's OneGov program in the first paragraph (outlet:p002-p003)."
           },
           {
             "question": "meaning",
-            "problem": "Walsh's point is softened. The source says agencies shouldn't measure AI value only by token use, and that a transaction that can't be tied to the strategic plan shouldn't be done.",
-            "fix": "State that Walsh warned against judging AI value only by token use and said a transaction that can't be tied to the strategic plan should not be done (outlet:p012, outlet:p014, outlet:p015)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Benedict's view that no one yet knows the right size for consumption-based AI spending is left out, which makes the open-ended uncertainty look smaller than it is.",
-            "fix": "Add that Cheri Benedict, former senior cyber and supply chain advisor at OMB, said agencies still don't have the answer to what the right size is (outlet:p010, outlet:p011)."
+            "problem": "Benedict, a former OMB adviser who retired in September, said the right size for consumption pricing is still unknown. This is absent, so the reader loses the point that the question is unresolved.",
+            "fix": "Add her line that 'I'm not sure we have the answers to that yet' (outlet:p010-p011)."
           }
         ],
         "writer_boats": [
@@ -242444,8 +242444,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0e5f508558ca11f6cdc638a78566f7f5c30d49957872c049dedb80aa5f4818cc",
-        "scored_at": "2026-12-11T23:13:36.753379+00:00"
+        "prose_sha256": "52215325917e4b302798b7a33c2e77963fc54807991ea69c7751f9ddd1e66d6e",
+        "scored_at": "2026-12-12T01:13:23.603288+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -242943,6 +242943,354 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "491ca8157d3b32635963",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported robot showcase does not establish AI as the story’s main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "253e821ffa59bd662e0f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0904755cc16586f44a94",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "key_points": [
+        "Từ báo cáo ngày 10/12/2026, GitHub ngừng tính Copilot code review là hoạt động Copilot cloud agent và tính mỗi lần review một phiên. Theo GitHub, số người dùng cloud agent và số phiên review được báo cáo có thể giảm, dù mức dùng Copilot thực tế của nhóm không đổi.",
+        "GitHub giải thích code review chuyển sang cùng nền tảng với cloud agent trước đó trong năm, khiến hoạt động review bị tính lẫn.",
+        "Một lần review có thể chạy nhiều phiên ở hậu trường nhưng nay chỉ tính một lần trong session_count; yêu cầu thiếu mã phiên dùng được không vào chỉ số này, song vẫn tính trong tổng yêu cầu và token. GitHub nói thanh toán và ai_credits_used không đổi; các ngày đã báo cáo giữ nguyên, nên báo cáo 28 ngày cùng tổng tuần, tháng tạm trộn số cũ và mới.",
+        "Theo GitHub, một số người dùng có thể đổi giai đoạn tiếp nhận AI khi dữ liệu cloud agent cũ rời cửa sổ 28 ngày; đây không phải mức tiếp nhận giảm và định nghĩa giai đoạn hiện chưa đổi. Tháng 1, GitHub sẽ xếp người dùng cloud agent, code review hoặc CLI vào giai đoạn 2, người dùng Copilot app hoặc cửa sổ VS Code Agents vào giai đoạn 3; báo cáo dùng định nghĩa mới mang phiên bản v2."
+      ],
+      "same_event_coverage_ids": [
+        "b31d048cb1dfdf102fdf"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub Copilot usage reporting",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub sửa cách đếm Copilot từ 10/12, số người dùng cloud agent và phiên review có thể giảm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Readers are not told what the change is for or how to read trends during the transition.",
+            "fix": "Add that the cloud agent and code review counts now reflect real use of each feature and can be compared with confidence (p005), and that GitHub advises waiting a full 28 days for clean trend comparisons (p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The Vietnamese presents the change as a simple counting adjustment and does not say GitHub called the old behaviour a bug.",
+            "fix": "Say that GitHub fixed a bug that counted code review as cloud agent activity (p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The v2 label is mentioned, but readers are not told that earlier days keep v1 and are not recalculated, so phase counts can shift when comparing across the change.",
+            "fix": "Add that earlier days stay v1 and are not recalculated, so phase counts can shift across the change (p015)."
+          },
+          {
+            "question": "notable",
+            "problem": "Readers miss that request counts and token totals are also unchanged, and who can access the reports.",
+            "fix": "Add that request counts and token totals do not change (p006), and that access requires the View Copilot Metrics permission or an owner or billing-manager role, with the usage metrics policy enabled (p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The phase 3 description leaves out how it is decided.",
+            "fix": "Add that phase 3 depends on which agent tools a developer uses, not how many phase 2 tools they use (p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "39b0f22ac21fdfc15bd23615aa2ecffb12dd48f71beb1dd625bac0399376e205",
+        "scored_at": "2026-12-12T01:07:17.804899+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "6c6b24e79c3f0d088ef5",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c27a89421ebd11606245"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "bf81f85f80fb0163437b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "key_points": [
+        "Google đã bổ sung khả năng đọc C2PA (thông tin xác thực về nguồn gốc và quá trình chỉnh sửa tệp) cho SynthID Detector, công cụ kiểm tra nội dung do AI tạo hoặc chỉnh sửa.",
+        "Theo The Verge, khả năng này giúp công cụ đánh dấu thêm trường hợp nội dung do AI tạo hoặc chỉnh sửa và cho biết nội dung được tạo ra như thế nào.",
+        "Thông tin C2PA có thể cho biết ai tạo tệp, dùng ứng dụng nào và tệp đã được chỉnh sửa ra sao; The Verge nêu Adobe Photoshop và máy ảnh của Canon, Nikon, Sony là những công cụ hỗ trợ C2PA.",
+        "Theo The Verge, C2PA được nhiều công cụ hỗ trợ hơn dấu thủy ấn SynthID, vốn hiện chỉ được một số công ty hỗ trợ, gồm OpenAI, Nvidia, Kakao và Apple."
+      ],
+      "same_event_coverage_ids": [
+        "b2ef39603f9ffb6190d9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google SynthID Detector and C2PA support",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google thêm C2PA vào SynthID Detector, giúp nhận diện thêm nội dung do AI tạo hoặc chỉnh sửa",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.25,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Readers miss the related announcements: HeyGen will start using SynthID, and Google Cloud's Verify AI API becomes generally available for images.",
+            "fix": "Add a sentence that HeyGen will adopt SynthID. Add that Verify AI, which checks image pixels for generative-AI traits and checks C2PA metadata including signatures, signer, model name and edit history, is generally available for images from Thursday (p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The list of what C2PA can show leaves out the assets used in the image.",
+            "fix": "Add 'tài nguyên dùng trong ảnh' to the C2PA details list (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "15c95baf73c43272ab46a1ff85180095449a4b9716fe07b8ad4137085bec9fe1",
+        "scored_at": "2026-12-12T01:05:06.749077+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9e40db888b645db8ce40",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "abbe26334d0b36551704"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "90cc2f0592b15af5e93c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://x.com/btibor91/status/2131518975804948655",
+      "key_points": [
+        "The post says OpenAI introduced GPT-6.3 Astra on December 11.",
+        "The post says Astra can process sound.",
+        "The post reports that Astra outscored Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1."
+      ],
+      "same_event_coverage_ids": [
+        "67fa91cb780ec6bc85db"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI GPT-6.3 Astra",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "2ea01172b1e8a9adb16f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://x.com/ArtificialAnlys/status/2131479206303580234",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5fd85eb1934247fd152d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Reflection Beam 2.0 pre-RL checkpoint",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "7d45de6b709e7660cccf",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://x.com/alexandr_wang/status/2131448634575376877",
+      "key_points": [
+        "PSIVal is a new benchmark for personal AI agents.",
+        "It tests agent behavior over simulated weeks and months."
+      ],
+      "same_event_coverage_ids": [
+        "86dcc653b5d76fb47f49"
+      ],
+      "split_coverage_ids": [],
+      "subject": "PSIVal benchmark",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "fd8980b860699bd76cf1",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://x.com/jeremyphoward/status/2131268608236077064",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a207bc6a15bee9616426"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google AI subscription integration",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
