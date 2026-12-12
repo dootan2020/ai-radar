@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T19:12:37.035230+00:00",
-  "input_generated_at": "2026-12-12T18:46:21Z",
+  "generated_at": "2026-12-12T21:07:34.292674+00:00",
+  "input_generated_at": "2026-12-12T20:46:24Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -245354,6 +245354,205 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "f599b547901cf6373463",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "key_points": [
+        "GitHub mở bản xem trước công khai của decision models trong Copilot SDK và mọi client Copilot, cho phép gọi các mô hình này bằng mã. Chúng trả lời câu hỏi có/không, chọn phương án hoặc chấm điểm theo cấu trúc, kèm xác suất cho từng đáp án.",
+        "Theo GitHub, tác nhân AI (chương trình tự xử lý tác vụ) và quy trình tự động thường cần phân loại hoặc chọn hướng xử lý nhanh mà không dùng cả một lượt trò chuyện.",
+        "Trong Copilot SDK, một yêu cầu có thể gửi tối đa 32 câu hỏi có cấu trúc trên cùng ngữ cảnh. Trong các client hoặc quy trình khác, người dùng có thể chạy lệnh copilot -p với tùy chọn --decision và đưa ngữ cảnh qua đầu vào chuẩn.",
+        "Theo GitHub, bản xem trước có trên mọi gói Copilot để dùng qua mã hoặc lệnh không tương tác, nhưng decision models không xuất hiện trong danh sách chọn mô hình khi trò chuyện."
+      ],
+      "same_event_coverage_ids": [
+        "af9d8723a73b5aef11fa"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub Copilot decision models",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub mở bản xem trước decision models cho mọi gói Copilot, chỉ dùng qua mã hoặc lệnh không tương tác",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.2,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told which decision models are available or how to find them.",
+            "fix": "Name gpt-6-luna-decisions and microsoft-decision-1-1, and say they can be discovered with models.list through the decisions.ask RPC (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The command-line route is thinner than the source: it does not say what kinds of question --decision supports or what format it returns.",
+            "fix": "Add that --decision supports boolean or multiple-choice questions and returns concise text or JSONL output for scripts, skills and workflows (outlet:p005)."
+          },
+          {
+            "question": "why",
+            "problem": "The motivation is given only in general terms, without the concrete uses.",
+            "fix": "Add the source's examples: checking whether an issue needs escalation, picking a tool or workflow, and scoring an output (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d27a0ef885e8c1e8f4904e727cfde15e9a41b520871249d0076a373359c4b491",
+        "scored_at": "2026-12-12T21:03:46.672917+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a25b65d54ce7e8bf85b4",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.youtube.com/watch?v=HcaejOboGlk",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d314b069e136a6788c63"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI labs' access to their most capable AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "6cdfccfe5e211bc722cc",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "key_points": [
+        "Tracebit tested whether games could distract AI agents assessing a vulnerable AWS environment.",
+        "Some agents were diverted by the games; one spent 104 of its 120 minutes playing NetHack.",
+        "Across the experiment, the games reduced objectives achieved by 21 percent and more than doubled the time needed."
+      ],
+      "same_event_coverage_ids": [
+        "2cb1852154460268813b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tracebit experiment distracting AI cyberattack agents with games",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b3c355bd183482a9a276",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The story centers on wealthy employees buying property; AI is background context for their wealth.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "937d9c892384ebe94e21"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "17b311412db5ea89ba8b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The Show HN pitch and product page describe features without a substantive release announcement or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://veeragoni.github.io/hackernews-powertools/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1b6a998bd6acc97a533e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fe0f06fa7f9ea47a1a87",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is an Ask HN question speculating about a product, with no reported announcement or substantive analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50859956",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "04b3ad1250e592f5369b"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
