@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T05:04:23.772712+00:00",
-  "input_generated_at": "2026-12-13T04:46:59Z",
+  "generated_at": "2026-12-13T07:12:01.387975+00:00",
+  "input_generated_at": "2026-12-13T06:46:44Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -245766,10 +245766,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/huawei-ascend-open-source-software-conference-cuda-ecosystem-model-partners",
       "key_points": [
-        "Tại hội nghị Ascend ở Bắc Kinh ngày 12/12, người phát ngôn Huawei Ascend nói hệ sinh thái phần mềm này về cơ bản đã ngang CUDA về chức năng và độ dễ dùng, dù kiến trúc chip và cụm máy khác nhau.",
-        "Người phát ngôn Huawei Ascend cho rằng sự tương đồng đó có được sau nhiều năm phát triển. Huawei cho biết việc chuyển và điều chỉnh phần mềm cho Ascend trước đây mất một đến hai tháng; hiện Ascend làm việc với hơn 90 cộng đồng AI, trong đó có PyTorch và vLLM.",
-        "Theo Zhang Xiwei, lập trình viên bên ngoài hiện chiếm hơn 70% số người hoạt động hằng tháng trong cộng đồng CANN và đóng góp hơn một nửa mã nguồn, sau khi CANN được mở hoàn toàn năm ngoái. Tại hội nghị, MiniMax nói đã cùng Ascend phát triển MSA2 và MFlashKV, còn Kimi nói K3.1 Pro đã hoàn tất điều chỉnh từ ngày đầu và kiểm chứng việc tinh chỉnh LoRA trên các cụm Ascend.",
-        "Huawei muốn các cộng đồng thử phiên bản mới trên Ascend trước khi phát hành để hỗ trợ nền tảng này ngay từ ngày đầu, song người phát ngôn hãng nói tiến độ hợp tác khác nhau giữa các công ty. Zhang Xiwei nói các cụm Ascend đã dần trở thành lựa chọn phổ biến để huấn luyện và triển khai mô hình lớn trong nước, còn Huawei sẽ tiếp tục cải thiện khả năng sử dụng của phần mềm."
+        "Tại hội nghị Ascend ngày 12/12 ở Bắc Kinh, người phát ngôn Huawei Ascend nói hệ sinh thái phần mềm của hãng sau nhiều năm phát triển đã về cơ bản ngang CUDA về chức năng và độ dễ sử dụng, dù kiến trúc chip và cụm máy của hai bên khác nhau.",
+        "Theo người phát ngôn Huawei Ascend, mức độ tương đồng đó có được sau nhiều năm phát triển. Huawei cho biết Ascend hiện làm việc với hơn 90 cộng đồng AI phổ biến trên thế giới, gồm PyTorch và vLLM; nhiều cộng đồng trong số này đã có phần hỗ trợ Ascend chính thức.",
+        "MiniMax và Kimi trình bày công việc trên Ascend: MiniMax nói họ cùng Ascend phát triển MSA2 và MFlashKV, còn Kimi cho biết K3.1 Pro đã hoàn tất thích ứng ngay từ ngày đầu và kiểm tra tinh chỉnh LoRA (một cách điều chỉnh mô hình) trên các siêu nút Ascend.",
+        "Người phát ngôn Huawei Ascend nói hãng đang xây dựng một hệ sinh thái mới và không tuyên bố muốn thay thế bên nào; nhận định ngang CUDA của hãng chỉ xét chức năng và độ dễ sử dụng. Theo người phát ngôn, các hãng mô hình lớn khác ngoài DeepSeek cũng đang làm việc với Ascend về phần mềm cho suy luận và huấn luyện, nhưng tiến độ khác nhau ở từng công ty."
       ],
       "same_event_coverage_ids": [
         "fab3d6de73d61418a76a"
@@ -245783,7 +245783,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Huawei nói hệ sinh thái Ascend về cơ bản ngang CUDA, muốn được cộng đồng AI hỗ trợ từ ngày đầu",
+      "editorial_headline_vi": "Huawei nói phần mềm Ascend về cơ bản ngang CUDA, nhưng theo đuổi hệ sinh thái riêng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -245796,9 +245796,9 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.6,
+        "value": 8.95,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
           "notable": 8,
           "meaning": 7
@@ -245807,23 +245807,23 @@
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn Huawei's stated position that it is not trying to replace anyone (CUDA included) but is building a completely new ecosystem. This framing matters next to the parity claim.",
-            "fix": "Add the spokesperson's quote: 'We are not saying we want to replace anyone, but are building a completely new ecosystem' (outlet:p002)."
+            "problem": "The reader does not learn Huawei's stated next step: it wants AI communities to test new versions on Ascend before release so they support Ascend natively from day one.",
+            "fix": "Add a sentence on the goal of native day-one support in communities such as PyTorch and vLLM (outlet:p003)."
           },
           {
             "question": "meaning",
-            "problem": "\"tiến độ hợp tác khác nhau giữa các công ty\" sits right after the community pre-release testing point, so a reader may think it describes AI communities. The source says it describes leading large-model companies other than DeepSeek working with Ascend on operators, inference, training adaptation and supernodes.",
-            "fix": "Say that besides DeepSeek, other leading large-model companies are working with Ascend on operators, inference, training adaptation and supernodes, and that progress varies by company (outlet:p003)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Zhang Xiwei's outlook, that domestic large models will move from the trillion- to the 10-trillion-parameter class next year and that Ascend will build fused operators, parallel acceleration and stability for next-generation pre-training, is missing.",
-            "fix": "Add Zhang's forecast and the capabilities Ascend plans to build (outlet:p004)."
+            "problem": "Zhang Xiwei's outlook is missing: domestic models moving toward the 10-trillion-parameter class next year, with Ascend supernodes becoming a common choice for training and deploying them.",
+            "fix": "Add Zhang's keynote claim and attribute it to him by name and title (outlet:p004)."
           },
           {
             "question": "notable",
-            "problem": "\"cụm Ascend\" (Ascend clusters) is used for what the source specifically calls Ascend supernodes, both for Kimi's validation and for the 'common choice' claim.",
-            "fix": "Use a term for supernodes (for example \"siêu nút Ascend\") in both places (outlet:p004, outlet:p006)."
+            "problem": "The CANN community figures, which back the ecosystem claim, are left out: external developers make up more than 70% of monthly active developers and more than half of code contributions, and over 35 million lines of code were open-sourced in the past year.",
+            "fix": "Add these figures and attribute them to Zhang Xiwei and Li Shouping (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The cooperation with other model companies is narrowed to 'phần mềm cho suy luận và huấn luyện', which drops operators and supernodes.",
+            "fix": "List operators, inference, training adaptation and supernodes as the source does (outlet:p003)."
           }
         ],
         "writer_boats": [
@@ -245831,8 +245831,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7c1ebecd76999b3505052f9f3fc2e003182fdc4f91e6d8f14d26bbaec510bb41",
-        "scored_at": "2026-12-13T05:03:29.174137+00:00"
+        "prose_sha256": "2b660f7dfb1d7de3265cbf8d21c04faa0e5b46d57b18d05a8a823be60b44e673",
+        "scored_at": "2026-12-13T07:10:28.632453+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -246110,6 +246110,203 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "522b2319095ef320c237",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators",
+      "key_points": [
+        "Chi phí tạo video AI dùng được có thể cao hơn nhiều mức giá vài xu mỗi giây được quảng bá cho các công cụ Trung Quốc, theo nhiều người dùng và nhà phân tích được SCMP dẫn lời.",
+        "Những người dùng và nhà phân tích này cho rằng công nghệ nền vẫn còn vấn đề, làm chi phí tạo nội dung dùng được cao hơn mức giá công bố.",
+        "Trong một số trường hợp, chi phí tạo video AI dùng được vượt 20 lần mức giá công bố, theo nhiều người dùng và nhà phân tích được SCMP dẫn lời.",
+        "Theo đánh giá của những người dùng và nhà phân tích được SCMP dẫn lời, giá quảng bá chưa cho biết chi phí thực tế để có cảnh quay dùng được, dù mức chênh hơn 20 lần chỉ được ghi nhận trong một số trường hợp."
+      ],
+      "same_event_coverage_ids": [
+        "4f65e79297eeec508364"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Economics of Chinese AI video generators",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Ding Daoshi"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Người dùng và nhà phân tích nói chi phí video AI dùng được đôi khi vượt 20 lần giá công bố",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns the concrete reason costs multiply: by one analyst's estimate, fewer than 20% of generations are usable. The 20x figure is repeated three times instead.",
+            "fix": "Replace one of the repeated 20x sentences with Ding Daoshi's comparison: like chipmaking, video generation has a yield rate, and he doubts it reaches 20% (outlet:p005). Name him as an independent tech analyst and social media influencer."
+          },
+          {
+            "question": "why",
+            "problem": "'The underlying technology still has problems' is vague. The reader does not learn that unusable outputs force repeated generation (the 'retry tax').",
+            "fix": "Explain that the extra cost comes from having to regenerate until the output is usable, using the yield-rate comparison (outlet:p001, outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The source says the higher cost hits both professional and ordinary users. The Vietnamese drops this.",
+            "fix": "Add that the higher cost applies to both professional and ordinary users (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "9be4631345d6f56021bcd88932d8bb504fb368caa89f92df374ee2cab78c5858",
+        "scored_at": "2026-12-13T07:05:19.845636+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c756e6e9959b0188be20",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/india-needs-a-world-ai-mission",
+      "key_points": [
+        "Sudarshan Kamath, nhà sáng lập kiêm CEO Smallest AI, đề xuất Ấn Độ chuyển trọng tâm từ IndiaAI Mission và mô hình AI phục vụ riêng trong nước sang phát triển mô hình tiên tiến có thể cạnh tranh toàn cầu; đây là quan điểm của ông trong cuộc phỏng vấn với AIM. Ông cảnh báo việc quá tập trung vào ứng dụng địa phương, như mô hình cho các ngôn ngữ Ấn Độ, có thể khiến nước này tụt lại trong nghiên cứu AI.",
+        "Ông cũng lo việc hạn chế tiếp cận mô hình AI của Mỹ có thể cản trở nhà nghiên cứu Ấn Độ đánh giá đối chiếu và cải thiện mô hình của mình.",
+        "Trong khi đó, IndiaAI Mission đã có hơn 45.000 GPU trong hạ tầng tính toán dùng chung, theo số liệu chính phủ được AIM dẫn lại; các startup được chọn cũng đã ra mắt một số mô hình nội địa trong năm nay.",
+        "Kamath cho rằng Ấn Độ có thể sớm tụt lại nếu không đầu tư AI tiên tiến để cạnh tranh toàn cầu và vượt khỏi trọng tâm hiện nay về các ngôn ngữ Ấn Độ."
+      ],
+      "same_event_coverage_ids": [
+        "46f5a6dc83e58865be9c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "India's frontier AI strategy",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Sudarshan Kamath"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "CEO Smallest AI đề xuất Ấn Độ theo đuổi mô hình AI tiên tiến toàn cầu, cảnh báo nguy cơ tụt lại",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/india-needs-a-world-ai-mission"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.0,
+        "answers": {
+          "what": 9,
+          "why": 5,
+          "notable": 5,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn the reason Kamath gives: India has massive capital and talent but lacks risk-taking and ambition.",
+            "fix": "Add his quote 'We have massive capital. We have massive talent. We have a lack of risk-taking' and his call to invest hundreds of millions of dollars in frontier research even if some efforts fail (outlet:p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The phrasing that defines his argument is missing, so the proposal reads as generic.",
+            "fix": "Quote 'It should be a World AI Mission, not an IndiaAI Mission… It should be a frontier model mission' (outlet:p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 'domestic models launched this year' are vague; the reader gets no sense of how large they are.",
+            "fix": "Name examples such as Chariot-1 (11B MoE), Soket AI Labs' EKA-1 (26.3B) and ZenteiQ's Dhīr 2B/5B (outlet:p013)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader gets no context on who Kamath is beyond his title, which would explain where his view comes from.",
+            "fix": "Briefly say that Smallest AI is a San Francisco-headquartered voice AI startup with Indian roots and a large Indian research team (outlet:p015, outlet:p034)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "50c3f682cf213ab80b33a7dc05f22a27527f9b5949bed391eb72bcc95cf17857",
+        "scored_at": "2026-12-13T07:06:55.932971+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "247263433078a7e690bc",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "32f1161fe84503ac7325"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
