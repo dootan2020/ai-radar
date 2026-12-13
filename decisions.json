@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T07:12:01.387975+00:00",
-  "input_generated_at": "2026-12-13T06:46:44Z",
+  "generated_at": "2026-12-13T09:12:23.079325+00:00",
+  "input_generated_at": "2026-12-13T08:46:50Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -246130,10 +246130,10 @@
       "use_original_title": false,
       "source_url": "https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators",
       "key_points": [
-        "Chi phí tạo video AI dùng được có thể cao hơn nhiều mức giá vài xu mỗi giây được quảng bá cho các công cụ Trung Quốc, theo nhiều người dùng và nhà phân tích được SCMP dẫn lời.",
-        "Những người dùng và nhà phân tích này cho rằng công nghệ nền vẫn còn vấn đề, làm chi phí tạo nội dung dùng được cao hơn mức giá công bố.",
-        "Trong một số trường hợp, chi phí tạo video AI dùng được vượt 20 lần mức giá công bố, theo nhiều người dùng và nhà phân tích được SCMP dẫn lời.",
-        "Theo đánh giá của những người dùng và nhà phân tích được SCMP dẫn lời, giá quảng bá chưa cho biết chi phí thực tế để có cảnh quay dùng được, dù mức chênh hơn 20 lần chỉ được ghi nhận trong một số trường hợp."
+        "Chi phí tạo video AI dùng được đôi khi cao hơn 20 lần mức giá công bố, theo nhiều người dùng và nhà phân tích được SCMP dẫn lời. Nhận định này áp dụng cho cả người dùng chuyên nghiệp lẫn người dùng phổ thông, trong khi mức giá quảng bá chỉ vài xu Mỹ cho mỗi giây video.",
+        "Theo nhiều người dùng và nhà phân tích được SCMP dẫn lời, các vấn đề còn tồn tại của công nghệ tạo video khiến chi phí để có nội dung dùng được cao hơn giá công bố.",
+        "Ding Daoshi, nhà phân tích công nghệ độc lập và người có ảnh hưởng trên mạng xã hội Trung Quốc, ví việc tạo video với sản xuất chip: cả hai đều có tỷ lệ thành phẩm.",
+        "Theo những người dùng và nhà phân tích được SCMP dẫn lời, giá quảng bá theo giây chưa cho biết chi phí để có video dùng được; mức vượt 20 lần chỉ xảy ra trong một số trường hợp."
       ],
       "same_event_coverage_ids": [
         "4f65e79297eeec508364"
@@ -246149,7 +246149,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Người dùng và nhà phân tích nói chi phí video AI dùng được đôi khi vượt 20 lần giá công bố",
+      "editorial_headline_vi": "Người dùng và nhà phân tích: video AI Trung Quốc dùng được đôi khi tốn hơn 20 lần giá công bố",
       "summary_sources": [
         {
           "id": "outlet",
@@ -246162,29 +246162,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.2,
+        "value": 8.25,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 8,
-          "notable": 7,
+          "notable": 6,
           "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader never learns the concrete reason costs multiply: by one analyst's estimate, fewer than 20% of generations are usable. The 20x figure is repeated three times instead.",
-            "fix": "Replace one of the repeated 20x sentences with Ding Daoshi's comparison: like chipmaking, video generation has a yield rate, and he doubts it reaches 20% (outlet:p005). Name him as an independent tech analyst and social media influencer."
+            "problem": "The reader is told there is a 'yield rate' but not how low it is, so the comparison has no number behind it.",
+            "fix": "Add Ding's estimate that the yield of usable video probably does not even reach 20 per cent (outlet:p005)."
           },
           {
             "question": "why",
-            "problem": "'The underlying technology still has problems' is vague. The reader does not learn that unusable outputs force repeated generation (the 'retry tax').",
-            "fix": "Explain that the extra cost comes from having to regenerate until the output is usable, using the yield-rate comparison (outlet:p001, outlet:p005)."
-          },
-          {
-            "question": "what",
-            "problem": "The source says the higher cost hits both professional and ordinary users. The Vietnamese drops this.",
-            "fix": "Add that the higher cost applies to both professional and ordinary users (outlet:p004)."
+            "problem": "The reader is not told how the cost multiplies: unusable clips have to be generated again, and each retry is paid for.",
+            "fix": "Say that usable footage needs repeated regeneration, a 'retry tax', which is why the real cost is far above the per-second price (outlet:p001, outlet:p002, outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -246192,8 +246187,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "9be4631345d6f56021bcd88932d8bb504fb368caa89f92df374ee2cab78c5858",
-        "scored_at": "2026-12-13T07:05:19.845636+00:00"
+        "prose_sha256": "ceab6c03472c33c46bc94dd75efdd14b90195b946b4db1d37cba2ca0a127439a",
+        "scored_at": "2026-12-13T09:11:10.521227+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -246215,10 +246210,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-features/india-needs-a-world-ai-mission",
       "key_points": [
-        "Sudarshan Kamath, nhà sáng lập kiêm CEO Smallest AI, đề xuất Ấn Độ chuyển trọng tâm từ IndiaAI Mission và mô hình AI phục vụ riêng trong nước sang phát triển mô hình tiên tiến có thể cạnh tranh toàn cầu; đây là quan điểm của ông trong cuộc phỏng vấn với AIM. Ông cảnh báo việc quá tập trung vào ứng dụng địa phương, như mô hình cho các ngôn ngữ Ấn Độ, có thể khiến nước này tụt lại trong nghiên cứu AI.",
-        "Ông cũng lo việc hạn chế tiếp cận mô hình AI của Mỹ có thể cản trở nhà nghiên cứu Ấn Độ đánh giá đối chiếu và cải thiện mô hình của mình.",
-        "Trong khi đó, IndiaAI Mission đã có hơn 45.000 GPU trong hạ tầng tính toán dùng chung, theo số liệu chính phủ được AIM dẫn lại; các startup được chọn cũng đã ra mắt một số mô hình nội địa trong năm nay.",
-        "Kamath cho rằng Ấn Độ có thể sớm tụt lại nếu không đầu tư AI tiên tiến để cạnh tranh toàn cầu và vượt khỏi trọng tâm hiện nay về các ngôn ngữ Ấn Độ."
+        "Sudarshan Kamath, nhà sáng lập kiêm CEO Smallest AI, cho rằng Ấn Độ cần tập trung phát triển mô hình AI tiên tiến có thể cạnh tranh toàn cầu. Theo ông, nước này có nguy cơ tụt lại nếu quá chú trọng các ứng dụng trong nước như mô hình cho ngôn ngữ Ấn Độ.",
+        "Ông cũng cảnh báo việc khó tiếp cận các mô hình AI của Mỹ có thể cản trở nhà nghiên cứu Ấn Độ đối chiếu và cải thiện mô hình của mình.",
+        "Kamath gọi đề xuất của mình là “World AI Mission” và muốn chương trình hướng vào mô hình AI tiên tiến, thay cho trọng tâm xây dựng mô hình chỉ phục vụ quốc gia.",
+        "Kamath cho rằng Ấn Độ có thể sớm tụt lại nếu không đầu tư nghiên cứu AI tiên tiến để cạnh tranh toàn cầu và mở rộng trọng tâm ra ngoài các ngôn ngữ Ấn Độ."
       ],
       "same_event_coverage_ids": [
         "46f5a6dc83e58865be9c"
@@ -246234,7 +246229,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "CEO Smallest AI đề xuất Ấn Độ theo đuổi mô hình AI tiên tiến toàn cầu, cảnh báo nguy cơ tụt lại",
+      "editorial_headline_vi": "CEO Smallest AI đề xuất “World AI Mission” để Ấn Độ phát triển mô hình AI cạnh tranh toàn cầu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -246247,34 +246242,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.0,
+        "value": 6.9,
         "answers": {
           "what": 9,
-          "why": 5,
+          "why": 6,
           "notable": 5,
-          "meaning": 9
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "why",
-            "problem": "The reader does not learn the reason Kamath gives: India has massive capital and talent but lacks risk-taking and ambition.",
-            "fix": "Add his quote 'We have massive capital. We have massive talent. We have a lack of risk-taking' and his call to invest hundreds of millions of dollars in frontier research even if some efforts fail (outlet:p010)."
+            "problem": "The reader does not learn Kamath's core diagnosis of what is holding India back.",
+            "fix": "Quote that India has 'massive capital' and 'massive talent' but 'a lack of risk-taking', and that it should be willing to invest hundreds of millions of dollars in frontier research even if some efforts fail (outlet:p010)."
           },
           {
             "question": "notable",
-            "problem": "The phrasing that defines his argument is missing, so the proposal reads as generic.",
-            "fix": "Quote 'It should be a World AI Mission, not an IndiaAI Mission… It should be a frontier model mission' (outlet:p009)."
+            "problem": "'World AI Mission' is presented as a standalone proposal. The reader is not told it is a direct critique of the government's IndiaAI Mission and its sovereign-model focus.",
+            "fix": "State that he said it should be 'a World AI Mission, not an IndiaAI Mission', a frontier model mission rather than a sovereign one (outlet:p009)."
           },
           {
-            "question": "notable",
-            "problem": "The 'domestic models launched this year' are vague; the reader gets no sense of how large they are.",
-            "fix": "Name examples such as Chariot-1 (11B MoE), Soket AI Labs' EKA-1 (26.3B) and ZenteiQ's Dhīr 2B/5B (outlet:p013)."
+            "question": "meaning",
+            "problem": "The reader gets no sense of where the government already stands, so the critique lacks context.",
+            "fix": "Add that the IndiaAI Mission now has more than 45,000 GPUs in shared compute and that startups under it have launched several indigenous models this year, such as Chariot-1 and EKA-1 (outlet:p012, outlet:p013)."
           },
           {
             "question": "what",
-            "problem": "The reader gets no context on who Kamath is beyond his title, which would explain where his view comes from.",
-            "fix": "Briefly say that Smallest AI is a San Francisco-headquartered voice AI startup with Indian roots and a large Indian research team (outlet:p015, outlet:p034)."
+            "problem": "The reader is not told who Kamath's company is, which bears on how much weight his view carries.",
+            "fix": "Briefly note that Smallest AI is a San Francisco-headquartered voice AI startup with Indian roots that raised a $13 million Series A (outlet:p015, outlet:p016, outlet:p017)."
           }
         ],
         "writer_boats": [
@@ -246282,8 +246277,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "50c3f682cf213ab80b33a7dc05f22a27527f9b5949bed391eb72bcc95cf17857",
-        "scored_at": "2026-12-13T07:06:55.932971+00:00"
+        "prose_sha256": "f6d93c1f4b0a410f8aa44ed8baecfaaed5f28fc29605ca5cc90c5c10ad60a6ba",
+        "scored_at": "2026-12-13T09:11:10.521520+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -246305,6 +246300,166 @@
       "key_points": [],
       "same_event_coverage_ids": [
         "32f1161fe84503ac7325"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9bbcf2d3b5208cfe9890",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/hengyi-era-changfeng-risc-v-cpu-data-center-ai-agent",
+      "key_points": [
+        "Hengyi Era ra mắt CPU RISC-V Changfeng ngày 10/12/2026 tại Thượng Hải, cùng ba công cụ hỗ trợ chuyển phần mềm, đo hiệu năng và mô hình hóa thiết kế CPU. Theo công ty, Changfeng đạt 77 điểm ở 3 GHz trong SPECint2006 (bài kiểm tra hiệu năng xử lý số nguyên của một nhân CPU).",
+        "Hengyi Era cho biết hãng tối ưu khâu nạp lệnh, thực thi và hệ thống bộ nhớ của Changfeng cho tác vụ của tác nhân AI (phần mềm AI thực hiện nhiệm vụ qua nhiều bước), vốn có lịch xử lý phức tạp, thường rẽ nhánh và truy cập bộ nhớ bất thường.",
+        "Đến ngày 1/12, Hengyi Era cho biết nền tảng đã hoàn tất 302 trường hợp chuyển phần mềm, gồm công cụ lập trình, cơ sở dữ liệu, phần mềm đám mây và bộ phần mềm AI. Theo hãng, việc phối hợp nhiều tác nhân AI có thể rút công việc chuyển đổi vốn mất vài ngày hoặc vài tuần xuống còn vài giờ.",
+        "Trong quy trình Hengyi Era trình bày, hãng lấy tác vụ của người dùng, chuyển phần mềm trong QEMU, thử trên mô hình kiến trúc và bản mẫu FPGA, rồi điều chỉnh kiến trúc theo mục tiêu hiệu năng. PANDaily nhận xét quy trình này cho phần mềm tham gia định hình phần cứng từ đầu, thay vì chỉ được điều chỉnh sau khi CPU hoàn tất."
+      ],
+      "same_event_coverage_ids": [
+        "b5c9512402a933208d9a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Hengyi Era Changfeng RISC-V CPU",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Hengyi Era ra mắt CPU RISC-V Changfeng, công bố 302 trường hợp chuyển phần mềm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/hengyi-era-changfeng-risc-v-cpu-data-center-ai-agent"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.7,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "role",
+            "summary_text": "PANDaily nhận xét quy trình này cho phần mềm tham gia định hình phần cứng từ đầu, thay vì chỉ được điều chỉnh sau khi CPU hoàn tất.",
+            "explanation": "In outlet:p005, the statement that software takes part in hardware definition from the start comes inside the description of the co-design approach Hengyi Era outlined. It is the company's framing, not commentary from PANDaily."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The conclusion that software helps shape the hardware from the start is credited to PANDaily as the outlet's own assessment.",
+            "fix": "Credit it to Hengyi Era as part of the co-design approach the company described (outlet:p005), for example 'Theo Hengyi Era, cách làm này...'."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader gets the 77 points but not the context that makes the score notable: the company calls it the highest known result among RISC-V CPUs, and it equals more than 25 points per GHz.",
+            "fix": "Add the company's claim of more than 25 points/GHz and the highest known result among RISC-V CPUs, clearly attributed to the company (outlet:p002)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told who the chip is for (next-generation high-performance data centers) or what the migration platform is for (moving existing x86 software to RISC-V).",
+            "fix": "State that Changfeng targets data centers and AI agent computing (outlet:p002), and that the platform finds x86-specific code and moves software to RISC-V (outlet:p003)."
+          },
+          {
+            "question": "what",
+            "problem": "The launch setting is thinner than the source: the 2026 RISC-V Industry Conference is not named.",
+            "fix": "Mention that the launch took place at the 2026 RISC-V Industry Conference in Shanghai (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0117e4f75f02469bbaff3eab0f459de7c03efe7cfd2f8066f629315989fc7765",
+        "scored_at": "2026-12-13T09:08:40.271658+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "effd87d2fc6a44a3c4ed",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/openjiuwen-fast-evolve-evotrias-algorithm-optimization-coding-agents",
+      "key_points": [
+        "openJiuwen's CoRSI team released FAST-Evolve, an open-source toolchain for algorithm optimization.",
+        "Its first tool, EvoTrias, integrates with coding agents through skills, an MCP server, and hooks.",
+        "The project's GitHub repository says it was developed by Taylor Lab at Huawei Technologies and is licensed under Apache 2.0."
+      ],
+      "same_event_coverage_ids": [
+        "734371a1c226e76939d5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "FAST-Evolve and EvoTrias",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "cc4e39d94fb915da7d04",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported event concerns military software dependencies and access restrictions; AI is only the means used to inspect the packages.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "183d5d9b6821638d0a93"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "34a30a06980f1a284779",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An encyclopedia entry about the AI effect reports no news event or original analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://en.wikipedia.org/wiki/AI_effect",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "836ef40b774bbc3ea84a"
       ],
       "split_coverage_ids": []
     }
