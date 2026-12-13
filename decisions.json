@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T11:05:37.872676+00:00",
-  "input_generated_at": "2026-12-13T10:46:46Z",
+  "generated_at": "2026-12-13T13:16:53.348339+00:00",
+  "input_generated_at": "2026-12-13T12:46:34Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -246457,6 +246457,172 @@
         "836ef40b774bbc3ea84a"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "58118fc5d598d0282176",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The article centers on the Industrial Revolution and living standards; AI appears as context for a BBC debate.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.scmp.com/opinion/world-opinion/article/3377696/was-industrial-revolution-good-ordinary-people-it-depends",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ca20fd0b48253d7b2ec0"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ee1693b31c6da12df840",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "key_points": [
+        "Google released Nano Banana 3 earlier this week.",
+        "Google emphasized precision and control when editing real and generated images.",
+        "The model adds editing features focused on smaller changes, including adaptive shadows and style consistency."
+      ],
+      "same_event_coverage_ids": [
+        "4977a7cf39c869db901c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google Nano Banana 3",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "01477a1a2bae45ab760a",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
+      "key_points": [
+        "Một trợ giảng báo Christopher Makler, giảng viên kinh tế Stanford, rằng một bài tự ra đề thi cuối kỳ rõ ràng do AI viết; ông nhắc lớp việc nộp bài không tự làm vi phạm Honor Code. Makler nhận dồn dập lời xin lỗi, song ông nói vài người chỉ nhờ AI định dạng hoặc sửa lỗi, còn nhiều người giao cả việc suy nghĩ và sáng tạo cho AI.",
+        "Makler dùng bài tự ra đề để xét A-plus vì bài tập nhóm và bài kiểm tra chưa cho thấy đầy đủ năng lực từng người. Theo ông, AI phổ biến, dễ dùng cùng áp lực tạo nhiều sản phẩm làm sinh viên thấy bài tự làm chưa đủ tốt; ông không coi đó là lỗi đạo đức của họ.",
+        "Một sinh viên kể đã tự nghĩ câu hỏi nhưng phút cuối nhờ AI làm nó phức tạp hơn và viết phần giải thích; người khác nhờ ChatGPT viết tiếp từ ý tưởng, gồm cả phương án sai. Makler còn thuật lại việc sinh viên nhờ AI tạo các phương án trả lời và tìm những con số dễ gây nhầm lẫn cho câu hỏi.",
+        "Makler thừa nhận ông chưa nói rõ bài tập không cần hoàn hảo và viết rằng mình cũng đã phụ lòng sinh viên. Ông cho biết lần xét A với A-plus tới đây chỉ dựa vào bài kiểm tra và bài tập; theo ông, cả thầy lẫn trò sẽ mất “một phần nhỏ tính người”."
+      ],
+      "same_event_coverage_ids": [
+        "510fbd5e17702864bb2d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI’s effects on students",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Christopher Makler"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Giảng viên Stanford nhận nhiều lời xin lỗi sau khi một bài tự ra đề bị phát hiện dùng AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn how much bigger the response was than Makler expected, or that the students who apologized were hard-working and had not set out to cheat. That context is what turns the story from a cheating case into a story about self-doubt.",
+            "fix": "Add that he expected two or three replies but got a flood (outlet:p009-p010), and that these were good students who came to lectures, section and office hours and had not set out to cheat (outlet:p013-p014)."
+          },
+          {
+            "question": "why",
+            "problem": "Part of the motive the source gives is missing: the world implies that students who do not use AI will fall behind their peers.",
+            "fix": "Add the fear of falling behind peers alongside the pressure to produce a lot (outlet:p015)."
+          },
+          {
+            "question": "what",
+            "problem": "'Bài tập nhóm' makes the problem sets sound like official group assignments. The source says they were homework that students were allowed to do in groups, so they did not show individual understanding.",
+            "fix": "Say 'bài tập về nhà (sinh viên được làm theo nhóm)' instead (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c7af19492e3c2ac1babe967b5455d1794eefc050958c2130182be09e8a5ed0ab",
+        "scored_at": "2026-12-13T13:09:28.877401+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "bf74a4a7357570caefec",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.rnz.co.nz/life/relationships/family/human-babies-are-better-than-ai-at-learning-language",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "77451ed928a1465f0414"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI language learning compared with babies",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
