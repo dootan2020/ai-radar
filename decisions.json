@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T21:10:11.643903+00:00",
-  "input_generated_at": "2026-12-13T20:46:24Z",
+  "generated_at": "2026-12-13T23:09:35.227265+00:00",
+  "input_generated_at": "2026-12-13T22:46:19Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -247054,10 +247054,10 @@
       "use_original_title": false,
       "source_url": "https://www.sid.ai/research/llm-output-vs-human-text",
       "key_points": [
-        "Nhóm tác giả ước tính trong năm 2026, LLM (mô hình ngôn ngữ lớn) tạo lượng token đầu ra tương đương toàn bộ chữ trên web công khai sau mỗi 15 ngày; web ở đây gồm các trang có thể tìm thấy qua công cụ tìm kiếm.",
-        "Theo nhóm tác giả, phép đo nhằm so sánh quy mô văn bản số đã tích lũy với tốc độ tạo token đầu ra của LLM. Họ tính token đầu ra bằng tổng token LLM xử lý sau khi trừ token đầu vào và token được lưu đệm.",
-        "Nhóm tác giả ước tính văn bản số do con người tạo ra có khoảng 8,7Q token, trong đó web công khai được lập chỉ mục có 0,6Q và phần không nằm trên web đó có 8,1Q. Trung Quốc báo cáo mức 500T token mỗi ngày vào tháng 6/2026; nhóm tác giả nói nếu đúng, mức này tương đương khoảng hai phần ba lưu lượng toàn cầu, nhưng gần như không thể kiểm chứng.",
-        "Nhóm tác giả cho rằng mốc so sánh của họ có thể còn thận trọng vì văn bản AI đã xuất hiện trên web hoặc trong dữ liệu riêng tư vẫn được tính vào phía văn bản của con người. Tuy vậy, mốc 15 ngày phụ thuộc ước tính quy mô web: nếu lấy cận trên của khoảng tin cậy 95% rồi suy ra web có 2,5Q token vào cuối năm 2026, nhóm tác giả tính được 62 ngày; họ cũng xem các số liệu này là ước tính thô."
+        "Nhóm tác giả ước tính trong năm 2026, LLM (mô hình ngôn ngữ lớn) tạo lượng token đầu ra tương đương văn bản trên web công khai được công cụ tìm kiếm lập chỉ mục sau mỗi 15 ngày. Họ ước tính kho văn bản số tích lũy do con người tạo ra khoảng 8,7Q token, gồm 0,6Q trên web được lập chỉ mục và 8,1Q trong các không gian riêng tư.",
+        "Phép đo đặt tốc độ tạo token đầu ra của LLM cạnh quy mô các kho văn bản đã tích lũy; token đầu ra là tổng token mô hình xử lý sau khi trừ token đầu vào và token lưu đệm. Nhóm tác giả vẫn tính cả văn bản AI đã nằm trong các kho đó và cho rằng cách tính này làm các mốc giao nhau trở thành ước tính thận trọng.",
+        "Số liệu do chính phủ Trung Quốc báo cáo tăng 500 lần, từ 1T token/ngày vào tháng 1/2025 lên 500T token/ngày vào tháng 6/2026; nhóm tác giả tính rằng mức sau, nếu đúng, chiếm khoảng hai phần ba lượng token toàn cầu. Nhóm tác giả đánh giá mức 500T token/ngày khả thi về kỹ thuật nhưng gần như không thể kiểm chứng.",
+        "Nhóm tác giả gọi các con số là ước tính thô nhưng ít nhạy với giả định: nếu nhân viên tri thức viết 3.200 thay vì 1.600 từ/ngày, kho văn bản riêng tư vẫn chỉ lớn hơn lượng LLM tạo trong năm 2026 là 11%."
       ],
       "same_event_coverage_ids": [
         "2fba939b75c274b1c298",
@@ -247089,29 +247089,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.45,
+        "value": 8.3,
         "answers": {
           "what": 9,
           "why": 10,
           "notable": 8,
-          "meaning": 6
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader is not told the paper's broader crossover: LLM output is on track to exceed even the 8.1Q-token stock of private human digital text, with the date moving only to about late January 2027 under an alternative assumption.",
-            "fix": "Add one sentence saying that LLM output is close to overtaking all private human digital text and that changing a key assumption delays this only to about late January 2027 (outlet:p063)."
+            "problem": "The reader is never told the study's main implication: LLM output this year is at or near the size of all human-generated digital text, and under a doubled words-per-day assumption the crossover slips only 4.5 months, to about late January 2027. Without that, the 11% figure in the last paragraph has no point.",
+            "fix": "Finish the sensitivity sentence with the source's conclusion: the crossover is delayed only 4.5 months, to around late January 2027 (p063)."
           },
           {
             "question": "meaning",
-            "problem": "The text says only that the figures are rough estimates. That leaves out the authors' claim that the results are directionally accurate because they are not very sensitive to the assumptions, so the hedge reads stronger than the source states.",
-            "fix": "Pair the 'rough estimates' hedge with the authors' statement that the direction is robust to changed assumptions (outlet:p062)."
+            "problem": "The headline's 15-day figure is presented without its main uncertainty. At the upper bound of the public-web size estimate, it becomes 62 days.",
+            "fix": "Add that, using the upper bound of the 2024 web-size estimate (2.5Q tokens by end of 2026), LLMs would produce a public web's worth of text every 62 days instead of 15 (p064). Optionally mention the wide 95% CI of 130T–2,100T (p045)."
           },
           {
             "question": "notable",
-            "problem": "The China figure is presented only as near impossible to verify. The authors also conclude that it is technically possible even without export-controlled chips.",
-            "fix": "Add that the authors consider 500T tokens per day technically feasible, though near impossible to verify (outlet:p025)."
+            "problem": "The phrase 'vẫn chỉ lớn hơn ... 11%' is ambiguous about what the 11% compares and why it matters.",
+            "fix": "State plainly that under this assumption, private digital text would exceed LLM output generated this year by only 11% (p063)."
+          },
+          {
+            "question": "notable",
+            "problem": "The China figures appear without context, so the reader cannot tell whether they are included in the global estimate.",
+            "fix": "Note that the TokensPerDay estimate the authors rely on does not include the Chinese government's reported volumes (p022)."
           }
         ],
         "writer_boats": [
@@ -247119,8 +247124,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "65e5aafa6b499794a9e78638ab334648deaf5e436fb23e9d6f0d7616aa4ae380",
-        "scored_at": "2026-12-13T21:07:15.444927+00:00"
+        "prose_sha256": "0a55705f27f1005d4e513cd8aecaf1e222ec64995316801eb5e0a53b599bb952",
+        "scored_at": "2026-12-13T23:09:35.223417+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -247174,6 +247179,214 @@
       "same_event_coverage_ids": [
         "beaa9400be2a64e2b65d",
         "f25900849d5dd91c6023"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "848c69f86fce8e9759be",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported event is a disruption of public services by suspected cyberattacks. AI appears only as a concern about possible future attacks.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/12/13/2026/cyberattacks-disrupt-public-services-across-us-states",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3a1a76ac14bc67790a51"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "cb9ecca2849ece77136c",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/13/2026/calls-to-regulate-ai-build-globally",
+      "key_points": [
+        "Phe Dân chủ Mỹ, sau khi giành quyền kiểm soát Quốc hội, nói tuần trước rằng họ dự định lập ủy ban tập trung vào các biện pháp kiểm soát ngành AI. Semafor ghi nhận các lời kêu gọi quản lý AI cũng đến từ lãnh đạo Anh, một quan chức cấp cao Liên Hợp Quốc và các công đoàn lớn.",
+        "Nghiên cứu Pew được Semafor dẫn cho thấy ngày càng nhiều người Mỹ tin AI phát triển quá nhanh và sẽ gây hại cho họ cùng xã hội.",
+        "Tại Anh, thủ tướng được cho là có kế hoạch thúc đẩy việc đặt cơ quan giám sát an toàn trong các công ty AI hàng đầu. Anh sẽ nắm vai trò lãnh đạo G20 vào năm tới.",
+        "Semafor nhận xét mối lo về AI nhìn chung phù hợp với kết quả bầu cử giữa nhiệm kỳ Mỹ, nơi việc phản đối xây dựng hạ tầng công nghệ là một mối quan tâm lớn."
+      ],
+      "same_event_coverage_ids": [
+        "07fda10e1e9919d581f3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Growing calls for AI regulation",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Phe Dân chủ Mỹ tính lập ủy ban AI; thủ tướng Anh được cho là muốn có cơ quan an toàn trong hãng lớn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/13/2026/calls-to-regulate-ai-build-globally"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.15,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The source's main frame, that calls to regulate AI are spreading across several actors at once, comes second, after the Democrats' committee.",
+            "fix": "Open with the spreading calls for AI regulation from US lawmakers, the UK leader, a top UN official and major unions (outlet:p001), then give the Democrats' committee as the US example."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "63e6041b5961653118acdc891ec2b95b242caaa86979e0fe7deb852ab9036526",
+        "scored_at": "2026-12-13T23:05:33.375732+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "36f69b9bba569b8009a0",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "key_points": [
+        "Qua các thử nghiệm cá nhân khi GPT-6.3 Astra mới được cung cấp rộng rãi khoảng 48 giờ, Simon Willison đánh giá làm hoạt hình và dựng hình 2D, 3D là một trong những khả năng ấn tượng nhất của mẫu này. Phần lớn thử nghiệm của ông dùng chế độ Ultra.",
+        "OpenAI đã ngừng mô hình tạo video Sora trước đó trong năm; theo Willison, Astra tạo video hoạt hình ông thử bằng mã lập trình kết hợp mô hình sinh ảnh tĩnh.",
+        "Với yêu cầu làm một video rác AI thật sến và lòe loẹt, Astra dùng sáu ảnh được tạo ra, mỗi ảnh gồm ba khung, rồi viết mã C++ để làm chúng chuyển động. Trong game Battle Drones RTS của Willison, Astra thêm chế độ Afterglow cho phép điều khiển một Goliath và hiệu ứng vệt bánh xe tăng; ông nói nhánh thay đổi này chưa được nhập vào bản chính.",
+        "Willison nhận xét các dự án game của Astra có phong cách dễ nhận ra; David Cramer nói ông đã thấy khoảng nửa tá dự án trông tương tự trong ngày. Ở bài thử Blender của Willison, mặt con vẹt chuyển động không ăn khớp với thân và tệp chỉ dựng phần lọt vào khung hình; ông cho rằng tham khảo thêm video về loài chim này có thể cải thiện kết quả."
+      ],
+      "same_event_coverage_ids": [
+        "e72576136802fedd7a9c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GPT-6.3 Astra’s video and 3D capabilities",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Matthew Berman"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Simon Willison khen GPT-6.3 Astra Ultra làm hoạt hình bằng mã, nhưng thấy giới hạn ở game và Blender",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "simon-willison",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 6,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The headline says Willison 'thấy giới hạn ở game' (found limits in games), but the source says the game became more fun with graphical upgrades (outlet:p053). The only game observation is that Astra has an obvious preferred aesthetic (outlet:p056), not a stated limitation.",
+            "fix": "Reword the headline so only the Blender test shows a weakness, and present the game point as a recognizable house style rather than a limit."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that Astra wrote a custom C++ animation engine with specific parts (tear fluid simulation, coins and banknotes generated in code, pelican leg deformation) or how much code it took.",
+            "fix": "Add that Astra wrote a custom C++ engine for the 30-second video, about 1,635 lines of C++, 660 of Python and 158 of JS, including a tear fluid simulation and coded coins and banknotes (outlet:p024, p026, p029)."
+          },
+          {
+            "question": "notable",
+            "problem": "The audio side of the pipeline is missing, so the reader may think only the visuals were made in code.",
+            "fix": "Mention that narration used CMU's Flite engine and the music was composed in Python with FluidSynth (outlet:p031, p032)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The practical cost context is missing: Willison defaults to Ultra on the $200/month plan, and the 3x usage allowance for 6.3 over 6.2 keeps that well within his budget.",
+            "fix": "Add the plan and allowance detail from outlet:p048."
+          },
+          {
+            "question": "notable",
+            "problem": "The prompt is paraphrased with added adjectives ('thật sến và lòe loẹt'), and the pelican detail, which ChatGPT's memory feature injected without being asked and which Willison dislikes, is absent.",
+            "fix": "Quote the prompt as 'make the most AI-slop video you possibly can' (outlet:p006), and optionally note the memory-injected pelican Easter egg (outlet:p017)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "74f2f7de9055cde740a8df1a5b133a3355c6851fa2c0a414697a94a8c395064a",
+        "scored_at": "2026-12-13T23:05:33.375778+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "aa07eb8a2884286d1271",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The available title and summary focus on Australia’s cyberattacks and their effects. AI identifies the executives approached, but no substantive AI development is reported.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6fd016f69ce0a93eb7d6"
       ],
       "split_coverage_ids": []
     }
