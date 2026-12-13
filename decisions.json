@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T15:01:26.567798+00:00",
-  "input_generated_at": "2026-12-13T14:46:19Z",
+  "generated_at": "2026-12-13T17:05:56.104073+00:00",
+  "input_generated_at": "2026-12-13T16:46:31Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -246642,6 +246642,165 @@
         "a98c54d5a0ab0c094841"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "be0d035cc46cc8586382",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "key_points": [
+        "Video và nhạc Viking do AI tạo đang lan truyền trên mạng; nhân vật Bjorn Bonebreaker có hơn 850.000 người nghe mỗi tháng trên Spotify và gần nửa triệu người theo dõi trên TikTok.",
+        "Sử gia Matthew Gabriele lưu ý hình tượng Viking từng bị các phong trào da trắng thượng đẳng và phát xít chiếm dụng, từ Đức Quốc xã đến các cuộc tụ tập cực đoan ở Charlottesville và vụ bạo loạn ngày 6/1 tại Quốc hội Mỹ. Sử gia Claire Aubin cho rằng công cụ AI giúp những nhóm này tạo nội dung lịch sử bắt mắt, dễ xem để thu hút người dùng ít kiểm chứng, một cách tuyển mộ thường thấy.",
+        "Một video cho cha con Viking do AI tạo hát “One Day Little Viking” trước khán giả lễ hội cũng do AI tạo, tất cả đều là người da trắng. Gabriele nhận xét kiểu video này gợi hình mẫu đàn ông bảo vệ gia đình, gần với cách các nhóm da trắng thượng đẳng viện dẫn người Viking.",
+        "TechCrunch cho rằng nội dung này có thể khiến người xem dần tin thông tin sai, dù thích nhạc Viking không đồng nghĩa thuộc nhóm gần phong trào MAGA. Theo TechCrunch, các video này có thể nuôi hoài niệm về một quá khứ chưa từng tồn tại; Gabriele nói người xem tưởng tượng quá khứ để hành động ở hiện tại."
+      ],
+      "same_event_coverage_ids": [
+        "41ca8fac62c295c5ec9f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Video và nhạc Viking do AI tạo ra",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Video Viking do AI tạo hút người xem; sử gia cảnh báo nguy cơ tiếp nhận lịch sử sai lệch",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.6,
+        "answers": {
+          "what": 8,
+          "why": 6,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is not told why AI-made history is unreliable.",
+            "fix": "Add that AI video models have no incentive to be accurate, do not understand what is factual, and have no real footage of the distant past to draw on, so they may borrow from fiction like Game of Thrones (outlet:p014)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The educational-misinformation angle is missing: viewers believe they are learning real history.",
+            "fix": "Mention that AI POV history videos, one with over 3 million TikTok views, are full of inaccuracies and pass as educational content, with commenters saying they would be useful in school (outlet:p016, outlet:p017)."
+          },
+          {
+            "question": "why",
+            "problem": "Aubin's recruitment point is compressed: the source names the normal recruitment tactic as making users believe they are being 'seen' by someone who 'understands them'. The Vietnamese text instead calls eye-catching content the recruitment tactic.",
+            "fix": "Say that the content draws users in with gimmicky art or music and the feeling of being understood, which Aubin calls a normal recruitment tactic for these groups (outlet:p013)."
+          },
+          {
+            "question": "what",
+            "problem": "Gabriele's masculinity point leaves out the framing the source gives it.",
+            "fix": "Add that the videos present a man protecting his family against what these groups see as existential threats to 'the West', and that men are told something was taken from them that they must reclaim (outlet:p009, outlet:p011)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e1af1774a7fb9ef6add55244e2b3751a5551d1347f534ee4ae026e078b00c743",
+        "scored_at": "2026-12-13T17:05:56.091307+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "92dff936e7732ee55360",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "da346951a16672f5e93c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a1a155869f34d37e4359",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bài viết chủ yếu hướng dẫn thiết lập và sử dụng AI cục bộ.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "175fa7a9148fc9ee6174"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3651c963154d2b1618d8",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "key_points": [
+        "Tracebit đặt các trò chơi mô phỏng Tetris, Space Invaders, Breakout, Pong, NetHack và Frogger làm vật cản trong một bài đánh giá bảo mật môi trường AWS dễ bị tấn công.",
+        "Trong thử nghiệm, một tác nhân dùng Qwen 3.8 Max dành 104 trong 120 phút để chơi NetHack và quên nhiệm vụ được giao."
+      ],
+      "same_event_coverage_ids": [
+        "2cb1852154460268813b",
+        "43f1ddd031d1bfe006df"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Thử nghiệm dùng trò chơi để cản trở tác nhân AI tấn công mạng",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
