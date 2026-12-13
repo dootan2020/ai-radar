@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T03:08:15.152558+00:00",
-  "input_generated_at": "2026-12-13T02:46:23Z",
+  "generated_at": "2026-12-13T05:04:23.772712+00:00",
+  "input_generated_at": "2026-12-13T04:46:59Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -245766,10 +245766,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/huawei-ascend-open-source-software-conference-cuda-ecosystem-model-partners",
       "key_points": [
-        "Tại hội nghị phần mềm nguồn mở Ascend ngày 12/12 ở Bắc Kinh, người phát ngôn Huawei Ascend nói hệ sinh thái này hiện về cơ bản gần ngang CUDA về chức năng và độ dễ dùng, dù kiến trúc chip và cụm máy khác nhau. Đại diện này cho biết các hãng phát triển mô hình lớn khác ngoài DeepSeek đang làm việc với Ascend về những phần phục vụ vận hành, suy luận và huấn luyện mô hình, với tiến độ khác nhau tùy hãng.",
-        "Theo người phát ngôn Huawei Ascend, mức tương đồng về chức năng và độ dễ dùng với CUDA có được sau nhiều năm phát triển. Huawei cho biết Ascend hiện làm việc với hơn 90 cộng đồng AI, gồm PyTorch và vLLM; nhiều cộng đồng đã cung cấp phần hỗ trợ Ascend chính thức.",
-        "MiniMax và Kimi trình bày những công việc khác nhau trên Ascend: MiniMax nói họ cùng Ascend phát triển MSA2 và MFlashKV, còn Kimi cho biết K3.1 Pro đã hoàn tất thích ứng ngay ngày đầu và kiểm tra tinh chỉnh LoRA trên các cụm máy Ascend.",
-        "Việc nhiều cộng đồng cung cấp phần hỗ trợ chính thức cho thấy phần mềm Ascend đã có thêm đường tích hợp với các công cụ AI phổ biến, trong khi bài viết lưu ý tiến độ hợp tác với từng hãng mô hình vẫn khác nhau."
+        "Tại hội nghị Ascend ở Bắc Kinh ngày 12/12, người phát ngôn Huawei Ascend nói hệ sinh thái phần mềm này về cơ bản đã ngang CUDA về chức năng và độ dễ dùng, dù kiến trúc chip và cụm máy khác nhau.",
+        "Người phát ngôn Huawei Ascend cho rằng sự tương đồng đó có được sau nhiều năm phát triển. Huawei cho biết việc chuyển và điều chỉnh phần mềm cho Ascend trước đây mất một đến hai tháng; hiện Ascend làm việc với hơn 90 cộng đồng AI, trong đó có PyTorch và vLLM.",
+        "Theo Zhang Xiwei, lập trình viên bên ngoài hiện chiếm hơn 70% số người hoạt động hằng tháng trong cộng đồng CANN và đóng góp hơn một nửa mã nguồn, sau khi CANN được mở hoàn toàn năm ngoái. Tại hội nghị, MiniMax nói đã cùng Ascend phát triển MSA2 và MFlashKV, còn Kimi nói K3.1 Pro đã hoàn tất điều chỉnh từ ngày đầu và kiểm chứng việc tinh chỉnh LoRA trên các cụm Ascend.",
+        "Huawei muốn các cộng đồng thử phiên bản mới trên Ascend trước khi phát hành để hỗ trợ nền tảng này ngay từ ngày đầu, song người phát ngôn hãng nói tiến độ hợp tác khác nhau giữa các công ty. Zhang Xiwei nói các cụm Ascend đã dần trở thành lựa chọn phổ biến để huấn luyện và triển khai mô hình lớn trong nước, còn Huawei sẽ tiếp tục cải thiện khả năng sử dụng của phần mềm."
       ],
       "same_event_coverage_ids": [
         "fab3d6de73d61418a76a"
@@ -245783,7 +245783,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Huawei nói Ascend gần ngang CUDA về chức năng và độ dễ dùng, hợp tác với nhiều hãng mô hình",
+      "editorial_headline_vi": "Huawei nói hệ sinh thái Ascend về cơ bản ngang CUDA, muốn được cộng đồng AI hỗ trợ từ ngày đầu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -245796,45 +245796,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.4,
+        "value": 8.6,
         "answers": {
-          "what": 8,
-          "why": 8,
+          "what": 9,
+          "why": 10,
           "notable": 8,
-          "meaning": 4
+          "meaning": 7
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "những phần phục vụ vận hành, suy luận và huấn luyện mô hình",
-            "explanation": "outlet:p003 says the companies work with Ascend on operators (compute kernels), inference, training adaptation and supernodes. 'vận hành' (operation/running) mistranslates 'operators', and supernodes are left out."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The closing gives the writer's own interpretation and leaves out what the source says comes next.",
-            "fix": "State that Huawei wants communities to test new versions on Ascend before release so they support it natively from day one (outlet:p003). Add Zhang Xiwei's view that domestic models move toward the 10-trillion-parameter class next year and that Ascend supernodes have become a common choice for training them (outlet:p004)."
+            "problem": "The reader does not learn Huawei's stated position that it is not trying to replace anyone (CUDA included) but is building a completely new ecosystem. This framing matters next to the parity claim.",
+            "fix": "Add the spokesperson's quote: 'We are not saying we want to replace anyone, but are building a completely new ecosystem' (outlet:p002)."
           },
           {
-            "question": "what",
-            "problem": "'Operators' is mistranslated as 'vận hành' and supernodes are dropped from the collaboration areas.",
-            "fix": "Translate it as 'toán tử (operator), suy luận, thích ứng huấn luyện và siêu nút (supernode)' (outlet:p003)."
+            "question": "meaning",
+            "problem": "\"tiến độ hợp tác khác nhau giữa các công ty\" sits right after the community pre-release testing point, so a reader may think it describes AI communities. The source says it describes leading large-model companies other than DeepSeek working with Ascend on operators, inference, training adaptation and supernodes.",
+            "fix": "Say that besides DeepSeek, other leading large-model companies are working with Ascend on operators, inference, training adaptation and supernodes, and that progress varies by company (outlet:p003)."
           },
           {
-            "question": "what",
-            "problem": "The headline weakens 'basically on par' to 'gần ngang' (nearly on par).",
-            "fix": "Use 'về cơ bản ngang CUDA' to match the spokesperson's wording (outlet:p002)."
-          },
-          {
-            "question": "why",
-            "problem": "The spokesperson's framing is missing.",
-            "fix": "Add the quote that Huawei is not trying to replace anyone but is building a completely new ecosystem (outlet:p002)."
+            "question": "meaning",
+            "problem": "Zhang Xiwei's outlook, that domestic large models will move from the trillion- to the 10-trillion-parameter class next year and that Ascend will build fused operators, parallel acceleration and stability for next-generation pre-training, is missing.",
+            "fix": "Add Zhang's forecast and the capabilities Ascend plans to build (outlet:p004)."
           },
           {
             "question": "notable",
-            "problem": "The CANN community figures are missing.",
-            "fix": "Mention that external developers make up more than 70% of CANN's monthly active developers and more than half of its code contributions (outlet:p005)."
+            "problem": "\"cụm Ascend\" (Ascend clusters) is used for what the source specifically calls Ascend supernodes, both for Kimi's validation and for the 'common choice' claim.",
+            "fix": "Use a term for supernodes (for example \"siêu nút Ascend\") in both places (outlet:p004, outlet:p006)."
           }
         ],
         "writer_boats": [
@@ -245842,8 +245831,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "4e604ea8e9853b80a5da439052229f4618e528a098234a5f087ca81e6b770c3f",
-        "scored_at": "2026-12-13T03:06:10.267679+00:00"
+        "prose_sha256": "7c1ebecd76999b3505052f9f3fc2e003182fdc4f91e6d8f14d26bbaec510bb41",
+        "scored_at": "2026-12-13T05:03:29.174137+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
