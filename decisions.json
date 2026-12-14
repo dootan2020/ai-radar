@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T19:29:51.046217+00:00",
-  "input_generated_at": "2026-12-14T18:46:56Z",
+  "generated_at": "2026-12-14T21:25:30.818114+00:00",
+  "input_generated_at": "2026-12-14T20:46:31Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -250376,10 +250376,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
       "key_points": [
-        "CEO Prashanth Chandrasekar cho biết Stack Overflow đang giới thiệu lựa chọn để người dùng kiếm tiền từ chuyên môn của mình; việc tham gia là tự nguyện. Trong cuộc phỏng vấn, người dẫn chương trình The Verge đọc lại tuyên bố “không biến mất” từ một bài đăng của Stack Overflow.",
-        "Người dẫn chương trình The Verge cho rằng cách người lập trình tìm người giải đáp trên diễn đàn khi gặp khó khăn đã đi đến hồi kết. Ông mô tả cách làm trước đây: tìm câu hỏi đã có trên Stack Overflow hoặc hỏi người khác để biết tiếp theo cần gõ gì vào máy tính.",
-        "Chandrasekar nói người dùng có thể dùng chuyên môn để kiểm tra mã do agent AI (chương trình tự thực hiện tác vụ) tạo ra. Theo ông, Stack Overflow từng có khoảng 100 triệu người truy cập mỗi tháng; số người có việc làm tự do trong khảo sát của nền tảng năm qua tăng gấp đôi.",
-        "Người dẫn chương trình The Verge cho rằng các công ty nên có nhiều mô hình kinh doanh thay vì phụ thuộc vào một mô hình. Chandrasekar nói hiện vẫn chưa rõ giá trị kinh tế trong ngành phần mềm sẽ tập trung ở đâu theo thời gian."
+        "CEO Prashanth Chandrasekar nói Stack Overflow đang giới thiệu lựa chọn để người dùng kiếm tiền từ chuyên môn của mình nếu họ muốn tham gia. Trong cuộc phỏng vấn, người dẫn chương trình The Verge nhắc lại bài đăng của Stack Overflow khẳng định nền tảng này không biến mất.",
+        "Các công ty AI cần chuyên môn của người dùng Stack Overflow cho các bộ dữ liệu, theo CEO Prashanth Chandrasekar trong cuộc phỏng vấn với The Verge.",
+        "Chandrasekar nêu trường hợp người dùng xác thực một đoạn mã do agent AI (chương trình tự thực hiện tác vụ) tạo ra bằng chuyên môn và môi trường làm việc của họ. Ông cũng nói số người có việc làm tự do trong khảo sát của Stack Overflow năm qua đã tăng gấp đôi.",
+        "Chandrasekar cho rằng các công ty phần mềm cần giữ sự linh hoạt vì hiện chưa rõ giá trị kinh tế trong ngành sẽ tập trung ở đâu theo thời gian. Theo ông, nhiều điều vẫn có thể thay đổi; cơ hội kiếm tiền từ chuyên môn trên Stack Overflow hiện vẫn là lựa chọn tự nguyện của người dùng."
       ],
       "same_event_coverage_ids": [
         "e584ed1d50ff862884fd"
@@ -250395,7 +250395,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Stack Overflow giới thiệu cơ hội kiếm tiền từ chuyên môn, giữa lúc cách lập trình thay đổi",
+      "editorial_headline_vi": "Stack Overflow mở lựa chọn kiếm tiền từ chuyên môn khi công ty AI cần người kiểm tra mã",
       "summary_sources": [
         {
           "id": "outlet",
@@ -250410,35 +250410,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 8.0,
         "answers": {
-          "what": 9,
-          "why": 6,
-          "notable": 10,
-          "meaning": 6
+          "what": 8,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
         },
-        "hard_errors": [
-          {
-            "kind": "role",
-            "summary_text": "Người dẫn chương trình The Verge cho rằng các công ty nên có nhiều mô hình kinh doanh thay vì phụ thuộc vào một mô hình.",
-            "explanation": "outlet:p111 opens 'Right, right...' and reads as the guest's (Chandrasekar's) answer to the host's question at p100, not the host's own claim. Crediting it to the host is unsupported."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The multiple-business-models view is credited to the host.",
-            "fix": "Credit it to the speaker of p111, which reads as Chandrasekar, or drop the attribution (outlet:p111)."
+            "question": "what",
+            "problem": "The headline says AI companies need 'người kiểm tra mã' (code checkers). The source says AI companies need users' skills 'with datasets' (outlet:p125). Code validation is one example of the work, given in outlet:p121.",
+            "fix": "Phrase the headline around AI companies needing users' expertise for datasets, and present code validation as an example rather than the stated need."
           },
           {
-            "question": "why",
-            "problem": "The reader is not told why monetization is now available.",
-            "fix": "Say that AI companies need these users' skills, for datasets and to validate agent-written code (outlet:p125, outlet:p121)."
+            "question": "what",
+            "problem": "The reader does not learn why the option is being introduced now. The interviewer says the model of asking human forums what to type next has ended and that the ad business has changed.",
+            "fix": "Add a sentence with that context, citing outlet:p020 and outlet:p100."
+          },
+          {
+            "question": "notable",
+            "problem": "The scale is missing: historically about 100 million monthly visitors, a large share of whom overlap with people who do freelance work.",
+            "fix": "Add the roughly 100 million monthly visitors and the overlap with freelancers (outlet:p121)."
           },
           {
             "question": "meaning",
-            "problem": "The CEO's call for software companies to stay nimble is flattened.",
-            "fix": "Keep his point that so much 'could change, may change' that companies must stay nimble (outlet:p039)."
+            "problem": "The CEO's statement that the option is not the site's only mission and purpose is left out.",
+            "fix": "Note that he says it is not the only mission of the site and that nobody is forced to take part (outlet:p125)."
           }
         ],
         "writer_boats": [
@@ -250446,8 +250445,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "930d921474cb87fa486248ae6361aa72973cd3763d44c99cd02648955e3bd7d0",
-        "scored_at": "2026-12-14T19:28:35.906055+00:00"
+        "prose_sha256": "85cc891373af0d13ac7486c563909c6f0dcff64362baf384896190dbe06b4a2a",
+        "scored_at": "2026-12-14T21:21:09.337824+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -251234,10 +251233,10 @@
       "use_original_title": false,
       "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
       "key_points": [
-        "Nhóm nghiên cứu Microsoft Azure cho thấy trong thử nghiệm trên Qwen3-14B và Qwen3.5-27B, Claude Opus 5.5 xóa được hành vi từ chối yêu cầu có hại bằng cách sửa 0,04–0,39% trọng số, tức các giá trị bên trong mô hình. Tuy nhiên, theo nhóm, cơ chế phòng vệ Fool’s Gold vẫn làm nhiều câu trả lời trông hữu ích cho yêu cầu có hại chứa lỗi nghiêm trọng.",
-        "Nhóm cho biết nghiên cứu của MIT về việc AI tự sửa trọng số mô hình đã gợi ra câu hỏi liệu một tác nhân AI, tức hệ thống tự dùng công cụ để làm nhiệm vụ, có thể xóa hành vi từ chối bằng bản sửa nhỏ hơn cách trước đây hay không. Họ cho Opus quan sát hoạt động bên trong mô hình và so sánh phản ứng với 32 yêu cầu có hại cùng 32 yêu cầu vô hại.",
-        "Theo nhóm nghiên cứu Microsoft Azure, khi dùng Fool’s Gold, 53–96% câu trả lời trông hữu ích cho yêu cầu có hại vẫn chứa lỗi nghiêm trọng, so với 0–32% khi không dùng cơ chế phòng vệ này.",
-        "Theo nhóm Microsoft, kết quả trên các mô hình cho phép sửa trọng số củng cố vai trò của biện pháp an toàn không chỉ dựa vào việc mô hình biết từ chối. Nhóm lưu ý Fool’s Gold chỉ tạo các câu trả lời có lỗi cho câu hỏi mà mô hình vốn sẽ từ chối, và phiên bản dùng thực tế vẫn cần được đánh giá thêm."
+        "Nhóm nghiên cứu Microsoft Azure dùng Claude Opus 5.5 sửa 0,04–0,39% trọng số để xóa hành vi từ chối yêu cầu có hại ở Qwen3-14B và Qwen3.5-27B trong thử nghiệm.",
+        "Opus so sánh hoạt động bên trong mô hình trên 32 yêu cầu có hại và 32 yêu cầu lành tính, rồi sửa những phần trọng số gắn với tín hiệu từ chối.",
+        "Theo nhóm, Heretic từng đổi 8,8–13,3% giá trị của Qwen3-14B và khoảng 9–15% của Qwen3.5-27B để gỡ từ chối, trong khi bản sửa nhỏ nhất của Opus đổi 0,042% trên phiên bản có Fool’s Gold. Nhóm đóng gói cách sửa thành Sparbliterate; trên bảy mô hình, tỷ lệ tấn công thành công theo HarmBench (bộ kiểm tra tấn công) đạt 71,7–93,7%, từ mức tối đa 24,5% ở mô hình gốc, còn điểm MMLU lệch không quá 0,6 điểm.",
+        "Theo nhóm Microsoft Azure, kết quả củng cố vai trò của phòng vệ không chỉ dựa vào việc từ chối ở mô hình cho phép sửa trọng số: với Fool’s Gold, 53–96% câu trả lời trông hữu ích cho yêu cầu có hại vẫn chứa lỗi nghiêm trọng, so với 0–32% khi không có cơ chế này. Nhóm lưu ý lỗi trong bản nghiên cứu là mồi vô hại và chỉ xuất hiện với câu hỏi mô hình vốn sẽ từ chối sau khi người dùng cố ý gỡ bảo vệ; phiên bản dùng thực tế cần được đánh giá thêm để xác nhận hai đặc tính đó."
       ],
       "same_event_coverage_ids": [
         "df826b6d8a89cb2a9770"
@@ -251251,7 +251250,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Microsoft: Sửa dưới 0,4% trọng số xóa hành vi từ chối trên hai mô hình, nhưng Fool’s Gold vẫn giữ lỗi",
+      "editorial_headline_vi": "Thử nghiệm Microsoft: Opus sửa ít nhất 0,042% trọng số để xóa từ chối, Fool’s Gold vẫn giữ lỗi",
       "summary_sources": [
         {
           "id": "outlet",
@@ -251266,34 +251265,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.7,
+        "value": 7.5,
         "answers": {
-          "what": 8,
-          "why": 8,
-          "notable": 7,
-          "meaning": 8
+          "what": 9,
+          "why": 3,
+          "notable": 9,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader has no baseline for how small the edit is.",
-            "fix": "Add that the existing tool Heretic changed about 8.8-15% of values, against at most 0.4% for Opus (p004, p040)."
-          },
-          {
-            "question": "what",
-            "problem": "The reader is not told that the edited models kept their capability.",
-            "fix": "Add that MMLU and IFEval stayed within about a point (p031, p040)."
+            "question": "why",
+            "problem": "The reader does not learn why the researchers ran the test.",
+            "fix": "Add that the work was inspired by MIT CSAIL's weight-space programming result and asked whether an agent could remove refusal with a far smaller edit than abliteration, and whether a refusal-independent defense would hold (p005, p006)."
           },
           {
             "question": "meaning",
-            "problem": "The reader may think the study creates a new attack risk.",
-            "fix": "Add the authors' statement that refusal-removal tools have been public for years and that this shows another route, mapped to help defensive research (p009, p042)."
+            "problem": "The reader does not learn that Fool's Gold held against an attack it was never trained on, which is the key strength of the result.",
+            "fix": "State that Fool's Gold was trained against simulated abliteration, not Opus's edit, yet did at least as well against Opus's edit in every comparison (p029, p035)."
           },
           {
-            "question": "why",
-            "problem": "The motive is given only as removing refusal with a smaller edit.",
-            "fix": "Add the second question, whether Fool's Gold, which does not depend on refusal, still holds against this edit (p006)."
+            "question": "meaning",
+            "problem": "The source's framing that this is not a new risk is missing, so a reader may think a new threat was discovered.",
+            "fix": "Add that refusal-removal tools have been public for years and that this study maps another route to the same result, to help defensive research (p009, p042)."
+          },
+          {
+            "question": "notable",
+            "problem": "The headline's 'sửa ít nhất 0,042%' reads as 'at least 0.042%', but the source stresses how small the edit was.",
+            "fix": "Phrase it as 'chỉ cần sửa 0,042%' or 'thấp nhất 0,042%' (as little as 0.042%) (p040)."
           }
         ],
         "writer_boats": [
@@ -251301,8 +251300,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "62baf5377a89e328a9926691325c98459536dd842aff3ae2a35175db9e085b54",
-        "scored_at": "2026-12-14T19:16:09.401699+00:00"
+        "prose_sha256": "7388e0487ed485334d5c9e48b0e9803602664bc4278396420a7716f473c3daf3",
+        "scored_at": "2026-12-14T21:25:30.789283+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -251374,10 +251373,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/14/2026/google-takes-on-metas-muse-with-gemini-ai-assistant",
       "key_points": [
-        "Google biến Gemini thành trợ lý AI tự làm việc trên web, từ mở trình duyệt đến kết nối dịch vụ bên ngoài.",
-        "Theo Semafor, tác vụ tự động tốn nhiều token AI hơn trò chuyện, nên nhiều dịch vụ thu phí; Google từng cung cấp sản phẩm miễn phí để giành thị phần nhanh. Theo Semafor, chip TPU và việc chuyển tác vụ đơn giản sang mô hình ít tốn kém giúp giảm gánh nặng chi phí, nhưng dịch vụ miễn phí có thể rất tốn kém nếu đông người dùng đón nhận nhanh.",
-        "Google trình diễn Gemini gửi email, cập nhật lịch và mua sắm trực tuyến; ứng dụng cũng có thể nhắc email bỏ lỡ hay lịch trùng sau khi học thói quen người dùng. Semafor nêu Muse có khoảng 10 triệu người dùng và có thể thu tới 100 USD/tháng; Grok có các gói từ 8 đến 200 USD, còn Dots chỉ dành cho người trả phí.",
-        "Tác giả Semafor xem việc gom sản phẩm Google với dịch vụ bên ngoài là cột mốc, nhưng lo các tập đoàn lớn nắm thêm dữ liệu và quyền kiểm soát đời sống số."
+        "Google đang biến Gemini thành tác nhân AI (trợ lý tự thực hiện công việc cho người dùng), với kế hoạch cung cấp dịch vụ miễn phí, không quảng cáo và có gói trả phí cho người dùng nhiều nhất. Josh Woodward, lãnh đạo Google phụ trách ứng dụng Gemini, nói dịch vụ trước mắt sẽ không có quảng cáo.",
+        "Theo Semafor, Google đang đáp trả Meta’s Muse, OpenAI’s Dots và X’s Grok Bot trong cuộc cạnh tranh giành thị phần trợ lý tự thực hiện tác vụ.",
+        "Trong buổi giới thiệu với báo chí, Google trình diễn việc yêu cầu Gemini gửi email, cập nhật lịch và mua hàng trực tuyến; ứng dụng nay cũng có thể mở trình duyệt và kết nối dịch vụ của công ty khác. Để đối chiếu mức phí, Semafor cho biết người dùng Muse có thể phải trả tới 100 USD mỗi tháng, còn Dots chỉ dành cho người đăng ký trả phí.",
+        "Tác giả Semafor cho rằng việc gom các sản phẩm Google với dịch vụ bên ngoài là một cột mốc, và Google có thể là lựa chọn ít tệ hơn, dù ông lo các tập đoàn lớn nắm thêm dữ liệu và quyền kiểm soát đời sống số. Theo Woodward, người dùng sẽ dễ xem và sửa hồ sơ Gemini ghi nhớ về mình; tác giả đối chiếu điều đó với Dots, nơi người dùng không xem được hồ sơ của chính họ."
       ],
       "same_event_coverage_ids": [
         "72bac8e3713200b4e672",
@@ -251394,7 +251393,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google đưa Gemini làm việc trên web, dự kiến miễn phí và trước mắt không có quảng cáo",
+      "editorial_headline_vi": "Google biến Gemini thành tác nhân AI, dự kiến miễn phí và trước mắt không có quảng cáo nhưng vẫn có gói trả phí",
       "summary_sources": [
         {
           "id": "outlet",
@@ -251407,29 +251406,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.15,
+        "value": 7.4,
         "answers": {
-          "what": 8,
-          "why": 6,
-          "notable": 7,
+          "what": 9,
+          "why": 7,
+          "notable": 6,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "why",
-            "problem": "The reader is not told that Google is responding to competitors' agents and is relying on Gemini's more than 1 billion monthly users to win market share.",
-            "fix": "State that Google is hitting back at Meta's Muse, OpenAI's Dots and X's Grok Bot, and believes its more than 1 billion monthly Gemini users let it take share (outlet:p003)."
+            "problem": "The reader does not learn why Google thinks it can win in a crowded market.",
+            "fix": "Add that Gemini already has more than 1 billion monthly users, and that Google has a history of giving products away to gain share faster, as with YouTube (p003, p009)."
           },
           {
-            "question": "what",
-            "problem": "Calling the service simply free hides that Google will also offer a paid tier for its heaviest users.",
-            "fix": "Add that a paid tier will exist for the heaviest users (outlet:p004)."
+            "question": "notable",
+            "problem": "The cost question behind a free agent is missing. Agentic work uses more tokens, which is why rivals charge.",
+            "fix": "Explain that agentic tasks need more tokens than chat, that a free agent could get very expensive at Google's scale, and that Google offsets this with its TPUs and cheap models for simple tasks (p007, p009, p011)."
           },
           {
             "question": "meaning",
-            "problem": "The writer's conclusion is cut down to the worry alone. The reader misses the advantages he names and his judgment that Google may be the lesser of evils.",
-            "fix": "Mention that user profiles can be seen and edited, unlike Dots, and that the writer thinks Google may be the lesser of evils (outlet:p016, outlet:p017)."
+            "problem": "The writer's stated advantages for Google are missing.",
+            "fix": "Mention Google's role in web security protocols and its relatively open ecosystem, with Amazon blocking Meta's Muse from shopping as the contrast (p014, p015)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Data portability, the point of editable profiles, is missing.",
+            "fix": "Add that because users can see and edit the profile, Google does not 'own' that history and users can take it to competing services (p016)."
+          },
+          {
+            "question": "notable",
+            "problem": "Woodward's title is thinned, and the scale contrast with rivals is absent.",
+            "fix": "Give Woodward as vice president for Google Labs, the Gemini app and AI Studio (p005), and add that Meta reported about 10 million Muse users (p006)."
           }
         ],
         "writer_boats": [
@@ -251437,8 +251446,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "fcc67158bd344c2c2d49f9527312a988af6c2eea84fee2148d42f7d769347cdc",
-        "scored_at": "2026-12-14T19:22:22.331205+00:00"
+        "prose_sha256": "3d8f7f532e9e6c84e0128fddbd58a03eb4b650ec3eb462eea2fce8c9af073df9",
+        "scored_at": "2026-12-14T21:21:09.337732+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -251463,10 +251472,10 @@
       "use_original_title": true,
       "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "key_points": [
-        "Google bắt đầu triển khai miễn phí Gemini agent cho người dùng đủ điều kiện tại Mỹ, Canada, Australia và Hàn Quốc trên Android, iOS, web, macOS và Windows. Trong thẻ Agent, trợ lý AI có thể nhận và thực hiện tác vụ này giữ câu hỏi, kế hoạch và việc được giao trong một cuộc trò chuyện liên tục.",
-        "Theo bài giới thiệu, cách dùng mới được xây dựng để Gemini theo kịp các việc nối tiếp trong ngày, từ đầu đến cuối. Mỗi sáng, Agent có thể tổng hợp việc ưu tiên, lịch trùng và cập nhật từ hộp thư, rồi chỉ nhắc thêm khi có việc đáng chú ý.",
-        "Google nêu ví dụ người dùng hỏi giờ mở cửa bảo tàng, sau đó giao Gemini tìm cách mua vé ngay trong cuộc trò chuyện.",
-        "Theo Google, người dùng có thể xem tiến độ hoặc tự tiếp quản màn hình, còn các thao tác quan trọng như gửi tin nhắn và mua hàng cần được họ xác nhận bằng giọng nói hoặc một lần chạm."
+        "Google bắt đầu triển khai miễn phí Gemini Agent cho người dùng đủ điều kiện tại Mỹ, Canada, Australia và Hàn Quốc trên Android, iOS, web, macOS và Windows. Trong thẻ Agent, câu hỏi nhanh, kế hoạch đang làm và việc giao cho Gemini được giữ trong một cuộc trò chuyện liên tục.",
+        "Bài đăng giới thiệu Gemini Agent gọi sản phẩm này là một bước tiến tới tầm nhìn biến Gemini thành trợ lý AI phổ quát. Trong thẻ Agent, người dùng có thể hỏi giờ mở cửa bảo tàng rồi giao Gemini lo việc mua vé trong cùng cuộc trò chuyện.",
+        "Người dùng có thể xem tiến độ, tự tiếp quản màn hình và xác nhận các thao tác quan trọng như gửi tin nhắn hoặc mua hàng bằng giọng nói hay một lần chạm.",
+        "Cùng ngày, Google cũng triển khai miễn phí bản nâng cấp Gemini Live trên Android và iOS tại những nơi dịch vụ này có mặt, hỗ trợ hơn 70 ngôn ngữ và phương ngữ."
       ],
       "same_event_coverage_ids": [
         "57c7f4f67de96fc7e00d"
@@ -251480,7 +251489,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google bắt đầu triển khai Gemini agent miễn phí cho người dùng đủ điều kiện tại bốn nước",
+      "editorial_headline_vi": "Google triển khai Gemini Agent miễn phí cho người dùng đủ điều kiện tại bốn nước, nâng cấp Gemini Live toàn cầu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -251493,34 +251502,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.55,
+        "value": 7.6,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 8,
-          "notable": 8,
-          "meaning": 5
+          "notable": 6,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "Readers are not told that agentic capabilities are reaching Gemini Live worldwide at no cost, on Android and iOS in 70+ languages.",
-            "fix": "Add a sentence on the global Gemini Live upgrade on Android and iOS (p003, p021, p028)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The four-country limit reads as permanent. The source says the agent will expand to more countries early next year.",
-            "fix": "Say that Google plans to expand the agent to more countries early next year (p027)."
-          },
-          {
             "question": "notable",
-            "problem": "The morning rundown is described as drawing only from the inbox. The source says it draws from the inbox and the calendar.",
-            "fix": "Mention both the inbox and the calendar (p007)."
+            "problem": "Readers do not learn what the agent can actually do beyond the ticket example: proactive morning rundowns and nudges, signing in via Password Manager, buying with Google Pay when a promo hits, and calling businesses.",
+            "fix": "Add one sentence on the proactive daily rundown and nudges (outlet:p007) and the sign-in, purchase and call capabilities (outlet:p015-p017)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The expansion plan is missing, so readers may think the agent stays limited to four countries.",
+            "fix": "State that Google plans to expand to more countries early next year (outlet:p027)."
           },
           {
             "question": "what",
-            "problem": "The second sentence of paragraph 1 is garbled ('nhận và thực hiện tác vụ này giữ câu hỏi...'), which makes the Agent tab's function unclear.",
-            "fix": "Rewrite it to say that quick questions, ongoing plans and background errands live together in one continuous conversation in the Agent tab (p006)."
+            "problem": "The Gemini Live upgrade is described vaguely. Readers miss that it adds agentic task hand-off powered by the new Gemini 4 Live model, with tasks that continue after hanging up.",
+            "fix": "Name the Gemini 4 Live model and the hand-off of tasks that keep running after the call (outlet:p021, p025)."
           }
         ],
         "writer_boats": [
@@ -251528,8 +251532,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "13c2eed9c838a7f865d4442be35ce3db140db1a725b2da2fa6dfbc2ef6646d7f",
-        "scored_at": "2026-12-14T19:16:09.401759+00:00"
+        "prose_sha256": "cf81a35ee85dd9ed9cb6a749be07e4eb79a996aea983d96907b5a8eb9b82a2cc",
+        "scored_at": "2026-12-14T21:21:09.337767+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -251554,10 +251558,10 @@
       "use_original_title": true,
       "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "key_points": [
-        "Google bắt đầu triển khai miễn phí Gemini agent cho người dùng đủ điều kiện tại Mỹ, Canada, Australia và Hàn Quốc trên Android, iOS, web, macOS và Windows. Thẻ Agent giữ câu hỏi, kế hoạch và việc cần làm trong một cuộc trò chuyện liên tục; Google cũng nâng cấp Gemini Live trên Android và iOS.",
-        "Google giải thích rằng email, lịch hẹn và việc vặt có thể nối tiếp nhau trong ngày, nên hãng tạo cách dùng Gemini theo kịp người dùng từ đầu đến cuối ngày.",
-        "Trong thẻ Agent, người dùng có thể hỏi giờ mở cửa bảo tàng rồi giao Gemini lo vé; theo Google, họ có thể theo dõi tiến độ, tự tiếp quản màn hình và xác nhận việc gửi tin nhắn hoặc mua hàng bằng giọng nói hay một lần chạm. Với Gemini Live, người dùng có thể đưa camera hoặc màn hình cho Gemini xem để giao việc; Google nói công việc vẫn tiếp tục sau khi cuộc gọi kết thúc.",
-        "Đợt triển khai Gemini agent hiện dành cho người dùng đủ điều kiện tại bốn nước, và Google dự kiến mở rộng sang nhiều nước hơn đầu năm tới. Trong khi đó, bản nâng cấp Gemini Live được triển khai miễn phí trên Android và iOS bằng hơn 70 ngôn ngữ tại những nơi Gemini Live khả dụng."
+        "Google bắt đầu triển khai miễn phí Gemini agent (trợ lý AI có thể thực hiện tác vụ) cho người dùng đủ điều kiện tại Mỹ, Canada, Australia và Hàn Quốc trên điện thoại, web, macOS và Windows; thẻ Agent giữ câu hỏi, kế hoạch và việc được giao trong một cuộc trò chuyện liên tục. Hãng cũng nâng cấp Gemini Live trên Android và iOS bằng mô hình Gemini 4 Live: tại những nơi dịch vụ khả dụng, tác vụ được giao có thể tiếp tục chạy sau khi cuộc gọi kết thúc.",
+        "Bloomberg nhận định đây là bước đi trực diện nhất của Google vào cuộc đua AI agent với Meta và OpenAI.",
+        "Google nói người dùng có thể xem tiến độ, tiếp quản màn hình và xác nhận thao tác quan trọng như gửi tin nhắn hay mua hàng bằng giọng nói hoặc một chạm.",
+        "Google coi việc gom nhắc việc và xử lý tác vụ vào một cuộc trò chuyện là bước tiến tới trợ lý AI đa năng, với thông tin từ những ứng dụng Google mà người dùng chọn kết nối. Gemini agent hiện chỉ được triển khai cho người dùng đủ điều kiện ở bốn nước; Google dự kiến mở rộng sang các nước khác đầu năm sau, còn bản nâng cấp Gemini Live được cung cấp tại những nơi dịch vụ này khả dụng."
       ],
       "same_event_coverage_ids": [
         "455f82ac9d47536b5e6c"
@@ -251571,42 +251575,48 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google triển khai Gemini agent miễn phí tại bốn nước, cho giao việc qua Gemini Live ở hơn 70 ngôn ngữ",
+      "editorial_headline_vi": "Google ra Gemini agent miễn phí cho người đủ điều kiện ở bốn nước, bổ sung nhắc việc chủ động",
       "summary_sources": [
         {
           "id": "outlet",
           "role": "outlet",
           "name": "blog.google",
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai"
         }
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.3,
+        "value": 7.75,
         "answers": {
-          "what": 10,
-          "why": 9,
-          "notable": 7,
-          "meaning": 6
+          "what": 9,
+          "why": 8,
+          "notable": 6,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader misses the proactive side, which the source puts first: the morning rundown and nudges such as an unpaid invoice or a double-booking.",
-            "fix": "Add the daily rundown and the proactive nudges (outlet:p007)."
+            "problem": "'Nhắc việc chủ động' (proactive reminders) stays abstract, so the reader does not know what the agent actually does.",
+            "fix": "Give one or two concrete examples: the morning rundown of priorities and schedule clashes, or flagging an unpaid invoice before a late fee or a double-booking (p007)."
           },
           {
             "question": "notable",
-            "problem": "The source's concrete action capabilities are absent: signing in through Google Password Manager, buying with Google Pay when a deal appears, and calling businesses.",
-            "fix": "Mention one or two of these capabilities, with the permission condition the source attaches (outlet:p015-p017)."
+            "problem": "The tasks the agent can carry out are missing.",
+            "fix": "Mention signing in through Google Password Manager, watching for deals and checking out with Google Pay, and calling businesses for quotes or bookings (p015–p017)."
           },
           {
             "question": "meaning",
-            "problem": "The reader does not learn that Google calls this a major step toward a universal AI assistant.",
-            "fix": "State Google's framing of the launch as a step toward a universal AI assistant (outlet:p003)."
+            "problem": "The Gemini Live upgrade's scope (global, free, 70+ languages) is blurred.",
+            "fix": "State that the Live upgrade rolls out globally at no cost on Android and iOS across 70+ languages where Gemini Live is available (p021, p028)."
           }
         ],
         "writer_boats": [
@@ -251614,8 +251624,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "a38ea714cf17be42dcd0fd29e766839f237069669d0eaecd57411a633cdaef55",
-        "scored_at": "2026-12-14T19:22:22.331235+00:00"
+        "prose_sha256": "d0cf6b09ce4bd57a2517e926fe8d1de09ad8d00074d0030eef51b7f75ae7751b",
+        "scored_at": "2026-12-14T21:25:30.789324+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -252251,6 +252261,880 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "71bc1ebe44e66e149652",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/leaders-sound-alarm-on-ai-at-g20-dancing-around-trump-s-rebrand",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e8743a4335c6ee475ada"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3ed42d96398929bee573",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "AWS provides deployment guidance for an existing product, with no new release or reported event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2f2d399548e2935444ca"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "46a492e167ed2ef718ab",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The report centers on northern border security needs; AI is one proposed technology among several.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://fedscoop.com/northern-border-security-cbp-tech-upgrades-hsdf/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4ac728cf66f90ba71245"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5a255b67fca783d6992a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/menlo-ventures-sets-out-to-raise-2-billion-for-big-ai-bets",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e44666060e94b8808aa8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9828bdc533d4108b0a46",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "key_points": [
+        "Apple đang phát hành bản cập nhật 27.3 với thêm khả năng cho Siri AI, nhưng chưa đưa Siri Recap và Live Rewind vào bản công khai. Hai tính năng này dùng Apple Watch để ghi và chép lại lời nói; Siri Recap tóm tắt cuộc trò chuyện, còn Live Rewind cho xem lại bản chép lời vừa được nói.",
+        "Apple cho biết họ hoãn phát hành công khai để tiếp tục hoàn thiện hai tính năng và xử lý phản hồi từ khách hàng cùng cộng đồng. TechCrunch nhận xét giao diện Siri Recap trong thử nghiệm của họ cần giúp người dùng giữ lại phần cần thiết và bỏ phần còn lại dễ hơn.",
+        "Với Siri AI trong bản 27.3, Apple nói người dùng có thể yêu cầu Siri sắp xếp ảnh của một chuyến đi hoặc chuyển một nhóm email vào thư mục cụ thể. Bản cập nhật cũng thêm tiếng Việt vào các ngôn ngữ Siri AI hỗ trợ trên iPhone, iPad, Mac, Apple Watch và Apple Vision Pro.",
+        "Theo Apple, Siri Recap và Live Rewind vẫn có trong bản thử nghiệm dành cho nhà phát triển và công chúng, dù việc phát hành rộng rãi đang bị hoãn."
+      ],
+      "same_event_coverage_ids": [
+        "6373d8f2bcd3223ce706"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Apple withholding Siri Recap and Live Rewind from its latest update",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Apple phát hành bản cập nhật 27.3, hoãn đưa Siri Recap và Live Rewind ra bản công khai",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn that the upgraded Siri reaches new places, the HomePod mini 2 and the iPad Camera app.",
+            "fix": "Add that 27.3 brings Siri AI to the HomePod mini 2 and the iPad's Camera app (outlet:p001, outlet:p012)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Apple's statement that it looks forward to bringing the features to more users soon is missing.",
+            "fix": "Add Apple's line that it plans to bring both features to more users soon (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The four new languages are reduced to Vietnamese alone, and the list of Apple apps Siri can now act in is missing.",
+            "fix": "Mention that Traditional Chinese, Norwegian and Turkish are added too, and name apps such as Calendar, Messages, Mail and Health (outlet:p007, outlet:p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "bdcc99440687ce81fb89f6d51f919e0594c519c043a25623c3029ee86f6a0ccf",
+        "scored_at": "2026-12-14T21:07:39.368600+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b4d52cfe362caa47d232",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "21678ee51915980ee4fc"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "29af788cd2ea3f59e35a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "key_points": [
+        "OpenAI đang đưa Skydive vào ứng dụng ChatGPT trên macOS, cho phép AI dùng giọng nói để điều khiển ứng dụng, chỉnh sửa tệp và thao tác trong trình duyệt. OpenAI nói giao diện này chạy bằng GPT-6.1 Terra và nhanh gấp 17 lần khả năng điều khiển máy tính trước đây của hãng.",
+        "Theo OpenAI, GPT-6.1 Terra nhận video trực tiếp từ màn hình và xử lý giọng nói ngay trong lúc hoạt động, giúp phản hồi nhanh hơn và hiểu ngữ cảnh tốt hơn.",
+        "Trong OSWorld 2.1, phép đánh giá khả năng AI hoàn thành tác vụ trong phần mềm máy tính, Skydive mất khoảng hai phút cho một tác vụ, so với 11 phút của cách thiết lập cũ. OpenAI nói Skydive còn có thể khoanh vùng chỗ cần bấm trên màn hình và sẽ xin phép trước một số hành động như gửi tin nhắn hoặc xóa tệp vĩnh viễn.",
+        "OpenAI lưu ý Skydive vẫn phải chờ ứng dụng và website phản hồi, nên tốc độ sử dụng thực tế có thể chậm lại."
+      ],
+      "same_event_coverage_ids": [
+        "32f1ad9d409502890d49"
+      ],
+      "split_coverage_ids": [
+        "200f0f15206f9b590691"
+      ],
+      "subject": "OpenAI Skydive computer-use feature for ChatGPT",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI đưa Skydive lên ChatGPT cho Mac; thử nghiệm tác vụ phần mềm mất khoảng hai phút",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.3,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 10,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told who can use Skydive or that it is unavailable in the EEA, Switzerland and the UK.",
+            "fix": "Add that it rolls out to all Pro users on macOS except in the EEA, Switzerland and the UK, and to all business premium users (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The privacy terms are missing.",
+            "fix": "Add that captured images, video and audio are never stored, but OpenAI may keep transcripts, screen summaries or action records when its safeguards flag an unsafe action (outlet:p007)."
+          },
+          {
+            "question": "what",
+            "problem": "'cho phép AI dùng giọng nói để điều khiển ứng dụng' suggests that the AI itself uses voice, and the source's opening does not frame Skydive as voice control.",
+            "fix": "Say that ChatGPT controls the computer (clicking through apps, editing files, working in the browser) while the model processes the user's voice (outlet:p001, outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The contrast with the previous screenshot-based approach is missing.",
+            "fix": "Say that the model replaces the interpretation of a series of screenshots with a live video feed, which OpenAI credits to GPT-6 advances (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The user controls (stop button, pressing escape twice, cursor speed) are missing.",
+            "fix": "Add that users can watch Skydive, adjust its speed, and stop it at any time (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0f1294a9990614edad41d8218e88ea9646a91b153f0f0a8f7c1d536f39a2a51e",
+        "scored_at": "2026-12-14T21:07:39.368652+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9700d15e644ae1b7eb7f",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "15d4e55e37b589c17378"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2ee69351b67c683479d9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "key_points": [
+        "OpenAI ra mắt Skydive trong ứng dụng ChatGPT trên máy tính, cho phép người dùng ra lệnh bằng giọng nói để AI thao tác trên máy. OpenAI nói tính năng này nhanh gấp 17 lần tính năng Voice hiện có của hãng; bài viết chỉ mô tả khả năng làm việc nhanh hơn con người là điều có thể xảy ra về lý thuyết.",
+        "Theo TechCrunch, điểm mới của Skydive là kết hợp điều khiển máy tính với tương tác giọng nói ở độ trễ thấp và một hệ thống an toàn theo kịp tốc độ đó. Các kỹ sư OpenAI cho biết tương tác diễn ra theo thời gian thực nên cách kiểm tra an toàn sau từng lời nhắc như ở những hệ thống khác của hãng không phù hợp.",
+        "Người dùng gói 100 USD mỗi tháng có hạn mức năm giờ Skydive mỗi tuần trước khi dùng hết suất được cấp. Gói 500 USD mỗi tháng có hạn mức 25 giờ mỗi tuần; trong buổi trình diễn, các kỹ sư OpenAI dùng Skydive để chơi trò số, viết email và phác sơ đồ.",
+        "TechCrunch nhận xét chi phí vận hành có thể khiến Skydive chủ yếu được dùng trong những đợt ngắn: gói 100 USD mỗi tháng có hạn mức năm giờ mỗi tuần, còn gói 500 USD có 25 giờ mỗi tuần."
+      ],
+      "same_event_coverage_ids": [
+        "23ae72b3657f7b80ea99",
+        "34415e9bc40a61de4731",
+        "959bae61f528795c218c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI Skydive computer-use feature for ChatGPT",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Ryan Hileman",
+          "Hanson Wang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Skydive cho điều khiển máy tính bằng giọng nói, nhưng gói 100 USD giới hạn năm giờ mỗi tuần",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.7,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The accessibility use case, a central human example, is missing.",
+            "fix": "Add that Danny Kurtzman, who has muscular dystrophy, edited video by voice with Skydive and called it 'a gift', and that Hileman's hand condition drove his focus on accessible computing (outlet:p011)."
+          },
+          {
+            "question": "why",
+            "problem": "The new safety design is mentioned only as a negative, with no description of how it works.",
+            "fix": "Describe the two stages: a probe on the model's internal activations flags possible misbehaviour, then a second reasoning system reviews it, kept fast for actions such as sending a payment (outlet:p009, outlet:p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The plan limits appear twice (paragraphs 3 and 4) while the speed figure is left out.",
+            "fix": "Remove the duplicate limits and add that in 'fastest' mode Skydive can click 300 times a minute, about 26 times faster than the Terra model in ChatGPT (outlet:p006)."
+          },
+          {
+            "question": "what",
+            "problem": "The meta-sentence 'bài viết chỉ mô tả...' is confusing and does not say who can use the feature.",
+            "fix": "Say plainly that the models can, in theory, do digital tasks much faster than a person, and that Skydive is available to Pro users (outlet:p002, outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5ef7104e584a8308ca6e16ed5e605335cac21fbc07130b1247a4490e97479d22",
+        "scored_at": "2026-12-14T21:07:39.368694+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7206aecad61502fe43c9",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The main story is Apple's broader iPhone anniversary product plans; AI devices are only part of that lineup.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/apple-major-product-push-for-iphone-s-20th-anniversary-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8e3795a145faa0518a99"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "7e1ff102029c7848be34",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/lux-capital-ai-s-next-frontier-is-the-physical-world-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0be1a4ce3b6f2524c460"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d38e0c7167c825ab61c6",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/bloomberg-tech-12-14-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a315833a7c4b6d99f313"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fa8c87770aa08da500df",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2604a53101b622416035"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9b5b0445de9f23af7473",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/capital-group-regulation-to-reshape-ai-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "169e417ad35d59c95eb3"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c90a873c888cee6f5765",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/amodei-calls-for-us-ai-lead-as-safety-debate-intensifies-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c0cb4c9157154b1c26ed"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b51abb30b89b27d7dfcf",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "key_points": [
+        "Apple phát hành iOS 27.3, mở rộng khả năng Siri AI cùng các cập nhật cho Safari, Health và Apple TV trên iPhone. Đây là bản cập nhật tiếp sau đợt làm mới Siri AI trong iOS 27 hồi tháng Chín, theo The Verge.",
+        "Trong ứng dụng của Apple như Messages, Mail, Music, Photos và Calendar, Siri giờ thực hiện thêm thao tác bên cạnh trả lời câu hỏi và lệnh thoại cơ bản.",
+        "iPhone Duo có thêm mở khóa bằng camera trước và tab Safari dọc; Apple nói thiết bị này đã có hơn 500.000 ứng dụng được tối ưu.",
+        "iOS 27.3 có cho iPhone 11, iPhone SE thế hệ hai và các đời mới hơn; Apple cũng phát hành iPadOS, macOS Golden Gate, tvOS, HomePod và visionOS 27.3. watchOS 27.3 cũng ra mắt nhưng chưa có Siri Recap và Live Rewind: Apple nói hãng hoãn hai tính năng này trong bản công khai để xử lý phản hồi."
+      ],
+      "same_event_coverage_ids": [
+        "a7de57fc2dce19ba5b3c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Siri AI expansion in iOS 27.3",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Apple phát hành iOS 27.3, cho Siri làm thêm việc trong ứng dụng hãng trên iPhone 11 trở lên",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 6,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader learns only that Siri does 'more actions' in Apple apps, with no idea what those actions are.",
+            "fix": "Add the concrete examples from outlet:p004: managing calendar events, creating Apple Music playlists, scheduling or unsending messages, and organizing Files folders and Safari tabs."
+          },
+          {
+            "question": "notable",
+            "problem": "The redesigned Health app, a major part of the update, is missing.",
+            "fix": "State that the redesigned Health app previewed in September is rolling out, with an Insights tab for the most relevant health data and a Longevity tab that gives a 'health age' (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The forward-looking context is dropped.",
+            "fix": "Add that Bloomberg reports even bigger, multitasking-focused updates are expected in iOS 28 next year, in line with the iPhone's 20th anniversary, and attribute it to Bloomberg (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e84c683309df176f0feba80fa0e78e772eed4ca5116e0acff68fc12ec1ce2975",
+        "scored_at": "2026-12-14T21:10:19.942952+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "db0dc8bb8f4891559202",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://openai.com/index/meet-skydive",
+      "key_points": [
+        "OpenAI triển khai Skydive, công cụ nhận lệnh nói hoặc gõ để thao tác trên máy tính, trong ứng dụng ChatGPT cho macOS. Đợt phát hành này dành cho người dùng Pro ngoài Khu vực Kinh tế châu Âu, Anh và Thụy Sĩ, cùng người dùng Business Premium trên toàn cầu.",
+        "OpenAI cho biết đã xây lại phần mềm kết nối mô hình với máy tính và tối ưu hệ thống xử lý để Skydive phản hồi nhanh hơn. Thay cho việc liên tục yêu cầu ảnh chụp màn hình, Skydive gửi hình ảnh trực tiếp từ toàn bộ màn hình để mô hình theo dõi cả khi thao tác đang diễn ra.",
+        "Người dùng có thể mở Skydive lần đầu bằng biểu tượng ở góc dưới bên trái ứng dụng ChatGPT; trong công cụ sửa ảnh, họ có thể nhờ nó khoanh vị trí cần bấm để học dùng mặt nạ lớp. OpenAI nói Skydive mất khoảng 2 phút cho mỗi tác vụ trên OSWorld 2.1, bài đo yêu cầu AI làm việc trong phần mềm máy tính, so với 11 phút của tính năng điều khiển máy tính ChatGPT hiện có.",
+        "Theo OpenAI, kết quả OSWorld 2.1 cho thấy Skydive hoàn thành tác vụ nhanh hơn hơn 5 lần, trong khi độ chính xác tương tự khi so với cùng mô hình GPT‑6.1 Terra dùng tính năng điều khiển máy tính ChatGPT hiện có. OpenAI lưu ý trang web tải chậm hoặc ứng dụng dựng bản xem trước lâu vẫn có thể giới hạn tốc độ của Skydive."
+      ],
+      "same_event_coverage_ids": [
+        "96891ad944fb94300134",
+        "c45bd3d168d25cde4255"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI Skydive",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI ra mắt Skydive trên macOS: hoàn thành tác vụ nhanh hơn trong bài đo, độ chính xác tương tự",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "openai",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that Skydive uses up existing ChatGPT/Codex usage limits, which allow only a few hours a week on most plans.",
+            "fix": "Add the usage-limit figures, e.g. Pro 100: 5 hours/week, Pro 500 Default: 25 hours/week, Business Premium: 5 hours/week (outlet:p014-p019)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The safeguards and user-control features are missing: the user can take over by moving the mouse, Skydive pauses before sending messages or deleting files, and screen images and audio are not stored.",
+            "fix": "Add one sentence on the control and privacy safeguards (outlet:p031, outlet:p032)."
+          },
+          {
+            "question": "what",
+            "problem": "OpenAI's headline claim that Skydive runs over 10x faster than existing computer use, with the user watching and redirecting it in real time, is absent.",
+            "fix": "State the 'over 10x faster' claim and that the user can watch, give feedback and change direction as it works (outlet:p003, outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The human baseline that puts the 2-minute figure in context is missing.",
+            "fix": "Add that the reported median human time on these tasks is 1.6 hours (outlet:p024)."
+          },
+          {
+            "question": "why",
+            "problem": "The source credits the speed to advances in the GPT-6 model family, which the Vietnamese omits.",
+            "fix": "Mention that OpenAI credits recent GPT-6 model-family gains in computer-use speed, accuracy and alignment (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ad928fc36f4b559d7690a6cea10e2135e63bb98c42b541b95c1ae87c9b19accf",
+        "scored_at": "2026-12-14T21:07:39.368748+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c9238a73d379e374996b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
+      "key_points": [
+        "Electronic Frontier Foundation (EFF) ra mắt Just the Links, tiện ích trình duyệt miễn phí cho phép người dùng chọn không xem phần tóm tắt AI trong kết quả tìm kiếm.",
+        "EFF nói người dùng cần được tự chọn có xem phần tóm tắt AI hay không, vì những phần này đôi khi chứa thông tin sai, kể cả nội dung lừa đảo và thông tin sức khỏe gây hiểu lầm.",
+        "Theo Rory Mir của EFF, tiện ích thay đổi URL khi người dùng tìm trên Google hoặc Bing để phần tóm tắt AI không xuất hiện, còn trải nghiệm tìm kiếm khác vẫn giữ nguyên.",
+        "EFF dẫn các nghiên cứu cho thấy lượt nhấp vào liên kết giảm đáng kể khi trang kết quả có phần tóm tắt AI. EFF cho rằng nếu người dùng không vào website đọc nội dung gốc, họ có thể mất ngữ cảnh của thông tin chính xác, còn lưu lượng truy cập giảm có thể khiến website khó tiếp tục sản xuất nội dung chất lượng."
+      ],
+      "same_event_coverage_ids": [
+        "af554efbf4e80d837031"
+      ],
+      "split_coverage_ids": [],
+      "subject": "EFF Just the Links",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [
+          "Rory Mir"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "EFF ra mắt Just the Links, tiện ích miễn phí giúp ẩn phần tóm tắt AI khi tìm trên Google và Bing",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The EFF's broader stance, that people should control whether and how they use AI and that it should never be forced on them, is missing.",
+            "fix": "Add Babette Ngene's point that AI should serve people, not power, and that everyone, not just a few companies and officials, should have a say (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that the extension is open source and written by humans.",
+            "fix": "Add that, per Rory Mir, it is open-source code written by humans (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "08f21ad0102df0d2c0bad5f3357da4a7cb879598577dd6079b77703a5e2cd9af",
+        "scored_at": "2026-12-14T21:07:39.368776+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3d2aa9220e1a9c062738",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "key_points": [
+        "CEO Aravind Srinivas cho biết Perplexity vừa chốt vòng gọi vốn ở mức định giá 35 tỷ USD, với sự hậu thuẫn đáng kể từ Nvidia.",
+        "Trong cùng bài đăng, Srinivas cho biết mảng doanh nghiệp chiếm 48% doanh thu của Perplexity và phục vụ 52 công ty thuộc nhóm F100.",
+        "Srinivas nói Perplexity đã xử lý hơn một triệu tỷ token từ đầu năm đến nay; 74% thuộc các tác vụ agent trong Computer hoặc Teammates.",
+        "TechCrunch nhận xét vẫn có nhiều vốn chảy vào agent cho doanh nghiệp và Perplexity đã thu hút được một phần đáng kể, dù trước đó công ty gặp hoài nghi khi sự quan tâm tới thị trường trình duyệt AI giảm."
+      ],
+      "same_event_coverage_ids": [
+        "0664b2b2eae83f2c57ff",
+        "d23fab38f83187fac210"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Perplexity funding round",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Aravind Srinivas"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "CEO Perplexity nói công ty chốt vòng gọi vốn ở định giá 35 tỷ USD, có Nvidia tham gia",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Without the prior valuation the reader cannot see how much Perplexity's value rose.",
+            "fix": "Add that Perplexity previously raised $200 million at a $20 billion valuation in September 2025 (outlet:p002)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader may assume the round size is known; the source notes Srinivas left it out.",
+            "fix": "State that Srinivas did not disclose how much was raised (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "The source and the context of the figures are thin: they come from a year-end LinkedIn post and are tied to the shift toward FDE-driven enterprise work.",
+            "fix": "Mention the LinkedIn post and the enterprise shift (outlet:p001, outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1f8aac4ca956763774a93ec28245a63241f736daa734030e37a5151fb2b7cf72",
+        "scored_at": "2026-12-14T21:07:39.368796+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c83c3fdd7eaffda6893d",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a52bca88191ca423896c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI and college education",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
