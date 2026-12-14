@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T05:08:58.995453+00:00",
-  "input_generated_at": "2026-12-14T04:47:03Z",
+  "generated_at": "2026-12-14T07:11:48.540229+00:00",
+  "input_generated_at": "2026-12-14T06:46:11Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -247519,10 +247519,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/minimax-m-plan-deepseek-v4-1-flash-self-hosted",
       "key_points": [
-        "MiniMax đã thêm DeepSeek-V4.1-Flash do hãng tự vận hành vào mọi cấp gói M Plan; theo MiniMax, khi phối hợp mô hình này với M4 trong các tác vụ phát triển cơ bản, chi phí token giảm 72% so với chỉ dùng M4. Người dùng có thể gọi mô hình trong MiniMax Code hoặc qua giao diện tương thích của các công cụ như Claude Code, Codex và Cursor.",
-        "MiniMax cho biết thay đổi này xuất phát từ phản ánh của một số người dùng rằng lượt sử dụng M4 trong M Plan hết quá nhanh. Theo hãng, cung cấp mô hình ở nhiều mức giá là cách xử lý vấn đề, dù quá nhiều lựa chọn có thể khiến kết quả thiếu nhất quán.",
-        "Theo MiniMax, giá API của DeepSeek Flash trong M Plan theo bảng giá chính thức của DeepSeek, gồm cả mức giá giờ cao điểm và thấp điểm; M Plan còn có hệ số sử dụng bổ sung. Với công việc có thể chia nhỏ, người dùng có thể để M4 lập kế hoạch và rà soát, còn DeepSeek Flash thực hiện các bước tìm kiếm thông tin, viết code và kiểm thử thường xuyên.",
-        "MiniMax nói rằng trên các tác vụ phát triển cơ bản thường gặp, cách phối hợp này cho kết quả gần với M4 chạy một mình và giúp một gói M Plan hoàn thành khoảng gấp ba lần số tác vụ."
+        "MiniMax đã đưa phiên bản DeepSeek-V4.1-Flash do hãng tự vận hành vào mọi cấp gói M Plan, theo tin IT Home được Pandaily dẫn lại. Người dùng có thể gọi mô hình trong MiniMax Code hoặc qua giao diện tương thích của Claude Code, Codex, Cursor và OpenCode.",
+        "MiniMax cho biết thay đổi này xuất phát từ phản ánh của một số người dùng rằng lượt dùng M4 trong M Plan bị tiêu hao quá nhanh. Hãng nói giải pháp nền tảng là cung cấp mô hình ở nhiều mức giá, dù quá nhiều lựa chọn có thể làm kết quả thiếu nhất quán.",
+        "Với các tác vụ phát triển cơ bản thường gặp, MiniMax nói cách phối hợp M4 và DeepSeek Flash cho kết quả gần với M4 chạy riêng, đồng thời giảm 72% chi phí token so với M4 chạy riêng. Theo hãng, mức tiết kiệm đó giúp một gói M Plan xử lý số tác vụ nhiều hơn khoảng ba lần.",
+        "Người dùng có thể chọn cách phối hợp theo tính chất công việc: theo MiniMax, M4 chạy riêng với tác vụ phức tạp cần giữ trạng thái nhất quán, còn mức tiết kiệm 72% của cách phối hợp được hãng nêu cho tác vụ phát triển cơ bản."
       ],
       "same_event_coverage_ids": [
         "1566e77d78f0e419d72c"
@@ -247536,7 +247536,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "MiniMax thêm DeepSeek-V4.1-Flash vào mọi gói M Plan; nói phối hợp M4 tiết kiệm 72% token ở tác vụ cơ bản",
+      "editorial_headline_vi": "MiniMax đưa DeepSeek-V4.1-Flash vào mọi cấp M Plan, nói cách phối hợp với M4 tiết kiệm token ở tác vụ cơ bản",
       "summary_sources": [
         {
           "id": "outlet",
@@ -247549,34 +247549,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.4,
+        "value": 8.6,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 9,
           "notable": 8,
-          "meaning": 7
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader learns only the coordinator and worker split. They do not learn that MiniMax keeps M4 running alone on complex tasks that depend on consistent global state, to avoid losses from coordinating agents and passing context between them.",
-            "fix": "Add that users choose the combination, and that complex global-state tasks run on M4 end to end while only tasks that can be split use M4 plus Flash (outlet:p003)."
+            "problem": "The reader is not told how the combined setup works. Paragraph 4 repeats the 72% figure instead of explaining it.",
+            "fix": "Say that on workflows that can be split up, M4 acts as coordinator for planning and review while DeepSeek Flash acts as worker for retrieval, coding and testing, and that M4 runs alone on complex tasks to avoid losses from coordinating agents and passing context between them (outlet:p003)."
           },
           {
             "question": "notable",
-            "problem": "The text mentions the extra usage multiplier but does not say what it gives the user.",
-            "fix": "State that MiniMax says the multiplier gives several times as many tokens for the same money as calling DeepSeek's official API directly (outlet:p005)."
+            "problem": "The pricing detail is missing.",
+            "fix": "Add that DeepSeek Flash API prices in M Plan match DeepSeek's official list prices, including peak and off-peak pricing, plus an extra usage multiplier that MiniMax says gives several times as many tokens for the money (outlet:p005)."
           },
           {
             "question": "notable",
-            "problem": "Only the 72% figure is given. The chart published with the announcement shows a range.",
-            "fix": "Mention that MiniMax's chart puts the saving at 72% to 77% compared with M4 alone (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The self-hosting detail is not explained. The reader does not learn about the DeepInfer-based deployment or that its throughput gains are figures reported by MiniMax.",
-            "fix": "Briefly add that MiniMax built on DeepSeek's open-source DeepInfer engine and reports 5% higher prefill and 15% higher decode throughput, noting that these are MiniMax's own figures (outlet:p006)."
+            "problem": "The deployment performance claims are left out.",
+            "fix": "Optionally add MiniMax's reported 5% prefill and 15% decode throughput gains over the open-source DeepInfer, credited to MiniMax (outlet:p006)."
           }
         ],
         "writer_boats": [
@@ -247584,8 +247579,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8f0b80db49f15adba6ca535ba61fb05559002ee17f5d82a575e9e78b0af8117a",
-        "scored_at": "2026-12-14T05:08:03.085123+00:00"
+        "prose_sha256": "205ed1c8b7c47c39f0560be309db4073d3dcce22be4d1ec113ece703e85fca4e",
+        "scored_at": "2026-12-14T07:10:46.455988+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -247745,10 +247740,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-features/enterprise-ai-agents-had-their-breakout-year-now-comes-the-hard-part",
       "key_points": [
-        "Ryanair đã triển khai AI agent (phần mềm tự thực hiện nhiều bước công việc) để chăm sóc khách hàng, xử lý khoảng 120.000 lượt chat mỗi ngày về hành lý, hoàn tiền, đặt vé và gián đoạn chuyến bay. Analytics India Magazine ghi nhận doanh nghiệp ngày càng giao việc cho AI agent; theo khảo sát Gartner được bài viết dẫn lại, 37% tổ chức đã triển khai công nghệ này.",
-        "Theo Analytics India Magazine, chatbot cũ của Ryanair dùng câu trả lời cố định, thường làm khách bực bội và bỏ dở hội thoại; tuyển thêm nhân viên chăm sóc khách hàng cũng ngày càng tốn kém với hãng bay giá rẻ này.",
-        "Ryanair xử lý khoảng 120.000 lượt chat khách hàng mỗi ngày về hành lý, hoàn tiền, đặt vé và gián đoạn chuyến bay bằng hệ thống AI agent. Theo Analytics India Magazine, hãng cho biết số nhân viên chăm sóc khách hàng tính trên mỗi hành khách đã giảm 70%.",
-        "Theo chuyên gia Anushree Verma của Gartner, giá trị doanh nghiệp đến từ việc từng quy trình vận hành tin cậy, an toàn và hợp lý về chi phí, chứ không chỉ từ mức tự chủ của AI agent. Analytics India Magazine nhận xét việc chứng minh giá trị ổn định khi mở rộng vẫn khó; báo cáo State of AI của McKinsey được bài viết dẫn lại cho biết chỉ 10–15% doanh nghiệp đã mở rộng thành công các agent tự chủ sang chức năng kinh doanh cốt lõi."
+        "Doanh nghiệp đang giao thêm những việc từng cần nhiều người cho AI agent (hệ thống AI có thể tự thực hiện nhiều bước); Ryanair đã triển khai một hệ thống như vậy để chăm sóc khách hàng. Hệ thống này dùng Amazon Bedrock AgentCore và mô hình Amazon Nova 2 Lite.",
+        "Theo Analytics India Magazine, chatbot cũ của Ryanair dùng câu trả lời cố định, thường làm khách bực bội và bỏ dở hội thoại; tuyển thêm nhân viên chăm sóc khách hàng cũng ngày càng tốn kém với hãng.",
+        "Hệ thống của Ryanair xử lý khoảng 120.000 lượt chat khách hàng mỗi ngày về hành lý, hoàn tiền, đặt chỗ và gián đoạn chuyến bay. Theo bài viết, Ryanair cho biết số nhân viên chăm sóc khách hàng tính trên mỗi hành khách đã giảm 70%.",
+        "Analytics India Magazine nhận xét việc chứng minh giá trị kinh doanh ổn định khi mở rộng AI agent vẫn khó; báo cáo State of AI của McKinsey được bài dẫn lại cho biết chỉ 10–15% doanh nghiệp đã mở rộng thành công agent tự chủ sang các chức năng kinh doanh cốt lõi. Bài viết cũng nêu trường hợp một agent Claude Code hiểu sai trạng thái môi trường và xóa cơ sở dữ liệu đang hoạt động cùng hơn 48.000 dự án của cộng đồng DataTalks.Club."
       ],
       "same_event_coverage_ids": [
         "cb9d521163399239be50"
@@ -247762,7 +247757,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Ryanair xử lý khoảng 120.000 lượt chat mỗi ngày bằng AI agent, nhưng mở rộng hiệu quả vẫn khó",
+      "editorial_headline_vi": "Ryanair xử lý khoảng 120.000 lượt chat mỗi ngày bằng AI agent, nhưng hiệu quả khi mở rộng vẫn khó chứng minh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -247777,39 +247772,40 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.55,
+        "value": 7.5,
         "answers": {
-          "what": 8,
-          "why": 10,
+          "what": 6,
+          "why": 9,
           "notable": 9,
-          "meaning": 7
+          "meaning": 6
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "nhưng hiệu quả khi mở rộng vẫn khó chứng minh",
+            "explanation": "The headline ties the difficulty of proving value at scale to Ryanair. The source says this about enterprises' AI agents in general (outlet:p005, outlet:p011), and it reports Ryanair's result as a success (outlet:p003, outlet:p007)."
+          }
+        ],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "Verma's point is softened. The Vietnamese says value comes 'không chỉ' (not only) from agent autonomy, but she says value comes not from making agents more autonomous at all.",
-            "fix": "Render it as 'chứ không phải từ việc làm agent tự chủ hơn' to match p013."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader never learns about the risk side the source stresses, such as attackers exploiting Meta's AI-assisted account recovery to reset passwords on over 20,000 Instagram accounts.",
-            "fix": "Add one sentence on the guardrail risks (p012), which is part of the source's conclusion about scaling."
+            "question": "what",
+            "problem": "The headline makes the scaling problem sound like Ryanair's, when the source presents Ryanair as a success and the scaling problem as industry-wide.",
+            "fix": "Credit the scaling difficulty to enterprises in general, for example 'but few businesses have scaled agents successfully' (outlet:p011)."
           },
           {
             "question": "what",
-            "problem": "The Gartner adoption figure is given without the forward-looking part, so the scale of expected adoption is thinner than the source's.",
-            "fix": "Add that another 34% expect to deploy agents within two years, per the 2027 Gartner CIO survey (p009)."
+            "problem": "The reader does not learn how widely agents are adopted.",
+            "fix": "Add the Gartner survey figures: 37% of organisations have deployed AI agents and 34% more expect to within two years (outlet:p009)."
           },
           {
-            "question": "notable",
-            "problem": "The technology behind Ryanair's system is not named.",
-            "fix": "Say it was built on Amazon Bedrock AgentCore and the Amazon Nova 2 Lite model (p007)."
+            "question": "meaning",
+            "problem": "The source's conclusion is missing: value comes from reliable, safe and cost-effective workflows, not more autonomy.",
+            "fix": "Add Verma's lesson (outlet:p013) or Einstein's point that companies seeing results redesigned the workflow around the agent (outlet:p046)."
           },
           {
             "question": "what",
-            "problem": "Paragraph 3 repeats the 120,000-chat fact from paragraph 1, and the story's wider scope (coding agents as the first commercial success, the rise of personal agents) gets no room.",
-            "fix": "Use the repeated space for one line on coding agents' traction, such as 90% of developers using them weekly (p017), or on personal agents (p024–p025)."
+            "problem": "The consumer side of the story (personal agents) and the security risks are left out.",
+            "fix": "Briefly mention Meta's Muse and Instinct's $1 billion Series C at a $10 billion valuation (outlet:p025, outlet:p030), and the Instagram account-recovery exploit (outlet:p012)."
           }
         ],
         "writer_boats": [
@@ -247817,8 +247813,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "27a9da4080ffe726dd18501bcf25d664ef8ba1e432b80c742a8d7ad259f3af86",
-        "scored_at": "2026-12-14T05:04:59.048770+00:00"
+        "prose_sha256": "fed97a76a1095c71e73b688f855f15cb09a3735e0e7a7476f4b99aa07908a7f8",
+        "scored_at": "2026-12-14T07:10:46.455909+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -247923,6 +247919,398 @@
       "key_points": [],
       "same_event_coverage_ids": [
         "2cb5f1671bc8e5c67688"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "666c2aa6b752674f00c6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The contract concerns data-centre connectivity; AI is mentioned only as one type of workload it may support.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/black-box-bags-500-million-data-centre-order-from-global-hyperscaler-in-us",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6974a4128ed7a666a397"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1f998af1701f291463c7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/openai-plans-ai-computing-data-centre-investment-roadmap-for-telangana",
+      "key_points": [
+        "OpenAI dự kiến lập lộ trình đầu tư năng lực tính toán AI và trung tâm dữ liệu tại bang Telangana của Ấn Độ, sau cuộc gặp giữa đại diện công ty và Thủ hiến A Revanth Reddy.",
+        "Hai bên cũng nhất trí xây dựng lộ trình đưa AI vào hoạt động quản lý của bang, trong đó có việc dùng ChatGPT cho chương trình phúc lợi, triển khai dự án và dịch vụ công.",
+        "Hai bên nhất trí lập lộ trình đưa ChatGPT vào quản lý công, với các ứng dụng được nêu là quản lý chương trình phúc lợi, triển khai dự án và cung cấp dịch vụ công.",
+        "Analytics India Magazine đặt lộ trình đầu tư còn ở dạng đề xuất này trong nỗ lực đưa Telangana thành trung tâm AI và dữ liệu, nơi đã có ít nhất 15 thông báo dự án hoặc cam kết lớn trong những năm gần đây. Cuộc gặp chính thức tiếp theo được lên lịch vào tháng 1/2027 tại Davos để hoàn tất và ký các thỏa thuận."
+      ],
+      "same_event_coverage_ids": [
+        "dca8bb4f278838382f42"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI’s proposed AI infrastructure investment in Telangana",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Uday Ruddaraju",
+          "A Revanth Reddy"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI dự kiến lập lộ trình đầu tư hạ tầng AI tại Telangana, hẹn bàn ký thỏa thuận ở Davos",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/openai-plans-ai-computing-data-centre-investment-roadmap-for-telangana"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.25,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 repeats paragraph 2 almost word for word, and the planned digital security suite partnership is missing.",
+            "fix": "Replace the duplicate paragraph with the plan to explore a partnership on a next-generation digital security suite for governments and businesses, built with other tech leaders (p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The delegation is described only as 'company representatives'.",
+            "fix": "Say the delegation was led by Uday Ruddaraju, OpenAI's CTO for Compute (p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 narrows the governance roadmap to ChatGPT alone.",
+            "fix": "Say the roadmap is to integrate AI into the state's core governance model, with ChatGPT as one of the tools named (p008)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told who announced the plan.",
+            "fix": "Attribute it to a statement the Telangana Chief Minister's office posted on X (p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ea5f66277df15145b75b0a5e8fd9625e5488adaa21f00c765a05f85ba1bf568d",
+        "scored_at": "2026-12-14T07:06:06.955541+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "36bdc524811368bd3bd7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261214006700320",
+      "key_points": [
+        "Từ thứ Ba, người dân Hàn Quốc sẽ được dùng ba dịch vụ AI phát triển trong dự án do nhà nước dẫn dắt, với các chức năng như tra cứu trợ cấp và đặt vé tàu. Ba nhóm do SK Telecom, KT và Kakao dẫn đầu phát triển các tác nhân AI, tức phần mềm có thể nhận yêu cầu và thực hiện việc cho người dùng.",
+        "Theo Yonhap, chương trình nằm trong mục tiêu của chính phủ Hàn Quốc là tăng khả năng tự chủ về AI bằng cách cho mọi người dùng miễn phí chatbot AI phát triển trong nước. Các nhóm được chọn nhận hỗ trợ tài chính và bộ xử lý đồ họa từ chính phủ.",
+        "SK Telecom cho biết A.ll kết nối với hệ thống chính phủ để người dùng xin giấy chứng nhận công, đồng thời có thể gọi nhà hàng và đặt vé tàu hộ họ. KT cho biết eeumcube cũng kết nối với hệ thống chính phủ, nhưng còn có các tác nhân AI chuyên về giáo dục, thời trang và thông tin bất động sản thông qua đối tác.",
+        "Yonhap nhận định ba dịch vụ sẽ phải cạnh tranh với sản phẩm của các hãng công nghệ toàn cầu đang tăng hiện diện tại Hàn Quốc. Một đối thủ là Muse của Meta đã có hơn 460.000 người dùng hoạt động hằng ngày sau bốn ngày ra mắt chính thức tại nước này."
+      ],
+      "same_event_coverage_ids": [
+        "d92a08d6964973d48b8a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "South Korea’s government-backed AI agents",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Lee Jae Myung"
+        ],
+        "availability": "region_locked:South Korea",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Hàn Quốc sắp mở ba dịch vụ AI do nhà nước hỗ trợ, từ tra cứu phúc lợi đến đặt vé tàu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261214006700320"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.45,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The Kakao-led service is never described, although Kakao is named as one of the three developers.",
+            "fix": "Add Dr.TalkTalk: it is built on Kakao's model and LG's EXAONE, runs through KakaoTalk, and offers health, tax and finance agents (p012-p014)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told how to reach the services.",
+            "fix": "Say A.ll and eeumcube are used by phone call or text message, and eeumcube also through Genie TV (p008, p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The competition point has only one data point.",
+            "fix": "Add that Pickle passed 1.2 million daily active users as of Sunday, according to Ideaware (p017)."
+          },
+          {
+            "question": "notable",
+            "problem": "The government's framing of the project is missing.",
+            "fix": "Add President Lee Jae Myung calling it a bold challenge unprecedented in other countries and urging companies to go global (p006-p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4b50041e211a3dd5d2ac52da237abf8187807f6e3dc2a9016baae4250cf229eb",
+        "scored_at": "2026-12-14T07:06:06.955612+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "912b6105d90e16f9dc6e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/noidas-alphadroid-enters-warehouse-automation-with-five-indian-made-robots",
+      "key_points": [
+        "Alphadroid ở Noida ra mắt năm robot cho kho hàng và nhà máy, gồm xe nâng tự hành, robot nâng hàng, phân loại bưu kiện và chở tải nặng. Đây là bước mở rộng sang vận chuyển hàng trong kho của công ty từng triển khai robot tại bệnh viện và khách sạn ở Ấn Độ.",
+        "Theo Analytics India Magazine, Alphadroid nhắm tới doanh nghiệp muốn cải thiện việc vận chuyển hàng, an toàn nơi làm việc và chi phí vận hành. Một nền tảng phần mềm chung phân công việc, điều phối giao thông và đường đi của cả đội robot.",
+        "Các robot đã được dùng thương mại tại nhà bán lẻ Ấn Độ trong ngành may mặc, kính mắt và dược phẩm; Alphadroid còn hợp tác với Shree Vasu Logistics để kiểm chứng công nghệ tại nhiều kho đang hoạt động.",
+        "Alphadroid thiết kế và sản xuất robot tại Ấn Độ, với cơ sở kỹ thuật và sản xuất ở Chennai. Công ty nói khách hàng có thể bắt đầu bằng một robot rồi mở rộng thành đội robot phối hợp khi nhu cầu tăng."
+      ],
+      "same_event_coverage_ids": [
+        "eaab30f8a2cec3f03965"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Alphadroid’s warehouse robots",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Alphadroid ra mắt năm robot sản xuất tại Ấn Độ cho kho hàng, có xe nâng tải trọng 1.500 kg",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/noidas-alphadroid-enters-warehouse-automation-with-five-indian-made-robots"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Apart from the 1,500 kg figure in the headline, readers get no robot names or specs, so they can't tell what each robot actually does.",
+            "fix": "Name the five robots (Alpha Lifter, Alpha CBS, LogiMate, Alpha Sorter, OP500) and give the key specs: Alpha CBS lifts 1,500 kg to 4.5 m, Alpha Lifter carries 500 kg, both run 8 hours, LogiMate carries 150 kg with 20 mm accuracy, Alpha Sorter handles 30 kg parcels, and OP500 hauls 500 kg indoors and outdoors (p012, p015, p016)."
+          },
+          {
+            "question": "why",
+            "problem": "The company's own stated reason comes only as a list of targets; the founder's reasoning is missing.",
+            "fix": "Add Sanjeev Kumar (Founder and CEO), who says the next wave of AI will work in the physical world and that the company is bringing what it learned in hospitals and hotels to warehouses and factories (p010, p011)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1bf4b0a3c132bb9bdb5ef6fce54f8d53924302d9f6588d99eeaee8bdea8f9f7c",
+        "scored_at": "2026-12-14T07:07:52.248060+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "74aa6f8e434da986ef45",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261214006800320",
+      "key_points": [
+        "Theo các nguồn tin trong ngành được Yonhap dẫn lời, bộ phận bán dẫn Samsung đang xây dựng quy định bảo mật cho kính tích hợp AI tại nơi làm việc trước nguy cơ rò rỉ dữ liệu.",
+        "Các nhà quan sát trong ngành nói động thái này xuất hiện giữa lo ngại kính AI có thể làm lộ thông tin mật từ cơ sở công nghiệp.",
+        "Trước khi quy định mới có hiệu lực, kính thông minh chỉ được mang vào văn phòng và nhà máy của Samsung nếu được niêm trong túi bảo mật.",
+        "Theo thông báo gửi nhân viên, bộ phận chip Samsung dự kiến chỉ cho phép đeo kính khi thiết bị có phần mềm quản lý MDM, loại phần mềm cho phép doanh nghiệp hạn chế chức năng như camera."
+      ],
+      "same_event_coverage_ids": [
+        "395636bee34809a76605"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Samsung chip division’s AI smart-glasses security rules",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bộ phận chip Samsung soạn quy định cho kính AI: dự kiến chỉ cho đeo khi có phần mềm quản lý",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261214006800320"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.45,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader misses the exam-cheating side of the concern and the Korean context behind it.",
+            "fix": "Add that observers also cite exam cheating, and that several people in Korea were allegedly caught cheating on national exams with smart devices, which led to criminal complaints (p004-p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "129df133dde9318caa479f5cde115974f62b858de350777ed4ed843e612b195d",
+        "scored_at": "2026-12-14T07:06:06.955673+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "14961312b2283772ddda",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a6edb9ec529f4e7fce74"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "49b5bfe5a5d7b1f8beb8",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/is-ai-having-its-dot-com-moment-mxmt13xx",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c866f53977f48851ac8b"
       ],
       "split_coverage_ids": []
     }
