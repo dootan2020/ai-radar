@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T03:06:54.745957+00:00",
-  "input_generated_at": "2026-12-14T02:46:47Z",
+  "generated_at": "2026-12-14T05:08:58.995453+00:00",
+  "input_generated_at": "2026-12-14T04:47:03Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -247519,10 +247519,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/minimax-m-plan-deepseek-v4-1-flash-self-hosted",
       "key_points": [
-        "MiniMax đã thêm phiên bản DeepSeek-V4.1-Flash do hãng tự vận hành vào mọi gói M Plan; người dùng có thể gọi model này trong MiniMax Code hoặc qua giao diện tương thích của các công cụ agent (phần mềm tự thực hiện tác vụ) như Claude Code, Codex và Cursor.",
-        "MiniMax cho biết thay đổi này xuất phát từ phản ánh của một số người dùng rằng lượt sử dụng MiniMax M4 trong M Plan hết quá nhanh. Theo hãng, M4 có thể xử lý trọn vẹn tác vụ phức tạp cần giữ ngữ cảnh thống nhất; với công việc chia được thành phần nhỏ, M4 lập kế hoạch và rà soát, còn DeepSeek Flash tìm kiếm thông tin, viết code và chạy test.",
-        "Với các tác vụ phát triển cơ bản thường gặp, MiniMax nói cách kết hợp hai model cho kết quả gần với M4 chạy một mình và giảm 72% chi phí token so với M4 chạy một mình. Hãng cũng báo cáo thông lượng xử lý phần đầu yêu cầu cao hơn 5% và thông lượng tạo câu trả lời cao hơn 15% so với bản mã nguồn mở, khi dùng cùng loại bộ tăng tốc và lượng yêu cầu.",
-        "Người dùng có thể chọn M4 chạy một mình cho tác vụ phức tạp cần giữ ngữ cảnh thống nhất, hoặc phối hợp M4 với DeepSeek Flash khi công việc chia được thành các phần nhỏ."
+        "MiniMax đã thêm DeepSeek-V4.1-Flash do hãng tự vận hành vào mọi cấp gói M Plan; theo MiniMax, khi phối hợp mô hình này với M4 trong các tác vụ phát triển cơ bản, chi phí token giảm 72% so với chỉ dùng M4. Người dùng có thể gọi mô hình trong MiniMax Code hoặc qua giao diện tương thích của các công cụ như Claude Code, Codex và Cursor.",
+        "MiniMax cho biết thay đổi này xuất phát từ phản ánh của một số người dùng rằng lượt sử dụng M4 trong M Plan hết quá nhanh. Theo hãng, cung cấp mô hình ở nhiều mức giá là cách xử lý vấn đề, dù quá nhiều lựa chọn có thể khiến kết quả thiếu nhất quán.",
+        "Theo MiniMax, giá API của DeepSeek Flash trong M Plan theo bảng giá chính thức của DeepSeek, gồm cả mức giá giờ cao điểm và thấp điểm; M Plan còn có hệ số sử dụng bổ sung. Với công việc có thể chia nhỏ, người dùng có thể để M4 lập kế hoạch và rà soát, còn DeepSeek Flash thực hiện các bước tìm kiếm thông tin, viết code và kiểm thử thường xuyên.",
+        "MiniMax nói rằng trên các tác vụ phát triển cơ bản thường gặp, cách phối hợp này cho kết quả gần với M4 chạy một mình và giúp một gói M Plan hoàn thành khoảng gấp ba lần số tác vụ."
       ],
       "same_event_coverage_ids": [
         "1566e77d78f0e419d72c"
@@ -247536,7 +247536,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "MiniMax thêm DeepSeek-V4.1-Flash vào mọi gói M Plan, báo cáo giảm 72% chi phí token khi kết hợp với M4",
+      "editorial_headline_vi": "MiniMax thêm DeepSeek-V4.1-Flash vào mọi gói M Plan; nói phối hợp M4 tiết kiệm 72% token ở tác vụ cơ bản",
       "summary_sources": [
         {
           "id": "outlet",
@@ -247549,34 +247549,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.2,
+        "value": 8.4,
         "answers": {
-          "what": 10,
-          "why": 7,
-          "notable": 7,
-          "meaning": 8
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader is not told the practical payoff: about three times as many tasks per M Plan subscription, and a saving the chart puts at 72-77%.",
-            "fix": "State that MiniMax says the combination expands what a subscription completes by about three times, with a chart showing 72-77% savings (outlet:p004)."
+            "question": "meaning",
+            "problem": "The reader learns only the coordinator and worker split. They do not learn that MiniMax keeps M4 running alone on complex tasks that depend on consistent global state, to avoid losses from coordinating agents and passing context between them.",
+            "fix": "Add that users choose the combination, and that complex global-state tasks run on M4 end to end while only tasks that can be split use M4 plus Flash (outlet:p003)."
           },
           {
             "question": "notable",
-            "problem": "The pricing is missing: Flash prices in M Plan match DeepSeek's official list prices with the same peak and off-peak rules, plus an extra usage multiplier for several times more tokens.",
-            "fix": "Add the pricing parity and the usage multiplier from outlet:p005."
-          },
-          {
-            "question": "why",
-            "problem": "MiniMax's reasoning is cut short: the underlying fix is offering models at different price levels while avoiding so many choices that results become inconsistent, and it picked what it calls the best domestic Flash model.",
-            "fix": "Add MiniMax's price-level-versus-consistency rationale and its description of DeepSeek Flash as currently the best domestic Flash model (outlet:p002)."
+            "problem": "The text mentions the extra usage multiplier but does not say what it gives the user.",
+            "fix": "State that MiniMax says the multiplier gives several times as many tokens for the same money as calling DeepSeek's official API directly (outlet:p005)."
           },
           {
             "question": "notable",
-            "problem": "The throughput claim does not say what it was measured against: 'bản mã nguồn mở' is DeepSeek's DeepInfer engine, which MiniMax optimized.",
-            "fix": "Say MiniMax built on DeepSeek's open-source DeepInfer engine and reports the 5%/15% gains over that implementation (outlet:p006)."
+            "problem": "Only the 72% figure is given. The chart published with the announcement shows a range.",
+            "fix": "Mention that MiniMax's chart puts the saving at 72% to 77% compared with M4 alone (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The self-hosting detail is not explained. The reader does not learn about the DeepInfer-based deployment or that its throughput gains are figures reported by MiniMax.",
+            "fix": "Briefly add that MiniMax built on DeepSeek's open-source DeepInfer engine and reports 5% higher prefill and 15% higher decode throughput, noting that these are MiniMax's own figures (outlet:p006)."
           }
         ],
         "writer_boats": [
@@ -247584,8 +247584,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "2517749283b1a1feb666dd78490aa2ff18fed3baf97f566bf08b8c61a5632035",
-        "scored_at": "2026-12-14T03:04:43.266713+00:00"
+        "prose_sha256": "8f0b80db49f15adba6ca535ba61fb05559002ee17f5d82a575e9e78b0af8117a",
+        "scored_at": "2026-12-14T05:08:03.085123+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -247726,6 +247726,203 @@
       "key_points": [],
       "same_event_coverage_ids": [
         "6de6e626f1d8c7c24194"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4fc5f56d0378316ee8b7",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/enterprise-ai-agents-had-their-breakout-year-now-comes-the-hard-part",
+      "key_points": [
+        "Ryanair đã triển khai AI agent (phần mềm tự thực hiện nhiều bước công việc) để chăm sóc khách hàng, xử lý khoảng 120.000 lượt chat mỗi ngày về hành lý, hoàn tiền, đặt vé và gián đoạn chuyến bay. Analytics India Magazine ghi nhận doanh nghiệp ngày càng giao việc cho AI agent; theo khảo sát Gartner được bài viết dẫn lại, 37% tổ chức đã triển khai công nghệ này.",
+        "Theo Analytics India Magazine, chatbot cũ của Ryanair dùng câu trả lời cố định, thường làm khách bực bội và bỏ dở hội thoại; tuyển thêm nhân viên chăm sóc khách hàng cũng ngày càng tốn kém với hãng bay giá rẻ này.",
+        "Ryanair xử lý khoảng 120.000 lượt chat khách hàng mỗi ngày về hành lý, hoàn tiền, đặt vé và gián đoạn chuyến bay bằng hệ thống AI agent. Theo Analytics India Magazine, hãng cho biết số nhân viên chăm sóc khách hàng tính trên mỗi hành khách đã giảm 70%.",
+        "Theo chuyên gia Anushree Verma của Gartner, giá trị doanh nghiệp đến từ việc từng quy trình vận hành tin cậy, an toàn và hợp lý về chi phí, chứ không chỉ từ mức tự chủ của AI agent. Analytics India Magazine nhận xét việc chứng minh giá trị ổn định khi mở rộng vẫn khó; báo cáo State of AI của McKinsey được bài viết dẫn lại cho biết chỉ 10–15% doanh nghiệp đã mở rộng thành công các agent tự chủ sang chức năng kinh doanh cốt lõi."
+      ],
+      "same_event_coverage_ids": [
+        "cb9d521163399239be50"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Enterprise AI agent adoption and business value",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Ryanair xử lý khoảng 120.000 lượt chat mỗi ngày bằng AI agent, nhưng mở rộng hiệu quả vẫn khó",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/enterprise-ai-agents-had-their-breakout-year-now-comes-the-hard-part"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Verma's point is softened. The Vietnamese says value comes 'không chỉ' (not only) from agent autonomy, but she says value comes not from making agents more autonomous at all.",
+            "fix": "Render it as 'chứ không phải từ việc làm agent tự chủ hơn' to match p013."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader never learns about the risk side the source stresses, such as attackers exploiting Meta's AI-assisted account recovery to reset passwords on over 20,000 Instagram accounts.",
+            "fix": "Add one sentence on the guardrail risks (p012), which is part of the source's conclusion about scaling."
+          },
+          {
+            "question": "what",
+            "problem": "The Gartner adoption figure is given without the forward-looking part, so the scale of expected adoption is thinner than the source's.",
+            "fix": "Add that another 34% expect to deploy agents within two years, per the 2027 Gartner CIO survey (p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The technology behind Ryanair's system is not named.",
+            "fix": "Say it was built on Amazon Bedrock AgentCore and the Amazon Nova 2 Lite model (p007)."
+          },
+          {
+            "question": "what",
+            "problem": "Paragraph 3 repeats the 120,000-chat fact from paragraph 1, and the story's wider scope (coding agents as the first commercial success, the rise of personal agents) gets no room.",
+            "fix": "Use the repeated space for one line on coding agents' traction, such as 90% of developers using them weekly (p017), or on personal agents (p024–p025)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "27a9da4080ffe726dd18501bcf25d664ef8ba1e432b80c742a8d7ad259f3af86",
+        "scored_at": "2026-12-14T05:04:59.048770+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "52c81a03ef50c5caa6c4",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3377923/good-chance-major-banks-will-get-taken-down-says-godfather-ai-geoffrey-hinton",
+      "key_points": [
+        "Geoffrey Hinton warned that advanced AI could devise cyberattacks capable of bringing down major banks.",
+        "Hinton said more powerful AI could devise attacks that bank security teams would struggle to anticipate."
+      ],
+      "same_event_coverage_ids": [
+        "a7e5cbd658eb5c554867"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Geoffrey Hinton's warning about AI-enabled attacks on banks",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Geoffrey Hinton"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "15e85587962e0272d090",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "09af3dce141f09f4a524"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "12c1e6965cea69a0fe65",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7b1926ec5a824b373455"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Returns from workplace AI adoption",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "be47adf2391b77d61f43",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2cb5f1671bc8e5c67688"
       ],
       "split_coverage_ids": []
     }
