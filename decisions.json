@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T23:09:35.227265+00:00",
-  "input_generated_at": "2026-12-13T22:46:19Z",
+  "generated_at": "2026-12-14T01:06:06.789976+00:00",
+  "input_generated_at": "2026-12-14T00:46:21Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -247292,10 +247292,10 @@
       "use_original_title": false,
       "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "key_points": [
-        "Qua các thử nghiệm cá nhân khi GPT-6.3 Astra mới được cung cấp rộng rãi khoảng 48 giờ, Simon Willison đánh giá làm hoạt hình và dựng hình 2D, 3D là một trong những khả năng ấn tượng nhất của mẫu này. Phần lớn thử nghiệm của ông dùng chế độ Ultra.",
-        "OpenAI đã ngừng mô hình tạo video Sora trước đó trong năm; theo Willison, Astra tạo video hoạt hình ông thử bằng mã lập trình kết hợp mô hình sinh ảnh tĩnh.",
-        "Với yêu cầu làm một video rác AI thật sến và lòe loẹt, Astra dùng sáu ảnh được tạo ra, mỗi ảnh gồm ba khung, rồi viết mã C++ để làm chúng chuyển động. Trong game Battle Drones RTS của Willison, Astra thêm chế độ Afterglow cho phép điều khiển một Goliath và hiệu ứng vệt bánh xe tăng; ông nói nhánh thay đổi này chưa được nhập vào bản chính.",
-        "Willison nhận xét các dự án game của Astra có phong cách dễ nhận ra; David Cramer nói ông đã thấy khoảng nửa tá dự án trông tương tự trong ngày. Ở bài thử Blender của Willison, mặt con vẹt chuyển động không ăn khớp với thân và tệp chỉ dựng phần lọt vào khung hình; ông cho rằng tham khảo thêm video về loài chim này có thể cải thiện kết quả."
+        "Sau khoảng 48 giờ GPT-6.3 Astra được cung cấp rộng rãi, Simon Willison nhận xét khả năng làm hoạt hình 2D và dựng hình 3D của mẫu này đặc biệt ấn tượng qua các thử nghiệm cá nhân. Ông cho biết phần lớn thử nghiệm trong ChatGPT Work và Codex dùng chế độ Ultra.",
+        "Willison yêu cầu Astra “Make the most AI-slop video you possibly can”; theo ông, video hoạt hình thu được kết hợp ảnh tĩnh được tạo ra với mã lập trình. Theo lời Astra được Willison dẫn lại, nó tạo sáu ảnh rồi viết bộ máy hoạt hình C++ riêng cho video 30 giây.",
+        "Theo lời Astra được Simon Willison dẫn lại, mẫu này viết bộ máy hoạt hình C++ riêng cho video 30 giây; bộ mã Willison nhận được gồm 1.635 dòng C++, 660 dòng Python và 158 dòng JavaScript. Trong video, mã C++ tạo hiệu ứng nước mắt chảy, tiền xu quay và biến dạng chân bồ nông để trông như đang đạp xe.",
+        "Trong bài thử Blender, Willison khen khung hình đầu nhưng thấy mặt chim kākāpō chuyển động không ăn khớp thân; ông cũng nhận xét các game Astra tạo có phong cách dễ nhận ra. Willison nói gói OpenAI 200 USD mỗi tháng cùng hạn mức dùng 6.3 gấp ba 6.2 giúp ông thường dùng Ultra mà vẫn trong ngân sách của mình."
       ],
       "same_event_coverage_ids": [
         "e72576136802fedd7a9c"
@@ -247311,7 +247311,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Simon Willison khen GPT-6.3 Astra Ultra làm hoạt hình bằng mã, nhưng thấy giới hạn ở game và Blender",
+      "editorial_headline_vi": "Simon Willison thử GPT-6.3 Astra: video hoạt hình viết bằng mã, chim 3D chuyển động chưa khớp",
       "summary_sources": [
         {
           "id": "outlet",
@@ -247324,39 +247324,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.2,
+        "value": 8.3,
         "answers": {
-          "what": 10,
-          "why": 10,
-          "notable": 6,
-          "meaning": 6
+          "what": 9,
+          "why": 7,
+          "notable": 9,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The headline says Willison 'thấy giới hạn ở game' (found limits in games), but the source says the game became more fun with graphical upgrades (outlet:p053). The only game observation is that Astra has an obvious preferred aesthetic (outlet:p056), not a stated limitation.",
-            "fix": "Reword the headline so only the Blender test shows a weakness, and present the game point as a recognizable house style rather than a limit."
+            "question": "why",
+            "problem": "The reader is not told why Astra made the video with code and still images rather than a video model.",
+            "fix": "Add that OpenAI retired its video generation model Sora earlier this year, so Astra combined code with its static image generator (p010, p011)."
           },
           {
             "question": "notable",
-            "problem": "The reader does not learn that Astra wrote a custom C++ animation engine with specific parts (tear fluid simulation, coins and banknotes generated in code, pelican leg deformation) or how much code it took.",
-            "fix": "Add that Astra wrote a custom C++ engine for the 30-second video, about 1,635 lines of C++, 660 of Python and 158 of JS, including a tear fluid simulation and coded coins and banknotes (outlet:p024, p026, p029)."
-          },
-          {
-            "question": "notable",
-            "problem": "The audio side of the pipeline is missing, so the reader may think only the visuals were made in code.",
-            "fix": "Mention that narration used CMU's Flite engine and the music was composed in Python with FluidSynth (outlet:p031, p032)."
+            "problem": "Paragraph 3 repeats the sentence about the custom C++ engine for the 30-second video from paragraph 2, taking room that could carry other details.",
+            "fix": "Drop the repetition and use the space for the triptych reference images, or the audio and captions also produced in code (p028, p031-p033)."
           },
           {
             "question": "meaning",
-            "problem": "The practical cost context is missing: Willison defaults to Ultra on the $200/month plan, and the 3x usage allowance for 6.3 over 6.2 keeps that well within his budget.",
-            "fix": "Add the plan and allowance detail from outlet:p048."
+            "problem": "The game-style point reads as Willison's personal impression and does not show that it is a pattern across many people's projects.",
+            "fix": "Say that David Cramer had seen half a dozen similar-looking Astra games in one day, and that Astra has a very obvious preferred aesthetic for game projects (p055, p056)."
           },
           {
-            "question": "notable",
-            "problem": "The prompt is paraphrased with added adjectives ('thật sến và lòe loẹt'), and the pelican detail, which ChatGPT's memory feature injected without being asked and which Willison dislikes, is absent.",
-            "fix": "Quote the prompt as 'make the most AI-slop video you possibly can' (outlet:p006), and optionally note the memory-injected pelican Easter egg (outlet:p017)."
+            "question": "meaning",
+            "problem": "The Blender limitation is given without its cause or Willison's stated outlook.",
+            "fix": "Add that the Blender file modeled only the parts of the bird that would be in shot, and that Willison expects a better result if Astra studies real kākāpō videos (p061, p062)."
           }
         ],
         "writer_boats": [
@@ -247364,8 +247359,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "74f2f7de9055cde740a8df1a5b133a3355c6851fa2c0a414697a94a8c395064a",
-        "scored_at": "2026-12-13T23:05:33.375778+00:00"
+        "prose_sha256": "b68789dfb4e4366f810ac2d7e9af17522ac946c7a4e1e0166e93fbf96014c049",
+        "scored_at": "2026-12-14T01:05:26.084518+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -247389,6 +247384,37 @@
         "6fd016f69ce0a93eb7d6"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "acc2cd0349a6e98ade13",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "693ebc518991cd8c08d7",
+        "7413c9ddcd95271cabfb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Kaiser Permanente nurses’ planned strike over AI",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
