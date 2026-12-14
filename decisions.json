@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T01:06:06.789976+00:00",
-  "input_generated_at": "2026-12-14T00:46:21Z",
+  "generated_at": "2026-12-14T03:06:54.745957+00:00",
+  "input_generated_at": "2026-12-14T02:46:47Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -247415,6 +247415,319 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "e6bde32e73f26761ce1d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/isoftstone-huawei-mindagent-agent-appliance-ascend-950",
+      "key_points": [
+        "iSoftStone và Huawei giới thiệu ngày 12/12 tại Hội nghị Phần mềm nguồn mở Ascend 2026 ở Bắc Kinh thiết bị dựa trên MindAgent, được hai bên mô tả là sản phẩm đầu tiên thuộc loại này. Thiết bị dùng máy chủ AI của iSoftStone dựa trên dòng Ascend 950, hệ điều hành AI dựa trên openEuler và nền tảng MindAgent của Huawei.",
+        "Huawei nói MindAgent chuẩn bị sẵn các khả năng chung để doanh nghiệp và đối tác giảm việc phát triển lặp lại, rồi tập trung tùy chỉnh, kết nối và kiểm tra theo quy trình kinh doanh thực tế.",
+        "Thiết bị nhắm tới tài chính, năng lượng và điện lực, sản xuất thông minh, y tế, giáo dục và nghiên cứu; các khả năng cài sẵn gồm kiểm soát rủi ro, kiểm tra thiết bị và dự báo lỗi, kiểm tra chất lượng công nghiệp và hồ sơ bệnh án, cùng phân tích học thuật.",
+        "Theo iSoftStone, thư viện kỹ năng, công cụ kết nối và kho tri thức của MindAgent cho phép agent gọi hệ thống, đọc tài liệu và thực hiện quy trình, vượt khỏi việc trò chuyện. Các báo cáo được Pandaily dẫn lại chưa nêu giá, ngày giao hàng hoặc số liệu hiệu năng của thiết bị."
+      ],
+      "same_event_coverage_ids": [
+        "ef6cd76d9cab37a32e90"
+      ],
+      "split_coverage_ids": [],
+      "subject": "iSoftStone and Huawei MindAgent appliance",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "iSoftStone và Huawei ra mắt thiết bị MindAgent tại hội nghị Ascend, nói có thể đưa vào sử dụng ngay",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/isoftstone-huawei-mindagent-agent-appliance-ascend-950"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.9,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The headline credits the 'ready to use right away' claim to both companies ('nói' with iSoftStone and Huawei as subject). In the source, only iSoftStone makes it.",
+            "fix": "Credit the claim to iSoftStone, e.g. 'iSoftStone nói có thể đưa vào vận hành ngay' (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn iSoftStone's main framing: this is not just a computing server with a large model installed, but an agent runtime environment ready for service.",
+            "fix": "Add the contrast iSoftStone draws between the appliance and a plain AI server with a model installed (outlet:p003)."
+          },
+          {
+            "question": "what",
+            "problem": "'Sản phẩm đầu tiên thuộc loại này' is vaguer than the source's claim, and the lead never says the device is an agent appliance.",
+            "fix": "Say 'thiết bị agent đầu tiên xây trên MindAgent' to match the scope of the claim (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "The specific hardware and software details are missing: the A650E/A650 server models, the CANN stack and the named inference engines.",
+            "fix": "Mention the A650E and A650 as the main models, plus CANN and inference engines such as vLLM-Ascend, SGLang and PyTorch (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "713990d58c8e9b97c49a0c07ff620ae6352a504abd1bc0e5f64ff6cf860468c1",
+        "scored_at": "2026-12-14T03:06:06.675800+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d3a7effde9c0ff193784",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/minimax-m-plan-deepseek-v4-1-flash-self-hosted",
+      "key_points": [
+        "MiniMax đã thêm phiên bản DeepSeek-V4.1-Flash do hãng tự vận hành vào mọi gói M Plan; người dùng có thể gọi model này trong MiniMax Code hoặc qua giao diện tương thích của các công cụ agent (phần mềm tự thực hiện tác vụ) như Claude Code, Codex và Cursor.",
+        "MiniMax cho biết thay đổi này xuất phát từ phản ánh của một số người dùng rằng lượt sử dụng MiniMax M4 trong M Plan hết quá nhanh. Theo hãng, M4 có thể xử lý trọn vẹn tác vụ phức tạp cần giữ ngữ cảnh thống nhất; với công việc chia được thành phần nhỏ, M4 lập kế hoạch và rà soát, còn DeepSeek Flash tìm kiếm thông tin, viết code và chạy test.",
+        "Với các tác vụ phát triển cơ bản thường gặp, MiniMax nói cách kết hợp hai model cho kết quả gần với M4 chạy một mình và giảm 72% chi phí token so với M4 chạy một mình. Hãng cũng báo cáo thông lượng xử lý phần đầu yêu cầu cao hơn 5% và thông lượng tạo câu trả lời cao hơn 15% so với bản mã nguồn mở, khi dùng cùng loại bộ tăng tốc và lượng yêu cầu.",
+        "Người dùng có thể chọn M4 chạy một mình cho tác vụ phức tạp cần giữ ngữ cảnh thống nhất, hoặc phối hợp M4 với DeepSeek Flash khi công việc chia được thành các phần nhỏ."
+      ],
+      "same_event_coverage_ids": [
+        "1566e77d78f0e419d72c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek-V4.1-Flash on MiniMax M Plan",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "MiniMax thêm DeepSeek-V4.1-Flash vào mọi gói M Plan, báo cáo giảm 72% chi phí token khi kết hợp với M4",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/minimax-m-plan-deepseek-v4-1-flash-self-hosted"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 10,
+          "why": 7,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told the practical payoff: about three times as many tasks per M Plan subscription, and a saving the chart puts at 72-77%.",
+            "fix": "State that MiniMax says the combination expands what a subscription completes by about three times, with a chart showing 72-77% savings (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The pricing is missing: Flash prices in M Plan match DeepSeek's official list prices with the same peak and off-peak rules, plus an extra usage multiplier for several times more tokens.",
+            "fix": "Add the pricing parity and the usage multiplier from outlet:p005."
+          },
+          {
+            "question": "why",
+            "problem": "MiniMax's reasoning is cut short: the underlying fix is offering models at different price levels while avoiding so many choices that results become inconsistent, and it picked what it calls the best domestic Flash model.",
+            "fix": "Add MiniMax's price-level-versus-consistency rationale and its description of DeepSeek Flash as currently the best domestic Flash model (outlet:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The throughput claim does not say what it was measured against: 'bản mã nguồn mở' is DeepSeek's DeepInfer engine, which MiniMax optimized.",
+            "fix": "Say MiniMax built on DeepSeek's open-source DeepInfer engine and reports the 5%/15% gains over that implementation (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2517749283b1a1feb666dd78490aa2ff18fed3baf97f566bf08b8c61a5632035",
+        "scored_at": "2026-12-14T03:04:43.266713+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "86dde7e128def7bf3230",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261214004200320",
+      "key_points": [
+        "Kakao cho biết KakaoTalk đã có tính năng nhắn tin và gọi điện trên kính thông minh Intelligent Eyewear chạy Android XR, do Google, Samsung Electronics và Gentle Monster cùng phát triển.",
+        "Theo Yonhap, đây là kết quả đầu tiên của hợp tác Kakao và Google công bố hồi tháng 2 để phát triển trải nghiệm trên kính Android XR và dịch vụ Android di động.",
+        "Người đeo kính có thể nghe tin nhắn KakaoTalk và trả lời bằng giọng nói mà không lấy điện thoại ra. Với cuộc gọi video FaceTalk, camera ban đầu tắt; người dùng phải chọn camera của kính trên điện thoại nếu muốn chia sẻ hình ảnh mình đang thấy.",
+        "Các tính năng KakaoTalk cho phép liên lạc khi đang di chuyển hoặc bận tay, còn Tmap Mobility cung cấp riêng chỉ đường đi bộ bằng giọng nói sau khi người dùng đặt điểm đến và bật chế độ đi bộ trong ứng dụng."
+      ],
+      "same_event_coverage_ids": [
+        "a4f3261ac2d76d012ad1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "KakaoTalk and Tmap on Intelligent Eyewear",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Kính Intelligent Eyewear hỗ trợ trả lời KakaoTalk bằng giọng nói và nghe chỉ đường đi bộ từ Tmap",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261214004200320"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn that the glasses launched in South Korea on Thursday.",
+            "fix": "Add that Intelligent Eyewear launched in South Korea on Thursday (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Tmap guidance is described only generically, without the specifics that show its use.",
+            "fix": "Say the voice guidance covers crosswalks, pedestrian overpasses, underpasses and stairs, in real time (outlet:p006, outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "994d8184ea95d527d26000e016414bf099f296f56ac3de321aad2ec08988ef3a",
+        "scored_at": "2026-12-14T03:04:43.266745+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "26262658936a56a9b840",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The December card resurfaces the same article dated May 4, with no new development supplied.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7c0e710b9f49c1b8ddec",
+        "d969c9943759048b317b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a20d00a39003ed221b29",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "888a1a25c29215f081e9"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6ed430e6b351928dcd87",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The brief market commentary centers on Treasury demand, growth and Federal Reserve policy; doubts about the AI trade are one contributing factor.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6de6e626f1d8c7c24194"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
