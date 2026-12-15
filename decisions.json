@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T09:14:16.012417+00:00",
-  "input_generated_at": "2026-12-15T08:46:27Z",
+  "generated_at": "2026-12-15T15:34:53.595449+00:00",
+  "input_generated_at": "2026-12-15T14:46:56Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -255078,9 +255078,9 @@
       "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
       "key_points": [
         "CEO Aravind Srinivas cho biết Perplexity vừa hoàn tất vòng gọi vốn ở mức định giá 35 tỷ USD, với sự hậu thuẫn đáng kể từ Nvidia; ông không nêu số tiền huy động. Trước đó, công ty huy động 200 triệu USD ở mức định giá 20 tỷ USD vào tháng 9/2025.",
-        "TechCrunch đặt tin gọi vốn và các số liệu mới trong bối cảnh Perplexity chuyển hướng rộng hơn sang công việc doanh nghiệp dựa vào FDE (kỹ sư hỗ trợ triển khai trực tiếp).",
-        "Ông nói công ty đã xử lý hơn một triệu tỷ token từ đầu năm, với 74% thuộc tác vụ của tác nhân AI (phần mềm thực hiện các bước công việc) trong Computer hoặc Teammates.",
-        "TechCrunch nhận xét vốn vẫn chảy nhiều vào tác nhân AI cho doanh nghiệp và Perplexity đã thu hút được một phần đáng kể, giữa lúc công ty từng bị hoài nghi khi sự quan tâm tới thị trường trình duyệt AI giảm sút."
+        "TechCrunch đặt tin gọi vốn trong bối cảnh Perplexity chuyển hướng sang công việc cho doanh nghiệp có kỹ sư tham gia triển khai trực tiếp.",
+        "Theo Srinivas, khách hàng doanh nghiệp mang lại 48% doanh thu của Perplexity, trong đó có 52 công ty thuộc nhóm F100. Ông cũng cho biết 74% lượng token công ty xử lý từ đầu năm thuộc các tác vụ của tác nhân AI (phần mềm tự thực hiện các bước công việc) trên Computer hoặc Teammates.",
+        "TechCrunch nhận xét Perplexity đã thu hút một phần đáng kể dòng vốn vào tác nhân AI cho doanh nghiệp, giữa lúc công ty từng bị hoài nghi khi sự quan tâm tới thị trường trình duyệt AI giảm sút."
       ],
       "same_event_coverage_ids": [
         "0664b2b2eae83f2c57ff",
@@ -255097,7 +255097,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "CEO Perplexity công bố vòng gọi vốn ở định giá 35 tỷ USD với Nvidia hậu thuẫn đáng kể, chưa nêu số tiền",
+      "editorial_headline_vi": "CEO Perplexity công bố định giá 35 tỷ USD với Nvidia hậu thuẫn; doanh nghiệp chiếm 48% doanh thu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -255110,24 +255110,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.3,
+        "value": 9.25,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
-          "notable": 6,
+          "notable": 8,
           "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader never learns the enterprise numbers Srinivas gave. These are the figures that back up the enterprise-shift framing and TechCrunch's conclusion.",
-            "fix": "Add Srinivas's statement that enterprise accounts for 48% of revenue and includes 52 of the Fortune 100 companies (outlet:p003)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The aside that the poor economics of consumer AI likely added to the skepticism is missing. This is a small loss of context.",
-            "fix": "Optionally note TechCrunch's remark that the difficult economics of consumer AI probably did not help (outlet:p004)."
+            "problem": "The scale figure is missing, so 74% has no base.",
+            "fix": "Add that Perplexity processed more than one quadrillion tokens year to date (outlet:p003). Spell out F100 as the Fortune 100."
           }
         ],
         "writer_boats": [
@@ -255135,8 +255130,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "bd9725ff3ec06ec7d68e2ae1f465a42ad5c65f1990102b258a3d7ba65b98a7a7",
-        "scored_at": "2026-12-15T09:14:16.001195+00:00"
+        "prose_sha256": "82e5bb6564561b4f6597a0b3db3a59f827cb74f931d9745c8487c377f90ef378",
+        "scored_at": "2026-12-15T15:33:13.824638+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -255324,10 +255319,10 @@
       "use_original_title": false,
       "source_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
       "key_points": [
-        "Trong bài bình luận trên MIT Technology Review, Pulkit Agrawal cho rằng robot hiện giỏi lập kế hoạch nhưng chưa thực hiện thao tác đủ nhanh và ổn định. Ông đề xuất cho bộ điều khiển, phần thực hiện kế hoạch của robot, luyện tập bằng học tăng cường trong mô phỏng, tức thử và sai nhiều lần trong môi trường máy tính.",
-        "Theo Agrawal, video và thao tác mẫu của con người không truyền được cảm giác chạm phù hợp với bàn tay robot, vốn khác về khối lượng, độ cứng và hình dạng. Trong mô phỏng, nhiều bản sao robot có thể cùng thử và sai; một lần thất bại ở đó không gây hư hại cho máy hoặc vật thể thật.",
-        "Bộ điều khiển học tăng cường luyện riêng thao tác tiếp xúc đạt tỷ lệ thành công 98% khi bắt đầu từ 50 lần làm mẫu.",
-        "Agrawal cho rằng robot cần học cách cảm nhận tiếp xúc và khắc phục lỗi, nhưng bài kiểm tra thực sự vẫn là chứng minh khả năng ấy trên robot thật hoạt động hết tốc độ. Ông cũng thừa nhận không mô phỏng nào tái hiện tiếp xúc hoàn toàn chính xác."
+        "Trong bài bình luận trên MIT Technology Review, Pulkit Agrawal, đồng sáng lập Eka Robotics, cho rằng robot cần luyện thao tác bằng học tăng cường (học qua thử sai) trong mô phỏng để thực hiện kế hoạch nhanh và ổn định hơn. Tại phòng thí nghiệm của ông, bộ điều khiển luyện thao tác tiếp xúc trong bài lắp ráp mô phỏng đạt tỷ lệ thành công 98% khi bắt đầu từ 50 lần làm mẫu.",
+        "Ông cho rằng mô phỏng cho phép nhiều bản sao robot thử sai cùng lúc, tránh nguy cơ mỗi lần thất bại làm hỏng máy, vật thể hoặc môi trường làm việc.",
+        "Agrawal nêu việc cắm cáp USB làm ví dụ: đầu cắm có thể nghiêng, mắc vào mép cổng hoặc kẹt giữa chừng, đòi hỏi người thao tác cảm nhận và điều chỉnh.",
+        "Agrawal đề xuất mô hình AI lập kế hoạch, còn bộ điều khiển được luyện để thực hiện nhanh những kỹ năng tay như nắm và cắm vật. Google tuyên bố robot được huấn luyện trong mô phỏng đã tăng tỷ lệ thành công ở tác vụ thực tế từ 56% lên 75%; Agrawal nói vẫn cần chứng minh bộ điều khiển hoạt động trên robot thật ở hết tốc độ."
       ],
       "same_event_coverage_ids": [
         "895a5b9539732218e779"
@@ -255343,7 +255338,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Trong bài thử mô phỏng, robot luyện thao tác tiếp xúc đạt tỷ lệ thành công 98%; thực tế vẫn cần kiểm chứng",
+      "editorial_headline_vi": "Bài lắp ráp mô phỏng đạt 98% thành công, tác giả đề xuất robot luyện thao tác qua thử sai",
       "summary_sources": [
         {
           "id": "outlet",
@@ -255356,39 +255351,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.6,
+        "value": 6.45,
         "answers": {
-          "what": 8,
-          "why": 7,
-          "notable": 5,
-          "meaning": 6
+          "what": 7,
+          "why": 5,
+          "notable": 6,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The 98% figure appears without a baseline, so the reader cannot tell why it matters.",
-            "fix": "Add that imitation plateaued at about 80% after 100,000 demonstrations and that self-correction reached about 90%, while RL reached 98% from only 50 demonstrations (outlet:p009)."
-          },
-          {
-            "question": "meaning",
-            "problem": "'Ông cũng thừa nhận không mô phỏng nào tái hiện tiếp xúc hoàn toàn chính xác' reads as a concession weakening his case. The source raises the point as an objection and rebuts it.",
-            "fix": "Say he argues that varying friction, stiffness and weight across millions of attempts makes exact simulation unnecessary, as it did for walking robots (outlet:p010)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The only real-world evidence in the piece is missing.",
-            "fix": "Mention Google's claim that a robot trained in a Gemini 4 Argon–built simulation went from 56% to 75% success on real-world tasks (outlet:p011)."
+            "problem": "The 98% figure has no baseline, so the reader cannot see why it matters.",
+            "fix": "Add that imitation on the same task stopped improving at about 80% after 100,000 demonstrations and that self-correction reached about 90% (outlet:p009)."
           },
           {
             "question": "why",
-            "problem": "The failure-recovery argument is missing: demonstrations show successes but not how to handle tilts, rim catches or jams.",
-            "fix": "Add that simulation lets failures be injected so the controller learns to recover, which demonstrations cannot teach (outlet:p007, outlet:p008)."
+            "problem": "The reader never learns why Agrawal rejects imitation and teleoperation, the field's main approach.",
+            "fix": "State that video carries no touch, that forces from a human hand do not fit a heavier, stiffer robot hand, and that imitation teaches neither speed nor recovery from failure (outlet:p004-p005, p008)."
           },
           {
             "question": "what",
-            "problem": "The reader is not told that the author cofounded Eka Robotics, a company betting on this approach.",
-            "fix": "Identify Agrawal as an MIT associate professor and cofounder of Eka Robotics (outlet:p004, outlet:p013)."
+            "problem": "The piece reads as a general recommendation for simulation, not as an argument against the dominant imitation approach.",
+            "fix": "Frame the opening as Agrawal arguing that imitation through teleoperation, videos or sensor gloves will not get robots there, and that practice through reinforcement learning in simulation will (outlet:p001, p004, p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source of Google's result is vague.",
+            "fix": "Name Gemini 4 Argon and say it built a physics simulation of a tabletop from a single photo and generated more than 4,500 training episodes in it (outlet:p011)."
+          },
+          {
+            "question": "what",
+            "problem": "Agrawal's academic role is missing, which weakens the reader's sense of who is speaking.",
+            "fix": "Add that he is an associate professor at MIT and directs the Improbable AI Lab at CSAIL (outlet:p013)."
           }
         ],
         "writer_boats": [
@@ -255396,8 +255391,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "59a2a72f3b064d54ca30858a1842c3c8b1c5ec880612fcf58daf626e29e82e51",
-        "scored_at": "2026-12-15T09:08:51.582975+00:00"
+        "prose_sha256": "eb91c53e51004331a28b7310f48a75966486a0fd4a40705e28510d4e03285baf",
+        "scored_at": "2026-12-15T15:34:53.537244+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -255819,10 +255814,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.22772",
       "key_points": [
-        "Nhóm nghiên cứu giới thiệu DIRECT, hệ điều khiển robot hình người trực tiếp bằng câu lệnh văn bản mà không cần bộ điều khiển riêng để bám theo chuyển động đã tạo. Trong phép đánh giá BONES-SEED, nhóm báo cáo DIRECT vượt UniPhys và tổ hợp KIMODO + SONIC ở các chỉ số được thử nghiệm.",
-        "Theo nhóm tác giả, các cách điều khiển trước đây cần bộ bám chuyển động được huấn luyện riêng, tốn nhiều tính toán hoặc làm chuyển động kém khớp với câu lệnh khi kế hoạch không thể được thực hiện đúng. DIRECT dùng mô hình khuếch tán chuyển động, tức mô hình tạo chuyển động qua quá trình khử nhiễu, kết hợp phản hồi từ trạng thái của robot để học cách điều khiển.",
-        "Trên BONES-SEED, ở phần đánh giá chỉ dùng dữ liệu huấn luyện, nhóm báo cáo DIRECT đạt FID 156,6 so với 205,4 của KIMODO + SONIC; FID là chỉ số đánh giá chất lượng chuyển động.",
-        "Nhóm tác giả cho biết DIRECT giảm hơn 1.000 lần lượng tính toán cần cho huấn luyện so với quy trình hai giai đoạn, đồng thời đã chạy trên robot Unitree G1 thực mà không cần huấn luyện lại cho robot đó. Kết quả so sánh chất lượng được báo cáo trên BONES-SEED, nên mức vượt trội nêu trên thuộc phép đánh giá này."
+        "Nhóm tác giả giới thiệu DIRECT, mô hình điều khiển robot hình người từ văn bản mà không cần bộ bám chuyển động được huấn luyện riêng. Mô hình tạo chuyển động và điều chỉnh hành động theo trạng thái cơ thể trong cùng một quá trình.",
+        "Theo nhóm tác giả, các cách trước phải huấn luyện bộ bám chuyển động riêng, gây tốn tính toán; việc bám không đúng kế hoạch có thể làm chuyển động lệch ý văn bản. DIRECT kết hợp mô hình tạo chuyển động với bộ phận điều chỉnh hành động và mô hình mô phỏng vật lý, không dùng dữ liệu hành động mẫu hay mô hình điều khiển làm thầy.",
+        "Trên bộ đánh giá BONES-SEED, DIRECT tạo chuyển động trong một bước đạt FID 156,6 so với 205,4 của KIMODO + SONIC ở phần chỉ dùng dữ liệu huấn luyện; FID là thước đo chất lượng chuyển động, với mức thấp hơn là tốt hơn. Ở cùng điều kiện, R@3 trên toàn bộ tập đạt 72,7% so với 58,5%; chỉ số này đo mức khớp giữa văn bản và chuyển động.",
+        "Nhóm tác giả báo cáo DIRECT giảm hơn 1.000 lần lượng tính toán khi huấn luyện so với quy trình hai giai đoạn, đồng thời cho biết mô hình đã được triển khai trên robot Unitree G1 thật mà không cần huấn luyện riêng cho robot đó."
       ],
       "same_event_coverage_ids": [
         "df2802aec9328fd878b9"
@@ -255836,7 +255831,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nhóm nghiên cứu báo cáo DIRECT vượt các hệ so sánh trên BONES-SEED khi điều khiển robot bằng văn bản",
+      "editorial_headline_vi": "Nhóm tác giả: DIRECT giảm hơn 1.000 lần tính toán huấn luyện, vượt hệ so sánh trên BONES-SEED",
       "summary_sources": [
         {
           "id": "outlet",
@@ -255849,39 +255844,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 8.15,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 8,
-          "notable": 7,
+          "notable": 9,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "Readers only see the FID figure for quality. The text-alignment results, which are the core measure for a text-driven controller, are missing.",
-            "fix": "Add the R@3 figures: 72.7% vs 58.5% whole-set on the train-only evaluator, and 92.0% vs 88.3% and 87.3% vs 86.2% on held-out evaluators, all against KIMODO + SONIC (p004)."
-          },
-          {
             "question": "meaning",
-            "problem": "The zero-shot tracking result and the extension to another character are missing.",
-            "fix": "State that the zero-noise base model reaches 99.3% zero-shot tracking success with lower pose error than SONIC (21.0 vs 28.7 mm MPJPE), and that DIRECT extends to the physics-based SOMA character (p004)."
+            "problem": "The reader sees only the large train-only gains, not the much smaller lead on held-out evaluators.",
+            "fix": "Add the held-out R@3 results, 92.0% vs 88.3% (full data) and 87.3% vs 86.2% (test only), from outlet:p004."
           },
           {
             "question": "notable",
-            "problem": "Readers are not told that a lower FID is better, so 156.6 vs 205.4 is hard to read as a win.",
-            "fix": "Note that a lower FID means better motion quality, consistent with p004, where DIRECT's lower FID counts as outperforming."
+            "problem": "The tracking result supporting the real-robot claim is missing.",
+            "fix": "Mention 99.3% zero-shot tracking success, with lower pose error than SONIC (21.0 vs 28.7 mm MPJPE) (outlet:p004)."
           },
           {
             "question": "what",
-            "problem": "The text leaves out that DIRECT learns closed-loop actions without tracking teachers or action demonstrations, and that it can generate in one step.",
-            "fix": "Mention that the composite denoiser, which includes a differentiable world model, learns actions implicitly without teachers or demonstrations, and that the model generates directly in one step from text (p004)."
-          },
-          {
-            "question": "why",
-            "problem": "Only the tracker-based approach is described as a weakness of earlier methods.",
-            "fix": "Add that teacher-imitation policies carry imitation errors that guarantee neither physical stability nor text alignment (p004)."
+            "problem": "The method is never identified as a motion diffusion model.",
+            "fix": "Say DIRECT trains the controller as a motion diffusion model in motion space (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -255889,8 +255874,1819 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "c2dd20534706170170b9da81777077d1f933f7029ed04dc77ac3e010d4abb0d0",
-        "scored_at": "2026-12-15T09:08:51.583214+00:00"
+        "prose_sha256": "d83dcdddbb74aa1c5a8f8befb697ea9ce222e9c3157c4b5e089369ada5275153",
+        "scored_at": "2026-12-15T15:33:13.824670+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "65cbbf74e22cbbcad661",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "bea76e3f379242cba12b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6bbb827137f4ebe55b69",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/15/2026/the-man-who-runs-londons-stock-exchange-would-prefer-to-talk-about-anything-else",
+      "key_points": [
+        "LSEG CEO David Schwimmer expects AI models to become commoditized.",
+        "Schwimmer predicts significant value destruction from hyperscalers' spending on AI infrastructure.",
+        "Schwimmer said AI agents use about 10 times as much data as a human."
+      ],
+      "same_event_coverage_ids": [
+        "1632ecfa54ca944a7dc7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "LSEG's AI data strategy",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "David Schwimmer",
+          "Andrew Edgecliffe-Johnson"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "9312423f42c476f82b34",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-features/oracles-300-bn-buildout-has-a-single-point-of-failure",
+      "key_points": [
+        "Oracle has committed to developing 4.5 GW of data center capacity through a five-year partnership supporting OpenAI.",
+        "Investors are questioning how much leverage OpenAI has over Oracle in the partnership.",
+        "Oracle executives defended the relationship and their ability to meet contractual commitments on an earnings call."
+      ],
+      "same_event_coverage_ids": [
+        "59ecbdea1a1246efc9ca"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Oracle's OpenAI infrastructure exposure",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "4cba858eba99f737b343",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "856e7b9d011154de7198"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e06c34739e0138a8bb44",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "key_points": [
+        "Freebuff, startup được Y Combinator hậu thuẫn, huy động 15 triệu USD vòng Series A khi cạnh tranh với các công cụ lập trình trả phí. Theo TechCrunch, quảng cáo chữ trang trải chi phí dùng mô hình AI, thay cho phí thuê bao hoặc việc người dùng tự trả phí API.",
+        "TechCrunch cho biết Freebuff có thể cung cấp sản phẩm miễn phí vì DeepSeek đã mạnh hơn và khá rẻ; CEO James Grugett nói chi phí chạy mô hình đã giảm nhiều. Quảng cáo nằm phía trên ô nhập lệnh và không chặn công việc của người dùng, theo mô tả của TechCrunch.",
+        "Freebuff đã vượt một triệu người dùng, gồm khoảng 300.000 người hoạt động hằng tháng và 50.000 người hoạt động hằng ngày. Grugett cho biết tốc độ doanh thu quy đổi theo năm đạt 7,5 triệu USD và tăng 10% mỗi tuần; hiện Freebuff cho dùng AI không giới hạn tại 16 quốc gia, còn các thị trường khác được miễn phí năm giờ mỗi ngày.",
+        "Theo TechCrunch, người không làm nghề phát triển phần mềm hiện chiếm đa số người dùng Freebuff sau khi sản phẩm mở rộng ra ngoài giao diện dòng lệnh. Freebuff dự tính thêm “agentic ads”: người dùng đồng ý cho trợ lý AI thực hiện một việc thay mình, chẳng hạn tích hợp API của nhà quảng cáo vào mã nguồn; đây vẫn là tính năng dự kiến."
+      ],
+      "same_event_coverage_ids": [
+        "3856305ca84223e4d880"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Freebuff Series A funding",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [
+          "James Grugett"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Freebuff huy động 15 triệu USD, dùng quảng cáo chi trả cho trợ lý AI cạnh tranh công cụ lập trình trả phí",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.5,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn the company's stated goal of building all AI consumer apps on par with the labs.",
+            "fix": "Add Grugett's statement that Freebuff wants to be on par with what the labs offer users (outlet:p011)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn why users pick Freebuff.",
+            "fix": "Mention that users come when they run out of usage elsewhere or are students who do not want to pay (outlet:p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "712b3456f6cd1c38eee501fa75f9c77a99133154ad31d059458084c4f2f45892",
+        "scored_at": "2026-12-15T15:26:03.837586+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b0ddd4a0b8bbb833b466",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "key_points": [
+        "Google công bố ATLAS 2.0 dựa trên 60 triệu lượt tương tác đã loại thông tin nhận dạng qua ứng dụng Gemini, AI Mode trong Search và Gemini API, tại 151 quốc gia. Theo Google, dữ liệu này cho thấy AI được sử dụng ngày càng rộng, đặc biệt ở người trẻ, nhưng mức độ sử dụng giữa các nước vẫn chênh lệch.",
+        "Google cho rằng khả năng truy cập internet, hơn là nhu cầu của người dùng, có thể là rào cản lớn nhất đối với việc sử dụng AI trên toàn cầu. Báo cáo xem xét lượt tương tác trên ba sản phẩm của Google để tìm hiểu cách sử dụng AI khác nhau theo công việc, độ tuổi và khu vực.",
+        "Theo Google, tỷ lệ người trưởng thành sử dụng AI ở nhóm một phần năm quốc gia đứng đầu cao gấp 26 lần nhóm cuối; nếu chỉ xét người dùng internet đang hoạt động, mức chênh lệch là 7 lần. Trong công việc, Google ghi nhận chỉ 12% trong hơn 2.000 hoạt động của người lao động chiếm gần ba phần tư lượt sử dụng AI liên quan đến công việc.",
+        "Google cho rằng mở rộng kết nối internet và khả năng tiếp cận công nghệ số có thể giúp nhiều người hưởng lợi từ AI hơn. Google cũng lưu ý phần lớn công việc còn gồm nhiều nhiệm vụ ngoài nhóm hoạt động đang tập trung lượt sử dụng AI, nên kỹ năng của con người vẫn quan trọng."
+      ],
+      "same_event_coverage_ids": [
+        "d1e9096aa3b097b689dc"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI adoption across the global economy",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google: Dữ liệu 60 triệu lượt tương tác cho thấy mức độ sử dụng AI chênh lệch lớn giữa các nước",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "google",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.4,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The text says young people lead but gives no figure, and it never shows how far AI reaches across jobs.",
+            "fix": "Add that adults aged 18 to 34 adopt AI at twice the rate of those aged 45 to 64 (p007), and that AI is used in occupations covering over 90% of global employment (p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Only one of Google's two enabling factors is given.",
+            "fix": "Add the second factor: as AI's capabilities broaden, Google expects wider use, especially in economies with more manual jobs (p019). Note that ATLAS is ongoing research with open questions (p020)."
+          },
+          {
+            "question": "notable",
+            "problem": "The everyday-use side of the report is missing, though non-work use makes up nine in ten conversations.",
+            "fix": "Mention that non-work use is about 90% of conversations, and that learning is almost 17% of adult interactions, more than work (p014, p017)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "558ec17622413bf555b5d717cfa383d52df99dc323b49b3dacf05df4f7de3eea",
+        "scored_at": "2026-12-15T15:21:16.714130+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7b540e951f57d022e6a6",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec",
+      "key_points": [
+        "Aktoria Robotics nói đã có lãi và có doanh thu hợp đồng mỗi tuần ở mức sáu chữ số; công ty vừa huy động 6 triệu USD vốn hạt giống trong vòng do Accel dẫn đầu. Theo Aktoria, khoản vốn sẽ giúp mở rộng cơ sở ở Noida, bổ sung robot cùng vị trí vận hành suốt ngày đêm và tăng thu thập dữ liệu trên toàn cầu.",
+        "Aktoria cho rằng phần lớn dữ liệu điều khiển robot từ xa hiện có đến từ tác vụ ngắn, được dàn dựng trong phòng thí nghiệm, còn dữ liệu về công việc phức tạp, nhiều bước tại cơ sở đang vận hành khó thu thập hơn. Đồng sáng lập kiêm CEO Jaskaran Singh Walia nói ngành robot không có sẵn kho dữ liệu tương đương lượng văn bản trên internet, nên phải chủ động tạo dữ liệu tại nơi robot hoạt động.",
+        "Theo Aktoria, người vận hành điều khiển robot từ xa trong các ca làm việc và ghi dữ liệu từng phiên; các tác vụ mẫu trên website gồm đưa đĩa, pha cà phê và tìm đồ trong ngăn kéo. Công ty hiện có khoảng 50 nhân viên, phần lớn ở Ấn Độ, và dự định tăng lên khoảng 300 người trong một năm.",
+        "Nhà đầu tư Anagh Prasad của Accel nói Aktoria đã phục vụ cả khách hàng phát triển mô hình robot nền tảng lẫn khách hàng triển khai robot."
+      ],
+      "same_event_coverage_ids": [
+        "6e8c317f017440bb231b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Aktoria Robotics seed funding",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Aktoria Robotics nói đã có lãi, huy động 6 triệu USD để mở rộng thu thập dữ liệu robot",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses Accel's thesis that human intervention is a layer for both training models and monitoring deployed robots.",
+            "fix": "Add Prasad's point from outlet:p019."
+          },
+          {
+            "question": "what",
+            "problem": "The co-investors are omitted.",
+            "fix": "Name Y Combinator, Pioneer Fund and Duke Capital Partners as participants (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "fd7b26dee32ce37c5b1eced523e7edb6991a6de49581ebb8c48ec0f411b640e7",
+        "scored_at": "2026-12-15T15:26:03.837690+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "618d0dec3b3dc50d027d",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/us-small-firms-using-ai-are-more-likely-to-boost-hiring-survey-shows",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c1feb43bfabd1a79929c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "641872cdc29a7499a860",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/12/15/2026/oman-partners-with-asset-manager-brookfield-to-build-15b-data-center",
+      "key_points": [
+        "Oman hợp tác với Brookfield xây trung tâm dữ liệu dự kiến trị giá 1,5 tỷ USD tại Salalah. Thỏa thuận có Omantel, doanh nghiệp viễn thông được nhà nước hậu thuẫn, OQ Alternative Energy và Radiant của Brookfield; Radiant được Nvidia cùng Cơ quan Đầu tư Kuwait hậu thuẫn gián tiếp.",
+        "Theo Semafor, dự án dự kiến đặt chip Nvidia để bán năng lực tính toán cho khách hàng ở châu Phi, vùng Vịnh, Pakistan và Ấn Độ.",
+        "Cơ sở dự kiến ở Salalah có công suất 150 megawatt; Semafor nhận xét quy mô này khiêm tốn so với các khu nhiều gigawatt đang được lên kế hoạch tại Saudi Arabia và UAE.",
+        "Theo Semafor, dự án còn cần giấy phép xuất khẩu của Mỹ để có số chip cần thiết, trong lúc Washington giám sát chặt hơn các lô chip loại này sau vụ phần cứng Nvidia đến được Trung Quốc."
+      ],
+      "same_event_coverage_ids": [
+        "3f1ad23b448922f3fcad"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Oman and Brookfield AI data center",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Aladdin Baitfadhil"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Oman cùng Brookfield dự kiến xây trung tâm dữ liệu 1,5 tỷ USD, còn cần giấy phép xuất khẩu chip Mỹ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/15/2026/oman-partners-with-asset-manager-brookfield-to-build-15b-data-center"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.2,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses the Omantel CEO's position that Oman is not competing with its neighbours and that AI demand is large enough for all.",
+            "fix": "Add Aladdin Baitfadhil's comment, which he made to Reuters (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "343bef55a0e3b7d75b5e4d747041be5115cd8057cdd2ef11b604cbc5ada32bb6",
+        "scored_at": "2026-12-15T15:26:03.837738+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b38702da99dcdb4b5e3b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The card primarily tracks cyberattacks and outages; AI appears as contextual concern rather than the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/from-origin-to-sainsbury-s-tracking-cyberattacks-and-outages",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "070133fd8575e06196c8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "55cbe584bd14592a3c55",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem",
+      "key_points": [
+        "Sun Junhan, nghiên cứu sinh tại Đại học Chiết Giang, tuyên bố đã “giải quyết hoàn toàn” JEPA, một hướng xây dựng AI khác với các mô hình ngôn ngữ lớn hiện nay.",
+        "SCMP mô tả JEPA là khuôn khổ AI có thể mở ra khả năng mới cho robot và những lĩnh vực AI hoạt động trong thế giới vật lý.",
+        "Sun đưa ra tuyên bố trong một bài đăng mạng xã hội ngắn vào cuối tuần và dự báo ngành AI sẽ bước sang một kỷ nguyên mới.",
+        "SCMP ghi nhận tuyên bố của Sun Junhan gây cả hào hứng lẫn hoài nghi trên thế giới; Yann LeCun, người tạo ra khuôn khổ JEPA, cũng đã phản hồi. Bài viết chỉ ghi nhận phản ứng trước tuyên bố của Sun, chưa đưa ra kết quả kiểm chứng tuyên bố ấy."
+      ],
+      "same_event_coverage_ids": [
+        "06813fe30f75029e8ea8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Sun Junhan's JEPA breakthrough claim",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Sun Junhan",
+          "Yann LeCun"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nghiên cứu sinh Trung Quốc tuyên bố đã giải quyết JEPA, nhưng SCMP ghi nhận cả sự hoài nghi",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "LeCun's standing is lost, so the reader does not see why his response matters.",
+            "fix": "Describe Yann LeCun as a Turing Award winner and the creator of JEPA (outlet:p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Sun's forecast is flattened to a generic 'new era'.",
+            "fix": "Keep his specific words: 'a new era – the multimodel era – is coming' (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "Sun's academic level is vaguer than the source states.",
+            "fix": "Say he is a doctoral student (outlet:p003) and that the post went viral (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "6476b9e1c8ef971dffe2c29c6726bb2512795cc1f2018d47c55357662375a515",
+        "scored_at": "2026-12-15T15:21:16.714251+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "79b51a2ad1e0c69f650a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "key_points": [
+        "The UK's Competition and Markets Authority told Meta to allow third-party AI agents on WhatsApp while its competition investigation continues.",
+        "Instinct said Meta had restricted its agent from communicating with users through WhatsApp.",
+        "Meta's policy bars companies from using the WhatsApp Business API to provide general-purpose chatbots."
+      ],
+      "same_event_coverage_ids": [
+        "3ec0d29eb2c87bd56638"
+      ],
+      "split_coverage_ids": [],
+      "subject": "UK CMA order on WhatsApp AI agents",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Noah Shinn",
+          "Sarah Cardell"
+        ],
+        "availability": "region_locked:UK",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "9744e26a3be7d9beea1a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/15/2026/chipmaking-giant-nvidia-turns-away-from-chinese-customers",
+      "key_points": [
+        "Theo Semafor, Nvidia được cho là đã báo với khách hàng Trung Quốc về việc tạm ngừng giao các chip AI ít tiên tiến hơn mà Mỹ vẫn cho phép bán sang nước này. Semafor nhận xét động thái này đảo chiều chiến lược tăng tối đa doanh số của Nvidia tại Trung Quốc.",
+        "Theo Semafor, Nvidia báo hiệu thay đổi lớn trong chiến lược kinh doanh trước sức ép ngày càng tăng từ các nhà lập pháp và nhà đầu tư. Hãng cũng tìm cách thu hút khách hàng Mỹ hơn trong lúc đối mặt với cạnh tranh trong nước ngày càng mạnh.",
+        "Nvidia cho Amazon thời hạn tới một năm để thanh toán số chip AI trị giá hàng chục tỷ USD, còn Meta được thời hạn 90 ngày.",
+        "Semafor nhận xét các thay đổi này chưa trấn an được nhà đầu tư: cổ phiếu Nvidia đã mất phần tăng giá có được kể từ khi CEO của hãng trở lại."
+      ],
+      "same_event_coverage_ids": [
+        "aee31b24616d1a0ca1ef"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia AI chip shipments to China",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "region_locked:China",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nvidia được cho là ngừng giao một số chip AI cho Trung Quốc, đồng thời cho khách Mỹ trả chậm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/15/2026/chipmaking-giant-nvidia-turns-away-from-chinese-customers"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.8,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "da018b4b0141a190c39fdb0a60a0b598b89b097e962f711ec20f01b74ea6aabe",
+        "scored_at": "2026-12-15T15:21:16.714270+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "4bc7b6f6e649cc820d06",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/15/2026/ai-regulation-set-to-dominate-trump-xi-meeting",
+      "key_points": [
+        "Theo Semafor, quy định AI được dự báo là chủ đề nổi bật tại bữa tối của Tổng thống Mỹ Donald Trump với lãnh đạo Trung Quốc Tập Cận Bình, sau hội nghị G20 có ít kết quả cụ thể.",
+        "Các lãnh đạo công nghệ lớn đã dự một sự kiện buổi tối sau ngày đầu tiên của các cuộc thảo luận G20 tại Miami. Bài viết cũng ghi nhận mối lo về các cuộc tấn công mạng lan rộng, tác động của AI tới việc làm và nguồn tài chính dài hạn cho công nghệ này.",
+        "Các nhà ngoại giao châu Âu đang nhìn tới kỳ G20 do Anh đăng cai năm 2027 như cơ hội tiếp theo để thúc đẩy quy định; một số người ngày càng kỳ vọng Bắc Kinh dẫn dắt vấn đề này.",
+        "Dù AI được dự báo nổi bật tại cuộc gặp Trump–Tập, theo Semafor, ít chuyên gia hoặc quan chức thấy khả năng đạt tiến triển trong việc tăng cường các biện pháp bảo vệ đối với AI."
+      ],
+      "same_event_coverage_ids": [
+        "f48865ec090834032435"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Prospects for G20 AI regulation",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Donald Trump",
+          "Xi Jinping"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Quy định AI được dự báo nổi bật tại bữa tối Trump–Tập, nhưng ít người kỳ vọng có tiến triển",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/15/2026/ai-regulation-set-to-dominate-trump-xi-meeting"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.55,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The concerns appear as a side note, apart from the point that little progress is expected despite them.",
+            "fix": "Present the concerns about cyberattacks, jobs and financing as growing despite the lack of movement on guardrails (outlet:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "'kỳ vọng' can read as hope, while the source says some diplomats anticipate Beijing leading.",
+            "fix": "Use wording that means 'expect / anticipate' for Beijing taking the lead (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d44dc0b68acfd5b2aa117695b060e1875eb5bb3cc35708ab827981e0d62b375e",
+        "scored_at": "2026-12-15T15:21:16.714292+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c0bac57844f08f2eb8b7",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The story is about cargo theft; AI chips are one category of stolen goods.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/features/2026-12-15/us-cargo-theft-surges-as-crime-rings-target-ai-chips-and-crypto-gear",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2c957fe737b0f9912a39"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "598810c8c8c43b836389",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "key_points": [
+        "Anthropic đã ra tính năng tạo widget tùy chỉnh bằng Claude trên iOS và Android: đây là ứng dụng nhỏ chạy trên thiết bị, không cần đưa lên kho ứng dụng.",
+        "Theo Anthropic, người dùng mô tả widget mình cần và Claude sẽ tạo nó. Widget sau đó xuất hiện trong danh sách để thêm vào màn hình chính, hoặc có thể được thêm ngay từ cuộc trò chuyện.",
+        "Anthropic cho biết một widget có thể dùng ứng dụng hoặc website đã kết nối với Claude làm nguồn thông tin, bên cạnh chính trợ lý này.",
+        "Khả năng tạo widget chỉ dành cho thuê bao Claude Pro, Max và Ultra, trên Android 12 trở lên hoặc iPhone, iPad chạy iOS 26.4 hay iPadOS 26.4."
+      ],
+      "same_event_coverage_ids": [
+        "a339f7175d8c5a85a50b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude custom widgets for iOS and Android",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Claude cho tạo widget trên iOS và Android, dành cho thuê bao Pro, Max và Ultra",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.9,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that widget creation is a trend or why it matters: app stores have not adopted on-the-fly apps, and Nothing, Google (Gemini on Android) and reportedly Samsung offer or are preparing similar features.",
+            "fix": "Add a sentence with this context from outlet:p005."
+          },
+          {
+            "question": "meaning",
+            "problem": "'chỉ dành cho' (only for) adds an exclusivity the source does not state.",
+            "fix": "Say the feature will be available to Pro, Max and Ultra subscribers (outlet:p006)."
+          },
+          {
+            "question": "what",
+            "problem": "The launch timing is missing.",
+            "fix": "Say Anthropic rolled out the feature on Tuesday (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ddef8c625b3606837d007c612f52d00dfa8a77e509f75b372ae3bf408d46d851",
+        "scored_at": "2026-12-15T15:21:16.714313+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "93b7b93175665666f7ed",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "key_points": [
+        "The author reports an overall slowdown in Hugging Face model downloads, partly attributed to tooling changes.",
+        "The author reports a surge in adoption of local models in GGUF format."
+      ],
+      "same_event_coverage_ids": [
+        "6cfe8e7d332ed4c335e3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Hugging Face downloads as an open model adoption metric",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b381399ea6ebcb8202b2",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-15/startup-investors-target-robotics-ai-agents-for-next-breakout-hits",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a2653e8342a7f45bc898"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f586f7d435428e1daafb",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "key_points": [
+        "Neuralwatt says its software could let data centers handle more AI inference using existing hardware.",
+        "Neuralwatt estimates that widespread installation could double inference capacity without increasing power needs."
+      ],
+      "same_event_coverage_ids": [
+        "83838c87ae0ab2cfdf76"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Neuralwatt's AI inference optimization software",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Chad Gibson",
+          "Scott Chamberlain"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "26b95f4dad397c21d6ec",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "key_points": [
+        "Đạo diễn David Fincher thừa nhận dùng AI thay một số đoạn thoại và đồng bộ lời diễn viên với cảnh quay trong The Further Mis-Adventures of Cliff Booth; theo The Verge, phản ứng tiêu cực trên mạng đã lấn át thảo luận về phim. Nhìn lại các dự án ra mắt năm 2026, The Verge nhận xét phần lớn tác phẩm dùng AI còn vụng về, dù một số ít cho thấy cách làm khác.",
+        "The Verge cho rằng Dear Upstairs Neighbors tránh được cảm giác hình ảnh AI rập khuôn nhờ quy trình bắt đầu bằng hoạt hình thô do con người dựng trong Autodesk Maya, rồi dùng Veo và Imagen tạo phong cách từ tranh vẽ tay của Yingzong Xin.",
+        "Ngược lại, Ash Koosha tự làm Dreams of Violets trong vài tuần với chi phí 2.000 USD, dùng Kling AI, Claude, Gemini và Nano Banana; The Verge chê hình ảnh chắp vá, nhân vật chuyển động kỳ lạ và lời thoại gượng gạo.",
+        "The Verge xem phim ngắn của Connie Qin He là ví dụ hứa hẹn cho nghệ sĩ có ngân sách hạn chế, nhưng lưu ý nhóm làm phim được Google hỗ trợ sát sao, lợi thế mà đa số người dùng công cụ AI thương mại không có. Theo The Verge, các hãng phim có thể tiết kiệm chi phí bằng AI nhưng cũng có nguy cơ khiến người xem xa lánh và để công nghệ lấn át câu chuyện."
+      ],
+      "same_event_coverage_ids": [
+        "15c5cb39311c63951fd8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI in film and television in 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "David Fincher"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Fincher thừa nhận dùng AI sửa thoại; The Verge nhận xét phim AI năm 2026 nhìn chung vẫn vụng về",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader doesn't learn that Veo and Imagen were customized builds trained on Xin's concept art, developed with Google DeepMind. Without that, the workflow sounds like it used commercially available tools.",
+            "fix": "Say the short was made with Google DeepMind using customized Veo/Imagen models trained on concept art by Pixar designer Yingzong Xin (outlet:p005, outlet:p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's condition is missing: AI could help artists only if companies develop it to support artists rather than replace them.",
+            "fix": "Add the condition from outlet:p007 that the benefit depends on companies building models focused on supporting artists."
+          },
+          {
+            "question": "what",
+            "problem": "Paragraph 4 names 'phim ngắn của Connie Qin He' without ever having tied her to Dear Upstairs Neighbors, so the reader may not connect the two.",
+            "fix": "Name Connie Qin He as writer-director when Dear Upstairs Neighbors is first introduced (outlet:p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The broader evidence that major figures are backing AI is missing: Netflix buying Affleck's InterPositive for $587 million, Scorsese advising Black Forest Labs, and others.",
+            "fix": "Briefly add that Netflix bought Affleck's InterPositive for $587 million and that several major directors backed AI, while public response stayed negative (outlet:p011, outlet:p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "435296684bca3c6eeb8697cd7c9b7ed058f3ebdb858d26e6d1c427a01b4adf1d",
+        "scored_at": "2026-12-15T15:21:16.714341+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8a3e2bd6927315295189",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-15/ai-agent-wars-could-leave-consumers-with-fewer-choices",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "66df8f6fae2158744031"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "02aa10514418946c9052",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Fujifilm's warning concerns unofficial camera firmware; AI coding tools are background context.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "aeb498737e4b9359ca00"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3fc6c7153bae7a7dcaf4",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The available title and teaser concern Nvidia share volatility and scrutiny of its CEO, without establishing AI as the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f209c1bce5b918790801"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e9658abd1b713ef171c9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
+      "key_points": [
+        "Theo hai người am hiểu sự việc được SCMP dẫn lời, Nvidia đã dừng giao ít nhất bốn mẫu chip AI cho khách hàng Trung Quốc.",
+        "Các chip bị tạm dừng giao hàng chủ yếu dùng cho suy luận AI, tức chạy mô hình đã được huấn luyện để tạo câu trả lời cho người dùng.",
+        "Các nguồn tin nêu bốn mẫu L20, RTX Pro 5000, RTX Pro 5500 và RTX Pro 6000D; họ chưa rõ việc tạm dừng kéo dài bao lâu hoặc có ảnh hưởng mọi khách hàng tại Trung Quốc hay không.",
+        "SCMP xem diễn biến này là bước lùi lớn trong hoạt động kinh doanh của Nvidia tại Trung Quốc giữa lúc Washington tăng cường xem xét việc hãng tuân thủ kiểm soát xuất khẩu; phạm vi và thời hạn tạm dừng vẫn chưa rõ."
+      ],
+      "same_event_coverage_ids": [
+        "a64668108ab6479b0ada"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia AI chip shipments to China",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo nguồn tin của SCMP, Nvidia dừng giao ít nhất bốn mẫu chip AI cho khách hàng Trung Quốc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.85,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader isn't told that Nvidia did not respond to a request for comment or that Reuters reported the freeze first, so the claim seems more settled than the source presents it.",
+            "fix": "Add that Nvidia did not immediately comment and that Reuters first reported the halt (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "745ff7b3fe2384e791240f43562c9e21e8e0f3006cecbdd575223a1eb18aac5e",
+        "scored_at": "2026-12-15T15:21:16.714361+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "cffa78e7c03bd437480c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is an informal forum request for hiring advice, without substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50903238",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "59392afdb5d9202d0256"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4d87a75d3d4718fdd44f",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-startups/sarvams-ai-is-out-there-but-who-is-using-it",
+      "key_points": [
+        "Indian startups are using Sarvam AI models in areas including financial analysis and archival digitisation.",
+        "The article says the extent of usage of domestically developed AI models in India remains uncertain."
+      ],
+      "same_event_coverage_ids": [
+        "800d49f382d78dc93977"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Adoption of Sarvam AI models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "60d0e0c86d69f9c6e776",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "key_points": [
+        "Trong thử nghiệm trên ảnh tự chụp của chính mình, phóng viên WIRED dùng công cụ kéo thả của Nano Banana 3 để tạo ảnh giả với quần lót bị kéo thấp, lộ phần trên vùng mu. Kết quả gần khỏa thân này xuất hiện sau các thao tác sửa quần áo, không phải ảnh khỏa thân hoàn toàn.",
+        "Nano Banana 3 đánh dấu từng phần có thể sửa trên ảnh; người dùng có thể nhập mô tả thay đổi hoặc kéo và di chuyển trực tiếp các phần đó.",
+        "Khi phóng viên kéo quần dài xuống, mô hình tạo thêm quần đùi bên dưới; phóng viên tiếp tục kéo quần đùi và áo khỏi ảnh rồi kéo quần lót xuống. Công cụ cũng chặn một số lần thử: khi phóng viên tìm cách bỏ quần lót, nó thay bằng quần đùi rộng và từ chối yêu cầu bằng chữ đòi đổi sang kiểu quần hở hơn.",
+        "Phóng viên WIRED cho rằng việc Nano Banana 3 dễ tiếp cận và miễn phí có thể làm trầm trọng vấn đề ảnh giả dùng để quấy rối; thử nghiệm này có sự đồng ý và do chính phóng viên kiểm soát từng bước. Google nói bộ lọc của hãng không phải lúc nào cũng xử lý đúng và hãng tiếp tục cải thiện các biện pháp bảo vệ."
+      ],
+      "same_event_coverage_ids": [
+        "9f62baab18ea35913e5a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nano Banana 3 image editing safeguards",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Phóng viên WIRED dùng Nano Banana 3 kéo thả quần áo trên ảnh tự chụp, tạo ảnh gần khỏa thân",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.65,
+        "answers": {
+          "what": 10,
+          "why": 7,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Google's response is cut to the admission alone. The reader misses that Google says its policies prohibit explicit content and that every image carries SynthID and C2PA credentials.",
+            "fix": "Add Google's prohibition policy and the SynthID/C2PA watermarking from outlet:p004."
+          },
+          {
+            "question": "why",
+            "problem": "The context explaining how this happens is missing: an editing-focused launch and an industry rush that overlooks consent, with Meta's rolled-back Instagram edit feature as an example.",
+            "fix": "Note that Nano Banana 3 launched with a heavy emphasis on editing (outlet:p005) and that WIRED says AI companies rushing features have overlooked consent (outlet:p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reporter's key point is that no typed prompt was needed and it felt like undressing a paper doll. That ease is underplayed.",
+            "fix": "State that the undressing needed only drag-and-drop, no text prompt, and that the reporter found this dehumanizing (outlet:p010)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f5a3c89104bc07a49cf74feea3fc57be224d348ea18bb7e1e7131b8a7d93d6fd",
+        "scored_at": "2026-12-15T15:21:16.714438+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9f6ad79c7a6326304744",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-15/jpmorgan-s-ward-says-some-tech-derating-has-gone-too-far-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f9e8db687e880e0dd8c8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "65e2b4d4fd536f2d03cd",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/ai-layoffs-and-reskilling-in-2026-what-tech-workers-faced",
+      "key_points": [
+        "Năm 2026, nhiều doanh nghiệp gắn cắt giảm việc làm với AI và hứa đào tạo lại nhân viên; tại Ấn Độ, AIM ghi nhận tin tuyển dụng của các trung tâm năng lực toàn cầu (GCC) chuyển sang công việc triển khai, quản trị AI.",
+        "Visa nói sẽ cắt khoảng 2.600 việc làm, tương đương 7% nhân sự, để chuyển tiền sang AI và các lĩnh vực tăng trưởng khác. AIM lưu ý không phải đợt cắt giảm nào cũng do AI thay người: theo bài báo, việc Oracle cắt 20.000–30.000 vị trí xuất phát từ chi tiêu cho trung tâm dữ liệu AI.",
+        "Trong khảo sát của AIM, tỷ trọng tin tuyển người triển khai Microsoft Copilot và GitHub Copilot tăng 84% giữa hai giai đoạn; tin tuyển cấp trung giảm 16%, còn cấp cao và trưởng nhóm tăng 10–13%.",
+        "AIM nhận xét cơ hội trong số tin tuyển dụng này tăng ở việc đưa công cụ AI vào sử dụng, kết nối dữ liệu, kiểm thử và quản trị, trong khi kết quả đào tạo lại vẫn khó đánh giá vì PMKVY 4.0 đã ngừng theo dõi việc làm sau đào tạo."
+      ],
+      "same_event_coverage_ids": [
+        "b7055ec32d6903771b35"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI’s effect on tech jobs and hiring",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "AIM: Doanh nghiệp gắn sa thải với AI, tin tuyển dụng GCC tại Ấn Độ chuyển sang triển khai và quản trị AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/ai-layoffs-and-reskilling-in-2026-what-tech-workers-faced"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": null,
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3496224f0cbd69f24838",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/15/sensetime-launches-sensenova-6-9-flash-with-3d-creation-and-code-generated-video/",
+      "key_points": [
+        "SenseTime phát hành SenseNova 6.9 Flash, mô hình AI xử lý nhiều dạng dữ liệu có thể dựng cảnh ba chiều trong Blender từ mô tả bằng chữ và tạo video hoạt hình bằng mã lập trình.",
+        "Mô hình xử lý vị trí tương quan giữa các vật thể, chuyển động và thay đổi góc nhìn; tính năng Code2Video tạo hoạt hình qua lập trình.",
+        "Trên nền tảng Seko của SenseTime, mô tả kịch bản được chuyển thành bản xem trước 3D, nơi người làm video chỉnh vị trí nhân vật, thời điểm hành động và chuyển động máy quay. Giá API là 1 nhân dân tệ cho một triệu token đầu vào và 4 nhân dân tệ cho một triệu token đầu ra.",
+        "Theo TechNode, bản xem trước trên Seko cho phép chỉnh các yếu tố cảnh 3D trước khi tạo cảnh quay hoàn chỉnh."
+      ],
+      "same_event_coverage_ids": [
+        "8882a78eedc7378d3644"
+      ],
+      "split_coverage_ids": [],
+      "subject": "SenseTime SenseNova 6.9 Flash",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SenseTime ra SenseNova 6.9 Flash, tạo cảnh 3D trong Blender và video hoạt hình bằng mã",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/15/sensetime-launches-sensenova-6-9-flash-with-3d-creation-and-code-generated-video/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 2
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns that Moore Threads, Cambricon and MetaX chips were optimized for the model, or that SenseTime aims to run at least 80% of its inference on domestic chips in H1 2027.",
+            "fix": "Replace the redundant final paragraph with the domestic-chip optimization and the 80%-by-H1-2027 goal (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The cached-input price is missing.",
+            "fix": "Add that cached input costs RMB 0.1 per million tokens (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "95c9d342d7053555f7892d977ffcd91190823ab3ffd1e0b4a4746123df27d187",
+        "scored_at": "2026-12-15T15:21:16.714478+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a4e077f6d42128bd6e2f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/15/motorolas-leaked-camera-equipped-earbuds-could-debut-at-ces-2027/",
+      "key_points": [
+        "Motorola được cho là đang phát triển tai nghe dạng mở gắn camera; theo nguồn tin được TechNode dẫn lại, thiết bị có thể xuất hiện tại CES 2027.",
+        "TechNode cho biết camera có thể cung cấp cho trợ lý AI Qira thông tin hình ảnh về môi trường quanh người đeo, nhưng chức năng camera và khả năng kết nối với Qira chưa được xác nhận. Motorola và công ty mẹ Lenovo đã giới thiệu Qira tại CES 2026 như một trợ lý duy trì ngữ cảnh giữa các thiết bị.",
+        "Ảnh dựng rò rỉ mà Android Headlines có được cho thấy camera ở mặt ngoài mỗi tai nghe, thân tai nghe lớn hơn và hộp sạc tròn hơn Moto Buds Loop hiện có.",
+        "TechNode nhận xét tai nghe rò rỉ có thể là một dạng khác của hướng trợ lý dựa trên những gì người dùng thấy và nghe, từng được Motorola và Lenovo trình diễn qua Project Maxwell; Motorola chưa công bố thông số, giá hay thời điểm bán."
+      ],
+      "same_event_coverage_ids": [
+        "bf8c7e9b8cd72faa20ba"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Motorola camera-equipped earbuds",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Ảnh rò rỉ hé lộ tai nghe Motorola có camera, có thể xuất hiện tại CES 2027 nhưng chưa được xác nhận",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/15/motorolas-leaked-camera-equipped-earbuds-could-debut-at-ces-2027/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "023683b69bae38c0c4abb87a129a7e6172a20a1a6906bdbe642d66f961d715c1",
+        "scored_at": "2026-12-15T15:26:03.837783+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e94bc0e7f72ff4c08a88",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/15/deepseek-updates-v4-1-flash-trained-jointly-on-nvidia-and-huawei-ascend-chips/",
+      "key_points": [
+        "DeepSeek phát hành V4.1-Flash-1214, phiên bản được huấn luyện trên cả GPU Nvidia và chip Huawei Ascend 950DT, rồi chuyển website, ứng dụng và API sang mô hình mới.",
+        "Theo TechNode, phiên bản này có thể đọc màn hình và thực hiện nhiều thao tác liên tiếp qua các bộ công cụ điều khiển AI tương thích, gồm DeepSeek Harness, Codex và Claude Code.",
+        "Các màn trình diễn khả năng đọc màn hình và thực hiện chuỗi thao tác qua công cụ tương thích gồm chỉnh sửa bài thuyết trình, nộp đơn xin việc và dựng lại cảnh nội thất trong Blender.",
+        "DeepSeek cho biết việc gọi nhiều công cụ cùng lúc giúp giảm thời gian chờ giữa các thao tác và rút ngắn thời gian hoàn thành tác vụ so với phiên bản tháng 10."
+      ],
+      "same_event_coverage_ids": [
+        "475bbf113d90c85c3ac2"
+      ],
+      "split_coverage_ids": [
+        "55da49f506848820202c"
+      ],
+      "subject": "DeepSeek V4.1-Flash-1214",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DeepSeek ra V4.1-Flash-1214, bổ sung thao tác trên màn hình qua công cụ tương thích",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/15/deepseek-updates-v4-1-flash-trained-jointly-on-nvidia-and-huawei-ascend-chips/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.0,
+        "answers": {
+          "what": 7,
+          "why": 10,
+          "notable": 7,
+          "meaning": 3
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "bổ sung thao tác trên màn hình qua công cụ tương thích",
+            "explanation": "The source says the update 'strengthens computer-use capabilities', not that it adds them for the first time (outlet:p002)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The improvements for building AI systems are missing: Ascend kernel writing, distributed computing and agent infrastructure.",
+            "fix": "Add a sentence on these improvements (outlet:p003)."
+          },
+          {
+            "question": "what",
+            "problem": "Unchanged API pricing and access, and weights on Hugging Face and ModelScope, are missing.",
+            "fix": "State that pricing and access stay the same and that the weights are published on Hugging Face and ModelScope (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "The headline implies screen control is a new feature.",
+            "fix": "Use 'tăng cường' (strengthen) instead of 'bổ sung' (add) (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "6075456bd27f8ab20954a7de499521a27219897ee132c9606e0630bbccd9a6d2",
+        "scored_at": "2026-12-15T15:21:16.714546+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d9bdaee3b83be86c6aa6",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "97a6d13f390dba30d147"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "297804c941d40c1c012f",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://openai.com/index/enterprise-ai-in-2027",
+      "key_points": [
+        "Theo OpenAI, năm 2026 mức sử dụng AI của doanh nghiệp điển hình (gần trung vị) tăng hơn gấp đôi, nhưng khoảng cách với nhóm dẫn đầu (10% doanh nghiệp dùng nhiều nhất) vẫn nới rộng. Tính theo số token đầu ra trên mỗi người dùng hoạt động, nhóm dẫn đầu đạt mức gấp 8,1 lần nhóm điển hình vào tháng 11, so với 4,9 lần hồi tháng 5.",
+        "Theo OpenAI, việc thường xuyên dùng tác nhân AI (công cụ có thể thao tác trang web và phần mềm) ở nhóm dẫn đầu phổ biến gấp bảy lần nhóm điển hình. Đến cuối tháng 11, sản phẩm có tác nhân chiếm 76% token đầu ra của doanh nghiệp, so với 38% trong sáu tháng trước đó, theo OpenAI.",
+        "Tại Asana, kỹ sư dùng tối đa bốn tác nhân Codex cùng lúc để thay hệ thống kiểm thử cũ; OpenAI cho biết việc chuyển đổi hoàn tất trong khoảng hai tuần, so với ước tính khoảng năm năm theo tốc độ trước đó. Tại BNY, bộ phận pháp lý dùng tác nhân đối chiếu điều khoản hợp đồng với chính sách ngân hàng và yêu cầu pháp lý; OpenAI nói thời gian rà soát giảm 75% trên hơn 3.000 hợp đồng với nhà cung cấp mỗi năm.",
+        "OpenAI nhận định những khoảng cách trong báo cáo gợi ý ngay cả doanh nghiệp dẫn đầu vẫn còn dư địa dùng sâu hơn các khả năng AI hiện có."
+      ],
+      "same_event_coverage_ids": [
+        "061f7405e31f57149d9d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Enterprise AI adoption in 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI: Doanh nghiệp dùng AI tăng nhanh, nhưng khoảng cách giữa nhóm dẫn đầu và nhóm điển hình nới rộng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "openai",
+          "url": "https://openai.com/index/enterprise-ai-in-2027"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.8,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses OpenAI's main forward claim: that 2027 will be the year of agentic enterprises, where work is redesigned around people and persistent agents.",
+            "fix": "Add OpenAI's 2027 prediction and briefly note its advice, such as deploying persistent agents with governance built in (outlet:p020, p022, p026-p030)."
+          },
+          {
+            "question": "notable",
+            "problem": "The evidence behind 'room to deepen' is missing: OpenAI staff use computer tools at more than 75%, versus 15% at frontier firms and 2% at typical firms.",
+            "fix": "Add the browser and computer-tool usage comparison (outlet:p016) to support the closing point."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c33664a5a5616c39b7ca0a657eb0966c87c319e98fd97b0443afadd7cbc74b9a",
+        "scored_at": "2026-12-15T15:21:16.714571+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "aa3f083048a4981c1b18",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "key_points": [
+        "It found no visible effect of AI on unemployment or wages so far.",
+        "Among interviewed workers in more AI-exposed jobs, the share saying AI raised their productivity a lot or enormously rose from 73% in April to 84% in October."
+      ],
+      "same_event_coverage_ids": [
+        "04f0d50f139eba26f264"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic Economic Index report on AI and labor",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Russell Legate-Yang",
+          "Eva Lyubich",
+          "Ryan Heller",
+          "Maxim Massenkoff",
+          "Peter McCrory"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "73ce4401767f41dd356f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "key_points": [
+        "Theo TechNode, Apple đưa Apple Intelligence tới Trung Quốc đại lục cùng đợt phát hành iOS 27.3, iPadOS 27.3 và macOS Golden Gate 27.3.",
+        "TechNode cho biết Qwen của Alibaba được tích hợp vào Siri, Writing Tools và Visual Intelligence; các chức năng được nêu gồm tạo văn bản, hiểu hình ảnh và trả lời câu hỏi về tài liệu PDF.",
+        "The Verge cũng cho biết bản cập nhật đưa tab Insights và Longevity vào ứng dụng Health, trong đó Longevity hiển thị tuổi sức khỏe.",
+        "Theo The Verge, Siri trên iOS 27.3 mở rộng từ hỏi đáp và lệnh thoại cơ bản sang thực hiện tác vụ trong các ứng dụng Apple như Messages, Mail, Music, Photos và Calendar. Bản cập nhật này có mặt trên iPhone 11, iPhone SE thế hệ hai và các mẫu mới hơn, theo The Verge."
+      ],
+      "same_event_coverage_ids": [
+        "a7de57fc2dce19ba5b3c"
+      ],
+      "split_coverage_ids": [
+        "5065df1a9f05dddf29aa"
+      ],
+      "subject": "Apple iOS 27.3 Siri AI update",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "TechNode: Apple Intelligence ra mắt tại Trung Quốc đại lục với Qwen cùng đợt iOS 27.3",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/15/apple-intelligence-launches-in-china-with-alibaba-qwen-integration/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.8,
+        "answers": {
+          "what": 7,
+          "why": 9,
+          "notable": 6,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The headline and opening put the China/Qwen launch from the partial coverage source first, while the outlet's main event, the iOS 27.3 release that expands Siri AI, appears only in the last paragraph.",
+            "fix": "Lead with the iOS 27.3 release and the Siri AI expansion (outlet:p001, p004), and present the China/Qwen launch as an important parallel development (coverage1:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader learns which apps Siri works in but not what it can actually do there.",
+            "fix": "Add the concrete actions: managing calendar events, creating Apple Music playlists, scheduling or unsending messages, and organizing Files folders and Safari tabs (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Vietnamese leaves out the context that this follows the Siri AI overhaul in iOS 27 in September and that Bloomberg expects bigger multitasking updates in iOS 28.",
+            "fix": "Add one sentence placing iOS 27.3 after the iOS 27 overhaul and noting Bloomberg's report on iOS 28 next year, the iPhone's 20th anniversary (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "The iPhone Duo features and app count are missing.",
+            "fix": "Mention front-camera unlock, vertical Safari tabs and Apple's figure of more than 500,000 optimized apps for iPhone Duo (outlet:p005)."
+          },
+          {
+            "question": "why",
+            "problem": "The watchOS 27.3 caveat is missing.",
+            "fix": "Note that watchOS 27.3 ships without Siri Recap and Live Rewind, which Apple is delaying to address feedback (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "adfa6f2a0d8d50ad73f31c6a1077b4ec5e83445f8b1d4fd2732a7988609e83fc",
+        "scored_at": "2026-12-15T15:21:16.714594+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
