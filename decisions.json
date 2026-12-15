@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T23:28:52.999114+00:00",
-  "input_generated_at": "2026-12-14T22:46:26Z",
+  "generated_at": "2026-12-15T01:14:40.638898+00:00",
+  "input_generated_at": "2026-12-15T00:46:46Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -252430,10 +252430,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
       "key_points": [
-        "OpenAI đang triển khai Skydive trong ứng dụng ChatGPT trên macOS, cho phép mô hình GPT-6.1 Terra nhấp qua ứng dụng, sửa tệp và thao tác trong trình duyệt. OpenAI nói giao diện này nhanh gấp 17 lần khả năng điều khiển máy tính trước đây của ChatGPT.",
-        "Theo The Verge, GPT-6.1 Terra nhận video trực tiếp từ màn hình và xử lý giọng nói, thay cho cách lần lượt diễn giải ảnh chụp màn hình; OpenAI cho rằng cách này cải thiện tốc độ phản hồi và khả năng hiểu ngữ cảnh. Trong OSWorld 2.1, bài kiểm tra khả năng AI hoàn thành tác vụ trên phần mềm máy tính, Skydive mất khoảng hai phút cho một tác vụ, so với 11 phút ở thiết lập cũ.",
-        "Skydive hỏi phép trước những thao tác như gửi tin nhắn hoặc xóa tệp vĩnh viễn; người dùng có thể dừng nó bằng nút trên màn hình hoặc nhấn Escape hai lần. Theo OpenAI, hình ảnh, video và âm thanh Skydive thu được không được lưu giữ, nhưng bản chép tương tác, tóm tắt màn hình hoặc nhật ký thao tác có thể được lưu nếu hệ thống an toàn phát hiện hành động có nguy cơ.",
-        "Theo The Verge, Skydive hiện được mở cho người dùng Pro ngoài Khu vực Kinh tế châu Âu, Thụy Sĩ và Anh, cùng người dùng gói doanh nghiệp cao cấp; Bloomberg đưa tin OpenAI dự định đưa tính năng lên Windows."
+        "OpenAI đang triển khai Skydive trong ChatGPT trên macOS: mô hình GPT-6.1 Terra có thể nhấp qua ứng dụng, sửa tệp và thao tác trong trình duyệt. OpenAI nói giao diện này nhanh gấp 17 lần khả năng điều khiển máy tính trước đây của ChatGPT.",
+        "OpenAI cho rằng tiến bộ của dòng GPT-6 giúp tăng tốc Skydive; GPT-6.1 Terra nhận video trực tiếp từ màn hình và xử lý giọng nói, thay cho cách lần lượt diễn giải ảnh chụp màn hình. Trong OSWorld 2.1, bài kiểm tra khả năng AI hoàn thành tác vụ trên phần mềm máy tính, Skydive mất khoảng hai phút cho một tác vụ, so với 11 phút ở thiết lập cũ.",
+        "Skydive có thể phủ chữ và hình vẽ lên màn hình; OpenAI nêu ví dụ nó có thể khoanh chỗ cần nhấp khi người dùng tạo mặt nạ lớp trong phần mềm chỉnh ảnh. Người dùng có thể dừng Skydive bằng nút trên màn hình hoặc nhấn Escape hai lần; tính năng hỏi phép trước khi gửi tin nhắn hay xóa tệp vĩnh viễn.",
+        "OpenAI lưu ý Skydive vẫn có thể chậm đi khi phải chờ ứng dụng hoặc website phản hồi."
       ],
       "same_event_coverage_ids": [
         "32f1ad9d409502890d49"
@@ -252449,7 +252449,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI triển khai Skydive cho ChatGPT trên macOS; thử nghiệm tác vụ phần mềm mất khoảng hai phút",
+      "editorial_headline_vi": "Skydive trên ChatGPT macOS dùng GPT-6.1 Terra; trong bài thử OSWorld 2.1, tác vụ mất khoảng hai phút",
       "summary_sources": [
         {
           "id": "outlet",
@@ -252462,34 +252462,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.75,
+        "value": 8.95,
         "answers": {
           "what": 10,
-          "why": 9,
-          "notable": 8,
-          "meaning": 7
+          "why": 10,
+          "notable": 9,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader misses that Skydive can show text, drawings and annotation overlays on screen to guide the user.",
-            "fix": "Add that, unlike the previous feature, Skydive can point things out with on-screen overlays, such as circling where to click in a photo editor (outlet:p003, outlet:p006)."
+            "question": "meaning",
+            "problem": "The reader does not know who can use Skydive or where it is unavailable.",
+            "fix": "Add that it is rolling out to all Pro users except in the EEA, Switzerland and the UK, and to business premium users (p008)."
           },
           {
             "question": "meaning",
-            "problem": "The stated limit is missing: Skydive still has to wait for apps and websites to respond.",
-            "fix": "Note OpenAI's caveat that waiting for apps and websites to respond may slow it down (outlet:p008)."
+            "problem": "The privacy handling of screen and voice capture is missing.",
+            "fix": "Add OpenAI's statement that captured images, video and audio are never stored, but transcripts, screen summaries or action records may be saved when safeguards flag a potentially unsafe action (p007)."
           },
           {
             "question": "meaning",
-            "problem": "There is no competitive context.",
-            "fix": "Mention that Anthropic, Perplexity, Google and Microsoft have already released computer-control features (outlet:p004)."
-          },
-          {
-            "question": "why",
-            "problem": "The speed-up is not tied to the GPT-6 model family, as OpenAI states.",
-            "fix": "Attribute the speed-up to advances in the GPT-6 model family, per OpenAI (outlet:p004)."
+            "problem": "Platform plans are missing.",
+            "fix": "Mention that OpenAI plans to bring Skydive to Windows, per Bloomberg (p007)."
           }
         ],
         "writer_boats": [
@@ -252497,8 +252492,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "1ef5bf0cdfd3568732f7bf260f5b72bccd1d1e207904b5927ce3854a9287ede8",
-        "scored_at": "2026-12-14T23:28:52.975959+00:00"
+        "prose_sha256": "b227876c7bb2808968b1cd46fc9b907ea0eee14e8863565373894fb0a5ffe9f5",
+        "scored_at": "2026-12-15T01:10:49.764973+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -252540,10 +252535,10 @@
       "use_original_title": true,
       "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "key_points": [
-        "OpenAI ra mắt Skydive trong ứng dụng ChatGPT trên máy tính, cho phép người dùng ra lệnh bằng giọng nói để AI thao tác trên máy. OpenAI nói tính năng nhanh gấp 17 lần Voice hiện có; TechCrunch chỉ nêu khả năng làm tác vụ số nhanh hơn con người ở mức lý thuyết.",
-        "Theo TechCrunch, Skydive kết hợp điều khiển máy tính và tương tác giọng nói với độ trễ thấp, cùng hệ thống an toàn theo kịp tốc độ đó. Các kỹ sư OpenAI nói tương tác thời gian thực không phù hợp với cách kiểm tra từng lời nhắc trước đây; hệ thống mới đánh dấu hành vi đáng ngờ để một hệ thống thứ hai xem xét.",
-        "Trong chế độ nhanh nhất, nhà nghiên cứu Hanson Wang nói Skydive có thể nhấp chuột 300 lần mỗi phút, nhanh khoảng 26 lần mô hình Terra trong ChatGPT. Trong video OpenAI chia sẻ, diễn viên Danny Kurtzman, người có trải nghiệm với bệnh loạn dưỡng cơ, dùng giọng nói để chỉnh sửa video bằng Skydive và gọi khả năng đó là “a gift”.",
-        "Kỹ sư Ryan Hileman cho rằng Skydive mở ra thời kỳ người dùng có thể thao tác nhanh hơn bằng bàn phím và chuột. TechCrunch nhận xét chi phí vận hành có thể giới hạn việc sử dụng thành từng đợt ngắn: gói 100 USD mỗi tháng dùng được năm giờ mỗi tuần trước khi hết hạn mức, còn gói 500 USD dùng được 25 giờ."
+        "OpenAI ra mắt Skydive trong ứng dụng ChatGPT trên máy tính, cho phép người dùng ra lệnh bằng giọng nói để AI thao tác trên máy. Tính năng dành cho người dùng Pro; OpenAI nói nó nhanh gấp 17 lần Voice hiện có.",
+        "Các kỹ sư OpenAI nói tương tác thời gian thực khiến cách kiểm tra từng lời nhắc trước đây không phù hợp, nên hãng phát triển hệ thống an toàn mới. Theo kỹ sư an toàn Tomer, bước đầu dò tín hiệu hoạt động bên trong mô hình để đánh dấu hành vi có thể bất thường, rồi một hệ thống suy luận thứ hai xem xét.",
+        "Trong video OpenAI chia sẻ, Danny Kurtzman dùng giọng nói để điều khiển phần mềm chỉnh sửa video bằng Skydive. Nhà nghiên cứu Hanson Wang nói ở chế độ nhanh nhất, Skydive có thể nhấp chuột 300 lần mỗi phút, khoảng 26 lần tốc độ mô hình Terra trong ChatGPT.",
+        "Kỹ sư Ryan Hileman cho rằng khả năng điều khiển bằng giọng nói nay có thể nhanh hơn bàn phím và chuột. TechCrunch nhận xét hạn mức có thể khiến Skydive chủ yếu được dùng theo đợt ngắn: gói 100 USD mỗi tháng cho năm giờ mỗi tuần trước khi hết hạn mức, còn gói 500 USD cho 25 giờ."
       ],
       "same_event_coverage_ids": [
         "23ae72b3657f7b80ea99",
@@ -252562,7 +252557,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI ra mắt Skydive điều khiển máy tính bằng giọng nói; gói 100 USD dùng được năm giờ mỗi tuần",
+      "editorial_headline_vi": "OpenAI ra mắt Skydive điều khiển máy tính bằng giọng nói cho người dùng Pro, với hạn mức giờ sử dụng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -252575,35 +252570,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.4,
+        "value": 8.65,
         "answers": {
-          "what": 9,
-          "why": 9,
-          "notable": 9,
-          "meaning": 5
+          "what": 10,
+          "why": 7,
+          "notable": 8,
+          "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "quote",
-            "summary_text": "Skydive mở ra thời kỳ người dùng có thể thao tác nhanh hơn bằng bàn phím và chuột",
-            "explanation": "Hileman said 'we are now faster than the keyboard and mouse', meaning voice control outpaces keyboard and mouse. The Vietnamese says users operate faster using keyboard and mouse, which reverses the comparison (outlet:p012)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The Hileman quote now says users get faster with keyboard and mouse. He actually said they are now faster than keyboard and mouse.",
-            "fix": "Render it as: Hileman believes we are entering an era where users are now faster than the keyboard and mouse (outlet:p012)."
-          },
-          {
-            "question": "what",
-            "problem": "The reader does not learn that Skydive is available only to Pro users.",
-            "fix": "Add that Skydive is available to Pro users (outlet:p007)."
+            "question": "notable",
+            "problem": "The Kurtzman example has no context, so the reader misses why it matters for accessibility.",
+            "fix": "Add that Kurtzman has muscular dystrophy and called the ability 'a gift', and that Hileman's hand condition led him to accessible computing (p011)."
           },
           {
             "question": "why",
-            "problem": "The safety mechanism is thinner than the source: the first stage is a probe examining the model's internal activations.",
-            "fix": "Say the first stage is a probe that reads the model's internal activations and flags potential misbehaviour for review by a second reasoning system (outlet:p009)."
+            "problem": "The product's core accomplishment is not stated.",
+            "fix": "Explain that Skydive combines OpenAI's existing computer-use and voice products at low latency, which required a capable model and infrastructure investment (p004, p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn why usage is capped.",
+            "fix": "Add that OpenAI called it compute-intensive and that it uses a lot of tokens (p007)."
           }
         ],
         "writer_boats": [
@@ -252611,8 +252600,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e0c86e0fdec553d7d6809d7c8c8980aed377b629d1218635f254bb0647f5e488",
-        "scored_at": "2026-12-14T23:28:52.975926+00:00"
+        "prose_sha256": "fb98d1779d624b0ad428115ccc58d58fad1eb95ac0e6c28ac9e41de931096e25",
+        "scored_at": "2026-12-15T01:10:49.764927+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -252748,10 +252737,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
       "key_points": [
-        "Apple phát hành iOS 27.3, mở rộng khả năng Siri AI cùng các cập nhật cho Safari, Health và Apple TV trên iPhone. Đây là bản cập nhật tiếp sau đợt làm mới Siri AI trong iOS 27 hồi tháng Chín, theo The Verge.",
-        "Trong ứng dụng của Apple như Messages, Mail, Music, Photos và Calendar, Siri giờ thực hiện thêm thao tác bên cạnh trả lời câu hỏi và lệnh thoại cơ bản.",
-        "iPhone Duo có thêm mở khóa bằng camera trước và tab Safari dọc; Apple nói thiết bị này đã có hơn 500.000 ứng dụng được tối ưu.",
-        "iOS 27.3 có cho iPhone 11, iPhone SE thế hệ hai và các đời mới hơn; Apple cũng phát hành iPadOS, macOS Golden Gate, tvOS, HomePod và visionOS 27.3. watchOS 27.3 cũng ra mắt nhưng chưa có Siri Recap và Live Rewind: Apple nói hãng hoãn hai tính năng này trong bản công khai để xử lý phản hồi."
+        "Apple phát hành iOS 27.3, mở rộng Siri AI và cập nhật Safari, Health cùng Apple TV trên iPhone. Đây là bản cập nhật tiếp sau đợt làm mới Siri AI trong iOS 27 hồi tháng Chín, theo The Verge.",
+        "Trong các ứng dụng của Apple như Messages, Mail, Music, Photos và Calendar, Siri nay thực hiện thêm thao tác, bên cạnh trả lời câu hỏi và nhận lệnh thoại cơ bản.",
+        "The Verge cho biết Siri có thể quản lý lịch, tạo danh sách nhạc Apple Music, lên lịch gửi hoặc thu hồi tin nhắn.",
+        "iOS 27.3 có cho iPhone 11, iPhone SE thế hệ hai và các đời mới hơn; watchOS 27.3 cũng ra mắt nhưng chưa có Siri Recap và Live Rewind, hai tính năng Apple nói đã hoãn trong bản công khai để xử lý phản hồi. Bloomberg dự kiến iOS 28 năm sau sẽ có những cập nhật lớn hơn, tập trung vào đa nhiệm, nhân dịp iPhone tròn 20 năm."
       ],
       "same_event_coverage_ids": [
         "a7de57fc2dce19ba5b3c"
@@ -252765,7 +252754,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Apple phát hành iOS 27.3, cho Siri làm thêm việc trong ứng dụng hãng trên iPhone 11 trở lên",
+      "editorial_headline_vi": "iOS 27.3 mở rộng thao tác của Siri trong ứng dụng Apple, bổ sung các mục mới cho Health",
       "summary_sources": [
         {
           "id": "outlet",
@@ -252778,29 +252767,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 8.8,
         "answers": {
           "what": 10,
           "why": 10,
           "notable": 6,
-          "meaning": 5
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader learns only that Siri does 'more actions' in Apple apps, with no idea what those actions are.",
-            "fix": "Add the concrete examples from outlet:p004: managing calendar events, creating Apple Music playlists, scheduling or unsending messages, and organizing Files folders and Safari tabs."
+            "problem": "The headline promises new Health sections, but the body never says what they are.",
+            "fix": "Name the Insights tab for the most relevant health data and the Longevity tab that gives a 'health age' (p004)."
           },
           {
             "question": "notable",
-            "problem": "The redesigned Health app, a major part of the update, is missing.",
-            "fix": "State that the redesigned Health app previewed in September is rolling out, with an Insights tab for the most relevant health data and a Longevity tab that gives a 'health age' (outlet:p004)."
+            "problem": "The iPhone Duo features are missing.",
+            "fix": "Add front-camera unlock, vertical Safari tabs and Apple's figure of more than 500,000 optimized apps (p005)."
           },
           {
-            "question": "meaning",
-            "problem": "The forward-looking context is dropped.",
-            "fix": "Add that Bloomberg reports even bigger, multitasking-focused updates are expected in iOS 28 next year, in line with the iPhone's 20th anniversary, and attribute it to Bloomberg (outlet:p001)."
+            "question": "notable",
+            "problem": "The list of Siri actions is incomplete.",
+            "fix": "Add that Siri can organize Files folders and Safari tabs (p004)."
           }
         ],
         "writer_boats": [
@@ -252808,8 +252797,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e84c683309df176f0feba80fa0e78e772eed4ca5116e0acff68fc12ec1ce2975",
-        "scored_at": "2026-12-14T21:10:19.942952+00:00"
+        "prose_sha256": "4d45f4bb63e46b8ce132f179042ea556dd32eaf64280de776ae0f5afd1be2c39",
+        "scored_at": "2026-12-15T01:10:49.765002+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -252999,10 +252988,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
       "key_points": [
-        "CEO Aravind Srinivas cho biết Perplexity vừa chốt vòng gọi vốn ở mức định giá 35 tỷ USD, với sự hậu thuẫn đáng kể từ Nvidia.",
-        "TechCrunch đặt tin gọi vốn trong bối cảnh Perplexity chuyển trọng tâm sang công việc triển khai trực tiếp cho khách hàng doanh nghiệp.",
-        "Ông cũng cho biết từ đầu năm, công ty xử lý hơn một triệu tỷ token, với 74% thuộc tác vụ của agent (AI thực hiện công việc qua nhiều bước) trong Computer hoặc Teammates.",
-        "TechCrunch nhận xét Perplexity đã thu hút được một phần đáng kể dòng vốn dành cho agent doanh nghiệp, dù công ty từng gặp hoài nghi khi sự quan tâm đến trình duyệt AI giảm."
+        "CEO Aravind Srinivas cho biết Perplexity vừa chốt vòng gọi vốn ở mức định giá 35 tỷ USD, với sự hậu thuẫn đáng kể từ Nvidia. Ông không công bố số tiền huy động trong vòng này.",
+        "Ông cũng cho biết 74% trong hơn một triệu tỷ token công ty xử lý từ đầu năm thuộc các tác vụ agent (AI thực hiện công việc nhiều bước) trong Computer hoặc Teammates.",
+        "Trước đó, Perplexity huy động 200 triệu USD ở mức định giá 20 tỷ USD vào tháng 9/2025.",
+        "TechCrunch nhận xét vòng gọi vốn là tin tích cực cho Perplexity giữa lúc công ty từng gặp hoài nghi khi sự quan tâm đến thị trường trình duyệt AI giảm. Theo TechCrunch, vốn vẫn chảy vào agent doanh nghiệp và Perplexity đã thu hút được một phần đáng kể."
       ],
       "same_event_coverage_ids": [
         "0664b2b2eae83f2c57ff",
@@ -253019,7 +253008,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "CEO Perplexity nói công ty được định giá 35 tỷ USD trong vòng gọi vốn có Nvidia hậu thuẫn",
+      "editorial_headline_vi": "CEO Perplexity nói vòng gọi vốn mới định giá công ty 35 tỷ USD, có Nvidia hậu thuẫn đáng kể",
       "summary_sources": [
         {
           "id": "outlet",
@@ -253043,18 +253032,18 @@
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader does not learn that enterprise is 48% of revenue, including 52 Fortune 100 companies. This is the main evidence for the enterprise shift.",
-            "fix": "Add Srinivas's statement that enterprise is 48% of revenue and includes 52 of the Fortune 100 (outlet:p003)."
+            "problem": "The reader never learns that enterprise is 48% of Perplexity's revenue and that it counts 52 of the Fortune 100 as customers. These are the headline stats behind the enterprise-agent framing.",
+            "fix": "Add Srinivas's figures: enterprise makes up 48% of revenue, including 52 Fortune 100 companies (outlet:p003)."
           },
           {
             "question": "notable",
-            "problem": "The reader cannot see how far the valuation rose.",
-            "fix": "Mention that Perplexity previously raised $200 million at a $20 billion valuation in September 2025 (outlet:p002)."
+            "problem": "The shift toward enterprise (FDE-driven) work, which links the stats to TechCrunch's conclusion, is missing.",
+            "fix": "Note that the stats came as part of Perplexity's broader shift toward FDE-driven enterprise work (outlet:p002)."
           },
           {
             "question": "what",
-            "problem": "The reader does not know the round size was undisclosed.",
-            "fix": "State that Srinivas did not give the size of the round (outlet:p001)."
+            "problem": "The channel of the announcement is not stated.",
+            "fix": "Say the news came in a LinkedIn post by Srinivas (outlet:p001)."
           }
         ],
         "writer_boats": [
@@ -253062,8 +253051,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "9c19dfac334df5b3ff87cd165a08eb16d9e1ee11d124791a202b5f6fab8aec61",
-        "scored_at": "2026-12-14T23:28:52.975873+00:00"
+        "prose_sha256": "184d0d5cbe590178f0b289d7fb7783904ba1a61fbda86726f950446a15554123",
+        "scored_at": "2026-12-15T01:14:40.613889+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -253275,10 +253264,10 @@
       "use_original_title": false,
       "source_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
       "key_points": [
-        "IBM Research cho biết ProgInf tăng điểm trung bình về làm đúng chỉ dẫn thêm 4,7 điểm với Granite 4.1 cỡ 3B và 5,3 điểm với cỡ 8B trên bảy bộ bài thử chuẩn (các tập yêu cầu dùng để chấm mô hình), so với khi chính các mô hình đó trả lời trực tiếp.",
-        "ProgInf tạo chương trình Python riêng cho yêu cầu, kiểm tra câu trả lời và thử lại phần không đạt; IBM Research so điểm của cách này với việc cùng mô hình trả lời trực tiếp.",
-        "Trong một lần chạy được ghi lại với bài FollowBench yêu cầu lập bảng về việc nhìn thấy Mặt Trăng ban ngày, câu trả lời đầu chỉ có tiêu đề bảng; lần thử lại tạo bảng hoàn chỉnh và vượt qua cả kiểm tra cấu trúc lẫn kiểm tra nội dung.",
-        "Các bài thử của IBM Research cho thấy cách kiểm tra và sửa từng câu trả lời có thể cải thiện việc làm đúng nhiều yêu cầu cùng lúc, nhưng mức tăng trên ManyIFEval ở cỡ 8B chỉ còn 2,2 điểm với yêu cầu gồm chín đến mười chỉ dẫn."
+        "IBM Research báo cáo ProgInf tăng điểm trung bình về làm đúng chỉ dẫn thêm 4,7 điểm với Granite 4.1 cỡ 3B và 5,3 điểm với cỡ 8B trên bảy bộ bài thử chuẩn (bài kiểm tra khả năng làm đúng yêu cầu), so với khi chính các mô hình đó trả lời trực tiếp. Trong bản trình diễn này, bộ tạo chương trình được huấn luyện bằng bộ điều chỉnh LoRA gọn nhẹ, còn phần thực hiện các lệnh gọi dùng mô hình Granite gốc, không huấn luyện thêm.",
+        "ProgInf tạo chương trình Python riêng cho yêu cầu, kết hợp lệnh gọi mô hình với phép kiểm tra và thử lại lệnh gọi không đạt khi còn lượt thử.",
+        "Trong một lần chạy được ghi lại, bài lập bảng về Mặt Trăng ban ngày ban đầu chỉ cho ra tiêu đề bảng; lần thử tiếp theo tạo bảng hoàn chỉnh, vượt qua cả kiểm tra cấu trúc lẫn nội dung.",
+        "IBM Research cho rằng lợi ích còn xuất hiện khi yêu cầu có nhiều điều kiện: trên ManyIFEval với mô hình 8B, ProgInf tăng 11,5 điểm ở nhóm năm đến sáu chỉ dẫn và 10,8 điểm ở nhóm bảy đến tám, nhưng chỉ tăng 2,2 điểm ở nhóm chín đến mười. IBM Research đã mở bản dùng thử và dự định chia sẻ bộ điều chỉnh cùng bộ công cụ vận hành; hãng lưu ý mỗi lần chạy có thể tạo chương trình khác nhau nên phép kiểm tra và kết quả cũng có thể thay đổi."
       ],
       "same_event_coverage_ids": [
         "97cf07a0641c05edaba1"
@@ -253292,7 +253281,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "IBM Research: ProgInf tăng điểm làm đúng chỉ dẫn trên bảy bộ bài thử so với mô hình trả lời trực tiếp",
+      "editorial_headline_vi": "IBM Research: ProgInf giúp Granite 3B đạt điểm làm đúng chỉ dẫn ngang Granite 8B trong bài thử",
       "summary_sources": [
         {
           "id": "outlet",
@@ -253307,39 +253296,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.15,
+        "value": 7.45,
         "answers": {
           "what": 9,
           "why": 5,
-          "notable": 7,
+          "notable": 8,
           "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader misses the headline efficiency result: the 3B model with ProgInf reaches the instruction-following performance of the direct 8B model.",
-            "fix": "State that 3B with ProgInf scores 42.1 against 41.0 for direct 8B (outlet:p006)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The paragraph gives only the small 2.2-point gain at nine to ten instructions, so the reader may underrate the multi-requirement results.",
-            "fix": "Add the gains of 11.5 points at five to six instructions and 10.8 at seven to eight before the 2.2 figure (outlet:p106)."
-          },
-          {
             "question": "why",
-            "problem": "The reader is not told what problem ProgInf solves.",
-            "fix": "Explain that models can get the substance right but miss checkable requirements such as word limits, ordering or totals, leaving the check to the app or harness (outlet:p002)."
+            "problem": "The reader never learns what problem ProgInf solves.",
+            "fix": "Add that language models often get the substance right but miss checkable requirements such as word limits, order or totals, leaving the application to check and retry (p002)."
           },
           {
-            "question": "what",
-            "problem": "The reader does not learn that only the program generator is trained (a LoRA adapter) while the executor is the unchanged Granite base model.",
-            "fix": "Add that the generator uses a lightweight LoRA and the executor is the base model with no further training (outlet:p003, outlet:p005)."
+            "question": "notable",
+            "problem": "The headline's 3B-matches-8B claim has no figures in the body.",
+            "fix": "Add the average scores: 3B with ProgInf at 42.1 vs direct 8B at 41.0 (p006)."
           },
           {
             "question": "meaning",
-            "problem": "The story omits what developers can do next: a hosted demo exists, and IBM plans to share the adapter, an endpoint toolkit and agent-harness integrations.",
-            "fix": "Mention the hosted demo and the planned release of the adapter and toolkit (outlet:p128)."
+            "problem": "The developer benefit of an inspectable answer is missing.",
+            "fix": "Mention that each answer comes with the program and a trace of what was checked, retried or left unsatisfied (p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not know that simpler methods failed to match ProgInf.",
+            "fix": "Add that answer-only fine-tuning, untrained program prompting and self-critique did not reproduce the gains (p127)."
           }
         ],
         "writer_boats": [
@@ -253347,8 +253331,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "6b74e29f138090b0a3d4577054e6616d2a885c1fac9ccdf8350a2c0ca2c2f3d2",
-        "scored_at": "2026-12-14T23:08:17.210318+00:00"
+        "prose_sha256": "c50142f7bc6a5ec76175dc2ae7d9a3ca8c3feedad59b154f841096f9e86a4890",
+        "scored_at": "2026-12-15T01:10:49.764795+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -253512,10 +253496,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
       "key_points": [
-        "Kara, startup thuộc Y Combinator, huy động 8,2 triệu USD vốn hạt giống để phát triển cách tản nhiệt cho chip AI bằng kim cương; Initialized Capital dẫn đầu vòng gọi vốn. Theo TechCrunch, Kara dự định thay phần đồng quanh chip bằng những miếng kim cương mỏng, dàn nhiệt từ điểm nóng để hệ thống làm mát bằng không khí hoặc chất lỏng thông thường đưa nhiệt đi.",
-        "TechCrunch nhận xét làm mát chip AI đã trở thành nút thắt khó và tốn kém của ngành. Bài báo cho biết kim cương dẫn nhiệt tốt hơn đồng khoảng năm lần, nhưng chi phí và khó khăn trong chế tạo từng cản trở việc dùng nó trong trung tâm dữ liệu.",
-        "Kara đang giao mẫu từ tấm rộng khoảng một centimét đến phiến rộng vài inch, và đã có thỏa thuận thử nghiệm cùng đơn đặt hàng.",
-        "Theo TechCrunch, đưa khả năng dẫn nhiệt của kim cương vào phần cứng AI thương mại vẫn là thách thức kỹ thuật; Kara dự định dùng vốn mới để mở rộng đội ngũ và lập cơ sở tại Mỹ tự nuôi kim cương, gắn chúng lên chip. Xa hơn, Kara muốn thử chế tạo chip bằng kim cương và đang xem xét ứng dụng trong hàng không vũ trụ, quốc phòng và phần cứng lượng tử."
+        "Startup Kara thuộc Y Combinator huy động 8,2 triệu USD vốn hạt giống để phát triển vật liệu kim cương tản nhiệt cho chip AI; Initialized Capital dẫn đầu vòng gọi vốn. Kara hiện giao mẫu từ tấm rộng khoảng một centimét đến phiến rộng vài inch, đồng thời đã có thỏa thuận thử nghiệm và đơn đặt hàng.",
+        "TechCrunch nhận xét việc làm mát chip AI là nút thắt khó và tốn kém; kim cương dẫn nhiệt tốt hơn đồng khoảng năm lần nhưng trước đây quá đắt và khó chế tạo đủ sạch cho trung tâm dữ liệu. Kara nuôi kim cương từ khí rồi dùng những lớp mỏng thay phần đồng quanh chip để dàn nhiệt từ điểm nóng, trước khi hệ thống làm mát bằng không khí hoặc chất lỏng đưa nhiệt đi.",
+        "Kara cũng đang phát triển cách gắn kim cương vào silicon: hai vật liệu giãn nở khác tốc độ, còn một khe hở nhỏ giữa chúng có thể giữ nhiệt.",
+        "Với khoản vốn mới, Kara dự định mở rộng đội ngũ và lập cơ sở tại Mỹ để tự nuôi kim cương, gắn chúng lên chip; hiệu năng trên phần cứng AI thương mại vẫn là thách thức kỹ thuật, theo TechCrunch. Xa hơn, Kara muốn thử làm chip bằng kim cương và tìm ứng dụng trong hàng không vũ trụ, quốc phòng, phần cứng lượng tử; đó vẫn là hướng công ty đang xem xét."
       ],
       "same_event_coverage_ids": [
         "0b26205222b7e84f1b80"
@@ -253534,7 +253518,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Kara huy động 8,2 triệu USD làm mát chip AI bằng kim cương, song chưa công bố dữ liệu hiệu năng riêng",
+      "editorial_headline_vi": "Kara huy động 8,2 triệu USD để tản nhiệt chip AI bằng kim cương, nhưng chưa công bố dữ liệu hiệu năng riêng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -253547,34 +253531,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.45,
+        "value": 8.7,
         "answers": {
-          "what": 10,
+          "what": 9,
           "why": 9,
-          "notable": 7,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The headline says Kara has no performance data of its own, but the body never gives the independent evidence the source offers. A reader is left without any measure of what diamond can do.",
-            "fix": "Add that an independent chiplet study in June 2026 found a diamond heat spreader cut temperatures by more than 20°C, and that this is not Kara's own data (outlet:p015)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader is not told the intended benefit of the approach.",
-            "fix": "State that the goal is to let chipmakers pack more power into tighter spaces without changing how the rest of the server is cooled (outlet:p013)."
+            "problem": "The reader learns that Kara has no performance data of its own, but not the independent evidence the source offers for diamond's potential.",
+            "fix": "Add that a June 2026 independent chiplet study found a diamond heat spreader cut temperatures by more than 20°C (outlet:p015)."
           },
           {
             "question": "notable",
-            "problem": "The specific engineering obstacle is missing. Diamond and silicon expand at different rates, and any gap between them traps heat, so Kara is also building the bonding process.",
-            "fix": "Add one sentence on the bonding challenge and Kara's work on sealing diamond to the chip (outlet:p012, outlet:p013)."
+            "problem": "The founders' relevant backgrounds are absent.",
+            "fix": "Briefly note that CEO Aarin Jhaveri comes from a five-generation diamond business and CSO Anuveer Chadha engineered diamond at Lawrence Berkeley National Laboratory (outlet:p006, p007)."
           },
           {
-            "question": "notable",
-            "problem": "The text does not explain how Kara makes the diamond or who is behind the company.",
-            "fix": "Briefly mention that Kara uses chemical vapor deposition, the method jewelers use, adapted to move heat (outlet:p010, outlet:p011). Also note the founders' backgrounds: CEO Aarin Jhaveri comes from a family diamond business, and chief scientific officer Anuveer Chadha is a former Lawrence Berkeley National Laboratory engineer (outlet:p006, outlet:p007)."
+            "question": "what",
+            "problem": "The angel investors are omitted.",
+            "fix": "Mention angels Paul Graham, Matt Bellamy and Jason Miller (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -253582,8 +253561,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "50f64d02cb370d30161c595ffe2fc7af9b6f2998fa3e3480b91f0e0c13859eb8",
-        "scored_at": "2026-12-14T23:10:24.476154+00:00"
+        "prose_sha256": "06dcc2a93c454a0c579b06caebbeeb561fac06c776353b173542e43aa524fbec",
+        "scored_at": "2026-12-15T01:14:40.613980+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -253622,10 +253601,10 @@
       "use_original_title": false,
       "source_url": "https://claude.com/resources/articles/introducing-reseller-program",
       "key_points": [
-        "Anthropic công bố chương trình bán lại Claude trong Claude Partner Network, khởi động tại Nhật Bản và Hàn Quốc với chín đối tác đầu tiên. Các đối tác này gồm NEC Corporation tại Nhật Bản và Samsung SDS tại Hàn Quốc.",
-        "Theo Anthropic, khi ngày càng nhiều doanh nghiệp đưa AI vào vận hành, họ cần đối tác có chuyên môn kỹ thuật sâu và được hỗ trợ. Trong chương trình, bên bán lại giữ quan hệ thương mại với khách hàng, còn đối tác dịch vụ giúp khách hàng triển khai và xây dựng bằng Claude; nhiều đối tác đảm nhận cả hai vai trò.",
-        "Anthropic cho biết khách hàng có thể mua Claude từ đối tác qua một hợp đồng, một hóa đơn bằng nội tệ; đối tác cũng có thể bán Claude trên Amazon Bedrock. Theo hãng, riêng tại Nhật Bản, số doanh nghiệp dùng Claude đã tăng gấp mười lần kể từ tháng 10/2025.",
-        "Anthropic đánh giá chương trình đem lại thêm lựa chọn cho doanh nghiệp và đối tác; doanh nghiệp vẫn có thể mua Claude trực tiếp từ hãng hoặc qua Amazon Bedrock, Google Cloud và Microsoft Foundry."
+        "Anthropic công bố chương trình bán lại Claude thuộc Claude Partner Network, khởi động tại Nhật Bản và Hàn Quốc với chín đối tác đầu tiên, trong đó có NEC Corporation và Samsung SDS. Riêng cho Claude Partner Network, Anthropic cho biết đã cam kết 100 triệu USD để hỗ trợ đào tạo đối tác, kỹ thuật và tiếp thị chung.",
+        "Theo Anthropic, khi nhiều doanh nghiệp đưa AI vào vận hành, họ cần đối tác có chuyên môn kỹ thuật và được hỗ trợ. Trong chương trình, bên bán lại bán Claude và giữ quan hệ thương mại với khách hàng; bên dịch vụ hỗ trợ triển khai và xây dựng ứng dụng, còn nhiều đối tác làm cả hai.",
+        "Anthropic cho biết số doanh nghiệp tại Nhật Bản dùng Claude đã tăng gấp mười lần kể từ tháng 10/2025. Hãng nêu trường hợp một đối tác trong đợt ra mắt xây lại hệ thống quản lý dự án 20 năm tuổi cho một công ty xây dựng trong bảy tháng.",
+        "Theo Anthropic, chương trình cho doanh nghiệp thêm lựa chọn mua Claude: khách hàng có thể ký một hợp đồng, nhận một hóa đơn bằng nội tệ qua đối tác; đối tác cũng có thể bán lại Claude trên Amazon Bedrock để khách hàng dùng khoản chi tiêu cloud đã cam kết. Doanh nghiệp vẫn có thể mua trực tiếp từ Anthropic hoặc qua Amazon Bedrock, Google Cloud và Microsoft Foundry; chương trình bán lại bổ sung một kênh, theo hãng."
       ],
       "same_event_coverage_ids": [
         "7e1ee91fb314e0f0634e"
@@ -253639,7 +253618,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic mở chương trình bán lại Claude tại Nhật Bản và Hàn Quốc với chín đối tác ban đầu",
+      "editorial_headline_vi": "Anthropic mở chương trình bán lại Claude với chín đối tác đầu tiên tại Nhật Bản và Hàn Quốc",
       "summary_sources": [
         {
           "id": "outlet",
@@ -253652,39 +253631,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.55,
+        "value": 8.55,
         "answers": {
-          "what": 9,
-          "why": 7,
-          "notable": 7,
-          "meaning": 6
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
             "problem": "The reader does not learn that the program will expand beyond Japan and Korea.",
-            "fix": "Add that more partners and countries will join the reseller program in the coming months (outlet:p024)."
-          },
-          {
-            "question": "notable",
-            "problem": "The $100 million commitment, the clearest measure of how far Anthropic is backing partners, is missing.",
-            "fix": "Mention that Anthropic has committed $100 million to partner training, dedicated technical support and shared marketing (outlet:p026)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The benefits for partners and customers, which are certification through Anthropic Partner Academy and Anthropic-backed technical support, are left out.",
-            "fix": "Briefly state that partner staff can earn certification through Anthropic Partner Academy and that partners give technical support backed by Anthropic (outlet:p008-p010)."
+            "fix": "Add that Anthropic plans to add more partners and countries in the coming months (outlet:p024)."
           },
           {
             "question": "why",
-            "problem": "Part of the stated rationale is missing: working with partners in local languages and through contracts customers already have.",
-            "fix": "Add that the program lets businesses buy in their own language and currency through existing contracts with authorized partners they already use (outlet:p003, outlet:p005)."
+            "problem": "The stated benefit of working in local languages and through existing contracts with partners customers already use is missing.",
+            "fix": "Note that the program lets businesses work with partners in their local language and currency, through contracts they already have (outlet:p003, p005)."
           },
           {
             "question": "notable",
-            "problem": "No concrete example shows what partners have delivered.",
-            "fix": "Optionally add that one launch partner rebuilt a 20-year-old project management system for a construction company in seven months (outlet:p004)."
+            "problem": "Partner certification and Anthropic-backed support, which the source presents as key assurances for customers, are absent.",
+            "fix": "Mention that partner staff can earn certification through Anthropic Partner Academy and that partners give technical support backed by Anthropic (outlet:p009, p010)."
           }
         ],
         "writer_boats": [
@@ -253692,12 +253661,247 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "84f171675ce5081960c65bd3c71d50b8132fffa37072c5041083873960dfac6f",
-        "scored_at": "2026-12-14T23:08:17.210437+00:00"
+        "prose_sha256": "3456c007b8f8f9aebb22f86607bd8ecc8d0da0e18a1aa8a0189a3346c5029aea",
+        "scored_at": "2026-12-15T01:14:40.614033+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "887413636145efc601d2",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-15/openai-s-skydive-brings-mac-voice-control-privacy-risks-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8b4be7a390dded5832b8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d40b1de74d36b5313502",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9b61075cba207e8fc8ff"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Verification of Alpöge–Anonymous–Claude Lean proofs",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "0e84fecb3a93a06564ce",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a general stock-market opening report; AI trade is one of several cited market concerns.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261215001400320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "325198c8cb32141e7c01"
+      ],
+      "split_coverage_ids": [
+        "5118e5c2d7878481f3e2",
+        "d6529a8148081e8abe69"
+      ]
+    },
+    {
+      "id": "1a5b2c8046578be6f967",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "28c1a0b4ae4002e75a1e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "64345667de7304c5af10",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a broad markets program about stocks and interest rates, with AI concerns as one factor.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7beb157debf810056b72"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "23c056fae31477055314",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The short quoted opinion primarily argues for reconsidering WebAssembly; AI is context for that argument rather than a reported AI development or substantive AI analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5fccfa179e0242b504d5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a40257016a325c78c67d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The release concerns SQLite utility callbacks. An AI model's suggestion is incidental to the software change.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "865d5ab2431a38f59873"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d201a5b6b6b6a2302621",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/oracle-posts-revenue-that-tops-estimates-on-cloud-demand-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "10a8e1656bcb28c95a5a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a6499067baf18dd4bd35",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is an interactive calculator and explanatory page, with no reported launch or other dated development.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c84ebd6f13336cea1e0f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "062ab09e0119b326dbd6",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://openai.com/index/preserving-human-understanding",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4d407b822aa3463e0a96"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Human understanding and control of advanced AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "be7dd943d58146611d41",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is an OpenAI customer story describing MIXI's use of Codex.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/business/customer-stories/mixi-codex",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c8aa97b8b5bbf181d738"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
