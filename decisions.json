@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T05:06:43.152895+00:00",
-  "input_generated_at": "2026-12-15T04:46:19Z",
+  "generated_at": "2026-12-15T07:13:21.770814+00:00",
+  "input_generated_at": "2026-12-15T06:46:59Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -254635,10 +254635,10 @@
       "use_original_title": false,
       "source_url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
       "key_points": [
-        "Kuaishou ra mắt Kling 4.5 Preview, cho phép người đăng ký trên toàn cầu tạo video dài tối đa 45 giây trong một lần chạy. Mô hình nhận mô tả bằng chữ hoặc hình ảnh để tạo video, với sáu tỷ lệ khung hình.",
-        "Chế độ Draft tạo bản xem trước 480p với chi phí thấp hơn; người dùng có thể thử ý tưởng rồi xuất những cảnh được chọn ở 1080p.",
-        "Bản nháp 480p có chi phí thấp hơn cho lúc thử ý tưởng; riêng người dùng API doanh nghiệp có thể chọn Precision Mode để giữ câu lệnh gốc chi phối câu chuyện.",
-        "Bản nháp 480p cho phép thử cảnh trước khi xuất những cảnh đã chọn ở 1080p, còn khả năng tạo video tối đa 45 giây chỉ dành cho người đăng ký. TechNode cho biết người dùng có thể truy cập qua website và Model Context Protocol (giao thức kết nối công cụ với mô hình AI); API dành cho doanh nghiệp và nhà phát triển."
+        "Kuaishou’s Kling AI ra mắt Kling 4.5 Preview, cho người đăng ký trên toàn cầu tạo video dài tối đa 45 giây trong một lần chạy.",
+        "Mẫu hỗ trợ tạo video từ văn bản hoặc hình ảnh; Draft Mode cho phép thử ý tưởng bằng bản xem trước 480p chi phí thấp hơn, rồi xuất cảnh được chọn ở 1080p.",
+        "Kling nói mẫu cải thiện cảnh hành động phức tạp, chuyển động máy quay và diễn xuất nhân vật, gồm biểu cảm khuôn mặt, khoảng ngừng khi thoại và ngôn ngữ cơ thể. Người dùng API doanh nghiệp có thể chọn Precision Mode để giữ câu lệnh gốc chi phối mạch kể chuyện.",
+        "Kling nói nền tảng của hãng đã phục vụ hơn 100 triệu người dùng và 50.000 khách hàng doanh nghiệp trên toàn cầu; bản phát hành này có trên website Kling và qua Model Context Protocol, còn API dành cho doanh nghiệp và nhà phát triển."
       ],
       "same_event_coverage_ids": [
         "0ea36693c282de236f81"
@@ -254652,7 +254652,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Kling 4.5 Preview tạo video tối đa 45 giây cho người đăng ký, thêm bản nháp 480p chi phí thấp hơn",
+      "editorial_headline_vi": "Kling 4.5 Preview cho người đăng ký tạo video tới 45 giây, thêm bản nháp 480p chi phí thấp hơn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -254665,45 +254665,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.7,
+        "value": 8.75,
         "answers": {
           "what": 9,
           "why": 10,
-          "notable": 6,
-          "meaning": 5
+          "notable": 9,
+          "meaning": 6
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "còn khả năng tạo video tối đa 45 giây chỉ dành cho người đăng ký",
-            "explanation": "outlet:p001 says the launch allows subscribers worldwide to generate videos up to 45 seconds. It does not say the capability is exclusive to subscribers; 'chỉ' (only) adds a restriction the source does not state."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "Paragraphs 2, 3 and 4 repeat the 480p draft point. Meanwhile the reader never learns about the claimed gains in complex action, camera movement and character performance, or the prompt control over shot order, perspective and pacing.",
-            "fix": "Replace the repeated draft sentences with the improvements described in outlet:p002."
-          },
-          {
-            "question": "notable",
-            "problem": "The audio features are missing entirely: multilingual dialogue, lip synchronization, regional accents and dialects, and music and sound effects that develop with the scene.",
-            "fix": "Add one sentence on the audio features from outlet:p003."
+            "question": "meaning",
+            "problem": "The reader never learns that the release expands multilingual dialogue, lip synchronization, regional accents and dialects, and adds music and sound effects that develop with the scene. These are the main new audio features.",
+            "fix": "Add one sentence saying the release expands multilingual dialogue, lip sync, regional accents and dialects, with music and sound effects that change along with the scene (outlet:p003)."
           },
           {
             "question": "meaning",
-            "problem": "The reader does not get the company's scale claim.",
-            "fix": "Add, credited to the company, that its platform has served more than 100 million users and 50,000 enterprise customers worldwide (outlet:p003)."
+            "problem": "The reader does not learn that videos can be 3 to 45 seconds long in six aspect ratios.",
+            "fix": "State that videos run from three to 45 seconds across six aspect ratios (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text leaves out that the model can follow prompts specifying shot order, perspective changes and narrative pacing. This is the context that explains what Precision Mode protects.",
+            "fix": "Add that the model can follow prompts about shot order, perspective changes and narrative pacing (outlet:p002)."
           },
           {
             "question": "what",
-            "problem": "'chỉ dành cho người đăng ký' makes the 45-second limit sound exclusive to subscribers, which the source does not say.",
-            "fix": "Write that subscribers worldwide can generate videos up to 45 seconds, without 'chỉ', and add the 3 to 45 second range (outlet:p001, outlet:p003)."
-          },
-          {
-            "question": "what",
-            "problem": "The launch timing and the unit are omitted.",
-            "fix": "Say that Kling AI, owned by Kuaishou, released the preview on Monday (outlet:p001)."
+            "problem": "The launch day is missing.",
+            "fix": "Say the model launched on Monday (outlet:p001)."
           }
         ],
         "writer_boats": [
@@ -254711,8 +254700,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "d8b29f972f1df6ab68614dd5b426f81033f38d5d692b6b2cbe4dc2ae08ce0963",
-        "scored_at": "2026-12-15T05:03:06.453901+00:00"
+        "prose_sha256": "82fd2672f5f49e448b0010635d1746b611a980ecab53700004f92707fd31c322",
+        "scored_at": "2026-12-15T07:12:46.019254+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -254737,6 +254726,602 @@
         "32cdb2f8720b39ff7213"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "97fb9ca1d7e8c0f40079",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The item reports a broad stock-market fall; AI is one of two concerns in the headline, with no AI-specific development described.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261215006300320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "95676ba8126d3b97d3c4",
+        "9dda87affeef970aa7b8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9603d657952a2fe004d3",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/burnham-puts-ai-at-center-of-his-uk-vision-with-chips-pledge",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9e15176241549579f197"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b0c65a34beef1a053122",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/cloudflare-signs-ai-deal-worth-86-billion-to-supply-dedicated-cpu-infrastructure",
+      "key_points": [
+        "Cloudflare ký thỏa thuận hơn 8,6 tỷ USD trong bảy năm với một công ty AI tại Mỹ chưa được nêu tên, lần đầu dành riêng năng lực phần cứng cho một khách hàng.",
+        "Theo bài viết, CPU đảm nhiệm các tác vụ tính toán thông thường, gồm việc chạy quy trình nhiều bước của tác nhân AI (phần mềm tự thực hiện các bước công việc); đó là loại năng lực điện toán Cloudflare sẽ cung cấp cho khách hàng. CEO Matthew Prince dự báo nhu cầu hạ tầng CPU tăng mạnh khi tác nhân AI được triển khai rộng hơn.",
+        "Cloudflare cho biết thỏa thuận gồm hợp đồng hạ tầng CPU trị giá 7,9 tỷ USD và cam kết dịch vụ đám mây hơn 750 triệu USD. Công ty dự kiến giao khoảng 45% năng lực CPU đã ký vào cuối quý II năm tài chính 2027 và hoàn tất triển khai vào cuối năm tài chính đó; hợp đồng đòi hỏi thêm khoảng 2,3 tỷ USD chi tiêu vốn.",
+        "Hợp đồng làm tăng rủi ro phụ thuộc vào một khách hàng: Cloudflare cho biết trong hồ sơ gửi cơ quan quản lý chứng khoán Mỹ rằng một phần đáng kể doanh thu tương lai sẽ đến từ khách hàng này, và thay đổi bất lợi hoặc chấm dứt quan hệ có thể ảnh hưởng lớn đến hoạt động kinh doanh."
+      ],
+      "same_event_coverage_ids": [
+        "4120243c74e952e939a1",
+        "4426bc1e945b4f4a55b4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cloudflare AI infrastructure agreement",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cloudflare ký hợp đồng hơn 8,6 tỷ USD với một công ty AI Mỹ chưa được nêu tên",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/cloudflare-signs-ai-deal-worth-86-billion-to-supply-dedicated-cpu-infrastructure"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.2,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader hears only about concentration risk. They miss the execution risk Cloudflare itself disclosed.",
+            "fix": "Add that Cloudflare acknowledged limited experience with this kind of arrangement, and that hardware or data-centre delays could lead to payment delays, contractual discounts or termination of undelivered services (outlet:p015)."
+          },
+          {
+            "question": "why",
+            "problem": "The demand forecast has no scale, so the reader cannot see how large Cloudflare thinks the agent wave is.",
+            "fix": "Add Cloudflare's estimate of up to 1,000 agents per human online within five years (outlet:p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not get the yearly size of the deal or whether Cloudflare can fund the capex.",
+            "fix": "Mention the average annual contract value of more than 1.2 billion USD (outlet:p008) and the 5.1 billion USD in cash and securities at the end of Q3 FY2026 (outlet:p013)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "53cc5cd08a77637c84408eabe3177055661dc2ea460e2061b582c8b950ccd1da",
+        "scored_at": "2026-12-15T07:07:18.160759+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "139c0a3df9de8d168ef7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/nvidia-invests-2186-crore-in-lt-subsidiary-to-build-ai-infrastructure-in-india",
+      "key_points": [
+        "NVIDIA đầu tư 218,6 crore rupee vào LTN Compute, công ty thuộc L&T, để nắm 14,04% cổ phần.",
+        "Theo bài viết, hai công ty hướng tới mở rộng hạ tầng điện toán AI tại Ấn Độ; LTN Compute thiết kế, xây dựng và vận hành hạ tầng điện toán, đám mây và dữ liệu AI tại nước này.",
+        "Sau giao dịch, Vyoma.AI nắm 85,96% LTN Compute và giữ quyền điều hành, gồm quyền bổ nhiệm đa số thành viên hội đồng quản trị; NVIDIA là cổ đông thiểu số. Theo hồ sơ giao dịch, NVIDIA đăng ký mua 2.186 cổ phần với giá 10 lakh rupee mỗi cổ phần.",
+        "L&T nói khoản đầu tư sẽ hỗ trợ triển khai hạ tầng AI có thể mở rộng tới quy mô gigawatt tại Ấn Độ, cung cấp năng lực điện toán cho các nhà cung cấp đám mây, doanh nghiệp và phòng thí nghiệm AI. Theo L&T, giao dịch cũng sẽ củng cố mảng trung tâm dữ liệu và hạ tầng số của tập đoàn; NVIDIA vẫn giữ vai trò cổ đông thiểu số."
+      ],
+      "same_event_coverage_ids": [
+        "5a7ad74e736f3fecfb4d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia investment in LTN Compute",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "region_locked:India",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "NVIDIA đầu tư 218,6 crore rupee vào LTN Compute tại Ấn Độ, nắm cổ phần thiểu số",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/nvidia-invests-2186-crore-in-lt-subsidiary-to-build-ai-infrastructure-in-india"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Vyoma.AI appears with no introduction, so the reader cannot tell that control stays with L&T.",
+            "fix": "Describe Vyoma.AI as L&T's wholly owned subsidiary (outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that L&T's side put in far more money in the same round.",
+            "fix": "Add that Vyoma.AI subscribed 12,385 more shares at the same price, ₹1,238.5 crore (outlet:p008)."
+          },
+          {
+            "question": "why",
+            "problem": "L&T's stated link to national policy is missing.",
+            "fix": "Add that L&T said the deal aligns with India's national agenda to build domestic AI computing capacity (outlet:p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "dcb8f809cb84a57c1bfb08bfe2f2a7f7504e72dd7934b10b6d1d50f29f27c1be",
+        "scored_at": "2026-12-15T07:07:18.160832+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5e5898ee4f10dffaeaac",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/gemini-can-now-call-businesses-book-services-and-buy-things-for-you",
+      "key_points": [
+        "Google giới thiệu tác nhân Gemini (phần mềm AI thực hiện các bước công việc) có thể xử lý nhiều việc trên ứng dụng Google và web trong một cuộc trò chuyện. Đợt triển khai đầu tiên diễn ra tại Mỹ, Canada, Australia và Hàn Quốc trên Android, iOS, web, macOS và Windows.",
+        "Theo bài viết, Google đang thúc đẩy kiểu AI thực hiện công việc thay vì chỉ trả lời yêu cầu; tác nhân mới có thể dùng Gmail, Calendar, Drive, Photos và thông tin đăng nhập đã lưu để xử lý việc đặt lịch, so giá hoặc mua hàng.",
+        "Người dùng có thể yêu cầu Gemini gọi doanh nghiệp địa phương để so báo giá sửa chữa, kiểm tra hàng còn bán hoặc đặt lịch dịch vụ. Gemini cũng có thể theo dõi giá sản phẩm và mua qua Google Pay khi có khuyến mãi; việc hoàn tất giao dịch vẫn cần người dùng chấp thuận.",
+        "Tác nhân cho phép người dùng theo dõi tiến độ trong mục Activity và tự điều khiển màn hình khi cần; gửi tin nhắn hoặc hoàn tất mua hàng đều cần họ duyệt. Phạm vi hiện tại vẫn là bốn thị trường mở đầu; Google nói sẽ mở rộng sang thêm quốc gia vào đầu năm sau."
+      ],
+      "same_event_coverage_ids": [
+        "f3b2e920aefb7f6e80aa"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Gemini agent",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "region_locked:US, Canada, Australia and South Korea",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google giới thiệu tác nhân Gemini có thể gọi cửa hàng, đặt lịch và mua hàng khi được duyệt",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/gemini-can-now-call-businesses-book-services-and-buy-things-for-you"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.9,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader hears that the agent uses saved logins and makes purchases, but not how Google protects them.",
+            "fix": "Add that background web tasks run in dedicated, hardware-isolated virtual machines (outlet:p014) and that Password Manager signs in without exposing passwords (outlet:p015)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Gemini Live upgrade is missing. It is a second major part of the announcement.",
+            "fix": "Mention that Gemini Live on Android and iOS gains agentic abilities powered by Gemini 4 Live, and that tasks keep running after the call ends or the phone is locked (outlet:p018, p021)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader misses how the agent is organised day to day.",
+            "fix": "Mention the dedicated Agent tab and the daily summary of priorities, conflicts and unpaid invoices (outlet:p011, p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "116430d356222717e9427020350f918221e9b2abe5135711aa02c6db564f0cbd",
+        "scored_at": "2026-12-15T07:07:18.160873+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "96d86149251d09667564",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.youtube.com/watch?v=DwnlVmqi6Pw",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b3d8bf1b8657f766fbe1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Haiku OS AI ban",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "44160f617ac5c8cede39",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a repository README describing an available app, with no documented release announcement or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/walidboulanouar/freefall",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "45030cb4503e704bb942"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1432404f14d8ec75853a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "key_points": [
+        "CEO Aravind Srinivas cho biết Perplexity vừa hoàn tất vòng gọi vốn ở mức định giá 35 tỷ USD, với sự hậu thuẫn đáng kể từ Nvidia.",
+        "TechCrunch mô tả Perplexity đang chuyển trọng tâm sang công việc cho khách hàng doanh nghiệp, với kỹ sư làm việc trực tiếp cùng họ.",
+        "Srinivas cũng nói Perplexity đã xử lý hơn một triệu tỷ token từ đầu năm; 74% thuộc các tác vụ của tác nhân AI (phần mềm thực hiện các bước công việc) trong Computer hoặc Teammates.",
+        "TechCrunch nhận xét vốn vẫn chảy nhiều vào tác nhân AI dành cho doanh nghiệp và Perplexity đã nắm được một phần đáng kể, giữa lúc sự quan tâm đến trình duyệt AI giảm sút."
+      ],
+      "same_event_coverage_ids": [
+        "0664b2b2eae83f2c57ff",
+        "cc4997a53e198118189f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Perplexity funding round",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Aravind Srinivas"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "CEO Perplexity công bố vòng gọi vốn ở định giá 35 tỷ USD có Nvidia hậu thuẫn, chưa nêu số tiền",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns the enterprise traction figures that support the enterprise-shift framing.",
+            "fix": "Add Srinivas's statement that enterprise is 48% of revenue, including 52 of the Fortune 100 (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader cannot see how far the valuation jumped.",
+            "fix": "Add that Perplexity previously raised $200 million at a $20 billion valuation in September 2025 (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The skepticism Perplexity faced is missing, so the reader misses why TechCrunch calls this welcome news.",
+            "fix": "Say the company had faced skepticism as interest in the AI browser market trailed off, which makes this welcome good news (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The channel of the announcement is not stated.",
+            "fix": "Mention that Srinivas shared the news in a LinkedIn post alongside other year-end figures (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8e796dd3c81786f39233d84d3921eb7faa74c0ee0194ffabdcf8697f7eb1ca67",
+        "scored_at": "2026-12-15T07:09:19.939738+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ba74589116f103f666cd",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "key_points": [
+        "OpenAI ra mắt Skydive trong ứng dụng ChatGPT trên máy tính, cho phép người dùng ra lệnh bằng giọng nói để mô hình thao tác trên máy. OpenAI nói tính năng này hoạt động nhanh gấp 17 lần Voice hiện có của hãng.",
+        "Theo TechCrunch, điểm chính của Skydive là kết hợp điều khiển máy tính và giọng nói với độ trễ thấp, cùng hệ thống an toàn theo kịp tốc độ đó. Các kỹ sư OpenAI nói tương tác thời gian thực làm cách kiểm tra từng lệnh không khả thi; kỹ sư an toàn Tomer mô tả bộ dò đánh dấu hành vi có thể sai để hệ thống suy luận thứ hai xem xét.",
+        "Trong video OpenAI chia sẻ, Danny Kurtzman, người có trải nghiệm với chứng loạn dưỡng cơ, dùng giọng nói để thao tác phần mềm dựng video và gọi khả năng ấy là một món quà.",
+        "Ryan Hileman thuộc nhóm sản phẩm và kỹ thuật của Skydive cho rằng họ đang bước vào giai đoạn thao tác nhanh hơn bàn phím và chuột. TechCrunch ghi nhận Skydive dành cho người dùng Pro nhưng tốn nhiều token: gói 100 USD/tháng cho phép dùng 5 giờ mỗi tuần trước khi hết hạn mức, còn gói 500 USD/tháng cho phép 25 giờ mỗi tuần."
+      ],
+      "same_event_coverage_ids": [
+        "23ae72b3657f7b80ea99",
+        "34415e9bc40a61de4731",
+        "51361b7b7633b8114afc",
+        "516d9a6531e4ffe82be6",
+        "959bae61f528795c218c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI Skydive",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Ryan Hileman",
+          "Hanson Wang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI ra mắt Skydive điều khiển máy tính bằng giọng nói, hãng nói nhanh gấp 17 lần Voice",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader gets no concrete measure of Skydive's operating speed beyond the 17x claim.",
+            "fix": "Add Hanson Wang's figure that in its fastest mode Skydive can click 300 times per minute, about 26x faster than the Terra model in ChatGPT (outlet:p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The usage caps are listed without what they imply.",
+            "fix": "Add TechCrunch's point that the caps suggest Skydive will mainly be used in limited bursts, and Weinstein's remark that it is 'a bit compute-intensive to run' (outlet:p007)."
+          },
+          {
+            "question": "why",
+            "problem": "The safety probe's mechanism is thin.",
+            "fix": "Say the first stage is a probe that examines the model's internal activations in real time before a second reasoning system reviews flagged actions (outlet:p009, outlet:p010)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "cf58bce0eec4d19f790e5dda179343aec3d13a40190e258ac2724a06bf3e1c1c",
+        "scored_at": "2026-12-15T07:09:19.939943+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d755ea6fca2b2aa74239",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.21487",
+      "key_points": [
+        "Nhóm nghiên cứu đề xuất FLEx, cách kết hợp thông tin từ những lần giải sai mà không cần huấn luyện thêm; trong sáu bộ đánh giá về toán, lập trình và làm theo chỉ dẫn, phương pháp này cải thiện chỉ số solve@8 trung bình trên tám mô hình.",
+        "Theo nhóm nghiên cứu, lấy mẫu lời giải độc lập tạo ra nhiều hướng giải khác nhau nhưng không tận dụng được lần giải sai trước đó; sửa lời giải theo chuỗi thì dễ lặp lại hướng suy luận đã thất bại. FLEx kết hợp thông tin dự đoán khi tạo lời giải độc lập và khi tạo lời giải dựa trên những lần thử trước.",
+        "Trên sáu bộ đánh giá, solve@8, chỉ số bài giải được trong tám lần thử, của FLEx cao hơn trung bình 3,3 điểm phần trăm so với lấy mẫu độc lập và 11,5 điểm phần trăm so với sửa lời giải theo chuỗi, theo nhóm nghiên cứu.",
+        "Nhóm nghiên cứu còn ghi nhận rằng, khi dùng để lấy mẫu có chọn lọc cho huấn luyện tiếp, các chuỗi lời giải do FLEx thu thập cho độ chính xác ở bước sau cao hơn chuỗi lấy mẫu độc lập. Đây là kết quả trong các phép đánh giá và quy trình huấn luyện được nhóm thử nghiệm."
+      ],
+      "same_event_coverage_ids": [
+        "35f7ba11adb25f9ead0d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Failure Logit Extrapolation research",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "FLEx nâng chỉ số solve@8 trung bình so với hai cách lấy mẫu trên sáu bộ đánh giá, theo nhóm nghiên cứu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.21487"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.85,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses that FLEx improves as more failed attempts are retained and as the sampling budget grows.",
+            "fix": "Add that the gains consistently increase with more retained failures and more sampling budget (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The diversity result and the model size range are missing.",
+            "fix": "Add that on four math benchmarks answer diversity rose 5.9pp, and 7.3pp on problems all three methods fail, across models from 4B to 235B parameters (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "843bf4473bd25759a055dcabf39d9d01d35c3a7f339f197adee8c7988bbe55d9",
+        "scored_at": "2026-12-15T07:07:18.160994+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
