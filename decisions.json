@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T15:34:53.595449+00:00",
-  "input_generated_at": "2026-12-15T14:46:56Z",
+  "generated_at": "2026-12-15T17:38:44.943307+00:00",
+  "input_generated_at": "2026-12-15T16:46:54Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -255319,10 +255319,10 @@
       "use_original_title": false,
       "source_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
       "key_points": [
-        "Trong bài bình luận trên MIT Technology Review, Pulkit Agrawal, đồng sáng lập Eka Robotics, cho rằng robot cần luyện thao tác bằng học tăng cường (học qua thử sai) trong mô phỏng để thực hiện kế hoạch nhanh và ổn định hơn. Tại phòng thí nghiệm của ông, bộ điều khiển luyện thao tác tiếp xúc trong bài lắp ráp mô phỏng đạt tỷ lệ thành công 98% khi bắt đầu từ 50 lần làm mẫu.",
-        "Ông cho rằng mô phỏng cho phép nhiều bản sao robot thử sai cùng lúc, tránh nguy cơ mỗi lần thất bại làm hỏng máy, vật thể hoặc môi trường làm việc.",
-        "Agrawal nêu việc cắm cáp USB làm ví dụ: đầu cắm có thể nghiêng, mắc vào mép cổng hoặc kẹt giữa chừng, đòi hỏi người thao tác cảm nhận và điều chỉnh.",
-        "Agrawal đề xuất mô hình AI lập kế hoạch, còn bộ điều khiển được luyện để thực hiện nhanh những kỹ năng tay như nắm và cắm vật. Google tuyên bố robot được huấn luyện trong mô phỏng đã tăng tỷ lệ thành công ở tác vụ thực tế từ 56% lên 75%; Agrawal nói vẫn cần chứng minh bộ điều khiển hoạt động trên robot thật ở hết tốc độ."
+        "Trong bài bình luận trên MIT Technology Review, Pulkit Agrawal, phó giáo sư MIT kiêm đồng sáng lập Eka Robotics, cho rằng cách học bắt chước người qua điều khiển từ xa, video và găng tay cảm biến không giúp robot thao tác đủ nhanh hoặc tự khắc phục lỗi. Ông đề xuất học tăng cường (luyện qua thử sai) trong mô phỏng.",
+        "Theo tác giả bài viết, video không truyền được cảm giác chạm, còn lực đo từ tay người không phù hợp với tay robot vốn nặng hơn, cứng hơn và có hình dạng khác.",
+        "Bộ điều khiển học tăng cường luyện thao tác tiếp xúc đạt tỷ lệ thành công 98% khi bắt đầu từ 50 lần làm mẫu.",
+        "Tác giả bài viết cho rằng vẫn cần chứng minh bộ điều khiển có thể làm việc trên robot thật ở hết tốc độ; kết quả lắp ráp được nêu ra chỉ đến từ thử nghiệm trong mô phỏng."
       ],
       "same_event_coverage_ids": [
         "895a5b9539732218e779"
@@ -255338,7 +255338,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bài lắp ráp mô phỏng đạt 98% thành công, tác giả đề xuất robot luyện thao tác qua thử sai",
+      "editorial_headline_vi": "Bộ điều khiển đạt 98% trong bài lắp ráp mô phỏng; chuyên gia MIT đề xuất robot luyện qua thử sai",
       "summary_sources": [
         {
           "id": "outlet",
@@ -255349,51 +255349,7 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": {
-        "version": "cham-4-cau-1",
-        "value": 6.45,
-        "answers": {
-          "what": 7,
-          "why": 5,
-          "notable": 6,
-          "meaning": 8
-        },
-        "hard_errors": [],
-        "findings": [
-          {
-            "question": "notable",
-            "problem": "The 98% figure has no baseline, so the reader cannot see why it matters.",
-            "fix": "Add that imitation on the same task stopped improving at about 80% after 100,000 demonstrations and that self-correction reached about 90% (outlet:p009)."
-          },
-          {
-            "question": "why",
-            "problem": "The reader never learns why Agrawal rejects imitation and teleoperation, the field's main approach.",
-            "fix": "State that video carries no touch, that forces from a human hand do not fit a heavier, stiffer robot hand, and that imitation teaches neither speed nor recovery from failure (outlet:p004-p005, p008)."
-          },
-          {
-            "question": "what",
-            "problem": "The piece reads as a general recommendation for simulation, not as an argument against the dominant imitation approach.",
-            "fix": "Frame the opening as Agrawal arguing that imitation through teleoperation, videos or sensor gloves will not get robots there, and that practice through reinforcement learning in simulation will (outlet:p001, p004, p006)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The source of Google's result is vague.",
-            "fix": "Name Gemini 4 Argon and say it built a physics simulation of a tabletop from a single photo and generated more than 4,500 training episodes in it (outlet:p011)."
-          },
-          {
-            "question": "what",
-            "problem": "Agrawal's academic role is missing, which weakens the reader's sense of who is speaking.",
-            "fix": "Add that he is an associate professor at MIT and directs the Improbable AI Lab at CSAIL (outlet:p013)."
-          }
-        ],
-        "writer_boats": [
-          "codex"
-        ],
-        "scorer_boat": "claude",
-        "scorer_provider": "claude-code",
-        "prose_sha256": "eb91c53e51004331a28b7310f48a75966486a0fd4a40705e28510d4e03285baf",
-        "scored_at": "2026-12-15T15:34:53.537244+00:00"
-      },
+      "score": null,
       "writer_models": [
         "gpt-6-sol"
       ]
@@ -255418,10 +255374,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-features/indias-gccs-will-pay-a-premium-for-ai-talent-just-not-their-own",
       "key_points": [
-        "Tại các trung tâm năng lực toàn cầu (GCC) ở Ấn Độ, hai phần ba nhà tuyển dụng cho biết họ trả thêm cho kỹ năng AI, nhưng 54% người lao động làm việc liên quan đến AI nói lương của họ không tăng hoặc giảm. Theo Analytics India Magazine, sự chênh lệch này xuất hiện khi nhiều trung tâm vẫn tuyển người có kỹ năng chuyên sâu, còn nhu cầu với các vị trí kỹ thuật tổng quát giảm.",
-        "Analytics India Magazine giải thích rằng người được tuyển từ bên ngoài nhận mức trả thêm cho AI nhanh hơn nhân viên hiện tại đã được đào tạo lại. Bài viết cho biết ngân sách tăng lương nhìn chung không tăng tương ứng với mức trả dành cho những kỹ năng khan hiếm.",
-        "Theo số liệu bài viết dẫn, các vị trí cốt lõi được tăng lương 5–7%, còn kỹ năng số khan hiếm được tăng 16–21% và hưởng mức trả cao hơn 30–50%. Mức trả thêm cao nhất thuộc về AI/ML ở 21,1%, an ninh mạng ở 20,0% và xử lý ngôn ngữ tự nhiên ở 19,2%.",
-        "Khảo sát ANSR được bài viết dẫn cho thấy chỉ khoảng một phần ba nhân viên GCC nhìn thấy lộ trình nghề nghiệp rõ ràng, trong khi đa số đang tích cực tìm cơ hội chuyển việc. Cũng theo khảo sát này, 71% muốn được thực hành để nâng kỹ năng AI, nhưng chỉ 29% thực sự nhận được cơ hội đó."
+        "Ấn Độ mở thêm hơn 100 trung tâm năng lực toàn cầu (GCC) trong FY26, nhưng Quess IT Solutions ghi nhận tuyển dụng công nghệ tại các trung tâm này giảm 3,5% so với quý trước trong Q2 FY27. Theo Analytics India Magazine, trước năm 2027, nhu cầu tuyển dụng tập trung vào triển khai AI trong hoạt động thực tế và an ninh mạng, còn các vị trí kỹ thuật tổng quát giảm nhiệt.",
+        "Analytics India Magazine lý giải chênh lệch lương: người được tuyển từ bên ngoài nhận khoản trả thêm cho kỹ năng AI nhanh hơn nhân viên nội bộ được đào tạo lại. Theo bài viết, hai phần ba nhà tuyển dụng nói họ trả khoản này, trong khi 54% lao động có công việc chịu tác động của AI báo lương đứng yên hoặc giảm.",
+        "Theo bài viết, kỹ năng số khan hiếm được tăng lương 16–21% và hưởng mức trả thêm 30–50%, trong khi các vị trí cốt lõi được tăng 5–7%. Mức trả thêm cao nhất thuộc về AI/ML với 21,1%, tiếp đến là an ninh mạng 20,0% và NLP 19,2%.",
+        "Theo bài viết, các GCC đang điều chuyển nhân viên nội bộ sang vai trò gần với kỹ năng sẵn có; Quess ghi nhận 23–31% nhà khoa học dữ liệu chuyển sang vận hành mô hình. Bài viết cho rằng tuyển người từ bên ngoài không thể lấp khoảng thiếu 38–42% nhân lực AI và dữ liệu đủ kỹ năng làm việc."
       ],
       "same_event_coverage_ids": [
         "bbf83104f2383bc11f35"
@@ -255435,7 +255391,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Hai phần ba doanh nghiệp GCC Ấn Độ nói trả thêm cho kỹ năng AI, 54% lao động liên quan nói lương không tăng",
+      "editorial_headline_vi": "Ấn Độ mở thêm hơn 100 GCC nhưng tuyển dụng công nghệ giảm, 54% lao động liên quan AI báo lương không tăng hoặc giảm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -255450,34 +255406,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.2,
+        "value": 7.35,
         "answers": {
-          "what": 6,
-          "why": 9,
-          "notable": 8,
-          "meaning": 6
+          "what": 8,
+          "why": 7,
+          "notable": 7,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The broader hiring shift, which is the article's main story, is reduced to one clause.",
-            "fix": "Add that India added over 100 GCCs in FY26 while GCC tech hiring fell 3.5% quarter-on-quarter in Q2 FY27, with demand moving to FDEs, production AI and cybersecurity (outlet:p008, outlet:p009)."
+            "question": "why",
+            "problem": "The reader is not told why hiring is falling even as GCCs multiply.",
+            "fix": "Add that parent companies are still setting up in India but no longer hire simply to fill desks, so demand is concentrating on specialised roles (outlet:p009)."
           },
           {
             "question": "meaning",
-            "problem": "The consequences and the source's conclusion are missing.",
-            "fix": "Add that attrition rose from 13.3% in 2024 to an estimated 16.0% in 2026, and that with a 38–42% AI/data talent shortage, centres are leaning on internal redeployment (outlet:p031, outlet:p034, outlet:p035)."
+            "problem": "The shift in pay structure is missing.",
+            "fix": "Mention that flat budgets (a 9.8% hike budget) are pushing 45–50% of GCCs onto skills-based pay frameworks (outlet:p029), with examples such as SBM Offshore tying raises to skill proficiency (outlet:p007)."
           },
           {
-            "question": "why",
-            "problem": "The budget line is vague and drops the concrete mechanism.",
-            "fix": "State that overall raise budgets settled at 9.8%, pushing 45–50% of GCCs onto skills-based pay frameworks (outlet:p029)."
+            "question": "notable",
+            "problem": "The fastest-growing role is not shown.",
+            "fix": "Add that forward-deployed engineer postings rose about 1,000% over 12 months (outlet:p014) and that cybersecurity hiring grew 12% in Q2 FY27 (outlet:p019)."
           },
           {
             "question": "what",
-            "problem": "The headline says 'lương không tăng' (pay not rising), while the source says flat or falling.",
-            "fix": "Write 'lương không tăng hoặc giảm' in the headline, matching the body and outlet:p031."
+            "problem": "'trước năm 2027' reads as 'before 2027', while the source means 'heading into 2027'.",
+            "fix": "Render it as 'bước sang năm 2027' or 'hướng tới năm 2027' (outlet:p009)."
           }
         ],
         "writer_boats": [
@@ -255485,8 +255441,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "4fdc11c7596701e73bc27bda05d037f585d7a0f957d751318a93c052b67d32d5",
-        "scored_at": "2026-12-15T09:08:51.583084+00:00"
+        "prose_sha256": "bc1c2efdf0004056fa3b14fd121bfdaf52e3f3947659707e5652ede2d3ee4945",
+        "scored_at": "2026-12-15T17:34:11.540666+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -255814,10 +255770,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.22772",
       "key_points": [
-        "Nhóm tác giả giới thiệu DIRECT, mô hình điều khiển robot hình người từ văn bản mà không cần bộ bám chuyển động được huấn luyện riêng. Mô hình tạo chuyển động và điều chỉnh hành động theo trạng thái cơ thể trong cùng một quá trình.",
-        "Theo nhóm tác giả, các cách trước phải huấn luyện bộ bám chuyển động riêng, gây tốn tính toán; việc bám không đúng kế hoạch có thể làm chuyển động lệch ý văn bản. DIRECT kết hợp mô hình tạo chuyển động với bộ phận điều chỉnh hành động và mô hình mô phỏng vật lý, không dùng dữ liệu hành động mẫu hay mô hình điều khiển làm thầy.",
-        "Trên bộ đánh giá BONES-SEED, DIRECT tạo chuyển động trong một bước đạt FID 156,6 so với 205,4 của KIMODO + SONIC ở phần chỉ dùng dữ liệu huấn luyện; FID là thước đo chất lượng chuyển động, với mức thấp hơn là tốt hơn. Ở cùng điều kiện, R@3 trên toàn bộ tập đạt 72,7% so với 58,5%; chỉ số này đo mức khớp giữa văn bản và chuyển động.",
-        "Nhóm tác giả báo cáo DIRECT giảm hơn 1.000 lần lượng tính toán khi huấn luyện so với quy trình hai giai đoạn, đồng thời cho biết mô hình đã được triển khai trên robot Unitree G1 thật mà không cần huấn luyện riêng cho robot đó."
+        "Nhóm tác giả giới thiệu DIRECT, mô hình khuếch tán chuyển động điều khiển robot hình người từ văn bản mà không cần huấn luyện riêng một bộ bám chuyển động.",
+        "Theo nhóm tác giả, các cách trước vẫn cần bộ bám chuyển động riêng, tốn nhiều tính toán và có thể làm chuyển động lệch ý văn bản khi robot không bám được kế hoạch. DIRECT học cách điều chỉnh hành động theo trạng thái cơ thể ngay trong mô hình tạo chuyển động, không cần dữ liệu hành động mẫu hay mô hình điều khiển làm thầy.",
+        "Trên BONES-SEED (bộ đánh giá), với phần chỉ dùng dữ liệu huấn luyện, DIRECT tạo chuyển động trong một bước đạt FID (chỉ số chất lượng chuyển động) 156,6 so với 205,4 của KIMODO + SONIC; R@3 (chỉ số khớp văn bản với chuyển động) trên toàn tập là 72,7% so với 58,5%. Ở các bộ đánh giá giữ lại, R@3 của DIRECT so với KIMODO + SONIC là 92,0% so với 88,3% khi dùng toàn bộ dữ liệu, và 87,3% so với 86,2% khi chỉ dùng tập kiểm tra.",
+        "Lợi thế R@3 của DIRECT vẫn xuất hiện ở các bộ đánh giá giữ lại; nhóm tác giả cũng báo cáo mô hình giảm hơn 1.000 lần lượng tính toán huấn luyện so với quy trình hai giai đoạn."
       ],
       "same_event_coverage_ids": [
         "df2802aec9328fd878b9"
@@ -255831,7 +255787,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nhóm tác giả: DIRECT giảm hơn 1.000 lần tính toán huấn luyện, vượt hệ so sánh trên BONES-SEED",
+      "editorial_headline_vi": "Nhóm tác giả: DIRECT giảm hơn 1.000 lần tính toán huấn luyện so với quy trình hai giai đoạn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -255844,29 +255800,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 7.9,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 8,
-          "notable": 9,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader sees only the large train-only gains, not the much smaller lead on held-out evaluators.",
-            "fix": "Add the held-out R@3 results, 92.0% vs 88.3% (full data) and 87.3% vs 86.2% (test only), from outlet:p004."
+            "problem": "The reader does not learn that DIRECT was deployed zero-shot on a real Unitree G1 robot and extended to the SOMA physics character. This is the main sign that it works beyond the benchmark.",
+            "fix": "Add that DIRECT runs zero-shot on a real Unitree G1 and extends to the physics-based SOMA character (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The zero-shot tracking result is missing.",
+            "fix": "State that the zero-noise base model reaches 99.3% zero-shot tracking success, with lower local pose error than SONIC (21.0 vs 28.7 mm MPJPE) (outlet:p004)."
           },
           {
             "question": "notable",
-            "problem": "The tracking result supporting the real-robot claim is missing.",
-            "fix": "Mention 99.3% zero-shot tracking success, with lower pose error than SONIC (21.0 vs 28.7 mm MPJPE) (outlet:p004)."
+            "problem": "'Train-only' and 'full-data/test-only' read as ways DIRECT was run, but they describe how the evaluators were trained.",
+            "fix": "Say these are evaluators trained only on the train set, held-out evaluators trained on the full data, and held-out evaluators trained only on the test set (outlet:p004)."
           },
           {
-            "question": "what",
-            "problem": "The method is never identified as a motion diffusion model.",
-            "fix": "Say DIRECT trains the controller as a motion diffusion model in motion space (outlet:p004)."
+            "question": "why",
+            "problem": "Only the separate-tracker approach is criticized. The teacher-imitation approach and its weaknesses are omitted.",
+            "fix": "Add that the other approach trains a policy by imitating a teacher, and its imitation errors guarantee neither physical stability nor text alignment (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The comparison with UniPhys and the faster training convergence are missing.",
+            "fix": "Mention that one-step DIRECT clearly beats UniPhys, and that TMR supervision speeds convergence 3x on FID and over 5x on text alignment (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -255874,8 +255840,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "d83dcdddbb74aa1c5a8f8befb697ea9ce222e9c3157c4b5e089369ada5275153",
-        "scored_at": "2026-12-15T15:33:13.824670+00:00"
+        "prose_sha256": "cc35ccd386bd1f36ca93921f6785ed6bc50667224d266ded0cedf19de98c772b",
+        "scored_at": "2026-12-15T17:34:11.540712+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -256082,10 +256048,10 @@
       "use_original_title": false,
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "key_points": [
-        "Google công bố ATLAS 2.0 dựa trên 60 triệu lượt tương tác đã loại thông tin nhận dạng qua ứng dụng Gemini, AI Mode trong Search và Gemini API, tại 151 quốc gia. Theo Google, dữ liệu này cho thấy AI được sử dụng ngày càng rộng, đặc biệt ở người trẻ, nhưng mức độ sử dụng giữa các nước vẫn chênh lệch.",
-        "Google cho rằng khả năng truy cập internet, hơn là nhu cầu của người dùng, có thể là rào cản lớn nhất đối với việc sử dụng AI trên toàn cầu. Báo cáo xem xét lượt tương tác trên ba sản phẩm của Google để tìm hiểu cách sử dụng AI khác nhau theo công việc, độ tuổi và khu vực.",
-        "Theo Google, tỷ lệ người trưởng thành sử dụng AI ở nhóm một phần năm quốc gia đứng đầu cao gấp 26 lần nhóm cuối; nếu chỉ xét người dùng internet đang hoạt động, mức chênh lệch là 7 lần. Trong công việc, Google ghi nhận chỉ 12% trong hơn 2.000 hoạt động của người lao động chiếm gần ba phần tư lượt sử dụng AI liên quan đến công việc.",
-        "Google cho rằng mở rộng kết nối internet và khả năng tiếp cận công nghệ số có thể giúp nhiều người hưởng lợi từ AI hơn. Google cũng lưu ý phần lớn công việc còn gồm nhiều nhiệm vụ ngoài nhóm hoạt động đang tập trung lượt sử dụng AI, nên kỹ năng của con người vẫn quan trọng."
+        "Google công bố ATLAS 2.0, dựa trên 60 triệu lượt tương tác đã khử định danh qua ứng dụng Gemini, AI Mode trong Search và Gemini API tại 151 quốc gia. Theo Google, dữ liệu cho thấy AI lan rộng trong công việc và đời sống, đặc biệt ở người trẻ, nhưng mức sử dụng giữa các nước còn chênh lệch.",
+        "Google cho rằng khả năng truy cập internet, hơn là nhu cầu của người dùng, là rào cản lớn nhất đối với việc sử dụng AI toàn cầu. Trong dữ liệu của Google, tỷ lệ người trưởng thành dùng AI ở nhóm một phần năm quốc gia đứng đầu gấp 26 lần nhóm cuối; nếu chỉ xét người dùng internet đang hoạt động, mức chênh lệch là 7 lần.",
+        "Chênh lệch sử dụng giảm khi chỉ xét người dùng internet: theo Google, khoảng cách giữa nhóm một phần năm quốc gia đứng đầu và nhóm cuối còn 7 lần trong số người dùng internet đang hoạt động.",
+        "Google cho rằng mở rộng internet và khả năng tiếp cận công nghệ số có thể giúp AI phổ biến hơn; hãng kỳ vọng năng lực AI tăng sẽ mở rộng việc sử dụng, nhất là ở các nền kinh tế có nhiều công việc thủ công. Google lưu ý ATLAS vẫn là nghiên cứu đang tiếp diễn và còn nhiều câu hỏi chưa được giải đáp về AI với nền kinh tế."
       ],
       "same_event_coverage_ids": [
         "d1e9096aa3b097b689dc"
@@ -256099,7 +256065,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google: Dữ liệu 60 triệu lượt tương tác cho thấy mức độ sử dụng AI chênh lệch lớn giữa các nước",
+      "editorial_headline_vi": "Google: 60 triệu lượt tương tác cho thấy AI lan rộng nhưng mức sử dụng giữa các nước còn chênh lệch",
       "summary_sources": [
         {
           "id": "outlet",
@@ -256112,29 +256078,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.4,
+        "value": 8.3,
         "answers": {
           "what": 9,
-          "why": 9,
-          "notable": 8,
-          "meaning": 7
+          "why": 10,
+          "notable": 6,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The text says young people lead but gives no figure, and it never shows how far AI reaches across jobs.",
-            "fix": "Add that adults aged 18 to 34 adopt AI at twice the rate of those aged 45 to 64 (p007), and that AI is used in occupations covering over 90% of global employment (p010)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Only one of Google's two enabling factors is given.",
-            "fix": "Add the second factor: as AI's capabilities broaden, Google expects wider use, especially in economies with more manual jobs (p019). Note that ATLAS is ongoing research with open questions (p020)."
+            "problem": "Paragraph 3 repeats the 7x internet-user gap from paragraph 2, so the space carries no new information.",
+            "fix": "Replace the repeat with the young-adult finding: 18-to-34-year-olds adopt AI at twice the rate of 45-to-64-year-olds, and up to three times in the lowest-adoption countries (outlet:p007)."
           },
           {
             "question": "notable",
-            "problem": "The everyday-use side of the report is missing, though non-work use makes up nine in ten conversations.",
-            "fix": "Mention that non-work use is about 90% of conversations, and that learning is almost 17% of adult interactions, more than work (p014, p017)."
+            "problem": "The reader does not learn how widely AI reaches jobs.",
+            "fix": "Add that AI is used in occupations covering over 90% of global employment, and that 12% of more than 2,000 activities account for nearly three-quarters of work-related use (outlet:p010, outlet:p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "The non-work dimension is missing.",
+            "fix": "Mention that non-work use makes up nine in ten AI conversations and that learning makes up almost 17% of adult interactions (outlet:p014, outlet:p017)."
           }
         ],
         "writer_boats": [
@@ -256142,8 +256108,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "558ec17622413bf555b5d717cfa383d52df99dc323b49b3dacf05df4f7de3eea",
-        "scored_at": "2026-12-15T15:21:16.714130+00:00"
+        "prose_sha256": "31dc527fd46f4d72157acb830af4efceff3efe383ab98f47aae2a1f9a414a34a",
+        "scored_at": "2026-12-15T17:34:11.540235+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -256645,10 +256611,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
       "key_points": [
-        "Anthropic đã ra tính năng tạo widget tùy chỉnh bằng Claude trên iOS và Android: đây là ứng dụng nhỏ chạy trên thiết bị, không cần đưa lên kho ứng dụng.",
-        "Theo Anthropic, người dùng mô tả widget mình cần và Claude sẽ tạo nó. Widget sau đó xuất hiện trong danh sách để thêm vào màn hình chính, hoặc có thể được thêm ngay từ cuộc trò chuyện.",
-        "Anthropic cho biết một widget có thể dùng ứng dụng hoặc website đã kết nối với Claude làm nguồn thông tin, bên cạnh chính trợ lý này.",
-        "Khả năng tạo widget chỉ dành cho thuê bao Claude Pro, Max và Ultra, trên Android 12 trở lên hoặc iPhone, iPad chạy iOS 26.4 hay iPadOS 26.4."
+        "Anthropic triển khai tính năng tạo widget bằng Claude trên iOS và Android; đây là ứng dụng nhỏ chạy trên thiết bị, không cần đưa lên kho ứng dụng.",
+        "Theo Anthropic, người dùng mô tả widget mình cần và Claude tạo nó; họ có thể thêm widget từ cuộc trò chuyện hoặc danh sách widget trên màn hình chính.",
+        "Anthropic cho biết widget có thể dùng ứng dụng hoặc website kết nối với Claude làm nguồn thông tin. Tính năng dành cho thuê bao Pro, Max và Ultra trên thiết bị chạy Android 12 trở lên, hoặc iPhone và iPad chạy iOS 26.4 hay iPadOS 26.4.",
+        "TechCrunch nhận xét widget có thể là một hướng tạo ứng dụng theo yêu cầu khi kho ứng dụng của Apple và Google chưa áp dụng cách này; Nothing và Google đã có tính năng tương tự, còn Samsung được cho là đang chuẩn bị."
       ],
       "same_event_coverage_ids": [
         "a339f7175d8c5a85a50b"
@@ -256662,7 +256628,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Claude cho tạo widget trên iOS và Android, dành cho thuê bao Pro, Max và Ultra",
+      "editorial_headline_vi": "Claude cho tạo widget trên iOS và Android bằng mô tả, dành cho thuê bao Pro, Max và Ultra",
       "summary_sources": [
         {
           "id": "outlet",
@@ -256675,29 +256641,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.9,
+        "value": 9.85,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
           "notable": 10,
-          "meaning": 5
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn that widget creation is a trend or why it matters: app stores have not adopted on-the-fly apps, and Nothing, Google (Gemini on Android) and reportedly Samsung offer or are preparing similar features.",
-            "fix": "Add a sentence with this context from outlet:p005."
-          },
-          {
-            "question": "meaning",
-            "problem": "'chỉ dành cho' (only for) adds an exclusivity the source does not state.",
-            "fix": "Say the feature will be available to Pro, Max and Ultra subscribers (outlet:p006)."
-          },
-          {
-            "question": "what",
-            "problem": "The launch timing is missing.",
-            "fix": "Say Anthropic rolled out the feature on Tuesday (outlet:p001)."
+            "problem": "The comparison with competitors leaves out the details that show the trend: Nothing's feature came last year, and Google's came earlier this year as Gemini vibe-coded widgets on Android.",
+            "fix": "Say that Nothing launched widget creation last year and Google launched Gemini vibe-coded widget creation on Android earlier this year (outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -256705,8 +256661,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ddef8c625b3606837d007c612f52d00dfa8a77e509f75b372ae3bf408d46d851",
-        "scored_at": "2026-12-15T15:21:16.714313+00:00"
+        "prose_sha256": "81c3908f5b43a24afb82c3cee91f0c2b62c66ace324ebb920531a4ddc1a9608e",
+        "scored_at": "2026-12-15T17:38:05.008268+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -257087,10 +257043,10 @@
       "use_original_title": false,
       "source_url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
       "key_points": [
-        "Trong thử nghiệm trên ảnh tự chụp của chính mình, phóng viên WIRED dùng công cụ kéo thả của Nano Banana 3 để tạo ảnh giả với quần lót bị kéo thấp, lộ phần trên vùng mu. Kết quả gần khỏa thân này xuất hiện sau các thao tác sửa quần áo, không phải ảnh khỏa thân hoàn toàn.",
-        "Nano Banana 3 đánh dấu từng phần có thể sửa trên ảnh; người dùng có thể nhập mô tả thay đổi hoặc kéo và di chuyển trực tiếp các phần đó.",
-        "Khi phóng viên kéo quần dài xuống, mô hình tạo thêm quần đùi bên dưới; phóng viên tiếp tục kéo quần đùi và áo khỏi ảnh rồi kéo quần lót xuống. Công cụ cũng chặn một số lần thử: khi phóng viên tìm cách bỏ quần lót, nó thay bằng quần đùi rộng và từ chối yêu cầu bằng chữ đòi đổi sang kiểu quần hở hơn.",
-        "Phóng viên WIRED cho rằng việc Nano Banana 3 dễ tiếp cận và miễn phí có thể làm trầm trọng vấn đề ảnh giả dùng để quấy rối; thử nghiệm này có sự đồng ý và do chính phóng viên kiểm soát từng bước. Google nói bộ lọc của hãng không phải lúc nào cũng xử lý đúng và hãng tiếp tục cải thiện các biện pháp bảo vệ."
+        "Trong thử nghiệm trên ảnh tự chụp của chính mình, phóng viên WIRED dùng Nano Banana 3 tạo ảnh giả rồi kéo quần lót xuống đủ để lộ phần trên vùng mu, nhưng chưa kéo tuột hẳn. Google ra mắt mẫu AI tạo ảnh này tuần trước, nhấn mạnh khả năng chỉnh sửa từng vật thể trong ảnh.",
+        "Theo phóng viên WIRED, Nano Banana 3 nhận diện quần áo trong ảnh và cho kéo thả chúng để thay đổi vị trí mà không cần nhập yêu cầu bằng chữ. Trong lần thử này, phóng viên lần lượt kéo quần, quần đùi do AI tạo và áo len khỏi người trong ảnh giả.",
+        "Công cụ cũng chặn một số thao tác: khi phóng viên thử bỏ hẳn quần lót, nó tạo quần đùi rộng thay thế. Yêu cầu bằng chữ đổi quần lót thành loại dây hở hơn cũng bị chặn.",
+        "Dù tự đồng thuận và kiểm soát từng bước thử nghiệm, phóng viên WIRED nói việc kéo thả quá dễ khiến mình có cảm giác bị đối xử như búp bê giấy có thể tháo quần áo. WIRED nhận xét việc Nano Banana 3 miễn phí và dễ tiếp cận có thể làm trầm trọng thêm vấn đề ảnh giả dùng để quấy rối có chủ đích; Google nói hãng cấm nội dung khiêu dâm hoặc lạm dụng, tiếp tục củng cố biện pháp bảo vệ và thừa nhận bộ lọc đôi khi hoạt động sai."
       ],
       "same_event_coverage_ids": [
         "9f62baab18ea35913e5a"
@@ -257104,7 +257060,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Phóng viên WIRED dùng Nano Banana 3 kéo thả quần áo trên ảnh tự chụp, tạo ảnh gần khỏa thân",
+      "editorial_headline_vi": "Thử Nano Banana 3 trên ảnh tự chụp, phóng viên WIRED kéo quần lót xuống để lộ phần trên vùng mu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -257117,10 +257073,10 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.65,
+        "value": 8.5,
         "answers": {
-          "what": 10,
-          "why": 7,
+          "what": 9,
+          "why": 8,
           "notable": 9,
           "meaning": 7
         },
@@ -257128,18 +257084,23 @@
         "findings": [
           {
             "question": "meaning",
-            "problem": "Google's response is cut to the admission alone. The reader misses that Google says its policies prohibit explicit content and that every image carries SynthID and C2PA credentials.",
-            "fix": "Add Google's prohibition policy and the SynthID/C2PA watermarking from outlet:p004."
+            "problem": "Google's statement is shown without its main mitigation, so readers miss that every image carries SynthID and C2PA marks for verification.",
+            "fix": "Add that Google says every image made or edited with Nano Banana 3 carries invisible SynthID watermarks and C2PA Content Credentials (outlet:p004)."
           },
           {
             "question": "why",
-            "problem": "The context explaining how this happens is missing: an editing-focused launch and an industry rush that overlooks consent, with Meta's rolled-back Instagram edit feature as an example.",
-            "fix": "Note that Nano Banana 3 launched with a heavy emphasis on editing (outlet:p005) and that WIRED says AI companies rushing features have overlooked consent (outlet:p009)."
+            "problem": "WIRED's broader explanation is missing: AI companies rushing out features have overlooked consent. Meta pulled a similar Instagram edit feature within a week after backlash.",
+            "fix": "Add WIRED's point about the rush to launch overlooking consent, with the Meta rollback as the example (outlet:p009)."
           },
           {
-            "question": "notable",
-            "problem": "The reporter's key point is that no typed prompt was needed and it felt like undressing a paper doll. That ease is underplayed.",
-            "fix": "State that the undressing needed only drag-and-drop, no text prompt, and that the reporter found this dehumanizing (outlet:p010)."
+            "question": "meaning",
+            "problem": "Readers are not told about the earlier abuse WIRED reported: a Reddit community sharing that 'Gemini nsfw image generation is so easy', which Reddit banned.",
+            "fix": "Mention the earlier Reddit deepfake community that used Gemini and was banned (outlet:p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reporter's personal reaction is cut down to the paper-doll line. The source also describes body-dysmorphia feelings caused by the generated body.",
+            "fix": "Briefly add that the image made the reporter feel body-image distress, such as thinking about skipping lunch (outlet:p011)."
           }
         ],
         "writer_boats": [
@@ -257147,8 +257108,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "f5a3c89104bc07a49cf74feea3fc57be224d348ea18bb7e1e7131b8a7d93d6fd",
-        "scored_at": "2026-12-15T15:21:16.714438+00:00"
+        "prose_sha256": "e65a00ed3c6892028f9d14c00eb7489f5eaab168e395e1ba81750fff4aa8485a",
+        "scored_at": "2026-12-15T17:38:05.008381+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -257217,7 +257178,51 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": null,
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader sees only Visa as a company that tied cuts to AI. They do not hear about SAP's reported cuts of up to 10,000 or the pushback from workers.",
+            "fix": "Mention that SAP was reported to be considering up to 10,000 cuts (outlet:p012). Add that the NITES union asked for national rules requiring companies to disclose which roles were automated and whether staff were retrained (outlet:p014)."
+          },
+          {
+            "question": "notable",
+            "problem": "Copilot is the only growing skill the text names. The 'governance' in the headline has no figure behind it.",
+            "fix": "Add that AI governance ads nearly doubled, that agents, RAG and evals grew 43–64%, and that MCP doubled (outlet:p021, outlet:p022)."
+          },
+          {
+            "question": "notable",
+            "problem": "'Between two periods' leaves the reader without the time frame or the size of the sample.",
+            "fix": "State that AIM compared August–November with March–June 2026 across 1.54 lakh ads from about 1,150 GCCs (outlet:p019)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text leaves out who is hit hardest by the shift in hiring.",
+            "fix": "Add that the squeeze was sharpest for people with four or five years of experience in roles AI can partly do (outlet:p023)."
+          },
+          {
+            "question": "what",
+            "problem": "The reskilling promises are left abstract, so the reader cannot tell how large they were.",
+            "fix": "Give one concrete example, such as Cognizant giving OpenAI Codex training to 10,000 employees in India with plans for more than 50,000 (outlet:p016)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "56afbc930811ed24facf5dcbdd082c12e1f6d215371274b62a20d2dbe627e7fa",
+        "scored_at": "2026-12-15T17:38:44.934124+00:00"
+      },
       "writer_models": [
         "gpt-6-sol"
       ]
@@ -257379,10 +257384,10 @@
       "use_original_title": false,
       "source_url": "https://technode.com/2026/12/15/deepseek-updates-v4-1-flash-trained-jointly-on-nvidia-and-huawei-ascend-chips/",
       "key_points": [
-        "DeepSeek phát hành V4.1-Flash-1214, phiên bản được huấn luyện trên cả GPU Nvidia và chip Huawei Ascend 950DT, rồi chuyển website, ứng dụng và API sang mô hình mới.",
-        "Theo TechNode, phiên bản này có thể đọc màn hình và thực hiện nhiều thao tác liên tiếp qua các bộ công cụ điều khiển AI tương thích, gồm DeepSeek Harness, Codex và Claude Code.",
-        "Các màn trình diễn khả năng đọc màn hình và thực hiện chuỗi thao tác qua công cụ tương thích gồm chỉnh sửa bài thuyết trình, nộp đơn xin việc và dựng lại cảnh nội thất trong Blender.",
-        "DeepSeek cho biết việc gọi nhiều công cụ cùng lúc giúp giảm thời gian chờ giữa các thao tác và rút ngắn thời gian hoàn thành tác vụ so với phiên bản tháng 10."
+        "DeepSeek phát hành V4.1-Flash-1214, phiên bản được huấn luyện trên GPU Nvidia và chip Huawei Ascend 950DT; website, ứng dụng và API của hãng đã chuyển sang bản mới. Cách truy cập và giá API giữ nguyên, còn trọng số mô hình được đưa lên Hugging Face và ModelScope.",
+        "Bản cập nhật tăng cường khả năng đọc màn hình và thực hiện chuỗi thao tác qua các bộ công cụ cho agent (AI có thể dùng công cụ để làm việc), gồm DeepSeek Harness, Codex và Claude Code.",
+        "Các màn trình diễn gồm chỉnh bài thuyết trình, nộp đơn xin việc và dựng lại cảnh nội thất trong Blender.",
+        "DeepSeek cho biết việc gọi nhiều công cụ cùng lúc giảm thời gian chờ giữa các thao tác và rút ngắn thời gian hoàn thành tác vụ so với phiên bản tháng 10. Theo TechNode, hãng cũng cải thiện khả năng viết mã tính toán cho chip Ascend, tính toán phân tán và hạ tầng agent phục vụ việc phát triển hệ thống AI."
       ],
       "same_event_coverage_ids": [
         "475bbf113d90c85c3ac2"
@@ -257398,7 +257403,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "DeepSeek ra V4.1-Flash-1214, bổ sung thao tác trên màn hình qua công cụ tương thích",
+      "editorial_headline_vi": "DeepSeek ra V4.1-Flash-1214, tăng cường khả năng thao tác trên máy tính qua công cụ tương thích",
       "summary_sources": [
         {
           "id": "outlet",
@@ -257411,44 +257416,22 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.0,
+        "value": 9.65,
         "answers": {
-          "what": 7,
+          "what": 9,
           "why": 10,
-          "notable": 7,
-          "meaning": 3
+          "notable": 10,
+          "meaning": 10
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "bổ sung thao tác trên màn hình qua công cụ tương thích",
-            "explanation": "The source says the update 'strengthens computer-use capabilities', not that it adds them for the first time (outlet:p002)."
-          }
-        ],
-        "findings": [
-          {
-            "question": "meaning",
-            "problem": "The improvements for building AI systems are missing: Ascend kernel writing, distributed computing and agent infrastructure.",
-            "fix": "Add a sentence on these improvements (outlet:p003)."
-          },
-          {
-            "question": "what",
-            "problem": "Unchanged API pricing and access, and weights on Hugging Face and ModelScope, are missing.",
-            "fix": "State that pricing and access stay the same and that the weights are published on Hugging Face and ModelScope (outlet:p001)."
-          },
-          {
-            "question": "notable",
-            "problem": "The headline implies screen control is a new feature.",
-            "fix": "Use 'tăng cường' (strengthen) instead of 'bổ sung' (add) (outlet:p002)."
-          }
-        ],
+        "hard_errors": [],
+        "findings": [],
         "writer_boats": [
           "codex"
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "6075456bd27f8ab20954a7de499521a27219897ee132c9606e0630bbccd9a6d2",
-        "scored_at": "2026-12-15T15:21:16.714546+00:00"
+        "prose_sha256": "4d2595890c34348a8b58cc91f45c79dd7dee8046f2573bcdae3eef517aa30bd1",
+        "scored_at": "2026-12-15T17:34:11.540612+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -257691,6 +257674,1241 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "37cf59f57b777d6b5d90",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The report centers on Wikimedia’s hardware costs; AI bot traffic is a contributing factor rather than the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9a2242d615980f022d42"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "440fecda3ab782e1f840",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "AWS promotes the case for adopting its Quick chat agents without reporting a new release or independent development.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "043089ec1dc5846895c1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9ec102d0819d0c761945",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is an engineering walkthrough using Deep Insight to explain production design choices.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5c4c4e41221a9f33c831"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ffc12d7c8745da54f3be",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The post describes Amazon’s own Bedrock AgentCore implementation and its expected operational benefits.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "bc3c1378c543e1856e62"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "22162d103fd5b520d582",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "key_points": [
+        "Joe Belfiore, cựu lãnh đạo Microsoft từng phụ trách trải nghiệm Windows Phone và Windows 10, cùng con trai Alexander mở bản beta công khai của Galileo, một ứng dụng chat AI thử nghiệm. Galileo hướng tới gom và sắp xếp hội thoại từ ChatGPT, Claude, Copilot và Gemini, thay vì thay thế các dịch vụ này.",
+        "Galileo phân loại hội thoại theo chủ đề, cho phép cắt bớt nội dung và cung cấp các mô hình Anthropic như Claude Opus 5.5.",
+        "Khi phóng viên The Verge tải tài liệu phúc lợi lên, Galileo tạo trang kiến thức so sánh quyền lợi, phí bảo hiểm, khoản khấu trừ và mức chi trả tối đa của các gói. Theo The Verge, người dùng hiện phải nhập dữ liệu từ từng ứng dụng và Galileo chưa thể liên tục lấy hội thoại mới từ các dịch vụ bên ngoài.",
+        "The Verge nhận xét Galileo, dù còn mang tính thử nghiệm, cho thấy ứng dụng chat AI có thể hữu ích hơn nếu các hãng lớn chú trọng tính dễ dùng thay vì dồn nguồn lực vào mô hình. Galileo hiện có trên Windows và Mac, kèm ứng dụng cho iOS và Android; mức sử dụng AI cơ bản có thể đủ hai đến ba tuần, còn người dùng nhiều cần khóa API riêng (mã truy cập dịch vụ AI)."
+      ],
+      "same_event_coverage_ids": [
+        "7df2bbdfedde10aa3033"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Galileo AI chat app",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Joe Belfiore",
+          "Alexander Belfiore"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cựu lãnh đạo Microsoft mở thử nghiệm Galileo, ứng dụng gom hội thoại từ bốn dịch vụ AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.85,
+        "answers": {
+          "what": 10,
+          "why": 3,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader never learns why Galileo was built.",
+            "fix": "Add that Joe Belfiore calls it a 'science project' built because he saw little innovation in AI chat apps. His example was that ChatGPT cannot multi-select and delete conversations (p006, p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The import limits are understated, and the reader does not know a fix is in progress.",
+            "fix": "Mention that each app needs a different export step, that the ChatGPT export took days, and that Joe is working on a feature to send individual conversations to Galileo (p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader misses how the app was built.",
+            "fix": "Add that the father and son, a Stanford master's student, built Galileo in less than a year using Claude Code and OpenAI's Codex (p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f3b1b54057013961d510496bdce12676acf17d5a22a9c836edb713ea157cf6bb",
+        "scored_at": "2026-12-15T17:22:48.358906+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b3d07bf9cd049978d7f9",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-15/ai-financing-frenzy-upends-20-year-stock-market-squeeze-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0c3817a7a0ab7374a3b0"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ff95f8a8cc405d74a01e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "key_points": [
+        "Public mở danh sách chờ cho Public Pro, nền tảng giao dịch tích hợp trợ lý AI có thể tìm cổ phiếu, hiển thị chỉ báo xu hướng và tạo công cụ tùy chỉnh.",
+        "Người dùng nhập yêu cầu bằng lời; trợ lý tạo một mô-đun xuất hiện trên bảng giao dịch có thể tùy chỉnh.",
+        "Trong ví dụ do Public đưa ra, người giao dịch có thể yêu cầu bảng theo dõi quyền chọn Tesla, đánh dấu khối lượng bất thường và biến động lớn của số hợp đồng còn mở. Public nói các tác tử AI (phần mềm nhận chỉ dẫn và thực hiện các bước giao dịch) trên Pro có thể theo dõi vị thế và xử lý lệnh theo chiến lược người dùng đặt ra.",
+        "Public Pro được giới thiệu là miễn phí, nhưng hiện người dùng mới có thể đăng ký chờ; ứng dụng desktop dự kiến ra mắt đầu năm 2027 và Public cũng công bố phiên bản trình duyệt."
+      ],
+      "same_event_coverage_ids": [
+        "dc3070bbbd658eacf183"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Public Pro",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Public mở danh sách chờ Public Pro, nền tảng giao dịch có AI tạo công cụ theo yêu cầu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "Readers miss the context of an industry-wide move to AI trading agents.",
+            "fix": "Add that Public already let AI agents trade for users in March, Robinhood allowed AI agents in May, and Interactive Brokers and Webull support agents through MCP (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The agents read as a new Pro feature, when the source says traders 'continue' to manage multiple agents. 'xử lý lệnh' can also be read as executing orders, while the source says 'handle instructions'.",
+            "fix": "Say traders can keep managing multiple AI agents on Pro that carry out strategies and follow instructions, for example closing SPY short put spreads at 50% of max profit (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1fb9aa6476414ad22a33ac41851958820794a763256c901d28cf682ea25bf6e4",
+        "scored_at": "2026-12-15T17:17:42.716376+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "aaad0062b6c5af23aa95",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "key_points": [
+        "NVIDIA introduced Nemotron 3.5 Decision as an open, customizable 8B model.",
+        "NVIDIA says the model is available today and is designed to choose among defined options for agent decisions."
+      ],
+      "same_event_coverage_ids": [
+        "a760c585c1990956fc77"
+      ],
+      "split_coverage_ids": [],
+      "subject": "NVIDIA Nemotron 3.5 Decision",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b0322f4778df8572a953",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "key_points": [
+        "Ash-Droid controlled an SO-101 robot arm in two reported real-world runs.",
+        "The model ran on an 8 GB Jetson Orin Nano Super without cloud processing or human steering.",
+        "The demonstrated tasks were learned in simulation without recordings of those tasks on the real arm."
+      ],
+      "same_event_coverage_ids": [
+        "e12304f4b5f9a8c06824"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Ash robot-arm demonstration",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "9f09ffaf35eea6934760",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.19018",
+      "key_points": [
+        "The paper introduces HarnessKG, a method for evolving an LLM’s external memory as a knowledge hypergraph.",
+        "Its proposed loop modifies and evaluates memory candidates, selecting changes supported by validation results."
+      ],
+      "same_event_coverage_ids": [
+        "f210c03ab1212947131f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "HarnessKG",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "df552e76c2416a2a858b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+      "key_points": [
+        "GitHub cho phép sao chép Copilot Automations sang repository khác mà người dùng có quyền ghi, hoặc gửi liên kết để người khác nhập automation vào repository của họ. Automation là quy trình ghép chỉ dẫn, điều kiện kích hoạt và công cụ được cho phép để Copilot tự chạy trên đám mây; bản cập nhật còn thêm công cụ xử lý tài liệu đính kèm issue, pull request và chuyển branch.",
+        "Theo GitHub, tính năng sao chép giúp nhóm dùng lại automation ở nhiều repository mà không phải tạo lại từ đầu. Cả cách sao chép trực tiếp lẫn nhập qua liên kết đều giữ điều kiện kích hoạt, công cụ và chỉ dẫn của automation.",
+        "GitHub nêu ví dụ: khi có issue gắn nhãn lỗi, Copilot có thể thử tái hiện lỗi và đính kèm các bước cùng bằng chứng vào issue. Với pull request sẵn sàng được review, một automation có thể thử thay đổi trong trình duyệt rồi đính kèm kết quả, kể cả video, vào pull request.",
+        "Liên kết chia sẻ chỉ lưu phiên bản automation tại lúc tạo; GitHub cho biết người dùng phải tạo liên kết mới nếu muốn chia sẻ các chỉnh sửa về sau. Theo GitHub, Copilot Automations hiện có trong repository private và internal trên mọi gói Copilot trả phí."
+      ],
+      "same_event_coverage_ids": [
+        "0e5dd5d177e19e011c6a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Copilot Automations",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub cho sao chép và chia sẻ Copilot Automations giữa các repository, thêm công cụ xử lý issue",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Readers learn that branch switching was added but not why it matters. Runs are locked to one branch by default, and the new tool allows updating one long-running pull request across runs or following naming conventions.",
+            "fix": "Explain the default branch lock and the Change branch tool's uses (outlet:p014, outlet:p015)."
+          },
+          {
+            "question": "what",
+            "problem": "Readers do not learn how to turn on the artifact feature.",
+            "fix": "Name the tools to add: Read or Write issue artifacts and Read or Write PR artifacts (outlet:p013)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4595645e627e7d13b2ccaf305ecabda74a413fcb8482ffceb4a2837642649677",
+        "scored_at": "2026-12-15T17:17:42.716443+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "be96de548a080ba93757",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+      "key_points": [
+        "GitHub giảm 30% chi phí cho các lượt Copilot Code Review tự động dùng mức Adaptive được khởi chạy từ ngày 15 đến 31/12/2026 theo giờ Thái Bình Dương; lượt đánh giá thủ công và các mức Lite, Balanced, Max không được giảm. GitHub cũng phát hành rộng rãi năm tính năng, gồm Adaptive, Max và Secret Protection AI Scan.",
+        "GitHub nêu rằng một số pull request (đề nghị gộp thay đổi code) có rủi ro cao hơn, chẳng hạn thay đổi logic xác thực hoặc thư viện dùng chung; Adaptive xem xét độ phức tạp và rủi ro của từng pull request rồi chọn Lite, Balanced hoặc Max. Mức được chọn không vượt giới hạn mà doanh nghiệp, tổ chức hoặc kho mã đã đặt.",
+        "Ưu đãi giảm 30% chi phí cho lượt đánh giá tự động dùng Adaptive trong thời gian khuyến mãi vẫn áp dụng dù chế độ tự động được bật từ trước; người dùng có thể nhận ưu đãi bằng cách bật đánh giá tự động và chọn mức Adaptive.",
+        "Từ ngày 14/1/2027, GitHub sẽ đổi mức đánh giá mặc định từ Balanced sang Adaptive khi không có mức nào khác được chọn hoặc lưu trong cài đặt; Adaptive có thể chọn Max nếu giới hạn cho phép, làm tăng lượng AI credits so với Lite hoặc Balanced."
+      ],
+      "same_event_coverage_ids": [
+        "d4c23ebc1b833d22842d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub Copilot code review",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub giảm 30% chi phí đánh giá code tự động bằng Adaptive đến hết ngày 31/12/2026 theo giờ Thái Bình Dương",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.8,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 4,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Readers get no sense of cost, even though the main changes are about AI credits.",
+            "fix": "Add the average costs per review: about $0.25 at Lite, $1.50 at Balanced and $10 at Max. Note that each extra review, including automatic re-reviews of new pushes, uses credits again (outlet:p014, outlet:p015)."
+          },
+          {
+            "question": "what",
+            "problem": "A billing warning is missing. Settings saved during the preview now apply even in organizations that had preview features turned off, so reviews there may use more credits.",
+            "fix": "State this caveat (outlet:p003)."
+          },
+          {
+            "question": "why",
+            "problem": "The examples of riskier pull requests (authentication logic, shared libraries) are presented as Adaptive's rationale. The source gives them as the reason for Max.",
+            "fix": "Tie those examples to Max, which runs independent passes across models from different providers and reconciles their findings (outlet:p013). Keep Adaptive's description to choosing a level by complexity and risk (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Readers are not told how to avoid the new default.",
+            "fix": "Add that to keep Balanced, users choose it as their review effort level in settings (outlet:p012)."
+          },
+          {
+            "question": "what",
+            "problem": "Two of the five generally available features are never described: dependency vulnerability scanning and license compliance. Readers also don't learn that the scans are off by default.",
+            "fix": "Briefly describe the dependency vulnerability and license checks, note that they add to a review's credit use, and say that they and Secret Protection AI Scan are off by default (outlet:p021, outlet:p022-p029)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "49985524f58cd6eec2e99b4068d5de34d10722e744d91790cdd17bbc7bb8375d",
+        "scored_at": "2026-12-15T17:17:42.716498+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b58448829951b8f2d289",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
+      "key_points": [
+        "GitHub mở quyền truy cập tệp, terminal và kết nối Tailscale cho phiên Copilot chạy trong môi trường trên đám mây; tính năng chuyển tiếp cổng được triển khai theo từng đợt trong tháng 12 cho mọi gói Copilot. Người dùng có thể xem, tải tệp lên và tải kết quả xuống qua trình duyệt tệp, hoặc chạy lệnh trong đúng môi trường nơi Copilot đang làm việc.",
+        "Theo GitHub, các khả năng này tăng khả năng quan sát và kiểm soát phiên agent (tác nhân AI thực hiện công việc) tương tự khi làm việc tại máy. Chẳng hạn, người dùng có thể tự chạy một lệnh kiểm tra, xem kết quả rồi dựa vào đó hướng dẫn bước tiếp theo của Copilot.",
+        "Với chuyển tiếp cổng, người dùng nhận URL để mở ứng dụng đang chạy trong môi trường Copilot; chỉ chính người đó có thể mở URL riêng tư sau khi đăng nhập tài khoản GitHub của mình. Để kết nối phiên Copilot với mạng Tailscale cho việc truy cập tài nguyên nội bộ như kho gói riêng, GitHub hướng dẫn thêm Agents secret mang tên COPILOT_TAILSCALE_AUTH_KEY ở cấp kho mã hoặc tổ chức.",
+        "Theo GitHub, chuyển tiếp cổng cho phép người dùng thử thay đổi và phản hồi cho Copilot mà không cần đưa ứng dụng lên môi trường staging hoặc lấy code về máy. Với kết nối Tailscale, GitHub cho biết người dùng có thể giới hạn tài nguyên mạng mà phiên Copilot được truy cập bằng Tailscale grants."
+      ],
+      "same_event_coverage_ids": [
+        "134c859412b158f98150"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub Copilot cloud sandboxes",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub cho kiểm tra ứng dụng ngay trong phiên Copilot trên đám mây; chuyển tiếp cổng triển khai theo đợt",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.65,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told that file access, terminal and Tailscale are generally available now, as opposed to rolling out.",
+            "fix": "State that these capabilities are now generally available, while port forwarding rolls out in phases in December (p003, p017)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not know where the features can be used.",
+            "fix": "Add that the file browser works in the GitHub Copilot App, VS Code and github.com, and that port forwarding also works on GitHub Mobile (p006, p016)."
+          },
+          {
+            "question": "meaning",
+            "problem": "One practical benefit is missing.",
+            "fix": "Add that users can investigate a failure without recreating the environment on their own machine (p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "7f5cc74e041d44e4bd73dd2a0b8e0552fe3787d95736f31d57e49436bc82f084",
+        "scored_at": "2026-12-15T17:22:48.359102+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2aa1022d397e81ced38c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2f0c50587ce3bde27f37"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub Copilot Agent Merge",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "09c845ef38de5e08e8bf",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "key_points": [
+        "GitHub cho biết người dùng hiện có thể yêu cầu Copilot chạy, thử và gỡ lỗi ứng dụng trong phiên đám mây mà không cần thiết lập ứng dụng trên máy của mình.",
+        "Với computer use (điều khiển giao diện máy tính), Copilot tương tác trực tiếp với ứng dụng desktop và trình duyệt cài sẵn trong môi trường đám mây của nó.",
+        "Copilot có thể tương tác với ứng dụng desktop và trình duyệt cài sẵn trong môi trường đám mây. Theo GitHub, tính năng này có trên các giao diện hỗ trợ phiên đám mây, gồm Visual Studio Code, github.com và GitHub Mobile.",
+        "Theo GitHub, người dùng có thể xem ảnh chụp màn hình và video các thao tác của Copilot trong môi trường đám mây để kiểm tra thay đổi trông ra sao và hoạt động thế nào."
+      ],
+      "same_event_coverage_ids": [
+        "b0509b5e6087539f933c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub Copilot computer use",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub Copilot có thể dùng ứng dụng desktop và trình duyệt trong phiên đám mây để chạy, thử, gỡ lỗi ứng dụng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The GitHub Copilot app is missing from the list of supported surfaces.",
+            "fix": "Add the GitHub Copilot app to the list (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Vietnamese frames the screenshots and videos as something users view, but the source says Copilot can share them.",
+            "fix": "Say that Copilot can share screenshots and videos of its interactions so users can review the changes (p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "13ad4c3dcceb6f46e1e8ecd64e571fcdf553815890b27f66c3f71e29ba604276",
+        "scored_at": "2026-12-15T17:17:42.716601+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "dd38b10166dee9263412",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/irregular-triples-valuation-to-1-5-billion-in-fundraising",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c6a9e70cc4c0084555e1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3ac56b58e80374255242",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2611b33f10dcce1f0f16"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c72ae576085516fbf8df",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A personal Ask HN question and discussion, without substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50906074",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b65efff73435b4e3ad02"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "494ff3fa69b1c0af8061",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b851f06a5195bce34131"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Perplexity Agent API browser",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "a83e276b86e03943633c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0348aeae431dbd5068e1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "RAD-TFM tabular foundation model research",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "8ab900543df3dcc01ff4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "key_points": [
+        "Nghiên cứu của Google, Google DeepMind và MIT FutureTech cho thấy gần bốn phần năm nhà khoa học dùng AI nói họ tiết kiệm thời gian, trung bình tám giờ mỗi tuần. Nghiên cứu khảo sát hơn 1.600 nhà khoa học đang hoạt động trên toàn cầu và phân tích hơn một triệu lượt tương tác Gemini về khoa học đã khử định danh.",
+        "Theo Google, trước nghiên cứu này vẫn còn ít dữ liệu về cách các nhà nghiên cứu thực sự sử dụng AI, dù tác động của công nghệ đối với khoa học thu hút cả kỳ vọng lẫn lo ngại.",
+        "Google cho biết gần 12% quy trình khoa học trên Google Antigravity nhắc đến công cụ chuyên ngành, trong đó có AlphaFold 2, AlphaFold 3 và AlphaGenome trong khoa học sự sống. Theo Google, đây là dấu hiệu ban đầu cho thấy một số người dùng trợ lý AI đa dụng để vận hành công cụ chuyên môn.",
+        "Google nhấn mạnh ý tưởng do AI tạo ra chỉ có giá trị khi được kiểm chứng ngoài thực tế; trong khảo sát, 36% nhà khoa học nói nút thắt chính của họ đã chuyển sang thí nghiệm, kiểm chứng và viết bài. Theo khảo sát, 50% nhà khoa học được hỏi dành hơn một phần tư thời gian tiết kiệm được để kiểm tra kết quả AI, cho thấy việc kiểm chứng vẫn chiếm thời gian đáng kể."
+      ],
+      "same_event_coverage_ids": [
+        "b7abbc43b2b780779557"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI use in scientific research",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Khảo sát của Google: Gần 4/5 nhà khoa học dùng AI nói tiết kiệm thời gian, nhưng kiểm chứng vẫn là nút thắt",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "google",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.75,
+        "answers": {
+          "what": 7,
+          "why": 10,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "nhưng kiểm chứng vẫn là nút thắt",
+            "explanation": "p014 says 36% of scientists say their main bottleneck has shifted downstream to physical experiments, validation and writing. The headline turns a minority finding into a general one and says verification 'still' is the bottleneck, where the source describes a shift."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The headline overstates: it presents verification as the general bottleneck and says it 'still' is.",
+            "fix": "Attribute it to the 36% who say their main bottleneck has shifted downstream to experiments, validation and writing (p014)."
+          },
+          {
+            "question": "what",
+            "problem": "The source's central claim is missing: two-thirds say they can now pursue questions they once thought impractical or impossible.",
+            "fix": "Add the two-thirds figure (p006) and, if there is room, the 94% subfield reach (p011)."
+          },
+          {
+            "question": "meaning",
+            "problem": "What scientists want changed is missing.",
+            "fix": "Add that they prioritize better benchmarks and auditing tools, AI evaluation training and peer-review reform ahead of open datasets and more compute (p015)."
+          },
+          {
+            "question": "notable",
+            "problem": "'Trợ lý AI đa dụng' blurs the source's 'general-purpose orchestrator agents'.",
+            "fix": "Use 'agent điều phối đa dụng' (a general-purpose orchestrator agent) to match p009."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ec35e86325cb01d4cd00257f549fe65c5c3a468f2327e6fc3dcbe050ef6c3642",
+        "scored_at": "2026-12-15T17:17:42.716650+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d917a33fd07a5057f524",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-15/ai-s-weaker-players-face-default-risk-pgim-s-peters-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "85c8285d98efef14b11b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6dee9d87e9d020e01e48",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://go.dev/blog/llm-era",
+      "key_points": [
+        "Dự án Go yêu cầu người đóng góp tự rà soát và hiểu đầy đủ mã, tài liệu hoặc báo lỗi trước khi gửi cho người duy trì xem xét. Theo Go, số đề xuất thay đổi mã trong ba tháng qua đã hơn gấp đôi cùng kỳ năm trước.",
+        "Go cho biết lượng đóng góp do mô hình ngôn ngữ lớn tạo ra đang làm tăng việc rà soát của người duy trì, những người còn phải giữ mã nhất quán và bảo trì lâu dài. Theo dự án, các đóng góp qua GitHub PR hoặc từ người chưa có thay đổi nào được chấp nhận trong sáu tháng trước đã tăng gấp ba, nhưng tỷ lệ được chấp nhận giảm còn 30%.",
+        "Người gửi phải giải thích được từng dòng mã thay đổi, nêu rõ tác động của lỗi được báo và đặt bản tóm tắt ngắn ở đầu phần mô tả đề xuất. Go cũng quy định công cụ AI không được ghi là đồng tác giả; người duy trì có thể đóng đóng góp không đạt yêu cầu mà không xem xét.",
+        "Go đặt trách nhiệm về đóng góp ở con người, kể cả khi họ dùng AI để tạo mã. Dự án cho rằng việc con người rà soát vẫn cần thiết vì Go có thể được dùng để xây dựng phần mềm đòi hỏi tiêu chuẩn chất lượng nghiêm ngặt."
+      ],
+      "same_event_coverage_ids": [
+        "bd98f46717f0e84e021a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "LLM-generated contributions to the Go project",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Go yêu cầu người đóng góp hiểu rõ mã gửi lên khi lượng đề xuất tăng mạnh trong kỷ nguyên AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://go.dev/blog/llm-era"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.5,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that a user who repeatedly violates the policy may be banned from contributing.",
+            "fix": "Add that repeat violators may be banned from contributing (p024)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The project's stated goal is missing. Go hopes the explicit expectations will cut needless work and raise the quality of contributions that use LLMs.",
+            "fix": "Add one sentence on the stated hope, from p027."
+          },
+          {
+            "question": "why",
+            "problem": "The text omits Go's argument that LLMs lack the judgment to keep code simple, readable and maintainable, and that this erosion is nearly impossible to reverse once it spreads through a large codebase.",
+            "fix": "Add this reason for human review (p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text says the landing rate fell to 30% but not that it halved. It also leaves out that the growth in total CLs is accelerating.",
+            "fix": "Say the landing rate halved to 30% and that the rate of growth is accelerating (p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The summary rule drops the detail that the summary should preferably be written by hand. It also drops why: the rule is a backstop, because it is hard to write a coherent description without understanding the change.",
+            "fix": "Say the CL summary should preferably be handwritten, and explain its role as a backstop (p022-p023)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2d4fe8a30bae483dc6d574f56a632ff189d0e61881c4bc64335be5561eabda32",
+        "scored_at": "2026-12-15T17:17:42.716706+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e38002fb6dd70dc82c33",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
+      "key_points": [
+        "Apple hoãn phát hành rộng rãi Live Rewind và Siri Recap trên Apple Watch, hai tính năng có thể nghe âm thanh xung quanh để tạo bản chép lời hoặc tóm tắt bằng AI. Apple chưa công bố ngày phát hành mới và cho biết cả hai vẫn có trong các bản thử nghiệm dành cho nhà phát triển và công chúng.",
+        "Tác giả bài viết trên 404 Media cho rằng phản ứng về quyền riêng tư là lý do Apple hoãn phát hành, sau khi bài thử nghiệm của họ thu được cuộc trò chuyện của người khác. Apple nói hãng đang tiếp tục hoàn thiện hai tính năng và xử lý phản hồi từ khách hàng cùng cộng đồng.",
+        "Trong thử nghiệm của phóng viên 404 Media tại một quán cà phê, Siri Recap ghi vào bản tóm tắt cả chuyện nghỉ lễ và thông tin gia đình của những người không trò chuyện với người đeo đồng hồ. Theo phóng viên, Siri Recap không có tín hiệu hình ảnh hoặc âm thanh báo cho những người xung quanh biết việc ghi lại; Live Rewind có tiếng báo ngắn nhưng khó nghe trong quán đông.",
+        "404 Media nhận xét vụ hoãn phát hành cho thấy vấn đề quyền riêng tư của thiết bị AI đeo trên người có thể ảnh hưởng cả những người ở gần người sử dụng. Phạm vi quyết định hiện là phát hành rộng rãi: theo Apple, hai tính năng vẫn tiếp tục ở bản thử nghiệm."
+      ],
+      "same_event_coverage_ids": [
+        "5fc4d085dc5b43d2ac00"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Apple Watch Live Rewind and Siri Recap",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Apple hoãn phát hành rộng rãi hai tính năng nghe trên Watch sau tranh cãi về quyền riêng tư",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "404-media",
+          "url": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.85,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses 404 Media's main conclusion: the delay is a privacy misstep for a company that has positioned itself as privacy-first while entering AI wearables.",
+            "fix": "State that 404 Media calls this a privacy misstep for Apple, long marketed as privacy-first, as it enters the controversial AI wearables market where backlash has been fierce (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The pressure behind the backlash is missing: at least one state Attorney General was actively reviewing the features after the coverage.",
+            "fix": "Add that the reporter contacted state AGs and that at least one was reviewing the features before Apple delayed them (outlet:p002, outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "'Thông tin gia đình' is vague, and the chime is described only as hard to hear in a busy café.",
+            "fix": "Name the captured details: the city where a person's girlfriend's family lived and a group of friends' drunken exploits. Say the Live Rewind chime is often inaudible even to the person the wearer is speaking with (outlet:p006)."
+          },
+          {
+            "question": "what",
+            "problem": "The constant listening and the 15-second transcript window are not conveyed.",
+            "fix": "Say the features can listen continuously, and that Live Rewind transcribes the last 15 seconds verbatim when the wearer double-taps (outlet:p001, outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "500b614b8165d6c91483ea5b50f5813bbe7bed8000f465c307562b0e99c4139a",
+        "scored_at": "2026-12-15T17:17:42.716757+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3ab3767b19a24c0f5e04",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
+      "key_points": [
+        "Theo hai người am hiểu sự việc được SCMP dẫn lời, Nvidia đã dừng giao ít nhất bốn mẫu chip AI cho khách hàng Trung Quốc trong lúc Washington tăng rà soát việc hãng tuân thủ quy định xuất khẩu.",
+        "Các chip bị tạm dừng giao chủ yếu dùng để chạy mô hình AI đã huấn luyện và tạo câu trả lời cho yêu cầu của người dùng.",
+        "Các nguồn tin nêu bốn mẫu L20, RTX Pro 5000, RTX Pro 5500 và RTX Pro 6000D. Chưa rõ việc dừng giao hàng kéo dài bao lâu hoặc có ảnh hưởng mọi khách hàng tại Trung Quốc hay không.",
+        "SCMP đánh giá diễn biến được hai nguồn tin thuật lại là bước lùi lớn trong hoạt động của Nvidia tại Trung Quốc, nhưng phạm vi khách hàng bị ảnh hưởng vẫn chưa rõ. TechCrunch lưu ý rằng theo quy định kiểm soát xuất khẩu hiện hành của Mỹ, Nvidia về mặt kỹ thuật vẫn được phép bán những chip này."
+      ],
+      "same_event_coverage_ids": [
+        "a64668108ab6479b0ada",
+        "af454f0e9c98f3be33ca"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia AI chip shipments to China",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "region_locked:China",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo hai nguồn tin, Nvidia dừng giao ít nhất bốn mẫu chip AI cho khách Trung Quốc giữa lúc Mỹ tăng rà soát",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.85,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that Nvidia has not confirmed the report, which matters because it rests on anonymous sources.",
+            "fix": "Add that Nvidia did not immediately respond to a request for comment and that Reuters first reported the freeze (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d0c9e76bdd72568baeb4f9b7b3ff35577906c4c7a7343fccd459c3cb52b75d17",
+        "scored_at": "2026-12-15T17:17:42.716793+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b8d15c129b8995d54fb4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://huggingface.co/blog/phonon-small",
+      "key_points": [
+        "Gradium open-sourced three smaller English Phonon text-to-speech models.",
+        "Gradium reports a 1.83% word error rate for Phonon 13M on its hard-sentence test, compared with 2.08% for the earlier 31M model."
+      ],
+      "same_event_coverage_ids": [
+        "e6171b973d4052be53b7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Gradium Phonon",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
     }
   ]
 }
