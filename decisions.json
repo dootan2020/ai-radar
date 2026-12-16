@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T01:16:42.329260+00:00",
-  "input_generated_at": "2026-12-16T00:46:14Z",
+  "generated_at": "2026-12-16T03:22:09.486273+00:00",
+  "input_generated_at": "2026-12-16T02:46:47Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -260825,10 +260825,10 @@
       "use_original_title": false,
       "source_url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
       "key_points": [
-        "Anthropic chuyển Claude Science từ ứng dụng riêng vào Claude trên web và máy tính, mang theo các chức năng cốt lõi như tìm cơ sở dữ liệu khoa học, chạy phân tích dài và tạo biểu đồ kèm mã tạo ra chúng.",
-        "Trên gói Team và Enterprise, người dùng có thể chia sẻ công việc để đồng nghiệp tiếp tục, rồi kiểm tra tiến độ phân tích từ máy tính khác hoặc ứng dụng Claude trên điện thoại.",
-        "Người dùng chuyển dự án, cuộc trò chuyện, tệp và bộ nhớ dự án cũ tại trang chuyển dữ liệu trên chính máy đã dùng ứng dụng Claude Science; Anthropic cho biết công việc được lưu trên máy hoặc máy chủ đó nên hãng không thể tự chuyển. Trong một trường hợp xử lý mẫu kiểm soát chất lượng hóa học, Claude Science cho kết quả độ tinh khiết 96,4%, so với 96,33% từ quy trình xử lý của phòng thí nghiệm.",
-        "Theo Anthropic, quyền truy cập ứng dụng riêng kéo dài đến ngày 16/12/2026 với gói Pro, Max, Ultra và Team, và đến ngày 8/1/2027 với gói Enterprise. Claude Science vẫn ở giai đoạn beta, được bao gồm trong các gói trả phí và không thay đổi giá, theo Anthropic."
+        "Anthropic chuyển Claude Science từ ứng dụng riêng vào Claude trên web và máy tính, mang theo các tính năng tìm tài liệu khoa học, chạy phân tích dài và tạo biểu đồ kèm mã nguồn. Ứng dụng riêng còn truy cập được đến ngày 16/12/2026 với gói Pro, Max, Ultra và Team, và đến ngày 8/1/2027 với gói Enterprise.",
+        "Theo Anthropic, việc chuyển vào Claude giúp Claude Science dễ dùng hơn: người dùng không cần cài phần mềm riêng và có thể theo dõi phân tích đang chạy từ máy khác hoặc ứng dụng Claude trên điện thoại. Người dùng gói Team và Enterprise còn có thể chia sẻ công việc để đồng nghiệp tiếp tục thực hiện.",
+        "Người dùng phải tự chuyển dự án, cuộc trò chuyện, tệp và bộ nhớ dự án tại claude.ai/move-claude-science trên chính máy đã dùng ứng dụng riêng; với gói Team và Enterprise, quản trị viên có thể cần cho phép việc chuyển trước. Anthropic nêu một trường hợp trong hóa học: Claude Science xử lý mẫu kiểm soát chất lượng trong chưa đầy 25 phút và đo độ tinh khiết 96,4%, so với kết quả 96,33% của phòng thí nghiệm.",
+        "Anthropic cho biết công việc cũ không bị xóa khi ứng dụng riêng hết hạn truy cập, nhưng dữ liệu nằm trên máy tính hoặc máy chủ đã cài ứng dụng nên hãng không thể tự chuyển vào tài khoản Claude. Claude Science hiện vẫn ở giai đoạn beta, được bao gồm trong các gói trả phí và không thay đổi giá."
       ],
       "same_event_coverage_ids": [
         "cc9aecc8318849970748"
@@ -260842,7 +260842,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic chuyển Claude Science vào Claude; ứng dụng riêng dừng truy cập từ tháng 12 theo từng gói",
+      "editorial_headline_vi": "Claude Science vào Claude; ứng dụng riêng hết hạn truy cập theo gói, công việc cũ không bị xóa",
       "summary_sources": [
         {
           "id": "outlet",
@@ -260855,35 +260855,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.85,
+        "value": 8.6,
         "answers": {
           "what": 9,
-          "why": 7,
+          "why": 10,
           "notable": 7,
-          "meaning": 8
+          "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "Trên gói Team và Enterprise, người dùng có thể chia sẻ công việc để đồng nghiệp tiếp tục, rồi kiểm tra tiến độ phân tích từ máy tính khác hoặc ứng dụng Claude trên điện thoại.",
-            "explanation": "p002 limits only sharing to Team and Enterprise. Checking long-running analyses from another computer or the mobile app is a general benefit, not a Team/Enterprise one."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader is not told the stated purpose (easier to use, no separate software), and remote checking reads as Team/Enterprise-only.",
-            "fix": "Split the sentence. Per p002, sharing is Team/Enterprise only; no install and remote checking apply to everyone."
-          },
-          {
             "question": "meaning",
-            "problem": "The reader may fear losing work and does not know that lab machines must be reconnected.",
-            "fix": "Add that app work is not deleted (p009), that clusters must be set up again (p012), and that Team/Enterprise admins may need to allow the move (p011)."
+            "problem": "Readers who connected lab machines or clusters are not told they must set them up again after moving.",
+            "fix": "Add that connected lab machines or clusters need to be reconfigured (outlet:p012)."
           },
           {
             "question": "notable",
-            "problem": "Only one use case is given, without its time figure.",
-            "fix": "Add 'under 25 minutes' (p005) and the full-sky UV map in days versus weeks (p004) or the nine-loop record (p006)."
+            "problem": "Only one of the three field results is given, so the reader misses the record nine-loop physics result and the days-instead-of-weeks astrophysics map.",
+            "fix": "Briefly add the physics result (a nine-loop amplitude, one past the record, verified by a physicist; outlet:p006) or the full-sky UV map (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "'tìm tài liệu khoa học' blurs 'search scientific databases', and GPU jobs on the user's own clusters are dropped.",
+            "fix": "Say it searches scientific databases and runs long analyses and GPU jobs on the user's own computing clusters (outlet:p001)."
           }
         ],
         "writer_boats": [
@@ -260891,8 +260885,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "3136260dbf20acf65e3ede311e18ee44b3f70e4a2aa7dace54137afc1ad6b421",
-        "scored_at": "2026-12-15T21:11:52.757011+00:00"
+        "prose_sha256": "2d10e2bd78ca1167b20955e9a656a0bb7801fe1b6e8f07ae88980d7101aa2b7a",
+        "scored_at": "2026-12-16T03:18:28.395842+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -260915,10 +260909,10 @@
       "use_original_title": true,
       "source_url": "https://www.dronewatch.eu/ukraine-uses-ai-powered-interceptor-drone-to-intercept-jet-powered-geran-5/",
       "key_points": [
-        "Ukraine thông báo lần đầu một drone dẫn đường bằng AI phá hủy trực diện Geran-5 chạy phản lực của Nga; Bộ Quốc phòng nước này công bố vụ việc ngày 8/12 và Brave1 nêu tính đầu tiên của vụ đánh chặn.",
-        "Theo Dronewatch, tiếp cận từ hướng đối diện giúp drone đánh chặn khỏi phải đuổi kịp mục tiêu; Brave1 cho biết cách đuổi từ phía sau có thể đòi hỏi drone nhanh hơn mục tiêu ít nhất 20%.",
-        "Theo cơ quan quốc phòng Ukraine, hệ thống tự phát hiện, theo dõi mục tiêu, dự đoán điểm gặp, tính đường bay và chỉnh hướng cuối; giai đoạn cuối còn sử dụng ảnh nhiệt. Bộ Quốc phòng Ukraine cho biết hai nhóm đang phát triển giải pháp AI cho đánh chặn trực diện, còn bảy nhà sản xuất phát triển công nghệ dẫn đường giai đoạn cuối cho mục tiêu bay nhanh.",
-        "Dronewatch đánh giá vụ đánh chặn cho thấy khả năng của công nghệ hỗ trợ bằng AI, nhưng một lần thành công chưa chứng minh hệ thống sẵn sàng triển khai rộng. Theo bài viết, độ tin cậy, hiệu quả trong môi trường tác chiến điện tử và khả năng tăng sản lượng vẫn cần được xem xét."
+        "Bộ Quốc phòng Ukraine thông báo một drone đánh chặn dùng AI đã phá hủy drone tấn công Geran-5 chạy phản lực của Nga trong cuộc đối đầu trực diện. Thông báo được đưa ra ngày 8/12; hệ thống dùng trong vụ đánh chặn do công ty Perennial Autonomy phát triển.",
+        "Theo Brave1, đuổi mục tiêu từ phía sau có thể đòi hỏi drone đánh chặn nhanh hơn ít nhất 20%, còn tốc độ tiếp cận khi bay đối đầu khiến việc điều khiển thủ công gần như bất khả thi.",
+        "Theo cơ quan quốc phòng Ukraine, hệ thống có thể tự phát hiện, bám mục tiêu, dự đoán điểm gặp, tính đường bay và chỉnh hướng cuối; giai đoạn cuối còn sử dụng ảnh nhiệt. Bộ Quốc phòng Ukraine cho biết hai nhóm đang phát triển giải pháp AI đánh chặn trực diện, còn bảy nhà sản xuất phát triển công nghệ dẫn đường giai đoạn cuối cho mục tiêu bay nhanh.",
+        "Theo tác giả bài viết, nếu mở rộng được cách đánh chặn này sang mục tiêu chạy phản lực, drone tương đối rẻ có thể đóng vai trò lớn hơn trong mạng phòng không Ukraine; với drone chậm hơn, chúng đã là một lựa chọn thay tên lửa phòng không thông thường. Tác giả lưu ý một vụ đánh chặn thành công chưa chứng minh công nghệ sẵn sàng triển khai rộng: độ tin cậy, hiệu quả trong môi trường tác chiến điện tử và khả năng tăng sản lượng vẫn cần được xem xét."
       ],
       "same_event_coverage_ids": [
         "705473d4d53e72d89346"
@@ -260932,7 +260926,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Ukraine thông báo lần đầu dùng drone dẫn đường bằng AI đánh chặn trực diện Geran-5 chạy phản lực",
+      "editorial_headline_vi": "Ukraine thông báo drone AI của Perennial Autonomy lần đầu đánh chặn trực diện Geran-5 chạy phản lực",
       "summary_sources": [
         {
           "id": "outlet",
@@ -260945,45 +260939,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.4,
+        "value": 8.95,
         "answers": {
-          "what": 7,
-          "why": 6,
+          "what": 9,
+          "why": 8,
           "notable": 9,
-          "meaning": 7
+          "meaning": 10
         },
-        "hard_errors": [
-          {
-            "kind": "name",
-            "summary_text": "Theo Dronewatch",
-            "explanation": "The supplied source never names Dronewatch. The publisher is listed as hacker-news, and the head-on and 20% points are credited to Brave1 (outlet:p003-p004)."
-          },
-          {
-            "kind": "name",
-            "summary_text": "Dronewatch đánh giá vụ đánh chặn cho thấy khả năng của công nghệ hỗ trợ bằng AI",
-            "explanation": "The caveat is the article's own assessment (outlet:p021). The supplied source does not credit it to any outlet named Dronewatch."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader never learns who built the interceptor.",
-            "fix": "Name Perennial Autonomy, the US-Ukrainian company that developed the system (outlet:p001, p013)."
-          },
-          {
             "question": "why",
-            "problem": "The reader is not told why AI is needed: at head-on closing speeds, a human pilot cannot make corrections in time.",
-            "fix": "Add Brave1's statement that manual head-on interception is virtually impossible at these speeds (outlet:p004, p009)."
+            "problem": "The reader is not told why this matters now: Russia is increasingly deploying faster jet-powered Shahed variants that cheap FPV interceptors struggle against.",
+            "fix": "Add that context from outlet:p019."
           },
           {
-            "question": "why",
-            "problem": "The attribution names an outlet, Dronewatch, that the supplied source does not mention.",
-            "fix": "Credit the 20% figure to Brave1 and the caveat to the article itself, without naming Dronewatch (outlet:p003, p021)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader misses what the result could change.",
-            "fix": "Add that it could extend cheap interceptor drones, already an alternative to missiles against slower drones, to the faster jet-powered Shaheds Russia increasingly uses (outlet:p019-p020)."
+            "question": "notable",
+            "problem": "The reader may assume the interceptor's specifications are known.",
+            "fix": "Note that Perennial Autonomy has not disclosed which interceptor configuration was used or the system's technical specifications (outlet:p015)."
           }
         ],
         "writer_boats": [
@@ -260991,8 +260964,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "a92f91bc3e276216fb79d0cba019b4dd8e65b2901f128d3b091df05656e2313c",
-        "scored_at": "2026-12-15T23:26:40.398401+00:00"
+        "prose_sha256": "230db9e6beb1644cb1c68cf18b466b364fe67a055640b7688d26475491f2735b",
+        "scored_at": "2026-12-16T03:18:28.395907+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -261318,10 +261291,10 @@
       "use_original_title": false,
       "source_url": "https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/",
       "key_points": [
-        "Tại phiên điều trần Thượng viện, các nhà quản lý liên bang Mỹ trấn an người dân về an toàn tiền trong ngân hàng trước lo ngại AI được dùng để xâm nhập tài khoản; theo FedScoop, họ ít nêu chi tiết biện pháp phòng thủ mạng.",
-        "Jonathan Gould, người đứng đầu Văn phòng Kiểm soát Tiền tệ (OCC), nói ngân hàng thuộc những lĩnh vực được bảo vệ chặt nhất và có công cụ chống trả, dù các cuộc tấn công ngày càng tinh vi.",
-        "Fed và OCC đã tạm dừng kiểm tra an ninh mạng tháng 5 sau khi Anthropic giới thiệu mô hình Mythos, cho ngân hàng thời gian củng cố phòng thủ và vá lỗ hổng; Phó chủ tịch Fed phụ trách giám sát Michelle Bowman xác nhận việc kiểm tra đã nối lại. Gould nói OCC đang xử lý gần một chục hạng mục liên quan đến kiểm tra an ninh mạng, nhưng từ chối công bố chi tiết lúc này.",
-        "Lãnh đạo FDIC không cho biết đã đặt hạn chuyển sang mật mã hậu lượng tử hay chưa; Thượng nghị sĩ Mark Warner không hài lòng với câu trả lời của các quan chức và nói quá trình này phải nhanh hơn nhiều."
+        "Tại phiên điều trần Thượng viện Mỹ, các nhà quản lý trấn an về an toàn tiền gửi trước lo ngại AI hỗ trợ xâm nhập tài khoản ngân hàng, nhưng theo FedScoop, họ ít nói rõ biện pháp phòng thủ cụ thể. Jonathan Gould, lãnh đạo OCC, nói các cuộc tấn công đang tinh vi hơn.",
+        "Theo FedScoop, Fed và OCC từng tạm dừng kiểm tra an ninh mạng ngân hàng sau khi Anthropic giới thiệu mô hình Mythos, để các ngân hàng củng cố phòng thủ và vá lỗ hổng.",
+        "Michelle Bowman, Phó chủ tịch Fed phụ trách giám sát, xác nhận các cuộc kiểm tra đã được nối lại, đồng thời lưu ý các mối đe dọa mạng vẫn thay đổi nhanh. Gould nói OCC đang xử lý gần một chục hạng mục liên quan đến kiểm tra an ninh mạng, trong đó có đẩy nhanh trao đổi thông tin, vá lỗi và khắc phục sự cố, nhưng chưa công bố chi tiết.",
+        "Thượng nghị sĩ Mark Warner không hài lòng với câu trả lời về mật mã hậu lượng tử và nói quá trình chuyển đổi phải nhanh hơn."
       ],
       "same_event_coverage_ids": [
         "81efa03898cb5cd7acea"
@@ -261340,7 +261313,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Quan chức Mỹ trấn an về an ninh ngân hàng trước tấn công bằng AI, nhưng ít công bố biện pháp cụ thể",
+      "editorial_headline_vi": "Mỹ trấn an về an ninh ngân hàng, xác nhận đã nối lại kiểm tra sau khi mô hình Mythos xuất hiện",
       "summary_sources": [
         {
           "id": "outlet",
@@ -261353,29 +261326,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.95,
+        "value": 7.6,
         "answers": {
-          "what": 10,
-          "why": 10,
-          "notable": 8,
-          "meaning": 7
+          "what": 8,
+          "why": 6,
+          "notable": 9,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn what Gould expects next.",
-            "fix": "Add Gould's statement that over 2027 the OCC will have unprecedented visibility into examiner deployment and a new technology framework (p020)."
-          },
-          {
-            "question": "notable",
-            "problem": "Concrete admissions that show the scale of the risk are missing.",
-            "fix": "Mention Gould's remark that banks are remediating a half century of software bugs at an accelerated pace (p018) and his claim that the reported 30% staff cut has not affected exams (p019)."
+            "question": "why",
+            "problem": "Readers get no basis for the regulators' reassurance; Gould is quoted only on attacks becoming more sophisticated.",
+            "fix": "Add Gould's statements that banking is one of the most fortified sectors, under attack for decades, and that banks have tools to fight back (outlet:p003, p004)."
           },
           {
             "question": "meaning",
-            "problem": "Warner also asked for a timeline and whether regulators need more tools from Congress. The reader only gets 'must go faster'.",
-            "fix": "Add Warner's request for a timeline and for any added tools needed from Congress (p016)."
+            "problem": "Warner's complaint lacks context: readers do not learn he asked for a timeline and whether regulators need more tools from Congress.",
+            "fix": "Add that Warner asked Bowman for a timeline and whether more tools from Congress are needed, after Hill and Bowman gave no deadline (outlet:p013, p016)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Material points about capacity are missing: the reported 30% OCC staff cut, Gould's claim that exams are unaffected, and banks remediating half a century of software bugs.",
+            "fix": "Add the reported 30% workforce cut and Gould's assurance on exams (outlet:p019), and his remark on banks fixing 50 years of bugs at an accelerated pace (outlet:p018)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline credits the reassurance to 'Mỹ' generally rather than to bank regulators at a Senate hearing.",
+            "fix": "Name the actors in the headline, for example US bank regulators (OCC, Fed) at a Senate hearing (outlet:p001, p002)."
           }
         ],
         "writer_boats": [
@@ -261383,8 +261361,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "d23edca7fe3db85db1022e16ad804b0a5dc93759969d39b6efb335ab32935622",
-        "scored_at": "2026-12-16T01:14:31.339129+00:00"
+        "prose_sha256": "916bb71747da7d1deec2f02b9356c447e094ce855642be5b3661dd7d7ba23f0f",
+        "scored_at": "2026-12-16T03:22:09.453058+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -261946,10 +261924,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/15/2026/openai-makes-year-end-dc-sweep",
       "key_points": [
-        "Lãnh đạo OpenAI tới Washington trao đổi với giới chức về quản lý AI, trong đó có khả năng lập một cơ quan mới.",
-        "Semafor nhận xét các cuộc gặp cho thấy OpenAI muốn thể hiện vai trò đối tác sẵn sàng hợp tác với Quốc hội mới trong việc làm luật.",
-        "CEO Sam Altman gặp các nghị sĩ Hạ viện và Thượng viện, còn Chủ tịch Greg Brockman gặp nhân viên chính quyền Trump. Altman nói ông không gắn chặt với ý tưởng lập cơ quan mới và cũng sẵn sàng nghe phương án khác về giới hạn, chuẩn an toàn AI.",
-        "Ý tưởng lập cơ quan quản lý AI chưa nhận được sự hưởng ứng đồng đều: khi được hỏi về đề xuất của Altman, Thượng nghị sĩ Brian Schatz bày tỏ hoài nghi về các ý tưởng từ CEO; ông nói đã từ chối gặp Altman vì quá bận."
+        "OpenAI gặp các nhà lập pháp tại Washington để bàn cách quản lý AI, kể cả khả năng lập một cơ quan mới. CEO Sam Altman gặp thành viên Hạ viện và Thượng viện; Chủ tịch OpenAI Greg Brockman cũng gặp nhân viên chính quyền Trump.",
+        "Semafor nhận xét chuyến đi cho thấy OpenAI muốn thể hiện mình sẵn sàng hợp tác với Quốc hội mới, nơi các nghị sĩ sẽ quan tâm đến việc làm luật về AI.",
+        "Altman nói ông ưu tiên các giới hạn và chuẩn an toàn chung; ông thích phương án lập cơ quan quản lý mới nhưng sẵn sàng nghe ý tưởng khác.",
+        "Semafor nhận xét không phải nghị sĩ nào cũng đón tiếp Altman nồng nhiệt: Thượng nghị sĩ Brian Schatz nói ông đã từ chối cuộc gặp vì quá bận. Schatz cũng tỏ ý hoài nghi đề xuất lập cơ quan mới, nói rằng sau các cuộc gặp với CEO, nhân viên quan hệ chính phủ của họ thường tìm cách bác bỏ các ý tưởng."
       ],
       "same_event_coverage_ids": [
         "39e00235da2cb95307e8"
@@ -261971,7 +261949,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI bàn về chuẩn an toàn AI tại Washington; Altman để ngỏ phương án lập cơ quan mới",
+      "editorial_headline_vi": "Altman gặp nghị sĩ Mỹ bàn chuẩn an toàn AI, để ngỏ đề xuất lập cơ quan quản lý mới",
       "summary_sources": [
         {
           "id": "outlet",
@@ -261984,34 +261962,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.3,
+        "value": 8.4,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 9,
-          "notable": 6,
-          "meaning": 6
+          "notable": 7,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "Schatz's skepticism is reduced to doubt about 'ideas from CEOs'. His actual point was that CEOs' government relations people come in after the meeting and kill everything.",
-            "fix": "Paraphrase his full quote: he hears many ideas from CEOs, then their government relations staff kill everything after the meeting (outlet:p005)."
-          },
-          {
-            "question": "notable",
-            "problem": "The Vietnamese turns Altman's priority around. In the source he says the real need is common limits, safety standards and a defensible framework, with an agency as one option he is excited about.",
-            "fix": "State that Altman said the core need is common limits, safety standards and a defensible framework, and that an agency is one option he likes but he is open to better ideas (outlet:p003)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Paragraph 4 frames the cool reception as being about the agency idea. The source says not everyone welcomed Altman himself.",
-            "fix": "Say some lawmakers did not welcome Altman warmly, then give Schatz as the example (outlet:p004)."
-          },
-          {
-            "question": "what",
-            "problem": "The reader does not learn which lawmakers Altman met, including the incoming chair of House Energy and Commerce.",
-            "fix": "Name Rep. Frank Pallone (incoming House Energy and Commerce chair), Sens. Rounds, Warner and Heinrich, and the New Democrat Coalition leaders (outlet:p002)."
+            "problem": "The reader does not learn whom Altman met, which shows how senior the outreach was.",
+            "fix": "Name the key lawmakers: incoming House Energy and Commerce chair Frank Pallone, Senators Mike Rounds, Mark Warner and Martin Heinrich, and the New Democrat Coalition leaders (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -262019,8 +261982,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "1b4ef0a931d95b0e0d89f3002802abe1138e4a105b366a3883271e9023484729",
-        "scored_at": "2026-12-15T23:12:03.201120+00:00"
+        "prose_sha256": "a80029a2b9a58c54083bb76f85176d9eaf4f3585bec3c128825606cf3f9cd16a",
+        "scored_at": "2026-12-16T03:18:28.395756+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -262306,10 +262269,10 @@
       "use_original_title": false,
       "source_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "key_points": [
-        "Google ra mắt Gemini Decision 2, mô hình trả điểm xác suất cho các lựa chọn, và cho phép dùng qua Gemini Decisions API trong Google AI Studio. Sản phẩm cũng được mở dùng thử công khai trong Gemini for business, với giá Google công bố là 0,10 USD cho một triệu token đầu vào và không tính phí token đầu ra.",
-        "Theo Google, mô hình nhận văn bản, hình ảnh, âm thanh, video hoặc PDF cùng những câu hỏi cố định, rồi trả điểm xác suất cho từng lựa chọn trong một bước. Một đầu vào có thể được chấm theo hàng trăm câu hỏi đúng sai, trắc nghiệm hoặc thang tiêu chí trong vài mili giây.",
-        "Google cho biết Gemini Decision 2 đạt 79 điểm, đồng hạng đầu trên Artificial Analysis Decision Index, và độ trễ từ lúc gửi đến lúc nhận kết quả qua API là 120–170 mili giây. Trong một ứng dụng cụ thể, Google nói YouTube dùng Decisions API để đánh giá tín hiệu chất lượng nội dung cho hệ thống đề xuất; theo Google, kết quả nhanh và chính xác hơn các lần gọi mô hình tạo sinh.",
-        "Theo chính sách giá Google công bố, đầu vào dùng chung chỉ bị tính phí một lần mỗi yêu cầu dù có nhiều câu hỏi, và không có phí token đầu ra. Những kết quả về tốc độ và độ chính xác là đánh giá do Google công bố; việc dùng cho doanh nghiệp hiện vẫn ở giai đoạn dùng thử công khai."
+        "Google phát hành Gemini Decision 2 qua Gemini Decisions API trong Google AI Studio và mở bản xem trước công khai trên Gemini for business; hãng nói mô hình chính xác hơn với dữ liệu đa phương thức và ngữ cảnh dài, đồng thời nhanh hơn Gemini Decision 1. Trong đánh giá Google công bố, mô hình đồng hạng đầu Artificial Analysis Decision Index với 79 điểm và có độ trễ API đầu cuối 120–170 ms; Google cũng nêu khả năng kiểm tra tài liệu tới 256K token trong một yêu cầu.",
+        "Theo Google, mô hình ra quyết định (hệ thống trả điểm xác suất cho các lựa chọn có sẵn) nhận văn bản, ảnh, âm thanh, video hoặc PDF cùng câu hỏi cố định và chấm nhiều câu hỏi trên một đầu vào.",
+        "Google nói các nhóm trong hãng và nhà phát triển bên ngoài đã chấm hơn 30 tỷ quyết định qua API kể từ khi API ra mắt tháng trước.",
+        "Theo giá Google công bố, một triệu token đầu vào tốn 0,10 USD, nhưng đầu vào dùng chung chỉ bị tính phí một lần mỗi yêu cầu dù có bao nhiêu câu hỏi; hãng không thu phí token đầu ra hoặc token suy luận và có gói miễn phí trong Google AI Studio để thử nghiệm."
       ],
       "same_event_coverage_ids": [
         "ff0e359b68af04d099b8"
@@ -262323,7 +262286,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google ra Gemini Decision 2, đồng hạng đầu một chỉ số đánh giá và mở dùng thử cho doanh nghiệp",
+      "editorial_headline_vi": "Google ra Gemini Decision 2: đồng hạng đầu trên Artificial Analysis Decision Index, độ trễ API 120–170 ms",
       "summary_sources": [
         {
           "id": "outlet",
@@ -262336,40 +262299,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 8.3,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 10,
           "notable": 8,
-          "meaning": 7
+          "meaning": 5
         },
-        "hard_errors": [
-          {
-            "kind": "number",
-            "summary_text": "trong vài mili giây",
-            "explanation": "The source says questions are answered 'in milliseconds' (outlet:p003), and it gives end-to-end API latency as 120-170 ms (outlet:p005). 'A few milliseconds' understates the latency and conflicts with the figure in the same Vietnamese text."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
+            "question": "meaning",
+            "problem": "Readers do not learn what the model is for in practice or what it replaces.",
+            "fix": "Add that Google teams use it to replace custom classifiers and slower generative checks, for example YouTube quality signals and Shopping offer selection (outlet:p057–p059), and that early adopters score call audio without separate speech-to-text (outlet:p063)."
+          },
+          {
             "question": "notable",
-            "problem": "'vài mili giây' tells the reader the latency is a few milliseconds, which contradicts the 120-170 ms figure.",
-            "fix": "Write 'trong thời gian tính bằng mili giây' or tie it to the stated 120-170 ms latency (outlet:p003, p005)."
+            "problem": "The core difference of a decision model is blurred: it answers hundreds of questions in milliseconds in one step rather than generating text word by word.",
+            "fix": "State that, unlike generative models, it returns probability scores for hundreds of yes/no, multiple-choice or rubric questions on one input in milliseconds, in one step (outlet:p003)."
           },
           {
             "question": "what",
-            "problem": "The reader is not told that the model is faster than and improves on Gemini Decision 1, or that the price is unchanged.",
-            "fix": "Add that it runs faster than Gemini Decision 1 at the same price (outlet:p002)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader does not learn the practical purpose: replacing custom classifiers and slower generative checks.",
-            "fix": "Mention that teams at Google use it to replace custom classifiers and slower generative checks, for example in Shopping offer selection (outlet:p057, p059)."
-          },
-          {
-            "question": "notable",
-            "problem": "The adoption figure is missing.",
-            "fix": "Add that more than 30 billion decisions have been scored through the API since its launch last month (outlet:p003)."
+            "problem": "Readers are not told the price is unchanged from Gemini Decision 1.",
+            "fix": "Note that it launches at the same price of $0.10 per 1M input tokens with $0 output (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -262377,8 +262329,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7349f6728c10fd4a39391540097daf6d8eac339642e911243594f3bec382b272",
-        "scored_at": "2026-12-15T23:12:03.201203+00:00"
+        "prose_sha256": "76d2f0228ce823a6cec477d4d706d183cea8ddce63dd16f412e27fdd168c49e7",
+        "scored_at": "2026-12-16T03:22:09.453091+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -262401,10 +262353,10 @@
       "use_original_title": false,
       "source_url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "key_points": [
-        "Anthropic đề xuất bảy nguyên tắc cho một luật yêu cầu tổ chức độc lập đánh giá rủi ro tại các công ty phát triển mô hình AI tiên tiến. Công ty kêu gọi các nhà hoạch định chính sách thông qua luật như vậy vào năm 2027; đây vẫn là đề xuất của Anthropic.",
-        "Theo Anthropic, chính phủ hiện khó thấy rõ các công ty đang kiểm soát rủi ro của những mô hình này tốt đến đâu. Công ty cho rằng việc cho bên đánh giá độc lập tiếp cận thường xuyên có thể giúp chính phủ nắm tình hình và dựa vào bằng chứng khi cần quyết định hành động.",
-        "Theo đề xuất của Anthropic, người đánh giá sẽ có mặt thường xuyên tại công ty để kiểm tra rủi ro của mô hình trong quá trình huấn luyện, sử dụng nội bộ và sau khi phát hành. Họ cũng sẽ xem công ty có tuân thủ chính sách an toàn của mình hay không và tự đánh giá mức rủi ro còn lại.",
-        "Anthropic cho rằng kết luận của bên đánh giá có thể giúp chính phủ quyết định có can thiệp hay không, nhưng bản thân kiến nghị của họ không có tính ràng buộc. Anthropic cũng thừa nhận hiện chưa đủ tổ chức đủ năng lực để đánh giá sâu từng rủi ro cho mọi công ty phát triển mô hình AI tiên tiến."
+        "Anthropic đưa ra bảy nguyên tắc cho luật yêu cầu tổ chức độc lập đánh giá rủi ro ngay tại các công ty phát triển AI tiên tiến; hãng kêu gọi thông qua luật vào năm 2027. Đây là đề xuất của Anthropic, và hãng cho biết đã tiếp nhận một nhóm từ METR để đánh giá tại công ty.",
+        "Anthropic cho rằng chính phủ hiện khó thấy rõ một số ít công ty phát triển các mô hình AI mạnh nhất đang quản lý rủi ro tốt đến đâu. Theo hãng, tổ chức đánh giá độc lập có mặt thường xuyên tại công ty có thể cung cấp bằng chứng để chính phủ quyết định khi cần hành động.",
+        "Anthropic cho biết đã đưa một nhóm METR vào làm việc tại công ty và đang mở rộng hợp tác với các tổ chức đánh giá độc lập khác. Theo đề xuất của Anthropic, các tổ chức này cần hiện diện thường xuyên để đánh giá rủi ro của mô hình trong lúc huấn luyện, sử dụng nội bộ và sau khi phát hành.",
+        "Theo đề xuất của Anthropic, luật nên cho chính phủ quyền can thiệp khi đánh giá cho thấy bằng chứng mạnh về nguy cơ thảm họa, còn kiến nghị của tổ chức đánh giá không tự ràng buộc quyết định của chính phủ. Anthropic thừa nhận hiện chưa đủ tổ chức đủ năng lực để đánh giá sâu mọi rủi ro cho từng công ty phát triển AI tiên tiến."
       ],
       "same_event_coverage_ids": [
         "35a3d325c9409bad8872"
@@ -262420,7 +262372,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic đề xuất luật cho người đánh giá AI độc lập làm việc tại công ty, kêu gọi thông qua năm 2027",
+      "editorial_headline_vi": "Anthropic đề xuất luật đưa bên đánh giá AI độc lập vào công ty, đã tiếp nhận một nhóm METR",
       "summary_sources": [
         {
           "id": "outlet",
@@ -262435,29 +262387,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.15,
+        "value": 7.35,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 9,
-          "notable": 5,
-          "meaning": 7
+          "notable": 4,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader does not learn that Anthropic has already embedded a METR team, which is its own concrete step.",
-            "fix": "Add that Anthropic has embedded a team from METR and is expanding work with other independent evaluators (outlet:p001)."
+            "problem": "The reader does not learn which risks the proposed law targets or which developers and models it covers.",
+            "fix": "Add the risk list (loss of control, automated AI R&D, bioweapons, offensive cyber, model-weight security; outlet:p007), the priority on the first two (outlet:p008), and the revenue/spending thresholds with the 10^25 FLOPs cutoff (outlet:p004)."
           },
           {
             "question": "notable",
-            "problem": "The scope of the proposal is missing: which risks it covers and which companies and models it applies to.",
-            "fix": "Name the catastrophic risks (loss of control, automated AI R&D, bioweapons, offensive cyber, weight security), say loss of control and automated AI R&D come first, and give the 10^25 FLOPs threshold with revenue or spending thresholds (outlet:p004, p007, p008)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader is not told that the proposal would give governments authority to intervene on strong evidence of catastrophic risk.",
-            "fix": "State that the law should give governments authority to step in when assessments show strong evidence of catastrophic risk (outlet:p004, p015)."
+            "problem": "The METR team is mentioned twice (paragraphs 1 and 3). That space could hold substantive principles, such as conflict-of-interest rules or protections for employee conversations.",
+            "fix": "Drop the repeat and add, for example, that evaluators should ideally be funded and selected independently of the developers they assess (outlet:p034)."
           }
         ],
         "writer_boats": [
@@ -262465,8 +262412,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "312620f4b44f3fd6a71bbe52c5cfb26c054da4521c750bc74ed6a0c7088d3680",
-        "scored_at": "2026-12-15T23:12:03.201228+00:00"
+        "prose_sha256": "e57598d7dca14e563cb4b77c5e286c34cce59e302a16d13487047fdb887a508b",
+        "scored_at": "2026-12-16T03:18:28.395869+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -262558,10 +262505,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
       "key_points": [
-        "Allstate cho biết trong hồ sơ gửi cơ quan quản lý chứng khoán Mỹ rằng hãng hiện nghi các hệ thống của mình bị tấn công mạng dùng AI. Hãng ghi nhận những đợt hoạt động đáng ngờ từ ngày 18/11/2026; đến trước kỳ nghỉ Lễ Tạ ơn tại Mỹ, website của hãng không còn phục vụ được khách hàng.",
-        "Theo hồ sơ của Allstate, sự cố khiến hãng phải đưa các ứng dụng về trạng thái ngoại tuyến và tạm ngừng quyền truy cập vào những hệ thống khác. TechCrunch cho biết trong thời gian gián đoạn, khách hàng không thể vào tài khoản, còn đại lý không được thông báo rõ chuyện gì đang xảy ra.",
-        "Theo các nguồn chia sẻ chi tiết cuộc họp nội bộ với TechCrunch, lãnh đạo Allstate thừa nhận đại lý phát sinh chi phí vận hành và đề nghị hỗ trợ tài chính. Khoản hỗ trợ được nêu là từ 500 đến 15.000 USD mỗi đại lý, trung bình khoảng 2.000 USD.",
-        "Allstate nói vẫn đang điều tra đầy đủ phạm vi và tác động của sự cố, nhưng hiện không tin rằng sự cố ảnh hưởng trọng yếu đến tình hình tài chính của hãng. TechCrunch nhận xét các đại lý có thể không đồng tình với đánh giá ấy, sau khi mất việc kinh doanh trong đợt gián đoạn và gặp phản ứng từ khách hàng."
+        "Allstate công bố trong hồ sơ gửi cơ quan quản lý chứng khoán Mỹ rằng hãng bị tấn công mạng và hiện nghi các cuộc tấn công có sử dụng AI. Hãng ghi nhận các đợt hoạt động đáng ngờ từ ngày 18/11/2026; trước Lễ Tạ ơn tại Mỹ, website của hãng đã không thể phục vụ khách hàng.",
+        "Theo hồ sơ của Allstate, vụ tấn công khiến hãng phải ngừng các ứng dụng và tạm dừng quyền truy cập những hệ thống khác. TechCrunch cho biết khách hàng không vào được tài khoản, còn các đại lý không rõ chuyện gì đang xảy ra khi khách gọi hỏi.",
+        "Theo các nguồn kể với TechCrunch về một cuộc họp nội bộ, lãnh đạo Allstate thừa nhận đại lý phát sinh chi phí vận hành trong đợt gián đoạn và đề nghị hỗ trợ từ 500 đến 15.000 USD mỗi người, bình quân khoảng 2.000 USD. Hãng cũng nói sẽ bù đắp tổn thất cho khách hàng bị ảnh hưởng.",
+        "Allstate nói toàn bộ phạm vi và tác động của sự cố vẫn chưa rõ, nhưng hãng không cho rằng vụ việc đã hoặc sẽ ảnh hưởng trọng yếu đến tình hình tài chính của mình. TechCrunch nhận xét các đại lý có thể không đồng tình với đánh giá ấy, sau khi mất việc kinh doanh trong thời gian hệ thống ngừng hoạt động và khách hàng mất lòng tin vì thiếu thông tin."
       ],
       "same_event_coverage_ids": [
         "2b8a55ca213d2cb1557b",
@@ -262576,7 +262523,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Allstate nói nghi bị tấn công mạng dùng AI gây gián đoạn hệ thống, đề nghị hỗ trợ đại lý",
+      "editorial_headline_vi": "Allstate nghi bị tấn công mạng có sử dụng AI, đề nghị hỗ trợ đại lý dù chưa rõ toàn bộ tác động",
       "summary_sources": [
         {
           "id": "outlet",
@@ -262589,39 +262536,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.55,
+        "value": 9.0,
         "answers": {
           "what": 9,
           "why": 9,
-          "notable": 9,
-          "meaning": 6
+          "notable": 10,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "Readers do not learn why the 'no material impact' claim matters. US public companies must file an 8-K within four business days once an incident is judged material, and Allstate filed only now while still calling the impact immaterial despite paying agents.",
-            "fix": "Add the 8-K disclosure rule and the contrast between the payouts and the 'immaterial' stance (p006)."
+            "problem": "Readers do not learn about the SEC rule requiring a filing within four business days of judging an incident material, or that Allstate filed late while still calling the impact immaterial despite paying agents.",
+            "fix": "Add that public companies must file a Form 8-K within four business days of judging an incident material, and that Allstate filed nothing until now while still calling the impact immaterial despite the payouts (outlet:p006)."
           },
           {
             "question": "meaning",
-            "problem": "The story reads as a one-off, but the source places it in a wave of attacks on US insurers.",
-            "fix": "Mention that Athene, MetLife and Principal Financial also reported recent cyberattacks or breaches (p008)."
+            "problem": "Readers do not learn that Allstate is working with law enforcement and responding to regulators, or that other insurers (Athene, MetLife, Principal Financial) were also attacked.",
+            "fix": "Add one sentence on the law enforcement and regulator work (outlet:p007) and the recent attacks on other insurers (outlet:p008)."
           },
           {
-            "question": "what",
-            "problem": "The Vietnamese leaves out that Allstate had earlier told employees the outage was 'necessary' and only now admitted it was a cyberattack.",
-            "fix": "Say the filing came after Allstate had called the outage 'necessary' without naming the cause (p001)."
-          },
-          {
-            "question": "notable",
-            "problem": "Readers miss that customers were not told whether their personal data was safe, and that Allstate promised to remediate customer losses.",
-            "fix": "Add both points (p004, p005)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The work with law enforcement and the response to regulators' inquiries are missing.",
-            "fix": "Add one clause on law enforcement and regulatory inquiries (p007)."
+            "question": "why",
+            "problem": "Readers miss that Allstate first called the outage 'necessary' without naming a cyberattack.",
+            "fix": "Note that Allstate earlier told employees the outage was 'necessary' and only now admitted the cyberattack (outlet:p001)."
           }
         ],
         "writer_boats": [
@@ -262629,8 +262566,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b9af05e1050409bad525606e3b796b3c197ef8800b6ef59d7b8da2e9723011eb",
-        "scored_at": "2026-12-16T01:06:36.032690+00:00"
+        "prose_sha256": "8d239f3c0acf6ec0b90262ca2f62048f38a241e79147174e3d5c883e95058939",
+        "scored_at": "2026-12-16T03:22:09.453006+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -262851,6 +262788,726 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "bd9aeca48a602b0309b1",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+      "key_points": [
+        "GitHub mở rộng tính năng quét thông tin bí mật theo yêu cầu sang các phiên Copilot harness trong VS Code Chat, bên cạnh Copilot CLI, ứng dụng Copilot và những tích hợp Copilot SDK được hỗ trợ. Tính năng vẫn cần người dùng tự bật cho đến ngày 29/1/2027; từ ngày đó, GitHub cho biết nó sẽ chạy mặc định khi người dùng yêu cầu đánh giá bảo mật trên các nền tảng nêu trên.",
+        "Trong bản xem trước công khai VS Code 1.149, lệnh /security-review có thể dùng mô hình phát hiện thông tin bí mật của GitHub để tìm cả thông tin đăng nhập không có định dạng dễ nhận biết, chẳng hạn mật khẩu.",
+        "Để thử, người dùng bật chat.copilot.securityReview.secretDetection.enabled trong cài đặt VS Code rồi chạy /security-review trong phiên Copilot harness; tổ chức của họ phải cho phép dùng tính năng xem trước. GitHub ước tính phần quét này dùng 2–10 Secret Protection AI Credits cho mỗi lượt trong trường hợp nêu ở bảng, tương đương 0,02–0,10 USD; đây không phải chi phí của toàn bộ lượt đánh giá.",
+        "Phạm vi quét chỉ gồm những thay đổi đang được đánh giá, không gồm lịch sử kho mã và không áp dụng cho các yêu cầu chat khác."
+      ],
+      "same_event_coverage_ids": [
+        "54cc0217f05e94241af4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub Copilot secret scanning in VS Code Chat",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub đưa tính năng quét thông tin bí mật vào VS Code Chat, dự kiến bật mặc định từ 29/1/2027",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that the cost figures are estimates based on one scan of 1-5 files of up to 1 MiB, that cost depends on content scanned rather than secrets found, and that actual use can fall outside the range.",
+            "fix": "Add that the estimate assumes one scan of one to five files of up to 1 MiB, that cost scales with the amount of content rather than the number of secrets found, and that it can change (p013, p014)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that Copilot code review at the Lite effort level does not run secret scanning or use these credits.",
+            "fix": "Mention that Lite reviews skip secret scanning, while Balanced and Max code reviews also cost about 2-10 credits (p011, p012, p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "af58b223275a2e108081072b5dcdd6c174d4bd1732d902b3c59054af16d0f408",
+        "scored_at": "2026-12-16T03:08:31.056325+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "860984f829053c30abb1",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/stonepeak-s-naghdy-on-asia-s-ai-infrastructure-build-out-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f2a9b5c8aedc81f5e67b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1fa4ba8c7caa74ac315e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/national-supercomputing-internet-scnet-scientific-agent",
+      "key_points": [
+        "National Supercomputing Internet ra mắt tác nhân nghiên cứu SCNet và lập liên minh hệ sinh thái tại hội nghị ở Bắc Kinh ngày 15/12. Tổ chức này mô tả SCNet là nền tảng nghiên cứu phối hợp giữa con người và AI đầu tiên của Trung Quốc; tác nhân AI ở đây là hệ thống tham gia các bước của quá trình nghiên cứu.",
+        "Theo Li Jun, cách vận hành của nền tảng là tập hợp tài nguyên tính toán và mô hình ở lớp hạ tầng, rồi cho cá nhân và tổ chức truy cập qua một đầu mối thống nhất.",
+        "Trong mô hình được trình bày tại hội nghị, con người đặt câu hỏi và đưa ra phán đoán, còn tác nhân AI hỗ trợ tìm kiếm, tính toán và kiểm chứng. Li Jun lấy thiết kế máy chủ làm ví dụ: kỹ sư nêu yêu cầu, tác nhân tạo mô hình sơ bộ rồi gọi phần mềm trên siêu máy tính để mô phỏng và kiểm chứng; bản vẽ sau khi được người và AI kiểm tra có thể chuyển tới nhà máy làm nguyên mẫu.",
+        "Đối tác có thể dùng tài nguyên của SCNet để phát triển tác nhân nghiên cứu mới hoặc kết nối tác nhân sẵn có qua giao diện chuẩn. National Supercomputing Internet cùng hơn 100 trường đại học, viện nghiên cứu và doanh nghiệp dự định xây dựng hơn 100 tình huống ứng dụng; bài viết trình bày đây là kế hoạch, chưa phải số ứng dụng đã hoàn thành."
+      ],
+      "same_event_coverage_ids": [
+        "a4135bba5ed29abb1db4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "SCNet scientific agent",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Li Jun"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SCNet ra mắt tại Bắc Kinh cùng liên minh nghiên cứu, giới thiệu cách phối hợp giữa con người và AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/national-supercomputing-internet-scnet-scientific-agent"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.2,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 5,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader gets no figure showing scale or results.",
+            "fix": "Add Sugon's claim of 200+ research scenarios and a 30-fold speed-up in tasks such as silicon carbide band-structure calculations (p008), and the network's 30+ centers, 3.5M CPU cores, 250k GPUs and 2M+ users (p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The 'first' claim loses its condition, and the reader misses the fifth-paradigm idea the source uses to frame the launch.",
+            "fix": "State that it is described as China's first such platform for the 'fifth paradigm' of research, where AI agents take part in the whole research process (p003, p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The partner terms are thinner than the source.",
+            "fix": "Add that the plan spans 10+ disciplines with partners such as Zhejiang University and BGI, and that partners can get up to 60% of computing revenue (p009)."
+          },
+          {
+            "question": "what",
+            "problem": "Li Jun appears with no role.",
+            "fix": "Identify him as director of the National Research Center of High Performance Computing Engineering Technology (p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "9623a9286bc734fb70854a095bd77013819f4b671cc77da5fea1ffe150d09ef0",
+        "scored_at": "2026-12-16T03:08:31.056416+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d3630263cff71001e1f6",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/tencent-workbuddy-code-5-0-security-sandbox-goal-mode-browser-use",
+      "key_points": [
+        "Tencent Cloud đổi tên trợ lý viết code CodeBuddy thành WorkBuddy Code và phát hành bản 5.0 ngày 15/12. Người dùng CodeBuddy hiện tại có thể nâng cấp trực tiếp, tiếp tục dùng lịch sử chat, bộ nhớ dự án, Skills và cấu hình MCP.",
+        "Tencent nói bản 5.0 nhằm giảm những lần người dùng phải can thiệp lặp lại, như bấm xác nhận hoặc thêm test, để AI đảm nhận thêm việc thực hiện và kiểm tra. Trong vùng giới hạn an toàn, AI có thể đọc tệp, sửa code và chạy lệnh thông thường mà không cần xin phép từng lần, nhưng thao tác rủi ro vẫn cần người dùng xác nhận.",
+        "Ở chế độ Goal, người dùng nêu kết quả mong muốn và cách đánh giá hoàn thành; AI tiếp tục viết code, chạy test và sửa lỗi cho tới khi đáp ứng yêu cầu hoặc gặp vấn đề cần người dùng xử lý. Trợ lý cũng có thể mở trang web đang phát triển, bấm nút, điền biểu mẫu, kiểm tra hoạt động của trang rồi sửa code theo kết quả.",
+        "Theo kết quả đánh giá nội bộ của Tencent do Sina Tech dẫn lại, so với dòng 4.12, bản 5.0 giảm 46,2% lượng token đầu vào và 45,7% thời gian làm tác vụ trung bình, đồng thời tăng 6% tỷ lệ giải quyết tác vụ."
+      ],
+      "same_event_coverage_ids": [
+        "c32787828035323d053b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "WorkBuddy Code 5.0",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tencent ra mắt WorkBuddy Code 5.0 với chế độ tự chạy tác vụ, vùng giới hạn an toàn và thao tác trình duyệt",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/tencent-workbuddy-code-5-0-security-sandbox-goal-mode-browser-use"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that the AI automatically backs up files before editing inside the sandbox.",
+            "fix": "Add that the AI keeps a backup before modifying files (p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The product's position and user base are missing.",
+            "fix": "Add that WorkBuddy Code stays a standalone product for professional developers and that WorkBuddy has passed 10 million daily active users, per Tencent's Q3 2026 results via Sina Tech (p004, p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The ways to steer a running task are omitted.",
+            "fix": "Briefly mention Steer, /btw side questions, and forking a conversation to compare approaches (p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "20f55dc80eeabaa61f8312248640c49b868522a7ec0eb57925a093f4ffb2684d",
+        "scored_at": "2026-12-16T03:08:31.056452+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3ee2cc62b30c3dd62c89",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/japan-unicorn-s-80-valuation-cut-is-a-lesson-in-the-power-of-ai",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "91e764e71f2867cc1783"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b15104217f6b82aae8d3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9d0239d5c4f54cafc224"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Faster lossless compression with LLMs",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "0c3ecede3c8493309a25",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261216003900320",
+      "key_points": [
+        "Naver ra mắt Bird tại Hàn Quốc, một ứng dụng tác nhân AI (chương trình thực hiện tác vụ thay người dùng) có mặt từ 10 giờ sáng thứ Tư.",
+        "Theo Naver, Bird kết nối với các dịch vụ trong hệ sinh thái của hãng để tìm thông tin, mua hàng và đặt bàn nhà hàng thay người dùng. Hãng nói Bird nhanh hơn tới tám lần các tác nhân khác trong một số tác vụ, gồm so giá thấp nhất sau khi áp mã giảm giá và kiểm tra phòng cùng giá phòng.",
+        "Naver nêu ví dụ: nếu người dùng đến tiệm tóc hai tháng một lần, Bird có thể gợi ý đặt lịch khi gần đến kỳ.",
+        "Yonhap nhận định Bird sẽ cạnh tranh tại Hàn Quốc với Muse của Meta, Dots của Open AI và Pickle, trong bối cảnh các dịch vụ tác nhân AI tại nước này ngày càng cạnh tranh."
+      ],
+      "same_event_coverage_ids": [
+        "b219fe866c70df221321"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Naver Bird",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Naver ra mắt Bird tại Hàn Quốc, ứng dụng AI có thể tìm kiếm, mua sắm và đặt bàn qua dịch vụ của hãng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261216003900320"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.55,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn what Naver says it did to protect personal data.",
+            "fix": "Add that Naver built its own storage for chat logs and service-connection data and its own encryption-key management system (p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Pickle is named with no description.",
+            "fix": "Identify Pickle as a Silicon Valley AI agent startup (p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "01720eaf46d6eb5b70f6779bd3894080d43a77d5362633e11e0a01ed5b7a59c5",
+        "scored_at": "2026-12-16T03:08:31.056478+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c3d747b02ed45a2d9cab",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://lowendmac.com/2026/a-word-on-generative-ai/",
+      "key_points": [
+        "Low End Mac tuyên bố sẽ không dùng AI tạo sinh để làm bài viết, ảnh hay nội dung truyền thông đăng trên trang, dù không phản đối hoàn toàn việc dùng công nghệ này.",
+        "Theo quan điểm của Low End Mac, con người cần chủ động đọc, suy nghĩ và học hỏi giữa môi trường thông tin sai lệch và mạng xã hội dễ gây chia rẽ. Tác giả cho rằng sức hút của AI tạo sinh càng tăng thì khả năng tự giải quyết vấn đề và ứng phó với thế giới phức tạp càng giảm.",
+        "Trang nói mỗi bài viết đều do một người trong nhóm tự nghiên cứu và gõ lại; các thành phần giao diện có từ mẫu trang cũ hoặc được làm bằng công cụ thiết kế và mã.",
+        "Theo tác giả Low End Mac, người dành thời gian đọc và rèn cách viết riêng có thể nổi bật trong môi trường tràn ngập nội dung AI; đây là quan điểm của trang về giá trị của công việc do con người thực hiện."
+      ],
+      "same_event_coverage_ids": [
+        "e1f87debc20c4886bd8a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Low End Mac’s position on generative AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Low End Mac tuyên bố không dùng AI tạo sinh để viết bài, tạo ảnh hay nội dung truyền thông trên trang",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://lowendmac.com/2026/a-word-on-generative-ai/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The UI-origin detail is vaguer than the source: 'mẫu trang cũ' and 'công cụ thiết kế' drop the 2016 theme and Photoshop.",
+            "fix": "Say the UI elements come from the site's 2016 theme, were made in Photoshop, or are site-specific or plugin code (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0e301b77d8fbacd84317d873cddcb0e8dadfd8b507d10c52f4772cfb44315c2a",
+        "scored_at": "2026-12-16T03:08:31.056506+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9c71f68cbb51e0decbc3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "key_points": [
+        "Trong thử nghiệm cho các mô hình ngôn ngữ lớn tìm quy luật vật lý ở 22 thế giới mô phỏng, Claude Fable 5 dẫn đầu bảng xếp hạng mở rộng, theo Simons Foundation. Fable 5 và Claude Opus 5.5, đứng thứ hai, đều giải được gần ba phần tư số thế giới trong thử nghiệm này, nhưng vẫn gặp khó với vật chất tối và các chiều không gian bổ sung.",
+        "Nhóm nghiên cứu muốn kiểm tra liệu mô hình có thể tìm ra quy luật mới từ quan sát, vượt khỏi những điều đã học trong dữ liệu huấn luyện. Họ đưa các mô hình vào những thế giới mô phỏng có quy luật khác nhau và yêu cầu chúng chọn thí nghiệm để suy ra các quy luật đó.",
+        "Thước đo là số thế giới mô phỏng mà mô hình giải được: trong nhóm thử nghiệm ban đầu, Claude Opus 4.7 giải được một nửa, còn GPT-5.5 giải được tám thế giới. Ở bảng mở rộng, Simons Foundation ghi nhận Fable 5 đặc biệt giỏi chọn thí nghiệm có ích trong một thế giới gồm nhiều loại hạt tuân theo các quy luật khác nhau.",
+        "Simons Foundation nhận định AI có thể hỗ trợ nhà thiên văn lên kế hoạch quan sát và phân tích dữ liệu mới; kết quả hiện tại chỉ cho thấy năng lực của các mô hình trong bài thử thế giới mô phỏng."
+      ],
+      "same_event_coverage_ids": [
+        "047952129bb3b2b4e3b0",
+        "0d126f191f218c243887"
+      ],
+      "split_coverage_ids": [],
+      "subject": "LLM creativity test using simulated universes",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Carolina Cuesta-Lázaro",
+          "Pavel Izmailov",
+          "Lindsay Smith",
+          "Matt Wiemann"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Claude Fable 5 dẫn đầu thử nghiệm tìm quy luật vật lý trong 22 thế giới mô phỏng, nhưng vẫn vướng bài toán vật chất tối",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.75,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "role",
+            "summary_text": "Simons Foundation nhận định AI có thể hỗ trợ nhà thiên văn lên kế hoạch quan sát và phân tích dữ liệu mới",
+            "explanation": "The source does not attribute this view to the Simons Foundation as an institution. p013 is the article's own narration, and the related quotes come from the researchers Izmailov and Cuesta-Lázaro (p014-p015). The Simons Foundation appears only as the parent of Cuesta-Lázaro's Flatiron Institute (p002)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader never learns who ran the study. Results are credited to 'Simons Foundation' rather than the research team.",
+            "fix": "Name the team co-led by Carolina Cuesta-Lázaro (Flatiron Institute) and Pavel Izmailov (NYU), the arXiv preprint led by Princeton students, and the NeurIPS 2026 presentation (outlet:p002, outlet:p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The behavioral finding is missing: weaker models showed confirmation bias, while stronger ones designed experiments to refute their own hypotheses.",
+            "fix": "Add Izmailov's confirmation-bias quote and Wiemann's point about refuting hypotheses (outlet:p008-p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "Opus 4.7's 'half' looks stronger than it was without the first-try figure, and the 16-model field is not given.",
+            "fix": "Add that Opus 4.7 managed only 26% on its first try, and that 16 LLMs were tested (outlet:p003, outlet:p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The outlook is credited to the Simons Foundation and loses the researchers' framing of the coming data.",
+            "fix": "Credit the outlook to the researchers and mention the cosmology data expected over the next 10 years (outlet:p013-p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a93e47478b67242e4dd3eca4b1c361d96b6042e3634b56cf4c8ef742ebd50dd1",
+        "scored_at": "2026-12-16T03:08:31.056540+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c7d11bb0e0ea43d74123",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "none",
+      "degradation_reasons": [
+        "too few verified claims for summary"
+      ],
+      "use_original_title": false,
+      "source_url": "https://x.com/ArtificialAnlys/status/2133002579852615861",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8c40279dc24b705d9f66"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Pearl TTS v2 Flash pronunciation benchmark",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "ea7f5f18daac07b806eb",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/mettle-closes-335-million-debut-fund-to-back-india-ai-startups",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6aafe4c005fe511b7067"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fa39273003ea4568c69d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a repository description without a documented release announcement or independent launch report.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/TianyuCodings/NanoSkydive",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "db6ef856648f4f2702fd"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "11cfffe077fab10d1f50",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/15/apple-intelligence-launches-in-china-with-alibaba-qwen-integration/",
+      "key_points": [
+        "Apple đưa Apple Intelligence đến Trung Quốc đại lục cùng iOS 27.3, iPadOS 27.3 và macOS Golden Gate 27.3.",
+        "Qwen của Alibaba được tích hợp vào Siri, Writing Tools và Visual Intelligence, hỗ trợ tạo văn bản, hiểu hình ảnh và hỏi đáp về tài liệu PDF hoặc bài trình chiếu.",
+        "Các tính năng ban đầu gồm dịch trực tiếp trong Messages, FaceTime và cuộc gọi, dọn ảnh, Genmoji, tìm ảnh bằng ngôn ngữ tự nhiên và tóm tắt email, thông báo, bản ghi trò chuyện. Người dùng truy cập Qwen bằng tài khoản Qwen hoặc Sign in with Apple.",
+        "Theo Apple, bản phát hành này chưa có Siri AI thế hệ mới và các tính năng Apple Intelligence thế hệ mới từng công bố tại WWDC 2026. Thiết bị tương thích gồm iPhone 15 Pro, iPhone 16 trở lên cùng các mẫu iPad và Mac được hỗ trợ; ngôn ngữ thiết bị và Siri phải là tiếng Trung giản thể hoặc tiếng Anh."
+      ],
+      "same_event_coverage_ids": [
+        "5065df1a9f05dddf29aa"
+      ],
+      "split_coverage_ids": [
+        "fe20fb2a1381d7c4a40b"
+      ],
+      "subject": "Apple Intelligence launch in mainland China",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "region_locked:mainland China",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Apple Intelligence ra mắt tại Trung Quốc đại lục với Qwen, chưa có Siri AI thế hệ mới",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/15/apple-intelligence-launches-in-china-with-alibaba-qwen-integration/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c114a5920cbd3b837eca092759574a3da34daa0dfaae3ae0968423c2560740cb",
+        "scored_at": "2026-12-16T03:08:31.056565+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7ab2613648d925413fe6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The story reports a broad decline in Seoul stocks. AI investment concerns are one of several factors mentioned, not its main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261215001551320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "325198c8cb32141e7c01",
+        "5118e5c2d7878481f3e2",
+        "d6529a8148081e8abe69"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
