@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T19:23:53.942198+00:00",
-  "input_generated_at": "2026-12-16T18:46:47Z",
+  "generated_at": "2026-12-16T21:18:14.952024+00:00",
+  "input_generated_at": "2026-12-16T20:46:28Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -269322,10 +269322,10 @@
       "use_original_title": false,
       "source_url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
       "key_points": [
-        "Anthropic cho biết người dùng hiện có thể tạo tài khoản hoặc đăng nhập các plugin được hỗ trợ bằng tài khoản Claude. Plugin là công cụ kết nối Claude với ứng dụng và dịch vụ khác, chẳng hạn cơ sở dữ liệu nghiên cứu để dẫn nguồn.",
-        "Theo Anthropic, người mới thường cần tạo tài khoản khi Claude gợi ý một plugin, và bước đăng ký có thể khiến họ bỏ dở. Nhà phát triển có thể thêm lựa chọn đăng nhập bằng Claude từ máy chủ MCP của plugin.",
-        "Anthropic cho biết các plugin của Airtable, Supabase và Zapier đã hỗ trợ đăng nhập bằng Claude, còn HubSpot và Plaud sẽ được bổ sung sau.",
-        "Theo Anthropic, bản beta có trên các gói Free, Pro, Max, Ultra và Team, nhưng tính năng này chỉ dùng để tạo tài khoản và đăng nhập; nó không kèm tín dụng hay lượt sử dụng từ gói Claude."
+        "Anthropic cho biết người dùng hiện có thể tạo tài khoản hoặc đăng nhập các plugin được hỗ trợ bằng tài khoản Claude; plugin là công cụ kết nối Claude với ứng dụng và dịch vụ khác. Tính năng đang ở bản beta cho các gói Free, Pro, Max, Ultra và Team.",
+        "Theo Anthropic, người dùng mới có thể bỏ dở ở bước đăng ký tài khoản cho plugin, nên nhà phát triển có thể thêm lựa chọn đăng nhập bằng Claude qua máy chủ MCP của mình.",
+        "Plugin của Airtable, Vercel, Sentry, WordPress.com, Zapier và Zoho đã hỗ trợ đăng nhập bằng Claude; Anthropic cho biết HubSpot và Plaud sẽ được bổ sung sau. Người đã có tài khoản ở một plugin cũng có thể liên kết tài khoản đó với Claude.",
+        "Anthropic cho rằng cách đăng nhập này giúp người dùng cá nhân kết nối plugin dễ hơn, bên cạnh tính năng cho phép quản trị viên Team và Enterprise kết nối plugin cho cả tổ chức. Việc đăng nhập chỉ dùng để tạo tài khoản hoặc truy cập, không kèm tín dụng hay lượt sử dụng từ gói Claude."
       ],
       "same_event_coverage_ids": [
         "513b34a4d86459f5a4bf"
@@ -269339,7 +269339,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Plugin được hỗ trợ cho đăng nhập bằng tài khoản Claude, nhưng không dùng chung hạn mức Claude",
+      "editorial_headline_vi": "Người dùng có thể đăng nhập plugin bằng tài khoản Claude; bản beta không kèm tín dụng hay lượt dùng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -269352,34 +269352,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 8.4,
         "answers": {
           "what": 9,
-          "why": 8,
+          "why": 9,
           "notable": 8,
-          "meaning": 6
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn what this changes for developers: winning new users, linking existing accounts, and using Claude sign-in on their own app or website login page.",
-            "fix": "Add a sentence saying developers can use it to reduce sign-up drop-off, let existing users link their accounts, and add Claude sign-in to their own sites. Eligible Claude Platform organizations can also link billing (p005-p007)."
+            "problem": "The reader does not learn that developers can add Claude sign-in to their own app or website login pages, or that eligible Claude Platform organizations can link billing.",
+            "fix": "Add the own-app and website sign-in option and the billing linking for Claude Platform customers (outlet:p007)."
           },
           {
             "question": "meaning",
-            "problem": "The text leaves out that the feature works alongside auto-connect, which lets Team and Enterprise admins connect plugins for their whole organization.",
-            "fix": "Mention that signing in with Claude works together with auto-connect for Team and Enterprise admins (p008)."
-          },
-          {
-            "question": "why",
-            "problem": "The user-side benefit of having fewer logins to manage is missing.",
-            "fix": "Say that signing in with Claude leaves users with one less login to manage (p001, p010)."
+            "problem": "The Vietnamese omits how developers get started.",
+            "fix": "Mention that developers enable it by creating an app in Claude Console and following the docs (outlet:p013)."
           },
           {
             "question": "notable",
-            "problem": "Naming only three plugins gives no sense of how many already support the feature.",
-            "fix": "Say that plugins from 22 companies support it, for example Airtable, Vercel, Sentry, WordPress.com, Zapier and Zoho (p010)."
+            "problem": "The Vietnamese names only 6 of the 22 supported plugins, so the reader may underestimate how broad the launch is.",
+            "fix": "Say that 22 plugins are supported, or name a few more, for example Supabase, Netlify, Webflow and monday.com (outlet:p010)."
           }
         ],
         "writer_boats": [
@@ -269387,8 +269382,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "01f169455278cdd6827b5984d2469d7e2555bbaec50cfe1fe78f4c38f61a91c2",
-        "scored_at": "2026-12-16T17:12:45.996906+00:00"
+        "prose_sha256": "a0ffbe68d8900423ca7a15c3666b8e3167963cc6475e177ed02e3e2e4d75ebfd",
+        "scored_at": "2026-12-16T21:16:10.133851+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -269463,10 +269458,10 @@
       "use_original_title": true,
       "source_url": "https://www.semafor.com/article/12/16/2026/ai-is-moving-faster-than-the-world-can-digest-it-openai-skydive",
       "key_points": [
-        "Theo góc nhìn của tác giả bài viết trên Semafor, OpenAI có thể mở cuộc đua thay bàn phím và bàn di chuột bằng Skydive, giao diện điều khiển bằng giọng nói.",
-        "Semafor cho rằng nhiều doanh nghiệp và người dùng chưa hiểu rõ rủi ro bảo mật, riêng tư của các trợ lý AI có thể tự thực hiện tác vụ; Amazon và United Airlines đang chặn chúng mua hàng, làm giới hạn việc trợ lý có thể làm.",
-        "Sau ba tháng ra mắt, Sweetgreen vẫn là nhà hàng duy nhất tích hợp trực tiếp với Muse của Meta, theo Semafor. Tác giả nhận xét Skydive cũng phải thuyết phục doanh nghiệp và người dùng khi giao diện này nhìn thấy toàn bộ màn hình và nghe lời họ nói.",
-        "Theo Semafor, nếu các công ty AI không đưa được phần còn lại của hệ sinh thái công nghệ theo kịp, người dùng sớm có thể vượt lên trong khi người dùng phổ thông có nguy cơ chán nản với những công cụ chỉ hoạt động một phần."
+        "Theo tác giả J.D. trên Semafor, Skydive của OpenAI có thể mở cuộc đua thay bàn phím và bàn di chuột bằng giao diện giọng nói, được thiết kế để hoạt động “theo tốc độ suy nghĩ”. Tác giả gọi đây là canh bạc lớn tiếp theo của OpenAI, trong lúc người dùng mới làm quen với chatbot và trợ lý AI hứa hẹn tự xử lý email, mua sắm.",
+        "Theo bài viết, nhiều doanh nghiệp và người dùng vẫn chưa hiểu rõ rủi ro bảo mật, riêng tư của trợ lý AI có thể tự thực hiện tác vụ.",
+        "Semafor nêu Amazon và United Airlines đang chặn các trợ lý này mua hàng, giới hạn việc chúng có thể làm. Sau ba tháng Muse của Meta ra mắt, Sweetgreen vẫn là nhà hàng duy nhất tích hợp trực tiếp với trợ lý đó, theo bài viết.",
+        "Tác giả nhận xét Skydive sẽ phải thuyết phục doanh nghiệp và người dùng khi giao diện nhìn thấy toàn bộ màn hình và nghe lời họ nói; các thử nghiệm bảo mật, an toàn ban đầu sẽ rất quan trọng."
       ],
       "same_event_coverage_ids": [
         "91ea9f7c91b9c6c7d867"
@@ -269480,7 +269475,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Semafor: Skydive có thể mở cuộc đua điều khiển AI bằng giọng nói, nhưng hệ sinh thái còn nhiều rào cản",
+      "editorial_headline_vi": "Semafor: Skydive có thể mở cuộc đua điều khiển bằng giọng nói, nhưng doanh nghiệp còn chặn trợ lý AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -269493,29 +269488,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 7.25,
         "answers": {
-          "what": 8,
-          "why": 8,
+          "what": 7,
+          "why": 6,
           "notable": 9,
-          "meaning": 7
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn the writer's stated test for Skydive: early security and safety tests will be key.",
-            "fix": "Add that early security and safety testing will decide whether Skydive wins over businesses and users (outlet:p007)."
+            "problem": "The author's central argument is missing. The source says AI companies must work across the broader tech ecosystem to build real business models, or early adopters pull ahead while ordinary consumers, the biggest untapped market, grow jaded with tools that only half work.",
+            "fix": "Add a sentence giving this thesis and its stated consequence (outlet:p005)."
           },
           {
-            "question": "why",
-            "problem": "The reader misses that the ecosystem problem matters most for the big businesses AI labs expect to pay top dollar.",
-            "fix": "Note that the writer says this is especially true for the large companies the labs count on to pay high prices (outlet:p005)."
+            "question": "meaning",
+            "problem": "The reader is not told why winning businesses and users matters to OpenAI. The source says they are the ones OpenAI hopes will help pay its bills.",
+            "fix": "State that Skydive has to win over the businesses and users OpenAI is counting on to pay its bills (outlet:p007)."
           },
           {
-            "question": "what",
-            "problem": "The competitive context is missing: Google launched its own AI assistant this week, showing cash-rich incumbents can catch up fast.",
-            "fix": "Briefly mention Google's assistant launch as the writer's evidence that rivals are close behind (outlet:p004)."
+            "question": "meaning",
+            "problem": "OpenAI's stated plan to consolidate its offerings into a single interface is omitted.",
+            "fix": "Add that Thibault Sottiaux, OpenAI's head of core products and platforms, told The Verge that OpenAI aims to consolidate its offerings into one interface (outlet:p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The competitive context is missing. Google launched its own AI assistant this week, which the author says shows that cash-rich incumbents can catch up fast.",
+            "fix": "Mention Google's assistant launch and the author's point that incumbents can catch up quickly (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -269523,8 +269523,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "3d686f9604c70cfe7f9ae890257cf5a429e361620faadfc9f1bb9276a5c95b6b",
-        "scored_at": "2026-12-16T19:08:50.433620+00:00"
+        "prose_sha256": "9ca47e9d52c689fc71057a6105bde0093bd505fbe8368d9cbf452faf8e1db851",
+        "scored_at": "2026-12-16T21:18:14.943870+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -269721,10 +269721,10 @@
       "use_original_title": false,
       "source_url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
       "key_points": [
-        "Một cựu nhân viên Anthropic viết rằng họ không còn tin công ty đủ đáng tin cậy với sức ảnh hưởng hiện có; tháng 11, họ đã đưa ra lời khai có tuyên thệ trong một vụ kiện chống Anthropic.",
-        "Tác giả nói đã rời Anthropic vì không thể tiếp tục chấp nhận văn hóa và các quyết định của công ty, đồng thời cho rằng Anthropic chưa truyền đạt đủ thành thật về cách tiếp cận an toàn và những thay đổi trong cam kết.",
-        "Theo tác giả, khoảng tám ngày trước khi Claude Opus 4 ra mắt, yêu cầu an ninh chống người trong nội bộ lấy cắp trọng số mô hình đã thay đổi; tác giả đánh giá mức bảo vệ này bị giảm vì yêu cầu mới không còn bao gồm phần lớn rủi ro từ người trong nội bộ. Tác giả cũng nói từng nêu lo ngại qua nhiều kênh từ tháng 9/2024 đến tháng 5/2025, nhưng thừa nhận lúc phát hành mô hình vào tháng 5/2025, bản thân đã cho rằng rủi ro triển khai nhìn chung thấp.",
-        "Tác giả bài viết cho rằng Anthropic đang cố giảm rủi ro thay vì đưa AI tới mức an toàn, và lo cách tiếp cận này có thể dẫn tới cuộc đua hạ chuẩn an toàn."
+        "Một cựu nhân viên Anthropic cho biết ông đã phải khai có tuyên thệ trong một vụ kiện công ty và cho rằng công nghệ hãng đang xây dựng gây nguy hiểm cho sự sống trên hành tinh. Theo quan điểm của ông, Anthropic không đủ đáng tin cậy để nắm giữ sức ảnh hưởng hiện có.",
+        "Ông nói mình rời Anthropic vì không thể tiếp tục chấp nhận văn hóa và các quyết định của công ty. Ông cũng cho rằng hãng đã không truyền đạt đủ trung thực về cách tiếp cận an toàn và những thay đổi trong cam kết của mình.",
+        "Ông nhận định mức bảo vệ trước rủi ro từ người nội bộ bị hạ: yêu cầu mới chỉ đề cập rủi ro “cơ bản”, thay cho yêu cầu chống “phần lớn” rủi ro nội bộ trước đó.",
+        "Tác giả lo những thay đổi trong chính sách an toàn có thể dẫn tới cuộc đua hạ chuẩn, khi Anthropic có thể viện dẫn hành động của công ty khác để biện minh cho việc giảm mức an toàn của mình. Theo cách hiểu của ông, chính sách phiên bản 3.0 cho phép hãng lập luận rằng việc triển khai là chấp nhận được nếu không làm tăng rủi ro của toàn hệ sinh thái; ông xem đây là sự rời xa cam kết trước đó."
       ],
       "same_event_coverage_ids": [
         "b30f91c1f4dccdd328ab"
@@ -269738,7 +269738,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Cựu nhân viên Anthropic nói không còn tin công ty, nêu lo ngại về thay đổi cam kết an toàn",
+      "editorial_headline_vi": "Cựu nhân viên Anthropic nói công nghệ của hãng gây nguy hiểm, lo thay đổi chính sách sẽ hạ chuẩn an toàn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -269753,39 +269753,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 7.95,
         "answers": {
-          "what": 8,
-          "why": 8,
-          "notable": 9,
-          "meaning": 7
+          "what": 9,
+          "why": 9,
+          "notable": 6,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The 'safer, not safe' conclusion arrives with no grounding in the policy change the author cites.",
-            "fix": "Add that the 3.0 Responsible Scaling Policy removed Anthropic's unilateral ambitious safety commitments and allowed deployment if it did not raise total ecosystem risk (outlet:p008)."
-          },
-          {
-            "question": "what",
-            "problem": "The author's central claim is weakened. The reader does not learn that the author says the technology endangers life on the planet, or that the sworn statement was compelled.",
-            "fix": "State that the author was compelled to give the statement and believes Anthropic's technology is endangering life on the planet (outlet:p001)."
-          },
-          {
             "question": "notable",
-            "problem": "The May 2025 admission is incomplete. The author says they did not explicitly raise concerns then and regrets it, citing exhaustion and health.",
-            "fix": "Add that the author did not raise concerns in May 2025 and regrets it (outlet:p026)."
+            "problem": "The reader does not learn that the weakened insider-risk protection covered ASL-3 safeguards against theft of model weights, or that it changed about eight days before Claude Opus 4 was released.",
+            "fix": "Say that about eight days before Claude Opus 4's release, the ASL-3 requirements guarding model weights were changed from 'most insider risks' to 'basic', excluding sophisticated and state-compromised insiders (outlet:p029)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Vietnamese omits that RSP 3.0 removed Anthropic's unilateral safety commitments and the author's summary that Anthropic is making things 'safer, not safe'.",
+            "fix": "Add that RSP 3.0 removed the unilateral safety commitments after a senior leader's memo argued that 'safe enough' cannot work unilaterally, and that the author sees the company as aiming for safer, not safe (outlet:p008)."
           },
           {
             "question": "why",
-            "problem": "The equity-incentive argument is missing.",
-            "fix": "Mention that the author says staff equity worth many millions, theirs included, creates an incentive to look the other way (outlet:p015)."
+            "problem": "The Vietnamese leaves out supporting context the source gives: concerns raised in writing from September 2024 to May 2025 without enough change, and equity worth millions each month that creates an incentive to look the other way.",
+            "fix": "Briefly add the internal concerns that went unaddressed (outlet:p020) and the equity incentive (outlet:p015)."
           },
           {
-            "question": "notable",
-            "problem": "The scope of the weakened protection is blurred.",
-            "fix": "Note that 'basic' insider risk excludes sophisticated insiders with persistent access to weights and state-compromised insiders (outlet:p029)."
+            "question": "what",
+            "problem": "The Vietnamese calls the author 'ông' (he), but the source never states the author's gender.",
+            "fix": "Use a gender-neutral reference such as 'người này' or 'cựu nhân viên' (outlet:p001)."
           }
         ],
         "writer_boats": [
@@ -269793,8 +269788,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ca65773cc70b0b1c970088cbbc3a0861914b6791a84360318b4442366a49e2d3",
-        "scored_at": "2026-12-16T19:08:50.433796+00:00"
+        "prose_sha256": "019e046c0c017a77c9a9f0094baee498caa26bc39a22479aca7d79d6ea891a49",
+        "scored_at": "2026-12-16T21:16:10.133792+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -270048,10 +270043,10 @@
       "use_original_title": true,
       "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
       "key_points": [
-        "Theo TechCrunch, Google đồng ý trả 1 tỷ USD để dàn xếp các cáo buộc của FTC và công bố kế hoạch cho quản trị viên trường phổ thông chọn phiên bản Google Search không có tính năng AI. Các thay đổi dự kiến được triển khai trong những tháng tới.",
-        "TechCrunch cho biết thay đổi được công bố sau thỏa thuận với Ủy ban Thương mại Liên bang Mỹ (FTC). FTC cáo buộc Google đưa Gemini AI tới người dùng dưới 13 tuổi mà không có sự đồng ý của phụ huynh và vi phạm luật bảo vệ quyền riêng tư trẻ em COPPA.",
-        "Quản trị viên trường phổ thông có thể chọn phiên bản Google Search không có AI Overviews, AI Mode và Google Lens; phiên bản này chỉ có các mục web, hình ảnh, video, tin tức và sách. Google cho biết phụ huynh cũng sẽ có quyền kiểm soát việc con mình được dùng AI hay không.",
-        "TechCrunch nhận xét Google đã đổi lập trường sau phản đối từ trường học, phụ huynh và chính trị gia; trước đó công ty nói không thể tắt AI mà vẫn để trường học dùng Search. Các quyền lựa chọn này vẫn thuộc kế hoạch triển khai trong những tháng tới, còn thỏa thuận dự kiến được trình tòa."
+        "Google công bố sẽ cho quản trị viên trường từ mẫu giáo đến lớp 12 chọn Google Search không có tính năng AI, sau thỏa thuận với Ủy ban Thương mại Liên bang Mỹ (FTC). Hãng nói phụ huynh cũng sẽ có quyền kiểm soát tương tự; các thay đổi dự kiến triển khai trong những tháng tới.",
+        "Chris Phillips, lãnh đạo mảng giáo dục của Google, nói quyết định này dựa trên phản hồi của nhà giáo, phụ huynh, nhà hoạch định chính sách và thỏa thuận với FTC. FTC cáo buộc Google đưa Gemini tới người dùng dưới 13 tuổi khi chưa được cha mẹ đồng ý, vi phạm luật bảo vệ quyền riêng tư trẻ em COPPA.",
+        "Theo TechCrunch dẫn Reuters, Google đồng ý trả 1 tỷ USD để dàn xếp cáo buộc, mức lớn nhất đến nay theo COPPA. Lựa chọn Search mới không có AI Overviews, AI Mode và Google Lens, chỉ còn các thẻ web, hình ảnh, video, tin tức và sách.",
+        "TechCrunch nhận xét Google đã đổi lập trường: hồi tháng 11, hãng nói AI gắn quá sâu với Search nên không thể tắt AI mà vẫn để trường dùng Search. Quyền chọn này hiện mới được công bố và sẽ triển khai trong những tháng tới."
       ],
       "same_event_coverage_ids": [
         "250794cd5d78ba1fc7c5",
@@ -270081,24 +270076,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 9.2,
         "answers": {
           "what": 10,
-          "why": 8,
-          "notable": 6,
-          "meaning": 9
+          "why": 9,
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader does not learn that $1B is a record: the largest COPPA settlement to date, ahead of TikTok's $400M.",
-            "fix": "Add that, per Reuters, it is the largest settlement under COPPA so far, surpassing TikTok's $400 million (p003)."
+            "question": "meaning",
+            "problem": "The Vietnamese omits that Google's November plan would effectively have cut schools off from Search if they restricted AI, and that it reversed after backlash from schools, parents and politicians.",
+            "fix": "Add that the November plan would have disabled Search for schools that restricted AI, and that Google changed course after pushback (outlet:p005)."
           },
           {
-            "question": "why",
-            "problem": "The FTC's accusation loses the word 'deceptively', and Google's own explanation is missing.",
-            "fix": "Say the FTC accused Google of deceptively rolling out Gemini to under-13s (p004), and quote Chris Phillips, Google VP & GM for Education, citing feedback from educators, parents and policymakers (p007)."
+            "question": "notable",
+            "problem": "The reader does not get the scale comparison behind 'largest under COPPA'.",
+            "fix": "Mention that the previous record was TikTok's $400 million FTC settlement (outlet:p003)."
           }
         ],
         "writer_boats": [
@@ -270106,8 +270101,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ab0d44589e095f1f3e62252c25f1e2fe6242aaa1b51b5fe6a0009b9d3209b461",
-        "scored_at": "2026-12-16T19:08:50.433887+00:00"
+        "prose_sha256": "2e2fd3efce8b1c2c91549d14042c6521027d1459a1b226253b5aee4603e4ac73",
+        "scored_at": "2026-12-16T21:16:10.133823+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -270340,6 +270335,547 @@
         "f32d9fcaf5b785761b56"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "5721f67a5081697833db",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bài hướng dẫn cách xây dựng quy trình nghiên cứu khách hàng bằng các công cụ hiện có.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a021c5b96b2a9dbae2c0"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "aebe89dad715cabae765",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/ai-fueled-deals-drive-wall-st-to-brink-of-5t-year-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "118e4679722b825ea21c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "aca19848d698d837b3fd",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "key_points": [
+        "Google giới thiệu Gemini Live 1 và Gemini Live Duplex 1 cho hội thoại thời gian thực; theo hãng, hai mẫu lần lượt đứng thứ ba và thứ nhất trên Artificial Analysis Speech-to-Speech Index (bảng đánh giá mẫu đối thoại giọng nói qua hoàn thành tác vụ, suy luận và lựa chọn của người nghe).",
+        "Google nói Live 1 đáp ứng phản hồi của nhà phát triển về chất lượng giọng, chi phí khi lưu đầu vào để dùng lại và khả năng hoàn thành tác vụ đa ngôn ngữ.",
+        "Google cho biết Duplex 1 đạt trung bình 88,4% trên Full-Duplex-Bench v1.5, bài đánh giá cách mẫu xử lý ngắt lời, tín hiệu lắng nghe và tiếng nói nền. Hãng báo cáo Live 1 hoàn thành 88,0% tác vụ trên bài đánh giá giọng nói đa ngôn ngữ Tau-Bench 3.0 Voice, so với 79,2% của mẫu trước.",
+        "Theo Google, người dùng có thể ngập ngừng hoặc đáp ngắn mà Duplex 1 vẫn tiếp tục cuộc thoại; mẫu này cũng có thể chen lời để chỉ ra lỗi. Hãng cho biết cả hai mẫu được giảm giá 95% cho đơn vị đầu vào đã lưu lại, còn mọi luồng âm thanh của chúng đều mang dấu SynthID để tiếng nói do AI tạo ra có thể được nhận diện."
+      ],
+      "same_event_coverage_ids": [
+        "458bc974533d8da5ee07",
+        "cc1eb05b3e11d7575e12"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Gemini Live 1 và Gemini Live Duplex 1",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo Google, Gemini Live Duplex 1 đứng đầu bảng đo đối thoại giọng nói, Live 1 đứng thứ ba",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "google",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.45,
+        "answers": {
+          "what": 7,
+          "why": 7,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that the models are available now or where to use them.",
+            "fix": "Say that both models can be tried today in Google AI Studio and through the Live Interactions API, and that Live 1 is already in Gemini Live in the Gemini mobile app (outlet:p006)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader never learns what makes Duplex 1 different: it is Google's first full-duplex model and sees, listens and talks at the same time, including watching live video while it speaks.",
+            "fix": "Describe Duplex 1 as full-duplex, able to see, listen and talk simultaneously and to keep watching camera or screen video while speaking (outlet:p005, outlet:p021-p022)."
+          },
+          {
+            "question": "why",
+            "problem": "The problem Duplex 1 is built to solve is missing.",
+            "fix": "Add that current voice AI relies on rigid turn-taking and cuts off when a user drops in a quick acknowledgement (outlet:p013)."
+          },
+          {
+            "question": "what",
+            "problem": "Live 1's scale is missing.",
+            "fix": "Mention that Live 1 targets production voice agents across 70+ languages and 2000+ voices, while Duplex 1 is optimized mainly for English (outlet:p004-p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0aceefc63ebeaf359fa2a106d9b882224edb53b8178d8d40706e78c271335917",
+        "scored_at": "2026-12-16T21:08:41.071438+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "758dd897268484bbfb3b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "76bc5036e65de866924f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e3010c50a3fa0f6bb658",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bài mô tả kiến trúc AWS và một triển khai của khách hàng Sevii.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7814b4ecf9aef17e4041"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "44bbccc1bac17447cb47",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trọng tâm là thứ hạng tư vấn phát hành cổ phiếu của Goldman Sachs; AI chỉ là bối cảnh nhu cầu vốn.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/goldman-to-top-us-equity-sale-ranks-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "250fcb00cd5f631efde3"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c30a16a203d864e66c05",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+      "key_points": [
+        "GitHub mở REST API để giao tối đa 25 cảnh báo quét mã từ cùng một kho mã cho một phiên agentic autofix, tính năng dùng Copilot xử lý các cảnh báo được giao.",
+        "Theo GitHub, API giúp tự động hóa thao tác vốn được thực hiện bằng cách chọn cảnh báo trong danh sách rồi giao cho Copilot.",
+        "Người dùng gửi yêu cầu POST tới đường dẫn agentic-autofixes của kho mã, kèm mảng alert_numbers chứa các cảnh báo muốn giao. Kho mã phải bật agentic autofix và người gửi cần quyền ghi cùng quyền quản lý cảnh báo; phản hồi 202 Accepted chỉ cho biết phiên đã được đưa vào hàng chờ.",
+        "Theo GitHub, khả năng tự động hóa này dành cho khách hàng GitHub Code Security hoặc GitHub Advanced Security trên GitHub Enterprise Cloud, kể cả bản có lưu trú dữ liệu; GitHub Enterprise Server chưa được hỗ trợ."
+      ],
+      "same_event_coverage_ids": [
+        "42d55fba3dcb09ec89d7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub agentic autofix qua REST API",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub cho phép giao tối đa 25 cảnh báo quét mã cùng kho cho một phiên agentic autofix qua API",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.85,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "'chưa được hỗ trợ' (not yet supported) suggests Enterprise Server support is coming; the source only says the feature is not available there.",
+            "fix": "Write 'không có trên GitHub Enterprise Server' (p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1c54bf0f9dee5a9bc9161958a21526ed02e2701ecf7133a683e43df72ae8659f",
+        "scored_at": "2026-12-16T21:07:17.326219+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "109528391aacd5eed230",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/house-lawmakers-call-creation-joint-ai-committee/417832/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9b7184e6a8d58d4371aa"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Đề xuất thành lập ủy ban chung về AI tại Quốc hội Mỹ",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Hakeem Jeffries",
+          "Elissa Slotkin",
+          "Jim Himes"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "40e160ad641d43b62036",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-tech-12-16-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "79e4c6547de6820e1a9c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8be74a59b44545ef841c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Quan hệ đối tác huy động vốn trải rộng trên AI, năng lượng và vật liệu thiết yếu; AI không phải chủ đề chính.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/palmer-luckey-bets-on-american-capital-to-counter-china-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d1110276b151676c0bad"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "75ff4be922ef894497f8",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Thẻ chỉ dẫn tới trang liệt kê các định lý bổ sung, không cung cấp thông tin về một công bố hay diễn biến tin tức.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "089a53e937dc883db5ea"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "142b308c17f6cdf77d33",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/janus-henderson-sees-strong-ai-demand-despite-tech-rout-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9ad42c75cdfc99b6e5fc"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0089c32502ed78a0b07e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "key_points": [
+        "Cyera công bố huy động 1 tỷ USD trong vòng gọi vốn mới, đưa định giá công ty lên 20 tỷ USD. TechCrunch cho biết mức định giá công bố gần nhất của Cyera là 12 tỷ USD vào tháng 6.",
+        "TechCrunch đặt thông tin gọi vốn trong bối cảnh có lo ngại về khả năng kiểm soát các tác nhân AI, tức phần mềm AI tự thực hiện hành động.",
+        "Nền tảng Omni của Cyera theo dõi và phê duyệt hành động của tác nhân AI theo thời gian thực; theo công ty, hệ thống quyết định tác nhân có được phép thao tác với một dữ liệu cụ thể hay không. Tính năng Agent Guardian còn cho doanh nghiệp thấy hoạt động của tác nhân và kiểm soát chúng khi đang chạy.",
+        "Cyera nói sẽ dùng khoản vốn mới để tăng cường hoạt động đưa sản phẩm ra thị trường toàn cầu và tiếp tục mở rộng ra quốc tế."
+      ],
+      "same_event_coverage_ids": [
+        "2d9cc3690dc76cec4729"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cyera gọi vốn 1 tỷ USD",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cyera công bố huy động 1 tỷ USD, đạt định giá 20 tỷ USD giữa mối lo kiểm soát tác nhân AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader never learns who led or joined the round.",
+            "fix": "Add that Cyberstarts led, with Goldman Sachs, Accel, Sequoia and Blackstone taking part (p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Company background is missing.",
+            "fix": "Add that Cyera was founded in 2021 by former Unit 8200 members and is headquartered in New York (p002, p004, p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "31822bdc72061be3938023ee5607cedf7a104007f161920fa121cab6faabdc91",
+        "scored_at": "2026-12-16T21:07:17.326249+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "edf02c61e79383a2cf11",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8e237f5dc24715bc1ef5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Sử dụng công cụ AI để tuyển người tham chiến tại Ukraine",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "4f754e2a41a9af21f566",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2f9ada714f1cfa3a0482"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google cho phép trường học tắt tính năng AI trong Search",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [
+          "Chris Phillips"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "45b7e04aa334a1326fbb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "07efd5bc4f1fafea075e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cảnh báo của lãnh đạo thế giới về rủi ro AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
