@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:28:23.405426+00:00",
-  "input_generated_at": "2026-12-16T16:46:55Z",
+  "generated_at": "2026-12-16T19:23:53.942198+00:00",
+  "input_generated_at": "2026-12-16T18:46:47Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -266560,10 +266560,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-features/india-wants-ai-sovereignty-first-it-needs-200-billion-worth-of-data-centre-equipment",
       "key_points": [
-        "Bộ trưởng Thương mại và Công nghiệp Ấn Độ Piyush Goyal nói nước này cần nhập ít nhất 150–200 tỷ USD thiết bị trung tâm dữ liệu, đặc biệt là chip NVIDIA và GPU (bộ xử lý đồ họa).",
-        "Analytics India Magazine giải thích tham vọng AI của Ấn Độ đòi hỏi thêm năng lực tính toán; các trung tâm dữ liệu cần nhiều GPU, máy chủ, thiết bị mạng và hệ thống lưu trữ. Goyal cho rằng ngành trung tâm dữ liệu có thể thu hút khoảng 200 tỷ USD đầu tư trong sáu đến bảy năm tới.",
-        "IndiaAI Mission hiện cho startup và cơ sở học thuật tiếp cận hơn 38.000 GPU. Startup Policy Forum nói nguồn cung thiết bị tính toán dự kiến tăng cũng nên giúp các công ty trẻ tiếp cận năng lực này với giá phải chăng.",
-        "Ông cũng nêu cơ hội xuất khẩu sang Mỹ bảng mạch, linh kiện điện tử, thiết bị mạng, máy chủ và sản phẩm lưu trữ."
+        "Theo thỏa thuận thương mại tạm thời Ấn Độ–Mỹ, Ấn Độ dự định mua 500 tỷ USD hàng Mỹ trong năm năm, gồm năng lượng, máy bay, GPU và thiết bị trung tâm dữ liệu. Bộ trưởng Piyush Goyal nói riêng thiết bị trung tâm dữ liệu, đặc biệt là chip NVIDIA và GPU (bộ xử lý đồ họa), sẽ cần nhập ít nhất 150–200 tỷ USD; ông cho rằng lĩnh vực này có thể thu hút khoảng 200 tỷ USD đầu tư trong sáu đến bảy năm.",
+        "Analytics India Magazine giải thích tham vọng AI của Ấn Độ cần thêm năng lực tính toán: các trung tâm dữ liệu dùng GPU, máy chủ, thiết bị mạng và hệ thống lưu trữ để phát triển, vận hành mô hình AI.",
+        "IndiaAI Mission hiện cho các startup và cơ sở học thuật tiếp cận hơn 38.000 GPU; Startup Policy Forum nói nguồn cung tăng thêm cũng nên đến được các công ty trẻ với giá họ có thể chi trả.",
+        "Ashok Chandak, lãnh đạo IESA và SEMI India, cho rằng Ấn Độ cần vượt khỏi khâu lắp ráp, tăng giá trị sản xuất và thiết kế trong nước; ông cũng nêu cơ hội xuất khẩu sang Mỹ bảng mạch, linh kiện, thiết bị mạng, máy chủ và sản phẩm lưu trữ."
       ],
       "same_event_coverage_ids": [
         "5ab7da8779205d8de8eb"
@@ -266579,7 +266579,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bộ trưởng Ấn Độ nói nước này cần nhập ít nhất 150–200 tỷ USD thiết bị trung tâm dữ liệu cho AI",
+      "editorial_headline_vi": "Ông Goyal nói Ấn Độ cần nhập 150–200 tỷ USD thiết bị trung tâm dữ liệu trong kế hoạch mua hàng Mỹ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -266592,40 +266592,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 5.15,
+        "value": 8.05,
         "answers": {
-          "what": 5,
-          "why": 8,
-          "notable": 4,
-          "meaning": 4
+          "what": 8,
+          "why": 9,
+          "notable": 9,
+          "meaning": 5
         },
-        "hard_errors": [
-          {
-            "kind": "role",
-            "summary_text": "Ông cũng nêu cơ hội xuất khẩu sang Mỹ bảng mạch, linh kiện điện tử, thiết bị mạng, máy chủ và sản phẩm lưu trữ.",
-            "explanation": "The export opportunities were raised by Ashok Chandak, president of IESA and SEMI India (outlet:p021), not by Goyal. Chandak is never introduced in the Vietnamese, so 'Ông' points back to Goyal, the only man named."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
+            "question": "meaning",
+            "problem": "A reader would take the $500 billion purchase plan as a firm commitment. Goyal explicitly said it is an intention to buy, subject to availability, technical feasibility and commercial terms, and is not legally binding.",
+            "fix": "Add a sentence: Goyal said the $500 billion figure is an intention to buy, depending on availability, technical feasibility and commercial terms, not a legally binding commitment (outlet:p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text leaves out the view that stronger technology partnerships could draw global data centre operators and investors to India and support facilities built for heavier AI workloads.",
+            "fix": "Briefly add Anshuman Magazine's (CBRE) point about drawing data centre investors and building AI-capable facilities (outlet:p013-p014)."
+          },
+          {
             "question": "what",
-            "problem": "The reader does not learn that the import figure belongs to the India-US interim trade agreement, or that the equipment would come from the US.",
-            "fix": "State that under the India-US interim trade agreement India intends to buy $500 billion of US products over five years, and that data centre equipment would be a large share of it (outlet:p007, p008)."
-          },
-          {
-            "question": "notable",
-            "problem": "The non-binding status of the purchase figure is missing.",
-            "fix": "Add Goyal's clarification that the $500 billion is an intention subject to availability, feasibility and commercial terms, not a legally binding commitment (outlet:p010)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The export opportunities are credited to an unnamed 'ông' who reads as Goyal.",
-            "fix": "Attribute them to Ashok Chandak of IESA/SEMI India (outlet:p021). His point that India must move beyond assembly toward higher domestic value addition (outlet:p020) could go with it."
-          },
-          {
-            "question": "meaning",
-            "problem": "The wider industry view of the deal is missing.",
-            "fix": "Briefly add that CBRE's Anshuman Magazine and Nasscom expect the deal to strengthen India's AI and data centre ecosystem and draw global operators (outlet:p013, p014, p022)."
+            "problem": "The setting of Goyal's statement is missing.",
+            "fix": "Say Goyal made the remarks at a media briefing in Miami (outlet:p009)."
           }
         ],
         "writer_boats": [
@@ -266633,8 +266622,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "06d0677f107677cd3d00febeaf58a2a5cdf5b90a37d036ab63cdca6b2470497f",
-        "scored_at": "2026-12-16T15:34:05.522785+00:00"
+        "prose_sha256": "766f8226fd2a85d6c9487123eca60af3bf49c6a51b5c2ea1c2e479572bd18d49",
+        "scored_at": "2026-12-16T19:21:49.204766+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -267262,10 +267251,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/16/2026/companies-adjust-to-a-reality-of-tech-outages-and-cyberattacks",
       "key_points": [
-        "Allstate cho biết đã khóa quyền truy cập hệ thống tháng trước sau vụ tấn công mạng mà hãng tin là có AI hỗ trợ. Principal Financial, một công ty quản lý hưu trí lớn tại Mỹ, vừa hoạt động trở lại sau 12 ngày gián đoạn.",
-        "Semafor nhận xét các đợt gián đoạn từ tài khoản tài chính đến ứng dụng công nghệ đang được quy cho hai khả năng: tấn công dùng AI hoặc bản cập nhật trục trặc để đối phó với chúng.",
-        "Trong hai trường hợp bài báo nêu, Allstate chủ động khóa truy cập sau vụ tấn công bị nghi ngờ, còn Principal Financial phải chờ 12 ngày mới lên mạng trở lại.",
-        "Semafor cho rằng ngành tài chính chuẩn bị tốt hơn nhiều ngành khác nhưng cũng dễ chịu tác động nặng: nếu doanh nghiệp lỡ thanh toán hoặc hạn chế rút tiền vào thời điểm quan trọng, việc không truy cập được tài khoản có thể dẫn tới tổn thất cụ thể hơn."
+        "Allstate cho biết đã đóng quyền truy cập hệ thống tháng trước sau vụ tấn công mạng mà hãng nghi có dùng AI.",
+        "Semafor cho rằng các đợt gián đoạn từ tài khoản tài chính đến ứng dụng công nghệ có thể bị quy cho tấn công dùng AI hoặc những bản cập nhật trục trặc được đưa ra để ngăn tấn công.",
+        "Principal Financial, một trong những công ty quản lý quỹ hưu trí lớn nhất Mỹ, vừa hoạt động trở lại sau 12 ngày gián đoạn.",
+        "Semafor nhận định người dùng nên chuẩn bị cho một thực tế mới với những đợt gián đoạn lặp lại. Theo Semafor, dù ngành tài chính chuẩn bị tốt hơn nhiều ngành khác, việc không vào được tài khoản ngân hàng hay đầu tư đặc biệt gây bất ổn và có thể dẫn đến tổn thất cụ thể nếu công ty lỡ kỳ chi trả hoặc hạn chế rút tiền vào thời điểm quan trọng."
       ],
       "same_event_coverage_ids": [
         "227df7dc4a017b562efa"
@@ -267281,7 +267270,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Allstate nghi bị tấn công mạng dùng AI, Principal Financial vừa trở lại sau 12 ngày gián đoạn",
+      "editorial_headline_vi": "Allstate nghi bị tấn công dùng AI, Principal gián đoạn 12 ngày giữa các sự cố công nghệ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -267294,24 +267283,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.95,
+        "value": 8.65,
         "answers": {
-          "what": 9,
-          "why": 9,
+          "what": 10,
+          "why": 10,
           "notable": 6,
-          "meaning": 8
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader never learns that LSEG's CEO said AI has changed the rules and that LSEG might put cryptography investment ahead of new products. That is the story's clearest sign of how the industry is responding.",
-            "fix": "Add Schwimmer's quote and the possible reprioritization of cryptography investment (outlet:p002)."
+            "problem": "The reader never learns that LSEG CEO David Schwimmer said AI has clearly changed the rules of the game, or that LSEG might put cryptography investments ahead of new product rollouts. This is the story's main industry reaction.",
+            "fix": "Add a sentence with Schwimmer's quote and LSEG's possible reprioritization of cryptography spending over new products, credited to his interview with Semafor (outlet:p002)."
           },
           {
             "question": "meaning",
-            "problem": "Paragraph 3 mostly repeats paragraph 1, and the 'new reality of rolling outages' framing is thin.",
-            "fix": "Replace the repetition with the source's warning that readers should expect rolling outages across financial accounts and tech apps, and that losing account access is especially destabilizing (outlet:p001, outlet:p003)."
+            "problem": "The Vietnamese keeps 'better prepared' but drops the source's contrast that the financial industry is also more vulnerable.",
+            "fix": "Say the financial industry is better prepared than most but also more vulnerable (outlet:p003)."
           }
         ],
         "writer_boats": [
@@ -267319,8 +267308,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "854580bee9019800af7c1c2e2d3e85e275b7fe6922022b93d43627433f92e102",
-        "scored_at": "2026-12-16T15:18:19.325757+00:00"
+        "prose_sha256": "fafe850c5cc98822172f82bd7b2a8c9b302efa0aeb8051135da1c74fc86eba5d",
+        "scored_at": "2026-12-16T19:23:53.926561+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -267591,10 +267580,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
       "key_points": [
-        "Vài giờ làm bảng tính với Skydive đã dùng hết 75% hạn mức token hằng tuần của tác giả The Verge. Chế độ điều khiển máy tính bằng giọng nói này thuộc ứng dụng ChatGPT trên máy tính, hiện chỉ có trên macOS và yêu cầu gói Pro giá 100 USD mỗi tháng trở lên.",
-        "Skydive nghe lệnh, dùng con trỏ riêng để thao tác trên màn hình và cho phép người dùng dừng bất cứ lúc nào. Theo tác giả The Verge, nó không ngắt lời khi họ nghĩ thành tiếng, có thể theo kịp lúc họ nói nhầm rồi sửa lại, và chủ yếu phản hồi bằng chữ trên màn hình.",
-        "Trong lần dùng của tác giả The Verge, Skydive tự phân loại khoản chi ở Chipotle vào mục ăn ngoài mà không cần được chỉ rõ. Khi tác giả đọc các khoản chi từ thẻ tín dụng, công cụ cũng điền đúng ngày cho những khoản tiếp theo sau khi họ nói các khoản ấy thuộc ngày 17/11.",
-        "Tác giả The Verge xem Skydive là công cụ hữu ích cho việc cụ thể trong một khoảng thời gian xác định, nhưng chưa tin giao nó cả dự án để tự làm trong lúc mình làm việc khác."
+        "Thử Skydive, tác giả The Verge thấy chế độ điều khiển máy tính bằng giọng nói của ChatGPT nhanh, giỏi đến mức khiến họ đổi ý về việc nói với máy. Công cụ hiện chỉ có trên macOS, đòi gói Pro từ 100 USD mỗi tháng cùng quyền ghi âm và màn hình; OpenAI nói không lưu ảnh hay video màn hình.",
+        "Theo tác giả, Skydive hấp dẫn vì hiểu yêu cầu chưa đầy đủ, tìm cách khác khi vướng mắc và chủ yếu làm việc trong im lặng. Trong lần hỏi về lịch của tác giả, Skydive xem nội dung trên màn hình; Muse cũng trả lời được nhưng đã kết nối với lịch cá nhân và công việc của họ.",
+        "Theo tác giả The Verge, Skydive tự nhờ Claude sửa bảng chi tiêu khi được yêu cầu thêm mục “sundries”. Skydive viết lời nhắc gửi Claude, rồi Claude làm theo và cập nhật bảng.",
+        "Tác giả tin Skydive đủ để nhận việc lúc họ đi pha cà phê, nhưng chỉ xem nó hợp với nhiệm vụ cụ thể, chưa phải cả dự án. Vài giờ làm bảng tính dùng hết 75% hạn mức token tuần; tác giả thích dùng giọng nói khi ở một mình, thấy máy thao tác và máy giữ im lặng."
       ],
       "same_event_coverage_ids": [
         "4f8c3bfb8aa513627df8"
@@ -267608,7 +267597,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "The Verge thử Skydive trên macOS: vài giờ làm bảng tính dùng 75% hạn mức token tuần",
+      "editorial_headline_vi": "The Verge thử Skydive trên macOS: trợ lý giọng nói nhanh, ít nói khiến tác giả đổi ý",
       "summary_sources": [
         {
           "id": "outlet",
@@ -267623,34 +267612,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.45,
+        "value": 7.9,
         "answers": {
-          "what": 6,
-          "why": 6,
+          "what": 9,
+          "why": 8,
           "notable": 7,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader never learns the writer's verdict: Skydive is quick, 'almost eerie' in how good it is, and made them rethink their aversion to voice control. Leading with the 75% token cost frames a mostly positive review as a cost story.",
-            "fix": "Open with the writer's overall impression (outlet:p001, p003) and give the token cost as a secondary caveat (outlet:p015)."
-          },
-          {
-            "question": "why",
-            "problem": "The reasons the writer liked it are missing: it sits between a chatbot and rigid voice commands, reads between the lines, and needs only what is on screen rather than standing account access the way Muse does.",
-            "fix": "Add the writer's explanation of its appeal (outlet:p008) and the screen-only comparison with Muse (outlet:p013)."
+            "question": "meaning",
+            "problem": "The Muse sentence states a fact without the author's point. The reader misses that Skydive gives scheduling help without permanent calendar access, which the author prefers on privacy grounds.",
+            "fix": "Say the author felt queasier about how much data Muse holds, while Skydive only read the screen and needed no permanent calendar access (outlet:p013)."
           },
           {
             "question": "notable",
-            "problem": "The striking 'computers using computers' moment is missing: Skydive wrote its own polite prompt to Claude to edit the spreadsheet. The privacy requirement to let it record audio and screen is also missing.",
-            "fix": "Mention the Claude-prompting episode (outlet:p005) and the audio and screen recording permission, with OpenAI's statement that it doesn't save screen images or video (outlet:p004)."
+            "problem": "The concrete data-entry results are missing.",
+            "fix": "Add that during an hour of reading out card charges it asked for a repeat only once, filled in dates from context, and labelled a Chipotle charge 'dining out' unprompted (outlet:p009)."
           },
           {
             "question": "meaning",
-            "problem": "The writer's closing takeaways are dropped: they would trust it with a prompt while making coffee, and they want voice input in private, with visible actions and no chit-chat.",
-            "fix": "Add the coffee-break level of trust (outlet:p016) and the conclusion about when voice input works (outlet:p017-p018)."
+            "problem": "The author's view of where Skydive fits best is lost.",
+            "fix": "Note that the author sees it as best for problems that need help along the way, not as a supercharged voice-input system (outlet:p011)."
+          },
+          {
+            "question": "why",
+            "problem": "The patient-listener point, a main reason the author changed their mind, is not given.",
+            "fix": "Add that Skydive listens while the user thinks aloud, does not cut them off, and adjusts when they correct themselves mid-sentence (outlet:p006, outlet:p007)."
           }
         ],
         "writer_boats": [
@@ -267658,8 +267647,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "bfb815a025f0a1d9cf0483696a7bb81a8e278ddfc77e2aac9a0fab189e83d93c",
-        "scored_at": "2026-12-16T17:25:08.750575+00:00"
+        "prose_sha256": "2111183cb7ef4313d2e5ea72fc1721dcf1c231899c56663466a93dce6f37b1ed",
+        "scored_at": "2026-12-16T19:21:49.204589+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -267777,10 +267766,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee",
       "key_points": [
-        "Theo số liệu Anthropic được Analytics India Magazine dẫn lại, công ty có 43.000 tác nhân AI nội bộ (hệ thống xử lý nhiệm vụ), so với 5.300 nhân viên. Tỷ lệ tác nhân làm việc trong nhóm từ 10 trở lên tăng từ 1% vào tháng 3 lên 72% vào tháng 10.",
-        "Anthropic cho biết nhóm lớn hoàn thành nhiệm vụ nhanh hơn nhờ chia việc giữa các tác nhân. Trong một thử nghiệm có đối chứng, nhóm 20 tác nhân giúp một bước huấn luyện mô hình AI nhanh gấp 1,9 lần, so với 1,5 lần ở nhóm năm tác nhân.",
-        "Trong thử nghiệm có đối chứng, Anthropic cho biết nhóm 20 tác nhân giúp một bước huấn luyện mô hình AI nhanh gấp 1,9 lần, so với 1,5 lần ở nhóm năm tác nhân. Ở thí nghiệm thiết kế kháng thể, nhóm 100 tác nhân đạt chất lượng thiết kế dự đoán tương đương nhóm 10 tác nhân trong khoảng nửa thời gian.",
-        "Anthropic cảnh báo thêm tác nhân không luôn làm năng suất tăng tương ứng: chúng có thể trùng việc hoặc tốn thời gian phối hợp. Công ty cho biết đã áp dụng danh tính có thể truy vết, môi trường chạy cách ly và giới hạn truy cập mạng; khoảng một phần ba lượng token đầu ra tháng 10 dành cho kiểm tra công việc, còn giám sát và bảo mật cần tăng theo năng lực tác nhân."
+        "Theo dữ liệu Anthropic được Analytics India Magazine dẫn lại, công ty có 43.000 tác nhân AI (hệ thống tự xử lý nhiệm vụ) nội bộ, so với 5.300 nhân viên. Tỷ lệ tác nhân làm việc trong nhóm ít nhất 10 tăng từ 1% vào tháng 3 lên 72% vào tháng 10.",
+        "Anthropic nói nhóm đông hoàn thành việc nhanh hơn nhờ chia việc; trong một thử nghiệm có đối chứng, nhóm 20 tác nhân giúp một bước huấn luyện mô hình AI nhanh gấp 1,9 lần, so với 1,5 lần ở nhóm năm. Trong thí nghiệm thiết kế kháng thể, nhóm 100 tác nhân đạt chất lượng thiết kế dự đoán ngang nhóm 10 trong khoảng nửa thời gian.",
+        "Anthropic cho biết khoảng 70% đầu ra tháng 10 đến từ công việc mà một người cần ít nhất một tuần để hoàn thành, so với 4% vào tháng 3. Trong các kênh nội bộ công khai của Anthropic, 99,3% tin nhắn tháng 10 được gửi đến hoặc từ tác nhân.",
+        "Anthropic cảnh báo thêm tác nhân không luôn làm năng suất tăng tương ứng: chúng có thể làm trùng việc hoặc tốn thời gian phối hợp. Công ty kỳ vọng các nhà nghiên cứu dùng nhóm tác nhân nhiều hơn cho nghiên cứu khoa học quy mô lớn, đồng thời nhấn mạnh giám sát và bảo mật phải tăng theo năng lực của chúng."
       ],
       "same_event_coverage_ids": [
         "db76fc9efd37153a5c37"
@@ -267794,7 +267783,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic có 43.000 tác nhân AI nội bộ; thử nghiệm cho thấy nhóm lớn làm việc nhanh hơn",
+      "editorial_headline_vi": "Anthropic nói có 43.000 tác nhân AI nội bộ; nhóm đông hơn làm nhanh hơn trong thử nghiệm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -267807,29 +267796,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.45,
+        "value": 9.4,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
-          "notable": 7,
+          "notable": 9,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "Paragraph 3 repeats the 20-agent versus 5-agent training test already given in paragraph 2, which wastes room the story's key figures need.",
-            "fix": "Remove the repeated sentence and use the space for the week-long-task figure: about 70% of October output came from work taking a human at least a week, up from 4% in March (p010)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader does not learn that almost all communication in Anthropic's internal channels now involves agents.",
-            "fix": "Add that 99.3% of messages in October were sent to or from agents (p012), and optionally that successful open-ended sessions rose from 5% to 41% (p011)."
-          },
-          {
             "question": "meaning",
-            "problem": "Anthropic's forward-looking conclusion is missing.",
-            "fix": "Add that Anthropic expects researchers to increasingly use agent teams for large-scale scientific research (p017)."
+            "problem": "The reader does not learn which safeguards Anthropic says it already has, or how much agent effort goes into checking.",
+            "fix": "Add the traceable agent identities, sandboxed execution and network-access restrictions, and that about a third of agents' output tokens in October went to checking their own or other agents' work (outlet:p016)."
+          },
+          {
+            "question": "notable",
+            "problem": "The growth in open-ended tasks is missing.",
+            "fix": "Add that successful agent sessions involving open-ended tasks rose from 5% in March to 41% in October (outlet:p011)."
           }
         ],
         "writer_boats": [
@@ -267837,8 +267821,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "94f51ce2be24e928d55a2101d024386e314de57ef989de6d8760ed4116d1eb2f",
-        "scored_at": "2026-12-16T17:25:08.750606+00:00"
+        "prose_sha256": "ece22ab8398dd60788353c37ecdd25afcab231b51c56c6497f20eb83f6e19970",
+        "scored_at": "2026-12-16T19:21:49.204702+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -269441,6 +269425,921 @@
         "availability": "global",
         "is_leak": false
       }
+    },
+    {
+      "id": "aca39f813eea9ac6a3e8",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The source is a standing description of Claude’s constitution, with no reported announcement or dated change.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.anthropic.com/constitution",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f5d0e47404b6d11df3d6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "900b9d364dbfdb3385bd",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/12/16/2026/ai-is-moving-faster-than-the-world-can-digest-it-openai-skydive",
+      "key_points": [
+        "Theo góc nhìn của tác giả bài viết trên Semafor, OpenAI có thể mở cuộc đua thay bàn phím và bàn di chuột bằng Skydive, giao diện điều khiển bằng giọng nói.",
+        "Semafor cho rằng nhiều doanh nghiệp và người dùng chưa hiểu rõ rủi ro bảo mật, riêng tư của các trợ lý AI có thể tự thực hiện tác vụ; Amazon và United Airlines đang chặn chúng mua hàng, làm giới hạn việc trợ lý có thể làm.",
+        "Sau ba tháng ra mắt, Sweetgreen vẫn là nhà hàng duy nhất tích hợp trực tiếp với Muse của Meta, theo Semafor. Tác giả nhận xét Skydive cũng phải thuyết phục doanh nghiệp và người dùng khi giao diện này nhìn thấy toàn bộ màn hình và nghe lời họ nói.",
+        "Theo Semafor, nếu các công ty AI không đưa được phần còn lại của hệ sinh thái công nghệ theo kịp, người dùng sớm có thể vượt lên trong khi người dùng phổ thông có nguy cơ chán nản với những công cụ chỉ hoạt động một phần."
+      ],
+      "same_event_coverage_ids": [
+        "91ea9f7c91b9c6c7d867"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Consumer AI adoption and business models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Semafor: Skydive có thể mở cuộc đua điều khiển AI bằng giọng nói, nhưng hệ sinh thái còn nhiều rào cản",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/16/2026/ai-is-moving-faster-than-the-world-can-digest-it-openai-skydive"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.15,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn the writer's stated test for Skydive: early security and safety tests will be key.",
+            "fix": "Add that early security and safety testing will decide whether Skydive wins over businesses and users (outlet:p007)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader misses that the ecosystem problem matters most for the big businesses AI labs expect to pay top dollar.",
+            "fix": "Note that the writer says this is especially true for the large companies the labs count on to pay high prices (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The competitive context is missing: Google launched its own AI assistant this week, showing cash-rich incumbents can catch up fast.",
+            "fix": "Briefly mention Google's assistant launch as the writer's evidence that rivals are close behind (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3d686f9604c70cfe7f9ae890257cf5a429e361620faadfc9f1bb9276a5c95b6b",
+        "scored_at": "2026-12-16T19:08:50.433620+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "24e887421edae4d40bdf",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-16/the-race-to-control-ai-has-less-than-a-year-left-ex-cyber-director-says",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "66eb302c933d3b75ef74"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a34afa437a6d9b46b67b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "key_points": [
+        "Meta bắt đầu triển khai Muse bản beta trên kính thông minh tại Mỹ; người dùng có thể gọi trợ lý bằng tên Muse.",
+        "Theo Meta, người đeo kính có thể nhờ Muse đặt lời nhắc giảm giá cho món hàng đang nhìn thấy hoặc sửa tài liệu qua kính rồi xem phần chỉnh sửa trên điện thoại.",
+        "Bản beta chưa hỗ trợ một số kết nối âm nhạc, Live AI, autocapture và các trải nghiệm chỉ đường; người dùng có thể đổi sang Meta AI trong phần cài đặt kính, nhưng mỗi lần chỉ một trợ lý hoạt động.",
+        "The Verge cho rằng khả năng xử lý tác vụ phức tạp của Muse đầy đủ vẫn cần được thử nghiệm: mẫu Muse Spark trên Ray-Ban Meta Audio thường lúng túng với lệnh phức tạp. Trong các lần thử trước của The Verge, Muse có thể dọn email và xử lý yêu cầu mua sắm, nhưng lượng dữ liệu nó được truy cập đã làm dấy lên lo ngại về quyền riêng tư."
+      ],
+      "same_event_coverage_ids": [
+        "295454ff0ef42b9dabd1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Muse on Meta AI smart glasses",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Victoria Song"
+        ],
+        "availability": "region_locked:US",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Meta bắt đầu đưa Muse bản beta lên kính thông minh tại Mỹ, nhưng nhiều tính năng còn thiếu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn which glasses get the Muse beta.",
+            "fix": "Add the compatible models: Meta Glasses, Ray-Ban Meta (Gen 3), Ray-Ban Meta (Gen 2), Ray-Ban Meta Audio, Oakley Meta HSTN and Oakley Meta Vanguard (outlet:p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Muse Spark comes across as only struggling. The source says it is fine for basic queries and tasks like reminders.",
+            "fix": "Say that The Verge found Muse Spark fine for basic tasks such as setting reminders but often confused by complex commands (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ef9f005fb94be692b29c1c2949601133ce6ff735cbbef8e020cab0493b342f02",
+        "scored_at": "2026-12-16T19:12:53.473483+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c1097af6ccd6cbaebd0c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "key_points": [
+        "Cognition, hãng phát triển trợ lý lập trình AI Devin, công bố mua Zellic, công ty bảo mật nổi tiếng với công việc trong lĩnh vực tiền mã hóa. Thương vụ gồm V12, một tác nhân AI tự kiểm tra bảo mật ứng dụng từng tách khỏi Zellic; chưa đầy hai tháng trước, Cognition đã mua Corridor Security.",
+        "Cognition nhận định an ninh mạng sẽ là mối đe dọa cấp bách nhất với mọi công ty trong 6–12 tháng tới và nói họ đang chuẩn bị cho nguy cơ nhiều tác nhân AI độc hại liên tục tấn công các hệ thống.",
+        "Zellic từng làm việc cho ZCash, Solana Foundation và Polymarket; TechCrunch cũng ghi nhận các vụ xâm nhập DoorDash, Athene và một loạt cuộc tấn công vào hạ tầng chính phủ Mỹ trong tháng 12 do bên tấn công dùng AI thực hiện. Sản phẩm Devin Red Team của Cognition dùng nhiều tác nhân AI tìm lỗ hổng ở các mức quyền truy cập khác nhau, còn Security Bot phân loại và bắt đầu xử lý những lỗ hổng đó.",
+        "Đồng sáng lập Steve Hao cho rằng AI đang giảm chi phí tấn công mạnh hơn chi phí phòng thủ: bên tấn công đã dùng các mô hình AI tiên tiến, trong khi bên bảo vệ thường vẫn dựa vào công nghệ đã dùng suốt 30 năm."
+      ],
+      "same_event_coverage_ids": [
+        "f7767422f89be6bff672"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cognition’s acquisition of Zellic",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Alex Stamos"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cognition mua Zellic và công cụ V12, tiếp tục mở rộng mảng bảo mật trước nguy cơ tấn công bằng AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that the price and terms were not disclosed, or that Cognition hired Alex Stamos as chief security officer earlier this year.",
+            "fix": "Add that Cognition declined to give details on the terms (outlet:p003) and that it brought on Alex Stamos as CSO earlier this year (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "Zellic's clients and the December attacks sit in one sentence, which blurs two unrelated points. The text also does not say that Devin Red Team is a new product.",
+            "fix": "Put the attacks in their own sentence and say that Devin Red Team was released earlier this month (outlet:p006, outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "7cb0dd3b64b07342f7a2d3a128ee296695824b9e098fafd20e460821d86280bc",
+        "scored_at": "2026-12-16T19:12:53.473527+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "213b014f107285679bc3",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "key_points": [
+        "Một cựu nhân viên Anthropic viết rằng họ không còn tin công ty đủ đáng tin cậy với sức ảnh hưởng hiện có; tháng 11, họ đã đưa ra lời khai có tuyên thệ trong một vụ kiện chống Anthropic.",
+        "Tác giả nói đã rời Anthropic vì không thể tiếp tục chấp nhận văn hóa và các quyết định của công ty, đồng thời cho rằng Anthropic chưa truyền đạt đủ thành thật về cách tiếp cận an toàn và những thay đổi trong cam kết.",
+        "Theo tác giả, khoảng tám ngày trước khi Claude Opus 4 ra mắt, yêu cầu an ninh chống người trong nội bộ lấy cắp trọng số mô hình đã thay đổi; tác giả đánh giá mức bảo vệ này bị giảm vì yêu cầu mới không còn bao gồm phần lớn rủi ro từ người trong nội bộ. Tác giả cũng nói từng nêu lo ngại qua nhiều kênh từ tháng 9/2024 đến tháng 5/2025, nhưng thừa nhận lúc phát hành mô hình vào tháng 5/2025, bản thân đã cho rằng rủi ro triển khai nhìn chung thấp.",
+        "Tác giả bài viết cho rằng Anthropic đang cố giảm rủi ro thay vì đưa AI tới mức an toàn, và lo cách tiếp cận này có thể dẫn tới cuộc đua hạ chuẩn an toàn."
+      ],
+      "same_event_coverage_ids": [
+        "b30f91c1f4dccdd328ab"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Criticism of Anthropic’s trustworthiness",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cựu nhân viên Anthropic nói không còn tin công ty, nêu lo ngại về thay đổi cam kết an toàn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.15,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The 'safer, not safe' conclusion arrives with no grounding in the policy change the author cites.",
+            "fix": "Add that the 3.0 Responsible Scaling Policy removed Anthropic's unilateral ambitious safety commitments and allowed deployment if it did not raise total ecosystem risk (outlet:p008)."
+          },
+          {
+            "question": "what",
+            "problem": "The author's central claim is weakened. The reader does not learn that the author says the technology endangers life on the planet, or that the sworn statement was compelled.",
+            "fix": "State that the author was compelled to give the statement and believes Anthropic's technology is endangering life on the planet (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "The May 2025 admission is incomplete. The author says they did not explicitly raise concerns then and regrets it, citing exhaustion and health.",
+            "fix": "Add that the author did not raise concerns in May 2025 and regrets it (outlet:p026)."
+          },
+          {
+            "question": "why",
+            "problem": "The equity-incentive argument is missing.",
+            "fix": "Mention that the author says staff equity worth many millions, theirs included, creates an incentive to look the other way (outlet:p015)."
+          },
+          {
+            "question": "notable",
+            "problem": "The scope of the weakened protection is blurred.",
+            "fix": "Note that 'basic' insider risk excludes sophisticated insiders with persistent access to weights and state-compromised insiders (outlet:p029)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ca65773cc70b0b1c970088cbbc3a0861914b6791a84360318b4442366a49e2d3",
+        "scored_at": "2026-12-16T19:08:50.433796+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "6b7ddceca57e3c7ecba1",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a general stock-market update; AI spending is only one cited concern.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/volatility-s-the-price-of-admission-says-ponczek-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d69ddf6ef41615658d3b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "bb31b466909a0c8873e0",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A casual forum question and discussion, without substantive reporting or a developed analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50922488",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3903e3a53e2d1113265f",
+        "7f3930578879c3d0fcfa"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b1d1beb3ba17b0076063",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The article is a walkthrough for retrieving, verifying, and installing packaged skills.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "dbc3f49e6aa1481b2964"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1cfba329b887f350fe53",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The article teaches readers to build a streaming market-data pipeline.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "74e6b591e6f3acf4fce5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f30172a6e27ef8394e3e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "key_points": [
+        "Trong bài thử lập trình của Requesty, DeepSeek V4.1 Flash 1214 giải được 113 trên 129 tác vụ, đạt 87,6% và đồng hạng tư trong 36 mẫu với Claude Sonnet 5.5 và GPT-6 Astra. Bài thử dùng các thay đổi từ hệ thống Go của Requesty; một tác vụ chỉ được tính là giải xong khi toàn bộ bài kiểm tra ẩn và bài kiểm tra sẵn có đều đạt.",
+        "Requesty chạy hai phiên bản DeepSeek trên cùng tác vụ, bộ công cụ và máy; mỗi mẫu làm việc qua một agent (chương trình dùng mô hình để đọc, sửa và chạy mã), tối đa 80 lượt cho mỗi tác vụ.",
+        "Ở nhóm tác vụ xhard (rất khó), tỷ lệ giải xong của bản 1214 là 83,3%, so với 46,7% của bản 1017; ở nhóm xtreme (cực khó), hai tỷ lệ lần lượt là 55,6% và 27,8%. Hai bản cùng giải được 91 tác vụ, nhưng bản 1017 vẫn giải được ba tác vụ mà bản 1214 bỏ lỡ.",
+        "Theo Requesty, trong mười mẫu đứng đầu bài thử này, bản 1214 có chi phí thấp nhất cho mỗi tác vụ giải được: khoảng 0,13 USD, so với 0,30 USD của mẫu rẻ tiếp theo. Kết quả chỉ dựa trên một lần chạy mỗi mẫu; Requesty còn đánh dấu bốn tác vụ bản 1214 giải được là có khả năng đã thấy đáp án, và tỷ lệ giải xong của bản này là 84,5% nếu loại chúng."
+      ],
+      "same_event_coverage_ids": [
+        "980d27d4a4d321f07129"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek V4.1 Flash 1214 coding benchmark results",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DeepSeek V4.1 Flash 1214 đồng hạng tư, rẻ nhất nhóm mười mẫu đầu trong bài thử lập trình của Requesty",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.4,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader never learns the headline improvement over the previous version: the overall solve rate rose from 72.9% to 87.6%, a gain of 15 points.",
+            "fix": "State 1214's 87.6% against 1017's 72.9% (a 15-point gain), run the day after release on the same tasks, harness and machine (p002, p073)."
+          },
+          {
+            "question": "notable",
+            "problem": "The size of the cost advantage over the models ranked above it is missing.",
+            "fix": "Add that the three higher-ranked models cost 7.7x to 30x more per solved task ($1.01-$3.90), and that the whole run cost $14.86 (p001, p071)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that the large gain on hard tasks came at roughly the same cost per solved task as 1017.",
+            "fix": "Mention $0.132 vs $0.120 per solved task, with the total run at $14.86 vs $11.31 (p047)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "17fc975c7060a66a378f9a9f8c527536f3fe0ceffb490065e46563053b68aa0a",
+        "scored_at": "2026-12-16T19:08:50.433829+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "90b9418b3acc4e85355a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "key_points": [
+        "GitHub mở thử nghiệm công khai MCP Apps (giao diện tương tác do công cụ từ máy chủ kết nối trả về) trong ứng dụng Copilot.",
+        "Khi công cụ từ máy chủ đã kết nối trả về một MCP App, người dùng có thể xem biểu đồ, kiểm tra bảng dữ liệu hoặc điền biểu mẫu ngay trong cuộc trò chuyện. Các giao diện được hỗ trợ cũng có thể mở ở bảng bên để tiếp tục xem khi trò chuyện.",
+        "GitHub nêu ví dụ kết nối máy chủ Datadog để khám phá biểu đồ độ trễ tương tác, hoặc máy chủ Excalidraw để mở sơ đồ kiến trúc tương tác mà không rời cuộc trò chuyện.",
+        "Để dùng thử, theo GitHub, người dùng cần kết nối một máy chủ MCP có cung cấp MCP App; các công cụ không có giao diện tương tác vẫn hoạt động như trước."
+      ],
+      "same_event_coverage_ids": [
+        "765830ea821ed1c8e37b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MCP Apps in the GitHub Copilot app",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub mở thử nghiệm công khai MCP Apps trong Copilot, cho xem biểu đồ và sơ đồ ngay trong hội thoại",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "db45d6b48ddcbfbb95fa269074fbb9b943e363b5234665b9d07f4d4c6fb516c8",
+        "scored_at": "2026-12-16T19:12:53.473552+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "67bf134bd7d8d1f6c115",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "key_points": [
+        "Theo TechCrunch, Google đồng ý trả 1 tỷ USD để dàn xếp các cáo buộc của FTC và công bố kế hoạch cho quản trị viên trường phổ thông chọn phiên bản Google Search không có tính năng AI. Các thay đổi dự kiến được triển khai trong những tháng tới.",
+        "TechCrunch cho biết thay đổi được công bố sau thỏa thuận với Ủy ban Thương mại Liên bang Mỹ (FTC). FTC cáo buộc Google đưa Gemini AI tới người dùng dưới 13 tuổi mà không có sự đồng ý của phụ huynh và vi phạm luật bảo vệ quyền riêng tư trẻ em COPPA.",
+        "Quản trị viên trường phổ thông có thể chọn phiên bản Google Search không có AI Overviews, AI Mode và Google Lens; phiên bản này chỉ có các mục web, hình ảnh, video, tin tức và sách. Google cho biết phụ huynh cũng sẽ có quyền kiểm soát việc con mình được dùng AI hay không.",
+        "TechCrunch nhận xét Google đã đổi lập trường sau phản đối từ trường học, phụ huynh và chính trị gia; trước đó công ty nói không thể tắt AI mà vẫn để trường học dùng Search. Các quyền lựa chọn này vẫn thuộc kế hoạch triển khai trong những tháng tới, còn thỏa thuận dự kiến được trình tòa."
+      ],
+      "same_event_coverage_ids": [
+        "250794cd5d78ba1fc7c5",
+        "2f9ada714f1cfa3a0482",
+        "6b9270b8272b9eddc6d4",
+        "99e3909cb4314ef5e3c5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google’s FTC settlement over AI in Search for children",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google đồng ý trả 1 tỷ USD theo thỏa thuận với FTC, sẽ cho trường học chọn Search không có AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.25,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 6,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that $1B is a record: the largest COPPA settlement to date, ahead of TikTok's $400M.",
+            "fix": "Add that, per Reuters, it is the largest settlement under COPPA so far, surpassing TikTok's $400 million (p003)."
+          },
+          {
+            "question": "why",
+            "problem": "The FTC's accusation loses the word 'deceptively', and Google's own explanation is missing.",
+            "fix": "Say the FTC accused Google of deceptively rolling out Gemini to under-13s (p004), and quote Chris Phillips, Google VP & GM for Education, citing feedback from educators, parents and policymakers (p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ab0d44589e095f1f3e62252c25f1e2fe6242aaa1b51b5fe6a0009b9d3209b461",
+        "scored_at": "2026-12-16T19:08:50.433887+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d1d50c1b2152b1e2c1b8",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "key_points": [
+        "Trong bài luận trên fast.ai, tác giả cho rằng việc tìm đúng vấn đề thường khó hơn giải một bài toán đã có sẵn. Tác giả nhận định hướng phát triển AI hiện nay đi ngược nhiều thập kỷ nghiên cứu về cách giải quyết vấn đề hiệu quả.",
+        "Theo tác giả, mô hình AI hiện nay thường được xây dựng để nhận một bài toán có ràng buộc rõ ràng rồi đưa ra lời giải, trong khi người giải nhiều vấn đề phải xác định câu hỏi trước. Tác giả dẫn nghiên cứu về thiết kế công nghiệp, nơi cách hiểu vấn đề và phương án giải quyết thay đổi qua lại trong quá trình làm việc.",
+        "Trong nghiên cứu với sinh viên nghệ thuật ở Chicago, hội đồng phê bình chấm tác phẩm của nhóm dành nhiều thời gian thử cách chọn và sắp xếp đồ vật là nguyên bản, hấp dẫn hơn nhóm bắt đầu vẽ sớm. Ở một bài toán sinh học phân tử, những người chỉ tìm gene kích hoạt bị mắc kẹt, còn nhóm đặt câu hỏi rộng hơn nhận ra hiện tượng liên quan đến ức chế.",
+        "Tác giả lưu ý AI tự động vẫn hữu ích với nhiệm vụ xác định rõ, khi người dùng có thể nói trước điều mình muốn. Với việc tìm vấn đề mới, tác giả cho rằng cách tiếp cận AI hiện nay có thể tối ưu rất tự tin trong một phạm vi không chứa điều cần tìm, đồng thời gạt bớt quá trình khám phá."
+      ],
+      "same_event_coverage_ids": [
+        "2ce26180315926e22d44",
+        "6d9908fee28b62369ee4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI and research on effective problem solving",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Nathan Cooper",
+          "Getzels",
+          "Csikszentmihalyi"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả fast.ai cho rằng AI giỏi giải bài toán có sẵn nhưng có thể bỏ sót vấn đề cần tìm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.85,
+        "answers": {
+          "what": 8,
+          "why": 6,
+          "notable": 7,
+          "meaning": 5
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "Trong bài luận trên fast.ai",
+            "explanation": "The supplied source does not say where the essay was published. It says the essays are based on a NeurIPS 2026 Education Track keynote (outlet:p001) and mentions the author's work with fast.ai (outlet:p025)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn the author's proposed alternative, or that the current path is a choice and not inevitable.",
+            "fix": "Add that the author calls for collaboration agents for problem finding, separate from delegation agents (outlet:p017), and for AI that works with humans rather than automating them away (outlet:p019). Also add that the path is not fixed and that executives chose automation (outlet:p023)."
+          },
+          {
+            "question": "why",
+            "problem": "The direction of AI is presented as a property of the models, with no mention that it reflects industry decisions.",
+            "fix": "State that industry executives made concrete decisions to put automation ahead of collaborative AI (outlet:p023), and that this goes against how foundation models are trained (outlet:p015)."
+          },
+          {
+            "question": "notable",
+            "problem": "The art study leaves out its strongest result: the long-term career outcomes.",
+            "fix": "Add that five years after graduation the problem finders had more successful art careers, and the students who rushed were the most likely to have abandoned the field (outlet:p006). Optionally add that some students spent up to 50 of their 60 minutes exploring (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The point that delegation agents suit well-defined tasks is credited to the author alone, though the source attributes the framework to Arvind Narayanan.",
+            "fix": "Credit the delegation versus collaboration distinction to Princeton professor Arvind Narayanan (outlet:p017)."
+          },
+          {
+            "question": "what",
+            "problem": "The setting is misstated as an essay on fast.ai, and the keynote context is missing.",
+            "fix": "Say the essay comes from the author's invited keynote at the NeurIPS 2026 Education Track and is part 1 of a two-part series (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1d9491efd0bc5f61c8d2ef80724fcb1999b4c25bf6b3fa7490dc92f676426397",
+        "scored_at": "2026-12-16T19:08:50.433929+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "baf5e9e877884a39e958",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "key_points": [
+        "Anthropic cho biết Claude for Outlook đã có trên mọi gói trả phí, cùng các tiện ích Claude cho Excel, PowerPoint và Word. Hãng cũng cập nhật cách hiển thị sửa đổi trong Word và cách Claude tạo bản trình bày PowerPoint.",
+        "Anthropic nói họ muốn người dùng dễ theo dõi các sửa đổi của Claude trong Word, nhất là nhóm pháp lý xử lý hợp đồng; các thay đổi giờ được gom một chỗ để chấp nhận hoặc từ chối.",
+        "Trong Outlook, người dùng có thể góp ý rằng thư nháp quá trang trọng hoặc quá dài và lưu góp ý ấy cho những bản nháp sau. Anthropic cho biết Claude trong PowerPoint có thể làm nhiều slide cùng lúc, lấy slide đầu làm mẫu phong cách cho các slide còn lại.",
+        "Với gói Enterprise, Anthropic cho biết nhóm bảo mật có thể kiểm tra phiên dùng tiện ích qua Compliance API, chuyển dữ liệu hoạt động tới hệ thống OpenTelemetry của mình và mã hóa dữ liệu bằng khóa do khách hàng quản lý."
+      ],
+      "same_event_coverage_ids": [
+        "f27c67437ee7551548f4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude for Microsoft 365 product updates",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic mở Claude for Outlook cho mọi gói trả phí, thêm kiểm soát bảo mật ở gói Enterprise",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "anthropic",
+          "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.65,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told how to get the add-ins or that customers using third-party clouds can now manage them.",
+            "fix": "Add that admins install the add-ins from the Microsoft 365 admin center, with one listing for Excel, PowerPoint and Word and another for Outlook (outlet:p010). Also add that customers using Amazon Bedrock, Google Cloud Vertex AI, Microsoft Foundry or their own gateway can now manage them from the Enterprise Admin Console, in beta (outlet:p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Enterprise controls leave out Microsoft Purview, so the list of security controls is incomplete.",
+            "fix": "Add that Microsoft Purview users can choose which sensitivity labels are off limits (outlet:p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The PowerPoint and Outlook improvements are thinner than in the source.",
+            "fix": "Mention that Claude now follows company templates and picks charts that suit the data (outlet:p006), and that Outlook adds support for recurring meetings (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a34418e2686cdb0ec176065080f01333ae82805d267eb589fa0fe68379a448de",
+        "scored_at": "2026-12-16T19:08:50.433957+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a7700370014aade4c01c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The article explains how the Claude Code team creates and maintains Artifacts; it reports no substantive new release.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4e79c7382baaf9815384"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "620dd4cd8a62a45fc010",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "OpenAI’s customer story describes Brex testing Daybreak in its security review workflow.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f32d9fcaf5b785761b56"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
