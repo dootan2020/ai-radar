@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T09:21:15.767925+00:00",
-  "input_generated_at": "2026-12-16T08:46:48Z",
+  "generated_at": "2026-12-16T11:22:07.627875+00:00",
+  "input_generated_at": "2026-12-16T10:46:14Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -264026,9 +264026,10 @@
       "use_original_title": false,
       "source_url": "https://en.yna.co.kr/view/AEN20261216007100320",
       "key_points": [
-        "MVL công bố sẽ bắt đầu thử nghiệm mở DON, dịch vụ gọi taxi tại Hàn Quốc cho phép người dùng gọi tài xế qua tác nhân AI (phần mềm AI nhận yêu cầu và thực hiện thao tác).",
-        "Người dùng gửi vị trí qua tin nhắn, cuộc gọi hoặc KakaoTalk để yêu cầu xe. Theo MVL, dịch vụ còn có trên Pickle, một tác nhân AI của công ty khởi nghiệp Mỹ.",
-        "Theo MVL, tài xế phải trả phí thuê bao hằng tháng để nhận khách qua DON; thông báo hiện nói về giai đoạn thử nghiệm mở."
+        "MVL, công ty dịch vụ di chuyển có trụ sở tại Singapore, công bố sẽ bắt đầu thử nghiệm mở DON, dịch vụ gọi taxi qua tác nhân AI (phần mềm AI nhận yêu cầu và thực hiện thao tác) tại Hàn Quốc.",
+        "Theo MVL, khách có thể gửi vị trí qua tin nhắn, cuộc gọi hoặc KakaoTalk để yêu cầu xe; dịch vụ cũng có trên tác nhân AI Pickle.",
+        "Với dịch vụ DON, Yonhap cho biết tài xế phải trả phí thuê bao hằng tháng để nhận khách.",
+        "Với DON, thông báo hiện nói về giai đoạn thử nghiệm mở tại Hàn Quốc."
       ],
       "same_event_coverage_ids": [
         "8744ab3e7757b11cf55d"
@@ -264042,7 +264043,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "MVL công bố thử nghiệm mở dịch vụ gọi taxi DON tại Hàn Quốc, tài xế trả phí thuê bao tháng",
+      "editorial_headline_vi": "Hãng vận hành TADA công bố thử nghiệm mở dịch vụ gọi taxi DON bằng tác nhân AI tại Hàn Quốc",
       "summary_sources": [
         {
           "id": "outlet",
@@ -264055,24 +264056,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.75,
+        "value": 8.45,
         "answers": {
           "what": 9,
           "why": 10,
-          "notable": 9,
+          "notable": 8,
           "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader is not told that MVL runs the TADA ride-hailing service, which operates in Vietnam, Singapore and Cambodia, or that it recently launched 'throo' in New York. This context matters most to a Vietnamese reader.",
-            "fix": "Add a sentence saying MVL is the operator of TADA, active in Singapore, Vietnam and Cambodia, and recently launched 'throo' in New York (p005)."
+            "problem": "The reader never learns, outside the headline, that MVL runs TADA in Singapore, Vietnam and Cambodia and recently entered the U.S. This is the most relevant context for a Vietnamese reader.",
+            "fix": "Replace the filler final paragraph with TADA's markets and the 'throo' launch in New York (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The drivers' subscription fee is credited to Yonhap, when Yonhap reports it as the company's statement.",
+            "fix": "Credit it to MVL: 'MVL cho biết tài xế phải trả phí thuê bao hằng tháng' (outlet:p004)."
           },
           {
             "question": "what",
-            "problem": "MVL's identity is not given.",
-            "fix": "Identify MVL as a Singapore-based mobility company (p001, p004)."
+            "problem": "The setting of the announcement is missing.",
+            "fix": "Mention that the open beta was announced at a press conference in southern Seoul (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -264080,8 +264086,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "17001c1fc013b6c5e9461556c645b710d6ef70d6e51683b7b1f649bb4e1ab0db",
-        "scored_at": "2026-12-16T07:16:02.385662+00:00"
+        "prose_sha256": "c47ad4890a3629413be88f1574f63466961661579922d5cd50a7030e06d3bcbd",
+        "scored_at": "2026-12-16T11:19:43.409972+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -264534,10 +264540,10 @@
       "use_original_title": true,
       "source_url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
       "key_points": [
-        "Meta đã đưa Muse, tác nhân AI cá nhân có thể thực hiện công việc theo yêu cầu, đến Ấn Độ. Muse hiện có trên iOS, sắp có trên Android và người dùng cũng có thể đăng ký, trò chuyện với Muse ngay trong WhatsApp.",
-        "Theo Meta, Muse hoạt động tốt nhất khi kết nối với các dịch vụ người dùng sử dụng, nên hãng đưa các thương hiệu Ấn Độ vào làm đối tác để Muse xử lý việc hằng ngày. Lúc ra mắt, Meta cho biết Muse có gần 20 đối tác dưới dạng kết nối dịch vụ hoặc trải nghiệm trên website, gồm Zomato, MakeMyTrip và BookMyShow.",
-        "Theo Meta, Muse có thể tiếp tục làm việc sau khi người dùng đóng ứng dụng và quay lại khi có thay đổi hoặc cần họ chấp thuận, chẳng hạn trước khi gửi email hay mua hàng. Dưới sự giám sát của người dùng, Muse còn có thể mở trình duyệt, điền biểu mẫu hoặc theo đuổi yêu cầu hoàn tiền; người dùng quyết định ứng dụng nào được kết nối và mức truy cập của từng ứng dụng.",
-        "Meta xem Muse là bước đầu hướng tới điều hãng gọi là trí tuệ siêu việt cá nhân, với tác nhân đảm nhận thêm công việc cho người dùng. Phạm vi hiện tại vẫn giới hạn ở Ấn Độ trên iOS; Meta nói phần lớn nhu cầu sử dụng được miễn phí, còn người muốn làm nhiều hơn có thể dùng gói thuê bao."
+        "Meta đã đưa Muse, tác nhân AI cá nhân có thể thực hiện các bước công việc dưới sự giám sát của người dùng, đến Ấn Độ. Muse hiện có trên iOS, có thể dùng ngay trong WhatsApp mà không cần tải thêm ứng dụng; Meta cho biết phiên bản Android sẽ ra mắt sau.",
+        "Meta cho biết hãng đưa các thương hiệu Ấn Độ vào Muse để người dùng có thể giao cho tác nhân này xử lý việc hằng ngày qua các dịch vụ kết nối. Khi ra mắt, Meta nói Muse có gần 20 đối tác dạng dịch vụ kết nối hoặc trang web, gồm Zomato, BookMyShow và MakeMyTrip.",
+        "Theo Meta, Muse Secure VM là máy tính chuyên dụng trên đám mây, lưu dữ liệu và thông tin đăng nhập của các dịch vụ được kết nối nhưng không thấy mật khẩu hay phương thức thanh toán. Meta cho biết, dưới sự giám sát của người dùng, Muse có thể mở trình duyệt, điền biểu mẫu hoặc theo đuổi yêu cầu hoàn tiền thay họ.",
+        "Meta xem Muse là bước đầu hướng tới điều hãng gọi là trí tuệ siêu việt cá nhân, với tác nhân đảm nhận thêm công việc cho người dùng. Theo Meta, người dùng quyết định Muse kết nối với ứng dụng nào, ghi nhớ điều gì và liệu tương tác của họ có được dùng để cải thiện AI; Muse xin phép trước khi gửi email hoặc mua hàng."
       ],
       "same_event_coverage_ids": [
         "043198e1c63c3097fbd8"
@@ -264551,7 +264557,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Meta đưa Muse đến Ấn Độ trên iOS và WhatsApp, kết nối gần 20 đối tác thương hiệu lúc ra mắt",
+      "editorial_headline_vi": "Meta đưa Muse đến Ấn Độ qua iOS và WhatsApp, kết nối gần 20 đối tác khi ra mắt",
       "summary_sources": [
         {
           "id": "outlet",
@@ -264568,26 +264574,20 @@
         "answers": {
           "what": 10,
           "why": 10,
-          "notable": 9,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "Phạm vi hiện tại vẫn giới hạn ở Ấn Độ trên iOS",
-            "explanation": "The source only says Muse is available in India on iOS and coming soon on Android (p021). It never says Muse is limited to India. It also says Muse can be used inside WhatsApp in India (p008), so 'limited to iOS' contradicts the source."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader is told Muse is limited to India on iOS. That implies it exists nowhere else and leaves out WhatsApp.",
-            "fix": "Write that in India Muse is available on iOS and inside WhatsApp, with Android coming soon (p008, p021), and drop the 'limited' claim."
+            "question": "notable",
+            "problem": "The reader does not learn what Muse costs.",
+            "fix": "Add that Muse is free for most needs, with subscription plans for people who want more (outlet:p021)."
           },
           {
             "question": "notable",
-            "problem": "The privacy setup is missing.",
-            "fix": "Add that Muse runs on Muse Secure VM, a dedicated cloud computer that stores connected-service credentials without seeing passwords or payment methods, and that users can opt out of AI training (p014, p015)."
+            "problem": "The connectors to global apps are missing.",
+            "fix": "Mention that users can connect Gmail, Google Calendar and Instagram (outlet:p011)."
           }
         ],
         "writer_boats": [
@@ -264595,8 +264595,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "014c91743dd6009cbdd43a5af71cb20fabb621fef57fd20044bc29d86bddc0c9",
-        "scored_at": "2026-12-16T09:20:24.742678+00:00"
+        "prose_sha256": "f366e783124bd563dac13af39400ed1580873457c053bdb83cc612147eb082b1",
+        "scored_at": "2026-12-16T11:19:43.410007+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -265088,10 +265088,10 @@
       "use_original_title": false,
       "source_url": "https://technode.com/2026/12/16/anyverse-dynamics-partners-with-iben-robotics-to-deploy-embodied-ai-in-factories-and-warehouses/",
       "key_points": [
-        "Anyverse Dynamics và iBen Robotics công bố hợp tác dài hạn về phát triển sản phẩm robot, triển khai trong công nghiệp và mở rộng ra nước ngoài.",
-        "Theo TechNode, hai bên kết hợp năng lực phát triển robot của Anyverse với khả năng tích hợp hệ thống và triển khai tại chỗ của iBen.",
-        "Giai đoạn đầu, họ tập trung vào vận chuyển vật liệu, tiếp hàng cho trạm làm việc, vận chuyển trong kho và kiểm tra chất lượng. Theo tài liệu cung cấp cho TechNode, iBen đã giao gần 10.000 robot trong nhiều lĩnh vực.",
-        "Các dự án đầu tiên sẽ kiểm tra liệu giải pháp đã được xác nhận tại một địa điểm khách hàng có thể triển khai ổn định ở nơi khác hay không."
+        "Anyverse Dynamics và iBen Robotics công bố hợp tác dài hạn về phát triển sản phẩm robot, triển khai trong công nghiệp và mở rộng ra thị trường nước ngoài.",
+        "Theo TechNode, thỏa thuận kết hợp năng lực phát triển robot của Anyverse với khả năng tích hợp hệ thống và triển khai tại hiện trường của iBen. Tài liệu cung cấp cho TechNode cho biết iBen đã bàn giao gần 10.000 robot trong các lĩnh vực gồm sản xuất và logistics.",
+        "Hai bên sẽ lập ban chỉ đạo chung để phối hợp lộ trình sản phẩm, chọn ứng dụng ưu tiên và phân công trách nhiệm triển khai. Họ cũng dự định tìm cơ hội triển khai tại Đông Nam Á, Australia, Nhật Bản, Hàn Quốc và châu Âu.",
+        "Theo TechNode, các dự án đầu tiên sẽ kiểm tra liệu giải pháp đã được xác nhận tại một địa điểm của khách hàng có thể hoạt động đáng tin cậy ở những địa điểm khác hay không."
       ],
       "same_event_coverage_ids": [
         "243b647f91cfdf5303e3"
@@ -265105,7 +265105,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anyverse Dynamics và iBen Robotics hợp tác phát triển robot cho nhà máy, kho; dự án đầu tiên sẽ thử khả năng nhân rộng",
+      "editorial_headline_vi": "Anyverse Dynamics và iBen Robotics hợp tác làm robot công nghiệp, sẽ thử khả năng triển khai tại nhiều nơi",
       "summary_sources": [
         {
           "id": "outlet",
@@ -265118,24 +265118,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.3,
+        "value": 8.1,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 10,
           "notable": 7,
-          "meaning": 7
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "what",
+            "problem": "The reader does not learn what the robots will do first.",
+            "fix": "Add the initial focus: material handling, workstation replenishment, warehouse transport and quality inspection (outlet:p001)."
+          },
+          {
             "question": "meaning",
-            "problem": "The reader does not learn which overseas markets and sectors are targeted.",
-            "fix": "Add the planned regions (Southeast Asia, Australia, Japan, South Korea, Europe) and sectors (semiconductors, manufacturing, warehousing, retail) (outlet:p003)."
+            "problem": "The overseas plan has no target sectors.",
+            "fix": "Add the target sectors for overseas deployment: semiconductors, manufacturing, warehousing and retail (outlet:p003)."
           },
           {
             "question": "notable",
-            "problem": "The joint steering committee and the data-driven refinement plan are missing.",
-            "fix": "Mention the joint steering committee for roadmap and deployment responsibilities (outlet:p003), and the plan to use deployment data to refine hardware and task strategies (outlet:p002)."
+            "problem": "The plan for how the partners will improve the products is missing.",
+            "fix": "Mention that they will build customer workflows into product design and use deployment data to refine hardware, task strategies and integration (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -265143,8 +265148,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "087d04d69d8ec9a83509be0d69ae34870790f88946c592ea310af4a093cbf927",
-        "scored_at": "2026-12-16T09:10:23.211463+00:00"
+        "prose_sha256": "0528985143754abbdce7e37b5f136683e57f2b925ea4cf9d284515308474eb06",
+        "scored_at": "2026-12-16T11:19:43.409845+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -265222,10 +265227,10 @@
       "use_original_title": true,
       "source_url": "https://en.yna.co.kr/view/AEN20261216008900320",
       "key_points": [
-        "Tại Hàn Quốc, Pickle vượt 1,5 triệu người dùng hoạt động hằng ngày trong tuần này, theo dữ liệu ngành được Yonhap dẫn lại.",
-        "Theo Ideaware, công ty vận hành công cụ theo dõi ứng dụng di động, số người dùng Pickle hoạt động hằng ngày tính đến thứ Ba gần gấp ba mức 507.707 ghi nhận đầu tháng.",
-        "Muse của Meta đạt 576.829 người dùng hoạt động hằng ngày vào thứ Ba, gần gấp đôi mức 270.043 khi dịch vụ ra mắt chính thức tại Hàn Quốc vào thứ Năm trước đó.",
-        "Dữ liệu được Yonhap dẫn lại cho thấy lượng người dùng hoạt động hằng ngày của Pickle tăng nhanh trong giai đoạn được đo; Muse cũng tăng nhanh tại Hàn Quốc."
+        "Theo dữ liệu ngành được Yonhap dẫn lại, Pickle, một tác nhân AI (phần mềm AI nhận yêu cầu và thực hiện nhiệm vụ), vượt 1,5 triệu người dùng hoạt động hằng ngày tại Hàn Quốc trong tuần này.",
+        "Ideaware, đơn vị vận hành công cụ theo dõi ứng dụng di động, cung cấp số liệu người dùng hoạt động hằng ngày mà bài viết sử dụng.",
+        "Muse của Meta đạt 576.829 người dùng hoạt động hằng ngày vào thứ Ba, gần gấp đôi mức 270.043 khi ra mắt chính thức tại Hàn Quốc vào thứ Năm trước đó.",
+        "Yonhap cho biết dữ liệu cũng ghi nhận người dùng Muse tăng nhanh; đây là diễn biến được đo bằng số người dùng hoạt động hằng ngày tại Hàn Quốc."
       ],
       "same_event_coverage_ids": [
         "fab365e68d93464111b2"
@@ -265239,7 +265244,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Pickle vượt 1,5 triệu người dùng hoạt động hằng ngày ở Hàn Quốc; Muse cũng tăng nhanh",
+      "editorial_headline_vi": "Dữ liệu ứng dụng ghi nhận Pickle vượt 1,5 triệu người dùng hoạt động hằng ngày tại Hàn Quốc",
       "summary_sources": [
         {
           "id": "outlet",
@@ -265252,24 +265257,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.9,
+        "value": 7.7,
         "answers": {
           "what": 9,
           "why": 10,
-          "notable": 9,
+          "notable": 5,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "notable",
+            "problem": "The reader does not learn how fast Pickle grew: nearly threefold from 507,707 DAU on Dec. 1.",
+            "fix": "Add that the figure as of Tuesday is nearly three times the 507,707 DAU recorded on Dec. 1 (outlet:p002)."
+          },
+          {
             "question": "meaning",
-            "problem": "The last paragraph only restates growth, and the reader misses the comparison figure for Claude Duet.",
-            "fix": "Replace the repetitive last paragraph with Anthropic's Claude Duet at 135,024 DAU (outlet:p005)."
+            "problem": "The comparison with Anthropic's Claude Duet is missing, so the reader cannot see where the services rank.",
+            "fix": "Add that Claude Duet stood at 135,024 DAU according to the same data (outlet:p005)."
           },
           {
             "question": "what",
-            "problem": "The reader is not told what Pickle is.",
-            "fix": "Identify Pickle as a U.S. AI agent (outlet:p001)."
+            "problem": "Pickle's U.S. origin is dropped.",
+            "fix": "Describe Pickle as a U.S. AI agent (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraph 4 repeats the Muse growth already given in paragraph 3 and adds no information, using space the missing figures need.",
+            "fix": "Replace it with the Pickle Dec. 1 baseline (outlet:p002) and the Claude Duet figure (outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -265277,8 +265292,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "59aea956381107e773106c5c086688ca8b6386306f926b149b1070d989a1cd1b",
-        "scored_at": "2026-12-16T09:10:23.211591+00:00"
+        "prose_sha256": "3674b180fc0ad87775f6d4d92a49bb69a4ac1af89ce5c605919ce697ab1fb164",
+        "scored_at": "2026-12-16T11:22:07.587832+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -265894,10 +265909,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.24502",
       "key_points": [
-        "Nhóm nghiên cứu giới thiệu TileStream, mô hình xử lý video có thể trả lời câu hỏi về video đã có và tương tác với luồng âm thanh, hình ảnh đang đến. Trong sáu benchmark (bộ bài kiểm tra), TileStream dùng ít đơn vị dữ liệu hình ảnh hơn 2,5–3,5 lần so với cách đưa dày đặc khung hình vào mô hình.",
-        "Nhóm nghiên cứu nêu vấn đề: mã hóa dày đặc các khung hình khiến việc xử lý video dài tốn tài nguyên. TileStream gộp các vùng ảnh lân cận dễ dự đoán thành ô lớn, giữ ô nhỏ ở vùng khó nén, đồng thời bao phủ toàn bộ mỗi khung hình được lấy mẫu.",
-        "Với phần video đầu vào 256 khung hình, nhóm nghiên cứu ghi nhận thời gian đến token đầu tiên (đơn vị văn bản đầu tiên mô hình tạo ra) của TileStream giảm từ 10,50 xuống 3,51 trong phép so sánh với đầu vào hình ảnh dày đặc.",
-        "Các kết quả benchmark cho thấy cách chia ảnh thành những ô có kích thước khác nhau có thể giảm dữ liệu hình ảnh cần xử lý trong cả hỏi đáp video và tương tác luồng; chúng chưa tự chứng minh hiệu quả trong mọi tình huống sử dụng thực tế."
+        "Nhóm tác giả giới thiệu TileStream, mô hình trả lời câu hỏi về video có sẵn và tương tác với luồng âm thanh, hình ảnh đang đến. Trên sáu benchmark (bộ kiểm thử dùng để so sánh mô hình), TileStream dùng ít token hình ảnh hơn 2,5–3,5 lần so với đầu vào dày đặc.",
+        "Theo nhóm tác giả, việc chia dày đặc khung hình thành token khiến video dài tốn tài nguyên; các cách chọn mảnh ảnh trước đó lại bỏ sót một số vùng. TileStream gộp vùng ảnh lân cận dễ dự đoán thành ô lớn, giữ ô nhỏ ở vùng khó nén và vẫn bao phủ toàn bộ mỗi khung hình được lấy mẫu.",
+        "Nhóm tác giả báo cáo TileStream đạt 63,08 điểm trên OVO-Bench và 57,51 điểm trên StreamingBench, cao hơn các mô hình dựa trên bộ mã hóa video hơn 9 điểm.",
+        "Theo nhóm tác giả, TileStream dùng ít token hơn mà vẫn đạt điểm OVO-Bench ngang mô hình nền (cao hơn 0,46 điểm), đồng thời tăng 9,28 điểm trên StreamingBench và 4,28 điểm về độ chính xác trên Video-MME-v2."
       ],
       "same_event_coverage_ids": [
         "f639c74565aafe12480d"
@@ -265911,7 +265926,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Trong sáu bộ bài kiểm tra video, TileStream dùng ít đơn vị hình ảnh hơn và rút ngắn thời gian ra token đầu tiên",
+      "editorial_headline_vi": "Trên sáu bộ kiểm thử, TileStream dùng ít token hình ảnh hơn 2,5–3,5 lần so với đầu vào dày đặc",
       "summary_sources": [
         {
           "id": "outlet",
@@ -265924,34 +265939,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.95,
+        "value": 7.85,
         "answers": {
           "what": 8,
           "why": 8,
-          "notable": 6,
-          "meaning": 5
+          "notable": 8,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The TTFT figures appear without a unit, and the result is framed as a comparison with dense input, which the source does not specify.",
-            "fix": "Write 10,50 giây xuống 3,51 giây for a 256-frame prefix, and drop the 'so với đầu vào dày đặc' framing unless the source supports it (p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "The headline places the TTFT reduction 'within six benchmarks', but the source gives TTFT only for a 256-frame prefix. The six-benchmark claim covers the token reduction only.",
-            "fix": "Tie the six benchmarks to the 2.5–3.5x token reduction only, and present TTFT as the 256-frame measurement (p004)."
+            "problem": "The reader does not learn about the latency gain, which is the concrete user-facing benefit.",
+            "fix": "Add that for a 256-frame prefix, time to first token falls from 10.50 s to 3.51 s (outlet:p004)."
           },
           {
             "question": "meaning",
-            "problem": "The reader never learns the accuracy results: OVO-Bench 63.08, StreamingBench 57.51 (more than 9 points above codec-based models), parity with the base model on OVO-Bench (+0.46), and gains of +9.28 on StreamingBench and +4.28 on Video-MME-v2.",
-            "fix": "Add these figures so the reader knows the token savings did not cost accuracy (p004)."
+            "problem": "The reader does not know the model is an adaptation of Qwen3.5-9B. They also miss that reusing the pretrained RGB encoder let one post-training stage of about 10.2B tokens cover both offline and streaming use.",
+            "fix": "State the Qwen3.5-9B base, the reused encoder and the single ~10.2B-token post-training stage (outlet:p004)."
           },
           {
-            "question": "meaning",
-            "problem": "The closing caveat about real-world use is the writer's own limit, not one the source states.",
-            "fix": "Replace it with what the source says the method enables: full spatial coverage, reuse of the pretrained encoder, and a single post-training stage of about 10.2B tokens on Qwen3.5-9B (p004)."
+            "question": "what",
+            "problem": "The text never says how one model serves both modes.",
+            "fix": "Mention the causal one-second windows that interleave visual tiles, audio and text, and that the language model decides when to respond and at what output rate (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -265959,8 +265969,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "fe94e407e519d457ba79f8ec51e8c1fdd2f6af12ec27306cbe6b4033f6fbbf82",
-        "scored_at": "2026-12-16T09:10:23.211772+00:00"
+        "prose_sha256": "f72f22ae183f2564b80ae2561e93df89268ee21762e7169682cbd3c0487ed3ec",
+        "scored_at": "2026-12-16T11:19:43.410038+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -266009,10 +266019,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.24271",
       "key_points": [
-        "Nhóm tác giả báo cáo DRAWAM đạt tỷ lệ hoàn thành nhiệm vụ trung bình 83,7% trên LIBERO-Plus, một bài kiểm tra mô hình điều khiển robot.",
-        "Theo nhóm tác giả, cách dự đoán từng điểm ảnh của hình ảnh tương lai dễ lẫn thay đổi do hành động với cảnh nền không liên quan, làm việc điều khiển kém ổn định khi hình ảnh thay đổi. Họ cũng lưu ý biểu diễn tĩnh về ngữ nghĩa hoặc hình học vẫn có thể giữ thông tin nền không liên quan; DRAWAM học từ sự chuyển đổi do hành động thay vì chỉ từ trạng thái hình ảnh.",
-        "Chỉ số 83,7% đo tỷ lệ hoàn thành nhiệm vụ trung bình trên LIBERO-Plus; mức hơn 9,7% được nhóm tác giả nêu so với Fast-WAM-Joint trên cùng bài kiểm tra.",
-        "Nhóm tác giả cho biết các thử nghiệm còn ghi nhận DRAWAM hoạt động khi gặp hình ảnh khác dữ liệu huấn luyện trên LIBERO-Plus và trong thử nghiệm với robot thực."
+        "Nhóm nghiên cứu đề xuất DRAWAM, mô hình học điều khiển robot từ những thay đổi do hành động gây ra, tách chúng khỏi hình ảnh của cảnh vật.",
+        "Theo nhóm tác giả, cách dự đoán ảnh tương lai theo từng điểm ảnh dễ lẫn thay đổi do hành động với cảnh vật không liên quan, làm việc điều khiển kém ổn định khi hình ảnh thay đổi. Họ cho biết ngay cả cách dùng đặc trưng tĩnh của ảnh vẫn có thể giữ thông tin nền không liên quan.",
+        "Trong LIBERO-Plus, một bộ bài kiểm tra robot, nhóm báo cáo DRAWAM đạt tỷ lệ hoàn thành nhiệm vụ trung bình 83,7%, cải thiện 9,7% so với mô hình đối chứng Fast-WAM-Joint.",
+        "Theo nhóm tác giả, DRAWAM cho kết quả tốt trên bài kiểm tra LIBERO với tình huống cùng loại dữ liệu huấn luyện, đồng thời thích ứng khi không được huấn luyện thêm trên LIBERO-Plus và trong các thử nghiệm với robot thực tế."
       ],
       "same_event_coverage_ids": [
         "0e30ad6252ee4eadeccf"
@@ -266026,7 +266036,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "DRAWAM đạt tỷ lệ hoàn thành trung bình 83,7% trên bài kiểm tra robot LIBERO-Plus",
+      "editorial_headline_vi": "DRAWAM đạt tỷ lệ hoàn thành trung bình 83,7% trên LIBERO-Plus, hơn Fast-WAM-Joint 9,7%",
       "summary_sources": [
         {
           "id": "outlet",
@@ -266039,10 +266049,10 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.85,
+        "value": 8.0,
         "answers": {
-          "what": 6,
-          "why": 10,
+          "what": 7,
+          "why": 9,
           "notable": 9,
           "meaning": 7
         },
@@ -266050,18 +266060,18 @@
         "findings": [
           {
             "question": "what",
-            "problem": "The reader is not told how DRAWAM works: it is a World-Action Model approach whose learnable action queries predict latent action targets from a pretrained UniLAM that merges semantic and geometric transitions.",
-            "fix": "Add one sentence describing the UniLAM-based dynamic representation alignment (p004)."
+            "problem": "The reader does not learn how DRAWAM separates dynamics from appearance.",
+            "fix": "Explain that learnable action queries predict latent action targets from a pretrained UniLAM, which combines semantic and geometric transitions into one latent action space (outlet:p004)."
           },
           {
             "question": "meaning",
-            "problem": "'Hoạt động' understates the source's 'robust zero-shot OOD generalization', and the strong in-distribution result on standard LIBERO is missing.",
-            "fix": "Say it generalizes robustly zero-shot to out-of-distribution settings on LIBERO-Plus and on real robots, and add the strong standard-LIBERO result (p004)."
+            "problem": "The zero-shot result is not described as generalization to out-of-distribution visual conditions, which is the robustness claim the paper is making. The code release is also missing.",
+            "fix": "Say that DRAWAM generalizes zero-shot to out-of-distribution settings on LIBERO-Plus and on real robots, and that code will be released (outlet:p004)."
           },
           {
-            "question": "meaning",
-            "problem": "The note that code will be released is omitted.",
-            "fix": "Add that the authors say they will release the code (p004)."
+            "question": "why",
+            "problem": "The reader is not told that World-Action Models are pretrained video generators adapted for robot manipulation, which is why pixel prediction is the default.",
+            "fix": "Add a short clause: World-Action Models adapt pretrained video generators for robot manipulation (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -266069,8 +266079,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "343c998da070d4f5509f9408ca35bdc8571fa85a82ed3e6ec91faeb2f0089f6c",
-        "scored_at": "2026-12-16T09:10:23.211804+00:00"
+        "prose_sha256": "e51b0f66235259fa316e111ee22ff0b12bb98d3639f0721ffff9fc344a69e24b",
+        "scored_at": "2026-12-16T11:19:43.410067+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -266104,6 +266114,690 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "d2766c77a6596e74e3a6",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3378338/stupid-chip-trump-marvels-anthropics-rise-g20-dinner-xi",
+      "key_points": [
+        "Tại bữa tối G20 ở Mar-a-Lago có Chủ tịch Tập Cận Bình tham dự, Tổng thống Mỹ Donald Trump nhắc đến đà phát triển nhanh của Anthropic và CEO Dario Amodei.",
+        "Ông đối chiếu sự nghiệp bất động sản của mình với những khoản tài sản lớn hình thành trong ngành AI.",
+        "Trump lấy Anthropic làm ví dụ khi đối chiếu sự nghiệp bất động sản của mình với những khối tài sản hình thành từ AI; ông nói công ty mới được thành lập cách đây năm năm.",
+        "SCMP đặt lời nhận xét ấy trong bối cảnh Mỹ và Trung Quốc đang cạnh tranh quyết liệt về AI; bài viết không nêu chính sách mới từ bữa tối."
+      ],
+      "same_event_coverage_ids": [
+        "4e6677154e093f19ceb1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Trump's remarks on Anthropic",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Donald Trump",
+          "Xi Jinping",
+          "Dario Amodei"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tại bữa tối G20 có ông Tập Cận Bình, Trump nhắc đến đà phát triển nhanh của Anthropic",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378338/stupid-chip-trump-marvels-anthropics-rise-g20-dinner-xi"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.45,
+        "answers": {
+          "what": 7,
+          "why": 10,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is told Trump only 'mentioned' Anthropic's growth and misses that he was poking fun at Silicon Valley billionaires and their AI fortunes.",
+            "fix": "Say that Trump poked fun at Silicon Valley billionaires, singling out Amodei and the fortunes made in the AI boom (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The quote that best shows the story is missing.",
+            "fix": "Add Trump's words calling Anthropic 'a little company' started five years ago and 'the craziest thing I've ever seen' (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "Paragraphs 2 and 3 repeat the same real estate comparison and use up space.",
+            "fix": "Merge them and use the freed space for the quote and the Monday-evening timing (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "067637aaf54d1ca31f9d75105ea316a86372add6940374e88716d911177daca9",
+        "scored_at": "2026-12-16T11:07:15.401918+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "675a7f4abce49dba4761",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/16/2026/trump-administration-mum-on-moving-chip-oversight",
+      "key_points": [
+        "Chính quyền Trump chưa hưởng ứng đề xuất của một số nghị sĩ về việc chuyển giám sát xuất khẩu chip AI từ Bộ Thương mại sang Bộ Ngoại giao hoặc Bộ Tài chính. Nhà Trắng và hai bộ được đề xuất tiếp quản đã không trả lời hoặc từ chối yêu cầu bình luận của Semafor.",
+        "Thượng nghị sĩ John Kennedy nêu ý tưởng này sau thông tin Bộ Thương mại phản đối đưa Megaspeed vào danh sách đen, dù công ty đối mặt cáo buộc gián điệp cho Trung Quốc.",
+        "Thượng nghị sĩ Bernie Moreno muốn Bộ Ngoại giao xử lý xuất khẩu chip AI như các thương vụ bán vũ khí cho nước ngoài và dự định hỏi Bộ trưởng Thương mại Howard Lutnick tại phiên điều trần Thượng viện.",
+        "Chris Kennedy, cựu quan chức chính quyền, hoài nghi việc chỉ chuyển riêng quyền quản lý chip; ông cho rằng Bộ Ngoại giao và Bộ Tài chính thiếu chuyên môn kỹ thuật để dẫn dắt đánh giá tác động."
+      ],
+      "same_event_coverage_ids": [
+        "442556d6fcc891759693"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Oversight of US AI chip exports",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Donald Trump",
+          "Bernie Moreno",
+          "Howard Lutnick",
+          "John Kennedy",
+          "Mike Rounds",
+          "Chris Kennedy"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Chính quyền Trump chưa hưởng ứng đề xuất chuyển quyền giám sát xuất khẩu chip AI khỏi Bộ Thương mại",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/16/2026/trump-administration-mum-on-moving-chip-oversight"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.25,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader gets the objection but not the alternative experts propose.",
+            "fix": "Add Chris Kennedy's 'easier fix': let other departments start rulemaking or strengthen their veto over rules or licences, and expand Treasury's power to target violators (outlet:p006, outlet:p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The view that Treasury itself may not want the role is missing.",
+            "fix": "Add Brad Setser (CFR) saying Treasury already has a lot on its plate and export enforcement would pull it away from its financial focus (outlet:p008)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told what Megaspeed is.",
+            "fix": "Identify Megaspeed as the company at the heart of the Nvidia scandal (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "Chris Kennedy's current affiliation is dropped, and the senators' party and states are missing.",
+            "fix": "Identify Chris Kennedy as being at Bloomberg Economics (outlet:p005), and mention that Moreno, John Kennedy and Rounds are Republicans; Rounds says the idea has 'been talked about' (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "7a298ad1e6529575db6cc7843fe7b4bc3c9c67442998397d06fe580df7344cdc",
+        "scored_at": "2026-12-16T11:07:15.401970+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "27d4d9c8e10617d50822",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/15/2026/leading-progressive-democrat-wants-to-make-ai-money-toxic",
+      "key_points": [
+        "Dân biểu Greg Casar, chủ tịch nhóm nghị sĩ cấp tiến tại Hạ viện Mỹ, muốn các ứng viên tổng thống đảng Dân chủ từ chối mọi khoản quyên góp liên quan đến AI trong cuộc bầu cử năm 2028.",
+        "Casar cho rằng đảng Dân chủ nên đứng về phía người lao động, bảo vệ quyền lợi và sự an toàn của họ, bất kể quan điểm của các tỷ phú AI.",
+        "Ông phản đối đề xuất lập cơ quan AI liên bang của OpenAI và cho rằng Quốc hội phải trực tiếp ban hành quy định, không trao cho OpenAI hay Anthropic ảnh hưởng đặc biệt trong việc viết luật.",
+        "Casar dự đoán chuyện nhận tiền từ doanh nghiệp AI sẽ được tranh luận trong bầu cử sơ bộ của đảng Dân chủ; đây là lập trường ông vận động, chưa phải cam kết của các ứng viên."
+      ],
+      "same_event_coverage_ids": [
+        "c3bcbe46dcf029fab9c8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Greg Casar's views on AI money and regulation",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Greg Casar",
+          "Donald Trump"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Greg Casar muốn ứng viên tổng thống Dân chủ từ chối tiền quyên góp liên quan đến doanh nghiệp AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/15/2026/leading-progressive-democrat-wants-to-make-ai-money-toxic"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.6,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 5,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader misses Casar's top legislative goal.",
+            "fix": "Add that his No. 1 legislative goal for AI is to ban recursive self-improvement (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The framing that defines his aim is missing.",
+            "fix": "Say he wants AI money to be as toxic for Democrats in 2028 as AIPAC donations have become (outlet:p001)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn where he thinks the party is heading.",
+            "fix": "Add that he says Democrats are moving toward unity on AI, that he expects leaders in both chambers to act, and that the goal is to pass AI bills regardless of Slotkin's commission idea (outlet:p004, outlet:p006)."
+          },
+          {
+            "question": "why",
+            "problem": "His contrast with Trump and the Republicans is missing.",
+            "fix": "Add his claim that Trump steered the Republican Party 'into the pocket of AI billionaires' (outlet:p005). Change 'bất kể quan điểm của các tỷ phú AI' to 'bất kể các tỷ phú AI', since the source says 'regardless of the AI billionaires', not their views."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "079dbecce177fffebef27bd4086241bf91737fb334fdb7dd889c45d61c1a2157",
+        "scored_at": "2026-12-16T11:07:15.402013+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8b4f2f4d79f1507e536f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
+      "key_points": [
+        "Theo một chỉ số mới, đầu tư vào AI và phần mềm tại Trung Quốc tăng hơn bốn lần trong tám tháng đầu năm 2026, đạt 34,6 tỷ USD.",
+        "Bài viết so sánh khoản đầu tư cùng lĩnh vực, cùng kỳ tại Trung Quốc với EU và Mỹ dựa trên dữ liệu của chỉ số.",
+        "Theo tính toán của SCMP từ dữ liệu chỉ số, EU thu hút 20,2 tỷ USD đầu tư vào AI và phần mềm trong cùng kỳ, còn Mỹ ghi nhận 662,2 tỷ USD.",
+        "SCMP nhận định Trung Quốc đã vượt EU về khoản đầu tư được đo trong giai đoạn này, song vẫn kém xa Mỹ; kết quả không mô tả toàn bộ đầu tư công nghệ."
+      ],
+      "same_event_coverage_ids": [
+        "aad24062971de333b7d4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "China's AI and software investment",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tám tháng đầu 2026, đầu tư AI và phần mềm tại Trung Quốc tăng hơn bốn lần, vượt EU nhưng kém xa Mỹ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.4,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader misses that AI has overtaken finance as China's top sector for capital.",
+            "fix": "Add that AI overtook finance as the top sector for capital (outlet:p001), using the space taken by the filler second paragraph."
+          },
+          {
+            "question": "what",
+            "problem": "The data source of the index is not named.",
+            "fix": "Say the index uses data from S&P Global and was published on Wednesday (outlet:p002, outlet:p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The added caveat that the result 'does not describe all tech investment' is not in the source, which frames the finding as China being ahead of the EU in tech investment.",
+            "fix": "Drop the caveat or replace it with the source's own framing (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c41282084ce8c1c118bbfe4add2f6f558e20bafb9fe20cd191038bc3c1d88ca4",
+        "scored_at": "2026-12-16T11:07:15.402035+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a022d096e2cd9c4481d9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models",
+      "key_points": [
+        "Bajaj Finance đầu tư 1 triệu USD vào Vaani AI Research tại Bengaluru thông qua Finserv Intelligence, sáng kiến nghiên cứu và đổi mới của tập đoàn Bajaj Finserv. Vaani AI đang phát triển mô hình giọng nói và hạ tầng hội thoại theo thời gian thực cho nhiều ngôn ngữ, giọng vùng miền và phương ngữ.",
+        "Bajaj Finance xem AI giọng nói là cách giúp khách hàng thích giao tiếp bằng ngôn ngữ của mình tiếp cận dịch vụ tài chính số dễ hơn. Khoản đầu tư thuộc chiến lược FinAI của hãng, vốn hướng đến đưa AI vào khâu tìm kiếm, tương tác và phục vụ khách hàng.",
+        "Theo Vaani AI, mô hình Full-Duplex Speech Model của hãng được thiết kế để học trực tiếp từ tiếng nói thay vì chỉ dựa vào bản chép lời. Hãng nói các mô hình của mình dùng ít hơn khoảng 20 lần dữ liệu giọng nói mà vẫn đạt chất lượng tương đương các mô hình hàng đầu; theo hãng, công nghệ hiện hỗ trợ hơn 22 ngôn ngữ Ấn Độ.",
+        "Analytics India Magazine đặt thương vụ trong nỗ lực hỗ trợ công ty công nghệ trong nước của Bajaj Finserv; tập đoàn nói các công ty thành viên dự kiến đầu tư 1.500–2.000 crore rupee vào startup và doanh nghiệp giai đoạn đầu trong năm năm. Rajeev Jain, lãnh đạo Bajaj Finance, cho rằng AI giọng nói có thể giúp dịch vụ tài chính dễ tiếp cận hơn với nhiều khách hàng."
+      ],
+      "same_event_coverage_ids": [
+        "d6cf6034c3b8ffa0bed7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Bajaj Finance's investment in Vaani AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Tushar Shinde"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bajaj Finance đầu tư 1 triệu USD vào Vaani AI; hãng nói mô hình giọng nói dùng ít dữ liệu hơn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn what the company said the money is for.",
+            "fix": "Add that the investment will support scalable, cost-efficient speech technology for India and other linguistically diverse markets (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Vaani's expansion plan and Bajaj's wider AI goal are missing, so the reader sees less of what the deal leads to.",
+            "fix": "Mention Vaani's planned expansion to Southeast Asia, the Middle East and Latin America (outlet:p016), or Bajaj's aim to become AI-native by FY29 (outlet:p021)."
+          },
+          {
+            "question": "notable",
+            "problem": "The language coverage is given as Indian languages only, and Vaani's traction is left out.",
+            "fix": "Add the more than 10 Southeast Asian languages and Middle Eastern dialects (outlet:p010), and the 30+ enterprise customers and 500+ developer organisations (outlet:p016)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Jain is called only a 'leader', and his point about financial inclusion is softened.",
+            "fix": "Give his title as Vice Chairman and Managing Director, and keep 'financial inclusion' in the paraphrase (outlet:p018)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2962ff77d9c8e929d5777511c249a26cc98d487ad95cf7e21a1a6fcf7aa94a64",
+        "scored_at": "2026-12-16T11:10:44.249998+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "612c75d0744b6e9050b9",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The new fund targets several sectors; AI is one investment category rather than the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/mettle-capital-launches-335-million-fund-to-back-indian-startups",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "eaed88b0005957f2e3f4"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f403b5dec6b9524f9559",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-features/india-wants-ai-sovereignty-first-it-needs-200-billion-worth-of-data-centre-equipment",
+      "key_points": [
+        "Bộ trưởng Thương mại và Công nghiệp Ấn Độ Piyush Goyal nói nước này cần nhập ít nhất 150–200 tỷ USD thiết bị trung tâm dữ liệu, gồm chip NVIDIA và GPU. Trong thỏa thuận thương mại tạm thời với Mỹ, Ấn Độ dự định mua 500 tỷ USD hàng hóa từ Mỹ trong năm năm, bao gồm thiết bị phục vụ trung tâm dữ liệu.",
+        "Theo Analytics India Magazine, kế hoạch nhập thiết bị phản ánh nhu cầu có thêm năng lực tính toán cho AI của Ấn Độ; GPU là một bộ phận quan trọng trong các trung tâm dữ liệu dùng để phát triển và triển khai mô hình AI.",
+        "Goyal cũng nói lĩnh vực trung tâm dữ liệu có thể thu hút khoảng 200 tỷ USD đầu tư trong sáu đến bảy năm tới. IndiaAI Mission hiện cho startup và cơ sở học thuật tiếp cận hơn 38.000 GPU.",
+        "Startup Policy Forum cho rằng nguồn thiết bị dự kiến tăng thêm cần giúp các công ty trẻ tiếp cận năng lực tính toán với giá phải chăng. Goyal làm rõ rằng con số 500 tỷ USD chỉ là ý định mua, phụ thuộc vào nguồn cung, tính khả thi kỹ thuật và điều khoản thương mại, chứ không phải cam kết ràng buộc pháp lý."
+      ],
+      "same_event_coverage_ids": [
+        "5ab7da8779205d8de8eb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "India's AI data centre investment needs",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Piyush Goyal"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bộ trưởng Ấn Độ nói nước này cần nhập ít nhất 150–200 tỷ USD thiết bị trung tâm dữ liệu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/india-wants-ai-sovereignty-first-it-needs-200-billion-worth-of-data-centre-equipment"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.55,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses the stated chance beyond imports.",
+            "fix": "Add that IESA's Ashok Chandak and Nasscom say the deal could help India move up the electronics value chain, expand exports such as PCBs and servers to the US, and build more resilient supply chains (p020-p022)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "95c3f0847f61da68d1f30e3c6be8b282800a66d69cde2585c30e81a50078b10d",
+        "scored_at": "2026-12-16T11:07:15.402085+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ca8f614380903adbd541",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "be75add5669075cb27ab"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek Flash coding benchmark result",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "2ac4f7a135beeeb2a1f7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/hitachi-vantara-expands-hammerspace-partnership-for-enterprise-ai",
+      "key_points": [
+        "Hitachi Vantara mở rộng hợp tác với Hammerspace, kết hợp công nghệ lưu trữ và điều phối dữ liệu cho AI doanh nghiệp. Thỏa thuận kết hợp hệ thống tệp phân tán của Hammerspace với Virtual Storage Platform One và Hitachi iQ của Hitachi Vantara, cùng dịch vụ kỹ thuật và hỗ trợ vòng đời.",
+        "Analytics India Magazine cho biết dữ liệu rải rác trong hệ thống cũ, hạ tầng tại chỗ và đám mây có thể khiến tác nhân AI (phần mềm AI truy xuất thông tin) khó tìm dữ liệu doanh nghiệp.",
+        "Hammerspace cung cấp hệ thống tệp và lớp điều phối, còn Hitachi Vantara cung cấp hạ tầng lưu trữ cùng cấu hình AI đã kiểm định. Theo bài báo, việc tích hợp sẽ cho phép truy cập dữ liệu ở nhiều địa điểm, đám mây và hệ thống lưu trữ qua một không gian tên chung mà không cần gom dữ liệu về một nơi.",
+        "Bài báo cho biết họ chưa công bố khách hàng triển khai, điều khoản tài chính hoặc doanh thu dự kiến từ thỏa thuận mở rộng."
+      ],
+      "same_event_coverage_ids": [
+        "9802b5a85ea989ed4b2b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Hitachi Vantara and Hammerspace partnership",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Hitachi Vantara mở rộng hợp tác Hammerspace, kết hợp Hitachi iQ với hệ thống tệp phân tán",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/hitachi-vantara-expands-hammerspace-partnership-for-enterprise-ai"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.9,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn the practical benefit the companies expect from the integration.",
+            "fix": "Add that the companies expect the orchestration to improve GPU utilisation and reduce unnecessary data duplication (outlet:p010)."
+          },
+          {
+            "question": "why",
+            "problem": "No one from the companies is heard on why the deal matters.",
+            "fix": "Add Sunitha Rao's (Hitachi Vantara SVP and GM, Hybrid Cloud and AI Infrastructure) view that growing, distributed data volumes make this infrastructure more important for AI (outlet:p011)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3351c88cc3b66154c36d8d5b9807dca60480ed93f0fdcf6004f2023e77617730",
+        "scored_at": "2026-12-16T11:10:44.250055+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "15582f6d4b459f59bfab",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The program listing combines an Nvidia market headline with unrelated cyberattacks and provides no substantive account of one AI event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/horizons-middle-east-africa-12-16-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "dd95a0a6e55039533519"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b9e09e746230010f2793",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An OpenAI customer story promoting Deutsche Telekom's use of its models and Codex.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "94d2d3424e47a9cdc3cd"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
