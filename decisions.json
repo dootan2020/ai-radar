@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T05:15:18.167692+00:00",
-  "input_generated_at": "2026-12-16T04:46:41Z",
+  "generated_at": "2026-12-16T07:25:46.864430+00:00",
+  "input_generated_at": "2026-12-16T06:46:46Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -263745,10 +263745,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.24835",
       "key_points": [
-        "Nhóm nghiên cứu giới thiệu Anneal, mô hình chú giải video quay từ góc nhìn người đeo camera, dự đoán đồng thời hành động của từng tay, tư thế 3D của hai tay và đường di chuyển của camera. Mô hình xử lý video màu từ một camera hoặc cặp camera đồng bộ; đây là kết quả nghiên cứu trên dữ liệu video, chưa phải thử nghiệm thao tác của robot ngoài đời.",
-        "Theo nhóm tác giả, các quy trình ghép nhiều mô hình riêng dễ mất dấu bàn tay khi bị che khuất, làm lệch tỷ lệ đo và khiến dữ liệu giữa các phần không khớp thời gian. Anneal dùng một mô hình nền Cosmos 3 để tạo các loại chú giải đó trong cùng một lượt xử lý video.",
-        "Theo nhóm tác giả, trên AnnealBench, bộ kiểm tra gồm 49 clip thao tác quay từ góc nhìn người thực hiện, Anneal đạt 69,33 điểm tổng thể, cao hơn Cosmos 3 chưa điều chỉnh 7,47 điểm; GPT-6.3 Astra đạt 72,39 điểm.",
-        "Theo nhóm tác giả, khi tăng dữ liệu huấn luyện lên 20.000 giờ, sai số đo cổ tay trong thử nghiệm giảm từ 57,9 xuống 22,5 mm và sai số ngón tay giảm từ 12,7 xuống 6,6 mm. Kết quả cho thấy hướng chú giải nhiều loại thông tin từ cùng một mô hình có triển vọng trên các bộ video được thử, dù điểm AnnealBench của Anneal vẫn dưới GPT-6.3 Astra."
+        "Nhóm tác giả giới thiệu Anneal, hệ thống chú giải video quay từ góc nhìn người thực hiện để dự đoán đồng thời hành động của từng tay, tư thế 3D của hai tay và đường di chuyển của camera. Hệ thống điều chỉnh một mô hình Cosmos 3 Mixture-of-Transformers 15,2 tỷ tham số bằng phương pháp chỉ cập nhật một phần nhỏ tham số, còn mô hình nền được giữ cố định.",
+        "Theo nhóm tác giả, việc học thao tác robot khéo léo từ video người thực hiện cần dữ liệu về hai bàn tay, camera và hành động được căn theo từng khung hình. Họ cho rằng cách ghép nhiều mô hình riêng dễ mất dấu bàn tay khi bị che khuất, làm lệch tỷ lệ đo và khiến các loại dữ liệu không khớp thời gian; Anneal tạo các chú giải trong một lượt xử lý.",
+        "Nhóm tác giả mô tả kết quả đó là tương đương GPT-6.3 Astra, mô hình đạt 72,39 điểm trên bộ kiểm tra này.",
+        "Trong thử nghiệm tăng dữ liệu huấn luyện lên 20.000 giờ, nhóm tác giả báo cáo sai số cổ tay giảm từ 57,9 xuống 22,5 mm và sai số ngón tay từ 12,7 xuống 6,6 mm, theo xu hướng log tuyến tính chưa bão hòa. Các kết quả này cho thấy Anneal có triển vọng trong chú giải video ở những bộ dữ liệu được thử, còn điểm trên AnnealBench vẫn thấp hơn mức 72,39 của GPT-6.3 Astra."
       ],
       "same_event_coverage_ids": [
         "3229660295d4ea65e577"
@@ -263762,7 +263762,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nhóm nghiên cứu giới thiệu Anneal để đọc video góc nhìn người đeo camera, đạt 69,33 điểm trên AnnealBench",
+      "editorial_headline_vi": "Anneal đạt 69,33 điểm trên bộ kiểm tra video góc nhìn người quay, tương đương GPT-6.3 Astra theo nhóm tác giả",
       "summary_sources": [
         {
           "id": "outlet",
@@ -263775,34 +263775,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.55,
+        "value": 7.45,
         "answers": {
-          "what": 9,
-          "why": 7,
-          "notable": 7,
-          "meaning": 6
+          "what": 8,
+          "why": 9,
+          "notable": 6,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader misses the authors' main scaling claim, and the Astra comparison is framed as a shortfall when the source calls it comparable.",
-            "fix": "Say the error reductions follow a log-linear trend without saturation (p004), and describe the 69.33 vs 72.39 result as comparable to GPT-6.3 Astra, as the source does (p004)."
-          },
-          {
-            "question": "why",
-            "problem": "The stated purpose, turning human egocentric video into training supervision for dexterous robot manipulation, is missing.",
-            "fix": "Add that the annotations are meant to scale dexterous robot manipulation learning from human egocentric video (p004)."
+            "question": "notable",
+            "problem": "The body never states Anneal's 69.33 or names AnnealBench before paragraph 3 says 'kết quả đó', so the comparison with Astra has nothing to refer to. The reader also does not learn the 7.47-point gain over unadapted Cosmos 3 or that the benchmark has 49 clips.",
+            "fix": "Before paragraph 3, add that on AnnealBench (49 egocentric manipulation clips, introduced by the authors) Anneal scores 69.33, 7.47 points above unadapted Cosmos 3 (outlet:p004)."
           },
           {
             "question": "notable",
-            "problem": "The benchmark accuracy and efficiency figures that show the method works are left out.",
-            "fix": "Mention the 1.000/0.992/1.000 hand frame accuracy and 15.33/15.22/9.19 mm pose error on ARCTIC, HOT3D and EgoStandard, plus 6.7 s per 16-second clip on one GPU with no hand detector (p004)."
+            "problem": "The efficiency claim is missing: one pass takes 6.7 s per 16-second clip on one GPU, with no hand detector, using temporal context to fill in occluded hands.",
+            "fix": "Add the 6.7 s per 16-second clip on one GPU and the detector-free handling of occlusion (outlet:p004)."
           },
           {
-            "question": "what",
-            "problem": "The reader is not told that the backbone stays frozen and is adapted with parameter-efficient tuning.",
-            "fix": "State that Anneal adapts a frozen 15.2B Cosmos 3 Mixture-of-Transformers world model with parameter-efficient tuning (p004)."
+            "question": "notable",
+            "problem": "The results on public datasets are left out: hand frame accuracy of 1.000/0.992/1.000 and 3D pose error of 15.33/15.22/9.19 mm on ARCTIC, HOT3D and EgoStandard.",
+            "fix": "Add a sentence with the ARCTIC, HOT3D and EgoStandard pose and camera-trajectory results (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'Các kết quả này cho thấy Anneal có triển vọng' is the writer's own judgement. The source's stated takeaway is that scaling continues log-linearly without saturation.",
+            "fix": "Replace the 'triển vọng' sentence with the source's point that error keeps falling log-linearly as data grows, without saturation (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -263810,8 +263810,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "d295b15604627985e8e623fa6e440ad20ad1239f47c078fa3e1d2c1ae2ccdb83",
-        "scored_at": "2026-12-16T05:07:32.153778+00:00"
+        "prose_sha256": "a89e96b588fb53653133864a633cd3798db03b0f4b4aea89bb70fb5661db95f5",
+        "scored_at": "2026-12-16T07:25:02.591794+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -263964,6 +263964,1142 @@
         "scorer_provider": "claude-code",
         "prose_sha256": "1fc809825e975636607ba27b41009d7fac009b5e943008c52865317495bbd694",
         "scored_at": "2026-12-16T05:07:32.153834+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "0aca15370ad74a5dd91e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/anthropics-ai-is-dangerous-hugging-face-ceo-takes-a-dig-at-dario-amodei",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4f2b1ba2892786f2ed62"
+      ],
+      "split_coverage_ids": [
+        "2611b33f10dcce1f0f16"
+      ],
+      "subject": "Clément Delangue's criticism of Dario Amodei's AI risk claims",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Clément Delangue",
+          "Dario Amodei",
+          "Jensen Huang",
+          "Mark Zuckerberg"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "979f35c19673f1c20b6d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261216007100320",
+      "key_points": [
+        "MVL công bố sẽ bắt đầu thử nghiệm mở DON, dịch vụ gọi taxi tại Hàn Quốc cho phép người dùng gọi tài xế qua tác nhân AI (phần mềm AI nhận yêu cầu và thực hiện thao tác).",
+        "Người dùng gửi vị trí qua tin nhắn, cuộc gọi hoặc KakaoTalk để yêu cầu xe. Theo MVL, dịch vụ còn có trên Pickle, một tác nhân AI của công ty khởi nghiệp Mỹ.",
+        "Theo MVL, tài xế phải trả phí thuê bao hằng tháng để nhận khách qua DON; thông báo hiện nói về giai đoạn thử nghiệm mở."
+      ],
+      "same_event_coverage_ids": [
+        "8744ab3e7757b11cf55d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MVL's DON taxi-hailing service",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "region_locked:South Korea",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "MVL công bố thử nghiệm mở dịch vụ gọi taxi DON tại Hàn Quốc, tài xế trả phí thuê bao tháng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261216007100320"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that MVL runs the TADA ride-hailing service, which operates in Vietnam, Singapore and Cambodia, or that it recently launched 'throo' in New York. This context matters most to a Vietnamese reader.",
+            "fix": "Add a sentence saying MVL is the operator of TADA, active in Singapore, Vietnam and Cambodia, and recently launched 'throo' in New York (p005)."
+          },
+          {
+            "question": "what",
+            "problem": "MVL's identity is not given.",
+            "fix": "Identify MVL as a Singapore-based mobility company (p001, p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "17001c1fc013b6c5e9461556c645b710d6ef70d6e51683b7b1f649bb4e1ab0db",
+        "scored_at": "2026-12-16T07:16:02.385662+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "78d6a61609ceb59d0f8b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The interview concerns Bitcoin's quantum risk; AI appears only as background.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/pether-bitcoin-s-quantum-risk-is-no-reason-to-exit-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "23769934f49a4d6c6df6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0142362d7c9caa270472",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://technode.com/2026/12/16/mihoyos-first-ai-game-whispers-from-the-star-closes-after-16-months-as-ai-gaming-faces-challenges/",
+      "key_points": [
+        "Whispers from the Star, trò chơi tương tác bằng AI của Anuttacon, thông báo trên Steam sẽ đóng cửa vĩnh viễn vào nửa đêm 24/12 sau khoảng 16 tháng hoạt động. Nhóm phát triển mở kênh hoàn đủ tiền cho người chơi nộp bằng chứng mua và thông tin thanh toán trước ngày 23/2/2027.",
+        "Thông báo của trò chơi nêu lý do đóng cửa là điều chỉnh chính sách công ty. TechNode phân tích thêm một khó khăn của loại trò chơi này: mỗi cuộc trò chuyện và lần tạo giọng nói đều cần tài nguyên tính toán, làm tăng chi phí vận hành khi người chơi tương tác nhiều hơn.",
+        "Người chơi có thể yêu cầu hoàn đủ tiền trước ngày 23/2/2027 bằng cách nộp bằng chứng mua trò chơi và thông tin thanh toán. Trong trò chơi, họ có thể nhắn tin, gửi tin thoại hoặc gọi video cho Stella; nhân vật này phản hồi theo thời gian thực bằng mô hình AI của nhóm phát triển.",
+        "Theo TechNode, trường hợp này cho thấy trải nghiệm tương tác AI khả thi về kỹ thuật chưa chắc tạo được mô hình kinh doanh bền vững; riêng Whispers from the Star cần máy chủ cho mọi phản hồi và không có chế độ ngoại tuyến. Việc đóng cửa trò chơi cũng không đồng nghĩa miHoYo từ bỏ AI: CEO Liu Wei nói công ty có thể đầu tư tới 100 tỷ nhân dân tệ trong ba năm tới."
+      ],
+      "same_event_coverage_ids": [
+        "fbbb23cec617e7bd0152"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Shutdown of Whispers from the Star",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Cai Haoyu"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Whispers from the Star sẽ đóng cửa ngày 24/12, mở hoàn đủ tiền cho người chơi đủ điều kiện",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/16/mihoyos-first-ai-game-whispers-from-the-star-closes-after-16-months-as-ai-gaming-faces-challenges/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.35,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "miHoYo appears suddenly in the last paragraph, but the reader is never told that Anuttacon was founded by miHoYo co-founder Cai Haoyu.",
+            "fix": "State that Anuttacon was founded by miHoYo co-founder Cai Haoyu and that this was his first game after turning to AI entrepreneurship (p002, p005)."
+          },
+          {
+            "question": "why",
+            "problem": "The game's decline is missing: updates largely stopped by late December 2025, server queues grew to six to eight hours, daily playtime was restricted, and players complained of inconsistent memory and safety limits.",
+            "fix": "Add the decline and the complaints (p010, p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "The refund paragraph is repeated, and it is not presented as unusual.",
+            "fix": "Replace the duplicate with the source's point that a full refund is unusual for a paid game on sale for only 16 months, and add the $9.99 price (p004, p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The wider pattern and the user impact are missing.",
+            "fix": "Mention that AnuNeko and BSide: Olivia Lin also shut down, making three AI products in six months, and that players lose their conversations and memories when the servers close (p013, p016-p018)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a14e51489fd975d1e04bce17d0373e636daeee3b8ae77860b69dbc4362ee9504",
+        "scored_at": "2026-12-16T07:16:02.385903+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "66b26b73a74f8aaa9953",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/ltm-adds-ai-services-to-existing-raymond-james-partnership",
+      "key_points": [
+        "LTM Limited mở rộng hợp tác dịch vụ công nghệ với công ty quản lý tài sản tại Anh Raymond James Wealth Management sang việc áp dụng AI trong doanh nghiệp.",
+        "LTM nói phần AI sẽ tập trung cải thiện năng suất, giảm chi phí và củng cố hoạt động kinh doanh.",
+        "Theo thỏa thuận mở rộng, LTM tiếp tục cung cấp dịch vụ phát triển ứng dụng, đám mây, hạ tầng và đảm bảo chất lượng. Raymond James quản lý và hỗ trợ quản trị 54,2 tỷ bảng Anh tài sản tại Anh.",
+        "Phạm vi ứng dụng AI cụ thể vẫn chưa rõ: theo Analytics India Magazine, thông báo không nêu công nghệ sẽ triển khai, mức đầu tư hay mức tăng năng suất dự kiến."
+      ],
+      "same_event_coverage_ids": [
+        "f258e900ccbfeed6e88f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "LTM and Raymond James Wealth Management's expanded partnership",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Alex Stratton"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "LTM mở rộng hợp tác với Raymond James Wealth Management sang AI, chưa công bố ứng dụng cụ thể",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/ltm-adds-ai-services-to-existing-raymond-james-partnership"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.85,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The client's own reason for the partnership is missing.",
+            "fix": "Add Alex Stratton's (Director of IT, Raymond James) statement that LTM's flexible approach and deep technical expertise make it an important partner for strengthening IT operations (p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The deal is not placed within LTM's wider AI push.",
+            "fix": "Briefly mention LTM's recent AI tie-ups with ServiceNow, Google Cloud and NVIDIA (p011-p013)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b2aeecd4b345d05f3703043567fd75db4ecc0f4c1c98db9c4d7cf8b08a568653",
+        "scored_at": "2026-12-16T07:16:02.385983+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c03d65f9002420d06319",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/metas-muse-arrives-in-india-after-whatsapp-restricts-rival-ai-agents",
+      "key_points": [
+        "Theo Bloomberg, cơ quan cạnh tranh Anh ra lệnh tạm thời yêu cầu Meta cho các tác nhân AI đối thủ dùng WhatsApp. Meta cũng vừa ra mắt Muse tại Ấn Độ, cho phép giao việc qua hội thoại trên ứng dụng iOS và WhatsApp; bản Android được dự kiến ra mắt sau.",
+        "Tác nhân AI (phần mềm có thể thực hiện nhiều bước công việc) này, theo Meta, có thể tìm và so sánh lựa chọn, tạo giỏ hàng, hỗ trợ đặt dịch vụ, quản lý email và lịch. Meta nói Muse xin người dùng chấp thuận trước các hành động nhạy cảm như mua hàng hoặc gửi email.",
+        "Tại Ấn Độ, Muse kết nối với hơn 20 thương hiệu và dịch vụ địa phương, gồm Zomato và Swiggy về đồ ăn, MakeMyTrip về du lịch và BookMyShow về giải trí. Bài viết cho biết lệnh hạn chế tác nhân AI bên thứ ba trên WhatsApp Business API đã buộc Instinct mở rộng sang Telegram, Signal và ra ứng dụng riêng.",
+        "Analytics India Magazine nhận xét Muse sẽ tìm người dùng qua WhatsApp và các dịch vụ địa phương, trong lúc các tác nhân AI cạnh tranh vị trí giao diện để tiếp cận dịch vụ số hằng ngày."
+      ],
+      "same_event_coverage_ids": [
+        "37ddc22af2a6aa612ab9"
+      ],
+      "split_coverage_ids": [
+        "21678ee51915980ee4fc"
+      ],
+      "subject": "Meta Muse launch in India",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "region_locked:India",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anh ra lệnh tạm thời cho Meta mở WhatsApp với AI đối thủ khi Muse ra mắt tại Ấn Độ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/metas-muse-arrives-in-india-after-whatsapp-restricts-rival-ai-agents"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.15,
+        "answers": {
+          "what": 7,
+          "why": 7,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The Vietnamese calls the restriction a 'lệnh hạn chế' (restriction order) without naming who imposed it, right after mentioning the UK order. Readers may think a regulator imposed it, when it was Meta that restricted third-party agents.",
+            "fix": "Say that days before the India launch, Meta itself restricted third-party AI agents such as Instinct and Twin from WhatsApp's Business API, forcing Instinct onto Telegram, Signal and its own app (p014)."
+          },
+          {
+            "question": "what",
+            "problem": "The UK order from partial Bloomberg coverage leads the headline, while the outlet's main event, the Muse launch in India, comes second. The UK order also loses its condition.",
+            "fix": "Lead with the Muse India launch (p006), and add that the UK interim order came less than a week after the watchdog opened an abuse-of-dominance investigation (coverage1:p002)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told why India matters for WhatsApp.",
+            "fix": "Add that India is WhatsApp's largest market, with more than 500 million users, and that the launch comes three months after the US debut in September (p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "Key details on scale, business model and privacy are missing.",
+            "fix": "Add the Sensor Tower estimate of about 35 million downloads and $3.1 million in net in-app revenue (p015), the free tier with paid subscriptions (p012), UPI support (p009), and that Meta says Muse cannot see passwords or payment information (p011)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "91c1dfd24fde67ff672bd54d9df3ccdc3f0d0186ab020c6090ec9253f1a729e5",
+        "scored_at": "2026-12-16T07:16:02.386056+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "89f24131ab61dab82505",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-cyberattacks-could-freeze-bank-accounts-uk-s-burnham-warns",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4932bfa68725c1eb3314"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "bebcfc5a6f713d8f1fd3",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/96-of-enterprises-plan-to-increase-ai-spending-in-2027-wipro-survey",
+      "key_points": [
+        "Wipro's research surveyed 1,241 enterprise leaders across nine markets.",
+        "The survey found that 96% expected to increase AI spending in 2027.",
+        "Only 25% reported end-to-end process changes across functions.",
+        "About 72% said AI returns met or exceeded expectations."
+      ],
+      "same_event_coverage_ids": [
+        "85c6e4002a6bd742e7f2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Wipro's survey of enterprise AI spending and returns",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e83ec7b4522ea27071b4",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The fund targets deeptech, AI and fintech broadly; AI is one investment category rather than the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/growthcap-launches-new-1000-crore-fund-ii-to-back-deeptech-ai-startups",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a727e497440107b6ca09"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c58faa27e239c2d56d27",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-decision-2-with-just-120ms-latency",
+      "key_points": [
+        "Google ra mắt Gemini Decision 2, mô hình AI trả điểm xác suất cho câu hỏi định sẵn thay cho câu trả lời bằng văn bản. Theo Analytics India Magazine, mô hình đồng hạng nhất với GLiDE v1.3 trên Artificial Analysis Decision Index, chỉ số đánh giá mô hình đưa ra quyết định, với 79 điểm.",
+        "Mô hình xử lý đầu vào và trả điểm cho các câu hỏi định sẵn trong một bước; nhà phát triển có thể gửi văn bản, hình ảnh, âm thanh, video hoặc PDF cùng nhiều câu hỏi.",
+        "Trên Artificial Analysis Decision Index (chỉ số đánh giá quyết định), mô hình đồng hạng nhất với GLiDE v1.3 ở mức 79 điểm; độ trễ API từ đầu đến cuối là 120–170 mili giây.",
+        "Google nói khi YouTube dùng API để đánh giá tín hiệu chất lượng nội dung cho hệ thống gợi ý, điểm xác suất cho tín hiệu nhanh và chính xác hơn các lượt gọi mô hình sinh thông thường."
+      ],
+      "same_event_coverage_ids": [
+        "a01ebf3963267a8104a6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google Gemini Decision 2",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google ra mắt Gemini Decision 2, đồng hạng nhất chỉ số đánh giá quyết định và đạt độ trễ API 120–170 ms",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-decision-2-with-just-120ms-latency"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.15,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 7,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn the price or the free tier.",
+            "fix": "Add $0.10 per million input tokens, no output-token charge, and a free tier in Google AI Studio for prototyping (p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses the broader point that Google's internal teams are replacing custom classifiers and slower generative checks.",
+            "fix": "State that Google says internal teams use the Decisions API to replace custom classifiers and slower generative AI checks in production (p016)."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 repeats the benchmark and latency, and the gain over the predecessor is missing.",
+            "fix": "Replace the repeat with the 13-point gain over Gemini Decision 1 (p009) and the 256,000-token input limit (p014)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told how to access the model.",
+            "fix": "Mention availability through the Gemini Decisions API in Google AI Studio, public preview in Gemini for business, and frameworks such as OpenRouter and LangChain (p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "The usage figure is missing.",
+            "fix": "Add that Google says more than 30 billion decisions have gone through the API since its launch last month (p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f83b01a360b054164c898f872c4708292df0e5048292df1db2992c30f01d39ba",
+        "scored_at": "2026-12-16T07:16:02.386122+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f8eb429dc83e84e8c8a8",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "key_points": [
+        "Meta cho biết tác nhân AI cá nhân Muse đã có mặt tại Ấn Độ trên iOS và trong WhatsApp; bản Android sẽ ra mắt sau. Theo Meta, dưới sự giám sát của người dùng, Muse có thể gửi email, đặt chuyến đi, mở trình duyệt và điền biểu mẫu.",
+        "Meta nói Muse hoạt động tốt hơn khi kết nối với các dịch vụ người dùng đang dùng, nên hãng đưa các thương hiệu Ấn Độ vào làm đối tác cho những việc hằng ngày.",
+        "Meta nêu gần 20 đối tác thương hiệu tại thời điểm ra mắt, gồm Zomato và Swiggy cho nhu cầu ăn uống, MakeMyTrip cho du lịch và BookMyShow cho giải trí. Hãng nói người dùng có thể chọn dịch vụ Muse được truy cập, ngắt kết nối và phải chấp thuận trước hành động quan trọng như gửi email hoặc mua hàng.",
+        "Meta xem Muse là bước đầu trong tầm nhìn AI cá nhân của hãng, nơi tác nhân nhận thêm việc để người dùng dành thời gian cho điều họ coi trọng."
+      ],
+      "same_event_coverage_ids": [
+        "043198e1c63c3097fbd8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Meta Muse launch in India",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "region_locked:India",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Meta đưa Muse đến Ấn Độ với gần 20 đối tác thương hiệu, cho dùng trên WhatsApp và iOS",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "meta",
+          "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.75,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 7,
+          "meaning": 6
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "gồm Zomato và Swiggy cho nhu cầu ăn uống, MakeMyTrip cho du lịch và BookMyShow cho giải trí",
+            "explanation": "p010 lists the partners but does not say which partner covers which need (food, travel, entertainment). The writer added these category assignments."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The 'personal AI' vision understates Meta's stated aim.",
+            "fix": "Say Meta calls Muse a first step toward 'personal superintelligence', which it considers one of the most transformative technologies of a lifetime (p020)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn the cost.",
+            "fix": "Add that Muse is free for most needs, with subscription plans for people who want to do more (p021)."
+          },
+          {
+            "question": "notable",
+            "problem": "The categories given to the partners are not in the source.",
+            "fix": "List the partners as the source names them (Zomato, Blinkit, Swiggy, BookMyShow, MakeMyTrip and others) without assigning categories (p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "Key capabilities are missing.",
+            "fix": "Mention that Muse keeps working after the app is closed and checks back before sending or buying (p005), and that it connects to Gmail, Google Calendar and Instagram (p011)."
+          },
+          {
+            "question": "what",
+            "problem": "The privacy and security design is absent.",
+            "fix": "Add that Muse runs on Muse Secure VM and has no visibility into passwords or payment methods (p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "95d7b13d6e95f23334b82be43cf855e13dd107fb6724a1764fde8771f64aeaa5",
+        "scored_at": "2026-12-16T07:16:02.386194+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "124b71852c5eb774e93f",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "43382bec21daa355ad11"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2f77ec7d1177bca13552",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://github.com/kendrekaran/freefall",
+      "key_points": [
+        "Freefall là ứng dụng mã nguồn mở trên thanh menu macOS, cho phép mô hình AI nhấp chuột, gõ chữ và cuộn theo lệnh nói hoặc gõ của người dùng. Trang dự án nêu ứng dụng chạy trên macOS 14 Sonoma trở lên, với máy Apple Silicon hoặc Intel.",
+        "Theo trang dự án, Freefall lấy cảm hứng từ OpenAI's Skydive, hỗ trợ ngắt và đổi chỉ dẫn giữa chừng, nhưng không liên kết với OpenAI, Anthropic hay nhà cung cấp mô hình nào. Người dùng có thể chọn Claude qua Claude Code CLI, mô hình miễn phí không cần khóa của OpenCode, hoặc mô hình chạy cục bộ qua Ollama hay LM Studio.",
+        "Freefall không có máy chủ hay tài khoản riêng; theo trang dự án, lệnh và nội dung đọc từ màn hình đi thẳng đến nhà cung cấp được chọn, hoặc không rời máy khi dùng mô hình cục bộ. Người dùng có thể yêu cầu mở tab Safari tới apple.com, dừng bằng hai lần nhấn Escape hoặc tạm ngắt bằng cách di chuột nếu chưa tắt tính năng này; Freefall hỏi duyệt trước bước khó hoàn tác như gửi tin nhắn.",
+        "Theo tài liệu dự án, mô hình không nhận video hay âm thanh trực tiếp: Freefall đọc thành phần giao diện và chụp màn hình khi cần giữa các lượt lệnh. Tài liệu cũng nêu mỗi lượt trao đổi với mô hình mất ít nhất vài trăm mili giây, nên tác vụ nhiều bước không diễn ra tức thì."
+      ],
+      "same_event_coverage_ids": [
+        "3f25431091882052a210"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Freefall",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Freefall cho AI thao tác trên Mac bằng lệnh nói, không có máy chủ riêng và hỏi duyệt bước khó hoàn tác",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://github.com/kendrekaran/freefall"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.9,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The headline says Freefall works 'bằng lệnh nói' (by spoken command) only. Readers may think voice is the only input.",
+            "fix": "Say it takes typed or spoken instructions, as p001 and p006 state."
+          },
+          {
+            "question": "notable",
+            "problem": "The model choice leaves out API keys from DeepSeek, Kimi, MiniMax, OpenRouter, Anthropic, OpenAI, Gemini and Groq, and any compatible endpoint.",
+            "fix": "Add that users can also bring an API key from many providers or any Anthropic- or OpenAI-compatible endpoint (p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The approval step is described only as covering hard-to-undo actions. The source also covers actions other people will see, and adds a risk gate that asks on its own when the model forgets to confirm.",
+            "fix": "Mention posting, form submission, purchases and file deletion, and the model-independent risk gate (p015, p129)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 'show me' mode is missing. In this mode the app answers a question and draws on screen instead of clicking.",
+            "fix": "Add that questions like 'where do I turn on dark mode?' get a short answer plus a circle, arrow, box or note on screen (p016)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "fec747e3b9b83a44a37bbce294b3828defeac67e916b34dbd7bd89f52a1a9441",
+        "scored_at": "2026-12-16T07:20:44.263796+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f7d237ef28e85e894b0d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.24932",
+      "key_points": [
+        "Nhóm tác giả báo cáo rằng, trong phép thử 3.095 câu hỏi chưa thấy trên Qwen3-8B giữ nguyên trọng số, cách đọc bộ nhớ Mean-Slot của Looped Delta N-gram trả lời đúng 499/1.307 câu hỏi về thông tin đã ghi. Đây là kết quả trên bộ câu hỏi thử nghiệm, khi bằng chứng không có sẵn trong phần văn bản đưa cho mô hình lúc hỏi.",
+        "Theo nhóm tác giả, vấn đề của cách ghi thông tin trước đó là đọc lại một sự kiện khi câu hỏi không lặp đúng cách diễn đạt lúc ghi. Phương pháp mới cho mô hình nhắc lại dữ kiện hỗ trợ trước khi trả lời; các từ được tạo ra tiếp tục đóng vai trò địa chỉ để truy xuất phần thông tin đã lưu.",
+        "Với chỉ số số câu hỏi về bộ nhớ được trả lời đúng trên Qwen3-8B, Mean-Slot đạt 499/1.307, so với 21 khi không dùng thông tin đã ghi và 916 khi có toàn bộ văn bản gốc trong ngữ cảnh. Nhóm tác giả cũng báo cáo Mean-Slot vượt cách đọc trực tiếp 17,5 điểm phần trăm trong phép so sánh này.",
+        "Theo nhóm tác giả, kết quả thay đổi theo mô hình và có trường hợp suy giảm trên HotpotQA: ở Qwen3.8-Flash-Next, số câu hỏi về bộ nhớ được trả lời đúng tăng từ 38 lên 135/1.307 khi dùng vòng truy xuất, nhưng trên HotpotQA giảm từ 38 xuống 29/97."
+      ],
+      "same_event_coverage_ids": [
+        "88a3b243430573b52194"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Looped Delta N-gram",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trong phép thử trên Qwen3-8B, bộ nhớ Looped Delta N-gram trả lời đúng 499/1.307 câu hỏi",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.24932"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.1,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader cannot tell how close the method comes to having the full text in context.",
+            "fix": "State that 499 is 53.4% of the full-context memory gain on Qwen3-8B, and that on Qwen3.8-Flash-Next the loop recovers only 9.1% of the net full-context gain (38 to 1,103) (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The most striking result is missing: on two-hop questions the method beats having the full text in context.",
+            "fix": "Add that it outperforms full context on bAbI QA2, 66.7% vs 40.0% (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Side effects on text that was never written to memory go unmentioned.",
+            "fix": "Note that drift on unwritten text stayed within check lines on Qwen3-8B (0.0037 nats/token, 2.16% flips) but went above the line on Qwen3.8-Flash-Next (0.0211 / 5.89%) (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The stated limits are reduced to the second-model and HotpotQA results.",
+            "fix": "Mention the single-write vs 16-round overwrite trade-off (Bucket-Delta 95.8% vs Mean-Slot 25.0%) and the failure boundary on natural text (HotpotQA, LoCoMo, a 35,000-write chain) (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told how facts get into memory.",
+            "fix": "Say that the frozen model writes facts into a sparse N-gram table using forward passes only, without changing the backbone weights (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "eb2960918209da7c44daf7f11c68ba1e20b53d746e439d306c74003c1d624e39",
+        "scored_at": "2026-12-16T07:16:02.386341+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "94e14a17b809fd6d5455",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.24780",
+      "key_points": [
+        "Nhóm tác giả giới thiệu Unlimited SVG, mô hình chuyển hình ảnh phức tạp thành cấu trúc SVG (đồ họa có thể chỉnh sửa theo từng thành phần). Mô hình có 3 tỷ tham số, trong đó 0,5 tỷ tham số hoạt động khi xử lý.",
+        "Mô hình xác định hình dạng, màu sắc, chữ và nét mảnh trong ảnh đông chi tiết, rồi sắp xếp chúng thành các thành phần đồ họa và lớp có quan hệ vị trí rõ ràng.",
+        "Trong Unlimited SVG Bench, phép đánh giá gồm 500 ảnh thuộc 15 loại với 22.796 câu hỏi chi tiết, nhóm tác giả báo cáo Unlimited SVG đạt điểm tổng thể 68,6; Claude Opus 5.5 đạt 46,6 và Qwen4 Max đạt 45,8.",
+        "Kết quả trên phép đánh giá này đặt Unlimited SVG trên hai mô hình vừa nêu, nhưng vẫn sau GPT-6.2 Astra với 77,7 điểm và Gemini 4 Carbon với 76,4 điểm."
+      ],
+      "same_event_coverage_ids": [
+        "4b69920fde93de4e02e9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Unlimited SVG",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trong phép đánh giá 500 ảnh, Unlimited SVG đạt 68,6 điểm, vượt Claude Opus 5.5 và Qwen4 Max",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.24780"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.2,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told that Unlimited SVG Bench was introduced by the same authors, which matters when judging the self-reported ranking.",
+            "fix": "State that the authors built the benchmark themselves (outlet:p004: 'We further introduce Unlimited SVG Bench')."
+          },
+          {
+            "question": "what",
+            "problem": "The training approach (rendering-based verification, positive-negative feedback learning, reinforcement learning) and the MoE architecture are omitted.",
+            "fix": "Add one clause saying it is a Mixture-of-Experts model trained with a quality-guided recursive improvement framework that includes rendering-based verification and reinforcement learning (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "bbc325c69d2c5c59c989e2d81654fb2ff666cc9866593d35d269316cc6a4862c",
+        "scored_at": "2026-12-16T07:16:02.386401+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8e12046e289b65b0473d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.23625",
+      "key_points": [
+        "The researchers developed AI Science Navigator to identify research opportunities in scientific literature.",
+        "They examined 24,349 question records across 24 fields.",
+        "Task-specific evidence assembled by the system improved ratings of model-generated research plans."
+      ],
+      "same_event_coverage_ids": [
+        "1775c3e826721838456b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI Science Navigator",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "6ddb590becfa8a6f064e",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.24999",
+      "key_points": [
+        "Bài tổng quan của nhóm tác giả chia hệ thống thao tác bằng bàn tay robot nhiều ngón thành ba tầng: System~2 quyết định nhiệm vụ, System~1 tạo chuyển động và System~0 thực hiện tiếp xúc. Đây là cách nhóm phân tích các phương pháp nghiên cứu, không phải kết quả thử nghiệm một bàn tay robot mới.",
+        "Theo nhóm tác giả, học tăng cường trong mô phỏng, học từ thao tác mẫu và các mô hình nền tảng tác động lên những tầng khác nhau, nhưng các bài tổng quan trước đây hiếm khi xem xét toàn hệ thống.",
+        "Bài viết xem xét phương pháp ở từng tầng và cách các tầng nối với nhau, đồng thời đối chiếu ba loại dữ liệu huấn luyện: chú thích nhiệm vụ, quỹ đạo chuyển động và dữ liệu tiếp xúc. Nhóm đề xuất tách tầng tạo chuyển động khỏi tầng thực hiện tiếp xúc theo vòng phản hồi khi tương tác.",
+        "Nhóm tác giả nhận định nút thắt năng lực đang chuyển từ hiểu nhiệm vụ ở tầng trên xuống thực hiện tiếp xúc ở tầng thấp nhất. Theo nhận định của họ trong bài tổng quan, dữ liệu tiếp xúc sẽ là nguồn lực then chốt hạn chế tiến bộ tiếp theo."
+      ],
+      "same_event_coverage_ids": [
+        "45c142a4727d38e6fa1b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Hierarchical policy learning for dexterous manipulation",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bài tổng quan về bàn tay robot nhận định nút thắt chuyển từ hiểu nhiệm vụ sang xử lý tiếp xúc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.24999"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses the survey's forward-looking conclusion: building a reusable contact-execution layer with matching data and evaluation infrastructure.",
+            "fix": "Add a sentence that the authors discuss building a reusable contact-execution layer and the data and evaluation infrastructure for it (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "Only half of the layering principle is given; the System 2/System 1 split by responsibility is missing.",
+            "fix": "State that System 2 and System 1 are separated by responsibility, while System 1 and System 0 are separated by the interaction-feedback loop (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told why multi-fingered hands matter: they can reuse tools and strategies designed for human hands.",
+            "fix": "Add the source's rationale that human-like hands are seen as the key end effector for general-purpose manipulation (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2cccb934b164d2ee83d3a480517fff0ad6580a5b4cbb0e12d48a4cabe9e044b0",
+        "scored_at": "2026-12-16T07:16:02.386459+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1d0f7e7dba71a67e1334",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.24195",
+      "key_points": [
+        "Nhóm tác giả giới thiệu UniBody, dùng một bộ giải mã để dựng cơ thể người 3D từ một ảnh, thay cho bước giải mã bàn tay riêng của Fast SAM 3D Body.",
+        "Theo nhóm tác giả, việc xử lý riêng hai ảnh cắt bàn tay độ phân giải cao cho mỗi người làm hạn chế tốc độ và khả năng xử lý cảnh nhiều người. UniBody đưa một ảnh cắt thân cùng hai ảnh cắt tay độ phân giải thấp vào chung bộ giải mã.",
+        "Trong phép so sánh với Fast SAM 3D Body, nhóm ghi nhận UniBody chạy nhanh hơn 1,8 lần với một người và 3,1 lần với 16 người. Năng lượng GPU tiêu thụ trên mỗi khung hình thấp hơn lần lượt 2,3 và 3,3 lần ở hai trường hợp ấy.",
+        "Nhóm tác giả cho biết trong các mô hình đối chứng họ đánh giá, không mô hình nào vừa tiết kiệm năng lượng hơn vừa chính xác hơn UniBody. Theo nhóm, trên toàn bộ chỉ số và bộ kiểm thử chuẩn (benchmark, tập bài kiểm tra dùng để so sánh mô hình), UniBody đạt kết quả vượt hoặc ngang Fast SAM 3D Body trong biên nhỏ định trước."
+      ],
+      "same_event_coverage_ids": [
+        "5e3000e04dc5cb1b5e17"
+      ],
+      "split_coverage_ids": [],
+      "subject": "UniBody",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "UniBody dựng cơ thể 3D từ ảnh nhanh hơn Fast SAM 3D Body 1,8 lần với một người trong thử nghiệm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.24195"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 7,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told that UniBody is trained label-free, by distillation from Fast SAM 3D Body on unlabeled images, which is central to the title and method.",
+            "fix": "Add that UniBody is distilled from Fast SAM 3D Body (its teacher) using unlabeled images (outlet:p002, outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader misses that UniBody reads about a third of the vision tokens and is 8.9x and 7.5x faster than the original SAM 3D Body.",
+            "fix": "Mention the roughly one-third vision tokens and the 8.9x (one person) and 7.5x (16 people) speedups over SAM 3D Body (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The vivid energy comparison is omitted.",
+            "fix": "Add that UniBody processes four people for about the energy its teacher spends on one (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "54bbd5fd7ad405a78d055815bb29ee93b67234cb3d0ff21445d5d28cd1e83b05",
+        "scored_at": "2026-12-16T07:16:02.386875+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
