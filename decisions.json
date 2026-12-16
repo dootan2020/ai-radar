@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T15:36:04.043626+00:00",
-  "input_generated_at": "2026-12-16T14:47:07Z",
+  "generated_at": "2026-12-16T17:28:23.405426+00:00",
+  "input_generated_at": "2026-12-16T16:46:55Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -266971,10 +266971,10 @@
       "use_original_title": false,
       "source_url": "https://blog.cloudflare.com/crawler-waste-freshness/",
       "key_points": [
-        "Cloudflare ước tính khoảng một phần ba yêu cầu từ trình thu thập dữ liệu tìm kiếm là lặp lại, dù phục vụ tìm kiếm AI hay không; tỷ lệ ở trình thu thập dữ liệu huấn luyện AI là 17%. Trình thu thập dữ liệu là chương trình tự truy cập trang web; kết quả Cloudflare đo trên các yêu cầu đi qua mạng của mình mô tả hoạt động thu thập nói chung, không đại diện cho riêng một chương trình hay công ty.",
-        "Theo Cloudflare, trình thu thập dữ liệu tìm kiếm phải quay lại trang để giữ chỉ mục cập nhật, và các lượt quay lại là nơi yêu cầu lặp lại tích tụ. Cloudflare chỉ tính một yêu cầu là lặp lại khi cùng chương trình từng hỏi cùng địa chỉ, nhận cùng câu trả lời và nội dung không thay đổi.",
-        "Trong phép đo lượt quay lại một trang, Cloudflare thấy 64% lượt quay lại trong vòng một giờ không có nội dung mới; với khoảng cách từ ba ngày đến một tuần, tỷ lệ đó là 22%.",
-        "Cloudflare kết luận trình thu thập dữ liệu không biết trước trang đã đổi hay chưa, nhưng kết quả này không chứng minh lịch truy cập của chúng thiếu hợp lý. Hãng lưu ý các tỷ lệ chính xác chỉ là ước tính và số yêu cầu lặp lại đo được là mức sàn; một yêu cầu bị tính là lặp lại vẫn có thể là lượt kiểm tra có chủ đích."
+        "Cloudflare ước tính một phần ba yêu cầu của crawler tìm kiếm (chương trình tự truy cập web) đi qua mạng hãng là lặp lại, so với 17% ở crawler huấn luyện AI; kết quả mô tả hoạt động nói chung, không riêng một crawler.",
+        "Theo Cloudflare, crawler tìm kiếm phải quay lại để cập nhật chỉ mục nhưng không biết trước trang đã đổi hay chưa. Chỉ 16% trang máy chủ gửi cho crawler có ngày Last-Modified; khoảng 60% số ngày ấy ghi lúc tạo trang, và yêu cầu kiểm tra trang chỉ nhận mã 304 (báo trang chưa đổi) khoảng một lần trong mười.",
+        "Cloudflare thấy ba trong mười lượt quay lại một trang không có nội dung mới; trong vòng một giờ, tỷ lệ này là 64%. Trên một site, một crawler hỏi cùng 2.273 địa chỉ gần 15 triệu lần trong ngày; Cloudflare cũng lưu ý crawler theo dõi tỷ số trực tiếp hoặc giá có thể cần hỏi liên tục.",
+        "Theo Cloudflare, có thể chặn vòng lặp bằng giới hạn tần suất hoặc bộ nhớ đệm; trang không đổi và địa chỉ mất, bị chặn hay chuyển chỗ vẫn chiếm ít nhất khoảng 9% yêu cầu vì crawler thiếu tín hiệu thay đổi. Hãng khuyên chủ website giới hạn tần suất, lưu HTML khi an toàn và gửi ETag hoặc Last-Modified đúng thực tế; các tỷ lệ chính xác chỉ là ước tính và mức lặp đo được là mức sàn."
       ],
       "same_event_coverage_ids": [
         "98735bd24d0ebf16d7d7"
@@ -266988,7 +266988,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Cloudflare ước tính khoảng một phần ba yêu cầu từ trình thu thập dữ liệu tìm kiếm là lặp lại",
+      "editorial_headline_vi": "Cloudflare: Một phần ba yêu cầu crawler tìm kiếm bị lặp trên mạng hãng, so với 17% ở crawler huấn luyện AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -267003,34 +267003,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.55,
+        "value": 8.55,
         "answers": {
           "what": 9,
-          "why": 7,
-          "notable": 7,
-          "meaning": 6
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn what the finding implies: some repeats can be fixed today (rate limits, caching, conditional requests), but unchanged pages and gone, blocked or moved addresses, at least about 9% of requests, need change information crawlers do not have.",
-            "fix": "Add the split between fixable and unfixable repeats and the ~9% floor from outlet:p010 and outlet:p050."
-          },
-          {
-            "question": "why",
-            "problem": "The text leaves out why HTTP's existing mechanism fails for web pages, which is the concrete cause behind the redundancy.",
-            "fix": "Add that only 16% of pages carry a Last-Modified date, about 60% of those dates are stamped at generation, and page requests get a 304 only about one time in ten (outlet:p039)."
-          },
-          {
             "question": "notable",
-            "problem": "The text leaves out the overall return-visit figure and the most striking case.",
-            "fix": "Add that three in ten return visits found the page unchanged (outlet:p036), and the loop of 2,273 addresses requested nearly 15 million times in a day (outlet:p031)."
+            "problem": "The 15-million-request loop reads as a burden on the site, but the source says Cloudflare's cache answered almost all of those requests, so the site's server barely noticed.",
+            "fix": "Add that the cache answered almost all of them and the origin server barely noticed (outlet:p031)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader can't tell whether 'search crawler' includes AI search.",
+            "fix": "Say the one-third share applies whether or not the search is AI-powered (outlet:p008, p027)."
           },
           {
             "question": "meaning",
-            "problem": "The text does not tell site operators what to do.",
-            "fix": "Add Cloudflare's advice to use rate limiting, cache HTML where safe, and send truthful ETag or Last-Modified validators (outlet:p063)."
+            "problem": "The fix for the remaining redundancy is unclear: the source says crawlers can't know about a change unless someone who already knows tells them, and Cloudflare plans to measure how much its insights reduce waste.",
+            "fix": "Add the 'unless someone who already knows tells it first' point and the planned follow-up measurement (outlet:p010, p066)."
           }
         ],
         "writer_boats": [
@@ -267038,8 +267033,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "3c29a7b3b7d8b1cbb770bac6b4c359313980c988cd5894ac6c4ce2a606f35429",
-        "scored_at": "2026-12-16T15:18:19.325574+00:00"
+        "prose_sha256": "b6e9a783fff88de48e8e9d2dd44dfd29946e1c7421f2bf6389a19a4bf1842476",
+        "scored_at": "2026-12-16T17:25:08.750451+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -267083,10 +267078,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/it-services/after-the-saaspocalypse-how-indian-it-learned-to-sell-what-was-meant-to-kill-it",
       "key_points": [
-        "Ngày 3/2, Anthropic tung 11 plugin mã nguồn mở cho Claude Cowork, công cụ AI có thể tự thực hiện các việc như đọc tệp, soạn tài liệu và rà hợp đồng. Hôm sau, cổ phiếu Infosys giảm hơn 7%; trong cả tháng, chỉ số Nifty IT mất 19,5%, tương đương khoảng 62,8 tỷ USD giá trị thị trường.",
-        "Analytics India Magazine cho biết nhà đầu tư lo công cụ AI sẽ lấy đi những công việc lâu nay thuộc về các hãng dịch vụ IT. Theo bài báo, các hãng sau đó ký hợp tác với công ty AI, xây nền tảng và đào tạo nhân viên; Infosys công bố hợp tác với chính Anthropic.",
-        "UnearthInsight ước tính AI hiện chiếm 8–10% doanh thu của ngành dịch vụ IT Ấn Độ trị giá 300 tỷ USD. Trong quý kết thúc tháng 9, tỷ trọng AI trong doanh thu quý của Infosys lên 10,5%, còn doanh thu AI quy năm của TCS vượt 3,1 tỷ USD, chiếm hơn 10% tổng doanh thu TCS.",
-        "Theo bài báo, tăng trưởng chung vẫn khoảng 3–4% vì khách hàng muốn hưởng một phần lợi ích năng suất; cách các hãng tính doanh thu AI cũng khác nhau. Khoảng cách giữa doanh thu AI và tăng trưởng chung còn thể hiện ở Infosys: dù tỷ trọng AI trong doanh thu quý tăng lên 10,5%, hãng vẫn hạ dự báo tăng trưởng cả năm FY27 xuống 1–2%."
+        "Ngày 3/2, Anthropic phát hành 11 plugin mã nguồn mở cho Claude Cowork, công cụ AI có thể thực hiện các việc như đọc tệp và soạn tài liệu; hôm sau cổ phiếu Infosys giảm hơn 7%, còn Nifty IT mất 19,5% trong tháng. Analytics India Magazine ghi nhận các hãng IT Ấn Độ sau đó hợp tác với công ty AI, xây nền tảng và đào tạo nhân viên; Infosys công bố hợp tác với Anthropic.",
+        "Theo Analytics India Magazine, nhà đầu tư lo công cụ AI lấy đi công việc vốn thuộc về các hãng IT, trong khi chi tiêu doanh nghiệp cho dịch vụ AI đang tăng. Gartner dự báo chi tiêu toàn cầu cho dịch vụ AI tăng 34,2% lên 585,5 tỷ USD năm 2026, so với mức tăng 4,7% của thị trường dịch vụ ứng dụng.",
+        "Analytics India Magazine nhận xét các hãng IT quy mô vừa chuyển nhu cầu AI thành tăng trưởng nhanh hơn, phần lớn nhờ chuyên môn ngành; tại Mphasis, tỷ lệ cơ hội liên quan AI trong danh mục cơ hội tăng từ 12% lên 71% trong ba năm.",
+        "Theo Analytics India Magazine, tăng trưởng chung vẫn khoảng 3–4% khi khách hàng muốn hưởng một phần lợi ích năng suất; dù mảng AI tiến triển, Infosys vẫn hạ dự báo tăng trưởng cả năm FY27 xuống 1–2%."
       ],
       "same_event_coverage_ids": [
         "cfebf55b7ec2cd274cba"
@@ -267100,7 +267095,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Sau 11 plugin Claude Cowork, Nifty IT mất 19,5% trong tháng; các hãng IT Ấn Độ xoay sang dịch vụ AI",
+      "editorial_headline_vi": "Nifty IT mất 19,5% trong tháng; hãng IT Ấn Độ bán thêm AI nhưng tăng trưởng chung chỉ khoảng 3–4%",
       "summary_sources": [
         {
           "id": "outlet",
@@ -267115,24 +267110,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.45,
+        "value": 6.45,
         "answers": {
-          "what": 9,
-          "why": 7,
-          "notable": 9,
-          "meaning": 8
+          "what": 6,
+          "why": 9,
+          "notable": 5,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader is not told why the firms see AI services as an opportunity rather than only a threat.",
-            "fix": "Add the Gartner forecast: worldwide AI services spending grows 34.2% to $585.5 billion in 2026, against 4.7% for application services (p009)."
+            "question": "notable",
+            "problem": "The reader never learns how much revenue AI now brings the firms, which is the story's core evidence.",
+            "fix": "Add UnearthInsight's estimate that AI is 8–10% of the $300 billion Indian IT services industry (p014), plus TCS's $3.1 billion annualised AI revenue (over 10% of revenue) and Infosys's 10.5% share, up from 8.2% (p017-p018)."
+          },
+          {
+            "question": "what",
+            "problem": "The pivot from threat to revenue opportunity is only implied, with no evidence that AI revenue is growing.",
+            "fix": "State that by the September quarter several firms could disclose AI revenue (p012), and that AI services are the fastest-growing business at the top five firms (p014)."
           },
           {
             "question": "meaning",
-            "problem": "The reader misses the mechanism that holds growth down: on renewals, clients demand upfront discounts tied to AI productivity gains.",
-            "fix": "Mention that vendors must absorb AI-linked price cuts on renewals before winning new volume, as HCLTech's CEO noted (p022)."
+            "problem": "The reader does not learn why AI gains are not lifting overall growth beyond the productivity-share point.",
+            "fix": "Add that clients demand upfront AI-productivity discounts on renewals, which vendors must absorb before winning new volume (p022)."
           }
         ],
         "writer_boats": [
@@ -267140,8 +267140,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8710be9be99dbd12fcaae437d8447c2c466ed8d9720cc89d46ff93abfefd793e",
-        "scored_at": "2026-12-16T15:26:09.529770+00:00"
+        "prose_sha256": "9ec0607a1e7ab6a67c4877ff96d53b6805f6c602a7669aa9b2940587360c332e",
+        "scored_at": "2026-12-16T17:28:23.361600+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -267163,10 +267163,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
       "key_points": [
-        "Adobe cho biết đang triển khai tùy chọn tắt toàn bộ tính năng AI tạo sinh trong Photoshop và Lightroom. Động thái diễn ra sau khi The New York Times đề nghị các nhiếp ảnh gia cộng tác tránh dùng phiên bản Photoshop mới có tính năng AI, và một số người làm sáng tạo yêu cầu Adobe thêm công tắc tắt.",
-        "TechCrunch nêu vấn đề là nhãn và siêu dữ liệu của Adobe chỉ cho biết ảnh đã dùng một tính năng AI tạo sinh, chứ không chỉ ra phần nào của ảnh bị sửa. Theo bài báo, những lời phàn nàn trên Threads đã dẫn tới yêu cầu có tùy chọn tắt các tính năng này.",
-        "Người dùng có thể bỏ chọn “Enable generative AI features” trong mục Generative AI của Settings trên Photoshop bản web và máy tính, cùng Lightroom và Lightroom Classic ở các phiên bản được hỗ trợ. Họ cần cập nhật lên Photoshop 28.1, Lightroom Classic 16.1 hoặc Lightroom 10.1; khi tắt, các tùy chọn như Generative Fill, Generative Remove và Generative Expand sẽ mờ đi.",
-        "Tùy chọn này tắt công cụ AI tạo sinh, nhưng theo TechCrunch, người dùng vẫn có thể dùng Subject Select và Masking, những công cụ AI không tạo sinh. Adobe nói sẽ mở rộng tùy chọn sang Illustrator và InDesign vào tháng 1; đây là kế hoạch công ty công bố, chưa phải tính năng đã có trên các ứng dụng đó."
+        "Adobe cho biết đang triển khai tùy chọn tắt toàn bộ tính năng AI tạo sinh trong Photoshop và Lightroom. Người dùng cần cập nhật lên Photoshop 28.1, Lightroom Classic 16.1 hoặc Lightroom 10.1 để dùng tùy chọn trên các bản web và máy tính được hỗ trợ.",
+        "TechCrunch cho biết nhãn và siêu dữ liệu của Adobe chỉ báo ảnh đã dùng tính năng AI tạo sinh, không chỉ ra phần nào bị sửa. Sau khi The New York Times đề nghị nhiếp ảnh gia cộng tác tránh dùng phiên bản Photoshop mới có AI, một số người làm sáng tạo đã yêu cầu Adobe thêm công tắc tắt các tính năng này.",
+        "Trong Settings, người dùng bỏ chọn “Enable generative AI features”; Generative Fill, Generative Remove và Generative Expand sẽ bị vô hiệu hóa, còn Subject Select và Masking không dùng AI tạo sinh vẫn hoạt động. Adobe nói một phần ba người dùng Lightroom sử dụng AI tạo sinh, còn Generative Fill thuộc năm tính năng được dùng nhiều nhất trong Photoshop.",
+        "Adobe nói sẽ mở rộng tùy chọn sang Illustrator và InDesign vào tháng 1, dự tính đưa tới Premiere và After Effects vào mùa xuân, rồi cho phép tắt từng tính năng và để quản trị viên doanh nghiệp kiểm soát chúng. CEO Anil Chakravarthy cho rằng AI gây bất lợi cho Adobe ở một số mảng sáng tạo, dù ông kỳ vọng tác động chung đối với công ty là tích cực."
       ],
       "same_event_coverage_ids": [
         "84a58f94888fd0fab4c0"
@@ -267182,7 +267182,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Adobe cho phép tắt AI tạo sinh trong Photoshop và Lightroom, vẫn giữ công cụ AI không tạo sinh",
+      "editorial_headline_vi": "Adobe triển khai nút tắt AI tạo sinh trong Photoshop và Lightroom, vẫn giữ công cụ AI không tạo sinh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -267195,34 +267195,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 9.5,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 9,
-          "notable": 8,
-          "meaning": 6
+          "notable": 10,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn that Adobe plans to let users turn off individual generative features rather than all of them, and to give enterprise admins control across their organisations.",
-            "fix": "Add the future per-feature and admin controls from outlet:p007."
+            "problem": "\"rồi cho phép tắt từng tính năng và để quản trị viên doanh nghiệp kiểm soát\" makes these sound scheduled to follow the spring rollout. The source says only that Adobe is 'working on' per-feature toggles and will add admin control 'in the future', with no timing.",
+            "fix": "Say Adobe is working on per-feature toggles and plans admin controls at an unstated future time, without sequencing them after spring (outlet:p007)."
           },
           {
             "question": "meaning",
-            "problem": "The rollout to Premiere and After Effects in the spring is omitted.",
-            "fix": "Add the spring expansion from outlet:p006."
-          },
-          {
-            "question": "meaning",
-            "problem": "The business context is missing: the CEO said AI is a headwind in some creative areas but expects it to be a net positive overall.",
-            "fix": "Add Chakravarthy's hedged remark from outlet:p009 and outlet:p010."
-          },
-          {
-            "question": "notable",
-            "problem": "The usage data showing mixed reactions is missing: a third of Lightroom users use generative AI, and Generative Fill is among Photoshop's top five features.",
-            "fix": "Add the figures from outlet:p008."
+            "problem": "The reader does not learn that Adobe will make feature names consistently show which ones use generative AI, and will add clearer indicators for disabled features.",
+            "fix": "Add the coming-months plans for consistent naming and improved indicators (outlet:p007)."
           }
         ],
         "writer_boats": [
@@ -267230,8 +267220,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "9e8921bf4926dac31f28f4f5e13187409355d38afee7de4e68fd167a8b8d8203",
-        "scored_at": "2026-12-16T15:18:19.325694+00:00"
+        "prose_sha256": "460be8278e981891bcd57e4af5cf757ee1c73807b89a2034e4a295f687e92263",
+        "scored_at": "2026-12-16T17:25:08.750547+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -267601,10 +267591,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
       "key_points": [
-        "Sau thời gian ngắn dùng Skydive, người viết The Verge đánh giá chế độ điều khiển máy tính bằng giọng nói này phản hồi nhanh và chủ yếu làm việc trong im lặng. Skydive thuộc ứng dụng ChatGPT trên máy tính, hiện chỉ có trên macOS; người dùng cần gói Pro giá 100 USD mỗi tháng trở lên và phải cho phép truy cập micro, âm thanh cùng nội dung màn hình.",
-        "Theo người viết The Verge, Skydive hấp dẫn vì có thể xử lý yêu cầu chưa đầy đủ và tìm cách khác khi gặp trở ngại, thay vì chỉ làm đúng một lệnh thoại cố định.",
-        "Khi được nhờ thêm mục chi tiêu vào bảng tính, Skydive trước tiên tự viết yêu cầu cho Claude; sau đó, người viết cho nó chỉnh trực tiếp bảng. Trong lần nhập các khoản chi từ thẻ tín dụng, người viết cho biết Skydive điền đúng ngày cho những dòng tiếp theo khi được báo rằng chúng thuộc ngày 17 tháng 11, và tự xếp khoản chi ở Chipotle vào mục ăn ngoài.",
-        "Theo người viết The Verge, Skydive phù hợp để hỗ trợ những việc cụ thể trong một khoảng thời gian xác định, nhưng họ chưa tin giao cho nó cả dự án để tự làm trong lúc mình làm việc khác."
+        "Vài giờ làm bảng tính với Skydive đã dùng hết 75% hạn mức token hằng tuần của tác giả The Verge. Chế độ điều khiển máy tính bằng giọng nói này thuộc ứng dụng ChatGPT trên máy tính, hiện chỉ có trên macOS và yêu cầu gói Pro giá 100 USD mỗi tháng trở lên.",
+        "Skydive nghe lệnh, dùng con trỏ riêng để thao tác trên màn hình và cho phép người dùng dừng bất cứ lúc nào. Theo tác giả The Verge, nó không ngắt lời khi họ nghĩ thành tiếng, có thể theo kịp lúc họ nói nhầm rồi sửa lại, và chủ yếu phản hồi bằng chữ trên màn hình.",
+        "Trong lần dùng của tác giả The Verge, Skydive tự phân loại khoản chi ở Chipotle vào mục ăn ngoài mà không cần được chỉ rõ. Khi tác giả đọc các khoản chi từ thẻ tín dụng, công cụ cũng điền đúng ngày cho những khoản tiếp theo sau khi họ nói các khoản ấy thuộc ngày 17/11.",
+        "Tác giả The Verge xem Skydive là công cụ hữu ích cho việc cụ thể trong một khoảng thời gian xác định, nhưng chưa tin giao nó cả dự án để tự làm trong lúc mình làm việc khác."
       ],
       "same_event_coverage_ids": [
         "4f8c3bfb8aa513627df8"
@@ -267618,7 +267608,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "The Verge thử Skydive trên macOS: trợ lý giọng nói xử lý bảng chi tiêu nhưng chưa thể nhận cả dự án",
+      "editorial_headline_vi": "The Verge thử Skydive trên macOS: vài giờ làm bảng tính dùng 75% hạn mức token tuần",
       "summary_sources": [
         {
           "id": "outlet",
@@ -267633,40 +267623,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 6.45,
         "answers": {
-          "what": 9,
-          "why": 8,
+          "what": 6,
+          "why": 6,
           "notable": 7,
           "meaning": 7
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "chưa thể nhận cả dự án",
-            "explanation": "The source reports only the reviewer's trust: 'I'd trust it ... but not to take on an entire project while I work on something else' (outlet:p016). It does not say Skydive is unable to do it."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader is not told that a few hours of spreadsheet work used 75% of the reviewer's weekly token allowance, a major practical limit.",
-            "fix": "Add the token-cost figure (outlet:p015)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The headline presents a limit on the reviewer's trust as a capability limit.",
-            "fix": "Reword it as the reviewer not yet trusting it with a whole project (outlet:p016)."
-          },
-          {
-            "question": "notable",
-            "problem": "The privacy picture is one-sided: it lists the required permissions but not OpenAI's statement that it does not save screen images or video, or the reviewer's point that Skydive needs only what is on screen, unlike Muse's ongoing calendar access.",
-            "fix": "Add OpenAI's no-save claim and the comparison with Muse (outlet:p004, outlet:p013)."
+            "question": "what",
+            "problem": "The reader never learns the writer's verdict: Skydive is quick, 'almost eerie' in how good it is, and made them rethink their aversion to voice control. Leading with the 75% token cost frames a mostly positive review as a cost story.",
+            "fix": "Open with the writer's overall impression (outlet:p001, p003) and give the token cost as a secondary caveat (outlet:p015)."
           },
           {
             "question": "why",
-            "problem": "Its patient listening is missing, though the reviewer calls not talking back maybe its best feature.",
-            "fix": "Add that it lets users think aloud and correct themselves mid-sentence without cutting them off (outlet:p006, outlet:p007)."
+            "problem": "The reasons the writer liked it are missing: it sits between a chatbot and rigid voice commands, reads between the lines, and needs only what is on screen rather than standing account access the way Muse does.",
+            "fix": "Add the writer's explanation of its appeal (outlet:p008) and the screen-only comparison with Muse (outlet:p013)."
+          },
+          {
+            "question": "notable",
+            "problem": "The striking 'computers using computers' moment is missing: Skydive wrote its own polite prompt to Claude to edit the spreadsheet. The privacy requirement to let it record audio and screen is also missing.",
+            "fix": "Mention the Claude-prompting episode (outlet:p005) and the audio and screen recording permission, with OpenAI's statement that it doesn't save screen images or video (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The writer's closing takeaways are dropped: they would trust it with a prompt while making coffee, and they want voice input in private, with visible actions and no chit-chat.",
+            "fix": "Add the coffee-break level of trust (outlet:p016) and the conclusion about when voice input works (outlet:p017-p018)."
           }
         ],
         "writer_boats": [
@@ -267674,8 +267658,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "500b6074b984637cde83d91864c2456d859ebf13acf54f742bcfbf1bee323f67",
-        "scored_at": "2026-12-16T15:18:19.325848+00:00"
+        "prose_sha256": "bfb815a025f0a1d9cf0483696a7bb81a8e278ddfc77e2aac9a0fab189e83d93c",
+        "scored_at": "2026-12-16T17:25:08.750575+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -267793,10 +267777,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee",
       "key_points": [
-        "Anthropic có 43.000 tác nhân AI nội bộ (hệ thống xử lý nhiệm vụ), so với 5.300 nhân viên, theo số liệu công ty được Analytics India Magazine dẫn lại. Tỷ lệ tác nhân làm việc trong nhóm ít nhất 10 thành viên tăng từ 1% vào tháng 3 lên 72% vào tháng 10.",
-        "Anthropic cho biết lợi ích chính của nhóm lớn là hoàn thành nhiệm vụ nhanh hơn bằng cách chia việc giữa các tác nhân.",
-        "Trong một thử nghiệm có đối chứng, nhóm 20 tác nhân đẩy nhanh một bước huấn luyện mô hình AI 1,9 lần, so với 1,5 lần ở nhóm năm tác nhân. Ở thí nghiệm thiết kế kháng thể, nhóm 100 tác nhân đạt chất lượng thiết kế dự đoán ngang nhóm 10 tác nhân trong khoảng một nửa thời gian.",
-        "Anthropic cảnh báo thêm tác nhân không luôn làm năng suất tăng tương ứng: chúng có thể làm trùng việc hoặc mất thời gian phối hợp."
+        "Theo số liệu Anthropic được Analytics India Magazine dẫn lại, công ty có 43.000 tác nhân AI nội bộ (hệ thống xử lý nhiệm vụ), so với 5.300 nhân viên. Tỷ lệ tác nhân làm việc trong nhóm từ 10 trở lên tăng từ 1% vào tháng 3 lên 72% vào tháng 10.",
+        "Anthropic cho biết nhóm lớn hoàn thành nhiệm vụ nhanh hơn nhờ chia việc giữa các tác nhân. Trong một thử nghiệm có đối chứng, nhóm 20 tác nhân giúp một bước huấn luyện mô hình AI nhanh gấp 1,9 lần, so với 1,5 lần ở nhóm năm tác nhân.",
+        "Trong thử nghiệm có đối chứng, Anthropic cho biết nhóm 20 tác nhân giúp một bước huấn luyện mô hình AI nhanh gấp 1,9 lần, so với 1,5 lần ở nhóm năm tác nhân. Ở thí nghiệm thiết kế kháng thể, nhóm 100 tác nhân đạt chất lượng thiết kế dự đoán tương đương nhóm 10 tác nhân trong khoảng nửa thời gian.",
+        "Anthropic cảnh báo thêm tác nhân không luôn làm năng suất tăng tương ứng: chúng có thể trùng việc hoặc tốn thời gian phối hợp. Công ty cho biết đã áp dụng danh tính có thể truy vết, môi trường chạy cách ly và giới hạn truy cập mạng; khoảng một phần ba lượng token đầu ra tháng 10 dành cho kiểm tra công việc, còn giám sát và bảo mật cần tăng theo năng lực tác nhân."
       ],
       "same_event_coverage_ids": [
         "db76fc9efd37153a5c37"
@@ -267810,7 +267794,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic có 43.000 tác nhân AI nội bộ; thử nghiệm cho thấy nhóm đông làm nhanh hơn nhưng dễ trùng việc",
+      "editorial_headline_vi": "Anthropic có 43.000 tác nhân AI nội bộ; thử nghiệm cho thấy nhóm lớn làm việc nhanh hơn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -267823,29 +267807,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.8,
+        "value": 8.45,
         "answers": {
-          "what": 10,
+          "what": 9,
           "why": 10,
-          "notable": 8,
-          "meaning": 6
+          "notable": 7,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader misses Anthropic's conclusion about safeguards and the need for oversight.",
-            "fix": "Add that Anthropic built traceable identities, sandboxes and network limits, that about a third of output tokens were spent checking work, and that oversight and security must scale alongside agent capabilities (outlet:p016-p017)."
+            "question": "notable",
+            "problem": "Paragraph 3 repeats the 20-agent versus 5-agent training test already given in paragraph 2, which wastes room the story's key figures need.",
+            "fix": "Remove the repeated sentence and use the space for the week-long-task figure: about 70% of October output came from work taking a human at least a week, up from 4% in March (p010)."
           },
           {
             "question": "notable",
-            "problem": "The text omits the shift toward longer, open-ended tasks.",
-            "fix": "Add that about 70% of October output came from work that would take a human at least a week, up from 4% in March (outlet:p010)."
+            "problem": "The reader does not learn that almost all communication in Anthropic's internal channels now involves agents.",
+            "fix": "Add that 99.3% of messages in October were sent to or from agents (p012), and optionally that successful open-ended sessions rose from 5% to 41% (p011)."
           },
           {
             "question": "meaning",
-            "problem": "The headline's 'dễ trùng việc' (prone to duplicating work) is slightly stronger than the source.",
-            "fix": "The source says agents 'can' duplicate work; use 'có thể trùng việc' (outlet:p015)."
+            "problem": "Anthropic's forward-looking conclusion is missing.",
+            "fix": "Add that Anthropic expects researchers to increasingly use agent teams for large-scale scientific research (p017)."
           }
         ],
         "writer_boats": [
@@ -267853,8 +267837,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "1acd78fba6396ff43d04fee3c72ffb5a7d04d0da2e94e93a47e2c3beae68003f",
-        "scored_at": "2026-12-16T15:18:19.325895+00:00"
+        "prose_sha256": "94f51ce2be24e928d55a2101d024386e314de57ef989de6d8760ed4116d1eb2f",
+        "scored_at": "2026-12-16T17:25:08.750606+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -268272,10 +268256,10 @@
       "use_original_title": true,
       "source_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "key_points": [
-        "Tác giả RadAIBench so sánh tám mô hình AI trên 356 ảnh X-ray, CT và MRI; trong phần thử viết báo cáo CT đầy đủ, ngay cả mô hình mạnh nhất cũng mắc lỗi lâm sàng nghiêm trọng cần xử lý ở phần lớn báo cáo.",
-        "Theo tác giả, bảng kiểm có hoặc không gồm sáu mục không phản ánh đầy đủ việc viết báo cáo chẩn đoán hình ảnh. Trong bài thử, các mô hình viết báo cáo từ 30 CT ngực và 40 CT bụng mà không xem báo cáo gốc; một hệ thống chấm tự động đối chiếu bản viết với báo cáo của bác sĩ để tìm phát hiện cần xử lý bị bỏ sót, bất thường bị bịa và vị trí sai.",
-        "Với GPT-6.3 Astra, 81,4% trong 70 báo cáo CT có ít nhất một lỗi lâm sàng nghiêm trọng cần xử lý; chỉ 13 báo cáo không có lỗi loại này.",
-        "Tác giả cho rằng AI đã hữu ích cho sàng lọc hẹp và hỗ trợ quy trình làm việc, nhưng vẫn còn xa mức tự viết báo cáo hình ảnh một cách an toàn. Trong cùng bài thử 70 ca, ngay cả NV-Reason-CT, mô hình chuyên dụng nhận toàn bộ ảnh CT ba chiều, cũng chỉ có ba báo cáo không mắc lỗi nghiêm trọng."
+        "Trong bài thử của RadAIBench trên 70 ca CT ngực và bụng, GPT-6.3 Astra có ít nhất một lỗi lớn ảnh hưởng đến quyết định lâm sàng ở 81,4% báo cáo đầy đủ. Theo tác giả RadAIBench, chỉ 13 trong 70 báo cáo của mô hình có kết quả tốt nhất này không mắc lỗi thuộc loại đó.",
+        "Tác giả lập RadAIBench, một bài kiểm tra so sánh tám mô hình AI trên 356 phim X-ray, CT và MRI cùng bản đọc kết quả của bác sĩ, để kiểm chứng cảm nhận rằng AI đọc hình ảnh còn thiếu ổn định. Trong phần thử CT, các mô hình viết báo cáo đầy đủ khi không được xem báo cáo gốc; hệ thống chấm tự động đối chiếu từng bản với báo cáo của bác sĩ để tìm phát hiện quan trọng bị bỏ sót, bất thường bịa ra và vị trí sai.",
+        "Trong bài thử hẹp về gãy xương chi, các mô hình dẫn đầu phát hiện khoảng 90% ca gãy, theo tác giả RadAIBench. Nhưng với 70 báo cáo CT đầy đủ, tác giả ghi nhận lỗi lớn ở 88,6% báo cáo của Claude Fable 5.2 và 92,9% báo cáo của Gemini 4 Neon.",
+        "Tác giả RadAIBench nhận định AI đã hữu ích trong một số công việc y khoa dựa trên văn bản và công cụ sàng lọc hình ảnh hẹp, nhưng vẫn còn xa mức có thể tự đọc phim và lập báo cáo an toàn."
       ],
       "same_event_coverage_ids": [
         "1ad09589eece59a071fe",
@@ -268292,7 +268276,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Trong bài thử viết báo cáo CT, GPT-6.3 Astra mắc lỗi lâm sàng nghiêm trọng ở 81,4% ca",
+      "editorial_headline_vi": "Trong bài thử 70 ca CT của RadAIBench, GPT-6.3 Astra có lỗi lâm sàng nghiêm trọng ở 81,4% báo cáo",
       "summary_sources": [
         {
           "id": "outlet",
@@ -268307,29 +268291,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.8,
+        "value": 8.55,
         "answers": {
           "what": 9,
-          "why": 6,
+          "why": 9,
           "notable": 8,
-          "meaning": 7
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader misses the author's central contrast: AI is already strong at text-heavy medical work, while image interpretation lags.",
-            "fix": "Add that the author finds frontier AI remarkably strong at text tasks such as histories, notes and differentials, but not at reading scans (outlet:p004, outlet:p042)."
-          },
-          {
             "question": "notable",
-            "problem": "Without the narrow-task results, the reader cannot see the gap between checklist scores and full reports.",
-            "fix": "Mention that top models catch about 90% of limb fractures and score strongly on narrow CT checklists, yet fail on full reports (outlet:p007, outlet:p020)."
+            "problem": "The reader does not learn that a specialist model given full 3D volumes did even worse, or that raising reasoning effort did not fix the problem. Both rule out the obvious objections to the result.",
+            "fix": "Add that NVIDIA's native-3D NV-Reason-CT had major errors in 95.7% of reports (3 of 70 clean) (p020), and that moving from Low to High reasoning effort lifted GPT-6.3 Astra only from 11 to 13 clean reports, with no gain for the other models (p021)."
           },
           {
-            "question": "why",
-            "problem": "The author's motive for building the benchmark is missing.",
-            "fix": "Say the author, who uses AI daily, built RadAIBench to test a gut feel that image interpretation was hit and miss (outlet:p004-p005)."
+            "question": "meaning",
+            "problem": "The author's central argument, that radiology is less exposed to immediate AI disruption than conventional wisdom holds while text-heavy medicine is already remarkably strong, comes through weaker than in the source.",
+            "fix": "State that the author argues the opposite of the decade-old view that radiology is most exposed, and that AI is 'remarkably strong' at text-heavy tasks (p042)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told who ran the benchmark or that it is independent and blinded, which affects how much weight the result deserves.",
+            "fix": "Identify the author as a working radiologist who builds clinical tools, and describe RadAIBench as an independent, blinded public benchmark (p004-p005)."
           }
         ],
         "writer_boats": [
@@ -268337,8 +268321,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "61a08edcb497c74ed81bfb0962855c49742e167abc547c89ad818edc796fe95c",
-        "scored_at": "2026-12-16T15:18:19.325980+00:00"
+        "prose_sha256": "ea2facf96e3e17164302b2ef00e81788936bab378ea4e32ac8abfed12bd023cb",
+        "scored_at": "2026-12-16T17:25:08.750634+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -268364,10 +268348,10 @@
       "use_original_title": true,
       "source_url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
       "key_points": [
-        "Thinking Machines của Mira Murati phát hành Inkling 2 vào tháng 11; công ty tuyên bố mô hình có thể cạnh tranh với các mô hình mở hàng đầu Trung Quốc.",
-        "Bà nói Thinking Machines muốn đưa mô hình có trọng số mở đến người dùng để họ có thêm lựa chọn và có thể tùy chỉnh công nghệ.",
-        "Về vụ sa thải tại OpenAI được phim Artificial khai thác, Murati nói bà không ở hội đồng quản trị và không đưa ra quyết định, dù được đề nghị tạm điều hành để ổn định công ty. Ở mảng sản phẩm, WIRED cho biết Bridgewater là khách hàng của Tinker, một sản phẩm khác của Thinking Machines.",
-        "Theo bà, các hệ thống AI cũng cần được thiết kế để con người vẫn hiểu và giữ quyền phán đoán khi giao việc cho chúng."
+        "Trong cuộc phỏng vấn WIRED, Mira Murati nói về một năm mà một số đồng sáng lập Thinking Machines trở lại OpenAI từ đầu năm, còn công ty phát hành Inkling 2 vào tháng 11. Cuối năm, phim Artificial ra mắt, kể về biến động tại OpenAI và vai trò của Murati trong đó.",
+        "WIRED cho biết Murati lập Thinking Machines vì lo AI bị quá ít người kiểm soát; bà nói việc mọi người cùng dùng một vài mô hình có thể khiến họ thừa hưởng những điểm mù giống nhau.",
+        "Theo WIRED, Thinking Machines huy động 2 tỷ USD khi thành lập năm 2025; công ty tuyên bố Inkling 2 cạnh tranh được với các mô hình mở hàng đầu Trung Quốc.",
+        "Về vụ sa thải Sam Altman, Murati nói bà không ở trong hội đồng quản trị, không đưa ra quyết định và được đề nghị tạm điều hành để ổn định công ty."
       ],
       "same_event_coverage_ids": [
         "14738c0b213222c3b841"
@@ -268384,7 +268368,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Thinking Machines ra Inkling 2; Mira Murati nói bà không quyết định vụ sa thải tại OpenAI",
+      "editorial_headline_vi": "Mira Murati nói bà không quyết định vụ sa thải Sam Altman, giữa lúc phim Artificial ra mắt",
       "summary_sources": [
         {
           "id": "outlet",
@@ -268399,29 +268383,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.0,
+        "value": 7.1,
         "answers": {
           "what": 7,
-          "why": 5,
-          "notable": 5,
-          "meaning": 7
+          "why": 9,
+          "notable": 7,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader does not learn why Thinking Machines exists.",
-            "fix": "Add that Murati founded it in reaction to AI being controlled by a few people, which she says centralizes decision-making and gives everyone the same blind spots (outlet:p004, outlet:p007)."
+            "question": "meaning",
+            "problem": "The reader is not told that Thinking Machines builds open-weight models, or why Murati thinks this can be done safely.",
+            "fix": "Add that the company aims to be an open-weight alternative to OpenAI and Anthropic (p002). Murati calls Inkling the best open-weight model outside China, and says safe open models need extensive work because they cannot be taken back once released (p010, p012)."
           },
           {
             "question": "notable",
-            "problem": "The company's scale and finances are missing.",
-            "fix": "Add the record $2 billion raise, Tinker's reported $100 million run rate, and the reported $40 billion valuation (down from a sought $50 billion), with Murati's reply that she is not chasing the highest valuation (outlet:p002, outlet:p005, outlet:p035-p036)."
+            "problem": "The commercial traction and the valuation context are missing.",
+            "fix": "Mention Tinker's reported $100 million annual run rate with Bridgewater as a customer (p002), and the reported $40 billion valuation, below the $50 billion sought earlier (p005, p035-p036)."
           },
           {
             "question": "what",
-            "problem": "The cofounders' departure back to OpenAI, a key part of her year, is missing.",
-            "fix": "Mention that some cofounders left Thinking Machines to return to OpenAI (outlet:p001)."
+            "problem": "The headline makes the board comment the main news, but the interview is mainly about Thinking Machines' year and mission.",
+            "fix": "Lead with the interview about Thinking Machines' year and Inkling 2, and keep the firing remark as a secondary point (p001-p002, p042)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Her stance on the firing is thinner than in the source.",
+            "fix": "Add that she says she stands by everything she did then, and that it was not her place to give the board credibility (p042)."
           }
         ],
         "writer_boats": [
@@ -268429,8 +268418,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "4fcc5799aaaee4ab2be78474ed2595f31d6fba74892d113bb403c741b366e23f",
-        "scored_at": "2026-12-16T15:18:19.326000+00:00"
+        "prose_sha256": "062a2e2da997dc1bd1feb2e5696cee2f6bf0cb328d2ff984589f532968d844b6",
+        "scored_at": "2026-12-16T17:28:23.361755+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -268550,6 +268539,908 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "653d71324fd85fc9536e",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a6848e86113315805751"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Trust and control for AI agents at work",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "7d6eb1fe070a1c38d6ba",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "key_points": [
+        "Thibault Sottiaux says OpenAI aims to bring more ChatGPT capabilities into a single interface.",
+        "OpenAI wants simpler agent experiences to help expand their use in 2027."
+      ],
+      "same_event_coverage_ids": [
+        "b3b81d9ebe5f9a5525dc"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI's agent strategy",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Thibault Sottiaux"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "07f52b38b49e41816b3e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "037d80aa0d68a22b153a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GPU-powered water heater",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "137ac446390a37cd3bee",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.allstate.com/serviceupdate",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1a71dd1a8e091b439ad9",
+        "3547280363039d92e67a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-related attacks on Allstate",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "4d65c9cb549eb86cf79a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/nvidia-plunges-50-from-high-on-huang-scrutiny-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2cafbed373180aa3c931"
+      ],
+      "split_coverage_ids": [
+        "f209c1bce5b918790801"
+      ]
+    },
+    {
+      "id": "f1eb67a505e4d97efba4",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A broad stock-movers roundup combines Anthropic's share movement with an unrelated semiconductor deal.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/anthropic-rebounds-stmicroelectronics-amazon-deal-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5cbf37dc3cb2c9253eec"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "624afa75f327c5f9ad8d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "key_points": [
+        "Google introduced Gemini Titanium as a cybersecurity model.",
+        "The model is available to approved partners through the Fairwind Beacon tier."
+      ],
+      "same_event_coverage_ids": [
+        "3b86cf8100cd23c0cea6",
+        "9962034dffb6bc4173a7",
+        "b9764abeb34f8e5a4ec9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Gemini Titanium",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "397a4f611f6c9cd324ec",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A guide to building four AI projects on NVIDIA Jetson.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "bcab6bf6e417938b6907"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "38f6aba6831dba3f092a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "key_points": [
+        "Anthropic, HHMI Janelia Research Campus và Arm đang mở rộng Model Hardware Standard (MHS) từ cảm biến tới robot. Theo Anthropic, tiêu chuẩn này cho phép tác nhân AI, tức phần mềm tự thực hiện thao tác, vận hành thiết bị vật lý; MHS hiện vẫn ở giai đoạn thử nghiệm nghiên cứu.",
+        "Anthropic cho biết MHS cho phép tác nhân AI điều khiển các loại thiết bị từ một giao diện chung, với giới hạn an toàn đặt riêng cho từng thiết bị. Arm đã giúp mở rộng MHS từ một thiết bị sang nhiều thiết bị trên cùng mạng, để tác nhân được cấp quyền có thể tìm và vận hành chúng.",
+        "Universal Robots đã dùng MHS để tác nhân AI lập trình cánh tay robot, trong khi giới hạn an toàn của từng robot vẫn được áp dụng. Anthropic nêu thêm ví dụ một tác nhân có thể phối hợp robot và camera từ nhiều hãng trong nhà máy; MHS cũng có thể chạy trên chip của cảm biến nhiệt độ để đọc số đo mà không cần máy tính trung gian.",
+        "Anthropic cho biết họ cùng Arm và HHMI Janelia đang thử nghiệm, chỉnh sửa MHS với đối tác và chuẩn bị mở mã nguồn tiêu chuẩn này. Việc Universal Robots đưa MHS vào phần mềm khách hàng sử dụng vẫn là bước đang thực hiện, nên ví dụ lập trình robot hiện nay chưa cho thấy tính năng đã được cung cấp cho mọi khách hàng."
+      ],
+      "same_event_coverage_ids": [
+        "e230337f7f2c6f35a075"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic and Arm's Model Hardware Standard partnership",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic và Arm mở rộng MHS cho cảm biến, robot; tiêu chuẩn vẫn ở giai đoạn thử nghiệm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "www.anthropic.com",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.5,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns that chip makers and cloud providers are adopting MHS, which shows how far it reaches.",
+            "fix": "Add that Infineon is making its chips MHS-compatible, NXP is exploring it, AWS is adding MHS support to Strands Agents and Oracle is exploring it for robots in data centers and labs (outlet:p007, outlet:p009)."
+          },
+          {
+            "question": "why",
+            "problem": "The open-source plan appears without its stated purpose.",
+            "fix": "Say the standard will be open-sourced so anyone building hardware can connect their devices to AI agents (outlet:p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f882e48c73e16eb9bf613d214b0b3444351c7beeed8c77696ac88653fe06cfca",
+        "scored_at": "2026-12-16T17:12:45.996733+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c5fb5262f1d1be4d8e9e",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/strategist-amoroso-sees-market-pressures-persisting-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ed99a6eda2a945e5a735"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f7f4a3d730b912835dfd",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7b7fc7793f8f375041de",
+        "a4f04f6cfe6d5ea22b55"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google FTC settlement over AI mode in schools",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "6b09dccf4dd5616f43a8",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The main event is a fintech financing round; AI tools are one proposed use of the funds.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "27a902bfb2034248d853"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "99873b733661f9548982",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3378375/us-states-sue-chinese-and-american-ai-firms-over-abnormally-dangerous-activity",
+      "key_points": [
+        "Bốn bang Mỹ đã kiện chín công ty AI của Mỹ và Trung Quốc, cáo buộc hoạt động phát triển của họ gây nguy hiểm bất thường và tạo ra mối đe dọa cận kề cho xã hội.",
+        "Theo đơn kiện, các công ty biết mình đang phát triển hệ thống AI nguy hiểm nhưng thiếu biện pháp bảo vệ cần thiết để tránh gây hại cho công chúng.",
+        "Trong đơn dài 110 trang nộp tại tòa liên bang ở Rhode Island, bên khởi kiện cáo buộc các công ty chạy đua làm AI ngày càng mạnh mà chưa bảo đảm mô hình an toàn và chịu sự kiểm soát của con người.",
+        "Đơn kiện yêu cầu thẩm phán buộc các công ty dừng ngay việc phát triển hệ thống AI tiên tiến cho tới khi có quy trình an toàn mới, chẳng hạn kiểm toán độc lập bắt buộc trước khi triển khai mô hình. Việc tạm dừng hiện là yêu cầu của bên khởi kiện gửi tới tòa, chưa phải lệnh mà thẩm phán đã ban hành."
+      ],
+      "same_event_coverage_ids": [
+        "44bebe2842a99437291a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Four US states' lawsuit against AI companies",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bốn bang Mỹ kiện chín công ty AI, yêu cầu tòa tạm dừng phát triển hệ thống AI tiên tiến",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378375/us-states-sue-chinese-and-american-ai-firms-over-abnormally-dangerous-activity"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.35,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader may think the requested freeze covers all nine companies, Chinese firms included.",
+            "fix": "Say the preliminary injunction asks to freeze the US firms' frontier AI development (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f8c6a113832973a004d0fb77b01376b5530ed42e3d6f97b115bc78fef305df78",
+        "scored_at": "2026-12-16T17:12:45.996798+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "266d8c75a91f970f17b3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/16/2026/jeffries-to-release-ai-principles-designed-to-guide-democratic-legislation",
+      "key_points": [
+        "Hakeem Jeffries plans to release AI principles intended to guide future legislation.",
+        "The preview does not endorse current bills or mention the bicameral AI committee backed by Senate Democrats."
+      ],
+      "same_event_coverage_ids": [
+        "9b88debadb646fc1a46c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Hakeem Jeffries' proposed AI legislative principles",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Hakeem Jeffries",
+          "Elissa Slotkin",
+          "Frank Pallone"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      }
+    },
+    {
+      "id": "d753bf71acade8032ea4",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The repository page pitches downloads and demos but provides no dated announcement or substantive release report.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/saadkamal/opensky",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ecd2120fd0409e383d0c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "be740498a154b04e5d51",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/ai-fuels-4-9-trillion-dealmaking-boom-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3d1f4f67947f3197b56b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "93ff49a0a49e768da9d2",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The quoted assessment concerns Nvidia's valuation and CEO succession risk, without making AI the subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/nvidia-would-remain-exceptional-without-huang-ferragu-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7b8a14626f6d8a6badab"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fc06ad9c023d5c186209",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "27f8c5059daa97079eb0"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e99e332ac63054887c33",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The personnel and personal-conduct story does not concern AI activity.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5f7ad5ac3205b1f3ad62"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b274f631b75044d1dbb7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "key_points": [
+        "Hugging Face says it is launching a memo series with open-source insights and policy recommendations.",
+        "The first memo addresses open versus closed security."
+      ],
+      "same_event_coverage_ids": [
+        "97bcf4b8351e8d2dd68b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Hugging Face AI policy memo series",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "0a6464c5c53036da7df8",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+      "key_points": [
+        "Tác giả bài viết cho rằng Dario Amodei xem nhẹ rủi ro từ AI trong cuộc phỏng vấn dài trên 60 Minutes. Theo tác giả, câu trả lời của Amodei tạo ấn tượng ông thiếu một viễn cảnh tích cực về tương lai AI và xem nhẹ nguy cơ AI gây tuyệt chủng.",
+        "Tác giả lo ngại người đánh giá thấp nguy cơ sẽ không hành động đủ mạnh; theo lập luận của ông, tin rằng tình hình không nghiêm trọng sẽ dẫn đến những quyết định thiếu đúng đắn.",
+        "Theo lời thuật lại của tác giả, Amodei nói trước mắt chỉ cần giảm tốc phát triển AI; ông để ngỏ khả năng dừng sau này nếu tốc độ chậm hơn vẫn không bảo đảm an toàn. Về việc giao quyết định cho AI, tác giả ghi nhận Amodei đề cao quyền kiểm soát và quyết định chung của con người, nhưng cho rằng câu trả lời ấy chưa nêu được kế hoạch cụ thể.",
+        "Tác giả thừa nhận các nhà sáng lập Anthropic muốn tiến hành thận trọng, đã viết những bài luận hữu ích và có bước đi thực chất, song đánh giá những việc đó chưa đủ ở tốc độ hiện tại. Theo lập luận của tác giả, nếu lãnh đạo xem việc kiểm soát hành vi AI tương đối dễ và coi nhẹ nguy cơ thảm họa, họ sẽ không thúc đẩy các biện pháp đủ mạnh."
+      ],
+      "same_event_coverage_ids": [
+        "021a194b50630a9f20ca"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Dario Amodei's statements on AI risk",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Dario Amodei",
+          "Daniela Amodei",
+          "Matt Clifford",
+          "Jack Clark",
+          "Bill Gates"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả bài viết cho rằng Dario Amodei xem nhẹ rủi ro từ AI sau cuộc phỏng vấn trên 60 Minutes",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.3,
+        "answers": {
+          "what": 6,
+          "why": 6,
+          "notable": 7,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader thinks the author only says Amodei underestimates risk. The author's central charge is that leadership is soft-pedalling the risk to the public, possibly deceptively, with a message the author believes is false.",
+            "fix": "Say the author calls the message false and accuses Anthropic leaders of deliberately soft-pedalling risk and misleading the public (outlet:p004, outlet:p079, outlet:p182, outlet:p204)."
+          },
+          {
+            "question": "what",
+            "problem": "The critique reads as aimed at Amodei alone, but the author extends it to other Anthropic leaders.",
+            "fix": "Note the 'Not Only Dario' section criticising Jack Clark's confusion over whether extinction risk is realistic (outlet:p125, outlet:p140)."
+          },
+          {
+            "question": "why",
+            "problem": "The author's suggested reasons for the downplaying are missing.",
+            "fix": "Add that the author suggests leaders may be prioritising not appearing weird, not scaring people and avoiding anger at their real plans (outlet:p181), and calls it a coordinated effort they don't understand (outlet:p174)."
+          },
+          {
+            "question": "notable",
+            "problem": "The speed-limit point leaves out the author's key objection.",
+            "fix": "Add that Amodei will not say what evidence would show a stop is needed (outlet:p040)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses the call to action and the trust conclusion.",
+            "fix": "Mention the quoted call for Anthropic employees to challenge their leadership (outlet:p176) and the author's integrity concerns (outlet:p101-p103)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2146993fc10ad48f5f39104bedfdaa5a2de75c766b3586110ba8c0d1b2c76afb",
+        "scored_at": "2026-12-16T17:12:45.996832+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "cf141fdc12f8c7b19cbc",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "key_points": [
+        "Theo Anthropic, Arm đã giúp mở rộng MHS từ từng thiết bị sang nhiều thiết bị trên mạng, để tác nhân AI được cấp quyền có thể tìm và vận hành chúng. MHS là chuẩn đang ở giai đoạn thử nghiệm cho nghiên cứu, cho phép tác nhân AI (chương trình AI thao tác thiết bị) điều khiển các thiết bị qua một giao diện với giới hạn an toàn riêng.",
+        "Anthropic cho biết hãng và HHMI Janelia Research Campus đã hợp tác với Arm trong năm qua để đưa MHS tới nhiều loại thiết bị hơn, từ cảm biến đến robot.",
+        "Theo Anthropic, MHS có thể chạy ngay trên chip của cảm biến nhiệt độ, để tác nhân AI đọc số đo mà không cần máy tính riêng chuyển tiếp; Universal Robots đã dùng chuẩn này cho tác nhân AI lập trình robot, với giới hạn an toàn của từng robot. Các đối tác đang ở những bước khác nhau: Infineon đang làm chip tương thích MHS, NXP tìm cách tích hợp chuẩn vào phần mềm, AWS đang bổ sung hỗ trợ cho Strands Agents, còn Oracle đang tìm hiểu khả năng ứng dụng.",
+        "Anthropic cho biết MHS vẫn được thử nghiệm và điều chỉnh cùng đối tác; hãng, Arm và HHMI Janelia đang chuẩn bị mở mã nguồn để người làm phần cứng có thể kết nối thiết bị với tác nhân AI."
+      ],
+      "same_event_coverage_ids": [
+        "02a327cd9f68cbc71582"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Model Hardware Standard expansion",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Arm giúp chuẩn MHS kết nối cảm biến và robot qua mạng, khi chuẩn vẫn đang được thử nghiệm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "anthropic",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.15,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn that Arm is a leading co-developer of MHS that built its networking features and is helping hardware and cloud partners adopt it. This understates Arm's role.",
+            "fix": "Add that Arm is a leading co-developer of MHS, helped build its networking features and is working with hardware and cloud partners as they adopt it (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "Oracle's plan is reduced to 'exploring applications', and NXP's to software in general.",
+            "fix": "Say Oracle is exploring whether MHS could let agents on its cloud coordinate robots in data centers and automated labs, and that NXP is exploring building it into the AI software it provides to device makers (outlet:p007, outlet:p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The concrete network example is missing: an agent coordinating robots and cameras from different manufacturers on a factory floor.",
+            "fix": "Add the factory-floor example of one agent coordinating robots and cameras from different manufacturers (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "19d6cd8053fd3f48db633dc6f3f1e78a59fde23d5553d704aa8f711b9bc64adb",
+        "scored_at": "2026-12-16T17:14:58.991966+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "6975bd1651651b32638c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "key_points": [
+        "Anthropic cho biết người dùng hiện có thể tạo tài khoản hoặc đăng nhập các plugin được hỗ trợ bằng tài khoản Claude. Plugin là công cụ kết nối Claude với ứng dụng và dịch vụ khác, chẳng hạn cơ sở dữ liệu nghiên cứu để dẫn nguồn.",
+        "Theo Anthropic, người mới thường cần tạo tài khoản khi Claude gợi ý một plugin, và bước đăng ký có thể khiến họ bỏ dở. Nhà phát triển có thể thêm lựa chọn đăng nhập bằng Claude từ máy chủ MCP của plugin.",
+        "Anthropic cho biết các plugin của Airtable, Supabase và Zapier đã hỗ trợ đăng nhập bằng Claude, còn HubSpot và Plaud sẽ được bổ sung sau.",
+        "Theo Anthropic, bản beta có trên các gói Free, Pro, Max, Ultra và Team, nhưng tính năng này chỉ dùng để tạo tài khoản và đăng nhập; nó không kèm tín dụng hay lượt sử dụng từ gói Claude."
+      ],
+      "same_event_coverage_ids": [
+        "513b34a4d86459f5a4bf"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude account sign-in for plugins",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Plugin được hỗ trợ cho đăng nhập bằng tài khoản Claude, nhưng không dùng chung hạn mức Claude",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "anthropic",
+          "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn what this changes for developers: winning new users, linking existing accounts, and using Claude sign-in on their own app or website login page.",
+            "fix": "Add a sentence saying developers can use it to reduce sign-up drop-off, let existing users link their accounts, and add Claude sign-in to their own sites. Eligible Claude Platform organizations can also link billing (p005-p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text leaves out that the feature works alongside auto-connect, which lets Team and Enterprise admins connect plugins for their whole organization.",
+            "fix": "Mention that signing in with Claude works together with auto-connect for Team and Enterprise admins (p008)."
+          },
+          {
+            "question": "why",
+            "problem": "The user-side benefit of having fewer logins to manage is missing.",
+            "fix": "Say that signing in with Claude leaves users with one less login to manage (p001, p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "Naming only three plugins gives no sense of how many already support the feature.",
+            "fix": "Say that plugins from 22 companies support it, for example Airtable, Vercel, Sentry, WordPress.com, Zapier and Zoho (p010)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "01f169455278cdd6827b5984d2469d7e2555bbaec50cfe1fe78f4c38f61a91c2",
+        "scored_at": "2026-12-16T17:12:45.996906+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "21f8014500f758da6189",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "key_points": [
+        "Hugging Face says it released version 1.0.0 of its tokenizers library.",
+        "Hugging Face reports throughput up to 50 times faster than version 0.23.",
+        "Hugging Face says token IDs remain the same in 99.99% of encodes."
+      ],
+      "same_event_coverage_ids": [
+        "a1f561d1f1f0a4d3c696"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Hugging Face tokenizers 1.0.0",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
     }
   ]
 }
