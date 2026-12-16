@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T03:22:09.486273+00:00",
-  "input_generated_at": "2026-12-16T02:46:47Z",
+  "generated_at": "2026-12-16T05:15:18.167692+00:00",
+  "input_generated_at": "2026-12-16T04:46:41Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -262269,10 +262269,10 @@
       "use_original_title": false,
       "source_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "key_points": [
-        "Google phát hành Gemini Decision 2 qua Gemini Decisions API trong Google AI Studio và mở bản xem trước công khai trên Gemini for business; hãng nói mô hình chính xác hơn với dữ liệu đa phương thức và ngữ cảnh dài, đồng thời nhanh hơn Gemini Decision 1. Trong đánh giá Google công bố, mô hình đồng hạng đầu Artificial Analysis Decision Index với 79 điểm và có độ trễ API đầu cuối 120–170 ms; Google cũng nêu khả năng kiểm tra tài liệu tới 256K token trong một yêu cầu.",
-        "Theo Google, mô hình ra quyết định (hệ thống trả điểm xác suất cho các lựa chọn có sẵn) nhận văn bản, ảnh, âm thanh, video hoặc PDF cùng câu hỏi cố định và chấm nhiều câu hỏi trên một đầu vào.",
-        "Google nói các nhóm trong hãng và nhà phát triển bên ngoài đã chấm hơn 30 tỷ quyết định qua API kể từ khi API ra mắt tháng trước.",
-        "Theo giá Google công bố, một triệu token đầu vào tốn 0,10 USD, nhưng đầu vào dùng chung chỉ bị tính phí một lần mỗi yêu cầu dù có bao nhiêu câu hỏi; hãng không thu phí token đầu ra hoặc token suy luận và có gói miễn phí trong Google AI Studio để thử nghiệm."
+        "Google phát hành Gemini Decision 2 qua Gemini Decisions API trong Google AI Studio và dưới dạng xem trước công khai trên Gemini for business, với giá giữ nguyên 0,10 USD cho một triệu token đầu vào và không thu phí token đầu ra. Theo đánh giá Google công bố, mô hình đồng hạng đầu Artificial Analysis Decision Index với 79 điểm; độ trễ API đầu cuối là 120–170 ms.",
+        "Theo Google, điểm xác suất của Decisions API cho YouTube tín hiệu chất lượng nội dung nhanh và chính xác hơn so với gọi mô hình tạo sinh. Google mô tả mô hình ra quyết định là hệ thống nhận dữ liệu cùng câu hỏi cố định, rồi trả điểm xác suất cho từng lựa chọn trong một bước, thay vì viết câu trả lời từng từ.",
+        "Theo Google, mô hình có thể chấm hàng trăm câu hỏi dạng có hoặc không, nhiều lựa chọn hay theo tiêu chí trên cùng một đầu vào trong vài mili giây.",
+        "Google cho biết các nhóm trong hãng đang dùng Gemini Decision 2 để thay bộ phân loại tự xây dựng và phép kiểm tra bằng mô hình tạo sinh chậm hơn trong những hệ thống vận hành quy mô lớn. Trong chương trình dùng sớm của Google, các nhóm vận hành còn chấm trực tiếp bản ghi cuộc gọi để kiểm tra chất lượng, đánh dấu vấn đề tuân thủ và phân tuyến cuộc gọi mà không cần hệ thống chuyển giọng nói thành văn bản riêng."
       ],
       "same_event_coverage_ids": [
         "ff0e359b68af04d099b8"
@@ -262286,7 +262286,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google ra Gemini Decision 2: đồng hạng đầu trên Artificial Analysis Decision Index, độ trễ API 120–170 ms",
+      "editorial_headline_vi": "Google công bố Gemini Decision 2 đồng hạng đầu Artificial Analysis Decision Index, giá giữ nguyên",
       "summary_sources": [
         {
           "id": "outlet",
@@ -262299,29 +262299,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.3,
+        "value": 8.4,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 10,
           "notable": 8,
-          "meaning": 5
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "what",
+            "problem": "The reader is not told that the model is faster than Gemini Decision 1, or that its accuracy improved on native multimodal and long-context tasks.",
+            "fix": "Add that it runs faster than Gemini Decision 1 and improves native multimodal and long-context accuracy (p002). Mention the 256K-token context per request as well (p005, p008)."
+          },
+          {
             "question": "meaning",
-            "problem": "Readers do not learn what the model is for in practice or what it replaces.",
-            "fix": "Add that Google teams use it to replace custom classifiers and slower generative checks, for example YouTube quality signals and Shopping offer selection (outlet:p057–p059), and that early adopters score call audio without separate speech-to-text (outlet:p063)."
+            "problem": "The billing model is missing. This is the source's main practical point for anyone who asks many questions about one input.",
+            "fix": "Add that the shared input is billed once per request regardless of how many questions are asked, with no output-token or thinking-token charges, and that AI Studio has a free tier for prototyping (p066)."
           },
           {
             "question": "notable",
-            "problem": "The core difference of a decision model is blurred: it answers hundreds of questions in milliseconds in one step rather than generating text word by word.",
-            "fix": "State that, unlike generative models, it returns probability scores for hundreds of yes/no, multiple-choice or rubric questions on one input in milliseconds, in one step (outlet:p003)."
+            "problem": "The figure showing scale of use is missing.",
+            "fix": "Add that more than 30 billion decisions have been scored through the Decisions API since its launch last month (p003). A brief mention of the Google Shopping offer-selection case would also help (p059)."
           },
           {
-            "question": "what",
-            "problem": "Readers are not told the price is unchanged from Gemini Decision 1.",
-            "fix": "Note that it launches at the same price of $0.10 per 1M input tokens with $0 output (outlet:p002)."
+            "question": "meaning",
+            "problem": "The YouTube claim comes before the reader has been told what a decision model is, which makes the second paragraph harder to follow.",
+            "fix": "Put the definition first (p003), then the YouTube example (p058)."
           }
         ],
         "writer_boats": [
@@ -262329,8 +262334,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "76d2f0228ce823a6cec477d4d706d183cea8ddce63dd16f412e27fdd168c49e7",
-        "scored_at": "2026-12-16T03:22:09.453091+00:00"
+        "prose_sha256": "dad8df248e625f7f0b906b034d98f98b1517e98d88a8d88a85f603d78f68b2b6",
+        "scored_at": "2026-12-16T05:13:50.352125+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -262505,10 +262510,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
       "key_points": [
-        "Allstate công bố trong hồ sơ gửi cơ quan quản lý chứng khoán Mỹ rằng hãng bị tấn công mạng và hiện nghi các cuộc tấn công có sử dụng AI. Hãng ghi nhận các đợt hoạt động đáng ngờ từ ngày 18/11/2026; trước Lễ Tạ ơn tại Mỹ, website của hãng đã không thể phục vụ khách hàng.",
-        "Theo hồ sơ của Allstate, vụ tấn công khiến hãng phải ngừng các ứng dụng và tạm dừng quyền truy cập những hệ thống khác. TechCrunch cho biết khách hàng không vào được tài khoản, còn các đại lý không rõ chuyện gì đang xảy ra khi khách gọi hỏi.",
-        "Theo các nguồn kể với TechCrunch về một cuộc họp nội bộ, lãnh đạo Allstate thừa nhận đại lý phát sinh chi phí vận hành trong đợt gián đoạn và đề nghị hỗ trợ từ 500 đến 15.000 USD mỗi người, bình quân khoảng 2.000 USD. Hãng cũng nói sẽ bù đắp tổn thất cho khách hàng bị ảnh hưởng.",
-        "Allstate nói toàn bộ phạm vi và tác động của sự cố vẫn chưa rõ, nhưng hãng không cho rằng vụ việc đã hoặc sẽ ảnh hưởng trọng yếu đến tình hình tài chính của mình. TechCrunch nhận xét các đại lý có thể không đồng tình với đánh giá ấy, sau khi mất việc kinh doanh trong thời gian hệ thống ngừng hoạt động và khách hàng mất lòng tin vì thiếu thông tin."
+        "Allstate công bố trong hồ sơ gửi SEC rằng hệ thống của hãng đã bị tấn công mạng và hiện hãng nghi các cuộc tấn công có sử dụng AI. Hãng phát hiện những đợt hoạt động đáng ngờ từ ngày 18/11/2026; trước kỳ nghỉ Lễ Tạ ơn tại Mỹ, website Allstate đã không thể phục vụ khách hàng.",
+        "Theo hồ sơ của Allstate, các cuộc tấn công buộc hãng đưa ứng dụng ngoại tuyến và đình chỉ truy cập những hệ thống khác. Khách hàng không thể vào tài khoản, còn các đại lý họ gọi điện cũng không nắm được chuyện gì đang xảy ra, theo TechCrunch.",
+        "Khoản hỗ trợ từ 500 đến 15.000 USD mỗi đại lý, trung bình khoảng 2.000 USD, theo TechCrunch.",
+        "Allstate vẫn cho rằng sự cố không gây tác động trọng yếu đến tình hình tài chính của hãng, dù đã hứa hỗ trợ các khoản tiền nói trên; hãng nói phạm vi và tác động đầy đủ của sự cố vẫn chưa rõ. TechCrunch nhận xét các đại lý có thể không đồng tình với đánh giá đó, vì họ đã mất việc kinh doanh trong thời gian hệ thống gián đoạn."
       ],
       "same_event_coverage_ids": [
         "2b8a55ca213d2cb1557b",
@@ -262523,7 +262528,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Allstate nghi bị tấn công mạng có sử dụng AI, đề nghị hỗ trợ đại lý dù chưa rõ toàn bộ tác động",
+      "editorial_headline_vi": "Allstate nghi bị tấn công mạng dùng AI, hỗ trợ đại lý nhưng vẫn xem tác động là không trọng yếu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -262536,29 +262541,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.0,
+        "value": 7.75,
         "answers": {
           "what": 9,
-          "why": 9,
-          "notable": 10,
-          "meaning": 7
+          "why": 8,
+          "notable": 7,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "Readers do not learn about the SEC rule requiring a filing within four business days of judging an incident material, or that Allstate filed late while still calling the impact immaterial despite paying agents.",
-            "fix": "Add that public companies must file a Form 8-K within four business days of judging an incident material, and that Allstate filed nothing until now while still calling the impact immaterial despite the payouts (outlet:p006)."
+            "question": "notable",
+            "problem": "The payment paragraph has no subject or reason, so the reader does not know who pays whom or why.",
+            "fix": "Say that Allstate leadership, at an internal meeting reported to TechCrunch by sources, acknowledged agencies' operating expenses during the outage and offered $500–15,000 per agent, about $2,000 on average (outlet:p005)."
           },
           {
             "question": "meaning",
-            "problem": "Readers do not learn that Allstate is working with law enforcement and responding to regulators, or that other insurers (Athene, MetLife, Principal Financial) were also attacked.",
-            "fix": "Add one sentence on the law enforcement and regulator work (outlet:p007) and the recent attacks on other insurers (outlet:p008)."
+            "problem": "The SEC disclosure context is missing: material cyber incidents must be filed on Form 8-K within four business days, and Allstate filed nothing until now while still calling the impact immaterial.",
+            "fix": "Add the four-business-day 8-K rule and the late filing (outlet:p006)."
           },
           {
-            "question": "why",
-            "problem": "Readers miss that Allstate first called the outage 'necessary' without naming a cyberattack.",
-            "fix": "Note that Allstate earlier told employees the outage was 'necessary' and only now admitted the cyberattack (outlet:p001)."
+            "question": "meaning",
+            "problem": "The reader does not learn that other insurers were attacked too.",
+            "fix": "Mention Athene, MetLife and Principal Financial as recent victims of cyberattacks (outlet:p008; coverage1:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reasons agents may disagree are only partly given. Lost business also came from customer distrust caused by Allstate's lack of transparency.",
+            "fix": "Add that customers were not told whether Allstate was under attack or whether their data was safe (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Several things Allstate says it is doing are missing: compensating customer losses, working with law enforcement and answering regulators.",
+            "fix": "Add the remediation pledge and the law-enforcement and regulator cooperation (outlet:p005, p007)."
           }
         ],
         "writer_boats": [
@@ -262566,8 +262581,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8d239f3c0acf6ec0b90262ca2f62048f38a241e79147174e3d5c883e95058939",
-        "scored_at": "2026-12-16T03:22:09.453006+00:00"
+        "prose_sha256": "c08e6642cfb1d71ebb07323dc144ae23ace281eb6316fe2671caa7009c1439f3",
+        "scored_at": "2026-12-16T05:13:50.351969+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -262590,10 +262605,10 @@
       "use_original_title": false,
       "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "key_points": [
-        "Google ra mắt Gemini Decision 2, mô hình chấm xác suất cho các lựa chọn; theo Google, nó đồng hạng đầu Artificial Analysis Decision Index (bảng kiểm tra khả năng ra quyết định) với 79 điểm. Google cho biết người dùng có thể truy cập mô hình qua Gemini Decisions API trong Google AI Studio và bản dùng thử công khai của Gemini for business.",
-        "Theo Google, mô hình nhận văn bản, hình ảnh, âm thanh, video hoặc PDF cùng các câu hỏi cố định, rồi trả về xác suất cho từng phương án trong một lượt. Google nói người dùng có thể đặt hàng trăm câu hỏi dạng đúng sai, trắc nghiệm hoặc chấm theo tiêu chí trên cùng một đầu vào.",
-        "Google cho biết YouTube dùng Decisions API để đánh giá tín hiệu chất lượng nội dung cho hệ thống đề xuất, còn nhóm Google Shopping dùng API này để ưu tiên những ưu đãi đáng tin cậy, có giá cạnh tranh. Trong các phép đánh giá của Google, độ trễ API từ đầu đến cuối của Gemini Decision 2 là 120–170 mili giây.",
-        "Google nói các nhóm trong hãng đang dùng Gemini Decision 2 thay cho bộ phân loại riêng và các bước kiểm tra chậm hơn bằng mô hình tạo sinh trong những hệ thống quy mô lớn. Theo mức giá Google công bố, một đầu vào chung chỉ bị tính phí một lần cho mỗi yêu cầu dù được đánh giá bằng bao nhiêu câu hỏi; kết quả đứng đầu bảng đo là đồng hạng."
+        "Google ra mắt Gemini Decision 2, mô hình chấm xác suất cho các lựa chọn; theo hãng, sản phẩm đồng hạng đầu Artificial Analysis Decision Index (bảng đánh giá khả năng ra quyết định) với 79 điểm. Mô hình hiện có qua Gemini Decisions API trong Google AI Studio và ở dạng thử nghiệm công khai trong Gemini for business.",
+        "Theo Google, mô hình nhận văn bản, hình ảnh, âm thanh, video hoặc PDF cùng các câu hỏi cố định, rồi trả về xác suất cho từng phương án trong một lượt. Hãng nói một đầu vào có thể được hỏi hàng trăm câu trong vài mili giây, còn độ trễ từ đầu đến cuối của API với Gemini Decision 2 là 120–170 ms.",
+        "Google cho biết YouTube dùng Decisions API để đánh giá tín hiệu chất lượng nội dung cho hệ thống đề xuất, còn nhóm Google Shopping dùng API này để ưu tiên đề nghị bán hàng đáng tin cậy, có giá cạnh tranh.",
+        "Theo Google, với Gemini Decision 2, đầu vào dùng chung chỉ được tính phí một lần cho mỗi yêu cầu dù có bao nhiêu câu hỏi, ở mức 0,10 USD cho một triệu token đầu vào và không thu phí token đầu ra hay token suy luận biến động. Các ví dụ YouTube và Google Shopping mà hãng nêu cho thấy API đang được dùng để chấm và sắp xếp nội dung, sản phẩm; kết quả 79 điểm vẫn là kết quả trên bảng đánh giá Artificial Analysis Decision Index."
       ],
       "same_event_coverage_ids": [
         "232da4cf83c3d297fca5"
@@ -262607,7 +262622,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google ra mắt Gemini Decision 2, đồng hạng đầu bảng đo Artificial Analysis với 79 điểm",
+      "editorial_headline_vi": "Google ra mắt Gemini Decision 2: đồng hạng đầu bảng đánh giá với 79 điểm, độ trễ API 120–170 ms",
       "summary_sources": [
         {
           "id": "outlet",
@@ -262620,34 +262635,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.5,
+        "value": 8.45,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 10,
-          "notable": 6,
+          "notable": 8,
           "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The price, the most useful number for a developer, is missing.",
-            "fix": "State $0.10 per 1M input tokens, $0 for output tokens, the same price as before, plus a no-cost tier in Google AI Studio (p002, p066)."
-          },
-          {
-            "question": "what",
-            "problem": "Readers do not learn what improved over the previous version.",
-            "fix": "Add that it is faster than Gemini Decision 1 and improves native multimodal and long-context accuracy, with requests of up to 256K tokens (p002, p005, p008)."
+            "question": "meaning",
+            "problem": "The reader is not told the main practical takeaway the source gives: teams are using the model to replace custom classifiers and slower generative checks in large-scale production systems.",
+            "fix": "Add that Google says its teams are adopting Gemini Decision 2 to replace custom classifiers and slower generative checks (p057). Use this in place of the vague closing remark that '79 điểm vẫn là kết quả trên bảng đánh giá'."
           },
           {
             "question": "notable",
-            "problem": "The latency figure is attributed to 'Google's evaluations', but the source states it plainly. 'Across our evaluations' refers to the benchmark gains.",
-            "fix": "Say the model lowers end-to-end API latency to 120-170 ms, without the evaluation qualifier (p005)."
+            "problem": "The reader does not learn that Decision 2 is faster than Decision 1, improves native multimodal and long-context accuracy, or handles requests of up to 256K tokens.",
+            "fix": "State that it runs faster than Gemini Decision 1 and improves multimodal and long-context accuracy, with up to 256K tokens per request (p002, p005, p008)."
           },
           {
             "question": "meaning",
-            "problem": "The closing sentence repeats the tie and wastes space that could explain the practical uses or the adoption scale.",
-            "fix": "Replace it with the 30 billion decisions already scored through the API (p003) or the main practical gains (p008-p012)."
+            "problem": "The pricing is presented without saying it is unchanged from the previous model, and the free tier for prototyping is missing.",
+            "fix": "Say the price stays the same as before at $0.10 per 1M input tokens (p002), and mention the no-cost tier in Google AI Studio (p066)."
+          },
+          {
+            "question": "notable",
+            "problem": "The adoption figure that shows the API's scale is missing.",
+            "fix": "Add that more than 30 billion decisions have been scored through the Decisions API since it launched last month (p003)."
           }
         ],
         "writer_boats": [
@@ -262655,8 +262670,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "6122faec975ca969289eb1e2622450766a72ed0a15077b66778c4b156545c96a",
-        "scored_at": "2026-12-16T01:06:36.032751+00:00"
+        "prose_sha256": "e68f35fa270dd3bac121b35ba146aecb4b571078f3c7c7f011e0dc2d03ffda02",
+        "scored_at": "2026-12-16T05:15:18.148766+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -263508,6 +263523,451 @@
         "d6529a8148081e8abe69"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "07c8f172168e8c1bb4f5",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported personal matter concerns an AI company executive, but AI is not the subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/jensen-huang-admits-sex-with-more-foreign-women-report-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2ffcc2876e1cd2230468"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "54c34293906ccea5624b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "key_points": [
+        "Security experts say AI-based attack platforms can speed up intrusions by identifying existing weaknesses.",
+        "The FBI recently warned about a spike in automated attacks involving ARTEX."
+      ],
+      "same_event_coverage_ids": [
+        "2cc99af954d487a44449",
+        "ab22b938c02b70c65b85"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-based cyberattack tools and technical debt",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "981cccd52472877d98cc",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/what-would-you-let-ai-take-you/417813/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "de4a5827a78356085867"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Will Cady's views on AI and creative work",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Will Cady",
+          "Henry David Thoreau",
+          "Ralph Waldo Emerson",
+          "Louisa May Alcott",
+          "Doris Kearns Goodwin",
+          "Gregory Maguire"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "6506b6d13607ea46b2f6",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.bbc.co.uk/news/articles/cq1mdy1evdrko",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2c51119f872c76d52461"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Patient response to an AI receptionist",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "5ee1024d3d172a2b0b96",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261215001352320",
+      "key_points": [
+        "Cả ba dịch vụ AI do chính phủ Hàn Quốc hỗ trợ gặp gián đoạn hoặc lỗi phản hồi ngay sau khi chính thức ra mắt, theo Yonhap. Đó là A.ll của SK Telecom, eeumcube của KT và Dr.TalkTalk của Kakao; Bộ Khoa học và Công nghệ thông tin Hàn Quốc cho biết các dịch vụ này có thể trả lời câu hỏi và xử lý một số việc liên quan đến dịch vụ công thay người dùng.",
+        "Riêng eeumcube báo không thể trả lời một câu hỏi lúc 10 giờ 20 phút, viện dẫn tình trạng chậm khi lượng truy cập tăng. Dr.TalkTalk cho biết đã tạm chặn chức năng tìm kiếm khi số yêu cầu tăng đột ngột, để tránh hệ thống ngừng hoạt động.",
+        "Người dùng báo lỗi phản hồi và hạn chế tìm kiếm ở eeumcube và Dr.TalkTalk ngay sau khi hai dịch vụ được mở lúc 10 giờ; theo đại diện KT và Kakao, cả hai hoạt động bình thường vào khoảng 10 giờ 30 phút. A.ll cũng xác nhận trục trặc vào khoảng 11 giờ, khi người dùng phàn nàn về phản hồi chậm và lỗi truy cập.",
+        "Các lỗi xuất hiện ngay lúc khởi động dự án cung cấp AI miễn phí cho mọi người; chính phủ dự kiến cho truy cập không giới hạn vào chatbot đa dụng và dịch vụ kết nối hệ thống công ít nhất đến năm 2030."
+      ],
+      "same_event_coverage_ids": [
+        "30917218b28526a96830",
+        "bb3cf394947dee070d06"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Service disruptions affecting South Korean government-backed AI agents",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Ba dịch vụ AI được chính phủ Hàn Quốc hỗ trợ gặp lỗi ngay ngày ra mắt, hai dịch vụ sớm hoạt động lại",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261215001352320"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn the funding commitment or that some services can be charged for, so the scale and terms of the project are incomplete.",
+            "fix": "Add that 250 billion won (US$188.98 million) will go to maintaining and advancing the services next year (p014), and that specialized services such as health counseling and education assistants can be monetized (p015)."
+          },
+          {
+            "question": "notable",
+            "problem": "The companies' own benchmark claim, which puts the launch failures in context, is missing.",
+            "fix": "Mention that, by the companies' internal evaluations announced the day before, performance is about 90% of global free AI services (p008)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline's 'hoạt động lại' suggests the two services had fully stopped. The source only says they were operating normally around 10:30 after response errors and search limits.",
+            "fix": "Say the two services were operating normally by about 10:30 (p012), not that they came back online."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2a1fdd4f17599e9134a021ee350b9e6a40529824906ffc955f832a49a9604140",
+        "scored_at": "2026-12-16T05:07:32.153685+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "bd484c2aa52dc51f0cdb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.24835",
+      "key_points": [
+        "Nhóm nghiên cứu giới thiệu Anneal, mô hình chú giải video quay từ góc nhìn người đeo camera, dự đoán đồng thời hành động của từng tay, tư thế 3D của hai tay và đường di chuyển của camera. Mô hình xử lý video màu từ một camera hoặc cặp camera đồng bộ; đây là kết quả nghiên cứu trên dữ liệu video, chưa phải thử nghiệm thao tác của robot ngoài đời.",
+        "Theo nhóm tác giả, các quy trình ghép nhiều mô hình riêng dễ mất dấu bàn tay khi bị che khuất, làm lệch tỷ lệ đo và khiến dữ liệu giữa các phần không khớp thời gian. Anneal dùng một mô hình nền Cosmos 3 để tạo các loại chú giải đó trong cùng một lượt xử lý video.",
+        "Theo nhóm tác giả, trên AnnealBench, bộ kiểm tra gồm 49 clip thao tác quay từ góc nhìn người thực hiện, Anneal đạt 69,33 điểm tổng thể, cao hơn Cosmos 3 chưa điều chỉnh 7,47 điểm; GPT-6.3 Astra đạt 72,39 điểm.",
+        "Theo nhóm tác giả, khi tăng dữ liệu huấn luyện lên 20.000 giờ, sai số đo cổ tay trong thử nghiệm giảm từ 57,9 xuống 22,5 mm và sai số ngón tay giảm từ 12,7 xuống 6,6 mm. Kết quả cho thấy hướng chú giải nhiều loại thông tin từ cùng một mô hình có triển vọng trên các bộ video được thử, dù điểm AnnealBench của Anneal vẫn dưới GPT-6.3 Astra."
+      ],
+      "same_event_coverage_ids": [
+        "3229660295d4ea65e577"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anneal egocentric video annotation model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm nghiên cứu giới thiệu Anneal để đọc video góc nhìn người đeo camera, đạt 69,33 điểm trên AnnealBench",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.24835"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.55,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 7,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses the authors' main scaling claim, and the Astra comparison is framed as a shortfall when the source calls it comparable.",
+            "fix": "Say the error reductions follow a log-linear trend without saturation (p004), and describe the 69.33 vs 72.39 result as comparable to GPT-6.3 Astra, as the source does (p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The stated purpose, turning human egocentric video into training supervision for dexterous robot manipulation, is missing.",
+            "fix": "Add that the annotations are meant to scale dexterous robot manipulation learning from human egocentric video (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The benchmark accuracy and efficiency figures that show the method works are left out.",
+            "fix": "Mention the 1.000/0.992/1.000 hand frame accuracy and 15.33/15.22/9.19 mm pose error on ARCTIC, HOT3D and EgoStandard, plus 6.7 s per 16-second clip on one GPU with no hand detector (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told that the backbone stays frozen and is adapted with parameter-efficient tuning.",
+            "fix": "State that Anneal adapts a frozen 15.2B Cosmos 3 Mixture-of-Transformers world model with parameter-efficient tuning (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d295b15604627985e8e623fa6e440ad20ad1239f47c078fa3e1d2c1ae2ccdb83",
+        "scored_at": "2026-12-16T05:07:32.153778+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8f87927fb01d51c52dc5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.11004",
+      "key_points": [
+        "Nhóm tác giả giới thiệu AV-DuplexBench, bộ kiểm tra cách trợ lý AI đổi hoặc giữ hành vi khi hội thoại bằng âm thanh và hình ảnh diễn ra liên tục.",
+        "Theo nhóm tác giả, các bộ kiểm tra trước đây chỉ nắm bắt một phần diễn biến tương tác, chưa đánh giá chung việc đổi và giữ hành vi ở những trạng thái của trợ lý và loại tín hiệu khác nhau.",
+        "Bộ kiểm tra gồm chín tác vụ trên 845 clip âm thanh và video, xét trợ lý đang nói hay im lặng, tín hiệu âm thanh hay hình ảnh, và hành vi cần đổi hay giữ. Các tác vụ dùng thước đo riêng để kiểm tra trợ lý có đổi hoặc giữ hành vi phù hợp hay không; điểm tương tác chung gộp kết quả của cả hai khả năng.",
+        "Qua đánh giá những hệ thống tương tác âm thanh và hình ảnh thời gian thực hiện có, nhóm tác giả nhận thấy các mô hình được thử khó dựa vào hình ảnh liên tục để quyết định hành vi, nhất là khi đang nói. Nhóm cũng nhận thấy chúng chưa cân bằng được việc đổi hành vi kịp thời với việc giữ hành vi ổn định khi cần."
+      ],
+      "same_event_coverage_ids": [
+        "c860ab3cdd5028e01cd8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AV-DuplexBench",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bộ kiểm tra AV-DuplexBench cho thấy các hệ thống AI được thử khó theo dõi hình ảnh khi đang nói",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.11004"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.35,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The size of the shortfall is softened. The source calls the gaps substantial.",
+            "fix": "Say the evaluations revealed substantial performance gaps in existing real-time audio-visual systems (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "bd35ff7c937d91ce5da559832ee779f15f10946c00026d531ec68ab129c4a464",
+        "scored_at": "2026-12-16T05:07:32.153810+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5617ba8d9f3b95d0af3c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.24800",
+      "key_points": [
+        "Nhóm tác giả giới thiệu Sage Evolve 1.0, khuôn khổ mã nguồn mở kết hợp tối ưu mô hình AI với việc liên tục quan sát năng lực của nó.",
+        "Theo nhóm tác giả, bài kiểm tra cố định và được công khai dễ bão hòa, tạo cơ hội cho mô hình học cách đạt điểm thay vì bộc lộ đúng khoảng trống năng lực. Trong Sage Evolve, phần đánh giá Sage Atlas thay đổi độc lập với phản hồi huấn luyện và dùng các bộ câu hỏi thay đổi theo thời gian.",
+        "Khi áp dụng cho mô hình MoE 35B tham số, trong đó 3B tham số hoạt động, nhóm tác giả báo cáo Sage-Evolve-35B-A3B đạt 97,8 điểm trên bài kiểm tra RULER 128K.",
+        "Trong thử nghiệm trên mô hình đó, nhóm tác giả báo cáo Sage-Evolve-35B-A3B vượt các mô hình đối chứng qua nhiều thế hệ, với mức cải thiện thể hiện rõ trên những bài kiểm tra công khai."
+      ],
+      "same_event_coverage_ids": [
+        "0b1687b199534b9b52a3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Sage Evolve framework",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm tác giả báo cáo Sage Evolve giúp mô hình thử nghiệm vượt các đối chứng qua nhiều thế hệ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.24800"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.1,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "'vượt các đối chứng qua nhiều thế hệ' is ambiguous. A reader may think the model improved over many generations, but the source says it outperforms baselines that span several model generations.",
+            "fix": "Rephrase as outperforming baseline models from several generations (multi-generation baselines, p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "Only one of the three public benchmark results is reported, which understates the evidence of transfer.",
+            "fix": "Add 95.8 on MRCR v2 256K and 84.2 on IFBench (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The safeguards that make Atlas resistant to gaming are missing.",
+            "fix": "Mention that evaluation shifts to capability matrices and black-box isolation, with causal consistency checks, fixed anchors and versioned archival (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1fc809825e975636607ba27b41009d7fac009b5e943008c52865317495bbd694",
+        "scored_at": "2026-12-16T05:07:32.153834+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
