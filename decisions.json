@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T23:20:35.091368+00:00",
-  "input_generated_at": "2026-12-16T22:46:15Z",
+  "generated_at": "2026-12-17T01:14:52.357904+00:00",
+  "input_generated_at": "2026-12-17T00:46:52Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -270882,10 +270882,10 @@
       "use_original_title": false,
       "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/trump-admin-launches-ai-workforce-hub-track-impacts-labor-market/417845/",
       "key_points": [
-        "Chính quyền Trump ra mắt SI Workforce Hub, một trang thông tin theo dõi tác động của AI đối với lực lượng lao động Mỹ. Theo Nextgov, Bộ Lao động Mỹ phối hợp với lực lượng chuyên trách AI của Nhà Trắng xây dựng trung tâm này.",
-        "Trung tâm sẽ kết hợp dữ liệu liên bang với thông tin từ hơn 40 đối tác tư nhân, trong đó có Anthropic, Google và Microsoft, theo Nextgov. Bộ Lao động Mỹ cho biết trung tâm sẽ phối hợp với các cơ quan liên bang khác để cập nhật dữ liệu thường xuyên và tiếp nhận góc nhìn từ doanh nghiệp, giới học thuật cùng chính quyền địa phương.",
-        "Anthropic cho biết sẽ định kỳ chia sẻ dữ liệu tổng hợp, không định danh và các phân tích về việc sử dụng Claude tại Mỹ; thông tin về cách doanh nghiệp và các tác nhân AI sử dụng Claude sẽ được đưa vào khi có sẵn.",
-        "Báo cáo ban đầu của trung tâm nhận định AI đang biến đổi công việc hơn là thay thế người lao động, song lợi ích lớn hơn có thể phụ thuộc vào những thay đổi sâu hơn."
+        "Chính quyền Trump ra mắt SI Workforce Hub, một trang thông tin theo dõi tác động của AI đối với lao động Mỹ, do Bộ Lao động hợp tác với lực lượng Super Intelligence Force của Nhà Trắng xây dựng. Trung tâm sẽ kết hợp dữ liệu liên bang với thông tin từ hơn 40 đối tác tư nhân, trong đó có Anthropic, Google và Microsoft.",
+        "Kế hoạch Hành động AI của Nhà Trắng công bố tháng 7/2025 đã kêu gọi lập một trung tâm nghiên cứu thuộc Bộ Lao động để liên tục đánh giá tác động của AI đến thị trường việc làm và trải nghiệm của người lao động.",
+        "Anthropic cho biết sẽ định kỳ chia sẻ dữ liệu tổng hợp, không định danh về việc sử dụng Claude tại Mỹ; thông tin về cách doanh nghiệp và trợ lý AI thực hiện công việc sẽ được đưa vào khi có sẵn. Bộ Lao động nói trung tâm cũng sẽ làm việc với Cục Điều tra dân số và Cục Thống kê lao động để cập nhật dữ liệu thường xuyên.",
+        "Bản đánh giá ban đầu công bố cùng ngày cho rằng những phát hiện đến nay gợi ý tác động của AI lên thị trường lao động tích cực hơn nhiều bình luận công khai. Báo cáo nhận định AI đang làm thay đổi công việc hơn là thay thế người lao động, song những lợi ích lớn hơn có thể phụ thuộc vào sự chuyển đổi sâu hơn."
       ],
       "same_event_coverage_ids": [
         "d311e2c124f21165a4e9"
@@ -270902,7 +270902,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Mỹ ra mắt trung tâm theo dõi tác động của AI đến lao động, với dữ liệu từ hơn 40 đối tác tư nhân",
+      "editorial_headline_vi": "Mỹ ra mắt SI Workforce Hub với dữ liệu từ hơn 40 đối tác, công bố đánh giá ban đầu về AI và việc làm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -270915,24 +270915,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.15,
+        "value": 8.7,
         "answers": {
           "what": 10,
           "why": 8,
-          "notable": 10,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "notable",
+            "problem": "Rendering 'enterprise and agentic uses' as 'cách doanh nghiệp và trợ lý AI thực hiện công việc' moves the meaning toward how AI assistants do work. The source means Claude usage data from enterprise use and agentic use.",
+            "fix": "Write that the data will include, when available, enterprise use and agentic (AI agent) use of Claude (outlet:p006)."
+          },
+          {
             "question": "meaning",
-            "problem": "The reader misses the initial analysis's main conclusion: AI's impact on the labor market is more positive than much public commentary indicates.",
-            "fix": "Add that the early assessment found SI's impact more positive than much public commentary suggests, and that AI is creating significant opportunities across the economy (outlet:p008, outlet:p009)."
+            "problem": "Only two of the report's three takeaways appear. The reader does not learn that the report sees 'significant opportunities across the economy' or that AI adoption is spreading quickly.",
+            "fix": "Add the takeaway on significant opportunities and the note that adoption is spreading quickly, next to the 'larger gains need deeper transformation' caveat (outlet:p009)."
           },
           {
             "question": "why",
-            "problem": "The reader is not told that the White House AI Action Plan of July 2025 called for a DOL-led workforce research hub.",
-            "fix": "Mention that the July 2025 AI Action Plan called for an AI Workforce Research Hub under DOL (outlet:p007)."
+            "problem": "The reader sees 'SI' in the hub's name with no explanation, while the text says 'AI'. The source explains that a September executive order told agencies to call AI 'super intelligence' (SI).",
+            "fix": "Add one clause saying that Trump's September executive order told agencies to call AI 'super intelligence' (SI), which is where the hub and task force names come from (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'tích cực hơn nhiều bình luận công khai' can be read as 'much more positive than public commentary', which is stronger than the source's 'more positive than much of the public commentary would indicate'.",
+            "fix": "Rephrase as 'tích cực hơn so với những gì phần lớn bình luận công khai cho thấy' (outlet:p008)."
           }
         ],
         "writer_boats": [
@@ -270940,8 +270950,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0d5fd51233975c9698a20a0764209da0f5dc03f2bbefde6489eb35c0b410d62d",
-        "scored_at": "2026-12-16T23:09:24.071536+00:00"
+        "prose_sha256": "2fe1c1036cd3044d48b0f49289fd0f77a5bbba47a769275cad80e4734235bb0b",
+        "scored_at": "2026-12-17T01:14:52.345102+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -271547,6 +271557,459 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "ae892b54ed444aa7f314",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-strikes-combative-tone-ahead-of-hearing-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ef723de85bb163b663df"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8518ed88916f0a01ca12",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "key_points": [
+        "Trong các lời khai có tuyên thệ, cựu nhân viên cáo buộc Anthropic nới yêu cầu bảo mật tám ngày trước khi ra mắt Claude Opus 4 vào tháng 5/2025; tại OpenAI, nhóm ra mắt mô hình tự phê duyệt hồ sơ an toàn. Các lời khai được nộp trong vụ kiện của tổng chưởng lý bốn bang, những người muốn tạm dừng phát triển AI tiên tiến cho đến khi chuyên gia an toàn kiểm chứng độc lập các mô hình.",
+        "TechCrunch nhận định áp lực thương mại, lợi ích tài chính và mong muốn thắng cuộc đua AI có thể đã ảnh hưởng đến những quyết định bị cáo buộc này.",
+        "Theo Sharma, Anthropic bỏ những người nội bộ có năng lực cao, kể cả người bị một quốc gia chi phối, khỏi danh sách mối đe dọa cần phòng vệ; yêu cầu đó vốn nhằm bảo vệ trọng số mô hình khỏi bị đánh cắp để phát triển vũ khí sinh học.",
+        "Dù hai hãng đã bổ sung biện pháp an toàn, TechCrunch cho rằng các lời khai đặt câu hỏi liệu họ có thể đánh giá rủi ro khách quan khi thành công thương mại phụ thuộc vào việc tiếp tục phát triển AI tiên tiến. OpenAI không phản hồi yêu cầu bình luận; Anthropic dẫn lại tuyên bố ủng hộ giám sát chặt của chính phủ nhưng phản đối vụ kiện, và không trả lời các lời khai."
+      ],
+      "same_event_coverage_ids": [
+        "0c743b4941865f93e6a5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Safety allegations involving OpenAI and Anthropic",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cựu nhân viên cáo buộc Anthropic nới chuẩn bảo mật trước ngày ra mắt Opus 4, OpenAI gây sức ép về hồ sơ an toàn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.0,
+        "answers": {
+          "what": 8,
+          "why": 6,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Nothing in the body shows the OpenAI side, beyond self-approval, of what the headline calls 'gây sức ép'. The reader does not learn what the pressure was.",
+            "fix": "Add that safety researchers were allegedly asked to frame evidence of misalignment in GPT-5.6 Sol and low chain-of-thought monitorability in GPT-6 Astra more positively in system cards (p016). Add that Mia Glaese allegedly pushed to shorten third-party review time (p017)."
+          },
+          {
+            "question": "why",
+            "problem": "Sharma's own hedged explanation for the Anthropic policy change is missing, along with the CEO's 'bobby pins and duct tape' remark that he cites.",
+            "fix": "State that Sharma worried, though he was not certain, that Anthropic changed the policy because it wanted to launch but could not meet its own security requirements. Mention that he cited Amodei's internal message (p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "Sharma appears with no introduction, so the reader cannot tell who is making the claim.",
+            "fix": "Identify him as Mrinank Sharma, a former Anthropic researcher who left earlier this year (p005)."
+          },
+          {
+            "question": "why",
+            "problem": "The equity incentive, a concrete and source-stated reason staff might look the other way, is missing.",
+            "fix": "Add Sharma's statement that many employees hold equity worth millions, that he himself earned millions in equity each month, and that this creates an incentive to look the other way (p026)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The 'added safety measures' are left vague, and the reader does not learn that Anthropic's own latest disclosures still find shortcomings.",
+            "fix": "Briefly name OpenAI's four independent evaluator agreements, the GPT-6.1 Astra delay and the training pause, plus Anthropic's embedded METR evaluators (p034, p035). Note that Anthropic's latest risk disclosures still find gaps in its defenses against sophisticated threat actors (p035)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "bc6051cdb4e71915f4805afa99f75c8d70409e4ed314fa1f772c5d0c44e136a9",
+        "scored_at": "2026-12-17T01:08:04.603321+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "bb65ce037514a7b99821",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "none",
+      "degradation_reasons": [
+        "too few verified claims for summary"
+      ],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261217001600320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "66fbac2f94c245b5bfef",
+        "ce6f54d029f968dde4a9",
+        "fb28f84519a5e78f5272"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Seoul stocks and the AI trade",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "32376f983eb9989b0095",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A personal forum complaint about receiving Claude-generated text, without substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50927814",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d841b334bb73dea89fb2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0779379bd84fb704f3d3",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The Show HN title pitches an AI product, with no source detail establishing a substantive release or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://wisdomtable.ai/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b560289d4de05df32158",
+        "d648ff56141916725a54"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "23160e64c9072a43c558",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/china-leans-on-novel-chip-designs-to-outsmart-us-tech-curbs",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "675bf5c29d0037791f8c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "596aa6d1a4824f325570",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/16/2026/ai-cash-crunch-intensifies-as-anthropic-openai-seek-new-funds",
+      "key_points": [
+        "Theo tin Bloomberg được Semafor dẫn lại, Anthropic đang tìm cách huy động khoảng 17 tỷ USD để mua chip Nvidia. Đây là một phép thử đối với mức sẵn lòng tiếp tục cấp vốn của các bên cho vay lớn khi việc xây dựng hạ tầng AI ngày càng rủi ro, theo Semafor.",
+        "Khoản vốn Anthropic tìm kiếm được Bloomberg cho biết dùng để mua chip Nvidia. Semafor cho biết OpenAI cũng chịu áp lực tăng trưởng để đáp ứng các hợp đồng điện toán trị giá khoảng 750 tỷ USD.",
+        "Trong khi Anthropic tìm khoản vay mua chip, OpenAI được cho là gặp sự phản đối từ các ngân hàng Mỹ khi đề nghị cấp thêm vốn.",
+        "Nhà báo Derek Thompson đặt câu hỏi liệu chi phí xây dựng AI tăng, trong khi giá AI đối với khách hàng giảm, có còn phù hợp với định giá cổ phiếu AI đang tăng hay không."
+      ],
+      "same_event_coverage_ids": [
+        "1c7ff21b216d6fd6a13a",
+        "f5cf438f986319210e60"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic and OpenAI financing",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Derek Thompson"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bloomberg: Anthropic tìm khoảng 17 tỷ USD mua chip Nvidia giữa lúc OpenAI khó huy động thêm vốn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/16/2026/ai-cash-crunch-intensifies-as-anthropic-openai-seek-new-funds"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.9,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 5,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Thompson's view comes across as an open question, when he answers it.",
+            "fix": "Add that Thompson concludes 'for now, the answer is… No' (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The deal's context and arrangers are missing.",
+            "fix": "Add that, per Bloomberg, this is the first deal out of a $500 billion partnership Nvidia announced earlier this year, and that Apollo, Blackstone and Goldman Sachs are discussing arranging it (coverage1:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reason for OpenAI's funding difficulty is missing, and the chip-purpose sentence is repeated in paragraph 2.",
+            "fix": "Replace the repeated sentence with the point that the bank resistance came days after reporting showed OpenAI's lackluster fourth-quarter revenue (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "7479215738c9514ee93f5538cab06776fb534476daf919ba1657d81e7d4cc5c3",
+        "scored_at": "2026-12-17T01:05:38.231485+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "dc8d8d166ddf82fa5a85",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.21142",
+      "key_points": [
+        "Nhóm tác giả nhận thấy sáu AI agent viết mã có sẵn làm tốt phần viết mã hơn phần tìm thiết kế kiến trúc máy tính trong ArchEval-Bench, bộ bài thử đánh giá thiết kế bằng mô phỏng. AI agent ở đây là hệ thống tự thực hiện tác vụ; kết quả này thuộc 15 bài thử trong 10 lĩnh vực kiến trúc máy tính.",
+        "Theo nhóm tác giả, khó đánh giá năng lực thiết kế vì mô hình có thể đã thấy thiết kế công bố trước đó trong dữ liệu học, tìm kẽ hở của bài thử, còn mỗi bài thử đòi hỏi nhiều công sức kỹ thuật. Họ so kết quả của AI với thiết kế đã công bố và, ở phần lớn bài thử, với mốc đối chiếu được cải tiến mà AI chưa từng thấy.",
+        "Xét tỷ lệ lượt thử tạo thiết kế vượt mốc đối chiếu trong ArchEval-Bench, các AI vượt thiết kế đã công bố ở tối đa hai phần ba số lượt, nhưng không AI nào vượt mốc cải tiến trong hơn một nửa số lượt.",
+        "Từ kết quả mô phỏng này, nhóm tác giả đề xuất nhà nghiên cứu kiến trúc máy tính để AI viết mã, còn con người tiếp tục định hướng thiết kế."
+      ],
+      "same_event_coverage_ids": [
+        "7ab5b711126815580ea9",
+        "9fd6c877c09776705dac"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ArchEval-Bench for AI agents",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bài thử mô phỏng kiến trúc máy tính: AI viết mã tốt hơn tự tìm thiết kế vượt mốc đối chiếu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://arxiv.org/abs/2612.21142"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The paper's second finding is missing.",
+            "fix": "Add that coding agents did most of the engineering for each task and automated checks closed most loopholes, so AI assistance made it feasible for a small team to build a rigorous benchmark (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that agent designs were usually correct.",
+            "fix": "Add that agents produced correct designs in most runs (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader does not know who built the benchmark.",
+            "fix": "Mention that PhD students in computer architecture built ArchEval-Bench using the ArchEval Infrastructure tool (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "67be886ed6778063ff93fad66813a6aa14ac40c4b38988fe29383d328e20c575",
+        "scored_at": "2026-12-17T01:05:38.231553+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "029d510598db0dada884",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://x.com/AravSrinivas/status/2133260772281352227",
+      "key_points": [
+        "Tài khoản AravSrinivas giới thiệu Hydra 1 Flash, mô hình nghiên cứu có trọng số mở được huấn luyện tại Perplexity.",
+        "Theo bài đăng, Hydra học cách nghiên cứu bằng các nhóm AI agent làm việc song song; agent là hệ thống tự thực hiện một phần tác vụ. Bài đăng mô tả quá trình huấn luyện sử dụng phương pháp học tăng cường với nhiều agent hoạt động không đồng bộ ở quy mô lớn.",
+        "Tài khoản này nói Hydra đứng đầu các mô hình có trọng số mở trên Legal Research Bench v2 của Vals AI, một bài thử năng lực nghiên cứu pháp lý, dù không được huấn luyện riêng về luật. Thứ hạng được nêu chỉ giới hạn ở nhóm mô hình có trọng số mở trong bài thử đó."
+      ],
+      "same_event_coverage_ids": [
+        "609e825adc9b6230db6f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Perplexity Hydra 1 Flash",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Người giới thiệu Hydra 1 Flash nói mô hình đứng đầu nhóm trọng số mở trong bài thử nghiên cứu pháp lý",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "x:@AravSrinivas",
+          "url": "https://x.com/AravSrinivas/status/2133260772281352227"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "83c3afb8cb2ef0f40e2b30cf9e9b292ba9541ea44de08e2e4ac36c0a117ecf2a",
+        "scored_at": "2026-12-17T01:05:38.231600+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "0073b850196a057c3a0e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The repository excerpt consists of promotional product copy and does not document a dated release or independent launch report.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/UniteDolphinDart/ai-youtube-shorts-generator",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "663193e95a18566f45b0"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
