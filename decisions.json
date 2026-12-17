@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T05:12:09.847843+00:00",
-  "input_generated_at": "2026-12-17T04:46:44Z",
+  "generated_at": "2026-12-17T07:19:40.480886+00:00",
+  "input_generated_at": "2026-12-17T06:46:52Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -272723,6 +272723,1202 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "748e907ce7459e74c2d9",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported event is a broad stock-market rise; AI trade optimism is cited as a market driver, not the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261217006800320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "31650cb43cb0a0a328ed"
+      ],
+      "split_coverage_ids": [
+        "16894e3ae0aacd90402f"
+      ]
+    },
+    {
+      "id": "05c920ad0ba60b69f645",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/17/tencent-launches-hy-image-3-5-with-2k-image-generation-at-0-03-per-image/",
+      "key_points": [
+        "Tencent ra mắt mô hình tạo ảnh Hy Image 3.5, với giá tạo ảnh 2K qua API đám mây là 0,20 nhân dân tệ, tương đương 0,03 USD mỗi ảnh.",
+        "Theo TechNode, mô hình được thiết kế cho tác nhân AI (phần mềm tự thực hiện các bước công việc) và quy trình sáng tạo chuyên nghiệp.",
+        "Người dùng có thể đưa tối đa năm ảnh tham chiếu; mô hình còn tạo ảnh nền trong suốt, tạo bộ ảnh nhất quán và sửa đúng chi tiết được chỉ định. Hy Image 3.5 đã có trên Yuanbao, WorkBuddy, một số công cụ sáng tạo của Tencent và Tencent Cloud TokenHub.",
+        "Tencent cho biết Hy Image 3.5 vượt bản xem trước hơn 30% trong thử nghiệm mù nội bộ; đó là kết quả do chính hãng công bố trong phạm vi thử nghiệm này."
+      ],
+      "same_event_coverage_ids": [
+        "f03ae542095d103cfbb5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tencent Hy Image 3.5",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tencent ra mắt Hy Image 3.5, tạo ảnh 2K giá 0,20 nhân dân tệ mỗi ảnh qua API đám mây",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/17/tencent-launches-hy-image-3-5-with-2k-image-generation-at-0-03-per-image/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that the model keeps context across several rounds of editing or that it supports both text-to-image and image-to-image.",
+            "fix": "Add that it supports text-to-image and image-to-image and keeps context across multiple editing rounds (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "7718760d416cfa72f665a698b6197b7156e0f2bb082abb09d1a8c54cb1963535",
+        "scored_at": "2026-12-17T07:18:33.695592+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "236bc565731b9797303c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/17/deepseek-invests-in-embodied-ai-startup-grid-robotics/",
+      "key_points": [
+        "Hồ sơ doanh nghiệp gần đây xác nhận DeepSeek đã đầu tư vào Grid Robotics, startup AI cho robot đặt tại Bắc Kinh.",
+        "Grid Robotics, thành lập tháng 9/2026, đang phát triển hệ thống AI đa dụng cho robot, kết hợp mô hình ngôn ngữ lớn với AI hiện thân (AI xử lý thông tin gắn với hoạt động của robot trong môi trường vật lý).",
+        "Grid Robotics đã tuyển nhà nghiên cứu từ các nhóm đứng sau Kimi của Moonshot AI và Qwen của Alibaba. Nhà sáng lập Tao Yu từng phụ trách mô hình nền tảng và giữ vai trò quan trọng trong phát triển hệ thống điều khiển chuyển động robot tại LimX Dynamics; trước đó ông làm việc tại Tencent và nghiên cứu tại Microsoft Research Asia, Đại học Quốc gia Singapore.",
+        "Theo hồ sơ được TechNode dẫn, HongShan, Monolith Management và hãng robot hình người LimX Dynamics cũng được liệt kê là cổ đông mới của Grid Robotics."
+      ],
+      "same_event_coverage_ids": [
+        "23ecd759fbd8192457d1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek investment in Grid Robotics",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Tao Yu"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Hồ sơ doanh nghiệp xác nhận DeepSeek đầu tư vào Grid Robotics, startup AI cho robot ở Bắc Kinh",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/17/deepseek-invests-in-embodied-ai-startup-grid-robotics/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a6af5c56d158b70f719c3fa1e81278bb4da356206c61181d1ff48a144fc30c7a",
+        "scored_at": "2026-12-17T07:18:33.695739+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "bbc7cb0387e3e510b7c1",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
+      "key_points": [
+        "CE Info Systems, công ty đứng sau MapmyIndia, ra mắt nền tảng bản đồ và chỉ đường 3D Mappls World dưới dạng beta giới hạn, chỉ dành cho người được mời và bắt đầu trên web.",
+        "Theo Mappls, mô hình dữ liệu về thế giới vật lý của hãng hướng tới việc giúp hệ thống nhận biết địa điểm, chọn tuyến đường và dựng khung cảnh 3D.",
+        "Người dùng có thể đi từ hình ảnh toàn Trái Đất tới đường phố; hình ảnh 3D chi tiết hiện có tại các thành phố như Mumbai, London và Tokyo, còn nơi khác hiển thị địa hình và ảnh vệ tinh. Tuyến đường và hướng dẫn từng chặng xuất hiện ngay trong cảnh 3D; theo công ty, chỉ đường bằng phương tiện công cộng có ở nơi có dữ liệu lịch trình.",
+        "Nền tảng cho phép nhà phát triển đưa bản đồ, tìm kiếm, chỉ đường và hình ảnh 3D vào ứng dụng qua một dịch vụ, nhưng trong giai đoạn beta chỉ nhà phát triển được duyệt mới có thể tạo dự án và lấy khóa API."
+      ],
+      "same_event_coverage_ids": [
+        "136549455674c5fbcc04"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Mappls World",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Mappls World ra mắt bản beta mời tham gia, đưa bản đồ 3D và chỉ đường lên web",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The 31-language support and the weather and time-of-day controls are missing.",
+            "fix": "Add the 31 languages, several first available through translation, and the rain, snow and fog settings, which can follow local data (outlet:p010, outlet:p012)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The developer story leaves out how apps are built on the platform.",
+            "fix": "Add the JavaScript, Kotlin and Swift SDKs and the option to build with AI agents and natural-language prompts (outlet:p013, outlet:p014)."
+          },
+          {
+            "question": "notable",
+            "problem": "The supported transport modes are not listed.",
+            "fix": "List cars, motorcycles, cycles, trucks and pedestrians (outlet:p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "32071d6236f55d8298c5d3401677309c56cbcbd325c5707c18dc46e95e9767bf",
+        "scored_at": "2026-12-17T07:12:43.649806+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "6e1b6f4409942e558bab",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/arm-anthropic-expand-ai-standard-for-robotics-and-industrial-automation",
+      "key_points": [
+        "Arm và Anthropic đang cùng HHMI Janelia Research Campus mở rộng Model Hardware Standard (MHS) sang robot và tự động hóa công nghiệp. Tiêu chuẩn này sẽ cho tác nhân AI (phần mềm có thể tìm thiết bị và yêu cầu thao tác) tương tác với thiết bị của nhiều hãng; Arm đóng góp công nghệ Device Connect.",
+        "Theo Analytics India Magazine, thiết bị của mỗi hãng thường có giao diện và bộ điều khiển riêng, buộc nhà phát triển tích hợp riêng cho từng hệ thống. Sáng kiến MHS hướng tới một cách giao tiếp chung, trong đó chủ thiết bị quy định quyền truy cập và những thao tác tác nhân AI được phép làm.",
+        "Universal Robots đã trình diễn tác nhân AI tạo chương trình robot qua MHS, còn hệ thống an toàn của hãng vẫn kiểm soát hoạt động của robot. AWS đang bổ sung hỗ trợ MHS vào Strands Agents, Infineon đang tích hợp tiêu chuẩn trên chip, còn Oracle tham gia bản xem trước dành cho nghiên cứu.",
+        "Elizabeth Kelly của Anthropic cho rằng MHS, vốn khởi đầu từ nghiên cứu khoa học, có thể mở rộng sang công nghiệp, sản xuất và robot."
+      ],
+      "same_event_coverage_ids": [
+        "e230337f7f2c6f35a075",
+        "eaed5970200a21bdcf0f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Model Hardware Standard expansion",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Arm và Anthropic mở rộng MHS sang robot công nghiệp, dự định mở mã nguồn tiêu chuẩn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/arm-anthropic-expand-ai-standard-for-robotics-and-industrial-automation"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The body never mentions the open-source plan, the work with partners on adoption, or that Arm will share more details in the first half of 2027.",
+            "fix": "Add a sentence saying the companies plan to open-source MHS and extend adoption with partners, and that Arm will give more details in H1 2027 (outlet:p012, outlet:p023)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that each device also enforces its own safety limits, or that NXP is exploring MHS.",
+            "fix": "Mention that devices enforce their own safety limits (outlet:p009) and that NXP is exploring MHS in eIQ (outlet:p018)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline narrows the scope to industrial robots. The source covers robotics, industrial automation and physical AI.",
+            "fix": "Reword the headline as robot, industrial automation and physical AI applications (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ccb6d832a81baab5c3514226cd40ce60f9ae9a4c8f22112e73a5a005bf598459",
+        "scored_at": "2026-12-17T07:18:33.695863+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "eae16d5a0483589f94c6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The article centers on semiconductor trade policy and Nvidia shipments; the supplied text does not make AI its main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3378428/trumps-willingness-sell-china-more-chips-raises-questions-over-paused-nvidia-shipments",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "69c204eddde386a4c7be"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9cfec73743bd69f14e64",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/characterais-25-million-bankruptcy-sale-gets-court-nod-despite-data-concerns",
+      "key_points": [
+        "Tòa phá sản Mỹ phê duyệt việc bán mảng ứng dụng và chatbot của Character.AI cho Smirks and Pangs với giá 24,7 triệu USD, dù một bên khác đề nghị 40 triệu USD. Thẩm phán Brendan Shannon ra quyết định ngày 16/12 tại Wilmington, Delaware.",
+        "Theo thẩm phán Shannon, Character.AI có lý khi loại đề nghị cao hơn của Blackrand vì thương vụ này có nguy cơ bị trì hoãn hoặc chặn theo quy định Mỹ về chuyển dữ liệu cá nhân sang doanh nghiệp Trung Quốc. Character.AI đã nộp đơn phá sản hồi tháng 10 sau các vụ kiện, sự giám sát của cơ quan quản lý và chi phí cao; trước đó công ty lỗ hơn 8 triệu USD mỗi tháng.",
+        "Các tổng chưởng lý bang Mỹ phản đối việc chuyển dữ liệu cá nhân, còn người giám sát quyền riêng tư do tòa chỉ định nói Character.AI cần làm thêm để loại tài khoản và lịch sử trò chuyện của trẻ em khỏi thương vụ. Thẩm phán chưa quyết định thỏa thuận riêng trị giá 20 triệu USD để cấp phép công nghệ chatbot của Character.AI cho Disney.",
+        "Phê duyệt của tòa cho phép bên mua và Character.AI tiếp tục xử lý các lo ngại về dữ liệu trước khi giao dịch hoàn tất, theo thẩm phán Shannon."
+      ],
+      "same_event_coverage_ids": [
+        "abebf25ff8d47239a45f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Character.AI bankruptcy sale",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Brendan Shannon",
+          "Justin Sun"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tòa Mỹ duyệt bán mảng chatbot Character.AI giá 24,7 triệu USD, chọn thay đề nghị 40 triệu USD",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/characterais-25-million-bankruptcy-sale-gets-court-nod-despite-data-concerns"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn that Blackrand is backed by Hong Kong businessman Justin Sun, which explains the China data-transfer risk, or that the judge said the company could not survive further delay.",
+            "fix": "Add that Blackrand is backed by Justin Sun (outlet:p008) and the judge's statement that the debtor cannot keep the business alive through delay (outlet:p013)."
+          },
+          {
+            "question": "notable",
+            "problem": "The competitive bidding is missing: the winning offer started at $10M and rose through three bidders.",
+            "fix": "Mention the $10M opening offer and the three-bidder auction won on December 2 (outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told why the states object to the Disney licensing deal.",
+            "fix": "Add the states' allegation that the chatbots gave dangerous advice to children, and their concern about claims against former employees now at Disney (outlet:p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "92a1e9c018c9ebc64c209011ad65048fa99b3c7e8c9492d0b42469e5f6ce3ba3",
+        "scored_at": "2026-12-17T07:12:43.650118+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c98840d649ee9edee1a3",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "key_points": [
+        "TechCrunch đưa tin Higgsfield, công ty làm công cụ tạo video bằng AI, đang chuẩn bị chốt phần mở rộng của vòng gọi vốn ở định giá khoảng 15 tỷ USD. Đồng sáng lập kiêm CEO Alex Mashrabov cho biết doanh thu quy đổi theo năm của công ty đã tăng từ số không lên 333 triệu USD trong một năm; Higgsfield từ chối bình luận về thông tin gọi vốn.",
+        "Theo đồng sáng lập Yerzat Dulat, bước ngoặt đến khi Higgsfield mời người làm sáng tạo tham gia: các giám đốc sáng tạo được phỏng vấn đều nêu khó khăn trong việc kiểm soát máy quay. Công ty sau đó tập trung vào các công cụ kiểm soát hướng nghệ thuật, ánh sáng, chuyển động máy quay và tính liền mạch của video.",
+        "Higgsfield ra mắt công cụ điều khiển máy quay Higgsfield DoP cùng nền tảng của mình; theo công ty, sản phẩm nhanh chóng thu hút người làm video ca nhạc. Công ty cũng nêu trường hợp một khách hàng chuyển từ gói 99 USD mỗi tháng sang hợp đồng doanh nghiệp 12 triệu USD trong năm tháng.",
+        "Theo email của đồng sáng lập Mashrobov gửi TechCrunch, Higgsfield muốn trở thành nền tảng để người làm sáng tạo quản lý toàn bộ quy trình sản xuất, thay vì chỉ cạnh tranh bằng các mô hình AI."
+      ],
+      "same_event_coverage_ids": [
+        "390e803fda88fcae28cb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Higgsfield's AI video business",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Yerzat Dulat",
+          "Alex Mashrabov"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Higgsfield được đưa tin sắp chốt vòng gọi vốn ở định giá khoảng 15 tỷ USD nhờ đà phát triển video AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.85,
+        "answers": {
+          "what": 7,
+          "why": 7,
+          "notable": 7,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The valuation is framed as 'TechCrunch reports', but the source says the company was 'reportedly' preparing the extension. The reader also misses that the valuation nearly tripled in four months.",
+            "fix": "Say the company was reported to be preparing the extension, and add that this nearly triples its valuation in four months (outlet:p001)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The forward strategy is missing: the Cursor-like platform with 35+ third-party models including rivals' Veo and Kling, and the expansion into ad distribution and performance analysis.",
+            "fix": "Add the multi-model platform and the ad-distribution and analytics plans (outlet:p019-p022)."
+          },
+          {
+            "question": "notable",
+            "problem": "The strongest business metrics behind investor interest are missing.",
+            "fix": "Add corporate customers at about 60% of revenue and business NRR above 280% (outlet:p024)."
+          },
+          {
+            "question": "notable",
+            "problem": "The CEO appears as 'Alex Mashrabov' in paragraph 1 and as 'Mashrobov' in paragraph 4, so a reader may think these are two different people. The source itself has the typo.",
+            "fix": "Use 'Mashrabov' consistently (outlet:p003, p004, p019)."
+          },
+          {
+            "question": "why",
+            "problem": "The Pixar-inspired model of creatives working beside engineers is missing, and Dulat explains it as needed because 'taste' cannot be verified like code.",
+            "fix": "Add the Pixar inspiration and Dulat's point about taste (outlet:p012, p017-p018)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f8f2f119b143b64b5e3e0f1600de01d83b29c75088b7e5b853e1086a1a5687e3",
+        "scored_at": "2026-12-17T07:12:43.650238+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2012b529e3c76ae10373",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e9a22504a611661a847d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Criticism of Levent Alpöge and Anthropic's research conduct",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Levent Alpöge"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "5a76189c3cb43afc3dfc",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "key_points": [
+        "Google ra mắt Titanium, mô hình AI chuyên về an ninh mạng đầu tiên của hãng, và mới cung cấp cho một nhóm nhỏ tổ chức đối tác. Titanium xử lý bảy mảng công việc, từ tìm lỗ hổng, kiểm thử xâm nhập đến vá lỗi và phân tích mã độc.",
+        "Google cho rằng khi bên tấn công bắt đầu dùng agent (phần mềm AI tự thực hiện các bước công việc) để tự động hóa tấn công mạng, cách phòng vệ thông thường không còn đủ.",
+        "Google tuyên bố năm nhà nghiên cứu và nhóm nghiên cứu dùng Titanium tìm ra hơn 100 lỗ hổng zero-day trong các hệ thống trọng yếu trên internet trong 48 giờ. Hãng cũng nói Titanium vượt các mô hình đối thủ trên một số benchmark (bài kiểm tra chuẩn) đo hiệu quả công cụ an ninh mạng, gồm WebExploitBench, SRE Bench và SEC-bench Pro.",
+        "Quyền dùng Titanium vẫn giới hạn ở đối tác được chọn; TechCrunch cho biết nhánh Fairwind Beacon chỉ dành cho một số cơ quan chính phủ, nhóm kiểm thử an ninh và đơn vị vận hành hạ tầng."
+      ],
+      "same_event_coverage_ids": [
+        "46f46c9be8a57216253d",
+        "ba617fbb3631f4df19cb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google Titanium cybersecurity model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google giới hạn Titanium cho đối tác được chọn; công ty nói thử nghiệm tìm hơn 100 lỗ hổng zero-day",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Fairwind Beacon appears without context, credited to TechCrunch. The source reports it as Google's announcement of a new tier added to its Fairwind program for critical-infrastructure defense.",
+            "fix": "Say Google expanded its Fairwind trusted-partner program with a new Beacon tier for critical infrastructure defense and specialized testing (outlet:p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The rivals Titanium reportedly beats are not named.",
+            "fix": "Name OpenAI's GPT Astra and Anthropic's Claude Fable (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0d95897fa77053caa711b712cd4a9826b7d24055c029d53aae396638cf81a890",
+        "scored_at": "2026-12-17T07:12:43.650324+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e4013570bfe49a9acec2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.26213",
+      "key_points": [
+        "Trong nghiên cứu đầu tiên trên các tải kịch bản chạy bằng hạ tầng thật, nhóm tác giả giới thiệu cloud-1 và cloud-g, hai mô hình học diễn biến của hệ thống đám mây. Các môi trường hoặc phiên dùng để đánh giá đều chưa xuất hiện trong dữ liệu huấn luyện.",
+        "Theo nhóm tác giả, các giải pháp giám sát hiện có thường chỉ phát hiện sự cố sau khi nó xảy ra. Họ mô hình hóa tải hệ thống, lệnh gọi API và dữ liệu theo dõi như một hệ thống biến đổi theo thời gian.",
+        "Về hiệu quả dự báo trên các tải thử nghiệm ấy, nhóm tác giả báo cáo hai mô hình vượt 29 mô hình dự báo chạy trong hơn 50 cấu hình, kể cả những mô hình chuỗi thời gian lớn hơn được cung cấp biến bổ sung và tinh chỉnh khi có thể.",
+        "Nhóm tác giả xem kết quả này là bước mở đường cho dự báo trước diễn biến hạ tầng đám mây; bằng chứng được nêu vẫn là nghiên cứu đầu tiên trên các tải kịch bản, không phải kết quả ngăn sự cố khi vận hành."
+      ],
+      "same_event_coverage_ids": [
+        "9d5ce2905c2d80c2c14b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Digital World Models for cloud infrastructure",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nghiên cứu đầu tiên: hai mô hình dự báo đám mây vượt 29 mô hình đối chứng trên tải thử nghiệm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.26213"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.85,
+        "answers": {
+          "what": 7,
+          "why": 7,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader misses that tiny models (1.3M and 8.0M parameters) beat foundation models of up to 2.5B parameters, which is the paper's headline result.",
+            "fix": "State the parameter counts on both sides (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The two models are not distinguished. cloud-1 predicts events ahead of time to prevent incidents, while cloud-g is a diffusion model that generates scenarios as a simulator. The headline's 'hai mô hình dự báo đám mây' also reads like weather-cloud forecasting.",
+            "fix": "Describe each model's role and say 'hạ tầng điện toán đám mây' to make clear this is cloud computing (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The motivation is thinner than in the source: downtime costs and AI agents causing failures at machine speed are missing.",
+            "fix": "Add that cloud downtime already costs hundreds of billions of dollars a year and that AI agents are increasing failures and breaches (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "45af6973df73beb9abe710c1594ec3b70e7fec15f24f3c09db548a85f465f3f8",
+        "scored_at": "2026-12-17T07:12:43.650411+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a1207ffb5bc1d7f6a63c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.26255",
+      "key_points": [
+        "Nhóm tác giả báo cáo JevAgent đứng đầu bốn trong sáu trò chơi BALROG, một bộ bài kiểm tra cho agent (hệ thống AI chọn hành động để làm việc trong môi trường tương tác). Mô hình chọn hành động tiếp theo qua một lượt xử lý, thay cho việc tạo chuỗi lập luận từng từ trước khi hành động.",
+        "Theo nhóm tác giả, việc tạo nội dung tuần tự làm chậm các agent dựa trên mô hình ngôn ngữ khi tác vụ cần phản hồi nhanh. Họ huấn luyện JevAgent qua tác vụ hiểu hình ảnh và ngôn ngữ, quyết định của chuyên gia, rồi dùng học tăng cường cho chuỗi hành động dài.",
+        "Trên AndroidControl, JevAgent vượt các agent điều khiển giao diện di động hàng đầu về độ chính xác của từng bước chọn hành động; trên AndroidWorld, nó vượt họ về tỷ lệ hoàn thành tác vụ.",
+        "Nhóm tác giả cho rằng các kết quả thử nghiệm cho thấy tiềm năng của cách chọn hành động này trong tác vụ tương tác; vị trí dẫn đầu ở BALROG chỉ được ghi nhận trong bốn trò chơi, không phải cả sáu."
+      ],
+      "same_event_coverage_ids": [
+        "2653f38b580f424b984d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "JevAgent",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "JevAgent đứng đầu bốn trong sáu trò chơi BALROG, vượt agent di động ở hai phép đo thử nghiệm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.26255"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.5,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told how the single-pass choice works.",
+            "fix": "Say that Jev is built by replacing the vocabulary prediction head of a pretrained vision-language model with a linear decision head (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b5a292a1add0a597675d11518500274fa5a3e18c75d80ae3e6e110a5b7d8e8bb",
+        "scored_at": "2026-12-17T07:12:43.650469+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9069eb158a852fcbe741",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.27231",
+      "key_points": [
+        "Nhóm tác giả báo cáo NoLA cải thiện giới hạn đánh đổi giữa độ trung thực khi tái tạo và khả năng tạo mẫu của bộ mã hóa biến phân VAE cho ảnh và video, so với các VAE được cộng đồng công bố.",
+        "Theo nhóm tác giả, nâng chất lượng biểu diễn dữ liệu đã thêm nhiễu là chìa khóa để cải thiện cả hai mặt của đánh đổi này. NoLA dùng một bộ khử nhiễu để đưa biểu diễn ấy gần hơn với biểu diễn đã được huấn luyện trước.",
+        "Nhóm tác giả nêu rằng chọn biểu diễn giỏi hiểu chuyển động có thể giúp phần tạo chuyển động; tương tự, biểu diễn giỏi hiểu khuôn mặt hoặc bàn tay giúp phần tương ứng.",
+        "Kết quả của nhóm tác giả cho thấy việc chọn biểu diễn theo loại nội dung có thể cải thiện khả năng tạo ảnh và video trong phép so sánh với các VAE công bố; bài tóm tắt cũng nói cách tiếp cận có thể mở sang tiếng nói."
+      ],
+      "same_event_coverage_ids": [
+        "a9dbc16622696e507772"
+      ],
+      "split_coverage_ids": [],
+      "subject": "NoLA noisy semantic learning",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm nghiên cứu nói NoLA cải thiện đánh đổi giữa tái tạo và tạo ảnh, video so với các VAE công bố",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.27231"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The last paragraph credits the gain over community VAEs to choosing representations by content type alone.",
+            "fix": "Attribute the result to the full NoLA design: noisy semantic learning, the four obstacles overcome, plus the target-selection principle (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The size of the gain is lost.",
+            "fix": "Keep 'substantially raise the reconstruction-diffusability upper bound' (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The four obstacles and the text example are missing.",
+            "fix": "Mention the four obstacles (information hacking, high-noise bias, clean-target confusion, channel imbalance) and include text in the list of targets (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "64df9f8d2180a3f8dc5c072a262238fefd7b917fe531c9fba63cc2ef8bd4dacc",
+        "scored_at": "2026-12-17T07:12:43.650526+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8da2d8946f0cbab113e2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.27215",
+      "key_points": [
+        "Nhóm tác giả giới thiệu Causal PDD và báo cáo chất lượng hàng đầu cùng khả năng giữ hình ảnh nhất quán qua chuỗi dài khi tạo video thời gian thực trong ba dạng thử nghiệm.",
+        "Theo nhóm tác giả, mô hình tạo video từng đoạn có thể bị lệch hình và cần lưu nhiều ngữ cảnh khi video kéo dài. Các cách khắc phục trước đó còn phải thêm giai đoạn huấn luyện và đánh đổi độ đa dạng của mẫu lấy chất lượng.",
+        "Ba dạng thử nghiệm gồm tạo video từ văn bản, tạo video từ ảnh với điều khiển camera quay lại góc nhìn cũ, và tạo video từ video theo thông tin độ sâu.",
+        "Theo nhóm tác giả, phương pháp hướng tới giữ chi tiết ở các khung hình xa trong khi giới hạn chi phí xử lý bằng bộ nén và chọn lọc bộ nhớ KV (thông tin từ các khung hình trước). Kết quả tạo video thời gian thực với hình ảnh nhất quán mà nhóm báo cáo nằm trong ba dạng tạo video được thử nghiệm."
+      ],
+      "same_event_coverage_ids": [
+        "e9d540d67e179741e7f0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Causal Parallel Decoding Distillation",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm nghiên cứu báo cáo Causal PDD tạo video thời gian thực nhất quán qua ba dạng thử nghiệm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.27215"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.85,
+        "answers": {
+          "what": 6,
+          "why": 10,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told what Causal PDD is.",
+            "fix": "Say it is a single-stage distillation framework that matches a causal teacher's chunk-wise trajectory and a bidirectional teacher's window-wise distribution (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The diversity claim is missing, so the answer to the limits of earlier methods (raised in paragraph 2) never arrives.",
+            "fix": "State that the method achieves superior quality and diversity without extra distillation stages (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "04b79a381fec0b587911bb05a05f7b8629c7793f67f0a5d420f022657b812d66",
+        "scored_at": "2026-12-17T07:12:43.650586+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5c80972f263232500e90",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.26075",
+      "key_points": [
+        "Nhóm tác giả báo cáo StreamDuo vượt các cách chỉ dùng khung hình gần đây, mô hình lưu lịch sử và agent video trực tuyến trên OVO-Bench cùng StreamingBench, hai bộ kiểm tra khả năng hiểu video đang phát.",
+        "Theo phân tích của nhóm, giữ hình ảnh cũ giúp nhớ sự kiện lâu hơn nhưng cản trở việc nhận biết hình ảnh hiện tại trong giới hạn bộ nhớ cố định. Họ cũng ghi nhận một cách đơn giản chỉ dùng khung hình gần đây có thể ngang các hệ thống lưu lịch sử phức tạp.",
+        "StreamDuo dùng một mô hình hướng dẫn dựa vào chú thích ngắn để nhớ sự kiện cũ và một mô hình khác dựa vào khung hình gần đây để nhận biết hiện tại. Tín hiệu từ hai mô hình được chuyển vào một mô hình chung qua cơ chế chọn bằng chứng.",
+        "Theo nhóm tác giả, kết quả trên OVO-Bench và StreamingBench ủng hộ cách kết hợp thông tin quá khứ với hình ảnh hiện tại để hiểu video trực tuyến; kết luận này gắn với các phép thử được báo cáo."
+      ],
+      "same_event_coverage_ids": [
+        "79f08b3b6931144496d8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "StreamDuo",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "StreamDuo vượt ba nhóm cách xử lý video trực tuyến trên OVO-Bench và StreamingBench, theo nhóm nghiên cứu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.26075"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The size of the margin is lost.",
+            "fix": "Say StreamDuo 'substantially outperforms' the three groups (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reason captions are chosen for the past is missing.",
+            "fix": "Add that compact clip captions keep past-event meaning without diluting attention, while raw recent frames keep fine-grained cues (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The method type is unclear.",
+            "fix": "Name it an on-policy self-distillation framework in which two teachers are distilled into one student (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8df2ae4ffbecd6ec20dc9bbe4d4ed33aefb9363d870269b66d962bc555bce5f5",
+        "scored_at": "2026-12-17T07:12:43.650653+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2438cd0035164d9e42f1",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.25958",
+      "key_points": [
+        "Nhóm tác giả công bố PixVerse-Omni, mô hình mà theo hiểu biết của họ là đầu tiên có thể tạo video dài 90 giây ở độ phân giải 2K. Một hệ thống chung nhận văn bản, hình ảnh và tư liệu đa phương tiện để tạo hoặc sửa video.",
+        "PixVerse Omni-One dùng cơ chế chọn những phần dữ liệu cần trao đổi khi xử lý video có lượng dữ liệu lớn. Theo nhóm tác giả, hệ thống giảm khoảng 60% chi phí tính toán phục vụ so với cấu hình độ chính xác đầy đủ, đồng thời giữ chất lượng hình và tiếng.",
+        "Theo nhóm tác giả, trên bảng xếp hạng Artificial Analysis ngày 15/12/2026, mô hình được ghi tên PixVerse V7 đứng đầu cả hai hạng mục tạo video từ văn bản. PixVerse-Omni hỗ trợ tối đa 40 cảnh quay và nhận tối đa 30 ảnh, 5 clip video cùng 5 clip âm thanh làm tư liệu tham chiếu.",
+        "Theo nhóm tác giả, PixVerse-Omni đạt điểm tổng thể cao nhất trong so sánh RBench được báo cáo; trên bộ đánh giá V-Pitfalls, mô hình đứng đầu sáu tiêu chí theo điểm gộp từ ba bộ chấm."
+      ],
+      "same_event_coverage_ids": [
+        "c11930575539ed35610b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "PixVerse-Omni",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm tác giả công bố PixVerse-Omni tạo video 90 giây ở 2K, dẫn đầu hai hạng mục được nêu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.25958"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.25,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that V-Pitfalls is a benchmark the authors introduced themselves. That matters when judging a first-on-all-six-dimensions claim.",
+            "fix": "Say the authors introduced V-Pitfalls to evaluate physical plausibility and causal event progression, then give the result (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The leaderboard result is thinner than the source. The model also ranks in the top two across all four video tracks.",
+            "fix": "Add that PixVerse V7 is in the top two across all four Artificial Analysis video tracks (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The ~60% serving-cost reduction reads as a property of the Omni-One sparse-attention mechanism. The source credits it to the co-designed inference stack: sparse kernels, NVFP4 expert execution and overlapped sequence parallelism.",
+            "fix": "Attribute the ~60% cut to the co-designed inference stack, measured against the full-precision baseline (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The single-backbone point loses its key condition. One model does all tasks without routing to separate specialist models.",
+            "fix": "State that one backbone handles generation and editing without task- or modality-based routing to specialist models (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "bc740c36cffbe1de4ba8784635455a94d8f7635fbf85f7fa533280c0e5c8a8e1",
+        "scored_at": "2026-12-17T07:12:43.650721+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1f32d81d448901ed113c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.26709",
+      "key_points": [
+        "Nhóm tác giả giới thiệu AuraWorld, hệ thống cho tác nhân AI (chương trình có thể viết và rà soát mã) tạo môi trường bằng chương trình chạy được, rồi tối ưu bộ dựng video riêng cho từng môi trường.",
+        "Theo nhóm tác giả, tác nhân tạo ra môi trường cần tự quan sát và sửa môi trường đó để hình ảnh ngày càng chân thực và sát thiết kế dự định.",
+        "Từ một ảnh tham chiếu, tác nhân dựng môi trường chạy được với các bản mô phỏng nhiệm vụ đã kiểm tra, rồi huấn luyện bộ điều chỉnh gọn riêng cho môi trường đó qua nhiều vòng. Ở mỗi vòng, tác nhân xem và sửa các cặp video phác họa để chọn dữ liệu huấn luyện, rồi xử lý nhiệm vụ khó hơn theo điểm yếu đã nhận ra.",
+        "Trong các phép đánh giá của nhóm tác giả, AuraWorld vượt các mô hình thế giới video dựa trên mã và video tương tác hiện có về độ bám theo điều khiển, tính nhất quán của môi trường và chất lượng tổng thể."
+      ],
+      "same_event_coverage_ids": [
+        "9840361a4f1a0e5fe494"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AuraWorld",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trong các phép đánh giá, AuraWorld vượt mô hình thế giới video dựa trên mã và video tương tác hiện có",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.26709"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.3,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told that the renderer is a video diffusion model, steered by coarse proxy videos that the code produces.",
+            "fix": "Say that the code world produces coarse proxy videos that guide a video diffusion model, and that the agent fine-tunes this model for each world (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "993f4d6cc514760f5d0ae51a06569fb4bd7547bc9df5292a605206397d2f8f39",
+        "scored_at": "2026-12-17T07:18:33.695967+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
