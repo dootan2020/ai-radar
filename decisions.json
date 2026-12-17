@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T07:19:40.480886+00:00",
-  "input_generated_at": "2026-12-17T06:46:52Z",
+  "generated_at": "2026-12-17T09:22:41.442188+00:00",
+  "input_generated_at": "2026-12-17T08:47:12Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -272900,9 +272900,9 @@
       "source_url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
       "key_points": [
         "CE Info Systems, công ty đứng sau MapmyIndia, ra mắt nền tảng bản đồ và chỉ đường 3D Mappls World dưới dạng beta giới hạn, chỉ dành cho người được mời và bắt đầu trên web.",
-        "Theo Mappls, mô hình dữ liệu về thế giới vật lý của hãng hướng tới việc giúp hệ thống nhận biết địa điểm, chọn tuyến đường và dựng khung cảnh 3D.",
-        "Người dùng có thể đi từ hình ảnh toàn Trái Đất tới đường phố; hình ảnh 3D chi tiết hiện có tại các thành phố như Mumbai, London và Tokyo, còn nơi khác hiển thị địa hình và ảnh vệ tinh. Tuyến đường và hướng dẫn từng chặng xuất hiện ngay trong cảnh 3D; theo công ty, chỉ đường bằng phương tiện công cộng có ở nơi có dữ liệu lịch trình.",
-        "Nền tảng cho phép nhà phát triển đưa bản đồ, tìm kiếm, chỉ đường và hình ảnh 3D vào ứng dụng qua một dịch vụ, nhưng trong giai đoạn beta chỉ nhà phát triển được duyệt mới có thể tạo dự án và lấy khóa API."
+        "Theo Mappls, mô hình dữ liệu về thế giới vật lý của hãng hướng tới việc giúp hệ thống nhận biết địa điểm, chọn tuyến đường và dựng cảnh 3D. Tuyến đường và hướng dẫn từng chặng được hiển thị ngay trong cảnh 3D.",
+        "Người dùng có thể xem từ toàn cảnh Trái Đất tới đường phố: Mumbai, London và Tokyo nằm trong số các thành phố có cảnh 3D chi tiết, còn khu vực khác hiển thị địa hình và ảnh vệ tinh. Họ có thể đổi thời điểm trong ngày hoặc chọn cảnh mưa, tuyết, sương mù; theo Mappls, dịch vụ hỗ trợ chỉ đường cho ô tô, xe máy, xe đạp, xe tải và người đi bộ, thêm phương tiện công cộng ở nơi có dữ liệu lịch trình, cùng 31 ngôn ngữ mà một số ban đầu dùng bản dịch.",
+        "Nhà phát triển có thể đưa bản đồ, tìm kiếm và chỉ đường 3D vào ứng dụng bằng bộ công cụ cho JavaScript, Kotlin và Swift. Theo Mappls, họ cũng có thể dùng tác nhân AI (phần mềm thực hiện yêu cầu) và câu lệnh ngôn ngữ tự nhiên để tạo ứng dụng hoặc tự viết mã; trong giai đoạn beta, chỉ nhà phát triển được duyệt mới có thể tạo dự án và lấy khóa API."
       ],
       "same_event_coverage_ids": [
         "136549455674c5fbcc04"
@@ -272916,7 +272916,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Mappls World ra mắt bản beta mời tham gia, đưa bản đồ 3D và chỉ đường lên web",
+      "editorial_headline_vi": "Mappls World mở beta theo lời mời trên web, kết hợp bản đồ 3D với chỉ đường và công cụ làm ứng dụng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -272929,29 +272929,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.0,
+        "value": 9.4,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
-          "notable": 6,
-          "meaning": 7
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The 31-language support and the weather and time-of-day controls are missing.",
-            "fix": "Add the 31 languages, several first available through translation, and the rain, snow and fog settings, which can follow local data (outlet:p010, outlet:p012)."
+            "question": "meaning",
+            "problem": "The reader is not told that Mappls frames the product as a developer platform that brings maps, search, routing, navigation, public transport and 3D together in one service.",
+            "fix": "Add that Mappls positions Mappls World as a developer platform with APIs and SDKs that cover all of these through a single service (outlet:p013)."
           },
           {
             "question": "meaning",
-            "problem": "The developer story leaves out how apps are built on the platform.",
-            "fix": "Add the JavaScript, Kotlin and Swift SDKs and the option to build with AI agents and natural-language prompts (outlet:p013, outlet:p014)."
+            "problem": "The patent applications are missing.",
+            "fix": "Mention that Mappls has filed patent applications in India for key technologies used in the platform (outlet:p016)."
           },
           {
             "question": "notable",
-            "problem": "The supported transport modes are not listed.",
-            "fix": "List cars, motorcycles, cycles, trucks and pedestrians (outlet:p012)."
+            "problem": "The reader is not told that weather and time of day can follow local time and live weather data.",
+            "fix": "Add that, according to Mappls, these conditions can be set from local time and weather data (outlet:p010)."
           }
         ],
         "writer_boats": [
@@ -272959,8 +272959,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "32071d6236f55d8298c5d3401677309c56cbcbd325c5707c18dc46e95e9767bf",
-        "scored_at": "2026-12-17T07:12:43.649806+00:00"
+        "prose_sha256": "71c5624ec0f181c901742845db4455579a373c7d5abc03daea20562abcef8289",
+        "scored_at": "2026-12-17T09:21:14.004089+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -273173,10 +273173,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
       "key_points": [
-        "TechCrunch đưa tin Higgsfield, công ty làm công cụ tạo video bằng AI, đang chuẩn bị chốt phần mở rộng của vòng gọi vốn ở định giá khoảng 15 tỷ USD. Đồng sáng lập kiêm CEO Alex Mashrabov cho biết doanh thu quy đổi theo năm của công ty đã tăng từ số không lên 333 triệu USD trong một năm; Higgsfield từ chối bình luận về thông tin gọi vốn.",
-        "Theo đồng sáng lập Yerzat Dulat, bước ngoặt đến khi Higgsfield mời người làm sáng tạo tham gia: các giám đốc sáng tạo được phỏng vấn đều nêu khó khăn trong việc kiểm soát máy quay. Công ty sau đó tập trung vào các công cụ kiểm soát hướng nghệ thuật, ánh sáng, chuyển động máy quay và tính liền mạch của video.",
-        "Higgsfield ra mắt công cụ điều khiển máy quay Higgsfield DoP cùng nền tảng của mình; theo công ty, sản phẩm nhanh chóng thu hút người làm video ca nhạc. Công ty cũng nêu trường hợp một khách hàng chuyển từ gói 99 USD mỗi tháng sang hợp đồng doanh nghiệp 12 triệu USD trong năm tháng.",
-        "Theo email của đồng sáng lập Mashrobov gửi TechCrunch, Higgsfield muốn trở thành nền tảng để người làm sáng tạo quản lý toàn bộ quy trình sản xuất, thay vì chỉ cạnh tranh bằng các mô hình AI."
+        "TechCrunch đưa tin Higgsfield được cho là đang chuẩn bị chốt phần mở rộng vòng gọi vốn ở mức định giá khoảng 15 tỷ USD, gần gấp ba trong bốn tháng. CEO Alex Mashrabov nói đồng sáng lập Yerzat Dulat đã góp phần đưa công ty từ chỗ chưa có doanh thu lên mức doanh thu quy đổi theo năm là 333 triệu USD trong một năm.",
+        "Dulat nói bước ngoặt của Higgsfield đến khi công ty đưa người làm sáng tạo vào làm việc cùng kỹ sư; các giám đốc sáng tạo mà họ phỏng vấn đều nêu vấn đề kiểm soát máy quay.",
+        "Higgsfield nói khách hàng doanh nghiệp đóng góp khoảng 60% doanh thu và tỷ lệ giữ chân doanh thu thuần trong 12 tháng của nhóm này vượt 280%. Công ty dẫn trường hợp một khách hàng chuyển từ gói 99 USD mỗi tháng sang hợp đồng doanh nghiệp trị giá 12 triệu USD trong năm tháng; trước đó, ứng dụng di động đạt hơn một triệu người dùng trong khoảng hai tháng nhưng chưa tạo ngay doanh thu hay lợi nhuận.",
+        "Hiện Higgsfield cho biết nền tảng kết hợp công nghệ riêng với hơn 35 mô hình AI của bên thứ ba; tham vọng quản lý toàn bộ quy trình vẫn là định hướng công ty nêu ra."
       ],
       "same_event_coverage_ids": [
         "390e803fda88fcae28cb"
@@ -273193,7 +273193,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Higgsfield được đưa tin sắp chốt vòng gọi vốn ở định giá khoảng 15 tỷ USD nhờ đà phát triển video AI",
+      "editorial_headline_vi": "Higgsfield được cho là sắp chốt vòng vốn ở định giá khoảng 15 tỷ USD, gần gấp ba trong bốn tháng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -273206,39 +273206,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.85,
+        "value": 7.4,
         "answers": {
           "what": 7,
-          "why": 7,
-          "notable": 7,
-          "meaning": 6
+          "why": 6,
+          "notable": 10,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The valuation is framed as 'TechCrunch reports', but the source says the company was 'reportedly' preparing the extension. The reader also misses that the valuation nearly tripled in four months.",
-            "fix": "Say the company was reported to be preparing the extension, and add that this nearly triples its valuation in four months (outlet:p001)."
-          },
-          {
             "question": "meaning",
-            "problem": "The forward strategy is missing: the Cursor-like platform with 35+ third-party models including rivals' Veo and Kling, and the expansion into ad distribution and performance analysis.",
-            "fix": "Add the multi-model platform and the ad-distribution and analytics plans (outlet:p019-p022)."
+            "problem": "The closing sentence about 'tham vọng quản lý toàn bộ quy trình' is vague, and the reader misses where the company says it is heading.",
+            "fix": "State that the CEO compares the approach to Cursor: a platform where creative professionals manage their whole production (outlet:p019). Add the plan to expand into ad distribution and performance analysis to help businesses increase sales, and the longer-term goal of real-time AI video (outlet:p022)."
           },
           {
-            "question": "notable",
-            "problem": "The strongest business metrics behind investor interest are missing.",
-            "fix": "Add corporate customers at about 60% of revenue and business NRR above 280% (outlet:p024)."
-          },
-          {
-            "question": "notable",
-            "problem": "The CEO appears as 'Alex Mashrabov' in paragraph 1 and as 'Mashrobov' in paragraph 4, so a reader may think these are two different people. The source itself has the typo.",
-            "fix": "Use 'Mashrabov' consistently (outlet:p003, p004, p019)."
+            "question": "what",
+            "problem": "The reader is not told that the company declined to comment on the funding talks, so the headline can read as confirmed.",
+            "fix": "Add that Higgsfield declined to comment on reports of new funding but pointed to its business performance as the reason for investor interest (outlet:p023)."
           },
           {
             "question": "why",
-            "problem": "The Pixar-inspired model of creatives working beside engineers is missing, and Dulat explains it as needed because 'taste' cannot be verified like code.",
-            "fix": "Add the Pixar inspiration and Dulat's point about taste (outlet:p012, p017-p018)."
+            "problem": "The pivot is reduced to bringing creators in. The reader misses what it produced: professional tools, the move from mobile to desktop, and the DoP camera-control product.",
+            "fix": "Add that Higgsfield hired creatives to work with ML engineers on professional video tools, moved to desktop and launched DoP for camera control (outlet:p012, p015, p016)."
+          },
+          {
+            "question": "what",
+            "problem": "Dulat's role and the interview framing are missing.",
+            "fix": "Identify Dulat as co-founder and CTO, speaking in an interview with TechCrunch (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -273246,8 +273241,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "f8f2f119b143b64b5e3e0f1600de01d83b29c75088b7e5b853e1086a1a5687e3",
-        "scored_at": "2026-12-17T07:12:43.650238+00:00"
+        "prose_sha256": "11730de9c73615e87b85bb0cedbf1bfaeb34b92454e4d0b0ad4ce94a1cb7a7c1",
+        "scored_at": "2026-12-17T09:21:14.004274+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -273616,10 +273611,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.27215",
       "key_points": [
-        "Nhóm tác giả giới thiệu Causal PDD và báo cáo chất lượng hàng đầu cùng khả năng giữ hình ảnh nhất quán qua chuỗi dài khi tạo video thời gian thực trong ba dạng thử nghiệm.",
-        "Theo nhóm tác giả, mô hình tạo video từng đoạn có thể bị lệch hình và cần lưu nhiều ngữ cảnh khi video kéo dài. Các cách khắc phục trước đó còn phải thêm giai đoạn huấn luyện và đánh đổi độ đa dạng của mẫu lấy chất lượng.",
-        "Ba dạng thử nghiệm gồm tạo video từ văn bản, tạo video từ ảnh với điều khiển camera quay lại góc nhìn cũ, và tạo video từ video theo thông tin độ sâu.",
-        "Theo nhóm tác giả, phương pháp hướng tới giữ chi tiết ở các khung hình xa trong khi giới hạn chi phí xử lý bằng bộ nén và chọn lọc bộ nhớ KV (thông tin từ các khung hình trước). Kết quả tạo video thời gian thực với hình ảnh nhất quán mà nhóm báo cáo nằm trong ba dạng tạo video được thử nghiệm."
+        "Nhóm tác giả giới thiệu Causal PDD, phương pháp chắt lọc một giai đoạn để tạo video từng đoạn, và báo cáo video nhất quán trong thời gian dài theo thời gian thực qua ba dạng tạo video được nêu trong nghiên cứu.",
+        "Theo nhóm, cách tạo video từng đoạn có thể làm hình ảnh lệch dần và cần lưu nhiều ngữ cảnh khi video dài; các phương pháp trước còn phải thêm giai đoạn chắt lọc và đánh đổi độ đa dạng lấy chất lượng.",
+        "Nhóm thử Causal PDD với video tạo từ văn bản, video tạo từ ảnh có điều khiển góc máy quay lại góc nhìn cũ, và video tạo theo thông tin độ sâu.",
+        "Nhóm tác giả báo cáo Causal PDD đạt chất lượng và độ đa dạng tốt hơn, cùng tính nhất quán dài hạn theo thời gian thực trong ba dạng tạo video đã thử; kết luận này thuộc phạm vi các tác vụ nghiên cứu nêu ra."
       ],
       "same_event_coverage_ids": [
         "e9d540d67e179741e7f0"
@@ -273633,7 +273628,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nhóm nghiên cứu báo cáo Causal PDD tạo video thời gian thực nhất quán qua ba dạng thử nghiệm",
+      "editorial_headline_vi": "Nhóm nghiên cứu báo cáo Causal PDD tạo video thời gian thực nhất quán trong ba dạng thử nghiệm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -273646,24 +273641,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.85,
+        "value": 6.65,
         "answers": {
           "what": 6,
           "why": 10,
-          "notable": 9,
+          "notable": 5,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "notable",
+            "problem": "The reader is not told how the method keeps long videos affordable.",
+            "fix": "Add that a learnable KV compressor and selector compress older frames and retrieve relevant history, which bounds attention cost while keeping distant details (outlet:p004)."
+          },
+          {
             "question": "what",
-            "problem": "The reader is not told what Causal PDD is.",
-            "fix": "Say it is a single-stage distillation framework that matches a causal teacher's chunk-wise trajectory and a bidirectional teacher's window-wise distribution (outlet:p004)."
+            "problem": "The core mechanism is missing.",
+            "fix": "Explain that Causal PDD matches a causal teacher's chunk-by-chunk trajectory and a bidirectional teacher's window-wise distribution (outlet:p004)."
           },
           {
             "question": "meaning",
-            "problem": "The diversity claim is missing, so the answer to the limits of earlier methods (raised in paragraph 2) never arrives.",
-            "fix": "State that the method achieves superior quality and diversity without extra distillation stages (outlet:p004)."
+            "problem": "The state-of-the-art claim is dropped, so the result reads weaker than the authors state it.",
+            "fix": "State that the authors report state-of-the-art performance across the three tasks (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told that this is few-step autoregressive generation for low-latency streaming.",
+            "fix": "Add that these models stream video with low latency by generating chunk by chunk, conditioned on a KV cache of earlier frames (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -273671,8 +273676,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "04b79a381fec0b587911bb05a05f7b8629c7793f67f0a5d420f022657b812d66",
-        "scored_at": "2026-12-17T07:12:43.650586+00:00"
+        "prose_sha256": "2058d6bcc581c5508833da092cbb5374f62a7e963688bd2860935d84c759a9b8",
+        "scored_at": "2026-12-17T09:21:14.004335+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -273777,10 +273782,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.25958",
       "key_points": [
-        "Nhóm tác giả công bố PixVerse-Omni, mô hình mà theo hiểu biết của họ là đầu tiên có thể tạo video dài 90 giây ở độ phân giải 2K. Một hệ thống chung nhận văn bản, hình ảnh và tư liệu đa phương tiện để tạo hoặc sửa video.",
-        "PixVerse Omni-One dùng cơ chế chọn những phần dữ liệu cần trao đổi khi xử lý video có lượng dữ liệu lớn. Theo nhóm tác giả, hệ thống giảm khoảng 60% chi phí tính toán phục vụ so với cấu hình độ chính xác đầy đủ, đồng thời giữ chất lượng hình và tiếng.",
-        "Theo nhóm tác giả, trên bảng xếp hạng Artificial Analysis ngày 15/12/2026, mô hình được ghi tên PixVerse V7 đứng đầu cả hai hạng mục tạo video từ văn bản. PixVerse-Omni hỗ trợ tối đa 40 cảnh quay và nhận tối đa 30 ảnh, 5 clip video cùng 5 clip âm thanh làm tư liệu tham chiếu.",
-        "Theo nhóm tác giả, PixVerse-Omni đạt điểm tổng thể cao nhất trong so sánh RBench được báo cáo; trên bộ đánh giá V-Pitfalls, mô hình đứng đầu sáu tiêu chí theo điểm gộp từ ba bộ chấm."
+        "Theo nhóm tác giả, PixVerse-Omni, được ghi tên PixVerse V7, đứng đầu hai hạng mục tạo video từ văn bản trên bảng Artificial Analysis ngày 15/12/2026 và vào nhóm hai vị trí đầu ở cả bốn hạng mục video. Nhóm giới thiệu đây là mô hình đầu tiên, theo hiểu biết của họ, có thể tạo video dài 90 giây ở độ phân giải 2K.",
+        "Một hệ thống chung tạo và sửa video từ văn bản, ảnh hoặc tư liệu đa phương tiện mà không chuyển từng tác vụ sang mô hình chuyên biệt.",
+        "Theo nhóm tác giả, hệ thống xử lý khi chạy mô hình giảm khoảng 60% chi phí tính toán so với cấu hình độ chính xác đầy đủ, đồng thời duy trì chất lượng hình và tiếng. Mô hình hỗ trợ tối đa 40 cảnh quay và nhận tối đa 30 ảnh, 5 clip video cùng 5 clip âm thanh làm tư liệu tham chiếu.",
+        "Nhóm tác giả còn giới thiệu V-Pitfalls, bộ đánh giá tính hợp lý của chuyển động và diễn tiến nhân quả trong video; theo điểm gộp từ ba bộ chấm, PixVerse-Omni đứng đầu cả sáu tiêu chí của bộ đánh giá này. Nhóm cũng báo cáo mô hình đạt điểm tổng thể cao nhất trong phép so sánh RBench được nêu trong bài, nên các kết quả này cần được hiểu trong phạm vi những phép đánh giá mà nhóm trình bày."
       ],
       "same_event_coverage_ids": [
         "c11930575539ed35610b"
@@ -273794,7 +273799,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nhóm tác giả công bố PixVerse-Omni tạo video 90 giây ở 2K, dẫn đầu hai hạng mục được nêu",
+      "editorial_headline_vi": "PixVerse V7 dẫn đầu hai hạng mục tạo video từ văn bản trên bảng Artificial Analysis ngày 15/12/2026",
       "summary_sources": [
         {
           "id": "outlet",
@@ -273807,34 +273812,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 9.35,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 10,
-          "notable": 8,
-          "meaning": 7
+          "notable": 10,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader is not told that V-Pitfalls is a benchmark the authors introduced themselves. That matters when judging a first-on-all-six-dimensions claim.",
-            "fix": "Say the authors introduced V-Pitfalls to evaluate physical plausibility and causal event progression, then give the result (outlet:p004)."
+            "problem": "'tính hợp lý của chuyển động' narrows the scope of V-Pitfalls. The source says it evaluates physical plausibility in general, not only motion.",
+            "fix": "Render it as 'tính hợp lý vật lý' and causal event progression (outlet:p004)."
           },
           {
             "question": "meaning",
-            "problem": "The leaderboard result is thinner than the source. The model also ranks in the top two across all four video tracks.",
-            "fix": "Add that PixVerse V7 is in the top two across all four Artificial Analysis video tracks (outlet:p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "The ~60% serving-cost reduction reads as a property of the Omni-One sparse-attention mechanism. The source credits it to the co-designed inference stack: sparse kernels, NVFP4 expert execution and overlapped sequence parallelism.",
-            "fix": "Attribute the ~60% cut to the co-designed inference stack, measured against the full-precision baseline (outlet:p004)."
-          },
-          {
-            "question": "what",
-            "problem": "The single-backbone point loses its key condition. One model does all tasks without routing to separate specialist models.",
-            "fix": "State that one backbone handles generation and editing without task- or modality-based routing to specialist models (outlet:p004)."
+            "problem": "The reader is not told what the controls are for.",
+            "fix": "Add that the controls combine instruction following, character and product consistency, text rendering, and joint audio-video generation with multilingual speech, for cinematic and commercial creation (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -273842,8 +273837,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "bc740c36cffbe1de4ba8784635455a94d8f7635fbf85f7fa533280c0e5c8a8e1",
-        "scored_at": "2026-12-17T07:12:43.650721+00:00"
+        "prose_sha256": "4cfc56290658fe5be897d96a0fc1dec2c1462751a68cf3d4b6887bee5f0e8014",
+        "scored_at": "2026-12-17T09:21:14.004394+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -273915,6 +273910,625 @@
         "scorer_provider": "claude-code",
         "prose_sha256": "993f4d6cc514760f5d0ae51a06569fb4bd7547bc9df5292a605206397d2f8f39",
         "scored_at": "2026-12-17T07:18:33.695967+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "34f59ea41cbf38f8c7a7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/cert-ins-cyber-drill-brings-together-over-400-bfsi-companies-to-fight-ai-driven-threats",
+      "key_points": [
+        "CERT-In conducted a cybersecurity drill involving more than 400 banking, financial services and insurance organisations in India.",
+        "The four-day exercise involved more than 1,800 participants across 13 batches.",
+        "The drill used simulated incidents to test institutions' incident response capabilities."
+      ],
+      "same_event_coverage_ids": [
+        "80ebc5398ee4a29c20c7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "CERT-In cybersecurity drill for India's financial sector",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "53e0de331df9c164b2a1",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-features/openais-gpt-63-astra-makes-anthropic-look-ridiculously-expensive",
+      "key_points": [
+        "Trên Terminal-Bench 4.1 (bộ bài kiểm tra), GPT-6.3 Astra đạt 67,3% với chi phí trung bình khoảng 4,40 USD mỗi tác vụ; Claude Fable 5.2 đạt 65,8% và tốn khoảng 50 USD. OpenAI phát hành GPT-6.3 Astra ngày 11/12 và tuyên bố model cải thiện khả năng làm phần mềm, viết mã bằng tác nhân AI (phần mềm tự thực hiện tác vụ) và thiết kế hình ảnh.",
+        "Theo Analytics India Magazine, chi phí hoàn thành một tác vụ phụ thuộc cả lượng tính toán cần dùng, ngoài giá của từng đơn vị dữ liệu đầu vào và đầu ra. Hai model có cùng giá API: 8 USD cho một triệu đơn vị dữ liệu đầu vào và 40 USD cho một triệu đơn vị đầu ra.",
+        "Trên Terminal-Bench 4.1 (bộ bài kiểm tra), Claude Fable 5.2 đạt 65,8%, thấp hơn mức 67,3% của GPT-6.3 Astra, nhưng tốn khoảng 50 USD mỗi tác vụ so với mức trung bình khoảng 4,40 USD của Astra.",
+        "Analytics India Magazine nhận định giới hạn sử dụng cao hơn, API nhanh hơn và chi phí tác vụ kiểm tra thấp hơn có thể khiến Astra hấp dẫn hơn với người xây dựng tác nhân AI. Tuy vậy, theo tác giả bài viết, kết quả kiểm tra ban đầu và phản hồi người dùng chưa đủ để xác lập ưu thế lâu dài trước Anthropic."
+      ],
+      "same_event_coverage_ids": [
+        "6a2bb5d9c873708afed2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GPT-6.3 Astra's competitiveness and pricing",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Sam Altman"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GPT-6.3 Astra tốn khoảng 4,40 USD mỗi tác vụ Terminal-Bench 4.1, thấp hơn Claude Fable 5.2 dù điểm sát nhau",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/openais-gpt-63-astra-makes-anthropic-look-ridiculously-expensive"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.75,
+        "answers": {
+          "what": 7,
+          "why": 2,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn that the release was a fast course-correction after GPT-6.2 Astra failed to win over developers, or that Altman apologised for the previous model.",
+            "fix": "Add that OpenAI released 6.3 just 24 days after GPT-6.2 Astra disappointed developers and that Altman apologised for the last model (p006, p007)."
+          },
+          {
+            "question": "what",
+            "problem": "Paragraph 3 repeats the Terminal-Bench figures from paragraph 1, while the release's main new features are missing.",
+            "fix": "Replace the repetition with the persistent mode (complex work for more than 24 hours), native audio and video understanding, tripled usage limits and 25% faster API serving (p008, p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader may think Astra beats Fable across the board, but Fable narrowly leads on the Artificial Analysis Intelligence Index.",
+            "fix": "Note that Fable 5.2 leads 64.8 to 64 on the Intelligence Index even though Astra is far cheaper per task (p012)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The stated limit is thinner than in the source.",
+            "fix": "Add that the bigger test is whether Astra can keep its performance on real-world workloads without losing reliability (p036)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5484433ab3b4ce8a050d06754d383dbc57bc7f9acab190a591f7d257c4787b4e",
+        "scored_at": "2026-12-17T09:08:51.819460+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "425a32316efe3e957d17",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261217008200320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a071029554f9696c6b1e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Kakao AI agent reaches one million registered users",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "106e980b49fca94b4b5b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/alibaba-happywan-4k-hdr-video-generation-modes",
+      "key_points": [
+        "Alibaba's HappyWan video model added native 4K and 4K HDR generation modes on December 16.",
+        "The upgrade supports native UHD and DCI 4K output.",
+        "First access came through an Alibaba entertainment unit's AI film production platform."
+      ],
+      "same_event_coverage_ids": [
+        "7fbc9bea3ed0833226b1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "HappyWan native 4K and HDR generation modes",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b62d243dce0f11ec87a6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "AI is one topic within a broad proposed national plan, rather than the story's main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-17/burnham-set-to-announce-10-year-plan-for-uk-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "25effe974f0f1fc411d2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c401bfe82b9be6ab366f",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.scmp.com/plus/news/china/science/article/3378440/physicist-artur-ekert-risks-encryption-ai-quantum-computers",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a8dca334e5530a669c9e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "185e430a2fb61205250a",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-features/the-ai-and-tech-takeovers-that-never-happened-in-2026",
+      "key_points": [
+        "Tháng 4/2026, Ủy ban Cải cách và Phát triển Quốc gia Trung Quốc cấm và yêu cầu hủy thương vụ Meta mua startup AI Manus, dù giao dịch đã hoàn tất trước khi chính phủ nước này can thiệp. Thương vụ được công bố tháng 12/2025 và được đưa tin trị giá hơn 2 tỷ USD; tháng 8/2026, Manus thông báo sẽ hoạt động độc lập.",
+        "Theo Analytics India Magazine, cơ quan Trung Quốc viện dẫn lo ngại an ninh quốc gia; bài báo cũng ghi nhận các thương vụ khác bị cản bởi quy định hoặc bất đồng tài chính. Tesla và SpaceX kết thúc thảo luận sáp nhập trong tháng 12 vì không thống nhất được định giá và các điều khoản khác.",
+        "SoftBank đã đồng ý mua mảng robot của ABB với giá 5,375 tỷ USD, nhưng tháng 11/2026 Trung Quốc cấm mua phần kinh doanh tại nước này, chiếm khoảng 30% mảng robot của ABB. Hai bên được đưa tin đang tìm cách điều chỉnh giao dịch, có thể tách phần kinh doanh tại Trung Quốc; cả hai chưa chấm dứt thương vụ.",
+        "Higgsfield cho thấy một hướng đi khác: sau khi sự quan tâm được đưa tin của Meta năm 2025 không tiến xa, công ty huy động 400 triệu USD vào tháng 8/2026 với định giá 5,4 tỷ USD."
+      ],
+      "same_event_coverage_ids": [
+        "4b37fd0544fb3b172da7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Failed AI and technology deals in 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trung Quốc yêu cầu hủy vụ Meta mua Manus; nhiều thương vụ công nghệ khác năm 2026 bị từ chối hoặc đình trệ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/the-ai-and-tech-takeovers-that-never-happened-in-2026"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.05,
+        "answers": {
+          "what": 7,
+          "why": 8,
+          "notable": 7,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses the story's frame: many AI startups chose independence instead of selling to Big Tech, and several then raised money at much higher valuations.",
+            "fix": "State the trend from p006–p008 and give one or two outcomes, such as Cognition reaching a $78B valuation in December (p036) and Tenstorrent's $1.5B round at $6.2B (p031)."
+          },
+          {
+            "question": "notable",
+            "problem": "Higgsfield's payoff is understated because only the $5.4B August valuation is given.",
+            "fix": "Add that by December Higgsfield was reportedly nearing a funding extension valuing it at about $15B (p009)."
+          },
+          {
+            "question": "what",
+            "problem": "Several major cases are missing: Qualcomm–Tenstorrent ($8–10B explored), SpaceX–Cognition (denied), Anthropic–MatX (~$7B) and Anthropic–Decart (~$6B, after which Amazon bought Decart's technology for a reported ~$7.5B).",
+            "fix": "Add a short line naming these cases from p028–p031, p034–p035, p038–p040 and p044–p046."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's stated limit, that not every failed deal ended with a bigger round or a new buyer, is absent.",
+            "fix": "Mention that Nscale and Anyscale ended their planned $1.65B all-stock deal in December 2026 (p052–p053)."
+          },
+          {
+            "question": "notable",
+            "problem": "What happened to Manus after the unwind is only partly shown.",
+            "fix": "Add that its parent, Butterfly Effect, raised more than $500M in October in a round co-led by Boyu Capital and IDG Capital (p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d517cf8c2547186877f6a47949bf01eed42a9deefe1e57746ccf25f030e6302a",
+        "scored_at": "2026-12-17T09:12:16.818145+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b6b893bd987ee05592fe",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/17/tencent-launches-hy-image-3-5-with-2k-image-generation-at-0-03-per-image/",
+      "key_points": [
+        "Tencent ra mắt Hy Image 3.5, tính 0,20 nhân dân tệ, tương đương 0,03 USD, cho mỗi ảnh 2K tạo qua API đám mây.",
+        "Mẫu này tạo ảnh từ văn bản hoặc ảnh có sẵn, nhận tối đa năm ảnh tham chiếu cùng lúc và giữ ngữ cảnh qua nhiều lượt chỉnh sửa.",
+        "Người dùng có thể chỉ vào một chi tiết cụ thể để chỉnh đúng phần đó; mẫu cũng tạo ảnh nền trong suốt và các bộ ảnh nhất quán về hình thức.",
+        "Tencent cho biết Hy Image 3.5 vượt bản xem trước hơn 30% trong thử nghiệm mù nội bộ; bài viết không nêu một phép đo độc lập cho kết quả này. Theo TechNode, mẫu đã có trên Yuanbao, WorkBuddy, một số công cụ sáng tạo của Tencent và TokenHub của Tencent Cloud."
+      ],
+      "same_event_coverage_ids": [
+        "22100a30c3c0831f48b9",
+        "f03ae542095d103cfbb5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tencent Hy Image 3.5 launch",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tencent ra mắt Hy Image 3.5, tính 0,20 nhân dân tệ cho mỗi ảnh 2K tạo qua API đám mây",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/17/tencent-launches-hy-image-3-5-with-2k-image-generation-at-0-03-per-image/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.65,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn who the model is for.",
+            "fix": "Add that Hy Image 3.5 is designed for AI agents and professional creative workflows (p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0117bae31a071117ee6a4e7a6cb400d2de734914696bbb328a5fc7a7ed4957eb",
+        "scored_at": "2026-12-17T09:08:51.819665+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9085647f104605eae5d7",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported stock rescue concerns Taiwan's broader equity market; AI stocks appear as a contributing factor.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/taiwanese-stocks-rise-on-stabilization-fund-hopes-tech-rally",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "86868b2266e32f83af43"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ff34e96946e795203ebb",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The source is a product landing page showing an AI model and dataset index, without a substantive release announcement or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://nostrface.co/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d7aa47e2bd46e2014fe8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c1f68a2b62604b17f651",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.27229",
+      "key_points": [
+        "Nhóm nghiên cứu báo cáo Cardea đạt tỷ lệ thành công 63,8% trên bảy nhiệm vụ khó của RoboTwin 2.0, bộ bài kiểm tra mô phỏng cho robot.",
+        "Theo nhóm tác giả, cách luôn dựa vào tương lai do mô hình tạo ra và cách không dùng nó đều không tốt nhất ở mọi nhiệm vụ. Cardea học mức dựa vào tương lai mô phỏng theo từng trạng thái và đặt mức đó trước mỗi nhóm hành động.",
+        "Trên bảy nhiệm vụ RoboTwin 2.0, tỷ lệ thành công 63,8% của Cardea cao hơn mức 59,7% của cách cố định tốt nhất và 61,3% của mức điều chỉnh cố định tốt nhất trong ba lựa chọn. Trong thử nghiệm trên một robot thật, tỷ lệ thành công của Cardea là 45%, so với 25,0% và 30,0% của hai cách cố định.",
+        "Kết quả của nhóm tác giả cho thấy trong các bài thử này, điều chỉnh mức dựa vào tương lai mô phỏng theo trạng thái có thể hiệu quả hơn việc giữ nguyên một mức cho mọi hành động."
+      ],
+      "same_event_coverage_ids": [
+        "7dcb55e36b4e960bd897"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cardea robot policy research",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cardea đạt tỷ lệ thành công 63,8% trên bảy nhiệm vụ RoboTwin 2.0, cao hơn các cách dùng mô phỏng cố định",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.27229"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "bộ bài kiểm tra mô phỏng cho robot",
+            "explanation": "The source names RoboTwin 2.0 but never describes it as a simulation benchmark (outlet:p004). This description comes from outside the supplied text."
+          }
+        ],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The headline renders the 'imagined future' as 'mô phỏng'. Vietnamese readers commonly read that word as 'simulation', so 'các cách dùng mô phỏng cố định' suggests fixed simulation methods rather than fixed levels of reliance on a model-imagined future.",
+            "fix": "Render it as 'tương lai tưởng tượng / do mô hình tạo ra', and describe the baselines as policies with a fixed level of reliance on that future (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn how Cardea works. The gate scales the attention from action tokens to the imagined future without changing the future itself, and a lightweight gate policy learned from task success sits on top of the frozen model.",
+            "fix": "Add one sentence on the imagination gate and the lightweight gate policy trained on top of the frozen model (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text calls RoboTwin 2.0 a simulation benchmark, which the source does not state.",
+            "fix": "Drop 'bộ bài kiểm tra mô phỏng cho robot', or just call it a benchmark/test set named in the source (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text leaves out two points the source makes: the learned gates show how reliance on the imagined future changes as the state evolves, and code and models will be released.",
+            "fix": "Add that the learned gates show how reliance shifts during a task, and that the authors say code and models will be released (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The text never says the work builds on joint video-action (world action) models, which generate an imagined future with each action chunk.",
+            "fix": "Briefly introduce world action models, which generate an imagined future that their actions attend to, as the setting (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "210e16e2191fe9997279b23f5f18ca31c2e272745752a233ca8fea0a1cd6ae46",
+        "scored_at": "2026-12-17T09:08:51.819745+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "62b2fa7746eede6eaf94",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.26249",
+      "key_points": [
+        "Nhóm nghiên cứu giới thiệu Lorikeet, mô hình hợp nhất 13 tác vụ chụp, phân tích và chỉnh sửa ảnh toàn cảnh. Nhóm báo cáo kết quả cạnh tranh với các mô hình chuyên biệt trên bộ kiểm tra tự xây dựng và các bộ bài kiểm tra công khai.",
+        "Theo nhóm tác giả, quy trình hiện có thường phải ghép ảnh toàn cảnh trước, rồi chuyển ảnh sang các mô hình riêng cho những tác vụ tiếp theo. Mỗi mô hình đó lại phải xử lý đặc điểm của ảnh toàn cảnh, như hình ảnh nối liền theo chiều ngang và biến dạng hình học.",
+        "Lorikeet nhận trực tiếp hai ảnh mắt cá chưa ghép từ camera hoặc một ảnh ERP, tức ảnh toàn cảnh đã trải phẳng; cả hai dạng dùng chung một hệ thống cho các tác vụ. Các tác vụ gồm ghép ảnh, hiểu nội dung ảnh và chỉnh sửa, thay vì cần một phần xử lý riêng cho đầu ra của từng tác vụ.",
+        "Kết quả trên bộ kiểm tra tự xây dựng và các bộ bài kiểm tra công khai cho thấy một mô hình chung có thể đạt hiệu năng cạnh tranh với mô hình chuyên biệt, theo nhóm tác giả."
+      ],
+      "same_event_coverage_ids": [
+        "6aed77e79d60a521ea20"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Lorikeet panoramic multimodal model research",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Lorikeet hợp nhất 13 tác vụ ảnh toàn cảnh; kết quả kiểm tra cạnh tranh với mô hình chuyên biệt",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.26249"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that the authors plan to release the code, model and dataset, or that they built a panoramic multi-task dataset for joint training.",
+            "fix": "Add that the team built a multi-task panoramic dataset for joint training and says it will release the code, model and dataset (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text omits the authors' claim that Lorikeet is the first multimodal model to unify 13 panoramic tasks.",
+            "fix": "State, attributed to the authors, that it is the first multimodal model in the panoramic field to unify 13 tasks (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "Language tasks are missing. The source says the model also handles panoramic language tasks through view-consistent text generation across spherical orientations.",
+            "fix": "Mention that the model also produces text consistent across viewing directions for panoramic language tasks, and handles vision tasks through prompt-guided generation on an ERP canvas (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The text leaves out the second limitation the source gives: existing multi-task panoramic models still require stitched ERP input and cover only a limited range of tasks.",
+            "fix": "Add that earlier multi-task panoramic models depend on stitched ERP input, keep stitching as a separate step and cover few task types (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f281ae98fc425cd7fa4406dfb8d5a48777b4eea6e106e2c07b76e23e93ba5397",
+        "scored_at": "2026-12-17T09:08:51.819830+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
