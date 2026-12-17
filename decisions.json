@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T03:16:17.087669+00:00",
-  "input_generated_at": "2026-12-17T02:47:07Z",
+  "generated_at": "2026-12-17T05:12:09.847843+00:00",
+  "input_generated_at": "2026-12-17T04:46:44Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -271776,10 +271776,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/16/2026/ai-cash-crunch-intensifies-as-anthropic-openai-seek-new-funds",
       "key_points": [
-        "Theo Bloomberg được Semafor dẫn lại, Anthropic đang tìm cách huy động khoảng 17 tỷ USD để mua chip Nvidia.",
-        "Khoản vốn Anthropic tìm kiếm dùng để mua chip Nvidia; Bloomberg cho biết hãng đang đàm phán với các bên cho vay.",
-        "Semafor cho biết OpenAI chịu áp lực chứng minh khả năng tăng trưởng đủ nhanh để đáp ứng các hợp đồng điện toán trị giá khoảng 750 tỷ USD; phía Anthropic, Bloomberg nói Apollo, Blackstone và Goldman Sachs đang bàn việc thu xếp thương vụ chip.",
-        "Semafor xem cuộc đàm phán của Anthropic là phép thử mới nhất đối với mức sẵn lòng tiếp tục cấp vốn của các bên cho vay lớn khi việc mở rộng hạ tầng AI ngày càng rủi ro. Nhà báo Derek Thompson cho rằng chi phí AI giảm với khách hàng nhưng tăng với bên xây dựng hiện chưa dung hòa được với định giá cổ phiếu AI đang đi lên."
+        "Theo Bloomberg được Semafor dẫn lại, Anthropic đang tìm cách huy động khoảng 17 tỷ USD để mua chip Nvidia. Bloomberg cho biết đây là thương vụ đầu tiên kiểu này trong khuôn khổ quan hệ đối tác trị giá 500 tỷ USD mà Nvidia công bố đầu năm nay.",
+        "Khoản vốn Anthropic tìm kiếm dành cho việc mua chip Nvidia; Semafor xem cuộc đàm phán là phép thử mức sẵn lòng tiếp tục cấp vốn của các bên cho vay lớn khi việc mở rộng hạ tầng AI ngày càng rủi ro.",
+        "Semafor cho biết OpenAI chịu sức ép chứng minh khả năng tăng trưởng đủ nhanh để đáp ứng các hợp đồng điện toán trị giá khoảng 750 tỷ USD.",
+        "Nhà báo Derek Thompson, được Semafor trích dẫn, cho rằng hiện chưa thể dung hòa việc AI rẻ hơn với khách hàng nhưng tốn kém hơn với bên phát triển với đà tăng định giá cổ phiếu AI."
       ],
       "same_event_coverage_ids": [
         "1c7ff21b216d6fd6a13a",
@@ -271796,7 +271796,7 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bloomberg: Anthropic tìm khoảng 17 tỷ USD mua chip Nvidia, OpenAI được cho là gặp khó khi huy động vốn",
+      "editorial_headline_vi": "Anthropic tìm khoảng 17 tỷ USD mua chip Nvidia; OpenAI được cho là gặp khó khi tìm vốn từ ngân hàng Mỹ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -271815,29 +271815,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.45,
+        "value": 8.4,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 10,
-          "notable": 7,
+          "notable": 8,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader is not told that this is the first deal out of the $500 billion partnership Nvidia announced earlier this year. That context shows how big the financing is.",
-            "fix": "Add that the deal would be the first such financing under Nvidia's $500 billion partnership (coverage1:p002)."
+            "question": "what",
+            "problem": "The reader is not told that Anthropic is raising the money through talks with lenders, or that Apollo, Blackstone and Goldman Sachs are discussing arranging the deal.",
+            "fix": "Say that Anthropic is in talks with lenders and that Apollo, Blackstone and Goldman Sachs are in discussions to arrange the chip deal (coverage1:p002)."
           },
           {
             "question": "meaning",
-            "problem": "OpenAI's resistance from US banks appears only in the headline. Its lackluster fourth-quarter revenue is not mentioned, so the body undersells the contrast with OpenAI.",
-            "fix": "In the body, say that OpenAI reportedly faces resistance from US banks in raising more funding and that new reporting showed lackluster fourth-quarter revenue (outlet:p002)."
-          },
-          {
-            "question": "what",
-            "problem": "Paragraph 2 repeats paragraph 1 (the purchase of Nvidia chips) and uses up room the missing context needs.",
-            "fix": "Merge paragraphs 1 and 2, and use the space for the $500 billion partnership context (coverage1:p002)."
+            "problem": "The body never explains the headline's claim that OpenAI is struggling to raise money from US banks, and it leaves out the recent reporting on OpenAI's weak fourth-quarter revenue.",
+            "fix": "Add that OpenAI reportedly faces resistance from US banks in its push for more funding, days after reporting showed lackluster fourth-quarter revenue (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -271845,8 +271840,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "4d6bd9c4216a80918092fa2043751fcf11734b70867eee61dbe840f5c574b862",
-        "scored_at": "2026-12-17T03:16:17.072860+00:00"
+        "prose_sha256": "b7611a659fc5cacfed00abf2a34021c67e06661d77138b73196aba25f5806201",
+        "scored_at": "2026-12-17T05:12:09.835644+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -272528,6 +272523,206 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "48af3eaa6a801913c254",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation",
+      "key_points": [
+        "Databricks huy động 4 tỷ USD ở mức định giá 236 tỷ USD, đồng thời báo cáo doanh thu quy đổi theo năm đã vượt 8 tỷ USD. Công ty cho biết doanh thu quý ba tăng hơn 70% so với cùng kỳ năm trước; vòng gọi vốn do TPG dẫn đầu, cùng Clearlake, JP Morgan Asset Management và T Rowe Price đồng dẫn dắt.",
+        "Databricks cho rằng doanh nghiệp cần một lớp ngữ cảnh chung để chuyển từ chatbot hỗ trợ từng nhân viên sang các tác nhân AI có thể thực hiện công việc. Công ty nói Unity Ontology sẽ giúp các tác nhân AI cùng hiểu dữ liệu, quy trình và con người trong tổ chức, đồng thời dùng chung ngữ cảnh đó giữa nhiều mô hình và nền tảng.",
+        "Databricks sẽ đầu tư vốn mới vào Genie, tác nhân AI xử lý công việc doanh nghiệp, và Unity Ontology, lớp kết nối dữ liệu cùng quy trình kinh doanh với các tác nhân đó. Bài viết nêu ví dụ tác nhân AI có thể lập dự báo hoặc nhận diện nguy cơ mất khách hàng dựa trên dữ liệu nội bộ và quy trình phê duyệt của tổ chức.",
+        "Databricks đang mở mã nguồn Unity Ontology trong Unity Catalog OSS; theo bài viết, khách hàng có thể kiểm tra, vận hành và mở rộng công nghệ mà không bị buộc vào một nhà cung cấp."
+      ],
+      "same_event_coverage_ids": [
+        "56afc2f06b11d1aa5aca"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Databricks funding and AI investment",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Databricks huy động 4 tỷ USD ở mức định giá 236 tỷ USD, báo cáo doanh thu quy đổi vượt 8 tỷ USD",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.25,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Genie is described only as an AI agent for enterprise work. The reader misses that it is always on, works in the background, handles long-running tasks and comes to employees when it needs a decision.",
+            "fix": "Describe Genie as an always-on background agent that handles long-running tasks and asks employees for decisions when needed (outlet:p017)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The CEO's view is missing: business data and processes are a company's most valuable IP, and Unity Ontology gives AI full context without 'turning over the keys to the castle'.",
+            "fix": "Add an attributed paraphrase of Ali Ghodsi's quote (outlet:p012-p013)."
+          },
+          {
+            "question": "notable",
+            "problem": "The example says agents forecast and detect churn risk, but not that they then act on the results.",
+            "fix": "Add that agents can take action based on internal data and approval processes (outlet:p016)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "990f55ca4c6681489d6ee46e61ab002c3d5d80cb4c9dd79955ce4ced499ba2c8",
+        "scored_at": "2026-12-17T05:06:48.290660+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8c3f5e0ff56d0edef52f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.26079",
+      "key_points": [
+        "Toy Challenge contains 107 interactive tasks derived from children's toys.",
+        "The researchers evaluated 10 frontier models across 22 reasoning configurations."
+      ],
+      "same_event_coverage_ids": [
+        "4b39beedb4d5f6416c27"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Toy Challenge visual-agent benchmark",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "851eb151a1f5b0ee49eb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.25838",
+      "key_points": [
+        "The paper models developers concealing training compute, manipulating risk evaluations, or doing both.",
+        "The authors derive conditions for deterring non-compliance and find that capped fines can limit deterrence."
+      ],
+      "same_event_coverage_ids": [
+        "754b608483d582f8462e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Risk-weighted compute permit enforcement",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "68b386b7e11d65ec91f5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.26190",
+      "key_points": [
+        "VideoFoundry is proposed as a system that automates video collection and annotation for a target benchmark.",
+        "Its collector refines YouTube search queries using verifier feedback."
+      ],
+      "same_event_coverage_ids": [
+        "617decbb29bad8af34b4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "VideoFoundry data engine",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "247e7d2b3f47be072840",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.25663",
+      "key_points": [
+        "NavRSI is proposed as a closed-loop framework for optimizing multiple agent harness objectives.",
+        "The framework uses an evolving Pareto frontier to guide its search."
+      ],
+      "same_event_coverage_ids": [
+        "cf4bb6ea4ab61a3259f1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "NavRSI agent harness optimization framework",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
