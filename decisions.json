@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T17:17:37.371129+00:00",
-  "input_generated_at": "2026-12-18T16:47:17Z",
+  "generated_at": "2026-12-18T19:19:48.726655+00:00",
+  "input_generated_at": "2026-12-18T18:47:14Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -285265,10 +285265,10 @@
       "use_original_title": false,
       "source_url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
       "key_points": [
-        "GitHub mở bản xem trước công khai tính năng AI Scan cảnh báo một số cách dùng mật mã yếu và mật mã truyền thống trong kho mã, để người dùng xem xét khi chuyển sang mật mã hậu lượng tử.",
-        "GitHub giải thích rằng tìm tên thuật toán chỉ cho biết nó xuất hiện ở đâu, chứ không cho biết nó đang bảo vệ kết nối, xác minh chữ ký hay phục vụ một bài kiểm thử.",
-        "Cảnh báo được bật mặc định trên GitHub.com cho kho mã đã dùng AI Scan; mỗi cảnh báo trỏ tới đoạn mã hoặc cấu hình liên quan, giải thích lý do và gợi ý điều cần kiểm tra. Mật mã truyền thống có thể cần xem xét cho quá trình chuyển đổi dù hiện chưa bị coi là yếu.",
-        "Theo GitHub, các cảnh báo giúp ưu tiên việc sửa lỗi và chuyển đổi, nhưng chỉ là điểm khởi đầu, không phải bản kiểm kê mật mã đầy đủ hay đánh giá tuân thủ."
+        "GitHub bổ sung vào AI Scan cảnh báo về một số cách dùng mật mã yếu và mật mã truyền thống cần xem xét khi chuyển sang mật mã hậu lượng tử.",
+        "Theo GitHub, tìm kiếm tên thuật toán chỉ cho thấy nó xuất hiện ở đâu trong các kho mã, chứ không cho biết nó dùng để bảo vệ kết nối, xác minh chữ ký hay chạy thử nghiệm.",
+        "Các cảnh báo đang ở giai đoạn xem trước công khai trên GitHub.com và được bật mặc định cho kho mã dùng AI Scan. AI Scan có trên kho mã công khai và một số kho mã của tổ chức có GitHub Code Security hoặc GitHub Advanced Security, nhưng chưa có trên GitHub Enterprise Server.",
+        "Cảnh báo chỉ đến mã hoặc cấu hình liên quan để người dùng ưu tiên sửa lỗi và chuẩn bị chuyển đổi; GitHub lưu ý đây là điểm khởi đầu, chưa phải bản kiểm kê mật mã đầy đủ hay đánh giá tuân thủ."
       ],
       "same_event_coverage_ids": [
         "569f7a4613cb6f343f38"
@@ -285282,7 +285282,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "GitHub thử nghiệm cảnh báo AI Scan về mật mã yếu và mật mã truyền thống cần xem xét khi chuyển đổi hậu lượng tử",
+      "editorial_headline_vi": "GitHub thử nghiệm cảnh báo AI Scan về một số cách dùng mật mã yếu và mật mã cần xem xét khi chuyển sang hậu lượng tử",
       "summary_sources": [
         {
           "id": "outlet",
@@ -285293,36 +285293,7 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": {
-        "version": "cham-4-cau-1",
-        "value": 8.75,
-        "answers": {
-          "what": 9,
-          "why": 10,
-          "notable": 7,
-          "meaning": 10
-        },
-        "hard_errors": [],
-        "findings": [
-          {
-            "question": "notable",
-            "problem": "The reader doesn't learn who can use the feature or what it costs.",
-            "fix": "Add that AI Scan covers public repos and private or internal org repos with GitHub Code Security or Advanced Security, is not on GitHub Enterprise Server, needs no Copilot license, and that each scan uses Code Security AI credits and Actions minutes (outlet:p008)."
-          },
-          {
-            "question": "what",
-            "problem": "Paragraph 1 ties both categories to the post-quantum migration. The source says weak crypto may need replacing or more secure configuration, and only classical crypto is reviewed for the PQC move.",
-            "fix": "Separate the two: weak cryptography to replace or configure more securely, and classical cryptography to review when planning the PQC migration (outlet:p005-p006)."
-          }
-        ],
-        "writer_boats": [
-          "codex"
-        ],
-        "scorer_boat": "claude",
-        "scorer_provider": "claude-code",
-        "prose_sha256": "b757c00359aaa89e44736d64cee27eed074380ae8f49386b13c1a0772658410e",
-        "scored_at": "2026-12-18T17:15:17.825764+00:00"
-      },
+      "score": null,
       "writer_models": [
         "gpt-6-sol"
       ]
@@ -285677,10 +285648,10 @@
       "use_original_title": true,
       "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "key_points": [
-        "Google giới thiệu Gemini Helium, mô hình mà hãng nói phù hợp với khối lượng công việc lớn, tác vụ hằng ngày phức tạp và các tác nhân AI làm việc song song (chương trình AI thực hiện phần việc được giao). Helium đang được triển khai trong Gemini API, Google AI Studio, Google Antigravity, ứng dụng Gemini và một số dịch vụ khác của Google.",
-        "Helium được thiết kế cho quy trình dùng công cụ thường xuyên, gồm những tác vụ có thể chậm hoặc tốn kém khi chạy trên mô hình lớn hơn.",
-        "Theo Google, ở mức suy luận mặc định, Helium đạt điểm trí tuệ cao nhất của Gemini Hydrogen nhưng dùng ít hơn 40% token đầu ra. Trong thử nghiệm lập trình trực tiếp nội bộ của hãng, chi phí ước tính ở mức suy luận medium giảm 20% đến 30%, còn một lượt lập trình ở mức xhigh có thể hoàn tất nhanh gấp đôi.",
-        "Tốc độ và chi phí của Helium được cải thiện trong phép đo Agent Arena Index: so với Hydrogen ở mức xhigh, mô hình hoàn thành tác vụ với thời gian trung vị ít hơn 43% và chi phí trung vị mỗi tác vụ thấp hơn 17%. Trên Artificial Analysis Intelligence Index v5.1 ở mức xhigh, Helium đạt 55 điểm nhưng vẫn đứng sau các mô hình lớn hơn."
+        "Google giới thiệu Gemini Helium và cho biết mô hình có hiệu năng cao hơn, độ trễ và chi phí thấp hơn Gemini Hydrogen. Theo hãng, ở mức suy luận mặc định, Helium đạt điểm trí tuệ cao nhất của Hydrogen trong khi dùng ít hơn 40% token đầu ra; mô hình đang được triển khai qua Gemini API, Google AI Studio, Google Antigravity và ứng dụng Gemini.",
+        "Bài giới thiệu cho biết Helium được thiết kế cho các quy trình gọi công cụ thường xuyên, vốn có thể quá chậm hoặc tốn kém nếu chạy trên một mô hình lớn hơn.",
+        "Giá Helium là 1,50 USD cho một triệu token đầu vào và 7,50 USD cho một triệu token đầu ra, với cửa sổ ngữ cảnh một triệu token.",
+        "Google cũng chọn Helium làm mô hình mặc định cho Gemini agent mới, công cụ giao việc cho AI thực hiện qua nhiều bước mà hãng cho biết đã ra mắt đầu tuần đó."
       ],
       "same_event_coverage_ids": [
         "209a5b54420dc5b46708",
@@ -285696,7 +285667,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google ra mắt Gemini Helium; hãng nói mô hình dùng ít hơn 40% token đầu ra ở mức suy luận mặc định",
+      "editorial_headline_vi": "Google ra mắt Gemini Helium, nói mô hình nhanh và rẻ hơn Hydrogen, dẫn đầu nhóm cùng hạng trên một thước đo AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -285709,51 +285680,7 @@
         "partial_source"
       ],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": {
-        "version": "cham-4-cau-1",
-        "value": 8.1,
-        "answers": {
-          "what": 8,
-          "why": 10,
-          "notable": 8,
-          "meaning": 6
-        },
-        "hard_errors": [],
-        "findings": [
-          {
-            "question": "meaning",
-            "problem": "The AA Index sentence frames Helium as trailing ('nhưng vẫn đứng sau các mô hình lớn hơn') and omits that it leads its class and rose from Hydrogen's 50.",
-            "fix": "Say it leads its class with 55, up from 50 for Hydrogen, and is behind only larger frontier models (outlet:p005)."
-          },
-          {
-            "question": "notable",
-            "problem": "The price and the context window are missing, though they are the specifics a developer reader would act on.",
-            "fix": "Add $1.50 per million input tokens, $7.50 per million output tokens and the 1 million-token context window (outlet:p006)."
-          },
-          {
-            "question": "what",
-            "problem": "The core claim that Helium outperforms Hydrogen with lower latency and cost is never stated plainly, and the headline's 40% figure has no comparator.",
-            "fix": "State that compared with Gemini Hydrogen it performs better at lower latency and cost, and that the 40% saving comes while matching Hydrogen's top intelligence score (outlet:p003)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The Agent Arena result leaves out that Helium matches larger competing models for about half the median cost.",
-            "fix": "Add that it matches larger competing models at roughly half the median cost ($1.25 vs $2.42 per task) and is the second-fastest model on the index (outlet:p024)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader is not told that Helium becomes the default model for the new Gemini agent.",
-            "fix": "Mention it is the default model for the Gemini agent launched earlier that week (outlet:p019)."
-          }
-        ],
-        "writer_boats": [
-          "codex"
-        ],
-        "scorer_boat": "claude",
-        "scorer_provider": "claude-code",
-        "prose_sha256": "74e4ede93112c3a88560f98451736c8dd79e647ba0039e7d406f076d13e10c7f",
-        "scored_at": "2026-12-18T17:08:01.889815+00:00"
-      },
+      "score": null,
       "writer_models": [
         "gpt-6-sol"
       ]
@@ -285911,10 +285838,10 @@
       "use_original_title": false,
       "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
       "key_points": [
-        "OpenAI giới thiệu GPT‑Live‑1.2, cho phép ChatGPT nghe, nói và xem video trực tiếp trong cùng cuộc trò chuyện. Theo OpenAI, đây là mô hình giọng nói mặc định cho người dùng Plus, Pro, Business và Enterprise; video trực tiếp và chia sẻ màn hình có trên iOS và Android.",
-        "OpenAI cho biết GPT‑Live‑1.2 mở rộng khả năng nghe và nói đồng thời của phiên bản trước sang video, để mô hình có thể nghe, nói và xem cùng lúc. Trong cuộc trò chuyện bằng giọng nói, mô hình xử lý liên tục lời nói và hình ảnh từ camera hoặc màn hình điện thoại được chia sẻ.",
-        "OpenAI nêu ví dụ người dùng hướng camera vào món đồ nội thất đang lắp để nhận hướng dẫn theo từng bước, hoặc dùng video để dịch biển báo khi đi nước ngoài. Người dùng cũng có thể chia sẻ màn hình điện thoại và trao đổi với ChatGPT về một biểu mẫu bảo hiểm ô tô hoặc cách sử dụng ứng dụng mới.",
-        "Theo OpenAI, video trực tiếp đem đến những cách hỏi đáp, nhận hướng dẫn và dịch chữ mà tương tác chỉ bằng giọng nói chưa hỗ trợ. Người dùng vẫn quyết định ChatGPT nhìn thấy gì: camera chỉ hoạt động khi họ bật video trực tiếp."
+        "OpenAI giới thiệu GPT‑Live‑1.2, cho phép ChatGPT nghe, nói và xem video trực tiếp cùng lúc. Mô hình này đã là giọng nói mặc định cho người dùng Plus, Pro, Business và Enterprise, với video trực tiếp và chia sẻ màn hình trên iOS, Android; người dùng Free và Go nhận GPT‑Live‑1.2 Quip làm mô hình giọng nói mặc định.",
+        "Theo OpenAI, trong cuộc trò chuyện bằng giọng nói, mô hình xử lý liên tục lời nói và hình ảnh từ camera hoặc màn hình điện thoại được chia sẻ, đồng thời quyết định lúc nào lên tiếng hoặc chuyển việc suy luận phức tạp sang mô hình khác của hãng.",
+        "OpenAI nêu ví dụ người dùng hướng camera vào đồ nội thất đang lắp để nhận hướng dẫn trực tiếp theo từng bước, hoặc dịch biển báo khi đi nước ngoài. Trong các benchmark (bài kiểm tra chuẩn) hãng đánh giá, OpenAI nói GPT‑Live‑1.2 đạt điểm cao hơn hoặc bằng mọi mô hình khác ở 4 trong 5 bài kiểm tra video và cao hơn mọi mô hình khác ở 4 trong 5 bài kiểm tra giọng nói.",
+        "Theo OpenAI, nhà phát triển cũng có thể dùng GPT‑Live‑1.2 với video trực tiếp trong API để xây dựng tác nhân AI (chương trình tương tác với người dùng) có thể nghe, nói và xem cùng lúc; tham số speech_eagerness cho phép điều chỉnh tốc độ phản hồi. Với người dùng ChatGPT, OpenAI nói camera chỉ hoạt động khi họ bật video trực tiếp."
       ],
       "same_event_coverage_ids": [
         "146f6074d2af8434c8b4",
@@ -285930,7 +285857,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI đưa video trực tiếp vào ChatGPT qua GPT‑Live‑1.2, triển khai trên iOS và Android",
+      "editorial_headline_vi": "OpenAI đưa GPT‑Live‑1.2 với video trực tiếp vào ChatGPT trên iOS, Android và mở cho nhà phát triển qua API",
       "summary_sources": [
         {
           "id": "outlet",
@@ -285945,34 +285872,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 9.4,
         "answers": {
-          "what": 8,
-          "why": 9,
-          "notable": 8,
-          "meaning": 7
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader is not told that developers can use GPT-Live-1.2 with full-duplex video in the OpenAI API.",
-            "fix": "Add that it is available in the OpenAI API for building voice agents that hear, speak and see, including the new speech_eagerness parameter (outlet:p005, outlet:p029, outlet:p030)."
+            "problem": "The reader does not learn that this release adds video to the existing full-duplex audio design. That is the core technical change.",
+            "fix": "Say that GPT-Live-1 could already listen and speak at the same time, and that 1.2 adds seeing (p007)."
           },
           {
-            "question": "what",
-            "problem": "Free and Go users would not know what they get.",
-            "fix": "Mention that GPT-Live-1.2 Quip becomes the default voice model for Free and Go users (outlet:p004)."
+            "question": "meaning",
+            "problem": "Complex reasoning is described as going to 'another model of the company'. The source says it goes to OpenAI's frontier models.",
+            "fix": "Say 'các mô hình tiên tiến nhất (frontier) của hãng' (p008)."
           },
           {
             "question": "notable",
-            "problem": "The evaluation results, which back the 'smartest' claim, are missing.",
-            "fix": "Add that OpenAI says it scored higher than or tied every evaluated model on 4 of 5 video benchmarks, and higher on 4 of 5 voice benchmarks (outlet:p012, outlet:p013)."
+            "problem": "The new voices and language coverage are missing.",
+            "fix": "Mention the 15 new voices in ChatGPT, for 41 voices across 11 languages, and 40 voices in the API (p004, p005)."
           },
           {
-            "question": "what",
-            "problem": "The reader does not learn that the model can hand harder reasoning to OpenAI's frontier models while it watches and talks.",
-            "fix": "Note that it decides when to speak or delegate complex reasoning to frontier models (outlet:p008)."
+            "question": "meaning",
+            "problem": "The safety measures for video are left out.",
+            "fix": "Briefly note the video-specific safety training, and that GPT-Live-1.2 beat Advanced Voice Mode on OpenAI's video safety evaluations (p035, p038)."
           }
         ],
         "writer_boats": [
@@ -285980,8 +285907,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ff084d5bf28c59751de3304de662dba9d2c46d73d63b98d3f9081b5961465c9b",
-        "scored_at": "2026-12-18T17:08:01.889880+00:00"
+        "prose_sha256": "cc80af1bf4055b66066cc60ad61c1226f269e29ef0181386da6eb778924eef2c",
+        "scored_at": "2026-12-18T19:19:48.707573+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -286136,10 +286063,10 @@
       "use_original_title": true,
       "source_url": "https://en.yna.co.kr/view/AEN20261217006751320",
       "key_points": [
-        "KOSPI, chỉ số chứng khoán chính của Hàn Quốc, đóng cửa ở 5.153,66 điểm, tăng 2,26% khi cổ phiếu các hãng chip đi lên. Nhà đầu tư tổ chức mua ròng 837,4 tỷ won, còn nhà đầu tư nước ngoài và cá nhân bán ròng tổng cộng 859 tỷ won.",
-        "Nhà phân tích Lee Kyoung-min của Daishin Securities cho rằng tin tích cực về AI và chất bán dẫn đã cải thiện tâm lý nhà đầu tư. Yonhap ghi nhận các chỉ số lớn tại Phố Wall tăng mạnh sau khi Apple nói sẽ chi 8,5 tỷ USD mua chip sản xuất tại Mỹ từ Micron Technologies; cuộc gặp giữa lãnh đạo Mỹ và Trung Quốc cũng thúc đẩy tâm lý thị trường.",
-        "Samsung Electronics tăng 2,87% lên 179.000 won, còn SK hynix tăng 4,08% lên 1.224.000 won. Diễn biến không đồng đều: cổ phiếu quốc phòng Hanwha Aerospace giảm 3,21% xuống 634.000 won và LIG Defense & Aerospace giảm 1,75% xuống 393.000 won.",
-        "Theo Lee Kyoung-min, tin về AI và chip đã nâng tâm lý thị trường, nhưng đà tăng của KOSPI bị giới hạn khi nhà đầu tư chờ báo cáo kết quả kinh doanh của Micron."
+        "Chỉ số chứng khoán chính của Hàn Quốc KOSPI tăng 2,26%, đóng cửa ở 5.153,66 điểm khi cổ phiếu các hãng chip đi lên. Trên sàn Seoul, số mã tăng vượt số mã giảm, với 574 mã so với 286 mã.",
+        "Nhà phân tích Lee Kyoung-min của Daishin Securities cho rằng tin tích cực về AI và bán dẫn đã cải thiện tâm lý nhà đầu tư. Yonhap ghi nhận Apple nói sẽ chi 8,5 tỷ USD mua chip Mỹ từ Micron Technologies, còn Anthropic được truyền thông nước ngoài đưa tin đang đàm phán khoản tài trợ 17 tỷ USD để mua chip Nvidia; theo Bộ Ngoại giao Trung Quốc, lãnh đạo Mỹ và Trung Quốc cũng nhất trí hợp tác về bán dẫn.",
+        "Samsung Electronics tăng 2,87% và SK hynix tăng 4,08%; trong nhóm IT được Yonhap liên hệ với các vụ lộ dữ liệu tại doanh nghiệp địa phương, Samsung SDS tăng 6,97% và LG CNS tăng 6,72%. Phần lớn cổ phiếu vốn hóa lớn tăng, nhưng nhóm quốc phòng đi xuống, trong đó Hanwha Aerospace giảm 3,21% và LIG Defense & Aerospace giảm 1,75%.",
+        "Theo Lee Kyoung-min, tin AI và bán dẫn nâng tâm lý thị trường, nhưng đà tăng của KOSPI bị giới hạn khi nhà đầu tư chờ báo cáo kết quả kinh doanh của Micron."
       ],
       "same_event_coverage_ids": [
         "16894e3ae0aacd90402f",
@@ -286159,7 +286086,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "KOSPI tăng 2,26% nhờ cổ phiếu chip, song nhà đầu tư vẫn chờ kết quả kinh doanh của Micron",
+      "editorial_headline_vi": "KOSPI tăng 2,26% nhờ đà lên của cổ phiếu chip và tin AI, dù nhà đầu tư vẫn chờ kết quả Micron",
       "summary_sources": [
         {
           "id": "outlet",
@@ -286172,34 +286099,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.35,
+        "value": 9.15,
         "answers": {
           "what": 9,
-          "why": 8,
-          "notable": 7,
+          "why": 9,
+          "notable": 9,
           "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "Calling the session 'Diễn biến không đồng đều' (uneven) understates a broad rally. Most heavyweights rose and winners outnumbered losers 574 to 286.",
-            "fix": "Say that most large-cap stocks rose and only defense shares fell (outlet:p004, outlet:p011, outlet:p015)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader misses the session's biggest movers: IT shares that jumped on cybersecurity breaches.",
-            "fix": "Add that Samsung SDS rose 6.97% and LG CNS rose 6.72% after continued security breaches, including at two banks (outlet:p013, outlet:p014)."
-          },
-          {
             "question": "why",
-            "problem": "Two drivers the source names are missing: the Anthropic chip-financing report and the content of the US–China meeting.",
-            "fix": "Add that Anthropic is reportedly in talks for $17B in financing to buy Nvidia chips. Add that Trump and Xi agreed to cooperate in semiconductors, according to China's foreign ministry (outlet:p007, outlet:p009)."
+            "problem": "The reader does not learn that the Apple-Micron news first lifted Wall Street overnight, and that this rally carried over to Seoul.",
+            "fix": "Add that the main US indexes closed sharply higher overnight after Apple's announcement (p006)."
           },
           {
-            "question": "what",
-            "problem": "The analyst's point is repeated in paragraphs 2 and 4, and the won's gain is left out.",
-            "fix": "Merge the repeated quote and add that the won rose 5.2 won to 1,344.8 per dollar (outlet:p016)."
+            "question": "notable",
+            "problem": "The won's rise and the investor flows are missing.",
+            "fix": "Add that the won was at 1,344.8 per dollar, up 5.2 won, and that institutions were net buyers of 837.4 billion won while foreign and retail investors were net sellers (p005, p016)."
           }
         ],
         "writer_boats": [
@@ -286207,12 +286124,975 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "977932bfbf5867cd69e8832d40c5617cc43bc8e9d816816cff43bae2ab7981a6",
-        "scored_at": "2026-12-18T17:08:01.889955+00:00"
+        "prose_sha256": "b0aef8618b38dfb79a4d5e120ff8843bd2702bc131aa3a795cfb506c8b21aae5",
+        "scored_at": "2026-12-18T19:19:48.707663+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "66fb6d5229406270ac69",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "key_points": [
+        "Amazon công bố tính năng đặt mục tiêu hiệu năng bằng con số cho gợi ý triển khai mô hình trên SageMaker AI: người dùng có thể nêu ngưỡng độ trễ, thông lượng hoặc chi phí cần đạt. Dịch vụ đo từng cấu hình trên GPU, báo mục tiêu có đạt hay không và xếp các cấu hình đạt yêu cầu theo chi phí.",
+        "Theo Amazon, cách gợi ý trước đây chỉ tối ưu theo hướng rẻ nhất, nhanh nhất hoặc thông lượng cao nhất, nên không chỉ ra cấu hình rẻ nhất vẫn đáp ứng một ngưỡng cụ thể.",
+        "Trong ví dụ của Amazon, cấu hình dùng sáu GPU đáp ứng 48 yêu cầu đồng thời trong ngưỡng độ trễ p90 là 8,5 giây; hệ thống gợi ý ba máy ml.g7e.12xlarge với chi phí khoảng 31 USD mỗi giờ theo giá On-Demand. Với cùng mức tải và ngưỡng độ trễ đó, ngân sách hai GPU không đáp ứng yêu cầu vì một bản sao mô hình không xử lý đủ nhanh 48 yêu cầu đồng thời.",
+        "Theo Amazon, kết quả đo chỉ tương ứng với môi trường vận hành khi lưu lượng thực tế giống lưu lượng đem thử và cách phân phối yêu cầu đúng như cấu hình được gợi ý. Chi phí được tính theo giá On-Demand công khai của AWS, nên là ước tính chứ không phải hóa đơn thực tế."
+      ],
+      "same_event_coverage_ids": [
+        "d35c19b8a9f546b9f63b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Amazon SageMaker AI numeric performance targets",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Amazon thêm mục tiêu hiệu năng bằng con số cho SageMaker AI; kết quả dựa trên bài thử lưu lượng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "amazon",
+          "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told what happens when no configuration meets the target, which is a key part of how the feature works.",
+            "fix": "Add that when nothing meets the target, SageMaker shows the closest options and how far each fell short, and it does not exceed the GPU budget to meet the target (p003, p056)."
+          },
+          {
+            "question": "notable",
+            "problem": "The contrast that shows why the feature matters is missing: optimizing for lowest cost misses the SLO, and optimizing for lowest latency costs about four times the needed option.",
+            "fix": "Mention the comparison in p004 for the 120B-parameter model at 48 concurrent requests."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3b663277829e25d349503b7f66bfa9fac94848fcd5a061774173a681f177aebf",
+        "scored_at": "2026-12-18T19:12:21.506483+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "70a519cc995f4fd5ca80",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The post primarily explains how to inspect and manage agent costs with AWS tools.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "baa00401c8fdb97359bf"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e9a91c137ec8739227da",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "85449352e5a37b846aed"
+      ],
+      "split_coverage_ids": [],
+      "subject": "US retailers remove AI chatbot toys",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "adb90798a2f118a2d5b4",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The interview centers on Salesforce’s defense acquisition; AI appears only as a passing aspect of the deal.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-18/salesforce-s-million-dollar-defense-bet-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "925dec4fbf1c37bd60ae"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fd80cdf93e00ee54f3df",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/nist-looks-help-forensic-examiners-distinguish-deepfakes-real-evidence/417889/",
+      "key_points": [
+        "NIST công bố lời mời cung cấp thông tin từ các giám định viên về cách họ nhận diện deepfake, tức hình ảnh, video hoặc âm thanh giả tạo bằng AI trong bằng chứng. Cơ quan này muốn hiểu những khó khăn mà loại bằng chứng đó đặt ra cho công tác giám định.",
+        "NIST cũng muốn biết những giới hạn của quy trình phát hiện hiện nay.",
+        "NIST hỏi giám định viên đã gặp những loại bằng chứng deepfake nào, tổ chức của họ xử lý chúng thường xuyên ra sao trong năm qua, và dùng quy trình cùng công cụ gì khi phát hiện bằng chứng đáng ngờ.",
+        "NIST dự kiến dùng phản hồi để xây dựng khung đánh giá và một bộ công cụ thực hành, dự kiến công bố năm 2027, giúp giám định viên tự kiểm tra phương pháp phát hiện deepfake. Theo Sahithi Adari của NIST, bộ công cụ có thể giúp họ xem phương pháp của mình hoạt động tốt đến đâu và điều chỉnh khi cần."
+      ],
+      "same_event_coverage_ids": [
+        "bd4684565ad39b07e889"
+      ],
+      "split_coverage_ids": [],
+      "subject": "NIST Guardians of Forensic Evidence project",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Sahithi Adari"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "NIST hỏi giám định viên về deepfake để xây dựng khung đánh giá, dự kiến công bố năm 2027",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nextgov",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nist-looks-help-forensic-examiners-distinguish-deepfakes-real-evidence/417889/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.75,
+        "answers": {
+          "what": 8,
+          "why": 6,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The source's stated aim is missing: to build examiners' trust in deepfake analytic tools so they have confidence in their work in the courtroom.",
+            "fix": "Add the project's goal from p003, and optionally Adari's point that detection needs science underpinning it (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The response deadline and the project name are missing.",
+            "fix": "State that responses are due by Feb. 16, 2027 (p011) and that the effort is NIST's Guardians of Forensic Evidence project (p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "024ac5abf384d75589f4bdd36e1371920a70e0238cc046a7ea3a2ea9507a8017",
+        "scored_at": "2026-12-18T19:12:21.506676+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a7db192c641d066baa5f",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "podcast",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-18/what-to-expect-from-openai-s-voice-controlled-system-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1e5e8bced02f3b2967b2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8a3b5ce8bc0444fd4758",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/12/18/2026/kodiak-ai-launches-first-driverless-truck-with-ikea",
+      "key_points": [
+        "Kodiak AI cho biết một xe tải 18 bánh của hãng đang chở hàng cho Ikea tại Texas mà không có người trên xe.",
+        "Theo Semafor, xe Kodiak hiện chỉ chạy trên một tuyến đường cho một khách hàng.",
+        "Một số tài xế lo xe không người lái sẽ thay thế họ. Tháng 8, công đoàn Teamsters kiện cơ quan quản lý xe cơ giới California, cho rằng quy định của cơ quan này về xe tải tự lái gây nguy hiểm cho công chúng; Teamsters tại Illinois cũng kiến nghị nghị sĩ bang phản đối loại xe này.",
+        "Semafor nhận định việc làm của tài xế có lẽ vẫn an toàn trước mắt: một số ước tính cho rằng ngành vận tải thiếu tới 80.000 tài xế đường dài, còn xe Kodiak mới chạy một tuyến cho một khách hàng."
+      ],
+      "same_event_coverage_ids": [
+        "074efd4137a0118126f3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Kodiak AI driverless freight service for Ikea",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "region_locked:Texas",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Kodiak AI nói xe tải không người trên xe đang chở hàng cho Ikea tại Texas trên một tuyến",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/18/2026/kodiak-ai-launches-first-driverless-truck-with-ikea"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.65,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn that the source frames this as a major milestone for the autonomous-vehicle industry.",
+            "fix": "Add that Semafor calls this a major milestone for the self-driving vehicle industry (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3c96c76ed1b1610bdeef3865d5189d808dd3e844a9cff8540470359a5a034dc3",
+        "scored_at": "2026-12-18T19:16:34.801306+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ee759344effdc22e187f",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The opinion piece concerns US chip export politics without establishing AI as its main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/12/18/2026/lutnicks-way-of-working-isnt-long-for-this-world",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ec60c7fff67e7256f5ef"
+      ],
+      "split_coverage_ids": [
+        "bb7f001a390e091d60ed"
+      ]
+    },
+    {
+      "id": "8b0b59e7ca7e4855d8ac",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e6cef655fc71213e99fc"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "01e93580bc305207fd6e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "key_points": [
+        "NVIDIA ra Dynamo 1.8.0 với tùy chọn sidecar, tức container phụ chạy cạnh engine suy luận (phần mềm tạo câu trả lời), bên cạnh cách chạy chung tiến trình hiện có. NVIDIA cho biết hãng đã làm việc với các nhóm vLLM, SGLang và TensorRT-LLM để dùng giao diện gRPC công khai có phiên bản; engine có thể chạy nguyên bản trong container riêng.",
+        "Theo NVIDIA, ở cách chạy chung tiến trình, worker Python phải đi cùng các thay đổi của engine; khi nhiều luồng trả lời hoạt động, Python GIL chỉ cho một tác vụ chạy mã Python tại một thời điểm dù CPU còn lõi rảnh. Sidecar viết bằng Rust chuyển việc truyền token tới frontend của Dynamo sang các worker chạy trên nhiều lõi CPU, theo giải thích của hãng.",
+        "Trong AgentX, một bài đo hiệu năng trên NVIDIA GB200 NVL72, NVIDIA ghi nhận sidecar chuyển nhiều hơn 20% token so với Dynamo chạy chung tiến trình khi có nhiều yêu cầu đồng thời. Trong Kubernetes, sidecar đăng ký engine với Dynamo, chuyển yêu cầu qua giao diện gRPC của engine rồi đưa luồng token trở lại frontend của Dynamo.",
+        "Theo NVIDIA, nhóm vận hành có thể dùng lại ảnh container engine đã kiểm thử và nâng cấp Dynamo, engine độc lập, miễn giao diện gRPC cùng các khả năng cần thiết vẫn tương thích. Hãng cũng cho biết log và kiểm tra tình trạng riêng của worker Dynamo và engine giúp xác định thành phần gặp lỗi."
+      ],
+      "same_event_coverage_ids": [
+        "ea7721e877ed0f21f781"
+      ],
+      "split_coverage_ids": [],
+      "subject": "NVIDIA Dynamo 1.8.0",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "NVIDIA: sidecar Dynamo 1.8.0 chuyển nhiều hơn 20% token trong bài đo AgentX tải cao trên GB200 NVL72",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "nvidia",
+          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.65,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "'để dùng giao diện gRPC công khai' suggests NVIDIA only worked with the engine teams in order to use existing interfaces. The source says the collaboration got those teams to expose new public, semantically versioned gRPC interfaces.",
+            "fix": "Say that NVIDIA worked with the vLLM, SGLang and TensorRT-LLM teams so that their engines expose public, semantically versioned gRPC interfaces (outlet:p006)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn that the old in-process interface carried no backward-compatibility promise and that its classes change often.",
+            "fix": "Add that the engine classes the in-process worker relied on had no backward-compatibility guarantee and changed often (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0d8859dfa3f057da0d930e4e542d598a1cc452ec70be58dd329dc6019e7149e9",
+        "scored_at": "2026-12-18T19:16:34.801392+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ac559db927eedc16d213",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This Ask HN post is a casual discussion prompt, without substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50954030",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0ffb64f7487842faee80",
+        "752ba4b0fb1bd8456dcd"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "536ab1248283decb8eb5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "key_points": [
+        "OpenAI ra GPT-Live-1.2, mẫu AI hiểu video để người dùng hỏi ChatGPT về cảnh vật trước camera điện thoại. Mẫu này hiện là mặc định trong chế độ thoại của ChatGPT Plus, Pro, Business và Enterprise, với tính năng chia sẻ video và màn hình.",
+        "Người dùng có thể hướng camera vào vật trước mặt hoặc chia sẻ màn hình điện thoại để ChatGPT trả lời dựa trên hình ảnh được cung cấp.",
+        "OpenAI nêu ví dụ người dùng có thể hướng camera vào thực đơn để hỏi cách dịch, hoặc hỏi chức năng của một linh kiện trong thiết bị gia dụng.",
+        "TechCrunch nhận xét tính năng này đưa ChatGPT vào cạnh tranh với Gemini Live của Google. Theo TechCrunch, công nghệ ấy cũng có thể hữu ích cho thiết bị OpenAI sắp ra mắt nếu thiết bị có camera cung cấp hình ảnh làm ngữ cảnh."
+      ],
+      "same_event_coverage_ids": [
+        "146f6074d2af8434c8b4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ChatGPT live video chat and GPT-Live-1.2",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI ra GPT-Live-1.2, cho người dùng ChatGPT Plus, Pro, Business và Enterprise chia sẻ video",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.25,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn that a second model, GPT-Live-1.2-Quip, ships at the same time and becomes the voice-mode default for Free and Go users. A free user may think the upgrade does not reach them at all.",
+            "fix": "Add that the Quip variant is the voice-mode default for Free and Go users (outlet:p003, outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "Several concrete launch details are missing: 15 new voices across several languages and accents, API access for developers, and testing by Be My Eyes.",
+            "fix": "Add one sentence on the 15 new voices, developer API availability and Be My Eyes testing (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The stated improvements in intelligence, audio perception and instruction following are omitted.",
+            "fix": "Mention that OpenAI says the new models bring better intelligence, audio perception and instruction following (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "db9b384e75123e8f8241959e9c37b4147463280e0f3f6ebe4967c7f46e146fe3",
+        "scored_at": "2026-12-18T19:12:21.506839+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "88243b2551bd3a7bd598",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "key_points": [
+        "OpenAI giới thiệu Intelligent UI, hệ thống cho phép ChatGPT tạo giao diện riêng cho từng câu trả lời, bên cạnh cách trình bày bằng văn bản. Theo OpenAI, hệ thống gồm bộ biên dịch trên máy chủ, phần chạy chương trình trên thiết bị và các thành phần hiển thị phù hợp với từng nền tảng.",
+        "OpenAI cho biết định dạng văn bản hạn chế khả năng thể hiện của mô hình: ngay cả câu trả lời đúng cũng có lúc khó hiểu hoặc khó đưa vào sử dụng nếu chỉ có chữ. Công ty từng thử HTML, nhưng cách này tạo phản hồi chậm và có thể gây vấn đề hiệu năng trên điện thoại.",
+        "OpenAI nêu ví dụ thẻ thời tiết dựng sẵn hiển thị nhanh dự báo cho một nơi, nhưng không thể đặt dự báo hai thành phố cạnh nhau để dễ so sánh. Với Intelligent UI, OpenAI nói người dùng có thể tương tác khi câu trả lời còn truyền dần, vì mã cho một nút điều khiển có thể xuất hiện ngay trước nút đó.",
+        "OpenAI xem Intelligent UI là bước đầu hướng tới giao diện cho AGI, chứ chưa nói đó là giao diện đã hoàn thiện. Theo mô tả của công ty, thay đổi trước mắt là ChatGPT có thể trình bày từng câu trả lời bằng giao diện phù hợp với câu hỏi cụ thể."
+      ],
+      "same_event_coverage_ids": [
+        "d87dd7a179aee2d7d1f3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ChatGPT Intelligent UI architecture",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI xây Intelligent UI để ChatGPT tạo giao diện riêng cho từng câu trả lời và cho phép tương tác sớm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "openai",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.25,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns what the new response format is. OpenAI says it is MDX-like and built on existing standards (Markdown, JSX, JavaScript) that its models already know from pretraining, using its own component library.",
+            "fix": "Add that the format is MDX-like, combines Markdown, JSX and JavaScript with OpenAI's own component library, and was chosen because models already know these from pretraining (outlet:p035)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The forward-looking claim is thinner than the source. The source says that as models improve, they will discover more personal and effective ways to communicate than humans could design.",
+            "fix": "Add OpenAI's expectation that the interfaces will improve as models improve (outlet:p063)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader does not learn the scale OpenAI claims for the change.",
+            "fix": "Note that OpenAI calls these changes some of the largest updates to ChatGPT's response system since its launch (outlet:p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0e467c1dc390c3443a3675512446d66efd859f58364f3e72d4fc39e110de1228",
+        "scored_at": "2026-12-18T19:12:21.506878+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d83a856607b58afde171",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://openai.com/index/market-beyond-your-means",
+      "key_points": [
+        "OpenAI giới thiệu ChatGPT for Marketing, một plugin kết nối ChatGPT với công cụ marketing và tư liệu như nghiên cứu khách hàng, hướng dẫn thương hiệu, chiến dịch cũ. Theo công ty, plugin hỗ trợ nhóm lập kế hoạch, tạo nội dung và đo kết quả chiến dịch.",
+        "OpenAI nói họ muốn giúp nhóm marketing làm việc vượt giới hạn nguồn lực hiện có, khi người làm nghề thường phải thu hẹp ý tưởng trước cả lúc viết đề bài. Người dùng chỉ cho ChatGPT nơi lưu hướng dẫn, mẫu và nghiên cứu để plugin lấy ngữ cảnh liên quan trong những lần sử dụng sau.",
+        "Để bắt đầu, OpenAI hướng dẫn cài plugin, kết nối công cụ, tạo hồ sơ thương hiệu trong marketing Space rồi xem lại tư liệu ChatGPT tìm được trước khi lưu. Công ty nêu các ví dụ như tìm ảnh sản phẩm trên Dropbox, xem hướng dẫn giọng văn trong Notion hoặc so sánh dữ liệu tìm kiếm từ Ahrefs với khảo sát từ SurveyMonkey; khả năng truy cập tùy cấu hình và quyền của người dùng.",
+        "Theo OpenAI, plugin dùng tư liệu sẵn có để giúp nhóm lập kế hoạch, tạo nội dung và đo kết quả chiến dịch; công ty kỳ vọng nhóm có thể làm việc tham vọng hơn với nguồn lực hiện có."
+      ],
+      "same_event_coverage_ids": [
+        "b5908393db0153c54fe6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ChatGPT for Marketing plugin",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI giới thiệu ChatGPT for Marketing, kết nối công cụ và tư liệu thương hiệu để hỗ trợ chiến dịch",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "openai",
+          "url": "https://openai.com/index/market-beyond-your-means"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "\"làm việc vượt giới hạn nguồn lực hiện có\" says teams can work beyond the limits of their resources, which overstates the claim. The source says more ambitious work with the resources they have.",
+            "fix": "Rephrase as helping teams take on more ambitious work with their existing resources (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The stated benefit of consistent, on-brand output is missing.",
+            "fix": "Add that the plugin pulls the right context each time so the work stays consistent and on brand (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The partner tools are reduced to research and asset examples. The reader does not see that the plugins also cover campaign planning, design, video and audio, and channel measurement.",
+            "fix": "Add a short list of further examples, such as Canva or Figma for visuals, CapCut for video, and HubSpot or Salesforce Marketing Cloud for email (outlet:p013–p016)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8f6a8a190d1acc957b21cd30e5767005b24d5321f7729df7b7f9e7b1de26f374",
+        "scored_at": "2026-12-18T19:12:21.506920+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a7c2e8371b3c255d6a29",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "key_points": [
+        "Salesforce tham gia thử nghiệm riêng Enterprise Frontier Safeguards, bộ biện pháp bảo vệ cho mô hình AI tiên tiến của Anthropic; theo bài viết, sản phẩm hiện ở giai đoạn thử nghiệm công khai.",
+        "Meir Amiel, lãnh đạo phụ trách niềm tin và hạ tầng Salesforce, nói hãng muốn cùng Anthropic định hình biện pháp bảo vệ sau hơn hai thập kỷ được khách hàng tin giao dữ liệu; theo ông, bảo vệ trước rủi ro nghiêm trọng của mô hình tiên tiến phải đi cùng quyền riêng tư, nghĩa vụ pháp lý và khả năng tự kiểm soát của khách hàng.",
+        "Amiel nêu cơ chế rà soát tự động được thiết kế để máy chỉ phân tích nội dung khách hàng trong bộ nhớ cho tác vụ, không lưu nội dung ấy trong hệ thống rà soát. Theo mô tả của ông, đầu ra chỉ gồm những phát hiện được xác định trước và tín hiệu vận hành, không gồm nội dung khách hàng.",
+        "Amiel xem đây là bước tiến, nhưng nói vẫn cần thêm việc để đáp ứng đầy đủ yêu cầu về độ tin cậy của một số tổ chức; bài phỏng vấn do Anthropic đăng cũng cho biết Salesforce Ventures đầu tư vào Anthropic. Ông khuyên các lãnh đạo an ninh kiểm tra ai giữ khóa, dữ liệu nằm ở đâu, người vận hành có thể vào hệ thống đang chạy hay không, và hệ thống rà soát lưu lại, xuất ra những gì."
+      ],
+      "same_event_coverage_ids": [
+        "13acaccb09290c04e271"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Meir Amiel on enterprise AI safeguards",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Meir Amiel"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Salesforce thử biện pháp bảo vệ AI của Anthropic với cơ chế rà soát được thiết kế không lưu nội dung khách hàng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "anthropic",
+          "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.8,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The advice reads as asking whether an operator can access a running system at all. The source asks whether an operator can get in without the customer knowing.",
+            "fix": "Render it as whether an operator can enter a running system without the customer knowing (outlet:p016)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader misses that the collaboration produced capabilities at the architecture level, not just the policy level, which is Amiel's main point about what is different.",
+            "fix": "Add that Amiel says the two sides worked on security and privacy capabilities at the architecture level, not just in policy (outlet:p009)."
+          },
+          {
+            "question": "why",
+            "problem": "Amiel's reason for prioritizing safeguards now is missing: without a trusted path, organizations will find their own, and that creates security and compliance risk.",
+            "fix": "Add his argument that customers given no trusted path will improvise and introduce security, privacy and compliance risks (outlet:p013)."
+          },
+          {
+            "question": "what",
+            "problem": "Amiel's title is reduced to a generic description.",
+            "fix": "Use his title as given: President and Chief Trust and Infrastructure Officer (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "73a9b448e055aebc5b1e20d45f25a3468d33c727babb1828c4eceeb4b5241c6f",
+        "scored_at": "2026-12-18T19:16:34.801426+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a2f9643b686c8984bafa",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A practical list of security projects for defenders, rather than reporting or analysis of an AI development.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4bc2e8be8c3345863636"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "7d863d40d073deab420c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.29393",
+      "key_points": [
+        "Nhóm tác giả báo cáo tỷ lệ giải thành công trên Flint, bộ đánh giá gồm 283 câu đố vật lý trong môi trường 3D, tăng từ 25,6% với Claude Opus 4.8 lên 98,1% với Gemini 4 Neon.",
+        "Nghiên cứu kiểm tra khả năng tác nhân AI (chương trình quan sát và hành động) suy ra mục tiêu trong môi trường lạ: tác nhân chỉ nhìn từ góc thứ nhất, không có thông tin đặc quyền, rồi thao tác với các cơ chế vật lý để giải đố.",
+        "Trên Flint, tỷ lệ môi trường được giải thành công của Gemini 4 Neon là 98,1%, cao hơn mức trung bình 92,9% của người thử; nhóm tác giả gọi thay đổi từ Claude Opus 4.8 là mức giảm 39 lần ở tỷ lệ thất bại trong sáu tháng.",
+        "Claude Opus 4.8 ra mắt cuối tháng 5/2026 còn Gemini 4 Neon ra mắt tháng 11/2026; nhóm tác giả nhận định kết quả thử nghiệm trên Flint cho thấy năng lực này của các mô hình hàng đầu đã thay đổi mạnh."
+      ],
+      "same_event_coverage_ids": [
+        "4b39805b3671bd566235"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Flint embodied intelligence benchmark",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trên 283 câu đố 3D của Flint, Gemini 4 Neon giải được 98,1%, cao hơn mức trung bình 92,9% của người thử",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.29393"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.35,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that the authors still point to opportunities for further advancing this capability. The story can therefore read as if the problem is solved.",
+            "fix": "Add that the authors say their analyses highlight opportunities to advance embodied fluid intelligence further (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The capability the benchmark measures is described but never named.",
+            "fix": "Name it as embodied fluid intelligence: efficiently inferring and exploiting the actionable structure of an unfamiliar environment from a first-person perspective (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4ddce587b2ae08414791c919d727798504596630f094dc6285caaef47d7f3cfd",
+        "scored_at": "2026-12-18T19:16:34.801451+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "90732c7d18e0c6a65a97",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "key_points": [
+        "Anthropic released an open catalog of hundreds of potential biology discoveries generated by Claude and its biologists.",
+        "Anthropic is inviting outside scientists to investigate the conjectures and is offering up to $100 million for that work.",
+        "Some scientists are uncomfortable with AI labs influencing research priorities."
+      ],
+      "same_event_coverage_ids": [
+        "19c25c3bc801ee156035",
+        "50bb67739641491cf58d",
+        "9a1fa522e2de61c114cb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic's Claude-generated biology conjectures",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b15675ae6bc5c667946a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://metr.org/blog/2026-12-17-hawk/",
+      "key_points": [
+        "METR describes Hawk as an open-source platform for large-scale, long-duration AI agent evaluations.",
+        "METR says organizations including the EU AI Office, Trajectory Labs, SaferAI, and SecureBio already use Hawk.",
+        "Hawk was designed around the UK AI Security Institute's Inspect library."
+      ],
+      "same_event_coverage_ids": [
+        "5d12a59b07c037f548b0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "METR Hawk agent evaluation platform",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
     }
   ]
 }
