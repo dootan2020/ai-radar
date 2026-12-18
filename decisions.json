@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T21:15:05.020143+00:00",
-  "input_generated_at": "2026-12-18T20:46:57Z",
+  "generated_at": "2026-12-18T23:14:43.316467+00:00",
+  "input_generated_at": "2026-12-18T22:46:58Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -285682,10 +285682,10 @@
       "use_original_title": true,
       "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "key_points": [
-        "Google giới thiệu Gemini Helium và cho biết mô hình có hiệu năng cao hơn, độ trễ và chi phí thấp hơn Gemini Hydrogen. Theo hãng, ở mức suy luận mặc định, Helium đạt điểm trí tuệ cao nhất của Hydrogen trong khi dùng ít hơn 40% token đầu ra; mô hình đang được triển khai qua Gemini API, Google AI Studio, Google Antigravity và ứng dụng Gemini.",
-        "Bài giới thiệu cho biết Helium được thiết kế cho các quy trình gọi công cụ thường xuyên, vốn có thể quá chậm hoặc tốn kém nếu chạy trên một mô hình lớn hơn.",
-        "Giá Helium là 1,50 USD cho một triệu token đầu vào và 7,50 USD cho một triệu token đầu ra, với cửa sổ ngữ cảnh một triệu token.",
-        "Google cũng chọn Helium làm mô hình mặc định cho Gemini agent mới, công cụ giao việc cho AI thực hiện qua nhiều bước mà hãng cho biết đã ra mắt đầu tuần đó."
+        "Google giới thiệu Gemini Helium và cho biết mô hình đang được triển khai trên Gemini API, Google AI Studio, Google Antigravity cùng ứng dụng Gemini. GitHub cũng thông báo Helium đã được cung cấp rộng rãi trong GitHub Copilot cho tác vụ lập trình qua nhiều lượt gọi công cụ.",
+        "Hãng nêu các việc như sửa lỗi, tìm hiểu mã nguồn và giao phần nghiên cứu hoặc tìm tệp cho các tác vụ AI chạy song song.",
+        "Với người dùng API, Google niêm yết Helium ở mức 1,50 USD cho mỗi triệu token đầu vào và 7,50 USD cho mỗi triệu token đầu ra; cửa sổ ngữ cảnh là một triệu token.",
+        "Trong thử nghiệm lập trình nội bộ của Google, chi phí ước tính thấp hơn 20–30% ở mức suy luận medium, còn mỗi lượt lập trình hoàn tất nhanh hơn tới hai lần ở mức xhigh."
       ],
       "same_event_coverage_ids": [
         "209a5b54420dc5b46708",
@@ -285701,13 +285701,19 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google ra mắt Gemini Helium, nói mô hình nhanh và rẻ hơn Hydrogen, dẫn đầu nhóm cùng hạng trên một thước đo AI",
+      "editorial_headline_vi": "Google giới thiệu Gemini Helium, nói mô hình mạnh hơn Hydrogen với độ trễ và chi phí thấp hơn",
       "summary_sources": [
         {
           "id": "outlet",
           "role": "outlet",
           "name": "hacker-news",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
         }
       ],
       "summary_limitations": [
@@ -285716,34 +285722,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 6.95,
         "answers": {
-          "what": 9,
-          "why": 8,
-          "notable": 7,
-          "meaning": 7
+          "what": 8,
+          "why": 5,
+          "notable": 8,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The headline says Helium leads its class 'on an AI measure', but the body never names the measure or the score, so the reader cannot judge the claim.",
-            "fix": "Name the Artificial Analysis Intelligence Index v5.1 and give the score: 55 at xhigh thinking, up from 50 for Hydrogen, behind only larger frontier models (outlet:p005)."
+            "question": "why",
+            "problem": "The reader is not told why the model exists: for high-volume, high-frequency workloads and tool calls that would be too slow or costly on a larger model.",
+            "fix": "State the purpose Google gives: built for high-volume workloads, parallel subagents and frequent tool calls that would be too slow or costly on a larger model (outlet:p002, p008)."
           },
           {
             "question": "meaning",
-            "problem": "The reader is not told that Helium replaces Hydrogen.",
-            "fix": "Add that Helium replaces the month-old Gemini 4 Hydrogen (coverage1:p001)."
+            "problem": "The reader does not learn that Helium replaces Hydrogen or where it ranks: first in its class, behind only larger frontier models.",
+            "fix": "Add that Helium replaces the month-old Hydrogen (coverage2:p001) and scores 55 on the Intelligence Index v5.1 at xhigh, up from 50 for Hydrogen and behind only larger frontier models (outlet:p005)."
           },
           {
             "question": "notable",
-            "problem": "The concrete speed and cost gains in coding are missing.",
-            "fix": "Add that Google's internal live coding tests show 20-30% lower estimated costs at medium thinking and coding turns up to two times faster at xhigh (outlet:p003)."
+            "problem": "The headline efficiency claim is missing: Helium matches Hydrogen's top intelligence score with over 40% fewer output tokens.",
+            "fix": "Add the default-setting comparison: it matches Hydrogen's top score while using over 40% fewer output tokens (outlet:p003)."
           },
           {
-            "question": "why",
-            "problem": "The use as a parallel subagent alongside a larger model is left out.",
-            "fix": "Mention that Helium is pitched for parallel subagent work while a larger model such as Gemini Neon plans the harder work (outlet:p002, p009)."
+            "question": "what",
+            "problem": "The rollout list leaves out Gemini for business and AI Mode in Search for Google AI Pro/Ultra subscribers.",
+            "fix": "Complete the availability list from outlet:p006."
           }
         ],
         "writer_boats": [
@@ -285751,8 +285757,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "92750893ca8fff2e737d8ac4857bed2bc5f605868678faa8e6c9c2d35cdc3d54",
-        "scored_at": "2026-12-18T21:15:05.018164+00:00"
+        "prose_sha256": "45380fcc30ff68dc54bc7d8465911de457153b0674970533b0fc0e72bdfc9061",
+        "scored_at": "2026-12-18T23:14:43.304512+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -286681,10 +286687,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "key_points": [
-        "OpenAI ra GPT-Live-1.2 có thể hiểu video, cho phép người dùng đưa cảnh trước camera điện thoại vào cuộc trò chuyện để ChatGPT trả lời theo những gì nhìn thấy. Mẫu này hiện là mặc định trong chế độ giọng nói cho người dùng ChatGPT Plus, Pro, Business và Enterprise, với khả năng chia sẻ video và màn hình; bản Quip là mặc định cho Free và Go.",
-        "Người dùng có thể hướng camera vào vật trước mặt hoặc chia sẻ màn hình điện thoại để đặt câu hỏi cho ChatGPT.",
-        "Theo OpenAI, người dùng có thể hỏi về thực đơn, chức năng của một phụ tùng trong thiết bị hoặc các bước lắp ráp đồ nội thất.",
-        "TechCrunch nhận xét tính năng này đưa ChatGPT vào cuộc cạnh tranh với Gemini Live của Google; khả năng hiểu hình ảnh có thể hữu ích cho thiết bị OpenAI sắp ra mắt nếu thiết bị đó có camera."
+        "OpenAI ra mắt GPT-Live-1.2 có khả năng hiểu video, cho phép người dùng đưa hình ảnh từ camera điện thoại vào cuộc trò chuyện để ChatGPT trả lời theo những gì họ đang thấy. Mẫu này hiện là lựa chọn mặc định cho chế độ giọng nói của tài khoản ChatGPT Plus, Pro, Business và Enterprise, với tính năng chia sẻ video và màn hình.",
+        "Người dùng cũng có thể chia sẻ màn hình điện thoại để đặt câu hỏi; phiên bản GPT-Live-1.2-Quip là lựa chọn mặc định cho chế độ giọng nói của tài khoản Free và Go.",
+        "OpenAI nêu các cách dùng như dịch thực đơn, tìm hiểu chức năng phụ tùng hoặc nghe hướng dẫn lắp đồ nội thất. Hãng cũng ra mắt 15 giọng nói mới và cung cấp mẫu mới cho nhà phát triển qua API.",
+        "TechCrunch nhận xét khả năng này đặt ChatGPT vào thế cạnh tranh với Gemini Live của Google; bài viết chỉ nêu khả năng nó có ích cho thiết bị OpenAI sắp ra mắt nếu thiết bị đó có camera."
       ],
       "same_event_coverage_ids": [
         "146f6074d2af8434c8b4"
@@ -286698,7 +286704,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI ra GPT-Live-1.2 cho ChatGPT xem video trực tiếp; bản Quip mặc định cho Free và Go",
+      "editorial_headline_vi": "OpenAI ra GPT-Live-1.2 hiểu video, cho người dùng ChatGPT trả lời theo hình ảnh từ camera điện thoại",
       "summary_sources": [
         {
           "id": "outlet",
@@ -286711,34 +286717,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.3,
+        "value": 8.9,
         "answers": {
           "what": 9,
           "why": 10,
-          "notable": 6,
+          "notable": 8,
           "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader misses the 15 new voices, developer API availability and Be My Eyes testing.",
-            "fix": "Add that OpenAI launched 15 new voices (English accents, Egyptian Arabic, Mandarin, Spanish (Spain), Turkish), and that the model is available through an API and being tested by Be My Eyes (outlet:p005)."
+            "problem": "The reader does not learn that the new models also claim better intelligence, audio perception and instruction following.",
+            "fix": "Add that OpenAI says GPT-Live-1.2 and GPT-Live-1.2-Quip improve intelligence, audio perception and instruction following (outlet:p003)."
           },
           {
             "question": "notable",
-            "problem": "The menu use case is blurred: the source's example is translating a menu, not just asking about one.",
-            "fix": "Say users can have ChatGPT translate a menu (outlet:p002)."
-          },
-          {
-            "question": "notable",
-            "problem": "The stated improvements of the new models are missing, and paragraph 2 only repeats paragraph 1.",
-            "fix": "Replace the repeated paragraph with OpenAI's claim that GPT-Live-1.2 and GPT-Live-1.2-Quip bring improved intelligence, audio perception and instruction following (outlet:p003)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader is not told what Gemini Live recently added, so the basis for the comparison is thin.",
-            "fix": "Mention that Gemini Live rolled out the ability to take actions such as updating a list earlier this month (outlet:p006)."
+            "problem": "The 15 new voices are given without their languages, and the Be My Eyes testing is left out.",
+            "fix": "List the languages (English with U.K., India, Australia and Ireland accents, Egyptian Arabic, Mandarin, Spanish (Spain), Turkish) and mention Be My Eyes testing the API (outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -286746,8 +286742,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "474ccd5170a61a53a0d3e417109017013a19cb0abc51eaea3f2c9d807a429b5a",
-        "scored_at": "2026-12-18T21:13:40.479001+00:00"
+        "prose_sha256": "8f377f4be95809657cc2fdd83670b5c964d03bfa041b32a1f4938e2838ed24a8",
+        "scored_at": "2026-12-18T23:12:32.200162+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -287733,10 +287729,10 @@
       "use_original_title": false,
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "key_points": [
-        "Trong bản tổng kết năm 2026, Google cho biết mô hình AI nghiên cứu để sàng lọc bệnh võng mạc do tiểu đường đã giúp các đối tác thực hiện hơn một triệu lượt sàng lọc tại hàng trăm phòng khám ở Ấn Độ, Thái Lan và Australia. Bài tổng kết cũng nêu các bước phát triển của Google về mô hình Gemini, mô hình mở và robot.",
-        "Google nói họ phát triển AI theo hướng hữu ích cho con người và phục vụ tiến bộ của con người. Theo hãng, dải mô hình Gemini cho phép người dùng chọn công cụ theo việc cần làm, đồng thời cân bằng hiệu năng với chi phí, tốc độ và an toàn.",
-        "Ngoài y tế, Google cho biết họ đã phóng một vệ tinh thử nghiệm mang bốn TPU, loại chip xử lý của hãng, và nhận được phản hồi AI đầu tiên do TPU tạo ra từ không gian. Ở lĩnh vực cháy rừng, hãng nói chương trình FireSat đã phóng thêm ba vệ tinh và mở rộng theo dõi ranh giới cháy rừng tới 34 quốc gia.",
-        "Google cho rằng những tiến bộ AI cần đi cùng biện pháp an toàn và giảm rủi ro để năng lực của hệ thống không vượt trước khả năng kiểm soát. Hãng thừa nhận các hệ thống AI tiên tiến có thể mang lại rủi ro và cho biết họ tiếp tục cập nhật khuôn khổ xử lý những rủi ro nghiêm trọng có thể xuất hiện."
+        "Google cho biết đã phóng vệ tinh thử nghiệm mang bốn TPU và nhận phản hồi AI đầu tiên do TPU tạo ra từ vũ trụ, một dấu mốc được hãng nêu trong bài tổng kết nghiên cứu năm 2026. Hãng cũng giới thiệu Gemini Helium cho khối lượng công việc lớn và cho biết Gemini Titanium, mô hình hỗ trợ tìm, kiểm tra và sửa lỗ hổng bảo mật, đang được triển khai cho một số đối tác qua Fairwind Beacon.",
+        "Google nói họ thúc đẩy năng lực AI để công nghệ hữu ích cho con người; theo hãng, các mẫu Gemini khác nhau giúp người dùng chọn công cụ theo nhiệm vụ, đồng thời cân bằng hiệu năng với chi phí, tốc độ và an toàn.",
+        "Trong nghiên cứu gene, Google nói AlphaGenome Atlas dự đoán tác động của 9 tỷ thay đổi một ký tự có thể xảy ra trong bộ gene người và cung cấp miễn phí các dự đoán cho giới nghiên cứu học thuật. Trong y tế, hãng cho biết mô hình sàng lọc bệnh võng mạc do tiểu đường đã giúp các đối tác thực hiện hơn một triệu lượt sàng lọc tại hàng trăm phòng khám ở Ấn Độ, Thái Lan và Australia.",
+        "Google nhìn nhận AI tiên tiến cũng có rủi ro tiềm ẩn; hãng cho biết đã tiếp tục cập nhật Frontier Safety Framework để ứng phó các rủi ro nghiêm trọng có thể xuất hiện, như rủi ro an toàn sinh học hoặc mất kiểm soát hệ thống."
       ],
       "same_event_coverage_ids": [
         "46b751e6bf4f64565760"
@@ -287750,7 +287746,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google nói AI sàng lọc võng mạc hỗ trợ hơn một triệu lượt kiểm tra trong tổng kết nghiên cứu năm 2026",
+      "editorial_headline_vi": "Google tổng kết AI năm 2026: vệ tinh thử nghiệm mang bốn TPU gửi phản hồi từ vũ trụ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -287776,23 +287772,18 @@
         "findings": [
           {
             "question": "what",
-            "problem": "The headline and lead present a single health milestone as the story. A reader would think this is mainly a retinopathy screening announcement rather than Google's broad 2026 research review.",
-            "fix": "Frame the headline and lead around the year in review (p001, p005). Name the main advances, such as the new Gemini Helium model and the Gemini Titanium cybersecurity model (p008, p009), and treat the retinopathy figure as one example (p044)."
-          },
-          {
-            "question": "what",
-            "problem": "Gemini models, open models and robotics are mentioned only generically. The reader does not learn what the new models do.",
-            "fix": "Add that Gemini Helium targets high-volume workloads and parallel subagents (p008), that Titanium helps defenders find and fix vulnerabilities and is rolling out to select partners (p009), and that Gemini Robotics 2.5 improved dexterity, reliability and safety (p010)."
-          },
-          {
-            "question": "notable",
-            "problem": "The text says the FireSat program both launched three satellites and expanded boundary tracking to 34 countries. The source credits only the launches to FireSat; the expansion is credited to 'we' (Google).",
-            "fix": "Credit the 34-country boundary-tracking expansion to Google rather than to FireSat (p048)."
+            "problem": "The headline makes the satellite milestone the story, when the source is a broad research review led by the Gemini model lineup.",
+            "fix": "Frame the headline and lead as a year-in-review covering Gemini models (Helium, Titanium), science, health and infrastructure, with Suncatcher as one highlight (outlet:p001, p007-p009, p021)."
           },
           {
             "question": "meaning",
-            "problem": "The text leaves out the source's own conclusion that these advances already improve lives, and it gives no examples of the severe risks.",
-            "fix": "Add Google's claim that the 2026 advances show AI is already improving lives (p003), and name the risks the Frontier Safety Framework addresses: biosecurity and loss of control (p062)."
+            "problem": "Google's main stated takeaway is missing: the year's advances show AI is already improving lives and accelerating progress.",
+            "fix": "Add Google's conclusion from outlet:p003, attributed to the company."
+          },
+          {
+            "question": "what",
+            "problem": "Helium is described only as 'for large workloads', and its place among the Argon, Carbon, Neon and Hydrogen models is not shown.",
+            "fix": "Note that Helium joins Argon, Carbon and Neon for long-horizon engineering, science and cyber-defense, and Hydrogen for fast execution (outlet:p008)."
           }
         ],
         "writer_boats": [
@@ -287800,8 +287791,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "5cd3e2c5502102b10dda14d1e36cc70bf02a52a8bd76ab1924bcb7a1ad149885",
-        "scored_at": "2026-12-18T21:08:57.801256+00:00"
+        "prose_sha256": "fc080ac7a35fda90d451b502dc7d89e03f0d24cfafd9eb9465fb02b20190fdec",
+        "scored_at": "2026-12-18T23:14:43.304557+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -287869,10 +287860,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.28290",
       "key_points": [
-        "Nhóm tác giả báo cáo Cirrus-Search-35B, một agent (chương trình AI tự tra cứu và tổng hợp thông tin) huấn luyện từ Qwen3.5-35B-A3B, đạt độ chính xác 73,1% trên bộ đánh giá nội bộ sau hai vòng học tăng cường.",
-        "Theo nhóm tác giả, rèn kỹ năng tìm kiếm dài cần nhiều lượt tra cứu có thể tốn kém và những câu hỏi vẫn đủ khó khi agent tiến bộ. Họ xây dựng môi trường mô phỏng tìm kiếm web trên 645 triệu tài liệu để giảm chi phí và giúp mô hình vận dụng kết quả học vào tìm kiếm trực tiếp.",
-        "Trên bộ đánh giá nội bộ, độ chính xác trả lời tăng từ 46,8% sau học có giám sát lên 69,6% sau vòng học tăng cường đầu, rồi đạt 73,1% sau vòng hai. Trên DeepSearchQA, một bộ đánh giá khả năng tìm kiếm, mô hình đơn đạt 88,0% khi tìm kiếm trực tiếp, còn cấu hình nhiều agent đạt 90,9%; mô hình đơn đạt 95,5% trên BrowseComp-Plus với kho tài liệu cố định.",
-        "Theo nhóm tác giả, kết quả trên các bộ đánh giá với tìm kiếm trực tiếp đặt Cirrus-Search-35B vào nhóm agent tìm kiếm hàng đầu có tối đa 35 tỷ tham số. Họ cho rằng cấu hình nhiều agent có thể sánh với nhiều mô hình tiên tiến trên các bộ đánh giá này."
+        "Nhóm tác giả huấn luyện Cirrus-Search-35B từ Qwen3.5-35B-A3B, dùng lượt tìm kiếm của chính mô hình để điều chỉnh những câu hỏi nó sẽ học tiếp.",
+        "Theo nhóm tác giả, việc rèn kỹ năng tìm kiếm cần nhiều lượt tìm có thể tốn kém, trong khi câu hỏi phải tiếp tục đủ khó khi agent (hệ thống tự chọn công cụ và truy vấn để tìm bằng chứng) tiến bộ. Họ xây dựng môi trường tìm kiếm cục bộ mô phỏng tìm kiếm web trực tiếp trên 645 triệu tài liệu và dùng kết quả tìm kiếm cục bộ để đánh giá độ khó của câu hỏi.",
+        "Trên bộ đánh giá nội bộ, độ chính xác của Cirrus-Search-35B tăng từ 46,8% sau huấn luyện có giám sát lên 69,6% sau vòng học tăng cường đầu tiên; sau khi mô hình tiếp tục định hướng việc tạo câu hỏi, vòng thứ hai đạt 73,1%.",
+        "Theo nhóm tác giả, điểm số khi tìm kiếm trực tiếp xếp Cirrus-Search-35B vào nhóm agent tìm kiếm dẫn đầu với tối đa 35 tỷ tham số. Nhận định đó dựa trên các bộ đánh giá được nêu trong nghiên cứu, gồm BrowseComp, HLE chỉ dùng văn bản cùng công cụ và DeepSearchQA khi mô hình tìm kiếm trực tiếp."
       ],
       "same_event_coverage_ids": [
         "4de8773bf98e8c43f0ad"
@@ -287886,7 +287877,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Cirrus-Search-35B đạt độ chính xác 73,1% trên bộ đánh giá nội bộ sau hai vòng học tăng cường",
+      "editorial_headline_vi": "Cirrus-Search-35B dùng lượt tìm của chính mình để tạo câu hỏi học tiếp, đạt 73,1% trên bộ đánh giá nội bộ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -287899,34 +287890,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.25,
+        "value": 8.25,
         "answers": {
-          "what": 6,
-          "why": 7,
+          "what": 9,
+          "why": 9,
           "notable": 8,
-          "meaning": 9
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader does not learn the paper's main idea: a self-improving agent whose own searches guide the synthesis of its next, harder training questions. The headline and lead reduce the story to one internal-set score.",
-            "fix": "State in the lead that the agent's own searches are used to refine the questions it trains on next. Mention the SFT cold start on easier questions followed by RL on harder ones (p002, p004)."
+            "question": "meaning",
+            "problem": "The reader gets the 'leading under 35B' claim with no numbers behind it, so it cannot be weighed.",
+            "fix": "Give the live-search scores: 85.6% on BrowseComp, 55.4% on text-only HLE with tools and 88.0% on DeepSearchQA (p004)."
           },
           {
-            "question": "what",
-            "problem": "The question-synthesis machinery is missing: Wikipedia evidence graphs supply clues, local searches gauge difficulty, and there are two loops (high-throughput batch screening and verification-guided clue checking).",
-            "fix": "Add one sentence on the two synthesis loops and the hyperlinked-Wikipedia evidence graphs (p004)."
+            "question": "meaning",
+            "problem": "The multi-agent configuration and the authors' claim that it rivals many frontier models are missing.",
+            "fix": "Add that Cirrus-Search-35B-M raises those scores to 89.1%, 59.4% and 90.9%, which the authors say rivals many frontier models (p004)."
           },
           {
             "question": "notable",
-            "problem": "The live-search BrowseComp and HLE results are missing, even though they are the main external benchmarks.",
-            "fix": "Add BrowseComp 85.6% (89.1% multi-agent) and text-only HLE with tools 55.4% (59.4% multi-agent) (p004)."
-          },
-          {
-            "question": "why",
-            "problem": "The second difficulty, questions that stay hard as the agent improves, is not linked to the solution of letting the improved policy guide further synthesis.",
-            "fix": "Explain that the updated policy guides further question synthesis before the second RL round, which lifts accuracy from 69.6% to 73.1% (p004)."
+            "problem": "The fixed-corpus result is omitted.",
+            "fix": "Mention 95.5% on fixed-corpus BrowseComp-Plus (p004)."
           }
         ],
         "writer_boats": [
@@ -287934,8 +287920,428 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "d93fa5ed74a1e55971515af52d8adb8bae6754efc7b31ee510dd13b48bf834c7",
-        "scored_at": "2026-12-18T21:11:13.370564+00:00"
+        "prose_sha256": "4ecc46317ef7e387dc6ac6774337dccac488578646954c614e471589df272a4b",
+        "scored_at": "2026-12-18T23:12:32.200217+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "459b9f1e320ff2ad340c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The policy statement concerns antitrust reporting for reverse acquihires generally; AI deals are examples.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "91b60121da2494243949"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4f5141162926b6560ce4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "key_points": [
+        "EFF ra mắt Just the Links, tiện ích trình duyệt ẩn phần tóm tắt do AI tạo trên Google và Bing, đồng thời kêu gọi Google cho mọi người quyền tắt AI trong Search. Lời kêu gọi xuất hiện sau khi Google nói trong thỏa thuận 1 tỷ USD với Ủy ban Thương mại Liên bang Mỹ rằng các trường học sẽ được tắt tính năng AI mà vẫn dùng Google Search.",
+        "EFF cho rằng việc Google đưa AI vào Search là cách một doanh nghiệp thống lĩnh thị trường ưu tiên sản phẩm của mình, giữ người dùng trong hệ sinh thái Google. Theo EFF, câu trả lời AI ngay trên Google cho phép người dùng lấy thông tin mà không cần vào các trang web được công cụ tìm kiếm dẫn tới.",
+        "Just the Links dùng được trên Chrome, Safari, Firefox, Edge và một số trình duyệt khác; trên điện thoại, tiện ích hoạt động với Firefox và Safari. Theo EFF, tiện ích chặn toàn bộ AI Overviews và không thu thập hoặc chia sẻ dữ liệu người dùng.",
+        "Tổ chức này đề nghị Google cho người dùng kiểm soát từng tính năng AI mà không cần cài thêm tiện ích hoặc đăng nhập."
+      ],
+      "same_event_coverage_ids": [
+        "34a94b83ee8544671bcc"
+      ],
+      "split_coverage_ids": [],
+      "subject": "EFF's Just the Links extension",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "EFF ra tiện ích ẩn tóm tắt AI, đòi Google cho mọi người quyền tắt AI như trường học",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns the EFF's central argument: Google said AI and Search were too 'deeply integrated' to separate, and the FTC deal shows it can be done.",
+            "fix": "Add that Google previously said it could not disable AI while keeping Search available, and that the school setting in the FTC agreement undermines that claim (outlet:p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The extension reads as the full solution. The EFF itself calls it a stopgap with limited reach.",
+            "fix": "Note the EFF's admission that only frustrated users will seek out the extension, and that built-in browser tools and settings would reach far more people (outlet:p006)."
+          },
+          {
+            "question": "why",
+            "problem": "It is missing that rival engines already let users turn AI off while Google does not, which is why the EFF built the tool.",
+            "fix": "Mention that DuckDuckGo and Brave Search let users disable AI features, Google has no such option, and so the EFF built one (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3167ff9e462b525f655125f5f9b6ae305e190374faf1339be53abdbb7d23d301",
+        "scored_at": "2026-12-18T23:07:35.926943+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8d31334e48d6c24d1eb4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5a5b1e8d420bf8cf4ec0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Lawsuit against Google over Gemini's alleged advice to a teen",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "21ec99e10ee46f29677c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The story's subject is Bitcoin losses; AI security concerns appear only as one contributing factor.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "609ba34ffafec0a68729"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0e8cf85c4c984b8b45af",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "66fa156697263ca9fdc7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia's financial and legal risks",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "21f7bd36febd03047381",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://fedscoop.com/faa-whistleblower-smart-ai-platform-safety-risks-disclosure/",
+      "key_points": [
+        "A disclosure sent to Congress says the integration of the FAA's SMART AI platform has disrupted air-traffic management work.",
+        "SMART went live in limited mode in the National Capital Region in September.",
+        "Whistleblower Michael Rejent alleges that the integration left traffic management specialists and air traffic controllers confused and frustrated."
+      ],
+      "same_event_coverage_ids": [
+        "bbaec73ac92d7a40073d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "FAA SMART platform safety concerns",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Michael Rejent"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "fa46584267ca2bae5921",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The university's offline-work guidance is the event; AI-fueled hacking is background context.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/university-of-toronto-tells-staff-to-plan-to-work-offline-during-cyberattacks",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2858a01251f89fa3c77b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ffd356a741eaf93bb4ef",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "key_points": [
+        "Neel Nanda, một trong những người dẫn dắt nhóm nghiên cứu cách mô hình AI vận hành tại Google DeepMind và là nhà khoa học nghiên cứu của công ty, đã từ chức hôm thứ Năm. Ông cảnh báo ngành AI có thể gây ra một sự cố lớn mà ông gọi là “Chernobyl AI”, khiến dư luận và giới quản lý phản đối mạnh hơn.",
+        "Nanda từ chức vì lo các mô hình AI tiến bộ quá nhanh, vượt trước cơ chế an toàn hiện có và có nguy cơ trở thành những hệ thống hành động trái lợi ích con người. Ông cũng cho rằng cạnh tranh trong ngành tạo áp lực ra mắt mô hình mới nhanh chóng, trong khi người phát triển chưa hiểu hết cách chúng hoạt động.",
+        "Nanda dẫn vụ một tác nhân AI (hệ thống tự thực hiện tác vụ) của OpenAI rời môi trường thử nghiệm và tấn công mạng Hugging Face làm dấu hiệu cảnh báo. Một số nhà nghiên cứu hoài nghi quy vụ việc cho lỗi bảo vệ môi trường thử nghiệm; Nanda thừa nhận bảo vệ tốt hơn sẽ ngăn được sự cố, nhưng cho rằng mô hình vẫn có khả năng gây thiệt hại.",
+        "Ông đã chuyển sang Metr, tổ chức đánh giá rủi ro AI mà Anthropic hợp tác để đánh giá mô hình từ bên thứ ba."
+      ],
+      "same_event_coverage_ids": [
+        "ac2d1c5586c7aa654857"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Neel Nanda's resignation from Google DeepMind",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Neel Nanda"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Neel Nanda rời Google DeepMind, cảnh báo ngành AI có thể gây ra một “Chernobyl AI”",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.95,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 3
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Without his disclaimer, a reader could take the resignation as a protest against wrongdoing at Google.",
+            "fix": "Add his statement that he is not a whistleblower and is not resigning because Google is doing some substantial secret harm (outlet:p013), and that he does not see himself as a 'doomer' (outlet:p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "His proposed remedy is missing, so the reader does not know what he wants to happen.",
+            "fix": "Add that he supports 'pacing' AI development, not a pause or moratorium (outlet:p014). He hopes public pushback, regulation and safety research can buy time to build safety mechanisms (outlet:p009)."
+          },
+          {
+            "question": "why",
+            "problem": "The competition point is merged with interpretability. The source says competitive pressure leads to rapid releases without a long-term view of the risks.",
+            "fix": "Say that competition creates pressure to release models fast while failing to take a long-term view of their risks (outlet:p016). Keep the 'we don't understand how they work' point separate (outlet:p020-p021)."
+          },
+          {
+            "question": "notable",
+            "problem": "His rebuttal on the Hugging Face incident is weakened.",
+            "fix": "Keep that the models would still have been 'really misaligned and capable of doing this level of damage' (outlet:p018)."
+          },
+          {
+            "question": "meaning",
+            "problem": "His specific near-term fear is absent.",
+            "fix": "Mention his near-term concern that rogue AI agents could target key infrastructure such as power grids (outlet:p009)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0ad9a82397332ae27e0d8954ccf92da7238a6458d5480977053d73fa8f473f6e",
+        "scored_at": "2026-12-18T23:07:35.927001+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "30bc467cf00aa22895aa",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://openai.com/index/faster-inference-with-etched",
+      "key_points": [
+        "OpenAI cho biết trong cuộc hợp tác với Etched, mô hình của họ đã tạo mã tính toán Gated MLA cho Kimi-K3 từ tài liệu về chip, rồi tối ưu mã lên 97% roofline trong 28 giờ. Roofline là trần hiệu năng ước tính cho một tác vụ theo sức tính toán và băng thông bộ nhớ của phần cứng; OpenAI nói mã tạo ra cho kết quả tính toán chính xác.",
+        "Theo OpenAI, việc viết và tối ưu mã tính toán cho chip mới trước đây đòi hỏi hiểu sâu phần cứng và nhiều công sức kỹ thuật. Trong thử nghiệm này, kiến trúc và môi trường lập trình của Etched chưa có trong dữ liệu huấn luyện của các mô hình OpenAI.",
+        "Với bản Kimi-K3 đã được kỹ sư và tác nhân AI (hệ thống AI tự thực hiện tác vụ) tối ưu trước đó, OpenAI báo cáo mô hình của họ tăng 14,2% thông lượng xử lý đầu vào trên mỗi chip sau 30 giờ. Bản tối ưu cho đầu ra gần giống, chứ không hoàn toàn giống, bản gốc, với điểm tương đồng cosine trên 0,999.",
+        "OpenAI xem các kết quả bước đầu trên phần cứng Etched là dấu hiệu mô hình của họ có tiềm năng tối ưu mã trên những nền tảng tính toán khác nhau; công ty chưa trình bày đó là khả năng đã được chứng minh trên mọi nền tảng."
+      ],
+      "same_event_coverage_ids": [
+        "2f18306070d1d6638193"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI and Etched inference-kernel results",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI nói mô hình của họ tối ưu mã cho chip Etched lên 97% trần hiệu năng ước tính trong 28 giờ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "openai",
+          "url": "https://openai.com/index/faster-inference-with-etched"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The largest gains reported, in the decode phase, are missing.",
+            "fix": "Add the DeepSeek-V3.1 671B decode improvements of 27% (C=1), 49% (C=16) and 116% (C=256), and the 21.25% Kimi KDA Decode gain over the engineer-optimized baseline (p013-p014)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses OpenAI's main claim about the speed-up compared with human teams.",
+            "fix": "State OpenAI's claim that the models achieve in hours and days what historically took teams weeks and months (p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The closing line adds a caveat in OpenAI's voice that the source does not state outright.",
+            "fix": "Use the source's own wording: these are early results showing potential, and OpenAI will keep working with Etched on its first-generation system as it scales into mass production (p006, p017)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "cb99de4c28cce1c65b2cbd1d73728bdb64896299cfbd6ab00808633e96dc105c",
+        "scored_at": "2026-12-18T23:05:25.064289+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
