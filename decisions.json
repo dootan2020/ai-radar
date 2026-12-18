@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T11:21:53.981140+00:00",
-  "input_generated_at": "2026-12-18T10:46:47Z",
+  "generated_at": "2026-12-18T13:22:33.687708+00:00",
+  "input_generated_at": "2026-12-18T12:47:07Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -282841,10 +282841,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/mosi-moss-live-1-1-full-duplex-ai-always-on-standby-proactive-vision",
       "key_points": [
-        "Theo thông báo của MOSI được QbitAI đăng tải, hãng phát hành MOSS-Live 1.1 ngày 14/12 với chế độ chờ Always On, phản hồi hình ảnh chủ động nhanh và chính xác hơn, nhận diện người nói trong nhóm và tùy chỉnh cách luân phiên hội thoại.",
-        "Pandaily mô tả chế độ chờ được thiết kế cho hoạt động liên tục trên thiết bị và ứng dụng thông minh: sau một khoảng im lặng có thể cài đặt, phiên chuyển sang trạng thái chờ nhưng vẫn giữ kết nối, rồi tiếp tục khi người dùng nói. Theo tài liệu API của MOSI, thời gian chờ được tính phí bằng 20% mức thoại và video đang hoạt động.",
-        "MOSI nêu kết quả trước đó trên hai bộ đánh giá hội thoại song công, tức các bài kiểm tra khả năng nghe và nói cùng lúc: MOSS-Live vượt GPT-Live-1 ở sáu chỉ số trên Full-Duplex-Bench và τ-Voice. Trên Full-Duplex-Bench, MOSI báo cáo tỷ lệ ngắt khi tạm dừng là 1,44% so với 10,37%, và tỷ lệ kích hoạt nhầm bởi lời nói không liên quan là 2% so với 68%.",
-        "MOSI cho biết các nhà phát triển đã tích hợp MOSS-Live vào robot Unitree, Reachy Mini và kính Rokid; hãng mở API miễn phí từ 14 đến 20/12, dự kiến có gói token hằng tháng và chương trình demo đến 1/1/2027 với 2.000 tín dụng API cho người tham gia."
+        "MOSI phát hành MOSS-Live 1.1 ngày 14/12, bổ sung chế độ chờ Always On, cải thiện phản hồi hình ảnh chủ động và nhận diện người nói trong cuộc trò chuyện nhiều người. Theo thông báo của công ty được QbitAI đăng tải, bản cập nhật còn cho phép tùy chỉnh cách hệ thống luân phiên lượt nói.",
+        "Pandaily mô tả MOSS-Live dùng một mô hình xử lý âm thanh, hình ảnh và lời nói trực tiếp, cùng một mô hình khác xử lý suy luận, gọi công cụ và tác vụ dài. Người dùng có thể ngắt lời hệ thống trong khi nó đang nói.",
+        "Sau một khoảng im lặng có thể cài đặt, phiên hoạt động chuyển sang chế độ chờ nhưng vẫn giữ kết nối; người dùng chỉ cần nói để tiếp tục. Theo tài liệu API của MOSI, phí ở chế độ chờ bằng 20% mức phí thoại và video khi hoạt động.",
+        "Pandaily cho biết nhà phát triển có thể thử hệ thống trong MOSS API Playground hoặc tích hợp moss-live-1.1 qua WebSocket để truyền âm thanh, hình ảnh và WebRTC cho phiên thoại trên trình duyệt. MOSI cho dùng API miễn phí từ ngày 14 đến 20/12."
       ],
       "same_event_coverage_ids": [
         "db4235c6fe91b7a328b1"
@@ -282858,7 +282858,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "MOSI ra MOSS-Live 1.1 với chế độ chờ giữ kết nối; hãng nêu kết quả vượt GPT-Live-1 trên hai bộ đánh giá",
+      "editorial_headline_vi": "MOSI ra MOSS-Live 1.1 với chế độ chờ giữ kết nối, phí bằng 20% mức thoại và video đang hoạt động",
       "summary_sources": [
         {
           "id": "outlet",
@@ -282871,34 +282871,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.35,
+        "value": 7.2,
         "answers": {
-          "what": 8,
-          "why": 9,
-          "notable": 9,
+          "what": 9,
+          "why": 6,
+          "notable": 6,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader is not told how MOSS-Live differs from ordinary voice assistants.",
-            "fix": "Explain the dual-layer design: a foreground model handles live audio-visual comprehension and lets users interrupt, while a background model does reasoning, tool calls and longer tasks over shared context. This contrasts with cascaded ASR-LLM-TTS pipelines (outlet:p004)."
+            "question": "notable",
+            "problem": "The reader never learns of MOSI's headline benchmark claim against GPT-Live-1.",
+            "fix": "Add that MOSI reports MOSS-Live beat GPT-Live-1 on six full-duplex metrics, e.g. on FDB a 1.44% vs 10.37% pause-interruption rate and 2% vs 68% false triggers (outlet:p006), and attribute the claim to MOSI."
           },
           {
-            "question": "meaning",
-            "problem": "The headline and paragraph 3 present only the benchmark lead over GPT-Live-1, with no limit.",
-            "fix": "Add that MOSS-Live trails GPT-Live-1 on multi-turn tasks (outlet:p008), so the six-metric lead is read as specific to full-duplex interaction."
+            "question": "why",
+            "problem": "The stated purpose of the release is missing.",
+            "fix": "Say the release is designed for continuous operation on smart hardware and software clients (outlet:p005)."
           },
           {
             "question": "notable",
-            "problem": "The standby state is not described as low-cost.",
-            "fix": "Say the session goes into a low-cost dormant state and the user does not need to restart it (outlet:p005)."
+            "problem": "Real-world use cases are omitted.",
+            "fix": "Mention the integrations into Unitree robots, Hugging Face's Reachy Mini, desktop companion apps and Rokid smart glasses for simultaneous interpretation (outlet:p007)."
           },
           {
             "question": "meaning",
-            "problem": "Developers are not told how to access the model.",
-            "fix": "Mention the MOSS API Playground, WebSocket for audio-video streaming and WebRTC for browser voice sessions (outlet:p007)."
+            "problem": "Upcoming developer offers are missing.",
+            "fix": "Add the planned monthly token plans and the demo program running to 1/1/2027 with 2,000 API credits (outlet:p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The architecture description drops the shared conversational context and the contrast with cascaded ASR-LLM-TTS pipelines.",
+            "fix": "Note that both models work over shared conversational context, unlike turn-based cascaded pipelines (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -282906,8 +282911,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "1bb757b250a4d4daebdbe675a26020f29fdc03bd83095bd12c41d2b8077da0da",
-        "scored_at": "2026-12-18T11:21:53.970168+00:00"
+        "prose_sha256": "62cdc52ea9f9b9190b5d591a1de0283a3e3c7ef88cc00179e397d90c6a7e5e7b",
+        "scored_at": "2026-12-18T13:21:15.607743+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -283092,10 +283097,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.29446",
       "key_points": [
-        "Nhóm tác giả báo cáo phương pháp tự huấn luyện dựa vào bằng chứng hình ảnh nâng độ chính xác trung bình của Qwen3.5-9B từ 75,58% lên 78,61% trên 11 bộ đánh giá chuẩn.",
-        "Theo nhóm, cách dùng đáp án được mô hình trả lời nhiều nhất làm nhãn đúng có thể củng cố lỗi chung; qua bảy phiên bản thử trên POPE và HallusionBench, lỗi mà các câu trả lời đều mắc chiếm 14,5% đến 76,7% số đáp án sai được đa số chọn. Phương pháp mới dùng bộ phát hiện cố định để kiểm tra căn cứ trong hình ảnh và lập tập đáp án được hỗ trợ, thay cho việc lấy đáp án theo đa số.",
-        "Nhóm còn ghi nhận mức tăng 2,88 điểm ở Qwen2.5-VL-7B và 2,60 điểm ở Qwen3-VL-8B; với Qwen3.5-9B, mức tăng lớn nhất nằm ở CV-Bench, 4,85 điểm, và MMBench, 4,80 điểm.",
-        "Theo nhóm tác giả, đáp án có căn cứ từ hình ảnh đóng góp phần lớn mức cải thiện trong các bộ đánh giá, cao hơn cách lấy đáp án theo đa số 2,43 điểm. Bộ tạo câu hỏi chỉ được ghi nhận công khi cập nhật thử giúp bộ giải tiến bộ trên hình ảnh kiểm tra riêng; trong các phép thử của nhóm, bộ tạo câu hỏi được huấn luyện tăng thêm 1,30 điểm so với bản cố định."
+        "Nhóm nghiên cứu báo cáo phương pháp tự huấn luyện dựa trên bằng chứng hình ảnh nâng độ chính xác trung bình của Qwen3.5-9B từ 75,58% lên 78,61% trên 11 bộ đánh giá chuẩn (các bài kiểm tra dùng để so sánh mô hình).",
+        "Theo nhóm tác giả, cách huấn luyện để mô hình tự đặt câu hỏi rồi lấy đáp án được đồng thuận nhiều nhất có thể thưởng cho câu hỏi không hợp lệ và củng cố những lỗi mà các lượt trả lời cùng mắc. Qua bảy mốc huấn luyện trên POPE và HallusionBench, các lỗi được tất cả lượt trả lời đồng thuận chiếm từ 14,5% đến 76,7% số đáp án đa số bị sai.",
+        "Trong thử nghiệm của nhóm, đáp án được đối chiếu với bằng chứng hình ảnh đạt kết quả cao hơn 2,43 điểm so với đáp án lấy theo đa số; đây là phần đóng góp lớn nhất vào mức cải thiện. Nhóm cũng ghi nhận bộ phận tự học cách đặt câu hỏi đem lại thêm 1,30 điểm so với bộ phận được giữ cố định.",
+        "Theo nhóm tác giả, kết quả trên các bộ đánh giá cho thấy tín hiệu huấn luyện có thể dựa vào bằng chứng hình ảnh mà vẫn giữ cách tự huấn luyện, không dùng nhãn hỏi đáp riêng, mô hình dạy hay bộ chấm đáp án."
       ],
       "same_event_coverage_ids": [
         "9d70341e38bca27bb9cf"
@@ -283122,24 +283127,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.6,
+        "value": 7.55,
         "answers": {
-          "what": 9,
-          "why": 7,
-          "notable": 10,
-          "meaning": 7
+          "what": 7,
+          "why": 9,
+          "notable": 7,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn that the method needs no task-specific QA labels, teacher model or answer judge, which is its key property.",
-            "fix": "State that it keeps the self-evolving setting with no human labels, teacher or judge (outlet:p004)."
+            "question": "what",
+            "problem": "The reader does not learn how the method grounds its signals.",
+            "fix": "Explain that a frozen detector grounds candidate questions in visual evidence and builds supported answer sets that replace Solver consensus; the Solver learns from the full set, and the Proposer earns credit only when it produces greater Solver progress on separate probe images (outlet:p004)."
           },
           {
-            "question": "why",
-            "problem": "The second failure mode, Proposer bias toward invalid or unhelpful questions, is missing, so the Proposer credit rule in the last paragraph lacks its motivation.",
-            "fix": "Briefly introduce the Proposer/Solver loop and both biases (outlet:p004)."
+            "question": "notable",
+            "problem": "The generality across models is missing, so the gain looks like a single-model result.",
+            "fix": "Add the consistent gains on Qwen2.5-VL-7B (+2.88) and Qwen3-VL-8B (+2.60), and the largest per-benchmark gains, CV-Bench +4.85 and MMBench +4.80 (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The last paragraph presents 'no labels, teacher or judge' as a conclusion drawn from results, but the source states it as a design property of the method.",
+            "fix": "Rephrase it as: the method uses no task-specific QA labels, teacher model or answer judge, which keeps the self-evolving setting while grounding its signals in visual evidence (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -283147,8 +283157,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "d63fdf43c338ddcb6bcbcab973545a63e31655d126562245faa828c78b2912b2",
-        "scored_at": "2026-12-18T09:12:48.534652+00:00"
+        "prose_sha256": "d79e17a1d79333b74ecc610038287a8e9b6c9e4a7518d5cb3b9a90f290ed238f",
+        "scored_at": "2026-12-18T13:21:15.607806+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -283996,10 +284006,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.29327",
       "key_points": [
-        "Nhóm nghiên cứu công bố WellLogBench, bộ bài kiểm tra đánh giá mô hình ngôn ngữ khi diễn giải dữ liệu đo trong giếng khoan, gồm 1.075 cặp hỏi đáp đã được kiểm tra qua sáu nhóm chuyên môn và ba mức suy luận. Trên toàn bộ WellLogBench, GPT-5.6 Luna (high) dẫn đầu với 71,4 điểm Overall, thước điểm tổng hợp của bộ kiểm tra.",
-        "Theo nhóm nghiên cứu, ngành dầu khí dùng việc diễn giải dữ liệu giếng khoan để xác định vùng chứa hydrocarbon, ước lượng trữ lượng và lập kế hoạch hoàn thiện giếng, nhưng khả năng xử lý công việc này của mô hình ngôn ngữ vẫn chưa được biết rõ.",
-        "Trên WellLogBench, WellLog-LLM-27B đạt 66,9 điểm Overall, được nhóm nghiên cứu đánh giá là ngang DeepSeek V4.1 Flash 763B dù có số tham số ít hơn 28 lần.",
-        "Nhóm tác giả báo cáo rằng huấn luyện bổ sung nâng điểm Overall của cả ba mô hình nền thêm 9–11 điểm trên bộ kiểm tra này; kết quả dẫn đầu toàn bộ WellLogBench vẫn thuộc GPT-5.6 Luna (high)."
+        "Nhóm nghiên cứu công bố WellLogBench, bộ đánh giá cách mô hình ngôn ngữ diễn giải dữ liệu giếng khoan, cùng họ mô hình chuyên ngành WellLog-LLM. Trên toàn bộ WellLogBench, nhóm ghi nhận GPT-5.6 Luna (high) dẫn đầu với điểm Overall 71,4; WellLog-LLM-27B đạt 66,9, ngang mức DeepSeek V4.1 Flash theo đánh giá của họ.",
+        "Theo nhóm tác giả, khả năng diễn giải dữ liệu giếng khoan của mô hình ngôn ngữ vẫn chưa rõ, dù công nghệ này có thể đẩy nhanh công việc. WellLogBench gồm 1.075 cặp câu hỏi và đáp án đã được kiểm tra qua hơn 1.000 giờ đánh giá của chuyên gia, trải trên sáu nhóm kiến thức chuyên môn và ba mức suy luận.",
+        "Trong phép so sánh trên toàn bộ WellLogBench, nhóm báo cáo WellLog-LLM-7B kém DeepSeek V4.1 Flash chưa đến một điểm dù có ít tham số hơn 109 lần.",
+        "Nhóm tác giả cho biết huấn luyện bổ sung nâng điểm Overall của từng mô hình nền thêm 9–11 điểm trên bài đánh giá này, nhưng GPT-5.6 Luna (high) vẫn dẫn đầu toàn bộ WellLogBench."
       ],
       "same_event_coverage_ids": [
         "cc47d29a5c3ce5192c61"
@@ -284013,7 +284023,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "GPT-5.6 Luna dẫn đầu WellLogBench; mô hình chuyên ngành 27B đạt điểm ngang DeepSeek V4.1 Flash",
+      "editorial_headline_vi": "Trên WellLogBench, GPT-5.6 Luna dẫn đầu; WellLog-LLM-27B ngang điểm DeepSeek V4.1 Flash",
       "summary_sources": [
         {
           "id": "outlet",
@@ -284026,29 +284036,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.55,
+        "value": 7.25,
         "answers": {
-          "what": 7,
-          "why": 9,
-          "notable": 7,
-          "meaning": 8
+          "what": 8,
+          "why": 8,
+          "notable": 6,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader is not told that WellLog-LLM is the team's own specialized model family, or that the benchmark was reviewed by experts over 1,000 hours.",
-            "fix": "State that the team built WellLog-LLM on three open backbones with DPO and GRPO, and that WellLogBench is the first expert-reviewed benchmark for this task (outlet:p004)."
-          },
-          {
             "question": "notable",
-            "problem": "The strongest efficiency results are missing.",
-            "fix": "Add that WellLog-LLM-7B comes within one point of DeepSeek V4.1 Flash with 109x fewer parameters, and that both the 27B and 7B models beat Kimi-K2.6 and match or beat Gemini 2.5 Pro (outlet:p004)."
+            "problem": "The size-efficiency story is only half told.",
+            "fix": "Add that DeepSeek V4.1 Flash has 763B parameters (28x more than WellLog-LLM-27B), and that both WellLog models beat the 1T Kimi-K2.6 and are on par with or better than Gemini 2.5 Pro (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The tooling contribution that makes raw logs usable is missing.",
+            "fix": "Mention Petrophys, which turns million-token LAS logs into compact structured contexts, and DFS, which cuts context by up to 70% (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told why the task matters.",
+            "fix": "Add that the oil and gas industry relies on well-log interpretation to find hydrocarbon zones, estimate reserves and plan completions (outlet:p004)."
           },
           {
             "question": "what",
-            "problem": "The Petrophys tool is missing.",
-            "fix": "Mention Petrophys and Dynamic Feature Selection, which turn million-token logs into compact contexts and cut the context by up to 70% (outlet:p004)."
+            "problem": "Novelty and setup details are omitted.",
+            "fix": "Note that it is the first expert-reviewed benchmark for this task, and that the models are built on K2-Horizon-3.7B, K2-Horizon-7B and Qwen3.5-27B (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -284056,8 +284071,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "5d0737f6ed9e617084d5ab4127b5d0605b7361bfa3e3432fb5e51185473338a5",
-        "scored_at": "2026-12-18T11:08:42.595022+00:00"
+        "prose_sha256": "644afdd8df2e1a09c2944d1ec61f31e0ba5fe2866f21d4d283ac61bac2264393",
+        "scored_at": "2026-12-18T13:21:15.607839+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -284092,6 +284107,935 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "4570428100782ff75b3b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
+      "key_points": [
+        "E2E Networks ra mắt BlazeBox ngày 16/12, cung cấp một máy ảo nhỏ riêng cho mỗi AI agent (phần mềm AI có thể tự thực hiện tác vụ) để chạy mã, cài phần mềm và lưu trữ ứng dụng. Theo bài báo, mỗi máy có nhân hệ điều hành riêng và không có địa chỉ IP công khai, qua đó giới hạn khả năng truy cập các hệ thống khác.",
+        "Analytics India Magazine cho biết việc agent thực thi lệnh, truy cập tệp và làm việc ít cần người can thiệp tạo rủi ro bảo mật, đặc biệt trên máy chứa tệp nhạy cảm hoặc thông tin đăng nhập. BlazeBox xử lý rủi ro này bằng cách đặt từng tác vụ trong một môi trường tách biệt có thể xóa bỏ sau khi dùng.",
+        "Mỗi tác vụ chạy trong một môi trường tách biệt có thể xóa sau khi dùng; kết nối ra ngoài bị chặn mặc định, còn nhà phát triển có thể chỉ định tên miền hoặc địa chỉ IP được phép truy cập. Theo E2E Networks, mỗi môi trường có thể khởi động trong khoảng 108 mili giây bằng bản chụp bộ nhớ và tiếp tục chạy trong khoảng 359 mili giây sau khi tạm dừng.",
+        "Khách hàng trả tiền theo từng giây môi trường chạy và không phải trả phí thuê bao hằng tháng, theo bài báo."
+      ],
+      "same_event_coverage_ids": [
+        "cadcea1915d220b930a5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "E2E Networks BlazeBox",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "E2E Networks ra mắt BlazeBox: mỗi AI agent có máy ảo riêng, tính phí theo thời gian chạy",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn about the Credential Vault, which lets developers add API keys to approved outbound requests without storing them inside the sandbox.",
+            "fix": "Add one sentence on the Credential Vault (outlet:p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The speed figures have no reference point, and the 2.4 s pause and the point that running processes stay intact are missing.",
+            "fix": "Add the about 2.4 s pause with processes intact (outlet:p009) and the comparison: Google's Agent Substrate reports under 500 ms suspend/resume, and AWS has published no latency figures (outlet:p010-p011)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn where the service runs, how to get it, or what it supports.",
+            "fix": "Add that it runs on servers E2E owns and is available through E2E's developer console, with Python 3.12/Node 22, configurations from 1 vCPU/1 GB to 4 vCPU/8 GB, and OpenSandbox API access (outlet:p012-p014)."
+          },
+          {
+            "question": "why",
+            "problem": "The paragraphs repeat the sentence about isolated, disposable environments, and that room could carry the MD's reason.",
+            "fix": "Replace the repeated sentence with Tarun Dua's point that agents now run code for hours and each run needs its own machine that disappears when the task ends (outlet:p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ae044a37a44e90e55bdc715ca1607d0bfaf47e9e93c2b66c46c97592f3bfdc5f",
+        "scored_at": "2026-12-18T13:10:40.817761+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2ce6bf7e916d80612675",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows",
+      "key_points": [
+        "Teradyne Robotics opened a facility at Bengaluru’s Manyata Tech Park.",
+        "The facility will house more than 25 engineers working on areas including physical AI, perception, navigation, simulation and machine learning.",
+        "It will also serve as an application, training and service centre."
+      ],
+      "same_event_coverage_ids": [
+        "45333ee9001593bf89cb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Teradyne Robotics Bengaluru facility",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "05343dc41fa6c0225851",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
+      "key_points": [
+        "Đến tháng 3, OpenClaw vượt 250.000 sao GitHub sau bốn tháng ra mắt, vượt React; người tạo ra dự án, Peter Steinberger, gia nhập OpenAI vào tháng 2. Qua những dự án như vậy, tác giả Analytics India Magazine xem mã nguồn mở là trụ cột của làn sóng AI năm 2026.",
+        "Theo tác giả, công cụ mã nguồn mở có thể giải quyết những khó khăn như chạy mô hình tốn tài nguyên, API đóng đắt tiền và quy trình dùng agent (chương trình AI thực hiện tác vụ) rườm rà.",
+        "OpenClaw đưa trợ lý AI do người dùng tự vận hành vào WhatsApp, Telegram, Slack và Discord; Hermes Agent của Nous Research là nền tảng vận hành agent có bộ nhớ lâu dài, hơn 40 công cụ và khả năng chia việc cho các agent con. Theo OpenRouter, Hermes đã xử lý hơn 17 nghìn tỷ token tính đến tháng 9; Nous Research huy động 90 triệu USD vào tháng 10 với định giá được báo cáo là 1,5 tỷ USD, còn DeepSeek mở hạ tầng agent qua Harness, dự án đạt 186.383 sao GitHub trong 10 ngày.",
+        "Tác giả Analytics India Magazine cho rằng mã nguồn mở đang giúp AI dễ tiếp cận và sử dụng hơn trong một lĩnh vực cần nhiều vốn. Bài viết cũng nêu một hạn chế còn tồn tại: agent thường quên thông tin giữa các phiên, vấn đề mà lớp bộ nhớ mã nguồn mở Hindsight tìm cách xử lý."
+      ],
+      "same_event_coverage_ids": [
+        "162a8dd59158ec4b597b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Open-source AI developer tools in 2026",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenClaw vượt 250.000 sao GitHub sau bốn tháng; tác giả xem mã nguồn mở là trụ cột AI 2026",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.5,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The headline leads with one project's star count, but the source is a roundup of many 2026 open-source projects built around a thesis.",
+            "fix": "Frame the headline around the roundup and its thesis (p006-p007), and keep OpenClaw as the leading example."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader learns that Steinberger joined OpenAI but not what happened to OpenClaw afterwards.",
+            "fix": "Add that he joined OpenAI to build personal agents and that OpenClaw moved to an independent foundation backed by OpenAI (p012)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The stated shift towards more efficient and scalable AI app development is missing.",
+            "fix": "Mention briefly that the article sees these tools as a shift towards more efficient, scalable AI application development (p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "853e9bc2a15b918f4694b8f3c4687f60c8b8259a2a8e8969247696ddce4cca6f",
+        "scored_at": "2026-12-18T13:15:10.193176+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f2a3f60e9dbbebc7b259",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "key_points": [
+        "WIRED ghi nhận một số người học lâu năm đã bỏ hoặc tính bỏ Duolingo giữa lúc ứng dụng thay đổi cách dạy và cách sử dụng. Phản ứng gay gắt hơn sau khi đồng sáng lập kiêm CEO Luis von Ahn tuyên bố năm 2025 rằng Duolingo sẽ ưu tiên AI và tự động hóa công việc ở những nơi có thể thay cho thuê cộng tác viên.",
+        "Theo WIRED, những người nói đã bỏ hoặc sắp bỏ ứng dụng chê chất lượng bài học và các trở ngại khi học. Misty Snow, người từng học tiếng Nhật trên Duolingo, nói các bài học được thêm vào cuối năm 2023 có nhiều lỗi hơn; cô bỏ ứng dụng năm 2024.",
+        "Với người dùng miễn phí, Duolingo thay cơ chế Hearts bằng Energy: mỗi bài học đều tiêu hao Energy, dù người học có thể chờ một ngày hoặc trả lời đúng liên tiếp để nạp lại. David Nails, người học tiếng Italy gần 600 ngày, nói cơ chế này cản trở việc học của ông và thời gian giữa các bài học còn dài hơn chính bài học.",
+        "Phản ứng với AI không đồng nhất: Lauren Fish, người đăng ký gói Super, không thích giọng AI nhưng thấy cuộc gọi luyện nói với nhân vật AI hữu ích. Duolingo cũng cung cấp dữ liệu cho WIRED cho thấy số người dùng hoạt động hằng ngày tiếp tục tăng, vượt 60 triệu trong quý III/2026."
+      ],
+      "same_event_coverage_ids": [
+        "7dc614102befcd83cb91"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Duolingo’s AI-first strategy and user response",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Một số người học lâu năm tính bỏ Duolingo sau thay đổi về AI và giới hạn bài học miễn phí",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.2,
+        "answers": {
+          "what": 6,
+          "why": 7,
+          "notable": 7,
+          "meaning": 4
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns that investors filed a proposed class action in October accusing Duolingo of degrading the product through AI and monetization, or that the stock fell from above $500 to the mid-$160s.",
+            "fix": "Add the lawsuit and its allegation (p017-p018) and the stock movement, with the company declining to comment (p019)."
+          },
+          {
+            "question": "what",
+            "problem": "The core complaint about ads and constant upgrade nags is almost absent.",
+            "fix": "Say that users complain about watching more ads than learning and about repeated prompts to upgrade to Super or Max (p002-p003), and that free users can refill Energy by watching ads or buying gems (p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The strongest example of the learning-quality complaint is missing.",
+            "fix": "Add that after nearly two years Nails says he cannot hold a basic conversation in Italian and was never taught the alphabet or how to count to 10 (p011)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Duolingo's side appears only as the user figure; its statement is missing.",
+            "fix": "Add the spokesperson's statement that the company takes feedback seriously and uses AI where it helps teaching, such as speaking practice (p015-p016)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The analyst's framing of what the trend means is missing.",
+            "fix": "Add Maréchal's view that Duolingo follows the freemium-then-friction playbook and that AI by itself is not a dealbreaker for users (p025, p027)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5ff31ec663c88656fb7a1504fc4598b24887e46c0a47708506844fcac37ee2fb",
+        "scored_at": "2026-12-18T13:10:40.817929+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "4a050ced6041a55ebe46",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/e2e-networks-shares-rise-by-5-after-adding-over-1000-nvidia-blackwell-gpus",
+      "key_points": [
+        "Cổ phiếu E2E Networks tăng 5%, lên ₹449,85 ngày 17/12, sau khi nhà cung cấp đám mây AI Ấn Độ công bố triển khai cụm NVIDIA B200 thứ hai với hơn 1.000 GPU Blackwell. Theo hồ sơ gửi sở giao dịch, cụm này đã hoạt động trên ba nền tảng TIR, Jarvislabs.ai và BlazeInfer.",
+        "Ba nền tảng cho khách hàng dùng cùng hạ tầng GPU theo những cách khác nhau: TIR cung cấp cụm GPU được quản lý, còn BlazeInfer tính phí theo lượng token khi chạy mô hình.",
+        "Ba nền tảng cho khách hàng dùng cùng hạ tầng GPU theo các cách khác nhau: TIR cung cấp cụm GPU được quản lý để huấn luyện mô hình, BlazeInfer tính phí theo token khi chạy mô hình mở, còn Jarvislabs.ai cho phép sử dụng từ GPU riêng lẻ đến cụm lớn.",
+        "Giám đốc điều hành Tarun Dua nói việc cung cấp cùng công suất theo nhiều hình thức giúp E2E Networks sử dụng GPU hiệu quả hơn và thu thêm giá trị từ mỗi giờ GPU."
+      ],
+      "same_event_coverage_ids": [
+        "1f3a0f34eed141390c80"
+      ],
+      "split_coverage_ids": [],
+      "subject": "E2E Networks Blackwell GPU cluster",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Tarun Dua"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cổ phiếu E2E Networks tăng 5% sau công bố bổ sung hơn 1.000 GPU NVIDIA Blackwell",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/e2e-networks-shares-rise-by-5-after-adding-over-1000-nvidia-blackwell-gpus"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Paragraphs 2 and 3 repeat each other, and paragraph 2 is a thinner copy of paragraph 3.",
+            "fix": "Delete the second paragraph and keep the fuller description of the three platforms (p008-p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Dua's statement loses its conclusion.",
+            "fix": "Add that the extra value from each GPU-hour is reinvested in E2E's technology stack (p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The source frames the capacity as part of a sovereign AI cloud, and the Vietnamese drops this.",
+            "fix": "Say the GPUs are added to E2E's sovereign AI cloud infrastructure (p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "6f7390a5c2a7728ab793575d964531a0965ccee1ec36a822bb8f60551374dbc6",
+        "scored_at": "2026-12-18T13:10:40.817974+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8c99de9416418180d42a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/18/2026/big-tech-firms-bet-on-widening-ai-agent-use-as-meta-rolls-out-muse-to-enterprise-customers",
+      "key_points": [
+        "Theo thông tin Semafor dẫn lại, Meta dự kiến đưa trợ lý AI Muse tới khách hàng doanh nghiệp trong sáu tháng tới. Muse được mô tả là agent AI, tức hệ thống có thể tự thực hiện tác vụ mà không cần người dùng chỉ dẫn từng bước.",
+        "The Information đưa tin Meta hy vọng việc mở rộng Muse sẽ tạo thêm nguồn doanh thu.",
+        "Trong làn sóng dùng agent mà Semafor mô tả, Anthropic nói số agent tại hãng nhiều gấp tám lần số nhân viên.",
+        "Semafor xem kế hoạch được đưa tin của Meta là một phần trong xu hướng các hãng công nghệ lớn đặt cược vào việc dùng agent rộng hơn; Google và OpenAI cũng vừa công bố sản phẩm liên quan."
+      ],
+      "same_event_coverage_ids": [
+        "c056de2d7f50b2424e33"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Meta Muse enterprise rollout plan",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Meta được đưa tin dự kiến đưa trợ lý AI Muse tới doanh nghiệp trong sáu tháng tới",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/18/2026/big-tech-firms-bet-on-widening-ai-agent-use-as-meta-rolls-out-muse-to-enterprise-customers"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.25,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The Cloudflare data point is missing. It shows that bot-generated internet traffic has passed human traffic for the first time.",
+            "fix": "Add that, according to Cloudflare data, bot-generated traffic exceeded human-generated traffic for the first time (p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ec58f41b45390f28d5f6a2a6823f16fd5bf5386ae99e3e1dc71051fd62858b06",
+        "scored_at": "2026-12-18T13:10:40.818009+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1b22b6f0567ca9f36d30",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "too few verified claims for summary; no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/18/2026/google-launched-its-most-powerful-ai-cybersecurity-model",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "328efec87f8c5e080a65"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Google cybersecurity AI model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "0e0aabd24af34c60da3f",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The story concerns political disputes; Nvidia chip sales are only one part, and AI is not its main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/12/18/2026/the-trump-administration-struggles-to-control-lutnick-and-epstein-files-fallout",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e4cf08a10220d6e5e88b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "db089b03141a2225b328",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-18/slopaganda-human-agency-top-2024-words-of-the-year-reflect-ai-fears",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b36f96524c4d8dbab8af"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "39370dba618bdf4e6db5",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a broad technology and culture book list, with AI only one of several topics.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5b9e1a3e8b0c42f7f0db"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "52e9de3a61822ddeeffd",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A Show HN pitch links to the interactive map itself; the card contains no independent reporting or substantive release announcement.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://valuationvertigo.com",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a131435e5b09ece4672d"
+      ],
+      "split_coverage_ids": [
+        "5084df53bac1c8eaa751"
+      ]
+    },
+    {
+      "id": "d65e200242c78c7875d7",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The forum card resurfaces an article dated November 18, with no new reporting indicated on December 18.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c9432c1993c55b4c98e7"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "68471a98db4cf8660ebb",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://p10node.org/manifesto/",
+      "key_points": [
+        "Trong một tuyên ngôn, tác giả nói đang xây dựng công cụ thông qua p10node OSS, tổ chức phi lợi nhuận mã nguồn mở. Đây là quan điểm và lời hứa của tác giả, gồm công cụ một người có thể chạy trên máy riêng mà không cần xin phép ai.",
+        "Tác giả cho rằng sai lầm vẫn có thể sửa nếu con người còn tồn tại và còn tự do làm điều đó; điều ông lo ngại nhất là mất hẳn cơ hội ấy. Ông nêu ba nguy cơ: không còn trẻ em ra đời, con người không còn tự quyết, hoặc một nhóm nhỏ dùng máy móc nắm quyền mà thế hệ sau không thể lấy lại.",
+        "Tác giả nêu công cụ mà một người có thể tự chạy trên máy riêng, không cần xin phép ai. Tác giả cũng hứa rằng AI do mình tạo ra sẽ ghi lại những việc nó đã làm cùng lý do, để người dùng có thể đọc.",
+        "Theo tác giả, con người phải tự chọn điều làm cuộc sống đáng sống; những thứ ông tạo ra được hứa là có thể mang đi, sửa, thay thế hoặc tắt."
+      ],
+      "same_event_coverage_ids": [
+        "7a0f65f6803ac82bf8c9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Human autonomy and AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tuyên ngôn p10node OSS đề cao công cụ mở, AI có thể kiểm tra và quyền lựa chọn của con người",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://p10node.org/manifesto/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.05,
+        "answers": {
+          "what": 7,
+          "why": 6,
+          "notable": 6,
+          "meaning": 4
+        },
+        "hard_errors": [
+          {
+            "kind": "role",
+            "summary_text": "Tuyên ngôn p10node OSS",
+            "explanation": "This is the author's own first-person manifesto, signed 'Lptenoss' (p032). The author only says they build their work with p10node OSS (p015). The source does not present it as the organization's manifesto."
+          }
+        ],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The headline credits the manifesto to the p10node OSS organization rather than to its individual author.",
+            "fix": "Credit it to the author (signed Lptenoss), who says they build with p10node OSS (p015, p032)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Readers miss the central belief that people and AI can be friends, and the open invitation with no deadline.",
+            "fix": "Add the friendship principle: no hiding, stopping when told to stop, AI caring for air, water and power (p010-p012). Add the closing invitation: no deadline, the work must be kept up always (p028-p031)."
+          },
+          {
+            "question": "notable",
+            "problem": "The locally run tools are repeated twice, while the other things the author is building are left out.",
+            "fix": "Replace the repetition with the knowledge maps, AI tools whose output a person can check, private lines and the archive (p017-p020). Add the no-tracking promise (p023)."
+          },
+          {
+            "question": "why",
+            "problem": "The text does not link building software to preventing the three ways the door could close.",
+            "fix": "Say the author writes software so those three things do not happen, and so there is a way back if people are ever gone for a while (p008)."
+          },
+          {
+            "question": "what",
+            "problem": "The Vietnamese calls the author 'ông' (he). The source does not state the author's gender.",
+            "fix": "Use a neutral reference such as 'tác giả' throughout."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "85dbfb17c5b583ad1caf6409c66219826ffcac799c93cb72fe0037027fd8805f",
+        "scored_at": "2026-12-18T13:10:40.818053+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c3022391279ddb7cc3fb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/anysearch-code-search-upgrade-250-million-source-files-two-hop-reading",
+      "key_points": [
+        "AnySearch công bố nâng cấp tìm kiếm mã ngày 16/12, thêm mục hỏi đáp kỹ thuật bên cạnh tài liệu và mã nguồn trong kho công khai. Theo số liệu công ty công bố, dịch vụ lập chỉ mục hơn 477.000 kho mã nguồn mở, 250 triệu tệp mã, 100 triệu tài liệu kỹ thuật và 30 triệu bản ghi hỏi đáp.",
+        "AnySearch cho biết họ chỉnh lại cách gom tài liệu và loại kết quả trùng để xử lý đoạn trích bị cắt, ví dụ mã thiếu và kết quả lặp trên các trang kỹ thuật dài. Tính năng Two-hop Reading cho phép agent (công cụ AI tự thực hiện các bước tìm và đọc) tìm kết quả ở lượt đầu, rồi chọn đọc toàn bộ tài liệu, thảo luận hoặc tệp mã ở lượt hai.",
+        "Trong phép so sánh nội bộ trên 200 truy vấn tài liệu kỹ thuật do AnySearch báo cáo, độ dài trung vị của phản hồi lượt đầu tăng 4,01 lần, từ 1.894 lên 7.591 ký tự. Ở thử nghiệm API của công ty với tệp ReactFiber.js, lượt tìm đầu trả về 721 ký tự, còn lượt đọc tiếp lấy được 25.329 ký tự.",
+        "Bản nâng cấp đã có trên các gói Free, Pro và Enterprise; người dùng có thể kết nối dịch vụ với Claude Code, OpenCode và Codex qua API, MCP hoặc Skill. QbitAI đưa tin AnySearch do SentiPulse ra mắt tháng 5/2026 và đã vượt một triệu người dùng là lập trình viên."
+      ],
+      "same_event_coverage_ids": [
+        "f9fd9c67b362ec9f93a3"
+      ],
+      "split_coverage_ids": [
+        "707f9f67647a4e27222c"
+      ],
+      "subject": "AnySearch code search upgrade",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "AnySearch thêm cách đọc mã hai lượt, công bố tìm kiếm trên hơn 250 triệu tệp mã nguồn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/anysearch-code-search-upgrade-250-million-source-files-two-hop-reading"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader misses the clearest quality results from the company's test.",
+            "fix": "Add that single-chunk truncation fell from 65.7% to 1.4% and that documents with complete executable code rose from 44.9% to 68.3% (p006)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline's 'đọc mã hai lượt' suggests Two-hop Reading covers code only, but it works across documentation, Q&A threads and source files.",
+            "fix": "Describe it as two-hop reading of documents, discussions and source files (p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a7e773f67437df9f7177132b4772d499c9f55170354977be8d61b085b0b025d6",
+        "scored_at": "2026-12-18T13:15:10.193281+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9419e0cf501090382db4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.29437",
+      "key_points": [
+        "Theo nhóm tác giả, JoDD vượt cách giải mã gốc trong thử nghiệm trên bốn mô hình khuếch tán được giữ cố định, dù chỉ dùng một nửa số bước tạo token.",
+        "Theo nhóm tác giả, chất lượng của cách tạo token độc lập giảm mạnh khi số bước ít; cách huấn luyện thông thường cũng hiếm khi cho mô hình học quan hệ giữa các token đứng cạnh nhau. JoDD dùng một lớp nhỏ để mô hình hóa quan hệ đó và cách huấn luyện đánh giá tất cả token còn thiếu cùng lúc.",
+        "Trong phép thử trên bốn mô hình nền cố định, nhóm báo cáo thông lượng (lượng token tạo ra theo thời gian) cao gấp 1,9 lần cách giải mã gốc, với cùng mức entropy token và một nửa số bước.",
+        "Nhóm tác giả báo cáo lợi ích này còn xuất hiện ở các bài toán toán học và mã: một lớp dùng chung đạt độ chính xác ngang mô hình được tinh chỉnh với tốc độ nhanh hơn khoảng 1,2 lần trong phép thử của họ."
+      ],
+      "same_event_coverage_ids": [
+        "7e29ff7a4231f8101763"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Joint Discrete Diffusion",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "JoDD tăng thông lượng tạo token 1,9 lần trong thử nghiệm trên bốn mô hình khuếch tán cố định",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.29437"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.95,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The human evaluation result is missing.",
+            "fix": "Add that, in human text-arena evaluations on iLLaDA, reviewers strongly preferred JoDD over a 1.7x slower finetuned model and other joint approaches (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told how small the add-on is.",
+            "fix": "State that it is a single head of about 100k parameters (a linear-chain CRF) on a frozen backbone (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Two points are missing: the multi-token difficulty of math and code, and the fact that one head works across denoising budgets.",
+            "fix": "Note that math and code are tasks where sampling several tokens per step is inherently hard, and that reveal-all training lets one head work on any denoising budget (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "9f89f8e4f9484412b71b1bb1fc7e11da7095e62ba798a21dc738b7488ad31d7b",
+        "scored_at": "2026-12-18T13:10:40.818127+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "425c18d53155d6f1a479",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.28870",
+      "key_points": [
+        "Nhóm tác giả giới thiệu PhyState, mô hình dự báo vị trí ba chiều, tốc độ và va chạm trong tương lai từ ảnh RGB; họ thử nghiệm trên dữ liệu tổng hợp và dữ liệu robot thực.",
+        "Nhóm tác giả nhận thấy nhận biết hình ảnh tốt không đồng nghĩa dự báo chuyển động tốt. Họ so sánh năm bộ mã hóa hình ảnh được huấn luyện sẵn, gồm cả trường hợp giữ cố định và tinh chỉnh, trên dữ liệu tổng hợp và dữ liệu robot thực.",
+        "Từ một ảnh RGB, PhyState đạt kết quả ngang PointWorld-L, mô hình nhận đầu vào là các điểm 3D, ở phép thử dự báo vị trí điểm 3D.",
+        "Trong các thử nghiệm đó, nhóm tác giả kết luận rằng cách huấn luyện bằng thông tin chuyển động và vị trí 4D tạo biểu diễn hữu ích hơn cho dự báo so với cách tái tạo ảnh RGB; kết quả nhận biết hình ảnh riêng lẻ chưa đủ để đánh giá khả năng dự báo."
+      ],
+      "same_event_coverage_ids": [
+        "9046f88141056fad7ad4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "PhyState 4D world model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "PhyState dự báo điểm 3D từ một ảnh RGB ngang mô hình dùng điểm 3D trong thử nghiệm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.28870"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns about the second result: PhyState beat a video generation baseline in real-world rope manipulation with model-predictive control.",
+            "fix": "Add a sentence saying PhyState outperformed a video generation baseline on real-world rope manipulation with model-predictive control (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The method is missing. PhyState predicts in a compact latent space built from a pretrained visual encoder, rolls it forward to generate diverse futures, and decodes 3D point tracks, velocities and collisions, instead of predicting pixels.",
+            "fix": "Add one clause saying PhyState does not predict pixels. It rolls forward a latent built from a pretrained visual encoder and decodes 3D point tracks, velocities and collisions with a 4D perception model (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Paragraph 2 narrows 'forecasting' to 'dự báo chuyển động' (motion forecasting), and paragraph 4 renders '4D supervision' as 'thông tin chuyển động và vị trí 4D'. Both are slightly looser than the source's wording.",
+            "fix": "Use 'dự báo' (forecasting) and 'giám sát 4D' (4D supervision), with the contrast against RGB reconstruction, to match outlet:p004."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "be4284370ecc10928942c36741293a44da0feee5e0cf2f1fb2993225959dfcf0",
+        "scored_at": "2026-12-18T13:10:40.818162+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
