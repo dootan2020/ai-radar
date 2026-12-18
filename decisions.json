@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T07:22:52.890274+00:00",
-  "input_generated_at": "2026-12-18T06:47:11Z",
+  "generated_at": "2026-12-18T09:19:43.502292+00:00",
+  "input_generated_at": "2026-12-18T08:47:08Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -281147,10 +281147,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-trends/agentic-ai-got-its-own-exams-in-2026",
       "key_points": [
-        "Đến tháng 12/2026, theo Analytics India Magazine, gần như mọi nền tảng AI tác nhân lớn đều bán chứng chỉ kiểm tra kỹ năng xây dựng hệ thống AI có thể thực hiện công việc qua nhiều bước. Các bài thi được bài viết nêu gồm của Anthropic, Google, Microsoft, GitHub, NVIDIA và LangChain, với nội dung và điều kiện dự thi khác nhau.",
-        "Analytics India Magazine cho biết doanh nghiệp bắt đầu cần phân biệt ai thực sự xây dựng được hệ thống AI tác nhân khi chúng xuất hiện trong công việc tiền lương, chăm sóc khách hàng và phát triển phần mềm.",
-        "Chứng chỉ Google giá 200 USD gồm bài thi 50–60 câu và phần thực hành được chấm điểm, nhưng chỉ có hiệu lực một năm. Ngược lại, khóa học kèm bài thi CAASA của ADaSci bao quát nhiều công cụ và chứng chỉ không hết hạn, song bài thi trắc nghiệm không có phần thực hành được chấm điểm như Google.",
-        "Analytics India Magazine nhận xét một chứng chỉ riêng lẻ chỉ là tín hiệu năng lực yếu, bởi kỳ thi không kiểm tra được những trục trặc sau khi hệ thống AI tác nhân được đưa vào sử dụng. Bài viết đề xuất kết hợp chứng chỉ về kiến trúc và quản trị không phụ thuộc một nhà cung cấp, bài thi của nền tảng nơi làm việc sử dụng, cùng một hệ thống AI tác nhân đang chạy mà người học giải thích được."
+        "Theo Analytics India Magazine, đến tháng 12/2026, gần như mọi nền tảng AI tác nhân lớn đều bán chứng chỉ; AI tác nhân là hệ thống có thể thực hiện công việc qua nhiều bước. Bài thi riêng có giá từ 99 USD với Anthropic và LangChain đến 200 USD với Google và NVIDIA; Microsoft và GitHub định giá theo quốc gia.",
+        "Theo bài viết, khi AI tác nhân đi từ trình diễn sang xử lý lương, chăm sóc khách hàng và phát triển phần mềm, nhà tuyển dụng bắt đầu tìm cách phân biệt ai thực sự xây dựng được hệ thống.",
+        "Bài thi của Google có phần thực hành sau bài kiểm tra 50–60 câu, giá 200 USD và chứng chỉ chỉ có hiệu lực một năm. Ngược lại, CAASA của ADaSci dạy về nhiều nền tảng và chứng chỉ không hết hạn, nhưng bài thi trắc nghiệm không có phần thực hành được chấm điểm như của Google.",
+        "Analytics India Magazine nhận xét riêng chứng chỉ là tín hiệu năng lực yếu: phần lớn chứng chỉ của nhà cung cấp hết hạn sau một hoặc hai năm, còn bài thi không kiểm tra được sự cố sau khi tác nhân được triển khai. Tác giả khuyên kết hợp kiến thức chung, chứng chỉ của nền tảng nơi làm việc và một tác nhân hoạt động có thể giải thích từng dòng mã; ADaSci, đơn vị cấp CAASA được bài viết nhắc đến, thuộc Analytics India Magazine."
       ],
       "same_event_coverage_ids": [
         "21e3c1ce47d621ea0e7a"
@@ -281164,7 +281164,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Chứng chỉ AI tác nhân nở rộ năm 2026, nhưng riêng một kỳ thi chưa chứng tỏ năng lực vận hành",
+      "editorial_headline_vi": "Chứng chỉ AI tác nhân có bài thi giá 99–200 USD, nhưng nhiều chứng chỉ sớm hết hạn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -281177,34 +281177,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 8.2,
         "answers": {
           "what": 8,
           "why": 9,
           "notable": 8,
-          "meaning": 7
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The Vietnamese gives post-deployment failures as the reason a certificate is a weak signal. The source's stated reason is that most vendor credentials lapse within one or two years and force repeated resits (p034). The point about post-deployment failures is a separate one (p035).",
-            "fix": "Give both reasons: credentials expire within one to two years, and no exam can test what goes wrong after an agent ships."
-          },
-          {
-            "question": "what",
-            "problem": "The reader does not learn the typical price range or that most credentials tie the holder to one platform and expire within one to two years.",
-            "fix": "Add that most exams cost $99–200, are tied to one vendor and expire within one to two years (p002–p003, p009)."
+            "problem": "The advice is softened to 'kết hợp kiến thức chung' (combine general knowledge). The source recommends a specific credential: one vendor-neutral certification covering architecture and governance. The 'public repository' part of the third item is also dropped.",
+            "fix": "Write 'một chứng chỉ trung lập với nhà cung cấp về kiến trúc và quản trị' and 'một tác nhân chạy được trong kho mã công khai, giải thích được từng dòng' (outlet:p036)."
           },
           {
             "question": "notable",
-            "problem": "The reader is not told that ADaSci, the provider of the course the article favours, belongs to AIM, the publisher.",
-            "fix": "Note that ADaSci is part of AIM, which publishes Analytics India Magazine (p037)."
+            "problem": "The reader is never told that vendor exams test only one vendor's technology and tie the holder to that platform. This is a central criticism in the source.",
+            "fix": "Add that vendor credentials tie the holder to one platform and focus on that vendor's own technology (outlet:p003, p008, p014)."
           },
           {
-            "question": "meaning",
-            "problem": "The recommended working agent loses its specifics.",
-            "fix": "Say it should be a working agent in a public repository that the person can explain line by line (p036)."
+            "question": "what",
+            "problem": "The text leaves out how the series started: Anthropic's exam came first, in March. It also leaves out that the exam is open only to Claude Partner Network staff and free for the first 5,000.",
+            "fix": "Mention that Anthropic's Claude Certified Architect opened in March for partner staff only, free for the first 5,000 and $99 per attempt after that (outlet:p014)."
           }
         ],
         "writer_boats": [
@@ -281212,8 +281207,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "948e62837d8673551a0d1af94e2d4d696630aa9063ec2cafc6e7e94771992e58",
-        "scored_at": "2026-12-18T05:10:54.243118+00:00"
+        "prose_sha256": "5d725dfd50873b3f50f8a54d330105d412cb58dad8ec4a143d113682ee55d390",
+        "scored_at": "2026-12-18T09:19:43.482441+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -282191,10 +282186,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.29037",
       "key_points": [
-        "Nhóm tác giả giới thiệu DirectAct, cách dự đoán trực tiếp cả chuỗi thao tác của robot trong một lượt chạy mô hình, thay cho quá trình khử nhiễu lặp lại.",
-        "Nhóm nghiên cứu đặt vấn đề giảm lượng tính toán mà vẫn giữ hiệu quả điều khiển; họ so sánh các cách tạo thao tác trên Fast-WAM và một mô hình kết hợp hình ảnh, ngôn ngữ với hành động dựa trên π₀.₅. Trong từng bối cảnh thử nghiệm, dữ liệu và ngân sách huấn luyện được giữ tương đương.",
-        "Trên Fast-WAM/RoboTwin, tỷ lệ thành công trung bình của DirectAct kém mốc khử nhiễu mười bước chưa tới 0,25 điểm phần trăm, trong khi hai cách rút xuống một bước khác kém hơn 12 điểm phần trăm. Với Fast-WAM, DirectAct và cách mười bước cũng đạt tỷ lệ thành công trung bình tương tự nhau qua bốn tác vụ Franka ngoài đời thực.",
-        "Theo nhóm tác giả, các phép thử cho thấy dự đoán trực tiếp có thể giữ hiệu quả điều khiển tốt trong khi tăng tốc phần tạo thao tác 7,74–9,47 lần so với cách mười bước. Kết quả vẫn phụ thuộc bối cảnh: trên phép thử π-style VLA/LIBERO, DirectAct kém phương pháp tốt nhất 0,5 điểm phần trăm."
+        "Nhóm tác giả giới thiệu DirectAct, phương pháp dự đoán trực tiếp cả chuỗi thao tác của robot trong một lượt xử lý, không qua các bước khử nhiễu lặp lại.",
+        "Nhóm tác giả đặt câu hỏi liệu dự đoán trực tiếp có thể giảm tính toán mà vẫn giữ hiệu quả điều khiển; họ so sánh các cách tạo thao tác trên Fast-WAM và một mô hình VLA, với dữ liệu cùng ngân sách huấn luyện được đối chiếu trong từng môi trường thử nghiệm.",
+        "Trên Fast-WAM/RoboTwin, DirectAct kém mốc khử nhiễu mười bước chưa tới 0,25 điểm phần trăm về tỷ lệ thành công trung bình của tác vụ; hai cách rút xuống một bước khác kém mốc này hơn 12 điểm. Với Fast-WAM trên bốn tác vụ Franka ngoài đời thực, DirectAct và cách mười bước đạt tỷ lệ thành công trung bình tương tự; trên VLA/LIBERO, DirectAct kém phương pháp tốt nhất 0,5 điểm phần trăm.",
+        "Theo nhóm tác giả, dự đoán trực tiếp kết hợp hiệu quả điều khiển với xử lý nhanh hơn trong hai kiến trúc được thử: so với cách mười bước, phần tạo thao tác nhanh hơn 7,74–9,47 lần và toàn bộ hệ điều khiển nhanh hơn 1,19–1,98 lần, với chi phí mỗi lượt cập nhật huấn luyện tương tự."
       ],
       "same_event_coverage_ids": [
         "5a999a0e1362d7da4e7c"
@@ -282208,7 +282203,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "DirectAct dự đoán thao tác trong một lượt chạy, gần bằng mốc mười bước trên Fast-WAM/RoboTwin",
+      "editorial_headline_vi": "DirectAct gần bằng mốc mười bước trên RoboTwin, tăng tốc toàn bộ chính sách điều khiển 1,19–1,98 lần",
       "summary_sources": [
         {
           "id": "outlet",
@@ -282221,29 +282216,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.45,
+        "value": 9.35,
         "answers": {
           "what": 9,
           "why": 10,
-          "notable": 7,
+          "notable": 10,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "Only the action-expert speedup (7.74–9.47x) is given. A reader may assume the whole robot policy runs that much faster, but the source gives 1.19–1.98x for the full policy.",
-            "fix": "Add that the full policy speeds up 1.19–1.98x at a similar cost per training update (outlet:p004)."
-          },
-          {
             "question": "meaning",
-            "problem": "The finding that DirectAct reaches high closed-loop success earlier in training than the ten-step baseline on RoboTwin is missing, as are the multi-route results.",
-            "fix": "Mention the earlier training convergence on RoboTwin. Also mention that DirectAct matched or beat ten-step flow matching in multi-route tests where each scene had one demonstrated route (outlet:p004)."
+            "problem": "The text leaves out that DirectAct reaches high closed-loop success earlier in training. It also leaves out the multi-route result and its condition that each scene had one demonstrated route.",
+            "fix": "Add that on RoboTwin DirectAct learns faster than the ten-step baseline, and that in multi-route tests it matched or beat the baseline when each scene had one demonstrated route (outlet:p004)."
           },
           {
             "question": "what",
-            "problem": "The reader is not told that the method keeps the existing architecture and needs no noise sampling, velocity integration or teacher distillation.",
-            "fix": "Add that DirectAct keeps both the backbone and the action-expert architecture and needs no noise sampling, velocity integration or distillation (outlet:p004)."
+            "problem": "The reader does not learn that the method keeps the backbone and action-expert architecture and needs no teacher distillation. This is what separates it from other speed-up methods.",
+            "fix": "State that DirectAct keeps the existing architecture, sets the action embeddings to zero, and learns directly from robot demonstrations without distillation (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -282251,8 +282241,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "f94e6b5be2cc1b74c36739b3024dda27a89330b66bff4bb83d1b87f3bb76e0d5",
-        "scored_at": "2026-12-18T07:11:12.710368+00:00"
+        "prose_sha256": "ed3baa6bfa9a0406e68c58c721a96eb3b97ff3e59b70b353da31a8221ca1bf6c",
+        "scored_at": "2026-12-18T09:19:43.482488+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -282369,10 +282359,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.28983",
       "key_points": [
-        "Theo nhóm tác giả, Pelican-Sim 2.0 đứng đầu các mô hình được so sánh trên WorldOracle, WorldSimProbe và HTEWorld, những bộ đánh giá kết quả mô phỏng bằng các thước đo khác nhau. Đây là mô hình dự đoán hình ảnh tiếp theo khi được đưa hành động hoặc chỉ dẫn trong các tình huống di chuyển, lái xe và thao tác robot.",
-        "Nhóm tác giả cho biết việc thu thập trải nghiệm và lặp lại các hành động thử nghiệm bằng robot ngoài đời thực tốn kém. Pelican-Sim 2.0 kết hợp dữ liệu từ nhiều loại video và gọi lại hình ảnh trước đó của cảnh hoặc vật thể khi dự đoán.",
-        "Trên năm bối cảnh của WorldOracle, SV Score của Pelican-Sim 2.0, thước đo dùng để chấm video mô phỏng trong bộ đánh giá này, cao hơn mẫu đối chứng tốt nhất được liệt kê từ 5,53 đến 10,53 điểm. Ở TriWorldBench, nhóm tác giả báo cáo điểm nhất quán giữa ba góc nhìn là 87,68 và điểm phù hợp với tác vụ là 87,65 trên bảng xếp hạng chính thức.",
-        "Các kết quả mà nhóm tác giả công bố cho thấy mô hình dự đoán hình ảnh sau hành động đạt thứ hạng cao trong những bộ đánh giá được nêu; chúng là kết quả chấm mô phỏng, không phải phép đo robot thực hiện tác vụ ngoài đời."
+        "Nhóm tác giả báo cáo Pelican-Sim 2.0 dẫn đầu bảng xếp hạng chính thức TriWorldBench về độ nhất quán giữa ba góc nhìn, đạt 87,68 điểm, và mức phù hợp với tác vụ, đạt 87,65 điểm. Mô hình dự đoán hình ảnh sau hành động hoặc chỉ dẫn trong di chuyển, lái xe tự động, thao tác robot và thao tác bằng robot di động; nó kết hợp chuyển động với thao tác qua video hành động và mô hình khuếch tán ba luồng.",
+        "Theo nhóm tác giả, thu thập trải nghiệm và liên tục thử các hành động bằng robot ngoài đời thực tốn kém. Mô hình dùng bộ nhớ gọi lại hình ảnh trước đó của cảnh và vật thể có liên quan khi tạo hình ảnh vượt quá khoảng quan sát gần nhất.",
+        "Trên HTEWorld, nhóm báo cáo EWMScore của Pelican-Sim 2.0 đạt 64,50, hơn WEM (Wan2.2) 3,02 điểm. Trên năm bối cảnh WorldOracle, SV Score cao hơn mô hình đối chứng tốt nhất được liệt kê từ 5,53 đến 10,53 điểm; đây là so sánh điểm trong bộ đánh giá, không phải kết quả thử robot ngoài đời.",
+        "Theo nhóm tác giả, các thiết kế này giúp Pelican-Sim 2.0 đứng đầu nhóm mô hình được so sánh trên WorldOracle, WorldSimProbe và HTEWorld; nhóm cũng dự kiến công bố mã huấn luyện cùng trọng số mô hình."
       ],
       "same_event_coverage_ids": [
         "e6d96f3e13271749d7f3"
@@ -282386,7 +282376,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Pelican-Sim 2.0 dẫn đầu nhóm mô hình được so sánh trên nhiều bộ đánh giá mô phỏng",
+      "editorial_headline_vi": "Pelican-Sim 2.0 dẫn đầu bảng TriWorldBench về nhất quán ba góc nhìn và bám sát tác vụ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -282399,40 +282389,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.4,
+        "value": 8.95,
         "answers": {
           "what": 8,
-          "why": 8,
-          "notable": 7,
-          "meaning": 6
+          "why": 9,
+          "notable": 10,
+          "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "thước đo dùng để chấm video mô phỏng trong bộ đánh giá này",
-            "explanation": "The source never defines SV Score (outlet:p004). This explanation comes from the writer."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The TriWorldBench scores are given without saying Pelican-Sim 2.0 leads the official rankings, and the EWMScore result is missing.",
-            "fix": "Say it leads the official TriWorldBench rankings for tri-view consistency (87.68) and task alignment (87.65), and that its EWMScore of 64.50 beats WEM (Wan2.2) by 3.02 points (outlet:p004)."
+            "question": "what",
+            "problem": "The headline and first sentence lead with one benchmark ranking. The reader meets the main contribution, a single world model simulator covering four embodied domains, only afterwards.",
+            "fix": "Open with what Pelican-Sim 2.0 is, a single simulator predicting the visual consequences of actions across navigation, driving, manipulation and mobile manipulation, then give the rankings (outlet:p004)."
           },
           {
-            "question": "meaning",
-            "problem": "The closing caveat that these are not real-world robot measurements is the writer's framing, not the source's conclusion. The source's actual forward-looking point, releasing the code and weights, is missing.",
-            "fix": "Replace the caveat with the source's statement that the team will release training code and model weights, and credit the results to the design choices the source names (outlet:p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "SV Score is given a definition the source does not provide.",
-            "fix": "Drop the gloss, or say only that it is the score WorldOracle uses on its Core, Policy and Long settings (outlet:p004)."
+            "question": "why",
+            "problem": "The text gives the cost of real-robot data but not the source's point that generative world models are a complementary, scalable way to interact.",
+            "fix": "Add that the authors present the world model as a scalable complement to costly real-world interaction (outlet:p004)."
           },
           {
             "question": "what",
-            "problem": "The unified scope is thinned: mobile manipulation is missing, and so is the idea of modelling global movement and local manipulation together.",
-            "fix": "Mention all four domains, including mobile manipulation, and that movement and manipulation are represented as composable visual action videos modelled by a three-stream diffusion transformer (outlet:p004)."
+            "problem": "The three-stage training strategy is missing. It is how the model learns separate controls and then their combined effects from jointly annotated mobile-manipulation trajectories.",
+            "fix": "Briefly mention the three-stage training: general and embodied videos, then cross-domain multi-task control, then mobile-manipulation trajectories (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -282440,8 +282419,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "a4f9f35aa229517e129b05c554ae5bdc580cf8f9f782d3903db3e1b79582e961",
-        "scored_at": "2026-12-18T07:11:12.710436+00:00"
+        "prose_sha256": "b62d530031dac3400104b7fb6b568b2f2209ee3d39d89eb8cbeb7e8b96e20580",
+        "scored_at": "2026-12-18T09:19:43.482519+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -282615,6 +282594,853 @@
         "scorer_provider": "claude-code",
         "prose_sha256": "1833384816e4cc6b7a2fec25474a7492c1b6df99d6ca273c0ef59bca04cc0331",
         "scored_at": "2026-12-18T07:11:12.710492+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "543afa3c09b14e5bc71e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bài tổng hợp diễn biến thị trường tài chính; AI không phải chủ đề chính.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.scmp.com/business/markets/article/3378598/bullish-bets-brutal-losses-5-figures-caught-investors-eyes",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "63e429d307a806d623d4"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "372432e5739f9af51d08",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.28743",
+      "key_points": [
+        "Khảo sát của nhóm tác giả trên 224 học phần nhập môn học máy và AI tại 134 cơ sở công lập ở Đức cho thấy 59% học phần đặt mục tiêu tạo ra sản phẩm không yêu cầu sinh viên đánh giá hoặc diễn giải kết quả.",
+        "Nhóm tác giả cho biết các học phần này được thiết kế cho thời kỳ sinh viên tự áp dụng, đôi khi tự triển khai phương pháp; từ năm 2025, tác nhân AI (phần mềm tự thực hiện công việc) đã có thể làm những việc đó.",
+        "Theo khảo sát, không học phần nào nêu việc so sánh kết quả với một mốc cơ bản đơn giản là kết quả học tập, còn 15% chương trình nêu việc xác định mục tiêu phân tích.",
+        "Từ khảo sát các đề cương được viết trước khi tác nhân AI xuất hiện, nhóm tác giả đề xuất giữ phần hiểu kiến thức, giảm phần tự tạo sản phẩm và tăng phần đặt mục tiêu, kiểm tra, chịu trách nhiệm về kết quả."
+      ],
+      "same_event_coverage_ids": [
+        "80ca5745821273da593b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chương trình đào tạo machine learning",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Khảo sát 224 học phần tại Đức: nhiều chương trình học máy chưa yêu cầu sinh viên đánh giá kết quả",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://arxiv.org/abs/2612.28743"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.45,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn the authors' concrete proposals for practical work.",
+            "fix": "Add that the authors derive five principles for practical work, including that the university provides the same agent to all students and that passing depends on a discussion without the agent (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Paragraph 4 says the proposal comes from the survey ('Từ khảo sát...'). In the source the argument stands on its own, and the census only shows where courses start.",
+            "fix": "Present the argument (understanding stays, producing shrinks, judging grows) as the authors' position. Describe the census as a picture of courses' starting point before agents existed (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "One of the census findings is missing.",
+            "fix": "Add that a quarter of the modules require no practical work that students have to pass (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "55f103994f66a252567ba701b94d293de1e70b44abd7572c9e88fa6c98672be0",
+        "scored_at": "2026-12-18T09:08:54.536430+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5b902fc07948d43d93e0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
+      "key_points": [
+        "Theo SCMP, Bộ Công nghiệp và Công nghệ Thông tin Trung Quốc (MIIT) hôm thứ Năm thúc giục doanh nghiệp đẩy nhanh việc dùng AI để chặn các kênh liên lạc lừa đảo từ nguồn. Trung Quốc đang huy động các nhà mạng và doanh nghiệp internet lớn tham gia đợt tăng cường chống lừa đảo trực tuyến.",
+        "SCMP cho biết lừa đảo trực tuyến đang lan rộng, còn kẻ lừa đảo cũng khai thác công nghệ AI.",
+        "Bộ yêu cầu doanh nghiệp phối hợp giữa các ngành, siết đăng ký SIM và xử lý tài khoản trực tuyến có rủi ro cao để ngăn cuộc gọi lừa đảo.",
+        "Theo SCMP, yêu cầu của bộ còn bao gồm tăng giám sát ứng dụng di động và dịch vụ đám mây."
+      ],
+      "same_event_coverage_ids": [
+        "98354d5104365a374796"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Trung Quốc dùng AI chống lừa đảo trực tuyến",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bộ Công nghiệp và Công nghệ Thông tin Trung Quốc thúc giục dùng AI chặn kênh liên lạc lừa đảo từ nguồn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.65,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3132825dac1a2b595790d998e9a100f709f2cd82cd5f31477fb44c1ec764d107",
+        "scored_at": "2026-12-18T09:12:48.534513+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5c68d9976d57ad7e2186",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bài tổng hợp đầu tư deep tech trên nhiều lĩnh vực; AI chỉ là một phần trong đó.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/deep-tech/where-indias-deep-tech-money-went-in-2026",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7c6d1e0bce6deaac9795"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8b3ab1cf59458ed82bb2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4f9e40184309ccc01a3e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "llm-openai-via-codex 0.1a1",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "ab200a6c2848f923f76c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/mosi-moss-live-1-1-full-duplex-ai-always-on-standby-proactive-vision",
+      "key_points": [
+        "Theo thông báo của MOSI được Pandaily thuật lại, hãng phát hành MOSS-Live 1.1 ngày 14/12, bổ sung chế độ chờ Always On, phản hồi hình ảnh chủ động nhanh hơn và nhận diện người nói trong nhóm.",
+        "Pandaily cho biết hệ thống được thiết kế để hoạt động liên tục trên thiết bị thông minh và phần mềm; sau khoảng im lặng có thể cài đặt, phiên chuyển sang trạng thái chờ nhưng vẫn giữ kết nối. Người dùng có thể nói để đánh thức trợ lý mà không phải khởi động lại phiên.",
+        "Theo tài liệu API của MOSI, thời gian chờ được tính phí bằng 20% mức thông thường của thoại và video đang hoạt động. MOSI cho biết các nhà phát triển đã tích hợp MOSS-Live vào robot Unitree, Reachy Mini và kính Rokid dùng cho phiên dịch đồng thời.",
+        "MOSI nêu các trường hợp nhà phát triển đã tích hợp MOSS-Live vào phần cứng và ứng dụng; hãng cũng mở quyền truy cập API miễn phí từ ngày 14 đến 20/12."
+      ],
+      "same_event_coverage_ids": [
+        "db4235c6fe91b7a328b1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MOSI MOSS-Live 1.1",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "MOSI ra MOSS-Live 1.1: chế độ chờ giữ kết nối, tính phí bằng 20% mức thoại và video đang hoạt động",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/mosi-moss-live-1-1-full-duplex-ai-always-on-standby-proactive-vision"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.8,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 7,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader gets no performance evidence.",
+            "fix": "Add MOSI's reported Full-Duplex-Bench results against GPT-Live-1: pause-interruption 1.44% vs 10.37%, false triggers on irrelevant speech 2% vs 68%. Attribute them to MOSI (outlet:p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Paragraph 4 repeats the integration point instead of giving the developer path.",
+            "fix": "Replace the repetition with the planned monthly token plans and the developer demo program to January 1, 2027 with 2,000 API credits. Mention integration via WebSocket/WebRTC (outlet:p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told what makes MOSS-Live different from standard voice pipelines.",
+            "fix": "Briefly explain the dual-layer design: a foreground model handles live full-duplex speech and interruptions, and a background model handles reasoning and tool calls. Add the customizable turn-taking policies (outlet:p003, outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d2a90598ac87f9fbd7cf8bd01af28fb46bdb2225a7f74167f288d24c5ac53499",
+        "scored_at": "2026-12-18T09:08:54.536540+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b4e0579f2789b7a2ced0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/anysearch-code-search-upgrade-250-million-source-files-two-hop-reading",
+      "key_points": [
+        "Theo Pandaily dẫn QbitAI, AnySearch công bố nâng cấp tìm mã ngày 16/12, thêm code.qa cho hỏi đáp kỹ thuật bên cạnh code.doc cho tài liệu và code.snippet cho mã nguồn. Theo số liệu AnySearch công bố, dịch vụ lập chỉ mục hơn 477.000 kho mã nguồn mở, 250 triệu tệp mã, 100 triệu tài liệu kỹ thuật và 30 triệu mục hỏi đáp.",
+        "AnySearch nói họ chỉnh cách gom tài liệu và loại kết quả trùng để xử lý đoạn trích bị cắt, ví dụ mã thiếu phần và kết quả lặp trên trang kỹ thuật dài. Với Two-hop Reading, tác nhân lập trình (phần mềm tự tìm thông tin để làm việc) tìm kết quả ở lượt đầu rồi chọn đọc toàn bộ tài liệu, cuộc thảo luận hoặc tệp nguồn ở lượt sau.",
+        "Trong phép so sánh nội bộ 200 truy vấn tài liệu kỹ thuật do AnySearch báo cáo, độ dài trung vị phản hồi lượt đầu tăng 4,01 lần, từ 1.894 lên 7.591 ký tự. Cũng trong phép thử đó, tỷ lệ đoạn tài liệu đơn bị cắt giảm từ 65,7% xuống 1,4%, còn tỷ lệ tài liệu trả về chứa mã chạy được đầy đủ tăng từ 44,9% lên 68,3%.",
+        "Nâng cấp có trên các gói Free, Pro và Enterprise, kết nối qua API, MCP hoặc Skill với công cụ gồm Claude Code, OpenCode và Codex. Theo QbitAI, SentiPulse ra mắt AnySearch tháng 5/2026 và dịch vụ đã vượt một triệu người dùng là nhà phát triển."
+      ],
+      "same_event_coverage_ids": [
+        "f9fd9c67b362ec9f93a3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nâng cấp tìm kiếm code của AnySearch",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "AnySearch thêm tìm kiếm hỏi đáp kỹ thuật và đọc hai lượt trên chỉ mục hơn 250 triệu tệp mã nguồn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/anysearch-code-search-upgrade-250-million-source-files-two-hop-reading"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.15,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "Incomplete code examples and duplicate results are presented as examples of truncated snippets, but they are separate problems.",
+            "fix": "List them as three distinct issues: truncated snippets, incomplete code examples and duplicate results (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The query scoping options (library, repository, language, file path) and regex or exact-text matching are omitted.",
+            "fix": "Add one clause on the scoping and matching options (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "561ae1541747b4a765dc636cf70583427c55b0c3a71bfb7b336c81bbbea07c94",
+        "scored_at": "2026-12-18T09:12:48.534582+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "dbabe253724ec14ba77e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/lynnreal-ai-shanghai-innovation-institute-lynnreal-hand-world-model",
+      "key_points": [
+        "Theo báo cáo của Synced được Pandaily dẫn lại, LynnReal AI và Shanghai Innovation Institute đã mở mã nguồn LynnReal-Hand-Base và LynnReal-Hand-Fast, hai mô hình tạo video cho phép điều khiển cảnh bằng chuyển động bàn tay 3D. Bản phát hành gồm trọng số mô hình, mã chạy, bản trình diễn và dữ liệu huấn luyện được mã hóa sẵn.",
+        "Pandaily cho biết nhóm nghiên cứu tìm cách cân bằng độ chính xác của bàn tay với tốc độ phản hồi bằng bộ dữ liệu 100.000 đoạn tương tác thật và tổng hợp cùng quy trình huấn luyện ba giai đoạn. Khác nhiều mô hình điều khiển bằng góc máy hoặc bàn phím, LynnReal-Hand dùng hình bàn tay 3D được dựng lại; báo cáo nêu cảnh nhấc cần câu và lật thức ăn trong chảo.",
+        "Trong HandWorldBench, bộ đánh giá gồm 500 trường hợp, bản Base đứng đầu với điểm tổng hợp 67,20, hơn JointControlVideo, mốc dẫn đầu trước đó, 11,69 điểm; bản Fast đứng thứ hai với 61,87 điểm. Theo nhóm phát triển, bản Fast có 33 tỷ tham số, độ trễ trung bình 741 mili giây cho mỗi đoạn video và tốc độ ổn định 18,03 khung hình mỗi giây ở độ phân giải 540p trên một GPU H200.",
+        "Pandaily cho biết hai phiên bản dẫn cả sáu khía cạnh của HandWorldBench trước 14 hệ thống được đánh giá, gồm HunyuanVideo 1.5 và Wan2.2; kết quả này chỉ nói về bộ đánh giá đó."
+      ],
+      "same_event_coverage_ids": [
+        "a5415170134049c8c520"
+      ],
+      "split_coverage_ids": [],
+      "subject": "LynnReal-Hand",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "LynnReal-Hand-Base đứng đầu HandWorldBench; hai phiên bản dẫn sáu khía cạnh trước 14 hệ thống",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/lynnreal-ai-shanghai-innovation-institute-lynnreal-hand-world-model"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.4,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The headline leaves out the main event, the open-source release.",
+            "fix": "Put the open-sourcing of LynnReal-Hand in the headline (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that HandWorldBench was built by outside institutions (Tsinghua, Tianjin, Zhejiang, USTC and others), which bears on how much the ranking can be trusted.",
+            "fix": "Add the benchmark's developers (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "Ultra-Fast-VAE (17.8x faster decoding) and the Hugging Face download counts are omitted.",
+            "fix": "Optionally add the decoder speed-up (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1f79eb9b1d7cd7ec3b5852c7ae94f83e51b68f290215e7715c4f010c7a7b92b2",
+        "scored_at": "2026-12-18T09:12:48.534621+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "423e102750d0461761ba",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.29446",
+      "key_points": [
+        "Nhóm tác giả báo cáo phương pháp tự huấn luyện dựa vào bằng chứng hình ảnh nâng độ chính xác trung bình của Qwen3.5-9B từ 75,58% lên 78,61% trên 11 bộ đánh giá chuẩn.",
+        "Theo nhóm, cách dùng đáp án được mô hình trả lời nhiều nhất làm nhãn đúng có thể củng cố lỗi chung; qua bảy phiên bản thử trên POPE và HallusionBench, lỗi mà các câu trả lời đều mắc chiếm 14,5% đến 76,7% số đáp án sai được đa số chọn. Phương pháp mới dùng bộ phát hiện cố định để kiểm tra căn cứ trong hình ảnh và lập tập đáp án được hỗ trợ, thay cho việc lấy đáp án theo đa số.",
+        "Nhóm còn ghi nhận mức tăng 2,88 điểm ở Qwen2.5-VL-7B và 2,60 điểm ở Qwen3-VL-8B; với Qwen3.5-9B, mức tăng lớn nhất nằm ở CV-Bench, 4,85 điểm, và MMBench, 4,80 điểm.",
+        "Theo nhóm tác giả, đáp án có căn cứ từ hình ảnh đóng góp phần lớn mức cải thiện trong các bộ đánh giá, cao hơn cách lấy đáp án theo đa số 2,43 điểm. Bộ tạo câu hỏi chỉ được ghi nhận công khi cập nhật thử giúp bộ giải tiến bộ trên hình ảnh kiểm tra riêng; trong các phép thử của nhóm, bộ tạo câu hỏi được huấn luyện tăng thêm 1,30 điểm so với bản cố định."
+      ],
+      "same_event_coverage_ids": [
+        "9d70341e38bca27bb9cf"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chương trình học có căn cứ cho mô hình đa phương thức tự cải thiện",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trên 11 bộ đánh giá, cách tự huấn luyện dựa vào hình ảnh nâng độ chính xác trung bình của Qwen3.5-9B",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.29446"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 10,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that the method needs no task-specific QA labels, teacher model or answer judge, which is its key property.",
+            "fix": "State that it keeps the self-evolving setting with no human labels, teacher or judge (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The second failure mode, Proposer bias toward invalid or unhelpful questions, is missing, so the Proposer credit rule in the last paragraph lacks its motivation.",
+            "fix": "Briefly introduce the Proposer/Solver loop and both biases (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d63fdf43c338ddcb6bcbcab973545a63e31655d126562245faa828c78b2912b2",
+        "scored_at": "2026-12-18T09:12:48.534652+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "aa3aca5c48bda4ff2ad8",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.29360",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "96d8d02e5861d93d1e3d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chọn lớp để cắt giảm độ sâu mô hình ngôn ngữ",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "6fd1d683bc952fe7e357",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.29300",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "532a81da348cb54ae485"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tác động của dữ liệu sạch đến backdoor trong mô hình ngôn ngữ",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "38e1f3ef556e6cc176c4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.29130",
+      "key_points": [
+        "Nhóm tác giả giới thiệu StereoGraft, cách tạo video nổi từ mô tả bằng chữ hoặc chuyển video có sẵn sang dạng nổi bằng mô hình tạo video không cần huấn luyện lại.",
+        "Theo nhóm, video nổi đòi hỏi hình cho hai mắt phải khớp ở các bề mặt chung, đồng thời tạo được những vùng chỉ một mắt nhìn thấy. StereoGraft tách góc nhìn phải từ quá trình tạo góc nhìn trái, rồi định kỳ căn lại các bề mặt chung.",
+        "Trên Wan 2.1, StereoGraft đạt điểm chất lượng video nổi và chất lượng hình góc nhìn phải cao nhất trong các phương pháp được đánh giá, ở cả bốn mức lệch hình đã thử cho hai tác vụ.",
+        "So với phương pháp gần nhất không cần huấn luyện, StereoGraft giảm 18–22% mức thiếu nhất quán giữa hai góc nhìn khi chuyển video thật và tạo video nổi từ chữ trong chưa đến nửa thời gian, theo kết quả thử nghiệm của nhóm."
+      ],
+      "same_event_coverage_ids": [
+        "0e05edf9c64bf6416dd6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "StereoGraft",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trên Wan 2.1, StereoGraft dẫn đầu các cách được thử về chất lượng video nổi ở bốn mức lệch hình",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.29130"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 10,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn the key insight that lets the method work without training.",
+            "fix": "Add that depth from intermediate predictions stabilizes early in sampling, so the right view can branch early and spend most sampling steps on newly visible regions (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that the method works across backbones or that users control stereo separation.",
+            "fix": "Mention the tests on both Wan 2.1 and LTX-2.3 and the direct control over stereo separation (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f7a35b84d2504a1b0661c1decaafca3be9af9f8ed0724dddb24a2fe433a92d0c",
+        "scored_at": "2026-12-18T09:08:54.536655+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "095c522054e3f2f69635",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.28819",
+      "key_points": [
+        "Nhóm tác giả báo cáo rằng cách huấn luyện suy luận ẩn dựa trên hình học cải thiện Pass@1 trung bình tương đối 12,7%–35,5% so với cách chỉ thưởng đáp án đúng, trong các bài toán khó thử trên Llama 3 và Qwen 3.",
+        "Theo nhóm tác giả, cách chỉ thưởng đáp án đúng ít hướng dẫn các trạng thái suy luận ở giữa; trong nghiên cứu của họ, các trạng thái này có thể hội tụ về một điểm và làm giảm khả năng giải bài toán khó.",
+        "Nhóm tách chuỗi suy luận ẩn thành hướng chính và phần không gian vuông góc: họ liên hệ hướng chính với dạng logic cốt lõi, còn phần vuông góc với logic chuyển tiếp giữa các ý.",
+        "Theo nhóm tác giả, mục tiêu huấn luyện mới giảm sự hội tụ của các trạng thái trung gian và cung cấp thêm thông tin để tạo đáp án. Kết quả này được báo cáo cho các bài toán khó trong thử nghiệm trên Llama 3 và Qwen 3, với Pass@1 là thước đo tỷ lệ giải đúng trong một lần thử."
+      ],
+      "same_event_coverage_ids": [
+        "711634114f94eed8968b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Geometric decomposition of latent reasoning",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trên bài toán khó, cách huấn luyện suy luận ẩn theo hình học cải thiện Pass@1 của Llama 3 và Qwen 3",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.28819"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The evaluation setting is described only as 'hard problems', and the method's role is blurred.",
+            "fix": "Say the setting is difficult mathematical reasoning, and that the method is an auxiliary objective for distillation-based latent reasoning that aligns the latent chain with the language chain-of-thought's principal direction (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told what latent reasoning is for.",
+            "fix": "Add that latent chain-of-thought methods reason with continuous latent states, which cuts language chain-of-thought tokens to a small fixed budget (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "527fdbbe0ae06cf1bab503e4bd5e7a8b7ac26f598c6c2999b7d20468b18aa675",
+        "scored_at": "2026-12-18T09:08:54.536680+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1da7e8359a29c6055a83",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.28238",
+      "key_points": [
+        "Nhóm tác giả báo cáo rằng Depth-MOPD thu hẹp khoảng 90% khoảng cách chất lượng từ mô hình gốc tới các mô hình chuyên biệt trong thử nghiệm về toán, lập trình và làm theo chỉ dẫn, trên hai họ mô hình ở ba quy mô.",
+        "Theo nhóm tác giả, cách chưng cất chỉ giám sát đầu ra cuối bỏ qua khác biệt lớn ở các tầng giữa của mô hình; Depth-MOPD kết hợp dự đoán ở những tầng này từ nhiều mô hình chuyên biệt và chọn tầng cần học trong quá trình huấn luyện.",
+        "Trong thử nghiệm của nhóm, cách chọn tầng linh hoạt đạt kết quả tốt hơn cách giám sát mọi tầng dù dùng ít hơn 39,7% tài nguyên tính toán khi huấn luyện.",
+        "Phân tích của nhóm cho thấy các tầng giữa kết hợp chuyên môn từ nhiều mô hình rộng hơn đầu ra cuối trong phạm vi thử nghiệm này; khác biệt lớn giữa mô hình học trò và mô hình chuyên biệt vẫn tồn tại ở các tầng giữa khi chỉ chưng cất từ đầu ra."
+      ],
+      "same_event_coverage_ids": [
+        "96b38bce13f9270be22e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Depth-MOPD multi-teacher distillation",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trong ba nhóm tác vụ được thử, Depth-MOPD thu hẹp khoảng 90% khoảng cách tới mô hình chuyên biệt",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.28238"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told that Depth-MOPD beats all output-only baselines, by 8.2-14.5 percentage points of overall recovery over domain-routed MOPD, or that it surpasses the coding specialist on average at every scale.",
+            "fix": "Add one sentence with the 8.2-14.5 point margin over domain-routed MOPD and the result that it beats the coding specialist on average at every scale (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The analysis finding is cut short. The reader misses that fusion shifts from balanced mixtures in early layers to domain-specific mixtures in deeper layers.",
+            "fix": "State that intermediate layers shift from balanced early mixtures to domain-specific deeper ones (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The fusion mechanism is described too loosely. The reader does not learn that specialists' predictions are weighted by alignment with the student's needs along student trajectories, or that the layers chosen online are the high-loss ones.",
+            "fix": "Say that predictions are fused with weights based on alignment with the student's needs, and that high-loss layers are selected online (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "fb8f4b0c4b004d8883f45f8200819f44d7c60ebae574e0df992350127a542404",
+        "scored_at": "2026-12-18T09:08:54.536707+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
