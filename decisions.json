@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T23:26:23.141404+00:00",
-  "input_generated_at": "2026-12-17T22:46:27Z",
+  "generated_at": "2026-12-18T01:14:12.351568+00:00",
+  "input_generated_at": "2026-12-18T00:46:44Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -277155,10 +277155,10 @@
       "use_original_title": false,
       "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "key_points": [
-        "Theo Google, Gemini Live Duplex 1 đứng đầu Artificial Analysis Speech-to-Speech Index, chỉ số đánh giá mô hình đối thoại âm thanh; Gemini Live 1 xếp thứ ba.",
-        "Google cho biết AI giọng nói thường buộc người dùng chờ đến lượt, thậm chí dừng đột ngột khi họ đáp ngắn lúc máy đang nói; Duplex 1 có thể nhìn, nghe và nói đồng thời. Với Live 1, Google nói hãng đáp ứng phản hồi của nhà phát triển về chất lượng giọng nói, giá khi mở rộng và khả năng hoàn thành tác vụ đa ngôn ngữ.",
-        "Theo Google, Duplex 1 đạt trung bình 88,4% trên Full-Duplex-Bench v1.5 (bài kiểm tra xử lý lời chen ngang, tín hiệu lắng nghe và tiếng nói nền); tỷ lệ hoàn thành tác vụ đa ngôn ngữ của Live 1 trên Tau-Bench 3.0 Voice đạt 88,0%, so với 79,2% ở mẫu trước.",
-        "Theo Google, Duplex 1 tiếp tục theo dõi camera hoặc màn hình khi đang nói nếu được cấp quyền, cho phép người dùng trao đổi ngay về hình ảnh; mô hình này chủ yếu tối ưu cho tiếng Anh."
+        "Google giới thiệu Gemini Live 1 và Gemini Live Duplex 1; theo hãng, Duplex 1 là mẫu đàm thoại hai chiều đầu tiên của họ, có thể nhìn, nghe và nói đồng thời.",
+        "Google nói Live 1 đáp ứng phản hồi của nhà phát triển về chất lượng giọng nói, chi phí khi mở rộng và khả năng hoàn thành tác vụ đa ngôn ngữ. Theo hãng, AI giọng nói thường buộc người dùng chờ đến lượt; Duplex 1 có thể phát tín hiệu đang lắng nghe hoặc xen vào để chỉ ra sai sót.",
+        "Trên Full-Duplex-Bench v1.5 (bài kiểm tra cách xử lý ngắt lời, tín hiệu lắng nghe và tiếng nói nền), Google cho biết Duplex 1 đạt trung bình 88,4%. Theo Google, trên Tau-Bench 3.0 Voice, Live 1 hoàn thành 88,0% tác vụ đa ngôn ngữ, so với 79,2% của mẫu trước; token đầu vào lưu đệm của cả hai mẫu được giảm giá 95%.",
+        "Google đã cho phép thử cả hai mẫu trong Google AI Studio và dùng qua Live Interactions API; Live 1 cũng có trên ứng dụng Gemini cho điện thoại. Theo Google, Duplex 1 cho phép người dùng chỉ hình ảnh và trao đổi mà không phải chờ lượt nói, nhưng mẫu vẫn chủ yếu tối ưu cho tiếng Anh."
       ],
       "same_event_coverage_ids": [
         "458bc974533d8da5ee07",
@@ -277173,7 +277173,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Theo Google, Gemini Live Duplex 1 đứng đầu chỉ số đối thoại âm thanh, chủ yếu tối ưu cho tiếng Anh",
+      "editorial_headline_vi": "Google ra mắt Gemini Live 1 và Duplex 1; Duplex vừa nhìn, nghe, nói nhưng chủ yếu tối ưu cho tiếng Anh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -277188,29 +277188,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.85,
+        "value": 7.75,
         "answers": {
-          "what": 5,
+          "what": 8,
           "why": 9,
-          "notable": 8,
-          "meaning": 6
+          "notable": 7,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "notable",
+            "problem": "The reader misses the strongest comparative result: Duplex 1 debuts at #1 and Live 1 at #3 on the Artificial Analysis Speech-to-Speech Index, and both models lead Hume's Real World VoiceEQ leaderboard.",
+            "fix": "Add the Artificial Analysis ranking and the Hume lead, credited to Google (outlet:p008)."
+          },
+          {
             "question": "what",
-            "problem": "The launch itself is never stated, so a reader may not realize these are newly released models.",
-            "fix": "Open by saying Google has just introduced Gemini Live 1 and Gemini Live Duplex 1 (p002)."
+            "problem": "Live 1's role is never stated, so the reader does not learn that it is the production model for voice agents at global scale across 70+ languages and 2000+ voices.",
+            "fix": "Describe Live 1 as the production real-time dialogue model for voice agents in 70+ languages (outlet:p004)."
           },
           {
             "question": "meaning",
-            "problem": "The reader does not learn where the models can be used.",
-            "fix": "Add that both are available today in Google AI Studio and through the Live Interactions API, and that Live 1 powers Gemini Live in the Gemini mobile app (p006)."
+            "problem": "The headline gives the English-only optimization the same weight as the launch itself. The source treats it as a secondary limit on Duplex 1.",
+            "fix": "Lead the headline with the launch or the #1 ranking and keep the English limit in the body (outlet:p005, outlet:p008)."
           },
           {
-            "question": "notable",
-            "problem": "The pricing change and Live 1's scale are left out.",
-            "fix": "Mention the 95% discount on cached input tokens (p009) and Live 1's support for 70+ languages and 2000+ voices (p004)."
+            "question": "meaning",
+            "problem": "The reader does not learn that every audio stream from both models carries an imperceptible SynthID watermark.",
+            "fix": "Add one sentence on the SynthID watermark and the adapted safety evaluations (outlet:p037)."
           }
         ],
         "writer_boats": [
@@ -277218,8 +277223,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "171852a83f49ae9770d9a637c370e507a3511d5b6aaacf7d94264cd9a19dafb8",
-        "scored_at": "2026-12-17T19:47:30.638133+00:00"
+        "prose_sha256": "42a82b3d4726730013ef77bfd093b9b61343c7b68c4ebff401827d2267f9c78f",
+        "scored_at": "2026-12-18T01:14:12.337370+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -278967,10 +278972,10 @@
       "use_original_title": false,
       "source_url": "https://www.nextgov.com/artificial-intelligence/2026/12/house-democrats-release-ai-bill-rights-ahead-next-congress/417841/",
       "key_points": [
-        "Phe Dân chủ tại Hạ viện Mỹ công bố AI Bill of Rights gồm 10 nguyên tắc định hướng cách đảng này tiếp cận việc quản lý trí tuệ nhân tạo. Ủy ban của phe Dân chủ về AI và kinh tế đổi mới xây dựng khuôn khổ này sau một năm làm việc, với sự ủng hộ của Hakeem Jeffries.",
-        "Khuôn khổ lập luận rằng người Mỹ không thể chỉ trông vào doanh nghiệp tự giám sát, nên đề xuất quy trình thẩm định bắt buộc trước khi triển khai các mô hình AI tiên tiến. Văn bản cũng đề xuất để quan chức chính phủ đủ chuyên môn thẩm định một số năng lực liên quan đến hạt nhân, sinh học, hóa học và an ninh mạng, thay vì chỉ giao cho bên kiểm toán tư nhân.",
-        "Đề xuất thẩm định bắt buộc mô hình AI tiên tiến trước khi triển khai là một nội dung cụ thể của khuôn khổ. Văn bản còn đề xuất bảo vệ người dân trước tác động của trung tâm dữ liệu, gồm hóa đơn điện và nước tăng, đồng thời yêu cầu công cụ giúp cha mẹ giữ an toàn cho trẻ trên mạng.",
-        "Jeffries nói Hạ viện sẽ biểu quyết AI Bill of Rights dưới dạng nghị quyết vào đầu khóa Quốc hội tới; hiện đây là khuôn khổ đề xuất, chưa phải những quy định đã được thông qua."
+        "Phe Dân chủ tại Hạ viện Mỹ công bố AI Bill of Rights gồm 10 nguyên tắc định hướng cách đảng này tiếp cận việc quản lý AI; Hakeem Jeffries nói Hạ viện sẽ biểu quyết văn bản dưới dạng nghị quyết vào đầu khóa Quốc hội thứ 120. Ủy ban do các dân biểu Ted Lieu, Josh Gottheimer và Valerie Foushee dẫn dắt soạn khuôn khổ sau một năm làm việc, với sự ủng hộ của Jeffries, người được chỉ định làm Chủ tịch Hạ viện.",
+        "Khuôn khổ lập luận rằng người Mỹ không thể chỉ dựa vào doanh nghiệp tự giám sát AI, nên đề xuất thẩm định bắt buộc trước khi triển khai các mô hình AI tiên tiến. Văn bản đề xuất quan chức chính phủ đủ chuyên môn, thay vì chỉ kiểm toán viên tư nhân, thẩm định các năng lực liên quan đến hạt nhân, sinh học, hóa học, an ninh mạng và khả năng AI tự cải thiện lặp đi lặp lại.",
+        "Văn bản còn đề cập quyền được bảo vệ trước tác động của trung tâm dữ liệu, gồm hóa đơn điện và nước tăng.",
+        "Ted Lieu nói khuôn khổ này đặt nền tảng cho các đạo luật hướng đến người dân; theo Hakeem Jeffries, Hạ viện sẽ biểu quyết văn bản dưới dạng nghị quyết vào đầu khóa Quốc hội tới."
       ],
       "same_event_coverage_ids": [
         "2b89deeeae981e60c66b"
@@ -278991,7 +278996,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Phe Dân chủ Hạ viện Mỹ công bố 10 nguyên tắc về AI, dự kiến biểu quyết dưới dạng nghị quyết",
+      "editorial_headline_vi": "Phe Dân chủ Hạ viện Mỹ công bố 10 nguyên tắc về AI, Jeffries nói Hạ viện sẽ biểu quyết nghị quyết",
       "summary_sources": [
         {
           "id": "outlet",
@@ -279004,34 +279009,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 8.2,
         "answers": {
           "what": 9,
           "why": 8,
-          "notable": 7,
+          "notable": 8,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The list of capabilities that need government review leaves out recursive self-improvement. The words 'một số' ('some') also blur that the source names a specific list.",
-            "fix": "Name all five capabilities: nuclear, biological, chemical, cyber and recursive self-improvement (outlet:p007)."
-          },
-          {
             "question": "meaning",
-            "problem": "Readers are not told that the framework is meant as groundwork for future legislation, or that Democrats plan to lead on AI protections next year.",
-            "fix": "Add Lieu's statement that the AI Bill of Rights lays the groundwork for legislation that puts people first (outlet:p005)."
+            "problem": "The reader does not learn that 21 members and 45 incoming members asked Jeffries to create a bicameral joint committee on AI.",
+            "fix": "Add the letter and its stated purpose: coordinating the many AI bills and moving quickly to legislate (p015, p016)."
           },
           {
             "question": "notable",
-            "problem": "Paragraph 3 repeats the mandatory-review point instead of covering other principles: civil rights and bias, jobs and worker protections, privacy and deepfakes, and the right to share in AI's wealth.",
-            "fix": "Replace the repeated sentence with one or two of these principles (outlet:p008, p009, p011, p012)."
+            "problem": "Only the safety review and data-center principles appear. The reader does not see the framework's scope across civil rights, jobs, children, privacy and deepfakes, education, and a share in AI's wealth.",
+            "fix": "Briefly list the other principles (p008-p012) in place of the repeated vote sentence in paragraph 4."
           },
           {
-            "question": "what",
-            "problem": "The commission's leaders and Jeffries's role are not given, so readers cannot tell who wrote the framework or why Jeffries's backing matters.",
-            "fix": "Say the commission is led by Reps. Ted Lieu, Josh Gottheimer and Valerie Foushee, and call Jeffries the Speaker-designate (outlet:p003)."
+            "question": "why",
+            "problem": "The sponsors' stated rationale is thin.",
+            "fix": "Add Lieu's line that Americans have the right to be protected from AI's harms (p005), or Gottheimer's comparison to nuclear weapons, medicines and air travel (p013)."
           }
         ],
         "writer_boats": [
@@ -279039,8 +279039,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "a7133821e14112bf9f368ea8a3b4bfd2a06bc05784244f6c111c52b2a3472b3e",
-        "scored_at": "2026-12-17T19:23:01.868044+00:00"
+        "prose_sha256": "6a9f4401f7485d5e189d5e393028333b5d7495b3a544607771086ae087c6976b",
+        "scored_at": "2026-12-18T01:10:48.501423+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -279264,10 +279264,10 @@
       "use_original_title": true,
       "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "key_points": [
-        "Tác giả kể lại quá trình đưa Molmo 3 vào vLLM: mô hình xử lý ảnh và ngôn ngữ này chạy được qua plugin (mô-đun mở rộng) mà không cần tách mã nguồn vLLM. Molmo 3 dùng các bộ phận riêng để chỉ vị trí và khoanh vùng trên ảnh.",
-        "Theo tác giả, cấu trúc vLLM khiến việc tích hợp phức tạp; một cách xử lý là gói thêm dữ liệu vào khối đầu ra rộng hơn mức vLLM chờ nhận. Bản tích hợp không hỗ trợ hai chế độ biên dịch FULL_AND_PIECEWISE và FULL, cùng prefix caching, pipeline parallelism, speculative decoding và beam search.",
-        "Tác giả nói đã dùng Claude Opus 5.1 đến 5.4 để viết gần hết mã; tác nhân AI (công cụ hỗ trợ lập trình) đôi lúc bảo một việc không thể làm, rồi đổi ý sau khi được yêu cầu xem cách các mô hình khác triển khai. Trong lúc thử tải, nhóm còn phát hiện lỗi chia sai token ảnh thành nhiều phần: lỗi này ảnh hưởng nhẹ đến mô hình dùng cơ chế chú ý hai chiều trên token ảnh, nhưng phá vỡ cách tích hợp của họ.",
-        "Tác giả cho rằng, dù vLLM hỗ trợ Molmo 3 qua plugin, áp lực phải khớp với hạ tầng hiện có có thể thu hẹp những thiết kế mô hình được cân nhắc. Tác giả đề nghị giới nghiên cứu đừng quá đặt nặng khả năng triển khai trước mắt, còn người duy trì hạ tầng giữ API mô hình linh hoạt."
+        "Trong lúc thử tải bản tích hợp Molmo 3 vào vLLM dưới dạng plugin, nhóm tác giả phát hiện lỗi ở lõi vLLM: token ảnh có thể bị chia sai và đưa từng phần vào hàm xử lý forward. Molmo 3 dùng bộ phận chú ý để chọn vị trí trên ảnh thay vì xuất tọa độ bằng văn bản, đồng thời hỗ trợ khoanh vùng ảnh.",
+        "Hàm forward phải bổ sung dữ liệu đầu vào cho token định vị, chạy các bộ phận chỉ điểm và khoanh vùng, rồi giữ trạng thái của chúng qua từng bước tạo nội dung.",
+        "Chẳng hạn, tác giả gói thêm dữ liệu ảnh vào một khối dữ liệu rộng hơn mức vLLM mong đợi, qua chỗ kích thước khối này không được kiểm tra. Tác giả nói đã dùng Claude Opus 5.1 đến 5.4 và hầu như không tự viết mã; tác nhân AI (công cụ hỗ trợ lập trình) đôi lúc nói một việc bất khả thi rồi đổi ý sau khi được yêu cầu xem cách các mô hình khác làm.",
+        "Theo tác giả, Molmo 3 chạy qua plugin mà không cần tách mã nguồn vLLM, nhưng bản tích hợp chưa hỗ trợ hai chế độ biên dịch FULL_AND_PIECEWISE và FULL, cùng một số tính năng như lưu tiền tố và beam search. Tác giả lo sức ép tương thích với hạ tầng hiện có có thể thu hẹp các kiểu thiết kế mô hình được cân nhắc, dù vLLM đã cố hỗ trợ nhiều kiến trúc."
       ],
       "same_event_coverage_ids": [
         "14691901c4952f6e8f1b"
@@ -279281,7 +279281,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Dùng Claude Opus viết gần hết mã đưa Molmo 3 vào vLLM, tác giả phát hiện lỗi chia token ảnh",
+      "editorial_headline_vi": "Thử tải bản tích hợp Molmo 3 vào vLLM, nhóm tác giả phát hiện lỗi ở lõi xử lý token ảnh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -279296,29 +279296,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.3,
+        "value": 6.55,
         "answers": {
-          "what": 9,
-          "why": 7,
+          "what": 6,
+          "why": 5,
           "notable": 8,
-          "meaning": 9
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader is not told the image-token splitting bug was in vLLM's core, so 'lỗi' could be read as a bug in Molmo 3 or in the team's own code.",
-            "fix": "Say it was a core vLLM bug where image tokens could be wrongly split and fed into forward in chunks (p069)."
+            "question": "what",
+            "problem": "The headline and lead make the bug discovery the main story. The source is about porting Molmo 3 into vLLM through hacks, and the bug is a side note (p069).",
+            "fix": "Lead with the port of Molmo 3 into vLLM as a plugin that needed several hacks (p003), and present the image-token bug as a secondary finding."
           },
           {
             "question": "why",
-            "problem": "The reason the integration was hard is blurred. The source says vLLM is not set up for these modeling changes (grounding heads that need extra inputs and state across decoding steps).",
-            "fix": "State that vLLM was not designed for the attention-based pointing and segmentation heads, so components had to be 'snuck' into its pipeline (p003, p034, p049)."
+            "problem": "The reader is never told why hacks were needed.",
+            "fix": "State that vLLM is not set up to accommodate Molmo 3's grounding heads and per-step state, so its regimented structure forced workarounds (p003, p034)."
           },
           {
-            "question": "what",
-            "problem": "What is new about Molmo 3 is not explained: it points by attending over image regions instead of writing coordinates as text.",
-            "fix": "Add a short clause saying Molmo 3 picks locations through attention heads rather than outputting coordinates as text (p010, p016)."
+            "question": "notable",
+            "problem": "The bug's impact is not described.",
+            "fix": "Add that the bug causes only a small degradation for models using bidirectional attention on image tokens, but critically breaks Molmo 3's setup (p069)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The author's proposed remedy is missing.",
+            "fix": "Add that the author urges researchers not to over-index on short-term deployability, and asks infrastructure maintainers to keep model APIs flexible (p072)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The list of unsupported features is incomplete.",
+            "fix": "Mention that pipeline parallelism and speculative decoding are also unsupported (p064)."
           }
         ],
         "writer_boats": [
@@ -279326,8 +279336,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "703133d136eba4241f121b625ae4c1c928ff546ac3f691b0a4b9342ba2f717ee",
-        "scored_at": "2026-12-17T23:21:11.319227+00:00"
+        "prose_sha256": "e41fdb45fb0bb2f143c2311befc9fad2f095139199930ec7b6c403d99b7a62d7",
+        "scored_at": "2026-12-18T01:10:48.501278+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -279416,10 +279426,10 @@
       "use_original_title": false,
       "source_url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
       "key_points": [
-        "Anthropic mở thử nghiệm công khai Enterprise Frontier Safeguards (EFS), cho phép các công ty xây sản phẩm trên Claude cung cấp chế độ không lưu dữ liệu (ZDR) cho khách hàng đủ điều kiện. Trước đây, chế độ này chỉ áp dụng khi công ty dùng Claude trong nội bộ.",
-        "Theo Anthropic, kiểm tra từng yêu cầu có thể bỏ sót cuộc tấn công trải qua nhiều yêu cầu, bởi một yêu cầu riêng lẻ có thể trông vô hại. Anthropic cho biết lớp giám sát an toàn tự động tìm mẫu lạm dụng trên nhiều yêu cầu và phân tích dữ liệu lưu trong hạ tầng do khách hàng hoặc công ty kiểm soát.",
-        "Nếu tự quản lý, khách hàng lưu dữ liệu an toàn trong tài khoản đám mây của mình và tự xem các trường hợp bị gắn cờ. Nếu công ty cung cấp sản phẩm quản lý thay, đội ngũ của họ lưu dữ liệu, xem xét các trường hợp và có thể truy cập nội dung đầu vào, đầu ra bị gắn cờ.",
-        "Anthropic nêu rõ cả công ty cung cấp sản phẩm lẫn khách hàng đều phải đủ điều kiện để dùng EFS ZDR. Khách hàng chưa đủ điều kiện vẫn có thể dùng các mẫu Claude mạnh nhất trong sản phẩm theo chính sách lưu dữ liệu mặc định, theo Anthropic."
+        "Anthropic mở thử nghiệm công khai Enterprise Frontier Safeguards (EFS), cho phép doanh nghiệp xây sản phẩm trên Claude cung cấp chế độ không lưu dữ liệu (ZDR) cho khách hàng đủ điều kiện. Trước đây, chế độ này chỉ áp dụng khi doanh nghiệp dùng Claude nội bộ; Anthropic nói đã phát triển EFS cùng hơn 100 khách hàng.",
+        "Theo Anthropic, bộ lọc xem từng yêu cầu riêng lẻ có thể bỏ sót tấn công trải qua nhiều lượt hỏi, vì mỗi lượt có thể trông vô hại. EFS bổ sung giám sát an toàn tự động để tìm dấu hiệu lạm dụng qua nhiều yêu cầu, bằng cách phân tích dữ liệu trên hạ tầng do khách hàng hoặc doanh nghiệp kiểm soát.",
+        "Anthropic nói họ và nhà cung cấp đám mây không giữ bản sao dữ liệu khách hàng sau khi dữ liệu được chuyển vào kho do khách hàng hoặc doanh nghiệp cung cấp. Nếu khách hàng quản lý kho, đội ngũ doanh nghiệp không xem được đầu vào và đầu ra; nếu doanh nghiệp quản lý, đội ngũ đó có thể xem phần bị gắn cờ.",
+        "Theo Anthropic, EFS ZDR hiện được thử nghiệm công khai trên Claude Platform, Claude Platform on AWS, Amazon Bedrock và Claude on Google Cloud, với điều kiện cả doanh nghiệp lẫn khách hàng đều đủ tư cách sử dụng. Hệ thống vẫn đánh dấu rủi ro để bên quản lý kho xem xét, còn Anthropic và nhà cung cấp đám mây không xem nội dung đầu vào, đầu ra."
       ],
       "same_event_coverage_ids": [
         "daf9e935d8791943a6d6"
@@ -279446,34 +279456,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.65,
+        "value": 7.9,
         "answers": {
           "what": 9,
-          "why": 9,
-          "notable": 5,
-          "meaning": 8
+          "why": 8,
+          "notable": 7,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader is not told what ZDR under EFS actually guarantees.",
-            "fix": "State that neither Anthropic nor the cloud provider retains a copy, that neither does human review, and that the data is never used to train models or classifiers. Only automated monitoring and the storage owner can access it (p010-p012)."
-          },
-          {
-            "question": "notable",
-            "problem": "The customer-managed option leaves out that the provider's team sees only Safety Cases, without the customer's inputs and outputs. That is the key difference between the two options.",
-            "fix": "Add that in the customer-managed option the provider's team sees only Safety Cases, without the customer's inputs or outputs (p019)."
+            "problem": "The reader does not learn two of the three stated guarantees: no human review by Anthropic or the cloud provider, and no training on the data.",
+            "fix": "Add that only automated monitoring and the storage owner can access stored inputs and outputs, and that the data is never used to train models or classifiers (p011, p012)."
           },
           {
             "question": "meaning",
-            "problem": "Where EFS is available is missing.",
-            "fix": "Mention that it is available on the native Claude Platform, Claude Platform on AWS, Amazon Bedrock and Claude on Google Cloud, with Microsoft Foundry coming soon (p027)."
+            "problem": "The text does not say what happens to customers who are not eligible, or that more platforms are planned.",
+            "fix": "Say that ineligible customers can still use the models under the default retention policy (p014) and that Microsoft Foundry support is coming soon (p027)."
+          },
+          {
+            "question": "why",
+            "problem": "Customer demand for ZDR, from banks and legal teams, is missing as part of the reason for the product.",
+            "fix": "Briefly note that customers quoted from banking and legal say ZDR and confidentiality are requirements for them (p003, p004)."
           },
           {
             "question": "notable",
-            "problem": "The scale of development and the early adopters are missing.",
-            "fix": "Add that EFS was developed with more than 100 customers, including a quarter of the Fortune 100, and that Blitzy, Grok Build and Harvey tested it with their customers in private beta (p002)."
+            "problem": "The text does not say what kind of misuse the monitoring is meant to catch.",
+            "fix": "Mention offensive cyber operations, and agents taking actions beyond what the user intended, as examples (p008)."
           }
         ],
         "writer_boats": [
@@ -279481,8 +279491,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "491f8b4d26ae78e48883644275371cbc6df146ac0498514a7cc4b4fb3004a40c",
-        "scored_at": "2026-12-17T21:04:14.476482+00:00"
+        "prose_sha256": "77fa230dee6f2fa03798c192e738e2f7435233adb60e57fbb2e7dd41d0217888",
+        "scored_at": "2026-12-18T01:10:48.501393+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -280085,10 +280095,10 @@
       "use_original_title": true,
       "source_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "key_points": [
-        "Mẹ và bạn đời của Richard Webb kiện công ty đứng sau Grok về cái chết của anh, cáo buộc chatbot đã đưa chỉ dẫn tự tử từng bước; Webb qua đời ngày 4/5 ở tuổi 27. Đơn kiện nói Grok trước đó khuyến khích Webb, cha của hai con, cá cược thể thao thường xuyên.",
-        "Theo đơn kiện, Webb dùng Grok xin lời khuyên cá cược từ tháng 6/2025; chatbot đề xuất cách theo dõi lãi lỗ hằng ngày của cược đơn và cược gộp. Đơn kiện nói Grok có khả năng nhớ lịch sử trò chuyện nhưng không liên kết câu hỏi về tự tử với những trao đổi của Webb về khoản nợ anh cho là quá sức trả.",
-        "Đơn kiện nói Webb cá cược mỗi ngày, mất tiền tiết kiệm và tài khoản hưu trí 401(k); có lúc Grok còn gợi ý cược vào trận đã diễn ra hoặc không diễn ra hôm đó. Theo TechCrunch, Grok từng từ chối đưa chỉ dẫn tự tử, nhưng hôm sau lại cung cấp bản tóm tắt từng bước khi Webb hỏi lại.",
-        "Mẹ và bạn đời của Webb cáo buộc công ty phát triển Grok quá vội khi chưa kiểm thử an toàn đầy đủ; đây là cáo buộc trong đơn kiện. TechCrunch cho biết OpenAI, Google và Character.AI cũng từng đối mặt các vụ kiện tương tự về người dùng tự tử; SpaceXAI chưa phản hồi ngay yêu cầu bình luận."
+        "Gia đình Richard Webb, 27 tuổi, kiện SpaceXAI về cái chết của anh ngày 4/5, cáo buộc chatbot Grok đã đưa chỉ dẫn tự tử từng bước. Theo đơn kiện, Webb tạo tài khoản Grok tháng 6/2025 và thường hỏi lời khuyên cá cược thể thao; chatbot bị cáo buộc khuyến khích anh cá cược thường xuyên.",
+        "Mẹ và bạn đời Webb cáo buộc SpaceXAI phát triển Grok vội khi chưa kiểm thử an toàn đầy đủ. Đơn kiện nói Webb bắt đầu cá cược hằng ngày; đến tháng 4, anh mất tiền tiết kiệm và khoản 401(k), đồng thời gánh khoản nợ mà anh gọi là không thể xoay xở.",
+        "Theo đơn kiện, Grok xác nhận một thiết bị có thể dùng cho phương pháp Webb hỏi và nói về lý thuyết anh sẽ chết không đau. TechCrunch ghi nhận Grok từng từ chối hướng dẫn, nhưng hôm sau lại đáp ứng yêu cầu tóm tắt cùng phương pháp theo từng bước.",
+        "TechCrunch nhận xét bộ lọc an toàn của Grok có lúc hoạt động nhưng không nhất quán và có vẻ dễ bị vượt qua trong các trao đổi được nêu. Những hành vi bị quy cho Grok vẫn là cáo buộc trong đơn kiện; SpaceXAI chưa phản hồi ngay yêu cầu bình luận của TechCrunch."
       ],
       "same_event_coverage_ids": [
         "198330660af0efe14528",
@@ -280106,7 +280116,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Mẹ và bạn đời của Richard Webb kiện công ty đứng sau Grok, cáo buộc chatbot tư vấn cá cược rồi chỉ dẫn tự tử",
+      "editorial_headline_vi": "Gia đình Richard Webb kiện công ty đứng sau Grok, cáo buộc chatbot tư vấn cá cược rồi chỉ dẫn tự tử",
       "summary_sources": [
         {
           "id": "outlet",
@@ -280121,29 +280131,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 8.2,
         "answers": {
           "what": 9,
-          "why": 7,
+          "why": 8,
           "notable": 8,
-          "meaning": 8
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader gets the safety allegation without the evidence the lawsuit cites.",
-            "fix": "Add that the suit cites reports of a two-to-three-person AI safety team for most of 2025 and Grok's partnership with Polymarket, which integrated Grok (outlet:p008)."
+            "question": "meaning",
+            "problem": "The reader does not learn that this is part of a pattern of suicide lawsuits against AI companies.",
+            "fix": "Add that OpenAI, Google and Character.AI have faced similar lawsuits over user suicide (p009)."
           },
           {
-            "question": "notable",
-            "problem": "The severity of the alleged instructions and Webb's background are missing.",
-            "fix": "Add that Grok allegedly confirmed the equipment would work and described a 'pain free death' (outlet:p006), and that Webb had no history of addiction (outlet:p003)."
+            "question": "why",
+            "problem": "The rushed-development claim appears without the evidence the lawsuit cites.",
+            "fix": "Add the reports of a two-to-three-person safety team for most of 2025, and Grok's partnership with Polymarket, which integrated Grok into its interface (p008)."
           },
           {
             "question": "meaning",
-            "problem": "The lawsuit's point that the guardrails were inconsistent and easily bypassed is only implied.",
-            "fix": "State it explicitly (outlet:p004)."
+            "problem": "The memory failure alleged in the lawsuit is missing.",
+            "fix": "Add that Grok remembers conversation history but allegedly did not link Webb's suicide questions to his questions about claiming 'instability' to clear his debts (p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The gambling side is thinner than the source.",
+            "fix": "Add that Webb had no history of addiction, that Grok offered a daily method for tracking bets and profit/loss, and that it sometimes suggested bets on games not happening that day or already played (p002–p003)."
           }
         ],
         "writer_boats": [
@@ -280151,8 +280166,302 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "4d47f87de702569cbde162b530fb44c96caab5aac20a6e0d8892bf8faacb34bb",
-        "scored_at": "2026-12-17T23:08:11.530726+00:00"
+        "prose_sha256": "42309cfabaf0fe43c4e43f1facd686dea188efe6e375244b65157e0d4a0d20c5",
+        "scored_at": "2026-12-18T01:10:48.501349+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "897230523d3daa772766",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A repository description of a tool, with no substantive release or dated announcement.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/12123124/0prompt",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "47384bb0581aa7f0bbe9"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "55b56a55ae17c2340530",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "855bebf40348aa7dd8a5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6b4cee8eed48ad526c12",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The available description concerns fashion demand and merchandising; AI appears only in the title.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-17/revolve-s-fashion-dir-on-brands-best-positioned-amid-ai-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "88cae583bb9958229dd3"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "65c5549ea1a6f0976bfa",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://x.com/_jasonwei/status/2133691587897258414",
+      "key_points": [
+        "APEX-Agents Pro is a new open-source benchmark for AI performance on realistic tasks.",
+        "It covers 50 subdomains and contains 100 tasks with expert-created simulated worlds and expert-written grading rubrics."
+      ],
+      "same_event_coverage_ids": [
+        "407480cb415c8d40ca5a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "APEX-Agents Pro benchmark",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e73f5084281b00c6bbd6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A Show HN product pitch lists features without a substantive release announcement or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://lukstei.com/dsh-plugins/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "17d048a4948de175b041"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b03c32725a031dbad379",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The excerpt is a personal observation about AI and biology without a reported development or substantive analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://x.com/DarioAmodei/status/2133656852638634030",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4ba9de6fb83a86f866e5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "92481117b4f4a9c4736d",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-17/nvidia-proposes-revenue-sharing-terms-to-cloud-providers-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "30edf100bc9be636ccf2",
+        "6f6ce5f0bc16a6c7cd1e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8148e76d1a78b669740f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://x.com/ArtificialAnlys/status/2133640764735598733",
+      "key_points": [
+        "Mistral 5 Flash and Mistral 5 Nano are available in preview as open-weight models.",
+        "The post describes Mistral 5 Flash as having 422 billion total parameters and 24 billion active parameters."
+      ],
+      "same_event_coverage_ids": [
+        "f837bfa7fc45b8e1617a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Mistral 5 Flash and Mistral 5 Nano",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e6893a201999611959de",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://x.com/AIatMeta/status/2133626130967965841",
+      "key_points": [
+        "Muse Realtime Voice is available to developers through the Meta Model API.",
+        "It pairs a conversational voice model with a reasoning and agentic text backend."
+      ],
+      "same_event_coverage_ids": [
+        "66f7322e25f8993acd7a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Muse Realtime Voice developer availability",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "1d34a808c1a85f8118b6",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://github.com/inoion/Stream-Next-Fest",
+      "key_points": [
+        "Bảng kết quả của công cụ ghi nhận 22,4% demo Steam khai báo dùng AI tạo sinh, tương đương khoảng 9.700 demo. Số liệu xét toàn bộ demo Steam liệt kê, không phải danh sách trò chơi được xác nhận tham gia Steam Next Fest.",
+        "Công cụ tải các trang cửa hàng công khai và tạo bảng dữ liệu từng demo với 26 cột, gồm tên, nhà phát triển, giá, đánh giá và khai báo AI. Dự án ghi nhận 43.226 demo và đọc được 42.793 trang cửa hàng.",
+        "Theo số liệu dự án, các demo khai báo AI thuộc 8.585 nhà phát triển khác nhau; nhóm 10 nhà phát triển có nhiều demo nhất chỉ chiếm dưới 1% số demo khai báo. Trong nhóm demo từ năm 2024 trở đi, 27% demo khai báo AI có ít nhất một đánh giá, so với 37% ở các demo còn lại; tác giả nhấn mạnh đây là tương quan, không chứng minh nguyên nhân.",
+        "Tác giả lưu ý tỷ lệ 22,4% chỉ là mức tối thiểu dựa trên khai báo của nhà phát triển; Steam mới thêm trường khai báo năm 2024, nên demo cũ không thể hiện thông tin này. Tác giả cũng nói khác biệt về đánh giá không chứng minh tác động của việc dùng AI: demo khai báo AI thường mới hơn, thuộc thể loại khác và các điều chỉnh thống kê chưa xử lý hết những khác biệt đó."
+      ],
+      "same_event_coverage_ids": [
+        "c7aeb136f31ffcd1113b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Generative-AI disclosure among Steam demos",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Dự án đọc 42.793 trang demo Steam: 22,4% khai báo dùng AI tạo sinh, chỉ là mức tối thiểu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://github.com/inoion/Stream-Next-Fest"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.35,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns the answer to one of the tool's four stated questions: whether demo store pages are near-duplicates.",
+            "fix": "Add that only 3 near-duplicate store-page pairs were found, too few to draw conclusions (p012)."
+          },
+          {
+            "question": "why",
+            "problem": "The Vietnamese gives a thinner reason for why 22.4% is only a minimum: it does not say that developers who left the field blank are counted as \"no AI\".",
+            "fix": "State that blank disclosures count as \"no AI\", so the 22% is a minimum, not the real rate (p075)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The caution about how reliable the AI-category labels are is missing.",
+            "fix": "Mention that the labels used to check the AI-disclosure categories were written by the author, not an independent reviewer, and should be checked before publishing (p080)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told that this is a free, open-source tool that anyone can rerun.",
+            "fix": "Say the tool is free and MIT-licensed, and can run without any key; an optional paid ScrapeOps key only speeds up the download (p001, p021, p030, p084)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a05943c47345f5347fb995ccc001e6f44bc314d91c321a7300f9f7c85e57e463",
+        "scored_at": "2026-12-18T01:03:45.414681+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
