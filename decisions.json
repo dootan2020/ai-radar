@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T13:22:33.687708+00:00",
-  "input_generated_at": "2026-12-18T12:47:07Z",
+  "generated_at": "2026-12-18T15:19:28.796851+00:00",
+  "input_generated_at": "2026-12-18T14:46:31Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -283803,10 +283803,10 @@
       "use_original_title": false,
       "source_url": "https://hamel.dev/blog/posts/benchmarks/",
       "key_points": [
-        "Bài viết ghi nhận trong một tác vụ kỹ thuật của GDPx, tất cả lượt chạy Gemini 4 Argon qua Antigravity đều sát giới hạn tám giờ và kết thúc với trạng thái harness_exit, nhưng dữ liệu công bố ghi timedOut: false. Tác giả cũng nêu các lỗi lặp lại ở bộ chấm, môi trường chạy và đáp án của benchmark AI (bộ bài kiểm tra dùng để đánh giá mô hình).",
-        "Theo tác giả, việc tự xây bài đánh giá tốn thời gian và công sức nên người dùng dễ dựa vào benchmark công khai, trong khi nội dung quảng bá thường không nói rõ giới hạn của chúng.",
-        "Một trường hợp khác nằm ở bảng xếp hạng RTEB: chỉ 32 trong 299 cấu hình được thử với SWEbenchCodeRetrieval, nhưng theo cách tính điểm Borda, việc có kết quả ở tác vụ này đã đẩy một số mô hình lên trên những mô hình đạt điểm cao hơn mà chưa chạy tác vụ đó.",
-        "Tác giả đánh giá benchmark công khai vẫn hữu ích để ước lượng sơ bộ và chọn mô hình đáng thử; để biết hiệu quả trên công việc cụ thể, người dùng cần bài đánh giá của chính mình. Theo tác giả, ngay cả benchmark không có lỗi cũng phải chấp nhận những cách đánh đổi có thể không phù hợp với nhu cầu của từng sản phẩm."
+        "Tác giả bài viết ghi nhận nhiều benchmark AI (bộ bài kiểm tra dùng để đánh giá mô hình) có lỗi ở bộ chấm, môi trường chạy và đáp án. Theo tác giả, tin điểm số công khai theo đúng bề mặt mà không xem giới hạn của bài kiểm tra có thể dẫn đến kết luận sai.",
+        "Theo tác giả, tự xây bài đánh giá tốn thời gian và công sức nên người dùng dễ dựa vào benchmark công khai, trong khi nội dung quảng bá thường không nói rõ giới hạn của chúng. Tác giả cũng lưu ý Cognition, Cursor, Zapier và Arena tham gia chấm điểm trong chính những thị trường họ hoạt động.",
+        "Theo các ví dụ Eugene Yan nêu, điểm Terminal-Bench 4 và LiveMCPBench thay đổi mạnh theo cách đánh giá: bổ sung yêu cầu chưa được nêu đưa cùng một mô hình từ 63% lên 89% ở bài thứ nhất, còn 23 lần chạy bài thứ hai với cùng một agent (tác nhân AI) và bộ chấm cho điểm dao động từ 58% đến 77%.",
+        "Theo tác giả, benchmark công khai hữu ích để ước lượng sơ bộ và chọn mô hình đáng thử, nhưng hiệu quả trên công việc cụ thể cần được tự đánh giá; ngay cả bài kiểm tra không lỗi vẫn có thể dùng cách tính không hợp nhu cầu từng sản phẩm. Tác giả khuyên đọc một số bản ghi quá trình chạy trong ít nhất một giờ trước khi tin một benchmark."
       ],
       "same_event_coverage_ids": [
         "3277c0676955f8c1cd56",
@@ -283823,7 +283823,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bài viết phát hiện dữ liệu GDPx ghi không hết giờ dù các lượt chạy chạm giới hạn tám giờ",
+      "editorial_headline_vi": "Nhiều benchmark AI mắc lỗi chấm điểm; tác giả cảnh báo điểm số có thể gây hiểu lầm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -283838,34 +283838,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.8,
+        "value": 8.7,
         "answers": {
-          "what": 6,
-          "why": 7,
-          "notable": 7,
-          "meaning": 8
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The headline and lead make one GDPx reporting issue the main story, while the source's main finding is that many cited benchmarks are flawed and will mislead if taken at face value.",
-            "fix": "Lead with the general finding of grader, environment, harness and answer-key bugs, and the face-value warning (outlet:p009, outlet:p020), and keep GDPx as one example (outlet:p062)."
+            "question": "notable",
+            "problem": "The reader does not learn who Eugene Yan is or that the figures come from his NeurIPS 2026 keynote, which weakens the authority of the main numbers.",
+            "fix": "Identify him as a member of technical staff at Anthropic, speaking in his NeurIPS 2026 keynote on evals (p005)."
           },
           {
             "question": "notable",
-            "problem": "The most striking figures are missing.",
-            "fix": "Add Eugene Yan's Terminal-Bench 4 jump from 63% to 89% and the LiveMCPBench swing from 58% to 77% (outlet:p005)."
-          },
-          {
-            "question": "why",
-            "problem": "The conflict of interest is missing.",
-            "fix": "Mention that vendors and leaderboards such as Cognition, Cursor, Zapier and Arena score the markets they operate in (outlet:p124)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The practical recommendation is missing.",
-            "fix": "Add that the source recommends spending at least an hour reading a benchmark's published traces before trusting it (outlet:p032, outlet:p072)."
+            "problem": "Only one example source is given. The concrete grader failures are missing: graders rejecting correct answers, benchmarks saturating once fixed, and the multimodal benchmark that does not measure multimodal skill.",
+            "fix": "Add one example, e.g. Florian Brand found AutomationBench and OfficeQA Pro v2 saturated immediately after their grader bugs were fixed (p006), or removing images barely changed SWE-bench Multimodal v2 scores (p007)."
           }
         ],
         "writer_boats": [
@@ -283873,8 +283863,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "5dc38b3ee87715961ba763cdc6a32d087f38dad7ba5ba50bf516824034d120af",
-        "scored_at": "2026-12-18T11:08:42.594964+00:00"
+        "prose_sha256": "385a3a2df1e63f9346db56feaf4a1ea34732e82517bd11267c33856ad6ad7370",
+        "scored_at": "2026-12-18T15:17:34.267435+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -284336,10 +284326,10 @@
       "use_original_title": true,
       "source_url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
       "key_points": [
-        "WIRED ghi nhận một số người học lâu năm đã bỏ hoặc tính bỏ Duolingo giữa lúc ứng dụng thay đổi cách dạy và cách sử dụng. Phản ứng gay gắt hơn sau khi đồng sáng lập kiêm CEO Luis von Ahn tuyên bố năm 2025 rằng Duolingo sẽ ưu tiên AI và tự động hóa công việc ở những nơi có thể thay cho thuê cộng tác viên.",
-        "Theo WIRED, những người nói đã bỏ hoặc sắp bỏ ứng dụng chê chất lượng bài học và các trở ngại khi học. Misty Snow, người từng học tiếng Nhật trên Duolingo, nói các bài học được thêm vào cuối năm 2023 có nhiều lỗi hơn; cô bỏ ứng dụng năm 2024.",
-        "Với người dùng miễn phí, Duolingo thay cơ chế Hearts bằng Energy: mỗi bài học đều tiêu hao Energy, dù người học có thể chờ một ngày hoặc trả lời đúng liên tiếp để nạp lại. David Nails, người học tiếng Italy gần 600 ngày, nói cơ chế này cản trở việc học của ông và thời gian giữa các bài học còn dài hơn chính bài học.",
-        "Phản ứng với AI không đồng nhất: Lauren Fish, người đăng ký gói Super, không thích giọng AI nhưng thấy cuộc gọi luyện nói với nhân vật AI hữu ích. Duolingo cũng cung cấp dữ liệu cho WIRED cho thấy số người dùng hoạt động hằng ngày tiếp tục tăng, vượt 60 triệu trong quý III/2026."
+        "Một số người dùng phản đối hướng ưu tiên AI tuyên bố sẽ rời Duolingo sau nhiều năm; những người khác nói đã bỏ hoặc sắp bỏ vì họ cho rằng bài học kém chất lượng và việc học thêm trở ngại.",
+        "Theo WIRED, phản ứng gay gắt hơn sau khi CEO Luis von Ahn tuyên bố năm 2025 rằng Duolingo sẽ ưu tiên AI và tự động hóa công việc ở nơi có thể thay cho thuê cộng tác viên. Với người dùng miễn phí, Duolingo còn thay hệ thống giới hạn số lỗi bằng Energy: mỗi bài học tiêu hao lượt học, có thể hồi lại bằng cách chờ một ngày hoặc trả lời đúng liên tiếp.",
+        "David Nails nói gần hai năm học trên ứng dụng vẫn chưa giúp anh trò chuyện cơ bản bằng tiếng Italy; anh cũng cho rằng Energy cản trở việc học của mình.",
+        "Nhà đầu tư đã nộp đơn đề xuất kiện tập thể trong tháng 10, cáo buộc việc tập trung vào AI và cách kiếm tiền làm sản phẩm xuống cấp; đó là cáo buộc trong đơn kiện. Trong khi một số người học lâu năm rời đi, Duolingo đưa ra dữ liệu cho thấy số người dùng hằng ngày tiếp tục tăng và vượt 60 triệu trong quý III năm 2026."
       ],
       "same_event_coverage_ids": [
         "7dc614102befcd83cb91"
@@ -284353,7 +284343,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Một số người học lâu năm tính bỏ Duolingo sau thay đổi về AI và giới hạn bài học miễn phí",
+      "editorial_headline_vi": "Một số người học lâu năm rời Duolingo giữa phàn nàn về quảng cáo, bài học và hướng đi ưu tiên AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -284368,39 +284358,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.2,
+        "value": 7.2,
         "answers": {
-          "what": 6,
+          "what": 8,
           "why": 7,
           "notable": 7,
-          "meaning": 4
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader never learns that investors filed a proposed class action in October accusing Duolingo of degrading the product through AI and monetization, or that the stock fell from above $500 to the mid-$160s.",
-            "fix": "Add the lawsuit and its allegation (p017-p018) and the stock movement, with the company declining to comment (p019)."
-          },
-          {
-            "question": "what",
-            "problem": "The core complaint about ads and constant upgrade nags is almost absent.",
-            "fix": "Say that users complain about watching more ads than learning and about repeated prompts to upgrade to Super or Max (p002-p003), and that free users can refill Energy by watching ads or buying gems (p008)."
+            "question": "why",
+            "problem": "The headline cites ads, but the body never explains the ad-heavy monetization: rewarded ads to refill Energy, nags to upgrade to Super or Max, and features locked behind paywalls.",
+            "fix": "Add that free users are pushed to watch ads or buy gems to refill Energy and are repeatedly nagged to upgrade (p003, p008, p013)."
           },
           {
             "question": "notable",
-            "problem": "The strongest example of the learning-quality complaint is missing.",
-            "fix": "Add that after nearly two years Nails says he cannot hold a basic conversation in Italian and was never taught the alphabet or how to count to 10 (p011)."
+            "problem": "The most telling detail, Nails's 'two-minute lesson, interrupted with a two-minute ad', is missing.",
+            "fix": "Quote or paraphrase Nails on lessons being shorter than the ads and nag screens between them (p009)."
           },
           {
             "question": "meaning",
-            "problem": "Duolingo's side appears only as the user figure; its statement is missing.",
-            "fix": "Add the spokesperson's statement that the company takes feedback seriously and uses AI where it helps teaching, such as speaking practice (p015-p016)."
+            "problem": "The stock fall from above $500 to the mid-$160s is missing, so the reader sees only the rising user numbers.",
+            "fix": "Add the stock decline after the AI-first announcement and that the company declines to comment on it (p019)."
           },
           {
             "question": "meaning",
-            "problem": "The analyst's framing of what the trend means is missing.",
-            "fix": "Add Maréchal's view that Duolingo follows the freemium-then-friction playbook and that AI by itself is not a dealbreaker for users (p025, p027)."
+            "problem": "The company's response is not given beyond the user data.",
+            "fix": "Add the spokesperson's statement that Duolingo takes learner feedback seriously and uses AI to teach better and expand speaking practice (p015-p016)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader gets no sign that some users are positive or that the expert separates AI from the problem.",
+            "fix": "Mention Lauren Fish's mixed view, that the AI video calls help her practise speaking, and Maréchal's point that AI itself is not a dealbreaker (p020, p027)."
           }
         ],
         "writer_boats": [
@@ -284408,8 +284398,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "5ff31ec663c88656fb7a1504fc4598b24887e46c0a47708506844fcac37ee2fb",
-        "scored_at": "2026-12-18T13:10:40.817929+00:00"
+        "prose_sha256": "97dbb7d97a4c0c4ed3ca466c8535434a3c158e1ab50e18c211a26c28cb2b57b0",
+        "scored_at": "2026-12-18T15:17:34.267263+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -284714,10 +284704,10 @@
       "use_original_title": true,
       "source_url": "https://p10node.org/manifesto/",
       "key_points": [
-        "Trong một tuyên ngôn, tác giả nói đang xây dựng công cụ thông qua p10node OSS, tổ chức phi lợi nhuận mã nguồn mở. Đây là quan điểm và lời hứa của tác giả, gồm công cụ một người có thể chạy trên máy riêng mà không cần xin phép ai.",
-        "Tác giả cho rằng sai lầm vẫn có thể sửa nếu con người còn tồn tại và còn tự do làm điều đó; điều ông lo ngại nhất là mất hẳn cơ hội ấy. Ông nêu ba nguy cơ: không còn trẻ em ra đời, con người không còn tự quyết, hoặc một nhóm nhỏ dùng máy móc nắm quyền mà thế hệ sau không thể lấy lại.",
-        "Tác giả nêu công cụ mà một người có thể tự chạy trên máy riêng, không cần xin phép ai. Tác giả cũng hứa rằng AI do mình tạo ra sẽ ghi lại những việc nó đã làm cùng lý do, để người dùng có thể đọc.",
-        "Theo tác giả, con người phải tự chọn điều làm cuộc sống đáng sống; những thứ ông tạo ra được hứa là có thể mang đi, sửa, thay thế hoặc tắt."
+        "Trong tuyên ngôn cá nhân, Lptenoss nói mình xây dựng phần mềm cùng p10node OSS, một tổ chức phi lợi nhuận mã nguồn mở. Tác giả nêu các công cụ một người có thể tự chạy trên máy mình và công cụ giúp con người kiểm tra thứ AI tạo ra.",
+        "Tác giả còn muốn giữ một con đường trở lại nếu con người từng biến mất trong một thời gian.",
+        "Lptenoss nêu bản đồ tri thức, đường liên lạc riêng tư và kho lưu trữ; tác giả hứa rằng AI mình làm sẽ ghi lại việc đã làm cùng lý do để người dùng đọc được. Tác giả cũng hứa nói rõ việc nào đã xong, còn dở hoặc chưa biết, và cho phép người dùng mang sản phẩm đi, sửa, thay thế hay tắt.",
+        "Tác giả cho rằng những việc nhỏ đặt cạnh nhau đủ lâu sẽ thành điều lớn hơn, nên công việc này không có hạn chót mà phải được duy trì mãi."
       ],
       "same_event_coverage_ids": [
         "7a0f65f6803ac82bf8c9"
@@ -284731,7 +284721,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tuyên ngôn p10node OSS đề cao công cụ mở, AI có thể kiểm tra và quyền lựa chọn của con người",
+      "editorial_headline_vi": "Tuyên ngôn của Lptenoss đặt quyền tự quyết của con người làm giới hạn cho phần mềm và AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -284744,45 +284734,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.05,
+        "value": 5.35,
         "answers": {
-          "what": 7,
-          "why": 6,
-          "notable": 6,
-          "meaning": 4
+          "what": 5,
+          "why": 3,
+          "notable": 7,
+          "meaning": 6
         },
-        "hard_errors": [
-          {
-            "kind": "role",
-            "summary_text": "Tuyên ngôn p10node OSS",
-            "explanation": "This is the author's own first-person manifesto, signed 'Lptenoss' (p032). The author only says they build their work with p10node OSS (p015). The source does not present it as the organization's manifesto."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
+            "question": "why",
+            "problem": "The reader never learns the author's main motive, which is preventing the three ways the door can close. Only the secondary point about 'a way back' is given.",
+            "fix": "Add the three dangers: no more children being born, people no longer choosing for themselves, and a few people using machines to seize power that cannot be taken back (outlet:p004-p008)."
+          },
+          {
             "question": "what",
-            "problem": "The headline credits the manifesto to the p10node OSS organization rather than to its individual author.",
-            "fix": "Credit it to the author (signed Lptenoss), who says they build with p10node OSS (p015, p032)."
+            "problem": "The manifesto's central thesis is missing: any mistake can be fixed except closing the door to the future.",
+            "fix": "Open with the door image and the claim that closing it for good is the only mistake that cannot be fixed (outlet:p001-p003)."
           },
           {
             "question": "meaning",
-            "problem": "Readers miss the central belief that people and AI can be friends, and the open invitation with no deadline.",
-            "fix": "Add the friendship principle: no hiding, stopping when told to stop, AI caring for air, water and power (p010-p012). Add the closing invitation: no deadline, the work must be kept up always (p028-p031)."
+            "problem": "The headline calls human self-determination a 'limit' (giới hạn) on AI. The source frames people and AI as friends: AI decides how to do its share of the work, and people choose what makes life worth living.",
+            "fix": "Reframe the headline around keeping the future open, or around the friendship between people and AI, where AI is transparent and stops when told (outlet:p010-p013)."
           },
           {
             "question": "notable",
-            "problem": "The locally run tools are repeated twice, while the other things the author is building are left out.",
-            "fix": "Replace the repetition with the knowledge maps, AI tools whose output a person can check, private lines and the archive (p017-p020). Add the no-tracking promise (p023)."
+            "problem": "Some concrete promises and the small starting projects are missing.",
+            "fix": "Add 'I track no one, I hold on to no one who wants to leave' and 'what I have opened will never be closed again' (outlet:p022-p023). Add the first projects: a log reader, a document editor and a map of science (outlet:p028)."
           },
           {
-            "question": "why",
-            "problem": "The text does not link building software to preventing the three ways the door could close.",
-            "fix": "Say the author writes software so those three things do not happen, and so there is a way back if people are ever gone for a while (p008)."
-          },
-          {
-            "question": "what",
-            "problem": "The Vietnamese calls the author 'ông' (he). The source does not state the author's gender.",
-            "fix": "Use a neutral reference such as 'tác giả' throughout."
+            "question": "meaning",
+            "problem": "The closing invitation to others is missing.",
+            "fix": "Mention that the piece is framed as an invitation and ends by asking who else is still awake (outlet:p027, outlet:p031)."
           }
         ],
         "writer_boats": [
@@ -284790,8 +284774,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "85dbfb17c5b583ad1caf6409c66219826ffcac799c93cb72fe0037027fd8805f",
-        "scored_at": "2026-12-18T13:10:40.818053+00:00"
+        "prose_sha256": "6aeabfb4bcdff6e87456699bccd6d18a53efedb125762aaef745a825e1859790",
+        "scored_at": "2026-12-18T15:19:28.745324+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -285036,6 +285020,635 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "97f2c992f9b3296ee401",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The interview centers on monetary policy and the US economy; AI is one topic among several.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-kaplan-on-fed-policy-us-economy-ai-impact-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2a28ac8fa4bc97b0b7b8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c3ead988b3f1f37febb4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/18/genshin-impact-developer-mihoyo-registers-website-for-in-house-ai-model-wuyong/",
+      "key_points": [
+        "Theo hồ sơ của Bộ Công nghiệp và Công nghệ Thông tin Trung Quốc được TechNode dẫn lại, miHoYo, hãng phát triển Genshin Impact, đã hoàn tất đăng ký wuyong.com cho mô hình AI nội bộ Wuyong.",
+        "Hồ sơ website được duyệt ngày 16/12, bảy tháng sau khi Wuyong hoàn tất thủ tục đăng ký dịch vụ AI tạo sinh tại Trung Quốc.",
+        "Việc đăng ký website được duyệt ngày 16/12; miHoYo còn nộp nhiều đơn đăng ký nhãn hiệu liên quan đến Wuyong, gồm HoYoWuyong và HoYoUseless.",
+        "TechNode đặt các hồ sơ này trong bối cảnh miHoYo tăng đầu tư AI; hồi tháng 5, đồng sáng lập kiêm chủ tịch Liu Wei nói công ty dự định đầu tư tối đa 100 tỷ nhân dân tệ, khoảng 14 tỷ USD, trong ba năm tiếp theo."
+      ],
+      "same_event_coverage_ids": [
+        "17b7860d68352b27c812"
+      ],
+      "split_coverage_ids": [],
+      "subject": "miHoYo’s Wuyong AI model website",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Liu Wei"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "miHoYo hoàn tất đăng ký website cho mô hình AI Wuyong tại Trung Quốc, theo hồ sơ quản lý",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/18/genshin-impact-developer-mihoyo-registers-website-for-in-house-ai-model-wuyong/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 repeats the 16/12 approval already given in paragraph 2. The reader gets a duplicate sentence instead of new information.",
+            "fix": "Drop the repeated clause and start paragraph 3 with the trademark filings (outlet:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told that HoYoUseless is a literal translation of the model's Chinese name. Without that, the trademark name looks odd and unexplained.",
+            "fix": "Add that HoYoUseless is a literal translation of the Chinese name Wuyong (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d1c8303faddd8f37cddd1e46533c26f8d86f245f432159d1996a2a13c0513deb",
+        "scored_at": "2026-12-18T15:08:19.461273+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "49761bd9d26a31ceb224",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/18/zte-shifts-smartphone-business-to-independently-operated-subsidiary-in-ai-push/",
+      "key_points": [
+        "Jiemian dẫn người thạo tin cho biết ZTE đã bắt đầu tái cơ cấu mảng thiết bị tiêu dùng, đưa ba thương hiệu điện thoại ZTE, Nubia và RedMagic về một công ty con vận hành độc lập.",
+        "Theo bài viết, công ty con tại Thượng Hải sẽ phụ trách phát triển phần cứng và phần mềm cho thiết bị có AI, quản lý thương hiệu, hoạt động điện thoại và sản phẩm kết nối di động tiêu dùng tại Trung Quốc.",
+        "Công ty con phụ trách thiết bị có AI và hoạt động điện thoại này được thành lập tháng 3/2025; hiện công ty sở hữu bốn doanh nghiệp, trong đó có Nubia tại Thâm Quyến.",
+        "Theo cách phân chia được TechNode mô tả, mảng kết nối di động cho doanh nghiệp, máy tính đám mây và các nhóm phụ trách hai mảng này sẽ được tập trung về công ty mẹ."
+      ],
+      "same_event_coverage_ids": [
+        "edb736abdc272a64f68b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ZTE consumer device restructuring",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo Jiemian, ZTE đưa ba thương hiệu điện thoại về công ty con vận hành độc lập",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/18/zte-shifts-smartphone-business-to-independently-operated-subsidiary-in-ai-push/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.55,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Paragraph 4 credits the split of businesses to TechNode's description. The underlying report is Jiemian's, which TechNode relays.",
+            "fix": "Attribute the split to Jiemian, as paragraph 1 does (outlet:p001-p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "607d93b5e5051f1eafeaad4c6f35bde015703d43d22b962762557c3a29fbf214",
+        "scored_at": "2026-12-18T15:08:19.461353+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "89c99f74e3e2777aa510",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/18/xpeng-reportedly-spinning-off-turing-ai-chip-business-to-seek-outside-funding/",
+      "key_points": [
+        "Theo TechNode, Xpeng được cho là đang tách mảng chip AI Turing do hãng tự phát triển và dự định nhận vốn từ nhà đầu tư bên ngoài. Hãng đã lập pháp nhân riêng Jirui Zhixin, đăng ký tại Thượng Hải tháng 7/2025 với vốn đăng ký 30 triệu USD.",
+        "Turing xử lý suy luận AI ngay trên thiết bị; theo TechNode, một chip đạt 750 nghìn tỷ phép tính mỗi giây và hỗ trợ mô hình có tối đa 30 tỷ tham số.",
+        "Chip đã được dùng trên các dòng xe Xpeng, robot hình người Iron và mẫu Volkswagen ID. UNYX 09.",
+        "TechNode cho biết Xpeng đang tìm cách mở rộng mảng chip ra ngoài Volkswagen, hướng tới các hãng xe và công ty robot khác. Bối cảnh là kế hoạch CEO He Xiaopeng công bố hồi tháng 10: mở danh mục công nghệ cho đối tác toàn cầu, gồm chip Turing, robot, robotaxi, ô tô bay và mô hình AI nền tảng cho thế giới vật lý."
+      ],
+      "same_event_coverage_ids": [
+        "9e8349408dc363f079fa"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Xpeng’s Turing AI chip business",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "He Xiaopeng"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Xpeng được cho là tách mảng chip AI Turing để tìm vốn ngoài, sau khi lập pháp nhân riêng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/18/xpeng-reportedly-spinning-off-turing-ai-chip-business-to-seek-outside-funding/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f89541d531a79d17a74cf189b85f55b05455d024a5540876996001c006153a05",
+        "scored_at": "2026-12-18T15:10:54.006481+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b625d908c2d8f99dd54c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+      "key_points": [
+        "GitHub đưa vào bản xem trước công khai các cảnh báo AI Scan (công cụ quét mã bằng AI) cho một số cách dùng mật mã yếu và mật mã truyền thống cần xem xét khi chuyển sang mật mã hậu lượng tử.",
+        "GitHub giải thích rằng tìm tên thuật toán trong kho mã chỉ cho biết nó xuất hiện ở đâu, chưa cho biết nó bảo vệ kết nối, xác minh chữ ký hay chạy thử nghiệm.",
+        "Mỗi cảnh báo trỏ tới mã hoặc cấu hình liên quan, giải thích lý do bị đánh dấu và gợi ý điều cần kiểm tra hay thay đổi. Chẳng hạn, GitHub nói mật mã truyền thống có thể cần được xem xét cho quá trình chuyển đổi dù hiện chưa bị coi là yếu.",
+        "Theo GitHub, các cảnh báo giúp sắp thứ tự việc sửa và chuyển đổi, nhưng chỉ là điểm khởi đầu, không phải bản kiểm kê mật mã đầy đủ hay đánh giá tuân thủ."
+      ],
+      "same_event_coverage_ids": [
+        "569f7a4613cb6f343f38"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub AI Scan cryptography alerts",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub thử nghiệm cảnh báo trong AI Scan cho một số cách dùng mật mã yếu và mật mã truyền thống",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.15,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 5,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told who can use the feature or what it costs.",
+            "fix": "Add that it is on by default for repositories using AI Scan, available for public repos and for private or internal repos with Code Security or GHAS, not available on GitHub Enterprise Server, and needs no Copilot license, but each scan uses Code Security AI credits and Actions minutes (outlet:p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text never says what a weak-cryptography alert asks the user to do.",
+            "fix": "State that weak cryptography is flagged as something that may need to be replaced or configured more securely (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "'Chẳng hạn' (for example) presents the classical-cryptography category as an example of alert contents. In the source it is one of the two categories being flagged.",
+            "fix": "Present weak and classical cryptography as the two flagged categories, with classical flagged for PQC review even if not weak today (outlet:p004-p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5fe9af602b43c8394ac73a4cc2fdacd8316942b1c8dbfed466bfe7d64a3c48c2",
+        "scored_at": "2026-12-18T15:08:19.461536+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3869b80349c8dd109204",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "key_points": [
+        "GitHub đã mở rộng rãi chính sách doanh nghiệp cho phép quản lý riêng việc nhóm sử dụng Copilot trong GitHub Mobile.",
+        "GitHub cho biết trước đây chính sách Copilot in the cloud quản lý chung quyền truy cập Copilot trên GitHub.com và trong GitHub Mobile.",
+        "Giờ đây, quản trị viên có thể tắt Copilot trong ứng dụng GitHub Mobile mà vẫn giữ Copilot trên GitHub.com. Thiết lập di động nằm dưới Copilot in the cloud và kế thừa giá trị của chính sách mẹ cho tới khi được tắt riêng.",
+        "Theo GitHub, người quản lý Copilot Business hoặc Copilot Enterprise có thể xem thiết lập di động trong phần kiểm soát AI của doanh nghiệp, dưới chính sách Copilot in the cloud."
+      ],
+      "same_event_coverage_ids": [
+        "aad78375d71e84f2a1dd"
+      ],
+      "split_coverage_ids": [],
+      "subject": "GitHub Copilot in Mobile enterprise policy",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GitHub mở chính sách riêng để doanh nghiệp tắt Copilot trong GitHub Mobile mà vẫn giữ trên web",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "github",
+          "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.85,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The Vietnamese turns the source's recommendation to review the setting into a neutral 'can view' (có thể xem), which weakens the call to action.",
+            "fix": "Say managers should review/check (nên kiểm tra) the mobile setting in the enterprise AI controls (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "60d788c33c2bb7842f62a475d2b4e45f9daf910a9d50d979e2a2dcf1f48d0a8b",
+        "scored_at": "2026-12-18T15:10:54.006577+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "308263e6c3e1d14d65ed",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/ai-companies-shrink-buybacks-as-capex-soars-and-investors-sour",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5b22df61883481cb3e76"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6ddeb6a0a4601c979531",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-18/dan-ives-sees-tech-stocks-disconnected-from-fundamentals-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6ce345b6a8015312daa4"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a7c2e83d945637f4c245",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/us-to-build-platform-to-warn-of-ai-supply-chain-disruptions",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9e42bcb092854dc53720"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "69748ed582278ac19b50",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "key_points": [
+        "The post presents a LoRA harness adapter for Qwen4-35B-A3B.",
+        "The authors report a 69.3% solve rate for both the adapter and base model at high reasoning effort on SWE-bench Pro Hard.",
+        "Readers can get the adapter or run a merged GGUF locally with llama.cpp."
+      ],
+      "same_event_coverage_ids": [
+        "f3c4deba5148920629a5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Qwen4 harness adapter",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "7d4d9ecdf3e686847ec4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "key_points": [
+        "Anthropic công bố danh mục mở gồm hàng trăm giả thuyết sinh học do Claude và các nhà sinh học của hãng tạo ra, đồng thời mời giới khoa học kiểm chứng với khoản tài trợ lên tới 100 triệu USD.",
+        "Theo WIRED, các ý tưởng sinh học cần được thử nghiệm trong thực tế; Anthropic tìm đến các nhà khoa học bên ngoài để thực hiện những thí nghiệm kiểm tra giả thuyết. Anthropic cho biết nhóm của hãng đã cho các tác nhân Claude (hệ thống AI thực hiện các bước phân tích) xem dữ liệu gene công khai, rồi để các nhà khoa học của hãng rà soát và chọn giả thuyết.",
+        "Danh mục nêu khả năng có một gene từng bị bỏ sót hoạt động trong não người và một họ thụ thể khứu giác mới ở cá mập; cả hai vẫn là giả thuyết. Nhà nghiên cứu Stephen Fried chọn ba giả thuyết về cấu trúc protein để nghiên cứu, nhưng bác bỏ những giả thuyết khác vì ông không đồng ý với cách Claude đánh giá tài liệu.",
+        "Nhà nghiên cứu Seth Shipman cảnh báo rằng việc kiểm chứng các giả thuyết có thể ngầm củng cố câu chuyện Claude dẫn dắt khám phá sinh học, trong khi Anthropic nói một số giả thuyết có thể sai sau thử nghiệm."
+      ],
+      "same_event_coverage_ids": [
+        "19c25c3bc801ee156035",
+        "50bb67739641491cf58d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic’s Claude biology conjectures program",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic mời giới khoa học kiểm chứng hàng trăm giả thuyết sinh học do Claude gợi ra",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 6,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that Anthropic's own scientists already have preliminary evidence for four conjectures.",
+            "fix": "Add the preliminary evidence for four conjectures, including a new family of programmable gene editors and a DNA-cutting enzyme in corals, published in a technical paper (outlet:p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The grant terms that a scientist could act on are missing.",
+            "fix": "State that each accepted project gets $120,000 in cash plus $100,000 in Claude credits, with more funding open to those who share progress publicly within six months (outlet:p014)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The critical response is reduced to Shipman alone; the broader skepticism is lost.",
+            "fix": "Add Kundaje's view that he has seen little evidence that Claude has scientific intuition and that humans should lead, noting that he had not yet seen the catalog and is open to changing his mind (outlet:p018-p020). Also add the concern about AI labs dictating research priorities (outlet:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The scale of the process is missing: the hundreds of catalog entries were filtered from tens of thousands of candidates.",
+            "fix": "Mention the 'tens of thousands of candidate discoveries' over two months and the 'genome gazing' technique on up to 64,000 DNA letters (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "Fried's role is given only as 'researcher', and his positive assessment is missing.",
+            "fix": "Identify him as an associate professor of chemistry and biophysics at Johns Hopkins. Add that he calls the no-strings grant a win-win at a time when federal science funding has declined (outlet:p009, p011, p013)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b5bda0049f2632866e0a5dfebd81a973ec0d35d3849f38e7430b6adc3f8a48c2",
+        "scored_at": "2026-12-18T15:08:19.461777+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "4ffe792e7bd732ba4185",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.28817",
+      "key_points": [
+        "ARC-AGI-3D is a physics-based benchmark covering 12 scenes, five domains, and 48 tasks.",
+        "Its evaluations compare abstract and standard prompts under matched conditions.",
+        "In the reported high-level evaluations, the top agent solved 45.8% of independent variants versus 88.1% for humans."
+      ],
+      "same_event_coverage_ids": [
+        "457970ddc8c769115524"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ARC-AGI-3D benchmark",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "69d86f15c81d2c6f2b08",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.28814",
+      "key_points": [
+        "FaithProfile-Bench contains 1,021 profiles generated by 10 LLMs across three public recommendation datasets.",
+        "It includes claim-level evidence annotations, profile-level labels, and a five-category error taxonomy.",
+        "The authors report that representative faithfulness evaluators transfer poorly to this setting, particularly for temporal errors."
+      ],
+      "same_event_coverage_ids": [
+        "f8bfaf5ba8655ac6d8ff"
+      ],
+      "split_coverage_ids": [],
+      "subject": "FaithProfile-Bench",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
