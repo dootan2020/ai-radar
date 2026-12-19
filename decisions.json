@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T11:03:48.416657+00:00",
-  "input_generated_at": "2026-12-19T10:47:05Z",
+  "generated_at": "2026-12-19T13:09:05.833317+00:00",
+  "input_generated_at": "2026-12-19T12:47:05Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -289306,10 +289306,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack",
       "key_points": [
-        "X-Humanoid ra mắt robot hình người bánh xe thế hệ thứ ba cùng Pelican-VL 3.0, TG-WGI và Pelican-Unify 2.0 tại Bắc Kinh ngày 19/12. Hãng hướng robot tới dây chuyền sản xuất, kho vận, kiểm tra lưới điện và phòng nghiên cứu.",
-        "Khác nền tảng hai chân Embodied TianGong 3.0, X-Humanoid định vị robot bánh xe cho công việc thực tế và xem nó là nền tảng đưa AI điều khiển robot từ trình diễn vào hoạt động công nghiệp thường xuyên. Hãng nhấn mạnh độ tin cậy, khả năng thao tác, rào cản triển khai thấp và khả năng cung cấp robot ở quy mô lớn.",
-        "Pelican-Unify 2.0 là sản phẩm chính của hướng mô hình thế giới; trung tâm cho biết dòng Pelican-Unify gần đây đứng đầu năm bài đánh giá lớn trong ngành.",
-        "Giám đốc công nghệ Tang Jian cho rằng hướng ghép mô hình hiểu hình ảnh, ngôn ngữ với mô hình điều khiển hành động phù hợp hơn với kỹ năng chuyên biệt trong môi trường công nghiệp có cấu trúc hoặc một phần cấu trúc. Theo Tang, hướng mô hình thế giới nhắm tới khả năng thích ứng rộng hơn trong môi trường thương mại và gia đình ít cấu trúc; đó là hai hướng kỹ thuật ông dự kiến sẽ tồn tại song song."
+        "X-Humanoid ra mắt robot hình người bánh xe đa dụng thế hệ ba, bản sản xuất hàng loạt dành cho công việc công nghiệp, tại Bắc Kinh ngày 19/12. Trung tâm đồng thời công bố ba công nghệ AI điều khiển robot: Pelican-VL 3.0, TG-WGI và Pelican-Unify 2.0.",
+        "X-Humanoid xem robot là nền tảng đưa AI điều khiển robot từ trình diễn kỹ thuật vào công việc công nghiệp thường xuyên; hãng nhấn mạnh độ tin cậy, khả năng thao tác, mức dễ triển khai và khả năng cung ứng ở quy mô lớn. Các môi trường hãng nhắm tới gồm dây chuyền sản xuất, kho vận, kiểm tra lưới điện và phòng nghiên cứu.",
+        "Pelican-Unify 2.0 là sản phẩm chính của hướng còn lại, dùng mô hình thế giới để biểu diễn môi trường và hành động.",
+        "Giám đốc công nghệ Tang Jian cho rằng hai hướng kỹ thuật sẽ song hành lâu dài: hướng kết hợp mô hình nhận biết với mô hình hành động phù hợp hơn cho kỹ năng chuyên biệt trong môi trường công nghiệp có cấu trúc hoặc một phần cấu trúc. Theo Tang, hướng mô hình thế giới nhắm tới khả năng thích ứng rộng hơn trong môi trường thương mại và gia đình ít cấu trúc."
       ],
       "same_event_coverage_ids": [
         "5141c211295499b35e96"
@@ -289323,7 +289323,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "X-Humanoid ra mắt robot hình người bánh xe cho công nghiệp, nói TG-WGI đứng đầu bảng RoboLab",
+      "editorial_headline_vi": "X-Humanoid ra mắt robot bánh xe bản sản xuất hàng loạt; hãng nói TG-WGI đứng đầu bảng RoboLab",
       "summary_sources": [
         {
           "id": "outlet",
@@ -289336,34 +289336,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.45,
+        "value": 7.65,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 9,
           "notable": 6,
-          "meaning": 7
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "meaning",
+            "problem": "Paragraph 3 says 'hướng còn lại' (the other track) before any track has been introduced, and it comes before Tang's explanation, so the reader cannot tell which track is meant.",
+            "fix": "Move Tang's dual-track explanation before the Pelican-Unify paragraph. State that Pelican-VL 3.0 and TG-WGI form the hierarchical VLM+VLA track and that Pelican-Unify 2.0 is the core of the world-model (WFM+WAM) track (outlet:p005, outlet:p007)."
+          },
+          {
             "question": "notable",
-            "problem": "The TG-WGI leaderboard claim appears only in the headline. The body never repeats it, never names NVIDIA, and never explains what TG-WGI is.",
-            "fix": "Add to the body that X-Humanoid said TG-WGI topped NVIDIA's RoboLab global robot foundation model leaderboard earlier this month (outlet:p007)."
+            "problem": "The headline's RoboLab claim is never explained in the body. The reader does not learn what TG-WGI is, that the leaderboard is NVIDIA's robot foundation model board, or when the result came.",
+            "fix": "Add that X-Humanoid says TG-WGI topped NVIDIA's RoboLab global robot foundation model leaderboard earlier this month (outlet:p007)."
           },
           {
-            "question": "meaning",
-            "problem": "The body does not map Pelican-VL 3.0 and TG-WGI onto the hierarchical track, so the reader cannot link those two releases to Tang's roadmap.",
-            "fix": "State that Pelican-VL 3.0, a multimodal model at the 100-billion-parameter scale, pairs with TG-WGI to form the hierarchical VLM-plus-VLA stack (outlet:p007)."
+            "question": "notable",
+            "problem": "The 100-billion-parameter scale of Pelican-VL 3.0 is missing.",
+            "fix": "State that Pelican-VL 3.0 is a multimodal model at the 100-billion-parameter scale (outlet:p007)."
           },
           {
-            "question": "what",
-            "problem": "The robot's status as a mass-production, general-purpose model is lost, and so is the fact that X-Humanoid is the Beijing Innovation Center of Humanoid Robotics. The body also calls it a 'hãng'.",
-            "fix": "Describe it as the third-generation mass-production general-purpose wheeled humanoid robot, shown at X-Humanoid's Global Ecosystem Conference, and identify X-Humanoid as the Beijing Innovation Center of Humanoid Robotics (outlet:p003)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Tang's view that the two tracks will run in parallel over the long term is softened to a plain expectation that they will coexist.",
-            "fix": "Say Tang expects the field to run along these two parallel paths over the long term (outlet:p005)."
+            "question": "notable",
+            "problem": "The text does not say how this robot differs from X-Humanoid's earlier platform.",
+            "fix": "Mention that, unlike the bipedal Embodied TianGong 3.0, the new robot is wheeled and positioned as 'built for real work' (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -289371,8 +289371,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "c405f704473e06c8798efbcba0ee9d06299f302d4349482bd7608afe564440b9",
-        "scored_at": "2026-12-19T11:02:59.358249+00:00"
+        "prose_sha256": "5e6e0bbd1006c4d9c8ee60e9279e755da20a7abc5d9dd9368ccf0d0bc79b9d1d",
+        "scored_at": "2026-12-19T13:09:05.824532+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -289393,9 +289393,9 @@
       "source_url": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model",
       "key_points": [
         "WorkBuddy, công cụ AI hỗ trợ xử lý công việc của Tencent, thông báo ngày 19/12 đã tích hợp Qwen4-Max của Alibaba vào danh sách mô hình có sẵn. Qwen4-Max có 2,4 nghìn tỷ tham số, khả năng hiểu hình ảnh và cửa sổ ngữ cảnh một triệu token, tức lượng đầu vào mô hình có thể xét trong một phiên.",
-        "Theo thông báo được IT Home tường thuật, WorkBuddy trước mắt ưu tiên người trả phí dùng Qwen4-Max vì tài nguyên tính toán còn hạn chế. Tencent cho biết quyền truy cập sẽ dần mở rộng tới mọi người dùng khi có thêm năng lực vận hành mô hình.",
-        "Theo Pandaily, khả năng của Qwen4-Max được thiết kế để hỗ trợ xử lý tài liệu dài, nhiều tệp, bảng tính và hình ảnh trong một phiên.",
-        "Pandaily nhận xét việc WorkBuddy tích hợp mô hình chủ lực của Alibaba cho thấy ứng dụng AI doanh nghiệp tại Trung Quốc đang cạnh tranh bằng khả năng thực hiện công việc, môi trường chạy an toàn, phối hợp công cụ và chọn mô hình theo chi phí. Theo Pandaily, cách này cho phép nhóm doanh nghiệp và người làm việc độc lập chọn mô hình phù hợp với từng việc trong một giao diện."
+        "Theo thông báo được IT Home tường thuật, WorkBuddy trước mắt ưu tiên người trả phí dùng Qwen4-Max vì tài nguyên tính toán còn hạn chế. Tencent nói quyền truy cập sẽ dần mở rộng tới mọi người dùng khi có thêm năng lực vận hành mô hình.",
+        "Pandaily cho biết khả năng của Qwen4-Max được thiết kế để xử lý tài liệu dài, nhiều tệp, bảng tính và hình ảnh trong một phiên.",
+        "Pandaily nhận xét việc tích hợp mô hình của Alibaba củng cố vị thế WorkBuddy như một công cụ cho phép chọn giữa nhiều mô hình, thay vì chỉ giới thiệu mô hình của một nhà cung cấp. Theo Pandaily, đây là dấu hiệu ứng dụng AI doanh nghiệp tại Trung Quốc cạnh tranh bằng khả năng thực hiện công việc, môi trường chạy an toàn, phối hợp công cụ và chọn mô hình theo chi phí; nhóm doanh nghiệp và người đi làm có thể chọn mô hình phù hợp cho từng việc trong một giao diện."
       ],
       "same_event_coverage_ids": [
         "0dea507ec3a257b27018"
@@ -289422,29 +289422,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.4,
+        "value": 8.9,
         "answers": {
           "what": 10,
-          "why": 8,
-          "notable": 7,
+          "why": 9,
+          "notable": 8,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader does not learn that WorkBuddy already offered several other Chinese models and lets users switch between them, which is what makes the integration significant.",
-            "fix": "Add that WorkBuddy already had DeepSeek-V4.1-Flash, MiniMax-M4, GLM-5.4, GLM-5.3 and Kimi-K3.1-Pro built in, and that users can switch models in the same workspace based on latency, reasoning depth and cost (outlet:p006)."
+            "problem": "The reader does not learn that WorkBuddy already offered models from other Chinese labs, which is the evidence for its multi-model positioning.",
+            "fix": "Add that WorkBuddy already includes DeepSeek-V4.1-Flash, MiniMax-M4, GLM-5.4, GLM-5.3 and Kimi-K3.1-Pro, switchable in the same workspace (outlet:p006)."
           },
           {
             "question": "meaning",
-            "problem": "The contrast with locking users into a single proprietary model is missing, so the model-agnostic point is blurred.",
-            "fix": "State that WorkBuddy is positioned as a model-agnostic agent rather than a showcase for one vendor's models, and that agents compete on these factors rather than locking users into one foundation model (outlet:p006, outlet:p007)."
-          },
-          {
-            "question": "meaning",
-            "problem": "\"người làm việc độc lập\" suggests freelancers, while the source says individual professionals.",
-            "fix": "Render \"individual professionals\" as individual working professionals (outlet:p007)."
+            "problem": "The text misses that Tencent added a competing hyperscaler's flagship model, which is the point of the analysis.",
+            "fix": "Note that Qwen4-Max comes from Alibaba, a rival hyperscaler, and that users can switch by latency, reasoning depth and cost (outlet:p006, outlet:p007)."
           }
         ],
         "writer_boats": [
@@ -289452,8 +289447,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0c78c571fdbb0eafae70ccc6e7f666ef5380aefbfb85d903457e444a9c662ce4",
-        "scored_at": "2026-12-19T09:04:50.610068+00:00"
+        "prose_sha256": "3b0934ea8c3a188684518b9084cef93706e9b02fa5a6a7bea34dd727f810db23",
+        "scored_at": "2026-12-19T13:07:53.145164+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -289494,6 +289489,192 @@
       "key_points": [],
       "same_event_coverage_ids": [
         "0ac2e207bf826a88fbf6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "28ab8a06640f6c4d3816",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c2dce172e6e190034597"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4eb8f53ad7c2124b7a69",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "key_points": [
+        "Theo tác giả bài viết trên WIRED, chiến tranh không dùng AI trong các phim Dune đối lập với tuyên bố của quân đội Mỹ rằng họ sẽ đẩy nhanh việc dùng máy học trong nhiều hoạt động quân sự. Trong Dune: Part Three, công cụ chiến tranh dùng AI đã bị cấm vì được xem là quá nguy hiểm; ngoài đời, các quân đội đang đưa những công cụ này vào sử dụng.",
+        "Tác giả WIRED cảnh báo việc AI rút ngắn thời gian từ lúc xác định đến lúc tiêu diệt mục tiêu có thể làm tăng sai sót, từ bắn trùng mục tiêu đến gây thương vong cho dân thường.",
+        "Tác giả WIRED nêu việc Ukraine nhắm vào các trung tâm dữ liệu của Nga và Starlink giảm dịch vụ tại Ukraine như hai ví dụ về điểm yếu khi quân đội phụ thuộc vào kết nối và bên cung cấp công nghệ. Theo bài viết, đối phương có thể khai thác sự phụ thuộc đó bằng cách tấn công vệ tinh, trung tâm dữ liệu hoặc nguồn điện.",
+        "Tác giả WIRED lưu ý rằng không dùng AI cũng không khiến cuộc chiến của Paul trong Dune trở nên đúng đắn: các chiến dịch của nhân vật này đã giết 61 tỷ người trong thế giới truyện."
+      ],
+      "same_event_coverage_ids": [
+        "a472b92e06b21984cacc"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI weapons and the Dune universe",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Frank Herbert",
+          "Timothée Chalamet",
+          "Denis Villeneuve"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Từ chiến tranh không dùng AI trong Dune, tác giả WIRED cảnh báo rủi ro khi quân đội phụ thuộc vào AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/dune-ai-weapons-warfare/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.65,
+        "answers": {
+          "what": 9,
+          "why": 6,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses the essay's central warning: depending on AI wears away critical thinking and institutional knowledge. If AI feeds are cut by an enemy or by a tech CEO, militaries are left without people trained to decide.",
+            "fix": "Add a sentence on skill erosion, hallucinations and the risk of 'button-pushing' human drones (p011, p012)."
+          },
+          {
+            "question": "why",
+            "problem": "The 'garbage in, garbage out' argument is missing: poor data and less time to check sources or targets make it hard to judge whether strikes are working.",
+            "fix": "Mention that AI is only as good as its data and that faster decisions leave less time to check sources and targets (p008)."
+          },
+          {
+            "question": "why",
+            "problem": "The ethical concerns are left out: even with a 'human in the loop', human agency may be lost, abuse and indiscriminate killing may follow, and people may suffer moral injury.",
+            "fix": "Briefly state the ethical objections the author raises (p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told why AI is banned in Dune: the Butlerian Jihad, a revolt against an AI-powered technocracy that ended in a law against machines 'in the likeness of a human mind'.",
+            "fix": "Add the Butlerian Jihad background (p003)."
+          },
+          {
+            "question": "what",
+            "problem": "The other side of the debate is missing: Nvidia, SpaceX, Palantir and Google promise that AI will speed up targeting, reduce collateral damage and shorten wars, and Project Maven already does this.",
+            "fix": "Add the tech companies' claims that the author argues against (p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2e1759271fde24aa3251df1e50f7a782da21c1ed4d10f48fcee8d3d626937a1c",
+        "scored_at": "2026-12-19T13:04:26.306794+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "0fa6476dad39f29e98a1",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "932d9169e44f5c7563b9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-agent cyberattacks targeting U.S. bankers",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e38d0191023de6092db4",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The repository page pitches its setup and asks readers to run it, without a substantive release announcement or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/51bodila/multi-model-cheat-codes",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ff1f8eadd97d9746ac01"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f0490ce594c9a670e801",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a repository description and usage guide with no identifiable new release or dated announcement.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/actual-computer/actual-cpp",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "736d2555cc7004a044c3"
       ],
       "split_coverage_ids": []
     }
