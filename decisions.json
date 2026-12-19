@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T03:11:49.429592+00:00",
-  "input_generated_at": "2026-12-19T02:51:08Z",
+  "generated_at": "2026-12-19T05:07:44.373762+00:00",
+  "input_generated_at": "2026-12-19T04:47:12Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -288392,10 +288392,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "key_points": [
-        "Martin Casado, nhà đầu tư AI của Andreessen Horowitz, nói với TechCrunch rằng ông đánh giá rủi ro an ninh mạng từ AI ở mức thấp, dù thừa nhận đây là mối lo có thật. Nhận định được đưa ra khi nhiều công ty công nghệ và doanh nghiệp khác gần đây thừa nhận bị tin tặc dùng AI tấn công.",
-        "Casado lý giải rằng AI giúp cả người tấn công lẫn người phòng thủ, và ông cho rằng ngành an ninh mạng đã có khả năng ứng phó. Ông ví nhiều vụ tấn công hiện nay với giai đoạn Y2K: bên phòng thủ đang tìm lỗ hổng và vá hệ thống, dù việc vá có thể gây gián đoạn.",
-        "Để đối chiếu, Casado nhắc tới sâu Morris năm 1988, từng đánh sập hệ thống tại các trường đại học, bệnh viện, đồn cảnh sát, NASA và Phòng thí nghiệm Quốc gia Lawrence Livermore. TechCrunch cho biết ông từng làm về an ninh mạng cho Bộ Quốc phòng Mỹ và đầu tư sớm vào Cursor, OpenRouter cùng World Labs.",
-        "Casado nói bên phòng thủ có nhiều quy trình ứng phó và dự đoán các hệ thống máy tính sẽ an toàn hơn sau quá trình đối phó với những cuộc tấn công dùng AI."
+        "Giữa lúc nhiều công ty thừa nhận bị tin tặc dùng AI tấn công, nhà đầu tư Martin Casado của Andreessen Horowitz nói với TechCrunch rằng ông đánh giá rủi ro an ninh mạng từ AI ở mức thấp. Ông thừa nhận an ninh mạng là mối lo có thật, nhưng cho rằng ngành đã có khả năng ứng phó.",
+        "Theo Casado, AI có thể giúp cả người tấn công lẫn người phòng thủ đạt trình độ cao, nên lợi thế không chỉ thuộc về tin tặc. Ông ví nhiều vụ tấn công hiện nay với giai đoạn Y2K: bên phòng thủ tìm lỗ hổng rồi vá hệ thống, dù việc vá có thể gây gián đoạn.",
+        "Casado đối chiếu với thời kỳ đầu của internet: theo ông, đến cùng giai đoạn phát triển, internet đã gây thiệt hại kinh tế hàng chục tỷ USD và giúp kẻ tấn công tiếp cận nạn nhân dễ hơn mà không đem lại lợi thế tương tự cho bên phòng thủ. Ông nhắc đến sâu máy tính Morris năm 1988, từng làm gián đoạn hệ thống tại các trường đại học, bệnh viện, đồn cảnh sát, NASA và Phòng thí nghiệm Quốc gia Lawrence Livermore.",
+        "Nhận định đó chỉ giới hạn ở an ninh máy tính; ông nói mình không có chuyên môn và không đưa ra ý kiến về rủi ro vũ khí sinh học dùng AI."
       ],
       "same_event_coverage_ids": [
         "e8a823c758a33f740e09"
@@ -288411,7 +288411,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Giữa làn sóng tấn công dùng AI, Martin Casado vẫn đánh giá rủi ro an ninh mạng ở mức thấp",
+      "editorial_headline_vi": "Giữa các vụ tấn công dùng AI, Martin Casado vẫn đánh giá rủi ro an ninh mạng ở mức thấp",
       "summary_sources": [
         {
           "id": "outlet",
@@ -288424,24 +288424,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.6,
+        "value": 8.05,
         "answers": {
           "what": 9,
           "why": 8,
-          "notable": 6,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The Morris Worm is mentioned 'for comparison', but the reader is not told what it is compared with or why it matters.",
-            "fix": "State Casado's point: by this stage the early internet had caused tens of billions of dollars in damage and empowered attackers without empowering defenders, while AI arms both sides (p008)."
+            "question": "meaning",
+            "problem": "The reader does not learn Casado's forward-looking conclusion that the current wave will leave systems much more secure, or his point that defenders have 'a lot of runbooks'.",
+            "fix": "Add his closing claim that the industry has many runbooks and will end up with much better, more secure systems as a result (outlet:p014)."
           },
           {
-            "question": "meaning",
-            "problem": "The reassurance reads as unlimited, but Casado limits it to cybersecurity.",
-            "fix": "Add that he says he is no expert on risks such as AI-powered bioweapons and has no opinion on them (p013)."
+            "question": "notable",
+            "problem": "The reader is not told why Casado's view carries weight: his pre-VC work in distributed systems and DoD cybersecurity, his invention of software-defined networking and his ACM Grace Murray Hopper Award.",
+            "fix": "Add one sentence on his cybersecurity background and credentials (outlet:p005, outlet:p006), and say that this history is what gives him his optimism (outlet:p007)."
+          },
+          {
+            "question": "why",
+            "problem": "The Y2K comparison is given, but not that Casado sees the current attacks as short-term growing pains, with AI attackers exposing holes that AI defences can patch or block.",
+            "fix": "State that he treats the recent attacks as short-term growing pains, as AI attackers surface vulnerabilities that AI defences can patch or thwart (outlet:p010)."
           }
         ],
         "writer_boats": [
@@ -288449,8 +288454,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "d46038b1a6c5b5b9d3b431007dc6a16d90b09ca4b20b23189a7de0d226668fcd",
-        "scored_at": "2026-12-19T03:11:49.423757+00:00"
+        "prose_sha256": "bf0dab6d3ea5ade6914575a7a419da5a2786ce01b7be86d940d390431c5b2bd8",
+        "scored_at": "2026-12-19T05:07:06.694237+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -289014,6 +289019,136 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "9638d0402911ce1f167f",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-startups/every-indian-ai-funding-round-of-2026-ranked",
+      "key_points": [
+        "Theo Analytics India Magazine (AIM), 90 vòng gọi vốn của startup AI và công nghệ sâu tại Ấn Độ trong năm 2026 đạt tổng cộng khoảng 1,87 tỷ USD, nhưng tiền phân bố không đều. AIM chỉ tính các vòng đã hoàn tất và được công bố; những cuộc đàm phán, khoản tài trợ chính phủ và thương vụ hạ tầng nằm ngoài tổng này.",
+        "Theo AIM, bốn thương vụ lớn nhất nhận 614 triệu USD, bằng một phần ba tổng vốn của 90 vòng startup. Mức vốn trung vị mỗi vòng chỉ khoảng 8 triệu USD; 41 trong 90 vòng thuộc giai đoạn seed hoặc pre-Series A.",
+        "Ba thương vụ còn lại trong nhóm bốn là Brahma AI gọi 150 triệu USD, Emergent gọi 130 triệu USD ở vòng Series C và công ty vũ trụ Pixxel gọi 100 triệu USD ở vòng Series C.",
+        "AIM nhận xét dòng vốn còn trải ra ngoài phần mềm: công nghệ vũ trụ huy động khoảng 306 triệu USD qua 12 vòng, bán dẫn có 13 vòng; tòa soạn cho biết vốn chính phủ cũng góp sức qua Semicon 2.0 và quỹ Antariksh. Theo AIM, những khoản huy động lớn nhất thuộc về doanh nghiệp xây hạ tầng AI: Neysa, Nxtra, CtrlS, Lightstorm, Yotta và Netweb huy động khoảng 3,6 tỷ USD gồm vốn cổ phần, nợ và cam kết, được tính riêng với 90 vòng startup."
+      ],
+      "same_event_coverage_ids": [
+        "894868d14de666ec6907"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Indian AI startup funding in 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "90 vòng vốn startup AI và công nghệ sâu Ấn Độ đạt khoảng 1,87 tỷ USD, một phần ba dồn vào bốn thương vụ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-startups/every-indian-ai-funding-round-of-2026-ranked"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.35,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 5,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Sarvam AI, the largest of the four top deals, is never named. Paragraph 3 calls the other three the 'remaining three' of a group whose first member the reader never saw.",
+            "fix": "Add that Sarvam AI raised a $234 million Series B led by HCLTech in June, becoming India's first foundation-model unicorn at a $1.5 billion valuation (p008, p014, p138)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader learns that infrastructure raised about $3.6 billion but not how that compares with the startup rounds.",
+            "fix": "State that the $3.6 billion is almost twice all 90 startup rounds combined, and that Neysa's $1.2 billion alone was more than half of them (p012, p023)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text does not say what the concentration meant for most startups.",
+            "fix": "Add AIM's finding that the boom left most startups starving, with most of the money squeezed into four deals (p015)."
+          },
+          {
+            "question": "what",
+            "problem": "The sector breakdown is missing, so the reader does not know which category led.",
+            "fix": "Mention that AI applications and agents led with 20 rounds and about $475 million, and that models and platforms raised $390 million from just three rounds, almost all of it Sarvam and Brahma (p017)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b78d5c9e13225ec90dd3dbd55114de56e570edf7d978a033d9321693c97bd040",
+        "scored_at": "2026-12-19T05:04:50.404023+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1747bbfdb23865a8f80a",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An Ask HN discussion seeking advice, without substantive reporting or a documented event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50960937",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8742544fee702aa52d99"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4945446d1b5090af7e7c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A company guide explaining its fine-tuning approach and how readers can assess the trade-off, without a reported launch or other news event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "22066baf380639ca8a71"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
