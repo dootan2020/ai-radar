@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T15:08:21.370549+00:00",
-  "input_generated_at": "2026-12-19T14:50:28Z",
+  "generated_at": "2026-12-19T17:09:55.899892+00:00",
+  "input_generated_at": "2026-12-19T16:46:29Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -289879,10 +289879,10 @@
       "use_original_title": false,
       "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
       "key_points": [
-        "OpenAI giới thiệu GPT‑Live‑1.2, mẫu giọng nói hỗ trợ video trực tiếp hai chiều để ChatGPT nghe, nói và nhìn cùng lúc. Theo OpenAI, đây là mẫu giọng nói mặc định cho người dùng ChatGPT Plus, Pro, Business và Enterprise; video trực tiếp và chia sẻ màn hình có trên iOS và Android.",
-        "Trong cuộc trò chuyện bằng giọng nói trên ChatGPT, OpenAI cho biết mẫu này xử lý liên tục tiếng nói và các khung hình từ camera hoặc màn hình điện thoại được chia sẻ. Người dùng bắt đầu trò chuyện bằng giọng nói rồi nhấn biểu tượng video để trao đổi về những gì camera đang ghi.",
-        "OpenAI nêu ví dụ người dùng hướng camera vào món đồ nội thất đang lắp và nhận hướng dẫn trực tiếp qua từng bước, hoặc dịch biển báo khi đi nước ngoài. Khi chia sẻ màn hình, người dùng cũng có thể hỏi ChatGPT về một ứng dụng đang mở hoặc cách đổi cài đặt điện thoại.",
-        "OpenAI đánh giá video trực tiếp mở ra những cách dùng mà trò chuyện chỉ bằng giọng nói chưa làm được, như trả lời câu hỏi về cảnh vật và hướng dẫn theo từng bước. Theo OpenAI, người dùng kiểm soát những gì ChatGPT nhìn thấy: camera chỉ hoạt động khi họ bật video trực tiếp."
+        "OpenAI ra mắt GPT‑Live‑1.2, mẫu giọng nói hỗ trợ video trực tiếp để ChatGPT có thể nghe, nói và nhìn cùng lúc. Mẫu này đã là lựa chọn mặc định cho người dùng ChatGPT Plus, Pro, Business và Enterprise; phiên bản GPT‑Live‑1.2 Quip là mặc định cho Free và Go.",
+        "Theo OpenAI, GPT‑Live‑1.2 mở rộng khả năng nghe và nói đồng thời của GPT‑Live‑1 sang video trực tiếp, nên mẫu có thể xử lý hình ảnh trong lúc trò chuyện. Trong ChatGPT, camera chỉ hoạt động khi người dùng bật video trực tiếp; họ cũng có thể chia sẻ màn hình điện thoại để trao đổi về nội dung đang hiển thị.",
+        "OpenAI cho biết GPT‑Live‑1.2 đạt điểm cao hơn hoặc ngang mọi mẫu khác mà hãng đánh giá trong 4 trên 5 bài kiểm tra video, tức các phép đo hiệu quả xử lý nội dung video. OpenAI nêu ví dụ người dùng hướng camera vào món đồ nội thất đang lắp để nhận hướng dẫn theo từng bước, hoặc hướng vào biển báo để dịch chữ khi đi nước ngoài.",
+        "OpenAI cho rằng video trực tiếp trên GPT‑Live‑1.2 có thể giúp người mù hoặc thị lực kém di chuyển độc lập hơn. Về an toàn, hãng cho biết GPT‑Live‑1.2 Quip nhìn chung chỉ đạt mức tương đương GPT‑Live‑1.1 Quip trong các đánh giá của mình."
       ],
       "same_event_coverage_ids": [
         "a2406fd45444121b432d",
@@ -289900,7 +289900,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI đưa GPT‑Live‑1.2 vào ChatGPT, cho trò chuyện bằng giọng nói cùng video trực tiếp",
+      "editorial_headline_vi": "OpenAI đưa GPT‑Live‑1.2 có video trực tiếp vào ChatGPT và API, bản Quip mặc định cho Free và Go",
       "summary_sources": [
         {
           "id": "outlet",
@@ -289915,29 +289915,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 8.3,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 10,
           "notable": 8,
-          "meaning": 7
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "Readers learn only about the paid-plan rollout. They do not learn that Free and Go users get GPT-Live-1.2 Quip as their default voice model, or that developers can use GPT-Live-1.2 with video in the OpenAI API.",
-            "fix": "Add one sentence saying that Free and Go users get GPT-Live-1.2 Quip by default (outlet:p004) and that the model, including full-duplex video, is available in the OpenAI API (outlet:p005, outlet:p029)."
+            "question": "meaning",
+            "problem": "The safety paragraph gives only Quip's parity with GPT-Live-1.1 Quip, framed with 'chỉ', and leaves out the main safety result.",
+            "fix": "State that GPT-Live-1.2 beat GPT-Live-1.1 on most audio safety evaluations and beat Advanced Voice Mode on video safety evaluations. Then add that Quip was broadly on par with GPT-Live-1.1 Quip, and drop 'chỉ' (p038)."
           },
           {
             "question": "notable",
-            "problem": "The story leaves out OpenAI's own benchmark claims, which back up its claim that the model is better.",
-            "fix": "State that, according to OpenAI, GPT-Live-1.2 scored higher than or tied every other model it evaluated on 4 of 5 video benchmarks and scored higher than every other model on 4 of 5 voice benchmarks (outlet:p012, outlet:p013)."
+            "problem": "The voice benchmark result is missing, as is the new-voices expansion.",
+            "fix": "Add that, per OpenAI, it scored higher than every other model on 4 of 5 voice benchmarks (p013). Also add the 15 new voices, for 41 voices across 11 languages in ChatGPT (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline promises API availability, but the body never explains it.",
+            "fix": "Add a sentence saying developers can use GPT-Live-1.2 with full-duplex video in the OpenAI API. Mention the 10 new API voices (40 in total) and the speech_eagerness parameter (p005, p029, p030)."
           },
           {
             "question": "meaning",
-            "problem": "The broader uses the source highlights are missing, namely helping blind or low-vision people and letting developers build agents that can see.",
-            "fix": "Mention OpenAI's statement that live video can help blind or low-vision people get around more independently (outlet:p032) and that developers can build voice agents that hear, speak and see (outlet:p029)."
+            "problem": "'di chuyển độc lập hơn' narrows the source's 'navigate the world more independently' to physical movement.",
+            "fix": "Render it as 'xoay xở/định hướng trong thế giới xung quanh độc lập hơn' to keep the source's broader scope (p032)."
           }
         ],
         "writer_boats": [
@@ -289945,12 +289950,264 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "abc5f4de7af95c2d441a9b1dc52bab7e592d6f9c8e2158c14f8ba01ca87bf683",
-        "scored_at": "2026-12-19T15:06:28.744892+00:00"
+        "prose_sha256": "b325880c88f3614e3c2c41ea04d54a07f786a5f2c8a87b98f3afd72fc7e9be3f",
+        "scored_at": "2026-12-19T17:09:10.397988+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "da8a37e0b4973d676edf",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary"
+      ],
+      "use_original_title": false,
+      "source_url": "https://github.com/the-shop/mitnc",
+      "key_points": [
+        "MITNC-1.0 cho phép mọi người sao chép, sửa đổi, phân phối và bán mã, nghiên cứu cùng các tác phẩm khác theo điều khoản kiểu MIT, nhưng loại trừ Anthropic và các bên hoạt động thay công ty.",
+        "Nhóm tạo giấy phép cho rằng người làm sản phẩm công khai không nên trao tác phẩm của mình cho một phòng thí nghiệm hạn chế nghiên cứu AI công khai trong khi giữ mô hình nghiên cứu nội bộ không bị hạn chế.",
+        "Theo hướng dẫn của dự án, nhà phát triển độc lập, nhà nghiên cứu, công ty khởi nghiệp và doanh nghiệp khác vẫn có thể dùng, sửa, phân phối hoặc bán tác phẩm. Người muốn áp dụng giấy phép được hướng dẫn đặt tệp LICENSE ở gốc kho mã và thay dòng ghi chủ sở hữu bản quyền.",
+        "Nhóm tạo dự án xác định MITNC-1.0 là giấy phép cho xem mã nguồn, không phải giấy phép mã nguồn mở theo định nghĩa của OSI, vì nó nhắm hạn chế vào một tổ chức cụ thể. Họ cũng giới hạn việc áp dụng vào tác phẩm mà người dùng nắm bản quyền hoặc được phép cấp phép lại; thông báo bản quyền của mã bên thứ ba phải được giữ nguyên."
+      ],
+      "same_event_coverage_ids": [
+        "2372701be5fcf6ab7c2b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MITNC license excluding Anthropic",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "MITNC-1.0 cho phép sử dụng tác phẩm theo kiểu MIT nhưng loại trừ riêng Anthropic",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://github.com/the-shop/mitnc"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.05,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 5,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is not told the concrete trigger: Anthropic's December 18, 2026 announcement. It said that, starting with its next Opus model, public users will be blocked from LLM pretraining research and released models' AI R&D will be capped, while internal research models stay uncapped.",
+            "fix": "Add one sentence on the announcement (date, the next Opus model, pretraining research blocked, AI R&D capped, internal models uncapped), citing outlet:p003."
+          },
+          {
+            "question": "notable",
+            "problem": "The breadth of the exclusion and the reservation of text-and-data-mining rights are missing. These are what set the license apart from a simple name ban.",
+            "fix": "Mention that the exclusion covers Anthropic's crawlers, training, distillation and evaluation pipelines and internal research models, and that all text-and-data-mining rights are reserved, including under EU DSM Art. 4(3) (outlet:p002, outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The practical robots.txt guidance for blocking Anthropic's bots on one's own sites is absent.",
+            "fix": "Note that the project suggests robots.txt rules disallowing ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot and anthropic-ai, and that robots.txt does not govern GitHub-hosted repositories (outlet:p018-p028)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3796d7c45122e3243f129a573a4e734088c0d46d6d26353af1a5c8e7ecdf31e6",
+        "scored_at": "2026-12-19T17:04:51.332328+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a077186f78fc98deaefc",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "podcast",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "key_points": [
+        "Trong chương trình nhìn lại AI cuối năm có phóng viên Hayden Field tham gia, The Verge bàn về công nghệ này và cách tòa soạn đưa tin. Một người tham gia nhận xét các công cụ AI làm được nhiều việc nhưng cũng còn nhiều việc không làm được.",
+        "Theo người tham gia này, việc đánh giá sản phẩm quan trọng vì cần kiểm tra chúng có thực hiện được những gì công ty quảng bá hay không. Cuộc thảo luận cũng ghi nhận The Verge bị chỉ trích từ cả người muốn báo chí phản đối AI mạnh hơn lẫn người cho rằng tòa soạn quá tiêu cực.",
+        "Một người tham gia kể đã thấy mẹ của bạn mình tạo ảnh bằng Muse và nói nhiều người tải ứng dụng chỉ để thử, rồi mức sử dụng giảm. Người này cũng nêu ý kiến trái chiều: nhiều người không xem Muse là agent tốt nhất, dù thấy nó dễ dùng và miễn phí hơn.",
+        "Một người tham gia dự đoán sản phẩm AI dành cho người tiêu dùng sẽ tự thu hút người dùng khi họ tải về, sử dụng và nhận được kết quả; đó là dự đoán của người nói, chưa phải kết luận đã được kiểm chứng."
+      ],
+      "same_event_coverage_ids": [
+        "9bedaa9297928f6cef85"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI progress and backlash in 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Hayden Field",
+          "Jensen Huang",
+          "Kristin Robinson",
+          "Rick Osterloh"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "The Verge nhìn lại AI: công cụ làm được nhiều việc, nhưng người dùng còn cần kết quả thực tế",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 5.9,
+        "answers": {
+          "what": 6,
+          "why": 10,
+          "notable": 4,
+          "meaning": 4
+        },
+        "hard_errors": [
+          {
+            "kind": "quote",
+            "summary_text": "Một người tham gia dự đoán sản phẩm AI dành cho người tiêu dùng sẽ tự thu hút người dùng khi họ tải về, sử dụng và nhận được kết quả",
+            "explanation": "outlet:p154 predicts that the industry will realize *good* consumer products do the marketing, *not creator-economy budgets*, and that 'you can't fake it'. The Vietnamese drops 'good' and the contrast with creator marketing budgets, turning it into a general claim that consumer AI products will attract users on their own."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The most newsworthy specific in the supplied text is missing: Megaspeed accused of chip smuggling, Jensen Huang's affair with Alice Huang, and his lying to shareholders and then admitting it to Congress.",
+            "fix": "Add a paragraph on this, attributed as discussion in the review, and note the expectation of heavy oversight from a Democratic Congress (outlet:p114)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The business outlook is absent: the expected OpenAI IPO, pressure on Microsoft, Google and Amazon to earn back their investments, and the risk that private capital falls faster than revenue rises in 2027.",
+            "fix": "Summarize the 2027 money-curve risk and the suggestion to stop 'chasing AGI' and focus on the business (outlet:p055, outlet:p061)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The closing prediction is reworded so it loses 'good' products and the contrast with creator-economy marketing budgets.",
+            "fix": "Render it as: the industry will realize that good consumer products market themselves, not creator-economy budgets, because people must use the app and get results (outlet:p154)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader does not learn that outright skepticism about AI tools' usefulness has faded, or that the gap between staff and leadership at AI companies is widening.",
+            "fix": "Add these two points (outlet:p031, outlet:p046)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "14dfa3109d950ff7291b808624ee76f5c14afbdf4ac1339cb30571d56733f3f1",
+        "scored_at": "2026-12-19T17:04:51.332397+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5e63ddd64ea6a6dd7f0b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "77128974b612b74b5bc5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic and scientific freedom",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "8c55944643fed0f743d2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "key_points": [
+        "Anthropic released an open catalog of hundreds of potential biology discoveries generated by Claude and its in-house biologists.",
+        "The company is inviting scientists to investigate the conjectures and offering up to $100 million for that work."
+      ],
+      "same_event_coverage_ids": [
+        "19c25c3bc801ee156035",
+        "50bb67739641491cf58d",
+        "9a1fa522e2de61c114cb"
+      ],
+      "split_coverage_ids": [
+        "6d9558435a09705fe9c3",
+        "7b8e0b74076b914430e7"
+      ],
+      "subject": "Anthropic's Claude biology conjectures program",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
