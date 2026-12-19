@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T09:09:40.924138+00:00",
-  "input_generated_at": "2026-12-19T08:49:17Z",
+  "generated_at": "2026-12-19T11:03:48.416657+00:00",
+  "input_generated_at": "2026-12-19T10:47:05Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -289306,10 +289306,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack",
       "key_points": [
-        "X-Humanoid ra mắt robot hình người dùng bánh xe thế hệ thứ ba cho công việc công nghiệp, cùng Pelican-VL 3.0, TG-WGI và Pelican-Unify 2.0 tại Bắc Kinh ngày 19/12. Robot được định hướng cho dây chuyền sản xuất, kho vận, kiểm tra lưới điện và phòng nghiên cứu.",
-        "X-Humanoid xem robot là nền tảng để đưa AI điều khiển robot từ trình diễn kỹ thuật vào công việc công nghiệp thường xuyên, đồng thời nhấn mạnh khả năng giao hàng ở quy mô lớn.",
-        "Pelican-Unify 2.0 thuộc hướng còn lại; trung tâm cho biết dòng Pelican-Unify gần đây đứng đầu năm bài đánh giá lớn trong ngành.",
-        "Giám đốc công nghệ Tang Jian dự kiến hai hướng AI cho robot sẽ song song tồn tại lâu dài: một hướng ghép mô hình hiểu hình ảnh và ngôn ngữ với mô hình điều khiển hành động, hướng kia dùng mô hình học về thế giới và hành động. Theo Tang, hướng thứ nhất phù hợp hơn với kỹ năng chuyên biệt trong môi trường công nghiệp có cấu trúc, còn hướng thứ hai nhắm tới khả năng thích ứng rộng hơn ở nơi thương mại và gia đình ít cấu trúc."
+        "X-Humanoid ra mắt robot hình người bánh xe thế hệ thứ ba cùng Pelican-VL 3.0, TG-WGI và Pelican-Unify 2.0 tại Bắc Kinh ngày 19/12. Hãng hướng robot tới dây chuyền sản xuất, kho vận, kiểm tra lưới điện và phòng nghiên cứu.",
+        "Khác nền tảng hai chân Embodied TianGong 3.0, X-Humanoid định vị robot bánh xe cho công việc thực tế và xem nó là nền tảng đưa AI điều khiển robot từ trình diễn vào hoạt động công nghiệp thường xuyên. Hãng nhấn mạnh độ tin cậy, khả năng thao tác, rào cản triển khai thấp và khả năng cung cấp robot ở quy mô lớn.",
+        "Pelican-Unify 2.0 là sản phẩm chính của hướng mô hình thế giới; trung tâm cho biết dòng Pelican-Unify gần đây đứng đầu năm bài đánh giá lớn trong ngành.",
+        "Giám đốc công nghệ Tang Jian cho rằng hướng ghép mô hình hiểu hình ảnh, ngôn ngữ với mô hình điều khiển hành động phù hợp hơn với kỹ năng chuyên biệt trong môi trường công nghiệp có cấu trúc hoặc một phần cấu trúc. Theo Tang, hướng mô hình thế giới nhắm tới khả năng thích ứng rộng hơn trong môi trường thương mại và gia đình ít cấu trúc; đó là hai hướng kỹ thuật ông dự kiến sẽ tồn tại song song."
       ],
       "same_event_coverage_ids": [
         "5141c211295499b35e96"
@@ -289323,7 +289323,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "X-Humanoid ra mắt robot bánh xe cho công nghiệp; hãng nêu thứ hạng của các mô hình AI đi kèm",
+      "editorial_headline_vi": "X-Humanoid ra mắt robot hình người bánh xe cho công nghiệp, nói TG-WGI đứng đầu bảng RoboLab",
       "summary_sources": [
         {
           "id": "outlet",
@@ -289336,29 +289336,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.15,
+        "value": 7.45,
         "answers": {
-          "what": 9,
-          "why": 8,
-          "notable": 5,
-          "meaning": 6
+          "what": 8,
+          "why": 9,
+          "notable": 6,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The headline promises rankings for the AI models, but the body never says that TG-WGI topped NVIDIA's RoboLab robot foundation model leaderboard.",
-            "fix": "Add that X-Humanoid said TG-WGI topped NVIDIA's RoboLab global robot foundation model leaderboard earlier this month (outlet:p007)."
+            "problem": "The TG-WGI leaderboard claim appears only in the headline. The body never repeats it, never names NVIDIA, and never explains what TG-WGI is.",
+            "fix": "Add to the body that X-Humanoid said TG-WGI topped NVIDIA's RoboLab global robot foundation model leaderboard earlier this month (outlet:p007)."
           },
           {
             "question": "meaning",
-            "problem": "The paragraph about Pelican-Unify 2.0 refers to \"the other track\" before the two tracks are introduced. The reader also never learns which releases make up the first track.",
-            "fix": "Move this paragraph after Tang's two-track explanation. State that Pelican-VL 3.0 (a multimodal model at the 100-billion-parameter scale) and TG-WGI form the VLM-plus-VLA stack, and that Pelican-Unify 2.0 is the core of the world-model track (outlet:p007)."
+            "problem": "The body does not map Pelican-VL 3.0 and TG-WGI onto the hierarchical track, so the reader cannot link those two releases to Tang's roadmap.",
+            "fix": "State that Pelican-VL 3.0, a multimodal model at the 100-billion-parameter scale, pairs with TG-WGI to form the hierarchical VLM-plus-VLA stack (outlet:p007)."
           },
           {
-            "question": "why",
-            "problem": "The robot's positioning is thinner than the source: the contrast with the bipedal TianGong 3.0 and the stress on reliability, manipulation and low deployment barriers are missing. \"giao hàng ở quy mô lớn\" can also read as delivering goods rather than delivering robots at scale.",
-            "fix": "Say the wheeled robot is \"built for real work\", unlike the bipedal TianGong 3.0, and that the company stresses high reliability, strong manipulation, low deployment barriers and the ability to deliver robots at scale (outlet:p004)."
+            "question": "what",
+            "problem": "The robot's status as a mass-production, general-purpose model is lost, and so is the fact that X-Humanoid is the Beijing Innovation Center of Humanoid Robotics. The body also calls it a 'hãng'.",
+            "fix": "Describe it as the third-generation mass-production general-purpose wheeled humanoid robot, shown at X-Humanoid's Global Ecosystem Conference, and identify X-Humanoid as the Beijing Innovation Center of Humanoid Robotics (outlet:p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Tang's view that the two tracks will run in parallel over the long term is softened to a plain expectation that they will coexist.",
+            "fix": "Say Tang expects the field to run along these two parallel paths over the long term (outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -289366,8 +289371,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "778231ef76c24f32caa71b6f1bd73c70a2719a14817ef43f648c04a3afb46a5b",
-        "scored_at": "2026-12-19T09:04:50.610024+00:00"
+        "prose_sha256": "c405f704473e06c8798efbcba0ee9d06299f302d4349482bd7608afe564440b9",
+        "scored_at": "2026-12-19T11:02:59.358249+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -289453,6 +289458,44 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "aec1bf1f5db8bf59beb2",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "cb8e29665b424dc4a65b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "708805492939c39f4301",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The Show HN post pitches an ML news site; the supplied page is a content feed, with no independently reported or substantive release event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://mlnews.fyi/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0ac2e207bf826a88fbf6"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
