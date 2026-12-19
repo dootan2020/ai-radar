@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:09:55.899892+00:00",
-  "input_generated_at": "2026-12-19T16:46:29Z",
+  "generated_at": "2026-12-19T19:08:33.575477+00:00",
+  "input_generated_at": "2026-12-19T18:46:39Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -289879,10 +289879,10 @@
       "use_original_title": false,
       "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
       "key_points": [
-        "OpenAI ra mắt GPT‑Live‑1.2, mẫu giọng nói hỗ trợ video trực tiếp để ChatGPT có thể nghe, nói và nhìn cùng lúc. Mẫu này đã là lựa chọn mặc định cho người dùng ChatGPT Plus, Pro, Business và Enterprise; phiên bản GPT‑Live‑1.2 Quip là mặc định cho Free và Go.",
-        "Theo OpenAI, GPT‑Live‑1.2 mở rộng khả năng nghe và nói đồng thời của GPT‑Live‑1 sang video trực tiếp, nên mẫu có thể xử lý hình ảnh trong lúc trò chuyện. Trong ChatGPT, camera chỉ hoạt động khi người dùng bật video trực tiếp; họ cũng có thể chia sẻ màn hình điện thoại để trao đổi về nội dung đang hiển thị.",
-        "OpenAI cho biết GPT‑Live‑1.2 đạt điểm cao hơn hoặc ngang mọi mẫu khác mà hãng đánh giá trong 4 trên 5 bài kiểm tra video, tức các phép đo hiệu quả xử lý nội dung video. OpenAI nêu ví dụ người dùng hướng camera vào món đồ nội thất đang lắp để nhận hướng dẫn theo từng bước, hoặc hướng vào biển báo để dịch chữ khi đi nước ngoài.",
-        "OpenAI cho rằng video trực tiếp trên GPT‑Live‑1.2 có thể giúp người mù hoặc thị lực kém di chuyển độc lập hơn. Về an toàn, hãng cho biết GPT‑Live‑1.2 Quip nhìn chung chỉ đạt mức tương đương GPT‑Live‑1.1 Quip trong các đánh giá của mình."
+        "OpenAI ra mắt GPT‑Live‑1.2, cho phép ChatGPT nghe, nói và nhìn đồng thời trong cuộc trò chuyện có video trực tiếp. Mẫu này hiện là giọng nói mặc định cho người dùng Plus, Pro, Business và Enterprise; video trực tiếp và chia sẻ màn hình điện thoại có trên iOS và Android, còn Free và Go dùng GPT‑Live‑1.2 Quip.",
+        "Theo OpenAI, video mở ra những cách hỗ trợ mà giọng nói đơn thuần chưa làm được, như hướng dẫn theo từng bước, góp ý ngay khi quan sát và dịch chữ viết. Trong cuộc trò chuyện, mẫu liên tục xử lý lời nói và hình ảnh từ camera hoặc màn hình được chia sẻ, quyết định lúc lên tiếng và chuyển việc suy luận phức tạp cho các mẫu AI mạnh hơn của OpenAI.",
+        "OpenAI nêu ví dụ người dùng hướng camera vào món đồ nội thất đang lắp để nhận chỉ dẫn cập nhật theo từng bước. Khi chia sẻ màn hình, người dùng cũng có thể trao đổi với ChatGPT về một ứng dụng lạ và nhận hướng dẫn ngay trong lúc sử dụng.",
+        "OpenAI cho rằng GPT‑Live‑1.2 có video trực tiếp có thể giúp người mù hoặc thị lực kém tự xoay xở trong thế giới xung quanh độc lập hơn. Người dùng vẫn kiểm soát hình ảnh ChatGPT nhìn thấy: camera chỉ hoạt động khi họ bật video trực tiếp."
       ],
       "same_event_coverage_ids": [
         "a2406fd45444121b432d",
@@ -289900,7 +289900,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI đưa GPT‑Live‑1.2 có video trực tiếp vào ChatGPT và API, bản Quip mặc định cho Free và Go",
+      "editorial_headline_vi": "OpenAI ra mắt GPT‑Live‑1.2: ChatGPT nghe, nói, nhìn đồng thời khi bật video và chia sẻ màn hình",
       "summary_sources": [
         {
           "id": "outlet",
@@ -289919,30 +289919,30 @@
         "answers": {
           "what": 9,
           "why": 10,
-          "notable": 8,
-          "meaning": 5
+          "notable": 7,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The safety paragraph gives only Quip's parity with GPT-Live-1.1 Quip, framed with 'chỉ', and leaves out the main safety result.",
-            "fix": "State that GPT-Live-1.2 beat GPT-Live-1.1 on most audio safety evaluations and beat Advanced Voice Mode on video safety evaluations. Then add that Quip was broadly on par with GPT-Live-1.1 Quip, and drop 'chỉ' (p038)."
+            "question": "what",
+            "problem": "The reader never learns that developers can use GPT-Live-1.2, including full-duplex video, in the OpenAI API, or that 10 new API voices bring the total to 40.",
+            "fix": "Add one sentence on API availability and the new speech_eagerness parameter (p005, p029, p030)."
           },
           {
             "question": "notable",
-            "problem": "The voice benchmark result is missing, as is the new-voices expansion.",
-            "fix": "Add that, per OpenAI, it scored higher than every other model on 4 of 5 voice benchmarks (p013). Also add the 15 new voices, for 41 voices across 11 languages in ChatGPT (p004)."
+            "problem": "The benchmark claims are missing.",
+            "fix": "Add that, by OpenAI's own evaluation, GPT-Live-1.2 scored higher than or tied every other evaluated model on 4 of 5 video benchmarks, and scored higher than every other model on 4 of 5 voice benchmarks (p012, p013)."
           },
           {
-            "question": "what",
-            "problem": "The headline promises API availability, but the body never explains it.",
-            "fix": "Add a sentence saying developers can use GPT-Live-1.2 with full-duplex video in the OpenAI API. Mention the 10 new API voices (40 in total) and the speech_eagerness parameter (p005, p029, p030)."
+            "question": "notable",
+            "problem": "The new voices are missing.",
+            "fix": "Mention the 15 new ChatGPT voices, for a total of 41 voices across 11 languages (p004)."
           },
           {
-            "question": "meaning",
-            "problem": "'di chuyển độc lập hơn' narrows the source's 'navigate the world more independently' to physical movement.",
-            "fix": "Render it as 'xoay xở/định hướng trong thế giới xung quanh độc lập hơn' to keep the source's broader scope (p032)."
+            "question": "notable",
+            "problem": "The reader does not learn about the gains in intelligence and naturalness.",
+            "fix": "Add the better instruction following and the ability to tell speakers apart in noisy places (p010)."
           }
         ],
         "writer_boats": [
@@ -289950,8 +289950,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b325880c88f3614e3c2c41ea04d54a07f786a5f2c8a87b98f3afd72fc7e9be3f",
-        "scored_at": "2026-12-19T17:09:10.397988+00:00"
+        "prose_sha256": "1184c405269107a883431dd337399a53bb999565694a171cd5cb0408f2d35170",
+        "scored_at": "2026-12-19T19:08:33.569215+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -289973,10 +289973,10 @@
       "use_original_title": false,
       "source_url": "https://github.com/the-shop/mitnc",
       "key_points": [
-        "MITNC-1.0 cho phép mọi người sao chép, sửa đổi, phân phối và bán mã, nghiên cứu cùng các tác phẩm khác theo điều khoản kiểu MIT, nhưng loại trừ Anthropic và các bên hoạt động thay công ty.",
-        "Nhóm tạo giấy phép cho rằng người làm sản phẩm công khai không nên trao tác phẩm của mình cho một phòng thí nghiệm hạn chế nghiên cứu AI công khai trong khi giữ mô hình nghiên cứu nội bộ không bị hạn chế.",
-        "Theo hướng dẫn của dự án, nhà phát triển độc lập, nhà nghiên cứu, công ty khởi nghiệp và doanh nghiệp khác vẫn có thể dùng, sửa, phân phối hoặc bán tác phẩm. Người muốn áp dụng giấy phép được hướng dẫn đặt tệp LICENSE ở gốc kho mã và thay dòng ghi chủ sở hữu bản quyền.",
-        "Nhóm tạo dự án xác định MITNC-1.0 là giấy phép cho xem mã nguồn, không phải giấy phép mã nguồn mở theo định nghĩa của OSI, vì nó nhắm hạn chế vào một tổ chức cụ thể. Họ cũng giới hạn việc áp dụng vào tác phẩm mà người dùng nắm bản quyền hoặc được phép cấp phép lại; thông báo bản quyền của mã bên thứ ba phải được giữ nguyên."
+        "Dự án MITNC giới thiệu MITNC-1.0, cấp quyền sao chép, sửa đổi, phát hành và bán tác phẩm theo kiểu MIT cho mọi bên trừ Anthropic, PBC. Theo dự án, phạm vi giấy phép gồm phần mềm, nghiên cứu, bài viết và bộ đo hiệu năng; Anthropic không được cấp quyền đối với các tác phẩm đó.",
+        "Dự án nói người xây dựng công khai không nên đóng góp mã, nghiên cứu và bài viết cho một phòng thí nghiệm hạn chế nghiên cứu AI công khai nhưng giữ mô hình nghiên cứu nội bộ không bị giới hạn. Theo trang dự án, Anthropic đã công bố kế hoạch hạn chế nghiên cứu tiền huấn luyện của người dùng công khai từ mẫu Opus tiếp theo, trong khi mô hình nghiên cứu nội bộ của hãng không chịu giới hạn đó.",
+        "Lệnh loại trừ bao gồm cả công cụ thu thập dữ liệu và quy trình huấn luyện, đánh giá do Anthropic vận hành. Các nhà phát triển và nhà nghiên cứu độc lập vẫn có thể dùng, sửa đổi, phân phối và bán tác phẩm theo điều khoản kiểu MIT, theo dự án.",
+        "Dự án xác định MITNC-1.0 là giấy phép cho xem mã nguồn, không phải giấy phép mã nguồn mở theo định nghĩa của OSI, vì giấy phép này nhắm hạn chế vào một tổ chức cụ thể. Dự án lưu ý người dùng chỉ được áp dụng giấy phép cho tác phẩm mà họ giữ bản quyền hoặc có quyền cấp lại giấy phép."
       ],
       "same_event_coverage_ids": [
         "2372701be5fcf6ab7c2b"
@@ -289990,7 +289990,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "MITNC-1.0 cho phép sử dụng tác phẩm theo kiểu MIT nhưng loại trừ riêng Anthropic",
+      "editorial_headline_vi": "MITNC-1.0 cấp quyền dùng tác phẩm kiểu MIT cho mọi bên trừ Anthropic, nhưng không phải giấy phép mã nguồn mở",
       "summary_sources": [
         {
           "id": "outlet",
@@ -290003,29 +290003,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.05,
+        "value": 8.35,
         "answers": {
-          "what": 8,
-          "why": 7,
-          "notable": 5,
-          "meaning": 9
+          "what": 9,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "what",
+            "problem": "The reader does not learn that the licence also reserves all text-and-data-mining rights, including under EU DSM Directive Art. 4(3).",
+            "fix": "Add that MITNC-1.0 reserves all text-and-data-mining rights, including under EU DSM Art. 4(3) (outlet:p002)."
+          },
+          {
             "question": "why",
-            "problem": "The reader is not told the concrete trigger: Anthropic's December 18, 2026 announcement. It said that, starting with its next Opus model, public users will be blocked from LLM pretraining research and released models' AI R&D will be capped, while internal research models stay uncapped.",
-            "fix": "Add one sentence on the announcement (date, the next Opus model, pretraining research blocked, AI R&D capped, internal models uncapped), citing outlet:p003."
+            "problem": "The trigger is given without its date or full scope: the 18/12/2026 announcement also caps the AI R&D capabilities of released models, and the restriction covers data, tokenizers, architectures, optimizers and scaling at all model sizes.",
+            "fix": "State that Anthropic announced on 18/12/2026 that it will block pretraining research at all model sizes and cap released models' AI R&D capabilities (outlet:p003)."
           },
           {
             "question": "notable",
-            "problem": "The breadth of the exclusion and the reservation of text-and-data-mining rights are missing. These are what set the license apart from a simple name ban.",
-            "fix": "Mention that the exclusion covers Anthropic's crawlers, training, distillation and evaluation pipelines and internal research models, and that all text-and-data-mining rights are reserved, including under EU DSM Art. 4(3) (outlet:p002, outlet:p005)."
-          },
-          {
-            "question": "notable",
-            "problem": "The practical robots.txt guidance for blocking Anthropic's bots on one's own sites is absent.",
-            "fix": "Note that the project suggests robots.txt rules disallowing ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot and anthropic-ai, and that robots.txt does not govern GitHub-hosted repositories (outlet:p018-p028)."
+            "problem": "The reader is not told how to adopt the licence.",
+            "fix": "Briefly mention the SPDX identifier LicenseRef-MITNC-1.0 and the robots.txt lines that block ClaudeBot and other Anthropic agents on self-hosted sites (outlet:p013, p018-p028)."
           }
         ],
         "writer_boats": [
@@ -290033,8 +290033,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "3796d7c45122e3243f129a573a4e734088c0d46d6d26353af1a5c8e7ecdf31e6",
-        "scored_at": "2026-12-19T17:04:51.332328+00:00"
+        "prose_sha256": "fc180dd9a24bc01d118ff80236c96bb1293f1e39d73977f2a70bbe3d7087a18e",
+        "scored_at": "2026-12-19T19:07:34.145709+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -290208,6 +290208,169 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "74ceec1c306f237acc37",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A personal forum account of refusals, without substantive reporting or a verified product change.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50968353",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0ae8442b1b1c0b07bb83"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ff22284d8babc5332322",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "37d76cdee4b921d2565b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c12de907679754cda627",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "key_points": [
+        "Manifold phát hành Chicane, công cụ miễn phí, mở mã nguồn, đặt trước website hoặc API để đưa các trang giả cho tác nhân AI dò tìm. Trong thử nghiệm của Manifold trên website có lỗi đã biết, Strix dùng hai mô hình AI đều tìm được đường vào khi Chicane chỉ ghi log; khi bật mồi nhử và chạy lại, cả hai đều không tìm được.",
+        "Theo Manifold, lời từ chối truy cập có thể trở thành tín hiệu để tác nhân AI tiếp tục dò tìm; tác nhân là chương trình dùng phản hồi của website để chọn bước tiếp theo. Khi yêu cầu khớp quy tắc mồi nhử, Chicane có thể trả về trang giả chứa hồ sơ hư cấu và ghi lại hồ sơ nào bị mở hoặc bị thử sửa.",
+        "Trong thử nghiệm riêng của Manifold, Strix không tìm được đường vào website có lỗi đã biết với cả hai mô hình AI khi bật mồi nhử Chicane; trước đó, cả hai tìm được đường vào lúc Chicane chỉ ghi log.",
+        "Manifold lưu ý mỗi so sánh thử nghiệm chỉ gồm một cặp lượt chạy, các mô hình có ngân sách khác nhau và tác nhân có thể chọn đường đi khác ở lần chạy khác. Theo hướng dẫn của Manifold, người dùng Chicane vẫn cần duy trì kiểm soát truy cập hiện có và tiếp tục vá lỗi ứng dụng."
+      ],
+      "same_event_coverage_ids": [
+        "2ad66bbcb7fff91f62db",
+        "fc0ceacd47c108dd2df3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Manifold Chicane",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trong thử nghiệm, Strix không tìm được đường vào website có lỗi khi Manifold bật mồi nhử Chicane",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.35,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 repeats the Strix result already given in paragraph 1, using room that the source's figures needed.",
+            "fix": "Replace the repetition with the request-count drops, 4,707 to 27 with Claude Mythos 5.2 and 288 to 120 with GLM 5.3, each from one pair of runs (outlet:p020)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told that decoyed requests never reach the real application or that the tool's purpose is to slow attackers down.",
+            "fix": "State that a request answered by a decoy never reaches the app, and that Chicane slows agents by giving them convincing decoys (outlet:p001)."
+          },
+          {
+            "question": "why",
+            "problem": "Only the denial-as-signal reason is given. The reader misses how agents fan out across a site, and the ARTEX question that motivated the tool.",
+            "fix": "Add that agents probe several parts of a site at once (outlet:p003), and that Manifold wanted to see what an agent was after without giving it access to real systems (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn how to get the tool or that the live-traffic test produced mostly routine scanning hits.",
+            "fix": "Mention that Chicane is on GitHub under Apache 2.0 with a Docker demo (outlet:p033), and the seven-day live result of 177,019 requests and 701 decoy hits, mostly routine scanning (outlet:p022-p023)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "18df1b3050319773ee1281072de312db8f1d43815f2966c6bea6bdfe79f206fd",
+        "scored_at": "2026-12-19T19:03:07.258223+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ac0dd2c4ff3a061aa61d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The social post has only a speculative title and no accessible substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b76c4ca046f4f6e53cc5"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e53ded78efc3e44973e6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A model hub card describes the model and how to run it, but gives no distinct dated announcement.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5dfb2e4b966368973f7f"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
