@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T23:14:43.316467+00:00",
-  "input_generated_at": "2026-12-18T22:46:58Z",
+  "generated_at": "2026-12-19T01:13:02.750155+00:00",
+  "input_generated_at": "2026-12-19T00:47:11Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -287451,10 +287451,10 @@
       "use_original_title": false,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
       "key_points": [
-        "GLM 5.4 của Z.ai đã có trên Amazon Bedrock; theo Amazon, người dùng có thể gọi model qua API được quản lý và trả phí theo lượng token sử dụng. Amazon giới thiệu model này cho tác vụ lập trình và suy luận nhiều bước; GLM 5.4 cũng nhận đầu vào hình ảnh và video, điều GLM 5.3 chưa hỗ trợ.",
-        "Trên Bedrock, yêu cầu được gửi qua hồ sơ suy luận Global hoặc US; hồ sơ US giữ việc xử lý trong các khu vực AWS tại Mỹ được hỗ trợ.",
-        "Amazon trình diễn GLM 5.4 cùng OpenCode tạo nguyên mẫu trò chơi chạy trên trình duyệt; theo video trong bài, model dựng bản đầu tiên mà không cần lập trình thủ công. Trong ví dụ này, Amazon bật tích hợp Browse Chromium của OpenCode; môi trường phát triển có Node.js và Internet để công cụ cài các gói npm cần thiết.",
-        "Theo Amazon, người dùng có thể truy cập GLM 5.4 qua hai loại hồ sơ suy luận Global và US khi ra mắt, trong các khu vực AWS được hỗ trợ. Amazon cho biết việc suy luận nằm trong ranh giới dữ liệu AWS và Z.ai không truy cập yêu cầu, kết quả hay nhật ký của người dùng; cơ chế này vẫn chịu các bước phát hiện nội dung lạm dụng và CSAM riêng của model."
+        "Theo Amazon, GLM 5.4 của Z.ai đã có trên Bedrock qua API được quản lý, tính phí theo token; model tập trung vào lập trình và suy luận nhiều bước. Model nhận đầu vào hình ảnh và video, điều GLM 5.3 chưa hỗ trợ.",
+        "Z.ai gọi việc tạo thiết kế, trò chơi và video bằng mã là “generalized coding”; agent lập trình (công cụ có thể lập kế hoạch và thao tác) có thể dùng model lên kế hoạch, sử dụng công cụ và sửa kết quả theo bài test.",
+        "Amazon hướng dẫn thử model trong Bedrock Playground, gọi qua Chat Completions và Responses API tương thích OpenAI hoặc qua Converse và Invoke API. Trong phần minh họa với OpenCode, một agent lập trình mã nguồn mở, Amazon cho biết model tự tạo bản mẫu trò chơi chạy trong trình duyệt mà không cần viết mã thủ công.",
+        "Theo Amazon, khi suy luận trên Bedrock, dữ liệu nằm trong ranh giới AWS và Z.ai không truy cập yêu cầu, kết quả hay nhật ký; cơ chế này vẫn chịu bước phát hiện lạm dụng và CSAM riêng của model. Hồ sơ Global có thể chuyển yêu cầu tới các AWS Region thương mại được hỗ trợ trên thế giới, còn hồ sơ US giữ suy luận trong các Region Mỹ được hỗ trợ; các yêu cầu model phát sinh phí suy luận."
       ],
       "same_event_coverage_ids": [
         "ecb17a94468c7433fbed"
@@ -287468,7 +287468,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "GLM 5.4 của Z.ai có mặt trên Amazon Bedrock, truy cập qua hồ sơ suy luận Global và US",
+      "editorial_headline_vi": "GLM 5.4 lên Amazon Bedrock: Amazon trình diễn model tạo bản mẫu trò chơi trình duyệt qua OpenCode",
       "summary_sources": [
         {
           "id": "outlet",
@@ -287481,29 +287481,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 8.8,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
-          "notable": 6,
+          "notable": 7,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader does not learn the model's headline novelty: Z.ai's first flagship built on a loop transformer, where a shared 28-layer block runs twice to refine its result without duplicating weights.",
-            "fix": "Add the loop transformer architecture and the 'generalized coding' idea of using code generation to make designs, games and videos (outlet:p005)."
+            "problem": "The main technical novelty is missing: Z.ai calls GLM 5.4 its first flagship model on a loop transformer architecture.",
+            "fix": "Add that the model runs a shared 28-layer block twice so the second pass refines the first without duplicating weights (outlet:p005)."
           },
           {
             "question": "meaning",
-            "problem": "It does not say that customer data is not used for model training.",
-            "fix": "Add that data is not used for training (outlet:p008)."
+            "problem": "The data protection point leaves out that customer data is not used for model training.",
+            "fix": "Add that the data is not used for training (outlet:p008)."
           },
           {
-            "question": "meaning",
-            "problem": "Only the US profile is explained. The reader is not told that the Global profile can route requests to supported commercial Regions worldwide.",
-            "fix": "Explain that the Global profile routes worldwide, while the US profile keeps inference within supported US Regions (outlet:p009)."
+            "question": "notable",
+            "problem": "The game prototype claim drops the demo setup: OpenCode's Browse Chromium integration was enabled, and the agent had Node.js and internet access to install npm packages.",
+            "fix": "Briefly note that the agent tested and refined the prototype in a local browser with those tools enabled (outlet:p044)."
           }
         ],
         "writer_boats": [
@@ -287511,8 +287511,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "98d7514b4037eae9b888cfe6d6436e3022344f239a338b6d115719f9951ae456",
-        "scored_at": "2026-12-18T21:08:57.801180+00:00"
+        "prose_sha256": "0f4832452f01c03eee68e888cc684da2b8c79e714293d83d871fde2b69458889",
+        "scored_at": "2026-12-19T01:13:02.737310+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -287592,10 +287592,10 @@
       "use_original_title": true,
       "source_url": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
       "key_points": [
-        "Bộ Thương mại Mỹ thêm 47 thực thể vào danh sách kiểm soát xuất khẩu, trong đó có Megaspeed International Indonesia, đơn vị tại Indonesia của hãng điện toán đám mây Megaspeed có trụ sở ở Singapore.",
-        "Theo thông báo trên Federal Register được SCMP dẫn lại, quyết định xuất phát từ lo ngại về an ninh quốc gia và nguy cơ chuyển hướng hàng hóa.",
-        "Danh sách có ba công ty Trung Quốc; Megaspeed International Indonesia là một trong các hãng điện toán đám mây khu vực bị nêu tên. Với nhóm này, thông báo nêu nguy cơ cung cấp lượng lớn năng lực điện toán cho người dùng từ xa thuộc diện đáng lo ngại.",
-        "Theo lý do SCMP dẫn từ thông báo, việc đưa Megaspeed International Indonesia vào danh sách dựa trên “nguy cơ đáng kể” đơn vị này đang hoặc có thể tham gia chuyển hướng hàng điện toán tiên tiến tới người dùng thuộc diện đáng lo ngại."
+        "Bộ Thương mại Mỹ thêm 47 thực thể vào danh sách kiểm soát xuất khẩu, trong đó có ba công ty Trung Quốc, theo thông báo đăng trên Federal Register hôm thứ Sáu.",
+        "Theo SCMP, chính quyền Trump đang tìm cách ngăn buôn lậu chip sang Trung Quốc giữa bê bối liên quan Nvidia.",
+        "Đơn vị Indonesia của Megaspeed, mang tên Megaspeed International Indonesia, nằm trong số các hãng đám mây khu vực bị thêm vào danh sách. Thông báo nêu cả nguy cơ các hãng này cung cấp lượng lớn năng lực tính toán từ xa cho những người dùng thuộc diện đáng lo ngại.",
+        "Theo lý do SCMP dẫn từ thông báo, các hãng đám mây ấy bị xem là có “nguy cơ đáng kể” đang hoặc có thể tham gia chuyển hàng điện toán tiên tiến tới mục đích sử dụng và người dùng thuộc diện đáng lo ngại."
       ],
       "same_event_coverage_ids": [
         "c677369b4c8fede8a793"
@@ -287613,7 +287613,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Mỹ thêm 47 thực thể vào danh sách kiểm soát xuất khẩu, gồm đơn vị Indonesia của Megaspeed",
+      "editorial_headline_vi": "Chính quyền Trump đưa đơn vị Indonesia của Megaspeed vào danh sách kiểm soát xuất khẩu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -287626,29 +287626,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.3,
+        "value": 7.85,
         "answers": {
           "what": 8,
-          "why": 6,
-          "notable": 9,
-          "meaning": 4
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "what",
+            "problem": "The reader is not told that Megaspeed is a Singaporean cloud company whose Indonesian unit was listed.",
+            "fix": "Describe it as the Indonesian unit of Singaporean cloud firm Megaspeed (outlet:p003)."
+          },
+          {
             "question": "why",
-            "problem": "The reader is not told that the administration is trying to crack down on chip smuggling to China.",
-            "fix": "State that the listing is part of an effort to crack down on chip smuggling to China (outlet:p003)."
+            "problem": "The national security grounds are missing, and 'remote' is attached to the compute instead of the end users.",
+            "fix": "Say the listings cited national security and diversion concerns, including providing lots of compute to remote end users of concern (outlet:p004, outlet:p005)."
           },
           {
             "question": "meaning",
-            "problem": "The Nvidia scandal context is missing, though the source frames the action within it.",
-            "fix": "Mention that the action comes amid a scandal engulfing Nvidia (outlet:p001, outlet:p003)."
-          },
-          {
-            "question": "what",
-            "problem": "It does not say who acted or when.",
-            "fix": "Credit the Trump administration and say the listing was published on Friday in a Federal Register notice (outlet:p003, outlet:p004)."
+            "problem": "Megaspeed's tie to the Nvidia scandal is not shown, so the reader cannot see why this listing matters.",
+            "fix": "Mention that the scandal involves an ongoing investigation of former Megaspeed executive Alice Huang and is drawing scrutiny in Washington (coverage1:p002)."
           }
         ],
         "writer_boats": [
@@ -287656,8 +287656,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "bcbe6011e45c10f4758e66045c180f82c8252ac0d5fd16fd3ebeb4c1e05c7914",
-        "scored_at": "2026-12-18T21:08:57.801220+00:00"
+        "prose_sha256": "f725ede2993e9bf7565a879a573c6f8791fee243a423613fb9e0e9d3265356f8",
+        "scored_at": "2026-12-19T01:10:25.495485+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -287729,10 +287729,10 @@
       "use_original_title": false,
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "key_points": [
-        "Google cho biết đã phóng vệ tinh thử nghiệm mang bốn TPU và nhận phản hồi AI đầu tiên do TPU tạo ra từ vũ trụ, một dấu mốc được hãng nêu trong bài tổng kết nghiên cứu năm 2026. Hãng cũng giới thiệu Gemini Helium cho khối lượng công việc lớn và cho biết Gemini Titanium, mô hình hỗ trợ tìm, kiểm tra và sửa lỗ hổng bảo mật, đang được triển khai cho một số đối tác qua Fairwind Beacon.",
-        "Google nói họ thúc đẩy năng lực AI để công nghệ hữu ích cho con người; theo hãng, các mẫu Gemini khác nhau giúp người dùng chọn công cụ theo nhiệm vụ, đồng thời cân bằng hiệu năng với chi phí, tốc độ và an toàn.",
-        "Trong nghiên cứu gene, Google nói AlphaGenome Atlas dự đoán tác động của 9 tỷ thay đổi một ký tự có thể xảy ra trong bộ gene người và cung cấp miễn phí các dự đoán cho giới nghiên cứu học thuật. Trong y tế, hãng cho biết mô hình sàng lọc bệnh võng mạc do tiểu đường đã giúp các đối tác thực hiện hơn một triệu lượt sàng lọc tại hàng trăm phòng khám ở Ấn Độ, Thái Lan và Australia.",
-        "Google nhìn nhận AI tiên tiến cũng có rủi ro tiềm ẩn; hãng cho biết đã tiếp tục cập nhật Frontier Safety Framework để ứng phó các rủi ro nghiêm trọng có thể xuất hiện, như rủi ro an toàn sinh học hoặc mất kiểm soát hệ thống."
+        "Google tổng kết năm 2026 với các mô hình Gemini mới, chip TPU được thiết kế riêng cho huấn luyện và vận hành AI, cùng những bước tiến mà hãng công bố trong khoa học và y tế. Theo Google, vệ tinh thử nghiệm Project Suncatcher mang bốn TPU đã gửi phản hồi AI đầu tiên do TPU tạo ra từ không gian; hãng cũng đang đưa Gemini Titanium, mô hình hỗ trợ tìm và sửa lỗ hổng bảo mật, tới một số đối tác qua Fairwind Beacon.",
+        "Google nói họ phát triển năng lực AI theo hướng hữu ích cho con người. Theo hãng, nhiều mô hình cho phép người dùng chọn công cụ theo tác vụ, đồng thời cân bằng hiệu năng với chi phí, tốc độ và an toàn.",
+        "Trong nghiên cứu, Google cho biết AlphaGenome Atlas đã dự đoán tác động của cả 9 tỷ biến đổi một ký tự có thể xảy ra trong bộ gen người và cung cấp miễn phí các dự đoán cho nhà nghiên cứu học thuật.",
+        "Google xem các bước tiến năm 2026 là dấu hiệu AI đang cải thiện đời sống và thúc đẩy tiến bộ, song hãng cũng thừa nhận các hệ thống AI tiên tiến có rủi ro tiềm ẩn. Hãng cho biết đã tiếp tục cập nhật Frontier Safety Framework để ứng phó những rủi ro nghiêm trọng có thể xuất hiện, như rủi ro an toàn sinh học và mất kiểm soát."
       ],
       "same_event_coverage_ids": [
         "46b751e6bf4f64565760"
@@ -287746,7 +287746,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google tổng kết AI năm 2026: vệ tinh thử nghiệm mang bốn TPU gửi phản hồi từ vũ trụ",
+      "editorial_headline_vi": "Google tổng kết AI năm 2026: vệ tinh mang bốn TPU và các ứng dụng trong khoa học, y tế",
       "summary_sources": [
         {
           "id": "outlet",
@@ -287761,29 +287761,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.15,
+        "value": 8.1,
         "answers": {
-          "what": 6,
+          "what": 7,
           "why": 8,
-          "notable": 8,
-          "meaning": 7
+          "notable": 9,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The headline makes the satellite milestone the story, when the source is a broad research review led by the Gemini model lineup.",
-            "fix": "Frame the headline and lead as a year-in-review covering Gemini models (Helium, Titanium), science, health and infrastructure, with Suncatcher as one highlight (outlet:p001, p007-p009, p021)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Google's main stated takeaway is missing: the year's advances show AI is already improving lives and accelerating progress.",
-            "fix": "Add Google's conclusion from outlet:p003, attributed to the company."
+            "problem": "The reader learns only that there are 'new Gemini models', without the headline model or what it does.",
+            "fix": "Name Gemini Helium, the new model the source calls best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents and complex everyday tasks (outlet:p008)."
           },
           {
             "question": "what",
-            "problem": "Helium is described only as 'for large workloads', and its place among the Argon, Carbon, Neon and Hydrogen models is not shown.",
-            "fix": "Note that Helium joins Argon, Carbon and Neon for long-horizon engineering, science and cyber-defense, and Hydrogen for fast execution (outlet:p008)."
+            "problem": "The headline and lead promise health applications, but the text gives no health example.",
+            "fix": "Add the source's health figure: the diabetic retinopathy model enabled more than 1 million screenings across hundreds of clinics in India, Thailand and Australia (outlet:p044)."
+          },
+          {
+            "question": "why",
+            "problem": "The text can be read as saying users balance performance against cost, speed and safety. The source says the range of models lets Google strike that balance.",
+            "fix": "Say that the range of models lets Google balance performance with cost, speed and safety, while letting people match tools to tasks (outlet:p007)."
+          },
+          {
+            "question": "what",
+            "problem": "Gemini Titanium is described as helping to find and fix vulnerabilities. The source's 'validate' step and its target users, defenders, are dropped.",
+            "fix": "Describe Titanium as built to help defenders find, validate and fix vulnerabilities faster (outlet:p009)."
           }
         ],
         "writer_boats": [
@@ -287791,8 +287796,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "fc080ac7a35fda90d451b502dc7d89e03f0d24cfafd9eb9465fb02b20190fdec",
-        "scored_at": "2026-12-18T23:14:43.304557+00:00"
+        "prose_sha256": "2fa50e23ecfab7753ec30fe67ca0883ba48f7774ae198fb35f8a331c98b54910",
+        "scored_at": "2026-12-19T01:13:02.737364+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -287964,10 +287969,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "key_points": [
-        "EFF ra mắt Just the Links, tiện ích trình duyệt ẩn phần tóm tắt do AI tạo trên Google và Bing, đồng thời kêu gọi Google cho mọi người quyền tắt AI trong Search. Lời kêu gọi xuất hiện sau khi Google nói trong thỏa thuận 1 tỷ USD với Ủy ban Thương mại Liên bang Mỹ rằng các trường học sẽ được tắt tính năng AI mà vẫn dùng Google Search.",
-        "EFF cho rằng việc Google đưa AI vào Search là cách một doanh nghiệp thống lĩnh thị trường ưu tiên sản phẩm của mình, giữ người dùng trong hệ sinh thái Google. Theo EFF, câu trả lời AI ngay trên Google cho phép người dùng lấy thông tin mà không cần vào các trang web được công cụ tìm kiếm dẫn tới.",
-        "Just the Links dùng được trên Chrome, Safari, Firefox, Edge và một số trình duyệt khác; trên điện thoại, tiện ích hoạt động với Firefox và Safari. Theo EFF, tiện ích chặn toàn bộ AI Overviews và không thu thập hoặc chia sẻ dữ liệu người dùng.",
-        "Tổ chức này đề nghị Google cho người dùng kiểm soát từng tính năng AI mà không cần cài thêm tiện ích hoặc đăng nhập."
+        "Theo thỏa thuận dàn xếp 1 tỷ USD với Ủy ban Thương mại Liên bang Mỹ, Google nói sẽ cho trường học tắt tính năng AI mà vẫn dùng Search. EFF kêu gọi Google trao lựa chọn tương tự cho mọi người và đã phát hành tiện ích trình duyệt Just the Links.",
+        "EFF cho rằng việc Google đưa AI vào Search là cách hãng ưu tiên dịch vụ của mình và giữ người dùng trong hệ sinh thái Google. Theo EFF, câu trả lời AI xuất hiện ngay trên Google có thể khiến người tìm kiếm không cần mở các website mà Search dẫn tới.",
+        "Just the Links tắt phần tóm tắt AI trên Google và Bing; trên điện thoại, tiện ích hoạt động với Firefox và Safari. Theo EFF, tiện ích chặn toàn bộ phần tổng quan AI và không thu thập hay chia sẻ dữ liệu người dùng.",
+        "EFF xem tiện ích là giải pháp tạm thời: chỉ người đủ khó chịu với AI mới chủ động tìm cài, còn công cụ và cài đặt tích hợp sẵn có thể tiếp cận nhiều người hơn. EFF đề xuất Google tích hợp quyền kiểm soát chi tiết ngay trong Search, không cần cài thêm hay đăng nhập."
       ],
       "same_event_coverage_ids": [
         "34a94b83ee8544671bcc"
@@ -287981,7 +287986,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "EFF ra tiện ích ẩn tóm tắt AI, đòi Google cho mọi người quyền tắt AI như trường học",
+      "editorial_headline_vi": "Google sẽ cho trường học tắt AI trong Search; EFF ra tiện ích và đòi quyền tương tự cho mọi người",
       "summary_sources": [
         {
           "id": "outlet",
@@ -287994,29 +287999,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.55,
+        "value": 8.2,
         "answers": {
           "what": 10,
-          "why": 8,
-          "notable": 9,
-          "meaning": 5
+          "why": 7,
+          "notable": 7,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader never learns the EFF's central argument: Google said AI and Search were too 'deeply integrated' to separate, and the FTC deal shows it can be done.",
-            "fix": "Add that Google previously said it could not disable AI while keeping Search available, and that the school setting in the FTC agreement undermines that claim (outlet:p007)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The extension reads as the full solution. The EFF itself calls it a stopgap with limited reach.",
-            "fix": "Note the EFF's admission that only frustrated users will seek out the extension, and that built-in browser tools and settings would reach far more people (outlet:p006)."
+            "question": "notable",
+            "problem": "The reader never learns that Google had said AI and Search were too 'deeply integrated' to disable AI separately, or that the EFF says the school setting from the FTC deal undermines that claim.",
+            "fix": "Add a sentence saying Google previously claimed it could not turn off AI while keeping Search, and that the EFF says the new school setting does exactly that (outlet:p007)."
           },
           {
             "question": "why",
-            "problem": "It is missing that rival engines already let users turn AI off while Google does not, which is why the EFF built the tool.",
-            "fix": "Mention that DuckDuckGo and Brave Search let users disable AI features, Google has no such option, and so the EFF built one (outlet:p004)."
+            "problem": "The reason the EFF built the tool is missing: DuckDuckGo and Brave Search let users disable AI and Google does not.",
+            "fix": "Mention that rival search engines offer an AI off switch and Google offers none, so the EFF built one (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The EFF's charge is softened to plain self-preferencing; the source frames it as self-preferencing by a monopolist.",
+            "fix": "Keep the 'monopolist' framing (outlet:p002, outlet:p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "Only mobile browser support is listed, so the reader cannot tell the extension works across the major desktop browsers.",
+            "fix": "List the desktop browsers: Chrome, Safari, Firefox, Edge, Brave and Vivaldi (outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -288024,8 +288034,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "3167ff9e462b525f655125f5f9b6ae305e190374faf1339be53abdbb7d23d301",
-        "scored_at": "2026-12-18T23:07:35.926943+00:00"
+        "prose_sha256": "351e51c7cea59db0bb8bdd06848b0611e8a7d2fe37d677268df08532f99d836d",
+        "scored_at": "2026-12-19T01:13:02.737182+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -288280,10 +288290,10 @@
       "use_original_title": false,
       "source_url": "https://openai.com/index/faster-inference-with-etched",
       "key_points": [
-        "OpenAI cho biết trong cuộc hợp tác với Etched, mô hình của họ đã tạo mã tính toán Gated MLA cho Kimi-K3 từ tài liệu về chip, rồi tối ưu mã lên 97% roofline trong 28 giờ. Roofline là trần hiệu năng ước tính cho một tác vụ theo sức tính toán và băng thông bộ nhớ của phần cứng; OpenAI nói mã tạo ra cho kết quả tính toán chính xác.",
-        "Theo OpenAI, việc viết và tối ưu mã tính toán cho chip mới trước đây đòi hỏi hiểu sâu phần cứng và nhiều công sức kỹ thuật. Trong thử nghiệm này, kiến trúc và môi trường lập trình của Etched chưa có trong dữ liệu huấn luyện của các mô hình OpenAI.",
-        "Với bản Kimi-K3 đã được kỹ sư và tác nhân AI (hệ thống AI tự thực hiện tác vụ) tối ưu trước đó, OpenAI báo cáo mô hình của họ tăng 14,2% thông lượng xử lý đầu vào trên mỗi chip sau 30 giờ. Bản tối ưu cho đầu ra gần giống, chứ không hoàn toàn giống, bản gốc, với điểm tương đồng cosine trên 0,999.",
-        "OpenAI xem các kết quả bước đầu trên phần cứng Etched là dấu hiệu mô hình của họ có tiềm năng tối ưu mã trên những nền tảng tính toán khác nhau; công ty chưa trình bày đó là khả năng đã được chứng minh trên mọi nền tảng."
+        "Trong thử nghiệm hợp tác với Etched, OpenAI cho biết mô hình của họ tạo mã tính toán Gated MLA cho Kimi-K3 từ tài liệu về chip, rồi tối ưu mã lên 97% roofline sau 28 giờ. Roofline là trần hiệu năng ước tính của một tác vụ theo khả năng tính toán và băng thông bộ nhớ của phần cứng; OpenAI nói mã tạo ra cho kết quả tính toán chính xác.",
+        "Theo OpenAI, viết và tối ưu mã tính toán cho chip mới vốn đòi hỏi hiểu sâu phần cứng cùng nhiều công sức kỹ thuật. Thử nghiệm dùng tài liệu của Etched dù kiến trúc và môi trường lập trình của hãng chưa có trong dữ liệu huấn luyện của các mô hình OpenAI.",
+        "OpenAI báo cáo hiệu năng giai đoạn tạo đầu ra của DeepSeek-V3.1 671B trên phần cứng Etched tăng 27%, 49% và 116% khi lần lượt xử lý 1, 16 và 256 tác vụ đồng thời. Với mã Kimi KDA Decode, hãng ghi nhận hiệu năng ở mức 8 tác vụ đồng thời tăng 21,25% so với bản do kỹ sư tối ưu.",
+        "OpenAI cho rằng trong thử nghiệm này, mô hình có thể hoàn thành sau vài giờ hoặc vài ngày công việc phát triển mã cho phần cứng mới mà trước đây các nhóm kỹ thuật mất nhiều tuần hoặc nhiều tháng. Công ty gọi đây là kết quả bước đầu, cho thấy tiềm năng tối ưu mã trên các nền tảng tính toán khác nhau."
       ],
       "same_event_coverage_ids": [
         "2f18306070d1d6638193"
@@ -288297,7 +288307,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI nói mô hình của họ tối ưu mã cho chip Etched lên 97% trần hiệu năng ước tính trong 28 giờ",
+      "editorial_headline_vi": "OpenAI nói mô hình tối ưu mã cho chip Etched lên 97% trần hiệu năng ước tính sau 28 giờ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -288310,29 +288320,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 8.0,
         "answers": {
           "what": 8,
-          "why": 9,
+          "why": 8,
           "notable": 8,
-          "meaning": 7
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The largest gains reported, in the decode phase, are missing.",
-            "fix": "Add the DeepSeek-V3.1 671B decode improvements of 27% (C=1), 49% (C=16) and 116% (C=256), and the 21.25% Kimi KDA Decode gain over the engineer-optimized baseline (p013-p014)."
+            "problem": "The reader never learns about the Kimi-K3 prefill gain on an implementation that expert engineers and AI agents had already optimized. That is a major result in the source.",
+            "fix": "Add that, starting from an already expert-optimized Kimi-K3, the models raised prefill throughput per chip by 14.2% in 30 hours while keeping outputs nearly identical (cosine similarity above 0.999) (outlet:p012)."
+          },
+          {
+            "question": "what",
+            "problem": "The DeepSeek-V3.1 decode gains are presented without saying they were improvements over models that were already optimized, so the reader cannot tell what baseline they are measured against.",
+            "fix": "State that the improvements were on already optimized models (Kimi-K3-2.8T and DeepSeek-V3.1) on Etched hardware, across both prefill and decode (outlet:p005)."
           },
           {
             "question": "meaning",
-            "problem": "The reader misses OpenAI's main claim about the speed-up compared with human teams.",
-            "fix": "State OpenAI's claim that the models achieve in hours and days what historically took teams weeks and months (p010)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The closing line adds a caveat in OpenAI's voice that the source does not state outright.",
-            "fix": "Use the source's own wording: these are early results showing potential, and OpenAI will keep working with Etched on its first-generation system as it scales into mass production (p006, p017)."
+            "problem": "The closing paragraph leaves out how the source explains the result: the models applied optimization techniques to hardware outside their training data by using measured feedback to find which changes work.",
+            "fix": "Add OpenAI's statement that the models used measured feedback to discover effective changes on unfamiliar hardware (outlet:p015), and optionally the continued collaboration as Etched scales into mass production (outlet:p017)."
           }
         ],
         "writer_boats": [
@@ -288340,12 +288350,355 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "cb99de4c28cce1c65b2cbd1d73728bdb64896299cfbd6ab00808633e96dc105c",
-        "scored_at": "2026-12-18T23:05:25.064289+00:00"
+        "prose_sha256": "6697ac7e82f55af02fa49e2412a7c9fdad0cbdce60e07ddc033b2d0bdfb7dd41",
+        "scored_at": "2026-12-19T01:10:25.495562+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "15b33d5b8c4416df456f",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported investment shift concerns Indian companies beyond AI; AI is not the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e128b1c371005d47e326"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3fb186ca094dfa498e7c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The title and teaser describe an Nvidia executive's appearance and family reputation, without establishing an AI-focused story.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/nvidia-s-madison-huang-turns-on-charm-to-rebuild-father-s-status",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0b6bf3bc308e89a5b5cd"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ea2adad4b04c46929953",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "key_points": [
+        "Nhà đầu tư AI Martin Casado của Andreessen Horowitz cho rằng rủi ro an ninh mạng từ AI ở mức thấp, dù ông thừa nhận đây là mối lo có thật. TechCrunch ghi nhận nhiều công ty công nghệ và doanh nghiệp khác gần đây đã thừa nhận bị tin tặc dùng AI tấn công.",
+        "Casado lý giải rằng AI có thể giúp cả người tấn công lẫn người phòng thủ, trong khi ngành an ninh mạng đã có khả năng ứng phó. Theo ông, bên phòng thủ đang tìm thấy lỗ hổng và vá hệ thống; ông xem nhiều vụ tấn công hiện nay là khó khăn trong giai đoạn đầu.",
+        "TechCrunch ghi nhận nhiều công ty công nghệ và doanh nghiệp Mỹ gần đây thừa nhận bị tin tặc dùng AI tấn công. Casado cũng nhắc đến sâu máy tính Morris năm 1988, từng làm gián đoạn hoạt động của các đại học, bệnh viện, sở cảnh sát và NASA, khi so sánh rủi ro AI với thời kỳ đầu của internet.",
+        "Casado dự báo quá trình phòng vệ trước các cuộc tấn công dùng AI sẽ giúp hệ thống máy tính an toàn hơn."
+      ],
+      "same_event_coverage_ids": [
+        "e8a823c758a33f740e09"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Martin Casado's assessment of AI cybersecurity risk",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Martin Casado"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhiều công ty báo bị tin tặc dùng AI tấn công, nhưng Martin Casado cho rằng rủi ro an ninh mạng thấp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.1,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 5,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The Morris Worm is mentioned but the reader is not told the point of the comparison. As written, it may even read as evidence of high risk.",
+            "fix": "State Casado's argument: at the same stage the early internet had already caused tens of billions of dollars in damage and gave attackers an advantage defenders lacked, while AI equips both sides (p008, p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told the limit of Casado's reassurance.",
+            "fix": "Add that Casado says he is not an expert on other AI risks such as AI-powered bioweapons and has no opinion on them (p012, p013)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader gets no reason to weigh Casado's view; his relevant background is missing.",
+            "fix": "Mention his pre-VC work on distributed systems and DoD cybersecurity, and that he invented software-defined networking (p005, p006)."
+          },
+          {
+            "question": "why",
+            "problem": "The Y2K analogy behind his reading of current attacks as short-term growing pains is missing.",
+            "fix": "Add that Casado compares the current wave to Y2K, when patching systems caused downtime (p010, p011)."
+          },
+          {
+            "question": "what",
+            "problem": "The sentence about companies admitting to AI attacks appears twice (paragraphs 1 and 3), which uses up room the missing points need.",
+            "fix": "Drop the repeat and use the space for the early-internet argument or the bioweapons caveat (p008, p013)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "34aa0a69db117c35d9738b44e5e6a93fd9e8e139f51deead16365eba263f9aa2",
+        "scored_at": "2026-12-19T01:04:15.931851+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "316b1e8d862ccac3e672",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported bugs concern a programming-language parser and its formal specification; the story does not establish AI as its main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b60910f35ee939d26661"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f24529e35f40136c7630",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "df1110dc80a2437840ed"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1ab27030b2141e5b43af",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is an anecdotal forum discussion without substantive reporting or a documented event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50958206",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f91cb279b9a911bf9a9e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3989a83618124f0d54a2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://dev.meta.ai/models/muse-glimmer",
+      "key_points": [
+        "Trang giới thiệu công bố Muse Glimmer 1.5, mô hình AI 30 tỷ tham số có thể chạy trên GPU được hỗ trợ hoặc máy Mac tương thích. Trang này gọi đây là mô hình mở chạy tại máy mạnh nhất của mình tính đến nay.",
+        "Theo trang giới thiệu, mô hình có thể xem nội dung trên màn hình, dùng công cụ được kết nối để thao tác, đọc tài liệu và rút ra thông tin ngay trên máy người dùng. Trang này cũng mô tả khả năng gọi công cụ, giữ trạng thái qua lần khởi động lại và tự quản lý bộ nhớ cho các agent (trợ lý AI dùng công cụ để làm việc).",
+        "Trong bảng điểm coding do trang giới thiệu công bố, Muse Glimmer 1.5 đạt 74,1 điểm ở bài kiểm tra DeepSWE v1.1, so với 63,0 điểm của Qwen4-35B-A3B ở các mức cấu hình được liệt kê.",
+        "Trang giới thiệu đánh giá Muse Glimmer 1.5 nổi bật về tác vụ agent và coding trong nhóm mô hình cùng kích thước; bảng điểm của trang cũng cho thấy nó không dẫn đầu mọi bài kiểm tra được nêu."
+      ],
+      "same_event_coverage_ids": [
+        "9f017328b6ad4f53c22c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Muse Glimmer 1.5",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Muse Glimmer 1.5 chạy trên máy cá nhân; trang giới thiệu công bố điểm kiểm tra coding vượt một số mô hình",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://dev.meta.ai/models/muse-glimmer"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.9,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader misses how large the improvement over the previous version is.",
+            "fix": "Add that Muse Glimmer 1.0 scored 4.4 on DeepSWE v1.1, against 74.1 for version 1.5 (p019)."
+          },
+          {
+            "question": "what",
+            "problem": "The hardware claim is thinner than the source's.",
+            "fix": "Say it is a dense multimodal model that runs on a Mac or PC with a single consumer GPU (p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The agent features lose their stated purpose.",
+            "fix": "Add that these features are meant to keep agents working reliably through hours-long sessions (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e3181b4f6c5381779fa3bf60b24f0a2f052339d8a37e2df7a14d043a840d9203",
+        "scored_at": "2026-12-19T01:04:15.931897+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "bd89a896fd858246fbb6",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://x.com/AIatMeta/status/2134035004175028414",
+      "key_points": [
+        "Meta announced the release of Muse Glimmer 1.5, a 30B open-weights model.",
+        "Meta says users can run it locally on a supported Mac or PC with one consumer GPU."
+      ],
+      "same_event_coverage_ids": [
+        "54868eecbcfb34f70853"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Muse Glimmer 1.5",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "c0c0a54bdef293fa2aac",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The post promotes the vendor's model-routing gateway and gives a current selection, without a substantive release or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://x.com/ArtificialAnlys/status/2133829133989773463",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "cdcedf1c2bcffb01f895"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "cafa28babd98a68fd2cb",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is an OpenAI customer story about Qodo's use of its models.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://openai.com/business/customer-stories/qodo",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6c400209b58942b30a34"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
