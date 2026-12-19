@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T05:07:44.373762+00:00",
-  "input_generated_at": "2026-12-19T04:47:12Z",
+  "generated_at": "2026-12-19T07:09:05.817041+00:00",
+  "input_generated_at": "2026-12-19T06:47:15Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -288936,10 +288936,10 @@
       "use_original_title": false,
       "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "key_points": [
-        "Anthropic cho biết từ mẫu Opus kế tiếp, hãng sẽ chặn nghiên cứu tiền huấn luyện, giai đoạn đầu tạo mô hình ngôn ngữ lớn (LLM). Từ khi ra Claude Fable 5.2, hãng cũng đã thay đổi cách huấn luyện các mẫu phát hành để làm chậm mức cải thiện của chúng trong nghiên cứu và phát triển LLM.",
-        "Sam McCandlish, đồng sáng lập Anthropic, nói ông lo Claude có thể giúp tạo mô hình nguy hiểm thiếu biện pháp bảo vệ hoặc đẩy tiến bộ AI vượt khả năng kiểm soát của con người.",
-        "Phần lớn công việc về học tăng cường và kernel chưa bị chặn trên mẫu này; trong ứng dụng của Anthropic, công việc bị chặn sẽ tự động chuyển sang một mẫu Claude cũ hơn.",
-        "McCandlish giải thích rằng Anthropic có thể giữ kín, kiểm thử và giảm tốc khi cần nếu mô hình nội bộ tìm ra cách giảm lượng tính toán cần thiết, nhưng không thể làm vậy khi mô hình phát hành giúp người khác tìm ra cách đó."
+        "Anthropic cho biết từ Opus kế tiếp, hãng sẽ chặn nghiên cứu tiền huấn luyện mô hình ngôn ngữ lớn (LLM) và đã điều chỉnh cách huấn luyện các mẫu phát hành từ Claude Fable 5.2. Hãng nói hai biện pháp nhằm giữ năng lực nghiên cứu LLM của các mẫu này không vượt đáng kể Claude Opus 5.5.",
+        "Ông còn lo các chính phủ độc đoán như Trung Quốc thu hẹp khoảng cách với các nền dân chủ, và cho rằng phát triển chậm lại giúp xã hội thống nhất quy tắc, công tác an toàn theo kịp.",
+        "Anthropic nói lập trình và nghiên cứu mô hình khác LLM, như hệ thống phát hiện gian lận, không bị nhắm tới; phần lớn công việc học tăng cường cũng chưa bị chặn trên Opus kế tiếp.",
+        "Anthropic thừa nhận giới hạn này gây khó chịu cho một số khách hàng và làm mất cơ hội kinh doanh, trong khi mô hình nghiên cứu nội bộ không chịu giới hạn; hãng nói mình có thể giữ kín và kiểm thử cải tiến tự tìm ra. Hãng đã hoãn đợt tiền huấn luyện lớn ít nhất sáu tuần, đang thử thời gian chờ 14 ngày và cho bên đánh giá ngoài quyền truy cập tương tự nhân viên; hãng ủng hộ luật chờ khoảng 60–90 ngày cùng quyền chặn huấn luyện hoặc phát hành của chính phủ."
       ],
       "same_event_coverage_ids": [
         "2b623cce27ab96667544",
@@ -288958,7 +288958,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic sẽ chặn nghiên cứu tiền huấn luyện mô hình ngôn ngữ trên Opus kế tiếp, mô hình nội bộ được miễn",
+      "editorial_headline_vi": "Anthropic sẽ chặn nghiên cứu tiền huấn luyện LLM trên Opus kế tiếp, giữ ngoại lệ cho mô hình nội bộ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -288973,39 +288973,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.55,
+        "value": 7.0,
         "answers": {
-          "what": 8,
-          "why": 6,
+          "what": 9,
+          "why": 5,
           "notable": 6,
-          "meaning": 5
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "why",
-            "problem": "The reader gets a vague safety worry, not the source's actual mechanism or its full list of risks.",
-            "fix": "Explain compute multipliers (algorithmic gains that compound and spread within hours). Add the concern about helping authoritarian governments such as China close the gap, and the aim of buying time for shared rules and safety work (outlet:p005, outlet:p010, outlet:p017, outlet:p020)."
+            "problem": "The main reasoning is missing: compute multipliers, the risk that released models help build dangerous models that don't refuse harmful requests, and the self-improvement loop outpacing human control.",
+            "fix": "Add that AI is getting better at finding algorithmic 'compute multipliers' that spread quickly. Name the risks of dangerous models spreading and progress outpacing human control (p005, p010, p014, p015)."
           },
           {
-            "question": "meaning",
-            "problem": "The Vietnamese omits that Anthropic admits the policy is unpopular and costly, and omits its call for binding regulation of all frontier developers.",
-            "fix": "Add that Anthropic expects the move to be unpopular and to frustrate customers. Add that it supports laws with 60–90-day waiting periods and government power to block training runs or releases (outlet:p008, outlet:p028)."
+            "question": "why",
+            "problem": "Paragraph 2 opens with 'Ông' but no person has been named, so readers can't tell who holds these concerns.",
+            "fix": "Credit the post to Sam McCandlish, Anthropic co-founder and Responsible Scaling Officer, before quoting his concerns (p001, p005)."
           },
           {
             "question": "notable",
-            "problem": "Readers may think all AI or coding work could be blocked. They also do not learn that blocks are visible, imperfect, and apply to all users.",
-            "fix": "State that only LLM-related work is targeted (not financial, recommendation or fraud models), that blocks are visible and may flag unintended work, and that they apply to all users by default (outlet:p004, outlet:p020)."
-          },
-          {
-            "question": "what",
-            "problem": "The scope of the block and the capability ceiling are not given.",
-            "fix": "List the blocked areas (pretraining data, tokenizers, architectures, optimizers, scaling) and say the measures aim to keep models from advancing substantially beyond Opus 5.5 in this area (outlet:p003, outlet:p019)."
+            "problem": "Readers don't learn what exactly is blocked, or that users can still finish the work.",
+            "fix": "List the blocked areas (pretraining data, tokenizers, architectures, optimizers, scaling) and say that blocks are visible. Add that blocked work falls back to an earlier Claude model automatically in Anthropic's apps, and that API developers can opt in (p004, p019)."
           },
           {
             "question": "meaning",
-            "problem": "Anthropic's own safeguards are missing, which leaves the exemption looking one-sided.",
-            "fix": "Mention the pretraining run delayed by at least six weeks, the 14-day waiting period being tested, and the employee-like access given to external evaluators (outlet:p027)."
+            "problem": "The Vietnamese leaves out that the measures are voluntary and that Anthropic wants binding rules for every frontier developer, itself included.",
+            "fix": "Say these steps are voluntary. Add that Anthropic supports laws applying to every frontier developer and calls for each one to disclose how its models could speed up AI research (p028, p029)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 14-day wait appears without saying what it applies to.",
+            "fix": "Specify that the 14-day waiting period applies before new frontier models are used on capabilities research. Add that the six-week delay was mainly to improve model-weight security and alignment (p027)."
           }
         ],
         "writer_boats": [
@@ -289013,8 +289013,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "30b882901095f370103ad378ffd13120b4e85618738d7a45eca9b1654272d09d",
-        "scored_at": "2026-12-19T03:06:34.490831+00:00"
+        "prose_sha256": "b0e792579a56fbfd1bc042db5bd58aabe702b3e15df79ebcbf79ffd6d77d2805",
+        "scored_at": "2026-12-19T07:07:16.908051+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -289038,10 +289038,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-startups/every-indian-ai-funding-round-of-2026-ranked",
       "key_points": [
-        "Theo Analytics India Magazine (AIM), 90 vòng gọi vốn của startup AI và công nghệ sâu tại Ấn Độ trong năm 2026 đạt tổng cộng khoảng 1,87 tỷ USD, nhưng tiền phân bố không đều. AIM chỉ tính các vòng đã hoàn tất và được công bố; những cuộc đàm phán, khoản tài trợ chính phủ và thương vụ hạ tầng nằm ngoài tổng này.",
-        "Theo AIM, bốn thương vụ lớn nhất nhận 614 triệu USD, bằng một phần ba tổng vốn của 90 vòng startup. Mức vốn trung vị mỗi vòng chỉ khoảng 8 triệu USD; 41 trong 90 vòng thuộc giai đoạn seed hoặc pre-Series A.",
+        "Theo Analytics India Magazine (AIM), 90 vòng vốn của startup AI và công nghệ sâu tại Ấn Độ trong năm 2026 đạt khoảng 1,87 tỷ USD; thống kê chỉ gồm vòng đã hoàn tất và công bố, tách riêng tài trợ chính phủ cùng giao dịch hạ tầng. Theo AIM, ứng dụng AI và tác nhân AI (phần mềm tự thực hiện tác vụ) dẫn đầu với 20 vòng, khoảng 475 triệu USD; nhóm mô hình và nền tảng AI nhận 390 triệu USD qua ba vòng, gần như toàn bộ từ Sarvam AI và Brahma AI.",
+        "Theo AIM, vốn phân bố không đều vì bốn thương vụ lớn nhất chiếm 614 triệu USD, một phần ba tổng vốn; mức vốn trung vị mỗi vòng khoảng 8 triệu USD. Trong 90 vòng được AIM ghi nhận, 41 vòng thuộc giai đoạn seed hoặc pre-Series A.",
         "Ba thương vụ còn lại trong nhóm bốn là Brahma AI gọi 150 triệu USD, Emergent gọi 130 triệu USD ở vòng Series C và công ty vũ trụ Pixxel gọi 100 triệu USD ở vòng Series C.",
-        "AIM nhận xét dòng vốn còn trải ra ngoài phần mềm: công nghệ vũ trụ huy động khoảng 306 triệu USD qua 12 vòng, bán dẫn có 13 vòng; tòa soạn cho biết vốn chính phủ cũng góp sức qua Semicon 2.0 và quỹ Antariksh. Theo AIM, những khoản huy động lớn nhất thuộc về doanh nghiệp xây hạ tầng AI: Neysa, Nxtra, CtrlS, Lightstorm, Yotta và Netweb huy động khoảng 3,6 tỷ USD gồm vốn cổ phần, nợ và cam kết, được tính riêng với 90 vòng startup."
+        "Phân tích giữa năm của AIM nhận định làn sóng vốn vẫn để phần lớn startup thiếu vốn; số liệu quý III của tạp chí cho thấy phần lớn tiền dồn vào bốn thương vụ. Trong phạm vi các giao dịch hạ tầng được tính riêng, AIM ghi nhận sáu doanh nghiệp huy động khoảng 3,6 tỷ USD dưới dạng vốn cổ phần, nợ và cam kết, gần gấp đôi tổng vốn của 90 vòng startup."
       ],
       "same_event_coverage_ids": [
         "894868d14de666ec6907"
@@ -289055,7 +289055,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "90 vòng vốn startup AI và công nghệ sâu Ấn Độ đạt khoảng 1,87 tỷ USD, một phần ba dồn vào bốn thương vụ",
+      "editorial_headline_vi": "90 vòng vốn AI và công nghệ sâu Ấn Độ đạt khoảng 1,87 tỷ USD, bốn thương vụ chiếm một phần ba",
       "summary_sources": [
         {
           "id": "outlet",
@@ -289070,10 +289070,10 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.35,
+        "value": 7.5,
         "answers": {
-          "what": 8,
-          "why": 10,
+          "what": 9,
+          "why": 9,
           "notable": 5,
           "meaning": 7
         },
@@ -289081,23 +289081,23 @@
         "findings": [
           {
             "question": "notable",
-            "problem": "Sarvam AI, the largest of the four top deals, is never named. Paragraph 3 calls the other three the 'remaining three' of a group whose first member the reader never saw.",
-            "fix": "Add that Sarvam AI raised a $234 million Series B led by HCLTech in June, becoming India's first foundation-model unicorn at a $1.5 billion valuation (p008, p014, p138)."
+            "problem": "Paragraph 3 says 'the other three of the four' without ever naming the first, so readers miss the year's biggest deal.",
+            "fix": "Add that Sarvam AI's $234M Series B, led by HCLTech in June, made it India's first foundation-model unicorn at a $1.5B valuation (p008, p014)."
           },
           {
             "question": "meaning",
-            "problem": "The reader learns that infrastructure raised about $3.6 billion but not how that compares with the startup rounds.",
-            "fix": "State that the $3.6 billion is almost twice all 90 startup rounds combined, and that Neysa's $1.2 billion alone was more than half of them (p012, p023)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The text does not say what the concentration meant for most startups.",
-            "fix": "Add AIM's finding that the boom left most startups starving, with most of the money squeezed into four deals (p015)."
+            "problem": "The source calls activity outside software 'the bigger story', and the Vietnamese leaves it out.",
+            "fix": "Mention space tech: about $306M across 12 rounds, led by Pixxel, Astrobase and Skyroot (now a unicorn). Add semiconductors: 13 rounds, helped by the Semicon 2.0 scheme and the Antariksh fund (p018)."
           },
           {
             "question": "what",
-            "problem": "The sector breakdown is missing, so the reader does not know which category led.",
-            "fix": "Mention that AI applications and agents led with 20 rounds and about $475 million, and that models and platforms raised $390 million from just three rounds, almost all of it Sarvam and Brahma (p017)."
+            "problem": "'Tách riêng tài trợ chính phủ' suggests government grants are listed separately. The source excludes them, along with reports of talks. Only infrastructure deals are listed separately.",
+            "fix": "Say the count excludes reports of talks and government grants, and that infrastructure deals are listed separately because they would swamp the total (p012)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The infrastructure comparison has no concrete anchor.",
+            "fix": "Add that Neysa's $1.2B alone was worth more than all 90 startup rounds combined (p012, p026)."
           }
         ],
         "writer_boats": [
@@ -289105,8 +289105,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b78d5c9e13225ec90dd3dbd55114de56e570edf7d978a033d9321693c97bd040",
-        "scored_at": "2026-12-19T05:04:50.404023+00:00"
+        "prose_sha256": "9771f6cd0a8f04c1e6750048888ae2d153793006ecf7b0ade62abe18e7952872",
+        "scored_at": "2026-12-19T07:07:16.908000+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -289147,6 +289147,148 @@
       "key_points": [],
       "same_event_coverage_ids": [
         "22066baf380639ca8a71"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d01fa16c5c0a387cf430",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases",
+      "key_points": [
+        "Tại Pune, nhóm nhân viên y tế dùng AI-NETRA của Froncort.AI để xác định khu vực có khả năng xuất hiện bệnh lao cao và chọn nơi sàng lọc. Công ty đang phát triển ứng dụng của nền tảng này cho sáu bệnh truyền nhiễm, gồm lao, phong, sốt rét, sốt xuất huyết, tả và bệnh do xoắn khuẩn leptospira.",
+        "Theo Analytics India Magazine, nhân viên y tế khó bao phủ địa bàn rộng khi chưa biết những nơi có nguy cơ mắc lao cao. AI-NETRA dùng dữ liệu ca bệnh và chương trình y tế để dự đoán khu vực có nguy cơ, rồi hỗ trợ chọn người cần sàng lọc và nơi gửi mẫu xét nghiệm.",
+        "Trong đợt thử nghiệm hai tuần ở Pune, nhóm tìm ra 10 ca lao phổi được phòng xét nghiệm xác nhận sau khi sàng lọc 66.095 người; chiến dịch thông thường tìm ra 9 ca sau 177.322 lượt sàng lọc. Theo Froncort.AI, 92% nhân viên y tế cộng đồng ASHA được khảo sát sau khi dùng hệ thống cho biết khối lượng công việc của họ giảm.",
+        "Ứng dụng cho bệnh lao đã qua bước xác nhận, còn bốn ứng dụng cho sốt rét, sốt xuất huyết, tả và bệnh do xoắn khuẩn leptospira vẫn đang phát triển; hiện Froncort.AI chưa thu phí chính phủ khi dùng AI-NETRA."
+      ],
+      "same_event_coverage_ids": [
+        "374b43ff63590e98643b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Froncort.AI’s AI-NETRA for infectious disease screening",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Thử nghiệm tại Pune: AI-NETRA tìm ra 10 ca lao sau 66.095 lượt sàng lọc, cần kiểm chứng thêm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.15,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 10,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Only the headline mentions that the result still needs checking. The body never says the pilot-versus-campaign comparison needs trials under similar conditions, so readers may treat 10-vs-9 as proven.",
+            "fix": "Add to the body that the findings still need validation through trials under similar conditions (outlet:p005)."
+          },
+          {
+            "question": "why",
+            "problem": "The goal of optimising existing public health resources and reducing ASHA workload is not framed as the system's purpose.",
+            "fix": "State that AI-NETRA is designed to help public health teams, including ASHA workers, make better use of existing resources (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Readers learn the service is free for governments but not that the software is meant to be open-source, that governments might pay for services, or that Google.org funds the work.",
+            "fix": "Mention the open-source intent and paid services (outlet:p034), plus Google.org's $250,000 and $2.3 million over three years (outlet:p033)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The next step is missing: leprosy is the next focus, with a campaign planned with Maharashtra.",
+            "fix": "Add that leprosy comes next with a Maharashtra campaign, and that the other four applications may take another 4-6 months (outlet:p031)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "bdc4f10b2370a43afe2212093eb4f221c29681fa16aad1b15b4b2aa6b32e13a4",
+        "scored_at": "2026-12-19T07:04:16.762912+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c2539ce48037aa17471c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
+      "key_points": [
+        "Anthropic released Rattle, a programming language intended to verify software behavior.",
+        "Rattle uses a dependent type system and a proof assistant called AnTT."
+      ],
+      "same_event_coverage_ids": [
+        "674077d0bd40a5d2b333",
+        "c18b67cd5d65d3c7d3ae"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic Rattle",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "41ea5a58c4a173f7cbc4",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An open-ended forum discussion with casual opinions and no substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50953552",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4b4e11ee8bfb07ecf263"
       ],
       "split_coverage_ids": []
     }
