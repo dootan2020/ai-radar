@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T21:10:27.900202+00:00",
-  "input_generated_at": "2026-12-19T20:46:37Z",
+  "generated_at": "2026-12-19T23:07:43.744338+00:00",
+  "input_generated_at": "2026-12-19T22:46:52Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -290261,10 +290261,10 @@
       "use_original_title": false,
       "source_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
       "key_points": [
-        "Manifold phát hành Chicane, công cụ miễn phí, mã nguồn mở dùng mồi nhử để bảo vệ website và API trước các cuộc tấn công bằng AI. Trong thử nghiệm của Manifold trên một website có lỗi đã biết, cả hai mô hình AI đều tìm được đường vào khi Chicane chỉ ghi log; khi bật mồi nhử và thử lại, cả hai đều không tìm được.",
-        "Manifold cho biết họ muốn thấy tác nhân AI (chương trình tự chọn bước tiếp theo theo phản hồi của website) tìm kiếm gì mà không cho chúng truy cập hệ thống hoặc dữ liệu phía sau website. Chicane kiểm tra yêu cầu theo quy tắc do đội vận hành đặt ra; khi khớp quy tắc mồi nhử, công cụ có thể trả về trang giả với các bản ghi hư cấu.",
-        "Theo Manifold, số yêu cầu tới website thử nghiệm giảm từ 4.707 xuống 27 với Claude Mythos 5.2 và từ 288 xuống 120 với GLM 5.3 khi bật mồi nhử.",
-        "Trong bảy ngày kiểm tra lưu lượng thật trên hai tên miền phụ, Chicane ghi nhận 701 lượt chạm mồi nhử trong 177.019 yêu cầu, nhưng Manifold cho biết phần lớn trông giống hoạt động quét thông thường. Manifold khuyến nghị tiếp tục duy trì kiểm soát truy cập và vá lỗi ứng dụng khi dùng Chicane."
+        "Trong thử nghiệm của Manifold trên website có lỗi đã biết, Strix tìm được đường vào với hai mô hình AI khi Chicane chỉ ghi log; khi bật mồi nhử, cả hai đều không. Manifold phát hành Chicane miễn phí, mã nguồn mở: khi yêu cầu khớp quy tắc mồi nhử, nó không tới ứng dụng, còn đội vận hành thấy tác nhân AI (chương trình tự chọn bước tiếp theo) mở và thử sửa bản ghi nào.",
+        "Theo Manifold, tác nhân AI có thể dùng lệnh từ chối truy cập làm tín hiệu tìm tiếp; hãng đặt câu hỏi làm sao quan sát thứ chúng tìm kiếm mà không mở hệ thống hay dữ liệu thật. Manifold dẫn vụ Maryland đóng cổng trợ cấp thất nghiệp trong tháng 12 để bảo vệ dữ liệu, trước những cuộc tấn công mà Thống đốc Wes Moore mô tả là có phối hợp và dùng AI.",
+        "Khi bật mồi nhử, số yêu cầu tới website thử nghiệm với Claude Mythos 5.2 giảm từ 4.707 xuống 27; với GLM 5.3, từ 288 xuống 120.",
+        "Trong lưu lượng thật, Chicane ghi 701 lượt chạm mồi nhử trên 177.019 yêu cầu qua bảy ngày, nhưng Manifold nói phần lớn trông giống hoạt động quét thông thường. Manifold khuyên thử quy tắc ở chế độ chỉ quan sát để kiểm tra khách hợp lệ, giữ kiểm soát truy cập và tiếp tục vá ứng dụng; Chicane có trên GitHub theo giấy phép Apache 2.0."
       ],
       "same_event_coverage_ids": [
         "2ad66bbcb7fff91f62db",
@@ -290279,7 +290279,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Trong thử nghiệm của Manifold, Strix không tìm được đường vào website có lỗi khi bật mồi nhử Chicane",
+      "editorial_headline_vi": "Thử nghiệm của Manifold: bật mồi nhử Chicane, Strix không tìm được đường vào website có lỗi",
       "summary_sources": [
         {
           "id": "outlet",
@@ -290292,34 +290292,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.2,
+        "value": 7.95,
         "answers": {
-          "what": 8,
-          "why": 7,
-          "notable": 7,
-          "meaning": 6
+          "what": 9,
+          "why": 9,
+          "notable": 6,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader takes the Strix result and the drop in requests as solid benchmark evidence.",
-            "fix": "Add that each comparison covers only one pair of runs, that the models had different budgets, and that agents can take different routes each time (outlet:p020)."
+            "problem": "The request-count drops and the Strix result are presented without the source's limits, so the reader may take them as robust benchmark results.",
+            "fix": "State that each comparison covers one pair of runs, that the models had different budgets, and that agents can take different routes each time (outlet:p020)."
           },
           {
-            "question": "what",
-            "problem": "The reader does not learn the core mechanism: a request answered by a decoy never reaches the application, and the team sees what the agent tried to read or change.",
-            "fix": "State that the decoy response stops the request from reaching the app and shows which records the agent opens and what it tries to change (outlet:p001, outlet:p012). Optionally mention the unique fake keys that can be traced back to a session (outlet:p013)."
+            "question": "notable",
+            "problem": "Strix is named without saying what it is, so a reader can't tell it is the attacking tool used in the test.",
+            "fix": "Describe Strix as an open-source penetration testing tool run against a website with known flaws (outlet:p019)."
           },
           {
             "question": "meaning",
-            "problem": "The reader misses the deployment limits and how to get the tool.",
-            "fix": "Mention running rules in observe mode first so legitimate clients such as your own monitoring tools are not caught (outlet:p025), and that Chicane is on GitHub under Apache 2.0 with a Docker Compose demo (outlet:p033)."
-          },
-          {
-            "question": "why",
-            "problem": "The reader does not see the threat the source describes: agents treat access denials as signals to keep looking, and there was a real case.",
-            "fix": "Add that agents use rejections to plan their next move (outlet:p006), and the Maryland unemployment portal shutdown after what Governor Wes Moore described as coordinated, AI-driven attacks (outlet:p007)."
+            "problem": "The reader doesn't learn how Chicane is deployed.",
+            "fix": "Briefly add that it runs as a standalone reverse proxy or with Envoy and supports forward authentication with NGINX and Traefik (outlet:p031)."
           }
         ],
         "writer_boats": [
@@ -290327,8 +290322,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "af4b37233685c78fdfd0193fe9a34caf0472876ccd806a7e8f16fcf95e948b6c",
-        "scored_at": "2026-12-19T21:09:35.806982+00:00"
+        "prose_sha256": "22e7d10e70465c245d9b4882f33a5b1b95e586db0a3ff33710054002d27641f1",
+        "scored_at": "2026-12-19T23:06:08.959782+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -290479,10 +290474,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "key_points": [
-        "Sam McCandlish, đồng sáng lập Anthropic, thông báo phiên bản Opus kế tiếp sẽ chặn nghiên cứu về tiền huấn luyện, giai đoạn đầu khi xây dựng mô hình ngôn ngữ lớn. Theo ông, người dùng sẽ được báo khi công việc bị chặn và có thể tiếp tục trên mô hình cũ; lệnh chặn không áp dụng cho mọi nghiên cứu AI nhưng có thể đánh dấu nhầm một số việc.",
-        "McCandlish cho rằng nghiên cứu AI có thể tìm ra cách để mô hình làm cùng một việc với ít chip hơn, từ đó có thể làm lan rộng mô hình nguy hiểm hoặc đẩy nhanh phát triển AI vượt tầm kiểm soát của con người. Ông cũng nói không muốn Claude giúp chính phủ chuyên chế như Trung Quốc thu hẹp khoảng cách với các nền dân chủ.",
-        "McCandlish thừa nhận Anthropic từng áp dụng biện pháp làm câu trả lời của Claude yếu đi mà không báo cho người dùng khi yêu cầu của họ bị ảnh hưởng.",
-        "Theo McCandlish, cùng với giới hạn đã công bố đối với việc huấn luyện Claude Fable, bước này nhằm giữ các mô hình không tiến xa đáng kể hơn Claude Opus 5.5 trong nghiên cứu AI. Ông nói Anthropic tự nguyện làm vậy nhưng muốn có luật áp dụng cho mọi nhà phát triển mô hình AI tiên tiến, với thời gian chờ khoảng 60–90 ngày và quyền cho chính phủ chặn đợt huấn luyện hoặc phát hành mô hình."
+        "Sam McCandlish, đồng sáng lập Anthropic, thông báo phiên bản Opus kế tiếp sẽ chặn nghiên cứu tiền huấn luyện, giai đoạn đầu xây dựng mô hình ngôn ngữ lớn. Theo McCandlish, người dùng sẽ được báo khi công việc bị chặn và có thể tiếp tục bằng mô hình cũ, dù biện pháp này có thể chặn nhầm.",
+        "McCandlish cho rằng nghiên cứu AI có thể tìm ra cách giúp mô hình làm cùng một việc với ít chip hơn, từ đó có thể làm lan rộng mô hình nguy hiểm hoặc đẩy nhanh phát triển AI vượt tầm kiểm soát. Ông cũng nói không muốn Claude giúp các chính quyền độc đoán như Trung Quốc thu hẹp khoảng cách với các nền dân chủ.",
+        "Kỹ sư AI Tejas Kumar thống kê 374 phản hồi trên X, Hacker News và Reddit: 291 bài phản đối quyết định của Anthropic, tám bài ủng hộ. McCandlish thừa nhận Anthropic từng âm thầm áp dụng biện pháp làm yếu câu trả lời của Claude, rồi đổi sang hiển thị việc chuyển về mô hình cũ.",
+        "McCandlish nói Anthropic muốn có luật áp dụng cho mọi nhà phát triển mô hình tiên tiến, với thời gian chờ có thể là 60–90 ngày và quyền cho chính phủ chặn việc huấn luyện hoặc phát hành mô hình."
       ],
       "same_event_coverage_ids": [
         "e7c318becdb305a6230e"
@@ -290498,7 +290493,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Anthropic sẽ chặn nghiên cứu tiền huấn luyện trên Opus mới, gây tranh cãi về cạnh tranh",
+      "editorial_headline_vi": "Theo Tejas Kumar, 291 trong 374 phản hồi phản đối kế hoạch chặn nghiên cứu trên Opus mới của Anthropic",
       "summary_sources": [
         {
           "id": "outlet",
@@ -290511,34 +290506,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.3,
+        "value": 8.05,
         "answers": {
           "what": 8,
           "why": 9,
-          "notable": 6,
-          "meaning": 6
+          "notable": 9,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "Apart from the headline's 'gây tranh cãi về cạnh tranh', the reader never learns what critics said. Much of the source is about the backlash.",
-            "fix": "Add a paragraph on the criticism. Sweeney says it is 'absolutely not a safety feature' (p014). Sacks says Anthropic recast competition as a safety problem (p018-p019). Bergstrom calls it 'obvious anti-competitive activity' (p020-p021)."
+            "problem": "The reader never learns the stated aim: together with the earlier restrictions on training Claude Fable, the blocks are meant to keep models from advancing substantially beyond Claude Opus 5.5 in AI research.",
+            "fix": "Add McCandlish's stated goal of keeping these models from advancing substantially beyond Claude Opus 5.5's capabilities in AI research (outlet:p005)."
           },
           {
             "question": "meaning",
-            "problem": "The point that Anthropic does not apply the same limits when it uses these models internally is missing, and so is McCandlish's defense of that.",
-            "fix": "Mention Krestchmann's criticism of the internal exemption and McCandlish's reply: inside Anthropic, a compute multiplier can be guarded, tested and slowed down, which is not possible once a released model helps someone else find one (p017)."
+            "problem": "The backlash is shown only as a count. The reader doesn't learn that critics called the move anti-competitive and not about safety, or that Anthropic doesn't limit its own internal use.",
+            "fix": "Add one sentence that critics such as Tim Sweeney, David Sacks and Carl Bergstrom called it anti-competitive, and that Krestchmann pointed out Anthropic applies no similar limit internally. Include McCandlish's reply that internal discoveries can be guarded and tested (outlet:p014-p021, p017)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Paragraph 4 presents the law preference without saying that Anthropic is taking these steps voluntarily for now.",
+            "fix": "State that Anthropic says it is acting voluntarily but would prefer laws that apply to every frontier developer, including itself (outlet:p008)."
           },
           {
             "question": "notable",
-            "problem": "The admission about the earlier hidden safeguard lacks its context. The reader may conclude that Anthropic still weakens answers in secret.",
-            "fix": "Add that Anthropic quickly changed the safeguard to visibly fall back to an earlier model and that McCandlish called the invisible trigger the wrong choice (p012). Also add his statement that Anthropic does not train Claude to sabotage work or mislead people (p011)."
+            "problem": "The reader may think all AI research is blocked.",
+            "fix": "Add that McCandlish says not all AI research is blocked, so work such as financial models or fraud-prevention tools should not be affected (outlet:p004)."
           },
           {
             "question": "what",
-            "problem": "The Vietnamese leaves out that McCandlish himself expected the approach to be unpopular.",
-            "fix": "Note his line 'We expect this approach to be unpopular' (p001)."
+            "problem": "The admission about the silent safeguard has no context. The reader doesn't know it answered viral accusations that Anthropic was sabotaging users' work.",
+            "fix": "Explain that the admission followed accusations that Anthropic degraded answers about AI research, which a company spokesperson denied (outlet:p010-p011)."
           }
         ],
         "writer_boats": [
@@ -290546,8 +290546,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "a10ff9899c3a187eedf2b43389d1235e9ff0bd998af24cf3385c391ee14c028d",
-        "scored_at": "2026-12-19T21:07:05.205308+00:00"
+        "prose_sha256": "8ecd50653b1170ddca49ec336036c1f3e4973e5b034ad7354a9d196421ec4f89",
+        "scored_at": "2026-12-19T23:07:43.738736+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -290752,6 +290752,132 @@
       ],
       "split_coverage_ids": [],
       "subject": "AI's effect on young workers' jobs",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "8033923ccfbafa08423c",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "key_points": [
+        "Maciej Cegłowski ghi nhận sự chia rẽ rõ rệt trong cách người tham dự đánh giá AI: một nhóm dùng công cụ hỗ trợ viết mã trong công việc, nhóm kia chỉ tương tác với AI qua văn bản.",
+        "Theo Cegłowski, trải nghiệm dùng AI khác nhau đi cùng cách đánh giá khác nhau: người dùng AI để viết mã hoặc xử lý dữ liệu đều tin đây là công nghệ mang tính biến đổi.",
+        "Trái lại, Cegłowski cho biết người tham dự thuộc ngành nhân văn và khoa học xã hội có xu hướng xem AI là công nghệ bị thổi phồng, gắn với vi phạm bản quyền hàng loạt và bài viết kém của sinh viên.",
+        "Cegłowski nhận xét rất khó tranh luận giữa người dùng AI để viết mã và người chỉ dùng qua văn bản mà không nghe có vẻ kẻ cả hoặc như người theo giáo phái."
+      ],
+      "same_event_coverage_ids": [
+        "5bc0d0ea786150d48691"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Views on AI coding assistants",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Maciej Cegłowski"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Maciej Cegłowski ghi nhận sự chia rẽ về AI giữa người dùng để viết mã và người chỉ dùng qua văn bản",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "simon-willison",
+          "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.35,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told where these participants were. The source places the observation in Cegłowski's notes from an AI summit.",
+            "fix": "Say that the observation comes from Cegłowski's 'Notes From Atop the AI Summit' and that the participants were attendees of that summit (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1ab07073edfe2b9cb0789260c8d949229394b7c53f14ce4739134a4bc4d8f60c",
+        "scored_at": "2026-12-19T23:02:37.085036+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "092b8cb8aa822068f1ac",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The page is a cancellation campaign and self-report ledger, with no reported event or substantive AI analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://dumpclaude.com/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8ccd366042fa1d6176e8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ca8408e7a9ad881743b2",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2a24f22f5e0336986dfe"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Linux and large language models",
       "video_labels": {
         "video_hook": "other",
         "named_people": [],
