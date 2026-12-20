@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T01:04:17.013547+00:00",
-  "input_generated_at": "2026-12-20T00:46:21Z",
+  "generated_at": "2026-12-20T03:04:10.160092+00:00",
+  "input_generated_at": "2026-12-20T02:47:14Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -290984,6 +290984,147 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "0d088d3d71c2f9b69ea5",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The title describes a chatbot, but the available card provides no announcement, substantive release, or reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.daniellitt.com/research-preview/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "54199bd2bd69d67b2a67"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f72147a67eb0728141af",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The source is a mathematics preprint. OpenAI is named as its author, but the excerpt does not make AI the subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1d8d33b1a3caba2197e2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "01051b43f27027aa0734",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
+      "key_points": [
+        "Theo tác giả bài viết, Sam McCandlish, đồng sáng lập Anthropic, thông báo hãng sẽ chặn việc dùng phiên bản Opus tiếp theo để nghiên cứu giai đoạn huấn luyện ban đầu của mô hình ngôn ngữ lớn. Đây là thay đổi đối với việc sử dụng phiên bản Opus sắp tới, chưa phải lệnh cấm áp dụng cho mọi mô hình của hãng.",
+        "Tác giả muốn mở quyền tiếp cận AI để tránh việc một nhóm ít công ty kiểm soát lĩnh vực này. Ông lập luận rằng nguy cơ an ninh vẫn tồn tại: dù Anthropic đã yêu cầu dùng các cụm máy tính được kiểm soát chặt cho những mô hình mạnh nhất, đánh giá của hãng về khả năng bảo vệ trọng số mô hình vẫn không thay đổi.",
+        "Tác giả đề xuất buộc các công ty công khai trọng số mô hình, tức dữ liệu quyết định cách mô hình xử lý thông tin, trước khi bán quyền truy cập vào một mô hình AI hàng đầu hoặc tự đưa nó vào sử dụng. Đó là đề xuất của tác giả, không phải quy định đã được ban hành.",
+        "Theo tác giả, công khai trọng số vẫn có thể để lại thế độc quyền nếu cùng một nhóm ít công ty sở hữu toàn bộ bộ xử lý đồ họa (GPU) cần cho AI. Vì vậy, trong lập luận của ông, mở trọng số mô hình không tự nó giải quyết được vấn đề tập trung quyền kiểm soát AI."
+      ],
+      "same_event_coverage_ids": [
+        "d192b1ba3ea886fcea6e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic's AI research restrictions and market competition",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Sam McCandlish"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo tác giả, Anthropic sẽ chặn dùng Opus đời tới để nghiên cứu huấn luyện AI; ông đề xuất công khai trọng số",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 5.7,
+        "answers": {
+          "what": 7,
+          "why": 5,
+          "notable": 4,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "Đây là thay đổi đối với việc sử dụng phiên bản Opus sắp tới, chưa phải lệnh cấm áp dụng cho mọi mô hình của hãng.",
+            "explanation": "The source says only that the block applies 'starting with the next version of Opus' (p002). It never says the block is not, or not yet, a ban across all Anthropic models. The writer added that limit on scope."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader learns that Anthropic's weight-security assessment is 'unchanged' but not what it says. The heart of the author's argument is missing.",
+            "fix": "Say that Anthropic itself admits it cannot reliably protect its model weights from foreign state actors (p003-p004). Add that the author thinks state actors are almost certainly stealing weights, even before release (p005)."
+          },
+          {
+            "question": "why",
+            "problem": "Only one of the author's reasons for public-domain weights appears.",
+            "fix": "Add the copyright-reform reason, that models act as a compression algorithm getting around copyright law (p022). Add the goal of slowing the frontier race by removing the commercial monopolies that feed investors' gold rush (p024)."
+          },
+          {
+            "question": "what",
+            "problem": "The piece's framing is missing: it opposes asking the US government to choose which few companies control AI, a path the author calls Anthropic's fear-based framing.",
+            "fix": "State the author's position against a government-enforced AI oligopoly and the 'opposite direction' proposal (p001, p020-p021)."
+          },
+          {
+            "question": "notable",
+            "problem": "The concrete example of how easy theft is has been dropped.",
+            "fix": "Mention that a frontier model is a folder of files that fits on one USB drive and is copied onto GPU servers in third-party data centres worldwide (p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Vietnamese adds an unsupported claim about the block's scope, refers to the author as 'ông' although the source never gives the author's gender, and leaves out the possible compute cap.",
+            "fix": "Drop 'chưa phải lệnh cấm áp dụng cho mọi mô hình'. Refer to 'tác giả' in neutral terms. Add that the author suggests a limit on how much compute any one company may hold (p026)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e27959e6cc31f6d9ec386720deab14f80add86f642d921b1e6249dccdfe07384",
+        "scored_at": "2026-12-20T03:03:23.828858+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
