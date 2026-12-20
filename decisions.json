@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T03:04:10.160092+00:00",
-  "input_generated_at": "2026-12-20T02:47:14Z",
+  "generated_at": "2026-12-20T05:07:41.553359+00:00",
+  "input_generated_at": "2026-12-20T04:46:31Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -291041,10 +291041,10 @@
       "use_original_title": false,
       "source_url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
       "key_points": [
-        "Theo tác giả bài viết, Sam McCandlish, đồng sáng lập Anthropic, thông báo hãng sẽ chặn việc dùng phiên bản Opus tiếp theo để nghiên cứu giai đoạn huấn luyện ban đầu của mô hình ngôn ngữ lớn. Đây là thay đổi đối với việc sử dụng phiên bản Opus sắp tới, chưa phải lệnh cấm áp dụng cho mọi mô hình của hãng.",
-        "Tác giả muốn mở quyền tiếp cận AI để tránh việc một nhóm ít công ty kiểm soát lĩnh vực này. Ông lập luận rằng nguy cơ an ninh vẫn tồn tại: dù Anthropic đã yêu cầu dùng các cụm máy tính được kiểm soát chặt cho những mô hình mạnh nhất, đánh giá của hãng về khả năng bảo vệ trọng số mô hình vẫn không thay đổi.",
-        "Tác giả đề xuất buộc các công ty công khai trọng số mô hình, tức dữ liệu quyết định cách mô hình xử lý thông tin, trước khi bán quyền truy cập vào một mô hình AI hàng đầu hoặc tự đưa nó vào sử dụng. Đó là đề xuất của tác giả, không phải quy định đã được ban hành.",
-        "Theo tác giả, công khai trọng số vẫn có thể để lại thế độc quyền nếu cùng một nhóm ít công ty sở hữu toàn bộ bộ xử lý đồ họa (GPU) cần cho AI. Vì vậy, trong lập luận của ông, mở trọng số mô hình không tự nó giải quyết được vấn đề tập trung quyền kiểm soát AI."
+        "Tác giả bài viết đề xuất buộc các công ty công khai trọng số (các tệp dùng để vận hành mô hình) trước khi bán quyền truy cập hoặc tự đưa mô hình AI hàng đầu vào sử dụng. Đề xuất xuất hiện sau khi đồng sáng lập Anthropic Sam McCandlish thông báo rằng, từ phiên bản Opus tiếp theo, hãng sẽ chặn việc dùng mô hình này để nghiên cứu huấn luyện trước các mô hình ngôn ngữ lớn.",
+        "Tác giả cho rằng cần mở quyền tiếp cận để tránh việc một nhóm ít công ty kiểm soát AI. Ông cũng muốn giảm cuộc đua phát triển mô hình hàng đầu bằng cách xóa bỏ thế độc quyền thương mại đối với các mô hình này.",
+        "Tác giả nêu rằng một mô hình AI hàng đầu được lưu thành các tệp đủ nhỏ để chứa trên một ổ USB; để vận hành mô hình, Anthropic và OpenAI sao chép các tệp ấy lên máy chủ GPU tại những trung tâm dữ liệu bên thứ ba trên khắp thế giới. Theo bài viết, Anthropic đã yêu cầu dùng cụm máy tính có mức hạn chế truy cập cao cho các mô hình mạnh nhất, nhưng đánh giá của hãng về an ninh trọng số vẫn không đổi.",
+        "Tác giả lưu ý rằng công khai trọng số không giải quyết được hết nguy cơ tập trung quyền kiểm soát: nếu một nhóm ít công ty vẫn sở hữu toàn bộ GPU, thị trường vẫn có thể bị nhóm đó chi phối."
       ],
       "same_event_coverage_ids": [
         "d192b1ba3ea886fcea6e"
@@ -291060,7 +291060,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Theo tác giả, Anthropic sẽ chặn dùng Opus đời tới để nghiên cứu huấn luyện AI; ông đề xuất công khai trọng số",
+      "editorial_headline_vi": "Sau thông báo hạn chế Opus đời tới, tác giả đề xuất công khai trọng số mô hình AI hàng đầu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -291073,45 +291073,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 5.7,
+        "value": 6.45,
         "answers": {
           "what": 7,
           "why": 5,
-          "notable": 4,
-          "meaning": 7
+          "notable": 6,
+          "meaning": 8
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "Đây là thay đổi đối với việc sử dụng phiên bản Opus sắp tới, chưa phải lệnh cấm áp dụng cho mọi mô hình của hãng.",
-            "explanation": "The source says only that the block applies 'starting with the next version of Opus' (p002). It never says the block is not, or not yet, a ban across all Anthropic models. The writer added that limit on scope."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader learns that Anthropic's weight-security assessment is 'unchanged' but not what it says. The heart of the author's argument is missing.",
-            "fix": "Say that Anthropic itself admits it cannot reliably protect its model weights from foreign state actors (p003-p004). Add that the author thinks state actors are almost certainly stealing weights, even before release (p005)."
+            "question": "why",
+            "problem": "The reader does not learn the author's core security argument: Anthropic admits it cannot reliably protect its weights from foreign state actors, and such actors are likely stealing them already, so keeping weights closed protects little.",
+            "fix": "Add that, by Anthropic's own admission, its weights cannot be reliably protected from state actors, and that the author believes they are likely already being stolen and encryption would not stop this (p003, p005, p007)."
           },
           {
-            "question": "why",
-            "problem": "Only one of the author's reasons for public-domain weights appears.",
-            "fix": "Add the copyright-reform reason, that models act as a compression algorithm getting around copyright law (p022). Add the goal of slowing the frontier race by removing the commercial monopolies that feed investors' gold rush (p024)."
+            "question": "notable",
+            "problem": "The sentence saying Anthropic's weight-security assessment 'vẫn không đổi' does not say what that assessment is, so the point is lost.",
+            "fix": "Say the unchanged assessment is that Anthropic cannot reliably protect its weights from foreign state actors (p003, p004)."
           },
           {
             "question": "what",
-            "problem": "The piece's framing is missing: it opposes asking the US government to choose which few companies control AI, a path the author calls Anthropic's fear-based framing.",
-            "fix": "State the author's position against a government-enforced AI oligopoly and the 'opposite direction' proposal (p001, p020-p021)."
+            "problem": "The text leaves out the author's frame: the proposal is the opposite of Anthropic's fear-based approach, which would have the U.S. government choose which handful of companies control AI.",
+            "fix": "Add that the author rejects asking the government to pick a few companies to control AI and proposes the opposite path (p001, p020, p021)."
           },
           {
-            "question": "notable",
-            "problem": "The concrete example of how easy theft is has been dropped.",
-            "fix": "Mention that a frontier model is a folder of files that fits on one USB drive and is copied onto GPU servers in third-party data centres worldwide (p009)."
+            "question": "why",
+            "problem": "The copyright-reform reason is missing.",
+            "fix": "Add that the author argues AI models act as a new compression algorithm that gets around outdated copyright laws, so copyright reform is needed (p022)."
           },
           {
             "question": "meaning",
-            "problem": "The Vietnamese adds an unsupported claim about the block's scope, refers to the author as 'ông' although the source never gives the author's gender, and leaves out the possible compute cap.",
-            "fix": "Drop 'chưa phải lệnh cấm áp dụng cho mọi mô hình'. Refer to 'tác giả' in neutral terms. Add that the author suggests a limit on how much compute any one company may hold (p026)."
+            "problem": "The text leaves out the closing suggestion of a cap on compute.",
+            "fix": "Add that the author suggests there may need to be a limit on how much compute any one company holds (p026)."
           }
         ],
         "writer_boats": [
@@ -291119,8 +291113,246 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e27959e6cc31f6d9ec386720deab14f80add86f642d921b1e6249dccdfe07384",
-        "scored_at": "2026-12-20T03:03:23.828858+00:00"
+        "prose_sha256": "4d3a823e153017cfec3455ca07a27e59811cc5e3f31567ec9df2e42d51c474b0",
+        "scored_at": "2026-12-20T05:06:58.301450+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "589f765735ba06213585",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled",
+      "key_points": [
+        "The IndiaAI Mission selected 12 organisations to build foundation models.",
+        "The scorecard says Sarvam AI was the only Indian model maker with open weights, paying enterprise users, and government and defence contracts at scale.",
+        "The scorecard found little evidence of use beyond pilots and agreements for several other launched models.",
+        "Krutrim shut its assistant and shifted its focus from foundation models to AI cloud."
+      ],
+      "same_event_coverage_ids": [
+        "4f23fde47b98f766081e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Adoption of Indian foundation models in 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "f120617b09586aa48e95",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
+      "key_points": [
+        "Giáo sư toán học Yuan Xiaoming tại Đại học Hong Kong cho rằng phần khó nhất của toán ứng dụng trong thời AI là xác định đúng bài toán, thay vì chỉ giải phương trình.",
+        "Theo Yuan, sau khi bài toán được xác định, máy có thể ngày càng đảm nhận nhiều phần suy luận logic.",
+        "OpenAI công bố 12 bản thảo toán học trong tháng 12, trong đó có bản thảo tuyên bố chứng minh một phiên bản mở rộng của giả thuyết Riemann; bài báo chưa xác nhận chứng minh đó đúng.",
+        "Yuan đặt câu hỏi giá trị của trí tuệ con người sẽ nằm ở đâu nếu máy ngày càng xử lý được phần suy luận sau khi con người xác định bài toán."
+      ],
+      "same_event_coverage_ids": [
+        "70f34d6c3f7ec6326c66"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Yuan Xiaoming on AI and human mathematical work",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Yuan Xiaoming"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Giáo sư Hong Kong đặt câu hỏi về vai trò con người khi AI ngày càng giỏi suy luận toán học",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.05,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "number",
+            "summary_text": "trong tháng 12",
+            "explanation": "The source says only that OpenAI released the manuscripts 'earlier this month' (outlet:p004) and never names the month. 'December' is the writer's own inference."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The writer adds a release month the source does not give.",
+            "fix": "Replace 'trong tháng 12' with 'đầu tháng này' or drop the time reference (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses Yuan's central thesis that human ingenuity is shifting from calculation to abstraction and application.",
+            "fix": "Add that Yuan sees the human role moving from calculation to abstraction and application (outlet:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told why the Riemann claim matters.",
+            "fix": "Add that the Riemann hypothesis is a 167-year-old unsolved problem about the distribution of primes and is widely seen as one of mathematics' greatest mysteries (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "Paragraph 2 presents machines taking over logical reasoning as Yuan's assertion. The source frames it as a conditional premise inside his question.",
+            "fix": "Phrase it as 'nếu máy ngày càng đảm nhận...' inside his question, as in outlet:p005, rather than as a flat claim."
+          },
+          {
+            "question": "why",
+            "problem": "The text never says that Yuan's remark came after, and in response to, the OpenAI release.",
+            "fix": "State that the remark follows OpenAI's release of the 12 manuscripts (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "cea3e7b35dfb697e0e1be0ebd8891a65a37a84c3f35fca6b14717d6fe725fa3b",
+        "scored_at": "2026-12-20T05:03:46.188822+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "645af50809bccd5c030f",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A provider pricing and comparison page promotes access to a model without reporting a substantive release.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4172f88c39faeb291b5f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e02888c435286b8e68bb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "key_points": [
+        "Bản thảo của OpenAI tuyên bố chứng minh rằng với mọi đường cong elliptic trên tập số hữu tỉ Q, hạng của tập nghiệm hữu tỉ bằng bậc triệt tiêu của hàm L tại s=1. Đường cong elliptic là tập nghiệm của phương trình dạng y² = x³ + ax + b.",
+        "Theo phần giới thiệu trên trang bài báo, các nhà toán học đã có kết quả then chốt cho hạng giải tích bằng 0 hoặc 1 từ thập niên 1980, nhưng trường hợp tổng quát còn bỏ ngỏ gần bốn thập niên.",
+        "Hạng đếm số phần tử sinh độc lập có bậc vô hạn trong tập nghiệm hữu tỉ; bản thảo tuyên bố hạng này bằng bậc triệt tiêu của hàm L tại s=1 với mọi đường cong elliptic trên Q. Trang bài báo gắn nhãn “Formalized in Lean” và cho biết bản sửa đổi được nhập vào kho mã chính của OpenAI ngày 19/12/2026 theo giờ Thái Bình Dương, đưa bản thảo từ 893 lên 896 trang.",
+        "Theo phần bối cảnh trên trang bài báo, đẳng thức hạng là đúng phần bài toán mà Andrew Wiles nêu trong tuyên bố chính thức cho một trong bảy Bài toán Thiên niên kỷ trị giá 1 triệu USD của Viện Toán học Clay. Trang này phân biệt phần đó với công thức mạnh hơn về hệ số đầu, được liệt kê riêng như một phần mở rộng."
+      ],
+      "same_event_coverage_ids": [
+        "fd3aee90c2b4e684a222"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI manuscript claiming a proof of the Birch and Swinnerton-Dyer rank conjecture",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Bryan Birch",
+          "Peter Swinnerton-Dyer",
+          "Andrew Wiles"
+        ],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bản thảo của OpenAI tuyên bố chứng minh đẳng thức hạng trong giả thuyết Birch và Swinnerton-Dyer",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.55,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The text says only 'các nhà toán học' had the key results for analytic rank 0 or 1 in the 1980s, so the reader loses who achieved that prior work.",
+            "fix": "Name Benedict Gross, Don Zagier and Victor Kolyvagin as the 1980s contributors (outlet:p014)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text credits the 1980s background to the page's 'phần giới thiệu', but that material sits under the page's 'AI Overview' section (outlet:p007-p014), not in the paper's own introduction.",
+            "fix": "Attribute the background to the page's overview section rather than the paper's introduction (outlet:p007, p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "616ac49b5b7d8a8bf314bf1fcf482c4f7ea8f9f847cc58921ef7ae44c8fb282e",
+        "scored_at": "2026-12-20T05:05:05.895118+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
