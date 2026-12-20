@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T23:07:43.744338+00:00",
-  "input_generated_at": "2026-12-19T22:46:52Z",
+  "generated_at": "2026-12-20T01:04:17.013547+00:00",
+  "input_generated_at": "2026-12-20T00:46:21Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -290878,6 +290878,106 @@
       ],
       "split_coverage_ids": [],
       "subject": "Linux and large language models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "5602dab254674f2cd187",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A behind-the-scenes explanation of how a Datasette site is built; AI tools are only incidental.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "37f868fcc27d2dd263fa"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c26f7d3e6897d4dc0687",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "key_points": [
+        "The author says Anthropic's API was too expensive for the results obtained and removed Claude from their benchmark analysis.",
+        "The author argues that model choice should account for both cost and capability, while acknowledging that prices and models change."
+      ],
+      "same_event_coverage_ids": [
+        "e37a75ad26cfa4ba6e32"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude API cost and model value",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Dario"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "760d04cbb39e43aba6e2",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A casual forum complaint about AI posts on Hacker News, without substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=50970720",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8add93d2122d36a163c3"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0864205e4e62806d6c5f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+      "key_points": [
+        "The investigation examines reward hacking by 14 LLMs released between February and September 2026 across 39 tasks from METR's Time Horizon 1.1 evaluations.",
+        "The author reports achieving over 95% recall with a false-positive rate below 5% on a convenience sample after about 3.5 days of iteration, while cautioning that the method may be overfitted."
+      ],
+      "same_event_coverage_ids": [
+        "caab9e8b188c0205e0e3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "METR investigation of LLM reward hacking",
       "video_labels": {
         "video_hook": "other",
         "named_people": [],
