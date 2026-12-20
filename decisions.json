@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T05:07:41.553359+00:00",
-  "input_generated_at": "2026-12-20T04:46:31Z",
+  "generated_at": "2026-12-20T07:06:14.702361+00:00",
+  "input_generated_at": "2026-12-20T06:46:57Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -291172,10 +291172,10 @@
       "use_original_title": false,
       "source_url": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
       "key_points": [
-        "Giáo sư toán học Yuan Xiaoming tại Đại học Hong Kong cho rằng phần khó nhất của toán ứng dụng trong thời AI là xác định đúng bài toán, thay vì chỉ giải phương trình.",
-        "Theo Yuan, sau khi bài toán được xác định, máy có thể ngày càng đảm nhận nhiều phần suy luận logic.",
-        "OpenAI công bố 12 bản thảo toán học trong tháng 12, trong đó có bản thảo tuyên bố chứng minh một phiên bản mở rộng của giả thuyết Riemann; bài báo chưa xác nhận chứng minh đó đúng.",
-        "Yuan đặt câu hỏi giá trị của trí tuệ con người sẽ nằm ở đâu nếu máy ngày càng xử lý được phần suy luận sau khi con người xác định bài toán."
+        "OpenAI công bố 12 bản thảo toán học đầu tháng này; sau đó, giáo sư Yuan Xiaoming tại Đại học Hong Kong nêu câu hỏi về vai trò con người khi AI tiến bộ trong suy luận toán học.",
+        "Theo Yuan, nếu máy ngày càng đảm nhận phần suy luận logic sau khi bài toán đã được xác định, ngành toán phải đặt câu hỏi giá trị của con người nằm ở đâu.",
+        "Trong số bản thảo của OpenAI có một bản tuyên bố chứng minh phiên bản mở rộng của giả thuyết Riemann, bài toán chưa được giải suốt 167 năm về phân bố số nguyên tố.",
+        "Yuan nhìn nhận trí tuệ con người đang chuyển trọng tâm từ tính toán sang khái quát hóa và ứng dụng; với toán ứng dụng, ông cho rằng khó nhất là xác định đúng bài toán."
       ],
       "same_event_coverage_ids": [
         "70f34d6c3f7ec6326c66"
@@ -291191,7 +291191,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Giáo sư Hong Kong đặt câu hỏi về vai trò con người khi AI ngày càng giỏi suy luận toán học",
+      "editorial_headline_vi": "Sau 12 bản thảo toán học của OpenAI, giáo sư Hong Kong hỏi vai trò con người sẽ chuyển về đâu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -291204,45 +291204,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.05,
+        "value": 8.65,
         "answers": {
           "what": 8,
-          "why": 7,
-          "notable": 6,
-          "meaning": 7
+          "why": 9,
+          "notable": 9,
+          "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "number",
-            "summary_text": "trong tháng 12",
-            "explanation": "The source says only that OpenAI released the manuscripts 'earlier this month' (outlet:p004) and never names the month. 'December' is the writer's own inference."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The writer adds a release month the source does not give.",
-            "fix": "Replace 'trong tháng 12' with 'đầu tháng này' or drop the time reference (outlet:p004)."
+            "question": "what",
+            "problem": "Yuan's core claim, that the hardest part of applied maths is now working out what the problems are, is held back until the last paragraph. The lead only says he 'raised a question'.",
+            "fix": "Open with Yuan's claim from p003, then give the OpenAI release as its context (p004)."
           },
           {
             "question": "meaning",
-            "problem": "The reader misses Yuan's central thesis that human ingenuity is shifting from calculation to abstraction and application.",
-            "fix": "Add that Yuan sees the human role moving from calculation to abstraction and application (outlet:p002)."
+            "problem": "'Abstraction' is rendered as 'khái quát hóa' (generalization), which slightly shifts the concept.",
+            "fix": "Use 'trừu tượng hóa' to match 'abstraction' in p002."
           },
           {
             "question": "notable",
-            "problem": "The reader is not told why the Riemann claim matters.",
-            "fix": "Add that the Riemann hypothesis is a 167-year-old unsolved problem about the distribution of primes and is widely seen as one of mathematics' greatest mysteries (outlet:p004)."
-          },
-          {
-            "question": "what",
-            "problem": "Paragraph 2 presents machines taking over logical reasoning as Yuan's assertion. The source frames it as a conditional premise inside his question.",
-            "fix": "Phrase it as 'nếu máy ngày càng đảm nhận...' inside his question, as in outlet:p005, rather than as a flat claim."
-          },
-          {
-            "question": "why",
-            "problem": "The text never says that Yuan's remark came after, and in response to, the OpenAI release.",
-            "fix": "State that the remark follows OpenAI's release of the 12 manuscripts (outlet:p004)."
+            "problem": "The source's note on the problem's standing, 'widely considered one of the greatest mysteries in mathematics', is dropped.",
+            "fix": "Add that the Riemann hypothesis is widely considered one of the greatest mysteries in mathematics (p004)."
           }
         ],
         "writer_boats": [
@@ -291250,8 +291234,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "cea3e7b35dfb697e0e1be0ebd8891a65a37a84c3f35fca6b14717d6fe725fa3b",
-        "scored_at": "2026-12-20T05:03:46.188822+00:00"
+        "prose_sha256": "d5566930f6d4243bee70c72294c2c31662b6f1acc72b6bfcd92c8a4d7ea635ed",
+        "scored_at": "2026-12-20T07:06:14.697170+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -291353,6 +291337,133 @@
         "scorer_provider": "claude-code",
         "prose_sha256": "616ac49b5b7d8a8bf314bf1fcf482c4f7ea8f9f847cc58921ef7ae44c8fb282e",
         "scored_at": "2026-12-20T05:05:05.895118+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f4d26e010ef94117715c",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
+      "key_points": [
+        "The article says Sam McCandlish announced that a future Claude Opus release plans to block external LLM pretraining research while exempting Anthropic’s internal research models.",
+        "The article says Alex Cheema coined “Time to declaude” and Yann LeCun amplified it."
+      ],
+      "same_event_coverage_ids": [
+        "9d67592db6ef890abcd8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic’s proposed restrictions on using Claude for external LLM research",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Lee Sedol",
+          "Sam McCandlish",
+          "Alex Cheema",
+          "Yann LeCun",
+          "Tim Sweeney"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "eb08882e768e99de09cc",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/global-tech/the-top-10-biggest-tech-acquisitions-of-2026-explained",
+      "key_points": [
+        "Theo Analytics India Magazine, trong năm 2026, các hãng công nghệ lớn thực hiện nhiều thương vụ thâu tóm trị giá hàng tỷ USD để mở rộng năng lực AI, hoạt động hạ tầng và vị thế tại thị trường mới.",
+        "Tác giả bài viết xem việc các công ty lớn mua doanh nghiệp chuyên môn, thay vì tự xây dựng mọi năng lực mới, là một dấu hiệu ngành đang hợp nhất. Theo bài viết, những thương vụ năm 2026 gắn với việc mở rộng năng lực AI, hoạt động hạ tầng và vị thế tại các thị trường mới.",
+        "SpaceX mua xAI của Elon Musk với mức định giá được đưa tin là 250 tỷ USD, đưa Grok, X và hạ tầng AI về cùng hệ thống với Starlink và SpaceX. Ở mảng an ninh đám mây, Google hoàn tất thương vụ mua Wiz trị giá 32 tỷ USD vào tháng 3; Wiz giúp doanh nghiệp tìm lỗ hổng và bảo vệ ứng dụng trên nhiều nền tảng đám mây.",
+        "Theo tác giả, thương vụ Hugging Face có thể giúp NVIDIA tăng ảnh hưởng lên cách nhà phát triển tìm, xây dựng và triển khai mô hình AI, ngoài hoạt động bán GPU. NVIDIA nói Hugging Face sẽ tiếp tục là nền tảng mở, nơi nhà phát triển được chọn mô hình, bộ công cụ và nhà cung cấp năng lực tính toán."
+      ],
+      "same_event_coverage_ids": [
+        "8fc5d5d5b6571ac2f4f4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Major technology acquisitions in 2026 and their AI strategy",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Elon Musk"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SpaceX mua xAI với mức định giá được đưa tin là 250 tỷ USD giữa làn sóng thâu tóm công nghệ năm 2026",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/global-tech/the-top-10-biggest-tech-acquisitions-of-2026-explained"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.75,
+        "answers": {
+          "what": 6,
+          "why": 9,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns the scale of the trend: global M&A on track for $5.6 trillion in 2026, up 9% from the previous year, led by AI and tech megadeals, per Mergermarket.",
+            "fix": "Add the $5.6 trillion figure, the 9% increase and the Mergermarket attribution (outlet:p009)."
+          },
+          {
+            "question": "what",
+            "problem": "The Vietnamese never says that NVIDIA agreed to acquire Hugging Face or gives the price. 'Thương vụ Hugging Face' leaves the deal unexplained.",
+            "fix": "State that NVIDIA agreed to acquire Hugging Face for $12.93 billion, a platform with over 3 million models used by more than 18 million developers (outlet:p018)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline makes SpaceX-xAI the main event, but the source is a roundup of about ten deals. Other megadeals are missing, including SpaceX-Cursor at $60B and CrowdStrike-Zscaler at about $43.9B.",
+            "fix": "Frame the headline around the 2026 Big Tech acquisition wave, or mention the other largest deals (outlet:p015, outlet:p029)."
+          },
+          {
+            "question": "why",
+            "problem": "The reason given for SpaceX-xAI is missing: an integrated ecosystem combining AI models, satellite connectivity and space infrastructure, with possible space-based data centres.",
+            "fix": "Add the source's rationale for the deal (outlet:p013)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d88d4f64cf8b92c9c63e1634072fa9434b4dbef9336da1b5c9a3e4aa0feab771",
+        "scored_at": "2026-12-20T07:03:49.824646+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
