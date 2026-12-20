@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T15:04:49.009872+00:00",
-  "input_generated_at": "2026-12-20T14:47:04Z",
+  "generated_at": "2026-12-20T17:03:49.289760+00:00",
+  "input_generated_at": "2026-12-20T16:47:03Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -291639,10 +291639,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "key_points": [
-        "OpenAI tuyên bố đã tìm ra lời giải cho giả thuyết Birch và Swinnerton-Dyer, một trong bảy bài toán Thiên niên kỷ, theo bài đăng của nhà khoa học Dan Roberts. Giả thuyết tồn tại khoảng 60 năm và liên quan đến nghiệm của các phương trình mô tả đường cong elliptic.",
-        "Bản thảo dài 900 trang ghi công một mô hình nội bộ chưa được nêu tên của OpenAI và có chứng minh viết bằng Lean, ngôn ngữ lập trình cho phép kiểm tra kết quả mà không cần theo từng bước lập luận toán học. Lời giải OpenAI công bố hiện chưa được kiểm chứng độc lập.",
-        "Bản thảo 900 trang có chứng minh viết bằng Lean, cho phép kiểm tra kết quả mà không cần theo dõi lập luận toán học; The Verge cho biết lời giải này vẫn chưa được kiểm chứng độc lập.",
-        "Viện Clay chưa công nhận lời giải mới; quy định của viện yêu cầu lời giải được công bố, trải qua ít nhất hai năm xem xét và được cộng đồng toán học toàn cầu chấp nhận rộng rãi trước khi xét giải thưởng. Chủ tịch viện Martin Bridson từng nói chưa rõ người dùng AI để giải toán có đủ điều kiện nhận giải hay không."
+        "OpenAI tuyên bố đã tìm ra lời giải cho giả thuyết Birch và Swinnerton-Dyer, một trong bảy bài toán Thiên niên kỷ, qua bài đăng của nhà khoa học Dan Roberts. Bài toán tồn tại khoảng 60 năm, liên quan đến nghiệm của các phương trình mô tả đường cong elliptic; lời giải OpenAI công bố chưa được kiểm chứng độc lập.",
+        "Bản thảo dài 900 trang ghi công một mô hình nội bộ chưa nêu tên của OpenAI và có chứng minh viết bằng Lean, ngôn ngữ cho phép kiểm tra kết quả mà không cần theo dõi toàn bộ lập luận toán học.",
+        "Theo The Verge, nếu được xác nhận, đây có thể là bài toán Thiên niên kỷ thứ ba được tuyên bố giải với sự hỗ trợ của AI trong vài tháng: OpenAI từng đưa ra lời giải cho bài toán Navier-Stokes vào tháng 9, còn nhà toán học Levent Alpöge của Anthropic tuyên bố giải giả thuyết Riemann với Claude vào tháng 11. The Verge nhận xét thông báo lần này khá lặng lẽ, không kèm thông cáo báo chí hay bài giải thích chi tiết.",
+        "Viện Clay chưa công nhận lời giải mới; theo quy định của viện, lời giải phải được công bố và trải qua ít nhất hai năm xem xét trước khi được xét giải thưởng 1 triệu USD cho mỗi bài toán."
       ],
       "same_event_coverage_ids": [
         "1cdbb388c45b8ee556e6"
@@ -291658,7 +291658,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI tuyên bố giải được giả thuyết Birch và Swinnerton-Dyer, nhưng lời giải chưa được kiểm chứng độc lập",
+      "editorial_headline_vi": "OpenAI tuyên bố giải thêm một bài toán Thiên niên kỷ, nhưng lời giải chưa được kiểm chứng độc lập",
       "summary_sources": [
         {
           "id": "outlet",
@@ -291669,46 +291669,7 @@
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": {
-        "version": "cham-4-cau-1",
-        "value": 8.3,
-        "answers": {
-          "what": 9,
-          "why": 10,
-          "notable": 7,
-          "meaning": 7
-        },
-        "hard_errors": [],
-        "findings": [
-          {
-            "question": "notable",
-            "problem": "The reader does not learn that this would be the third Millennium problem claimed with AI help in a few months, which is the source's main framing.",
-            "fix": "Add that OpenAI claimed Navier-Stokes in September and Anthropic's Levent Alpöge claimed the Riemann hypothesis with Claude in November (outlet:p003, outlet:p007)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Paragraph 3 repeats paragraph 2 (900 pages, Lean, not verified) and takes room that missing points need.",
-            "fix": "Replace the duplicate paragraph with the context from outlet:p007/p008, for example that mathematicians say the earlier results appear to hold up."
-          },
-          {
-            "question": "meaning",
-            "problem": "The prize stakes are missing.",
-            "fix": "State that the Clay Institute offers a $1 million bounty for each problem (outlet:p006), and that only the Poincaré conjecture has been officially solved so far (outlet:p009)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader misses the source's point about how the result was announced.",
-            "fix": "Mention that the announcement was muted, with no press release or detailed write-up, which reflects an emerging norm among AI labs amid criticism of AI research 'slop' (outlet:p010, outlet:p011)."
-          }
-        ],
-        "writer_boats": [
-          "codex"
-        ],
-        "scorer_boat": "claude",
-        "scorer_provider": "claude-code",
-        "prose_sha256": "9436cd47762e0d94e7a4ab9c45658999a14c051b670b1c946c95e7f9d8b53b83",
-        "scored_at": "2026-12-20T13:04:04.444899+00:00"
-      },
+      "score": null,
       "writer_models": [
         "gpt-6-sol"
       ]
@@ -291841,6 +291802,61 @@
         "f564942f67697602af68"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "9fbc684402e294246fcf",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "key_points": [
+        "Theo TechCrunch, nhà đầu tư Martin Casado đang thực hiện hai dự án AI cá nhân: một trò chơi với các nhân vật tiếp tục sinh hoạt khi người chơi vắng mặt, và một ngôi nhà thông minh do Grokbot điều hành. Casado cho biết ông đã giao Grokbot ngân sách 20.000 USD để mua thiết bị cho ngôi nhà.",
+        "Theo TechCrunch, Casado làm trò chơi để thử khả năng AI duy trì hoạt động liên tục, bên cạnh mục đích giải trí. Với ngôi nhà, Casado muốn Grokbot, một AI agent (chương trình tự thực hiện nhiệm vụ), tự mua thiết bị và điều khiển mọi thứ; ông vẫn phải tự lắp những món đồ nó đặt.",
+        "Khi Grokbot không xác định được mình đã bật đèn hay chưa, nó đặt mua một camera và chỉ Casado chỗ lắp. Casado kể rằng AI có thể điều chỉnh đèn, nhạc, TV và nhiệt độ trong phòng làm việc, nhưng hệ thống vẫn thường lỗi: TV trong phòng ngủ từng tự bật.",
+        "Theo Casado, các công cụ AI tuy mạnh vẫn cần nhiều công sức của con người: trò chơi mới hoạt động phần nào, còn hệ thống trong nhà thường trục trặc."
+      ],
+      "same_event_coverage_ids": [
+        "0572304d8b9f60d8470c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Martin Casado’s views on AI agents and AI projects",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Martin Casado"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Martin Casado giao Grokbot ngân sách 20.000 USD để thử vận hành nhà thông minh, nhưng hệ thống vẫn hay lỗi",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": null,
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
