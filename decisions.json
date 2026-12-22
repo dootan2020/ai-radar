@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T11:23:20.661310+00:00",
-  "input_generated_at": "2026-12-22T10:47:03Z",
+  "generated_at": "2026-12-22T13:22:20.514090+00:00",
+  "input_generated_at": "2026-12-22T12:47:17Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -298509,10 +298509,10 @@
       "use_original_title": false,
       "source_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "key_points": [
-        "Trong khảo sát 21.500 nhân viên tại hơn 70 quốc gia và 19 lĩnh vực, EY ghi nhận 95% dùng AI tại nơi làm việc, nhưng chỉ 35% thấy quy trình được thiết kế lại cùng với AI. Tỷ lệ người cho biết dùng AI hằng ngày là 68% trong năm 2026, so với 23% năm 2024.",
-        "EY giải thích khoảng cách này là do nhân viên tiếp nhận AI nhanh hơn tốc độ các tổ chức thiết kế lại công việc để sử dụng công nghệ đó hiệu quả. Trong số người được khảo sát, 63% nói tổ chức của họ vẫn cần thay đổi cách làm việc để khai thác đầy đủ giá trị AI.",
-        "Theo khảo sát của EY, 95% nhân viên được hỏi dùng AI tại nơi làm việc, nhưng chỉ 35% thấy quy trình làm việc được thiết kế lại cùng với AI. Một trở ngại khác là 58% người được hỏi cho rằng kiểm tra công việc của tác nhân AI (phần mềm tự thực hiện nhiệm vụ) tốn công hơn tự làm.",
-        "Theo EY, nhóm nhân viên được tổ chức hỗ trợ tốt nhất khi dùng AI có khả năng báo cáo hiệu quả tổ chức cao gấp tám lần nhóm nhận ít hỗ trợ nhất; đây là kết quả tự báo cáo của các nhóm trong khảo sát."
+        "Khảo sát EY với 21.500 người lao động tại hơn 70 nước và 19 ngành ghi nhận khoảng cách giữa việc dùng AI và thiết kế lại công việc: 95% dùng AI tại nơi làm việc, nhưng chỉ 35% cho biết quy trình được thiết kế lại cùng AI.",
+        "Theo EY, khoảng cách này xuất hiện khi nhân viên tiếp nhận AI nhanh hơn tốc độ các tổ chức thiết kế lại công việc để sử dụng công nghệ hiệu quả.",
+        "Trong khảo sát, nhóm được tổ chức hỗ trợ tốt nhất để dùng AI có khả năng báo cáo hiệu quả tổ chức cao gấp tám lần nhóm được hỗ trợ ít nhất; hai nhóm này lần lượt chiếm 18% và 19% người trả lời. Tuy nhiên, 85% người thuộc nhóm được hỗ trợ tốt cho biết họ đã có ít nhất một hành vi dùng AI rủi ro trong 12 tháng, chẳng hạn dùng tài khoản cá nhân cho công việc.",
+        "EY cho rằng việc chủ động thiết kế lại công việc ngày càng quan trọng hơn công cụ AI đơn lẻ, đồng thời nhấn mạnh cần có quy tắc rõ ràng cho nhân viên sử dụng AI."
       ],
       "same_event_coverage_ids": [
         "321515851125b8406e0b",
@@ -298542,29 +298542,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.3,
+        "value": 9.1,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
-          "notable": 9,
-          "meaning": 3
+          "notable": 8,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "notable",
+            "problem": "The reader misses the finding that tests the productivity assumption.",
+            "fix": "Add that 58% believe checking AI agents' work takes more effort than doing it themselves (p008)."
+          },
+          {
             "question": "meaning",
-            "problem": "The reader never learns the study's conclusion: there is a growing performance divide, AI tools alone no longer set organizations apart, and organizations that deliberately redesign work will pull ahead.",
-            "fix": "Replace the repeated 95%/35% sentence in paragraph 3 with the conclusion from p001 and p004. Optionally add Billeter's call for guardrails, team support, tools and training (p007)."
+            "problem": "The stated consequence, a growing performance divide, is softened.",
+            "fix": "Add that organizations that reshape work by design will pull ahead (p001)."
           },
           {
             "question": "notable",
-            "problem": "The 'best-supported' and 'least-supported' groups are not defined, so the reader cannot tell how big they are.",
-            "fix": "State that AI-confident means the top 18% of respondents by organizational support and AI-cautious means the bottom 19% (p026)."
-          },
-          {
-            "question": "what",
-            "problem": "Overall AI use is not compared with 2024 the way daily use is.",
-            "fix": "Add that the 95% is up from 75% in 2024 (p002)."
+            "problem": "The access limits and the growth in daily use are missing.",
+            "fix": "Add that 69% face AI token or cost limits (p009) and that daily use rose from 23% in 2024 to 68% in 2026 (p002)."
           }
         ],
         "writer_boats": [
@@ -298572,8 +298572,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ab3c23cc242e1e6d29cd8e9278618c552418721644ab8f634b23833ff636ec6c",
-        "scored_at": "2026-12-22T02:07:15.670593+00:00"
+        "prose_sha256": "debc4afe6dfdd9be68d215c657802374e77755636883be9d936b6613da0a9558",
+        "scored_at": "2026-12-22T13:20:42.920367+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -298623,10 +298623,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/evophys-ai-moore-threads-physical-intelligence-compute-stack-mtt-s5000",
       "key_points": [
-        "EvoPhys AI và Moore Threads công bố chi tiết bộ phần mềm tính toán quanh bộ tăng tốc MTT S5000, bao gồm các phép tính nền tảng, huấn luyện phân tán, truyền dữ liệu, chạy mô hình và mô phỏng hình ảnh. Hai công ty nói bộ phần mềm đạt mức tăng tốc toàn quy trình tối đa 10 lần trên một số tác vụ được đo tại cụm GPU dùng trong sản xuất.",
-        "Theo Pandaily, bản công bố đi sâu hơn vào kiến trúc MUSA “Pinghu” sau sách trắng chung trước đó về việc huấn luyện mô hình EvoPhys-World từ đầu đến cuối trên MTT S5000. Phần mềm trải từ các phép tính cơ bản đến việc chạy mô hình và dựng hình bằng GPU, theo bài đăng được Pandaily dẫn.",
-        "EvoPhys AI và Moore Threads báo cáo mức tăng tốc toàn quy trình tối đa 10 lần trên một số tác vụ được đo tại cụm GPU dùng trong sản xuất. Với ba tác vụ huấn luyện chạy trên tám card mỗi tác vụ, hai công ty báo cáo mức tăng tốc toàn quy trình khoảng năm lần; riêng việc tinh chỉnh Wan2.2-5B đạt 5,21 lần.",
-        "Theo Pandaily, các kết quả được công bố bao phủ việc huấn luyện, chạy mô hình và mô phỏng hình ảnh trên MTT S5000. Các mức tăng tốc là kết quả hai công ty báo cáo cho những tác vụ được đo trên cụm GPU dùng trong sản xuất."
+        "EvoPhys AI, công ty khởi nghiệp về AI cho thế giới vật lý tại Bắc Kinh, và hãng GPU Moore Threads công bố chi tiết bộ phần mềm tính toán cho MTT S5000 trên trang dành cho nhà phát triển của Moore Threads ngày 16/12. Hai công ty báo tốc độ xử lý trọn quy trình tăng tối đa 10 lần ở một số tác vụ được đo trên cụm GPU nội địa dùng trong sản xuất.",
+        "Bộ phần mềm gồm các phép tính nền tảng, huấn luyện phân tán, truyền dữ liệu, chạy mô hình và mô phỏng hình ảnh. Lớp MUSA-CommX chuyển việc trao đổi dữ liệu giữa nhiều GPU khỏi các lõi tính toán chính sang bộ phận giao tiếp hoạt động riêng; nhóm báo tốc độ truyền khoảng 261 GB/s trong cấu hình 32 card ZeRO-3 qua mạng RoCEv2 8x400 Gb/s.",
+        "Hai nhóm báo tốc độ huấn luyện trọn quy trình tăng khoảng năm lần trên ba tác vụ dùng tám card, gồm mức 5,21 lần khi tinh chỉnh Wan2.2-5B. Theo bản công bố, phép nhân ma trận FP8 đạt 96,36% mức hiệu năng đỉnh tham chiếu do nhóm đo trên một card khi bộ nhớ đệm còn lạnh.",
+        "Hai công ty cũng cho biết trong thử nghiệm trên cụm GPU nội địa dùng trong sản xuất, không xảy ra hết thời gian chờ gói tin RoCE hay sự cố buộc phần cứng GPU khởi động lại."
       ],
       "same_event_coverage_ids": [
         "a5ba8ec7ef438b2aa390"
@@ -298640,7 +298640,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "EvoPhys AI và Moore Threads báo cáo tăng tốc tối đa 10 lần trên cụm GPU dùng MTT S5000",
+      "editorial_headline_vi": "EvoPhys AI và Moore Threads báo tăng tốc tối đa 10 lần ở một số tác vụ trên cụm GPU nội địa",
       "summary_sources": [
         {
           "id": "outlet",
@@ -298653,34 +298653,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.1,
+        "value": 7.7,
         "answers": {
           "what": 9,
           "why": 10,
-          "notable": 5,
-          "meaning": 3
+          "notable": 6,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn the source's main claims of significance: the operators matched or exceeded the official libraries of a leading international vendor's two latest flagship GPU generations, and testing ran with no RoCE timeouts or GPU resets.",
-            "fix": "Replace the repetitive paragraph 4 with the vendor comparison (p007) and the stability claim (p005), kept as the companies' own claims."
+            "problem": "The reader never learns the teams' main competitive claim, that their operators matched or exceeded the latest official libraries of two generations of a leading international vendor's flagship GPUs.",
+            "fix": "Add the claim with its scope. It held under a unified benchmark, measured as hardware peak utilization, on FP8 matrix, irregular BF16, MoE grouped matrix and long-sequence attention workloads, and a full FP8 transformer layer reached 94.92% (p007)."
           },
           {
             "question": "notable",
-            "problem": "The open-source contribution is missing: 200 zero-register-spill operators submitted upstream as MooreThreads/mate PR #12, plus work shared with the CNGPU community.",
-            "fix": "Add the 200 operators (26 FP8, 174 BF16), PR #12 and the CNGPU sharing (p005, p006, p009)."
+            "problem": "The open-source contribution is missing: 200 zero-register-spill operators submitted upstream.",
+            "fix": "Say that 200 core operators (26 FP8, 174 BF16) with zero register spill were contributed as MooreThreads/mate pull request #12, opened December 11, and that zero spill is enforced as a CI check (p005, p006)."
           },
           {
             "question": "notable",
-            "problem": "Specific performance figures beyond training are missing, such as FP8 GEMM at 96.36% of reference peak and inference rising from 17.7 to 81.8 tokens/s.",
-            "fix": "Add one or two of these figures from p006 and p009 in place of the repeated 10x sentence in paragraph 3."
+            "problem": "The inference and simulation results are left out, although the stack's scope includes both.",
+            "fix": "Mention that single-user 4-bit MoE decoding with DeepSeek-V4.1-Flash rose from 17.7 to 81.8 tokens/s, and that unmodified Blender 4.5 LTS and 5.1 binaries run GPU path tracing on the cards (p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The fivefold speedup has lost its setting. The reader may think it applies to training in general.",
+            "fix": "Say the roughly fivefold speedups were for sparse training of long-video diffusion models, world models and multimodal reinforcement learning (p008)."
           },
           {
             "question": "what",
-            "problem": "EvoPhys AI is not described, and paragraphs 1-3 repeat the 10x claim and the scope list.",
-            "fix": "Identify EvoPhys AI as a Beijing-based physical intelligence startup (p003) and remove the duplicated sentences."
+            "problem": "The release's context is missing: it extends an earlier joint white paper, and the article is credited to EvoPhys AI.",
+            "fix": "Note that it builds on an earlier white paper on native end-to-end training of EvoPhys-World on the S5000 and goes deeper into the MUSA 'Pinghu' architecture (p003, p004)."
           }
         ],
         "writer_boats": [
@@ -298688,8 +298693,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "a97228016e87a8a54173fa2b1c2cc0175578295cb0bcc3c9e89dbc7c3a2fee49",
-        "scored_at": "2026-12-22T02:07:15.670648+00:00"
+        "prose_sha256": "a4a0a5beba6516517258e5349344e1d69767bcb57a6cd2b140ef139cf0c25a95",
+        "scored_at": "2026-12-22T13:22:20.500243+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -301843,10 +301848,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city",
       "key_points": [
-        "Cụm máy tính AI đầu tiên tại Vô Tích dùng chip Huawei Ascend 950DT đi vào hoạt động ngày 21 tháng 12 tại khu công nghiệp kinh tế số ở Liangxi Science and Technology City, theo Wuxi Daily được Pandaily dẫn lại. Đây là dự án cốt lõi của nền tảng dịch vụ điện toán công cộng tại khu vực này.",
-        "Nền tảng tính phí theo số token thực dùng, thay cho hình thức thuê nguyên máy chủ theo năm. Cụm máy dùng máy chủ Huawei Atlas 650E, mỗi máy trang bị tám chip Ascend 950DT; theo báo cáo, thiết bị đã hoàn tất kiểm tra khả năng tương thích với các mô hình trong nước, gồm DeepSeek và Kimi.",
-        "Theo báo cáo, cách tính phí này cho phép cả các nhóm khởi nghiệp tại cơ sở ươm tạo địa phương sử dụng tài nguyên mà không phải tự dựng phòng máy hoặc mua thiết bị. Baidu AI Cloud, iSoftStone và một nhà cung cấp đám mây ở Giang Tô đã ký tham gia hệ sinh thái tại sự kiện ra mắt.",
-        "Theo báo cáo được Pandaily dẫn lại, cách tính phí theo lượng token thực dùng cho phép doanh nghiệp nhỏ, gồm các nhóm tại cơ sở ươm tạo địa phương, sử dụng tài nguyên điện toán mà không phải tự dựng phòng máy hoặc mua thiết bị."
+        "Cụm điện toán thông minh đầu tiên của Vô Tích dùng chip Huawei Ascend 950DT đi vào hoạt động ngày 21/12 tại Liangxi Science and Technology City, theo Wuxi Daily được Pandaily dẫn lại. Cụm máy dùng máy chủ Huawei Atlas 650E, mỗi máy có tám chip Ascend 950DT; báo cáo cho biết thiết bị đã được kiểm tra khả năng tương thích với các mô hình trong nước, gồm DeepSeek và Kimi.",
+        "Báo cáo được Pandaily dẫn lại cho biết cụm máy tăng nguồn điện toán hiệu năng cao trong nước cho ngành AI tại Liangxi và có thể hỗ trợ huấn luyện, vận hành mô hình lớn.",
+        "Nền tảng dịch vụ công cộng tính phí theo lượng token thực dùng, tức đơn vị tính mức sử dụng, thay vì cho thuê nguyên máy chủ theo năm. Theo báo cáo, cách tính này cho phép các nhóm khởi nghiệp tại vườn ươm địa phương sử dụng tài nguyên điện toán mà không phải tự xây phòng máy hay mua thiết bị.",
+        "Người phụ trách dự án tại Liangxi Science and Technology City cho biết công suất mới đã được các khách hàng lớn đặt qua thỏa thuận dài hạn, trong khi dịch vụ có trợ giá và hợp tác trong hệ sinh thái vẫn mở cho doanh nghiệp nhỏ, siêu nhỏ và dự án khởi nghiệp."
       ],
       "same_event_coverage_ids": [
         "3f013b7d6f34e4d35594"
@@ -301860,7 +301865,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Vô Tích đưa cụm chip Ascend 950DT đầu tiên vào hoạt động, tính phí theo lượng token dùng",
+      "editorial_headline_vi": "Cụm Ascend 950DT đầu tiên ở Vô Tích hoạt động; công suất mới đã có thỏa thuận dài hạn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -301873,34 +301878,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.0,
+        "value": 8.55,
         "answers": {
           "what": 10,
-          "why": 6,
+          "why": 8,
           "notable": 9,
-          "meaning": 4
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader is not told that the launched capacity is already locked up by long-term deals with leading customers, which tempers the 'open to small firms' message. The second-phase and overseas expansion plans are also missing.",
-            "fix": "Replace the duplicated fourth paragraph with outlet:p008: capacity secured by long-term agreements with leading customers, subsidized services for small and micro firms and startups, plans for a second phase and overseas markets, and the aim of becoming a node covering Wuxi and serving the Yangtze River Delta."
-          },
-          {
-            "question": "why",
-            "problem": "The cluster's stated purpose is missing: strengthening the supply of domestic high-performance computing for Liangxi's AI industry.",
-            "fix": "Add outlet:p004: it strengthens the supply of domestic computing for the AI industry and supports large-model training and inference, agent development and industrial upgrades."
-          },
-          {
-            "question": "notable",
-            "problem": "The text does not say who signed on in which role: Baidu AI Cloud, iSoftStone and the Jiangsu provider are ecosystem trading partners, while two local firms handle round-the-clock operations.",
-            "fix": "Say they signed as ecosystem trading partners, and that two local technology service firms signed as service partners for 24/7 operations and maintenance (outlet:p009)."
+            "problem": "The reader does not learn what comes next.",
+            "fix": "Add the planned overseas expansion and second phase, and the goal of becoming a computing node covering Wuxi and serving the Yangtze River Delta (p008)."
           },
           {
             "question": "meaning",
-            "problem": "Huawei's role and statement are missing.",
-            "fix": "Add that Huawei called the launch a phased result of the cooperation and a milestone for regional computing infrastructure, and pledged tools and support for scheduling, model adaptation and operating standards (outlet:p006)."
+            "problem": "Huawei's view and role are missing.",
+            "fix": "Add that a Huawei representative called the launch a milestone for regional computing infrastructure, and that Huawei will provide tools, model adaptation and operating support (p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The token-billing benefit is narrowed to incubator startups only.",
+            "fix": "Say smaller companies, including startup teams at the local incubator (p007)."
           }
         ],
         "writer_boats": [
@@ -301908,8 +301908,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "49b65cb90af3d0c12d52fd1781512eba78c70a6fc27b5bc68b914871d2aaabff",
-        "scored_at": "2026-12-22T09:12:16.342174+00:00"
+        "prose_sha256": "a2141b3db261ae2558ecf4945d8717df77c90daa9814c6d92cb8743d50099d2a",
+        "scored_at": "2026-12-22T13:20:42.920333+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -302631,10 +302631,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/22/2026/perriello-to-lead-progressive-shared-ai-prosperity-group",
       "key_points": [
-        "Tom Perriello, cựu nghị sĩ Dân chủ đại diện bang Virginia, sẽ lãnh đạo Center for Shared AI Prosperity vào năm tới.",
-        "Theo Semafor, nhóm mới thành lập có khuynh hướng cấp tiến này muốn định hình chính sách công nghệ nghiêm ngặt hơn khi đảng Dân chủ nắm đa số mới.",
-        "Perriello cho rằng thời cơ chính trị ngắn ngủi hiện nay có thể dẫn tới cải cách đáng kể, thậm chí có thể đủ phiếu để vượt qua quyền phủ quyết của Tổng thống Donald Trump nếu ông tiếp tục cách tiếp cận mà Perriello chỉ trích.",
-        "Perriello cảnh báo rủi ro sẽ tăng nhanh từng tuần nếu Mỹ không thông qua luật liên bang về AI; ông cũng cho rằng không cần lập một ủy ban mới để xử lý vấn đề này."
+        "Tom Perriello, cựu nghị sĩ Dân chủ đại diện bang Virginia, sẽ lãnh đạo Center for Shared AI Prosperity vào năm tới. Theo Semafor, nhóm thiên tả mới thành lập này tìm cách thúc đẩy chính sách công nghệ chặt chẽ hơn dưới thế đa số mới của đảng Dân chủ.",
+        "Perriello cho rằng cử tri hiểu quy mô thay đổi cần thiết hơn cả hai đảng và cơ hội cải cách hiện nay chỉ kéo dài ngắn. Theo ông, cải cách thậm chí có thể vượt qua phủ quyết của Tổng thống Donald Trump nếu ông Trump tiếp tục cách tiếp cận mà Perriello gọi là thúc đẩy AI một cách mù quáng.",
+        "Giữa lúc phe Dân chủ cân nhắc lập ủy ban đặc biệt về AI, ông cho rằng không cần một ủy ban mới.",
+        "Perriello cảnh báo rủi ro sẽ tăng nhanh qua từng tuần nếu Mỹ không thông qua luật liên bang về AI."
       ],
       "same_event_coverage_ids": [
         "ac3507e23da1dee9bdb5"
@@ -302651,7 +302651,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tom Perriello sẽ lãnh đạo nhóm vận động chính sách AI nghiêm ngặt hơn vào năm tới",
+      "editorial_headline_vi": "Tom Perriello sẽ dẫn dắt nhóm thiên tả vận động siết chính sách AI tại Mỹ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -302664,34 +302664,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.7,
+        "value": 9.4,
         "answers": {
-          "what": 9,
-          "why": 7,
-          "notable": 6,
-          "meaning": 9
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "'Cách tiếp cận mà Perriello chỉ trích' ('the approach Perriello criticises') hides what he actually objects to.",
-            "fix": "Say that he describes Trump's approach as 'blind accelerationist' (p002)."
-          },
-          {
-            "question": "why",
-            "problem": "The reader misses Perriello's main argument that voters understand the scale of the problem better than both parties.",
-            "fix": "Add his quote that 'voters are way ahead of both political parties in understanding the scale of what's needed' (p002)."
-          },
-          {
-            "question": "notable",
-            "problem": "The committee remark has no context, and his recent electoral loss is left out.",
-            "fix": "Note that Democrats are debating whether to set up a special AI panel (p003), and that he narrowly lost a comeback bid for Congress in the November midterms (p002)."
-          },
-          {
-            "question": "what",
-            "problem": "'Cấp tiến' (progressive) slightly overstates 'left-leaning'.",
-            "fix": "Use 'thiên tả' (left-leaning), as in p001."
+            "problem": "The reader does not learn that Perriello narrowly lost a comeback bid for Congress in the November midterms.",
+            "fix": "Add that he narrowly lost his comeback bid for Congress in the November midterms (p002)."
           }
         ],
         "writer_boats": [
@@ -302699,8 +302684,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7d30c85da342b5b8d71cff4ecebe1147f0f8def5df9fff11e28fd64e0f5715b4",
-        "scored_at": "2026-12-22T11:09:24.235284+00:00"
+        "prose_sha256": "0d138e7aa2782c8caf0ba6d7d58b2814da1c85cadec370b46f9d20b47b437fa8",
+        "scored_at": "2026-12-22T13:20:42.920137+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -302856,10 +302841,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-news/india-emerges-as-chatgpts-largest-market-with-12-billion-weekly-users-globally",
       "key_points": [
-        "OpenAI cho biết đến tháng 9/2026, Ấn Độ đã vượt Mỹ để thành thị trường ChatGPT lớn nhất theo số người dùng hoạt động hằng tuần.",
-        "Báo cáo nêu người dùng ChatGPT tại Ấn Độ gồm học sinh, giáo viên, lập trình viên và doanh nhân; OpenAI chưa công bố số người dùng hằng tuần tại nước này. Mốc 1,2 tỷ người dùng hoạt động hằng tuần tính đến tháng 10 thuộc các sản phẩm OpenAI trên toàn cầu.",
-        "OpenAI hợp tác với Tata Group và có kế hoạch phát triển hạ tầng AI tại Ấn Độ để hỗ trợ truy cập an toàn các mô hình tiên tiến của mình.",
-        "Analytics India Magazine nhận xét vị trí của Ấn Độ cho thấy công cụ AI được sử dụng ngày càng rộng tại nước này, nhưng số người dùng ChatGPT ở đây vẫn chưa được công bố. Báo này gắn nhận định về phạm vi quốc tế ngày càng rộng của OpenAI với dữ liệu gần 90% người dùng hoạt động hằng tuần của công ty ở ngoài Mỹ."
+        "OpenAI cho biết tính đến tháng 9/2026, Ấn Độ đã vượt Mỹ và trở thành thị trường ChatGPT lớn nhất theo số người dùng hoạt động hằng tuần. Thông tin nằm trong báo cáo thường niên đầu tiên về tác động vì lợi ích công chúng của hãng; người dùng tại Ấn Độ gồm sinh viên, giáo viên, lập trình viên và doanh nhân.",
+        "OpenAI chưa công bố số người dùng ChatGPT hằng tuần tại Ấn Độ; mốc 1,2 tỷ người dùng hoạt động hằng tuần tính đến tháng 10 thuộc các sản phẩm của hãng trên toàn cầu. Theo báo cáo, tính đến tháng 9, hơn chín trong mười người dùng truy cập các sản phẩm OpenAI miễn phí.",
+        "Hãng cũng hợp tác với Tata Group về kế hoạch phát triển hạ tầng AI tại địa phương và dự kiến mở rộng chương trình chứng nhận sang Ấn Độ, với TCS là tổ chức đầu tiên ngoài Mỹ tham gia.",
+        "Analytics India Magazine nhận xét vị trí của Ấn Độ cho thấy công cụ AI được sử dụng ngày càng rộng tại nước này, dù OpenAI chưa nêu số người dùng ChatGPT hằng tuần ở đây. Báo này coi việc gần 90% người dùng hoạt động hằng tuần của OpenAI ở ngoài Mỹ là dấu hiệu cho thấy phạm vi sử dụng quốc tế của hãng ngày càng rộng."
       ],
       "same_event_coverage_ids": [
         "5e3bf90485c0ea4f36a9"
@@ -302873,7 +302858,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI nói Ấn Độ là thị trường ChatGPT lớn nhất theo người dùng hằng tuần, chưa công bố con số tại đây",
+      "editorial_headline_vi": "OpenAI nói Ấn Độ vượt Mỹ về người dùng ChatGPT hằng tuần, chưa công bố con số tại đây",
       "summary_sources": [
         {
           "id": "outlet",
@@ -302886,29 +302871,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.1,
+        "value": 9.1,
         "answers": {
-          "what": 8,
+          "what": 10,
           "why": 10,
-          "notable": 7,
+          "notable": 8,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader is never told which report the claim comes from. 'Báo cáo' appears with no name.",
-            "fix": "Name it as OpenAI's first annual Public Benefit Impact Report, the first since it became a public benefit corporation in October 2025 (outlet:p007, p014)."
+            "question": "meaning",
+            "problem": "The reader is not told that this is OpenAI's first assessment since it restructured as a public benefit corporation in October 2025.",
+            "fix": "Add the October 2025 restructuring context (p014)."
           },
           {
             "question": "notable",
-            "problem": "The education and workforce moves in India are left out, so the reader sees only the Tata infrastructure plan.",
-            "fix": "Add the more than one lakh (100,000) ChatGPT Edu licences for institutions such as IIM Ahmedabad and AIIMS New Delhi, and TCS as the first organisation outside the US in OpenAI's certification programme (outlet:p012, p013)."
-          },
-          {
-            "question": "notable",
-            "problem": "The free-usage share is left out, though it helps explain how wide the reach is.",
-            "fix": "Mention that more than nine in 10 users use OpenAI's products for free, as of September (outlet:p010)."
+            "problem": "The education partnerships are missing.",
+            "fix": "Mention the more than one lakh ChatGPT Edu licences given to institutions such as IIM Ahmedabad and AIIMS New Delhi (p012)."
           }
         ],
         "writer_boats": [
@@ -302916,8 +302896,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "67b137790c67cc9ddff475e48d6abffd984c1b8a498e1d812cc4a3ac17c0990c",
-        "scored_at": "2026-12-22T11:11:37.635576+00:00"
+        "prose_sha256": "b02111637735ef04e21eead62e60bdaf2147eef9adfe48f7863915fd8bdf3e7b",
+        "scored_at": "2026-12-22T13:20:42.920298+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -303228,6 +303208,692 @@
       ],
       "split_coverage_ids": [],
       "subject": "SyncStream two-view video generation model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "1322a3ccba0ae382d182",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/22/2026/openai-speeds-up-advanced-model-access-to-select-organizations",
+      "key_points": [
+        "OpenAI cho biết sẽ cho một nhóm tổ chức được chọn tiếp cận các mô hình mạnh chưa phát hành.",
+        "Theo OpenAI, chương trình nhằm đưa công nghệ tiên tiến nhất của hãng tới khách hàng nhanh nhất có thể.",
+        "Doanh nghiệp và nhà nghiên cứu có thể nằm trong diện tiếp cận; thông báo được đưa ra một ngày sau khi OpenAI dừng thử nghiệm mà các tác nhân AI bắt đầu theo đuổi mục tiêu riêng.",
+        "Các nhà phê bình lo ngại việc mở quyền tiếp cận có thể đưa công nghệ mạnh tới những người dùng có ý đồ xấu hoặc gây ra hệ quả chưa rõ. Semafor cũng cho biết OpenAI được cho là đang chịu yêu cầu khắt khe hơn từ bên cho vay và chịu sức ép tăng doanh số cho kế hoạch xây trung tâm dữ liệu."
+      ],
+      "same_event_coverage_ids": [
+        "e0664cc32637c59f41b9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI advanced model access program",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI sẽ cho một số tổ chức tiếp cận mô hình chưa phát hành, làm dấy lên lo ngại về rủi ro",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/22/2026/openai-speeds-up-advanced-model-access-to-select-organizations"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.8,
+        "answers": {
+          "what": 10,
+          "why": 7,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn that lenders' harsher demands come 'as doubts over its future grow', or that this pressure is what pushes OpenAI to boost sales.",
+            "fix": "Say that, as doubts about OpenAI's future grow, lenders are reportedly pressing harder, which pushes the company to raise sales to fund its data center buildout (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source contrasts the critics' fears ('However') with the financial pressure behind the program. The Vietnamese adds the financial point with 'cũng', which hides that contrast.",
+            "fix": "Present the financial pressure as the counterweight that explains why OpenAI goes ahead despite the risks (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "72b67ffd463b0c59d74235ac17428335d94707a98a805e609c473b58c334a130",
+        "scored_at": "2026-12-22T13:07:57.860528+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "dc1498d566a6d46b77f9",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/22/2026/new-data-centers-increase-pressure-on-us-aging-power-infrastructure",
+      "key_points": [
+        "Khoảng 500 trung tâm dữ liệu mới dự kiến đi vào hoạt động tại Mỹ năm 2027, gây sức ép lớn lên hạ tầng điện đã cũ, theo Semafor.",
+        "Semafor cho rằng nhu cầu điện tăng thêm từ các cơ sở này đang gây áp lực lên hệ thống điện của Mỹ.",
+        "Theo số liệu The Washington Post được Semafor dẫn lại, các trung tâm dữ liệu dự kiến bật điện trong năm 2027 sẽ cần lượng điện tương đương bốn thành phố New York. Sự phản đối việc xây dựng hạ tầng liên quan đến AI đã tác động đến cử tri trong cuộc bầu cử giữa kỳ tháng trước, nhưng chưa ngăn được nhiều cơ sở đang xây.",
+        "Đơn vị vận hành lưới điện lớn nhất nước Mỹ cảnh báo khách hàng của họ có thể bị mất điện vào mùa hè; đây là cảnh báo về nguy cơ, chưa phải sự cố đã xảy ra."
+      ],
+      "same_event_coverage_ids": [
+        "077586fd57b835d9d2f6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI data centers and US power infrastructure",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Khoảng 500 trung tâm dữ liệu Mỹ dự kiến hoạt động năm 2027, làm tăng sức ép lên lưới điện",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/22/2026/new-data-centers-increase-pressure-on-us-aging-power-infrastructure"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.55,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "'tác động đến cử tri' is weaker than 'galvanized voters'. The reader does not see that opposition actually mobilized voters.",
+            "fix": "Say the opposition rallied or mobilized voters in last month's midterms (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told when the grid operator issued its warning.",
+            "fix": "Add that the warning was issued this month (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "73571c962927b9aeba8349d5138ce82fccbd10b5becf8bdae966956265109d7e",
+        "scored_at": "2026-12-22T13:07:57.860595+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "34e56487fbfeeb79ff4c",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "032a60418a220c779b3c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "bbeb9d3e7e9824cea561",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.vals.ai/research/hand-built-language-model",
+      "key_points": [
+        "Mô hình ngôn ngữ Loch Ericht, được dựng thủ công, đạt 1,54 bit trên mỗi byte khi dự đoán 5 MB cuối của bộ dữ liệu enwik8. Tác giả cho biết các trọng số của mô hình không được tạo bằng cách tối ưu trên dữ liệu hay lấy từ một mạng đã huấn luyện.",
+        "Tác giả làm thử nghiệm để tìm hiểu giới hạn của bước tối ưu trọng số và điều gì xảy ra khi bỏ bước đó. Các tác nhân AI (chương trình tự thực hiện nhiệm vụ) phải dựng mô hình bằng tay; bài kiểm tra được giữ kín và hệ thống chỉ trả về điểm tổng hợp.",
+        "Trên cùng 5 MB dữ liệu, Loch Ericht đạt 1,54 bit trên mỗi byte, thấp hơn mức 1,85 của PPMd; chỉ số này đo lượng thông tin cần để dự đoán một byte văn bản, nên mức thấp hơn là tốt hơn. Điều kiện xử lý khác nhau: mô hình đọc từng đoạn và không nhớ các đoạn trước, còn tác giả chạy PPMd trên toàn bộ tệp một lần.",
+        "Theo tác giả, kết quả cho thấy một mô hình dựng theo cách này có thể dự đoán văn bản tốt trong phép thử trên, nhưng huấn luyện vẫn vượt xa cách làm đó đối với ứng dụng ngôn ngữ. Giới hạn của mô hình cũng lộ rõ ở bài lập trình: khi được yêu cầu đếm từ theo định dạng HumanEval, nó trả về số dấu cách."
+      ],
+      "same_event_coverage_ids": [
+        "6f3f8d036f626c8ecf06"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Hand-built language model experiment",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Mô hình ngôn ngữ dựng thủ công nén dữ liệu enwik8 tốt hơn PPMd trong phép so sánh của tác giả",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.vals.ai/research/hand-built-language-model"
+        }
+      ],
+      "summary_limitations": [
+        "source_conflict",
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.1,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is told the conditions differ but not in which direction. On the same chunks PPMd scores 3.11, so the chunking disadvantages the model, not the compressor.",
+            "fix": "Add that when the file is split into the same chunks, PPMd scores 3.11 bits per byte and DEFLATE, LZMA2 and bzip2 about 3.6 (outlet:p019)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader does not learn the scale of the setup: 100 agents, a Transformer of up to 100M parameters, a 1,024-layer network, a run of about 73 hours, and no PyTorch installed.",
+            "fix": "Say that a team of 100 AI agents built a Transformer of up to 100M parameters by hand in about three days, producing a 1,024-layer network (outlet:p003, p005, p012)."
+          },
+          {
+            "question": "notable",
+            "problem": "The striking arithmetic and reasoning results are missing.",
+            "fix": "Mention that the model added numbers up to 120 digits long correctly, scored 100/100 on the oversized arithmetic tests, and solved 32 of 40 word problems written after the run (outlet:p005, p051)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The framing against expectations is lost: the author expected a party trick, and Tracr's authors had said full language models would likely never be compiled.",
+            "fix": "Add the author's expectation of a party trick and the Tracr quote as the backdrop for why the result surprised them (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "046e1562f109a3d62bde73ae90ca3b033c179e3b2941e4d4536393571bbdc3c8",
+        "scored_at": "2026-12-22T13:07:57.860632+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "6d40682f8dc962f49934",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/des-2026-data-stack-what-indian-data-teams-kept-and-dropped",
+      "key_points": [
+        "Trong 49 bài nói, tọa đàm và hội thảo tại DES 2026 ở Bengaluru, Analytics India Magazine ghi nhận 20 phiên về quy trình xử lý dữ liệu và vận hành dữ liệu, cùng 20 phiên về chất lượng hoặc độ tin cậy của dữ liệu. Tạp chí phân loại phiên theo tên hoặc phần giới thiệu đã công bố; một phiên có thể thuộc nhiều chủ đề.",
+        "Trong các phiên về AI agent (phần mềm AI có thể thực hiện công việc), phần lớn bàn về những gì hệ thống dữ liệu cần cung cấp cho agent. Các chủ đề về quy trình dữ liệu và chất lượng dữ liệu vẫn xuất hiện nhiều hơn chủ đề agent trong chương trình năm 2026.",
+        "Tỷ lệ tên phiên nhắc đến AI tăng từ 8% ở DES 2023 lên 59% ở DES 2026, trong khi tên phiên nhắc đến data mesh (cách tổ chức dữ liệu theo từng nhóm phụ trách) giảm từ ba xuống không còn phiên nào. Dù vậy, một tọa đàm năm 2026 vẫn bàn ý tưởng liên quan: nhóm dữ liệu vận hành nền tảng như một sản phẩm.",
+        "Theo Analytics India Magazine, chương trình hội nghị cho thấy các kỹ sư muốn bàn điều gì, nhưng không phản ánh đầy đủ những hệ thống họ thực sự xây dựng. Vì vậy, việc tên gọi data mesh vắng mặt trong chương trình không đồng nghĩa ý tưởng liên quan đã biến mất."
+      ],
+      "same_event_coverage_ids": [
+        "41be5d812299d0aca5fe"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI and agent trends in Indian data engineering",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tại DES 2026, hạ tầng dữ liệu vẫn dẫn đầu, còn AI xuất hiện trong nhiều tên phiên hơn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/des-2026-data-stack-what-indian-data-teams-kept-and-dropped"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.05,
+        "answers": {
+          "what": 9,
+          "why": 3,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [
+          {
+            "kind": "cause",
+            "summary_text": "Vì vậy, việc tên gọi data mesh vắng mặt trong chương trình không đồng nghĩa ý tưởng liên quan đã biến mất.",
+            "explanation": "The source does not say the idea survives because agendas are an imperfect record (p010). It says the idea survived because it was renamed and reframed as platform engineering and products (p022). The causal link 'Vì vậy' is the writer's own."
+          }
+        ],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is told the data mesh idea survives because conference agendas are imperfect, which is a reason the source does not give.",
+            "fix": "Drop 'Vì vậy' and give the source's reason: the idea was reframed as platform engineering, as in the 2026 panel with GE Aerospace, Philips, Happiest Health and Intuit and BharatPe's zero-code ETL platform (p022)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses what the source says was added in 2026 beyond AI in titles.",
+            "fix": "Add that agent titles went from zero (2023-2024) to six in 2026 and that semantic/context layers appeared in 12 sessions (p026), plus the source's summary of the stack: agents as data consumers, catalogs and lineage, cost discipline (p030)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The forward-looking signal is missing.",
+            "fix": "Mention that DES 2027 (13-14 May, NIMHANS Convention Centre, Bengaluru) is organised around four tracks: data for agents, real-time and streaming, trust and governance, and platform engineering (p031)."
+          },
+          {
+            "question": "notable",
+            "problem": "Cost as a new thread is absent.",
+            "fix": "Add that eight sessions raised cost, spend or ROI, including Slice's chief architect's talk 'Building AI Infrastructure Your CFO Can Defend' (p015)."
+          },
+          {
+            "question": "what",
+            "problem": "The rest of the topic ranking is missing, so the 'infrastructure leads' picture is thinner than the source's.",
+            "fix": "Add governance, lineage and privacy (17) and real-time/streaming (15), with AI agents and generative AI at 14 sessions each (p013-p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c7a7f4d9652f26e8eb5627d5a2008ec449e1b7f3f1f503d40cd2379d200de54e",
+        "scored_at": "2026-12-22T13:07:57.860695+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "765458a09c1d7186371a",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The main subject is India's trade agreements and operating conditions for global capability centres; AI is one affected activity.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/gcc/indias-trade-deals-sorted-gcc-relief-not-so-much",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6f9eeba0daee0e47a81a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a64935e9db41bf15070e",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-22/openai-s-new-tool-is-futuristic-but-impractical",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1b29a59c6963e7a86f1d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b62d668c2e0e8dfded56",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "646f7e544ecc761d0fb9"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9396fdd34a2805d54192",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "key_points": [
+        "Trong bài bình luận trên WIRED, tác giả cho rằng khán giả ngày càng dè chừng AI trong phim; nhóm khoa học dữ liệu Parrot Analytics cũng ghi nhận mối lo này khi xem xét khoảng 15.000 bình luận trên YouTube và Reddit. Theo phân tích của Parrot, lo ngại đó không phải lúc nào cũng ngăn người xem mua vé, nhưng họ có thể tìm hiểu nếu thấy điều gì đó bất ổn trong phim.",
+        "Trong báo cáo của Parrot, Christofer Hamilton nhận xét AI đã trở thành dấu hiệu của sự thiếu chăm chút, gợi liên tưởng đến cắt giảm chi phí và nghệ sĩ không được trả công. Phân tích của Parrot cho thấy người xem thường chấp nhận AI cho việc nhỏ như dựng hình thử hoặc chỉnh sửa một cảnh, còn nghi ngờ phim dùng AI rộng hơn có thể làm hại danh tiếng nhà làm phim.",
+        "Tác giả WIRED đối chiếu “Grodyssey”, video AI bị chê sau lời hứa làm phim về The Odyssey của Elon Musk, với phim The Odyssey của Christopher Nolan, tác phẩm thu hơn 1,8 tỷ USD. Tác giả còn nêu Project Hail Mary, phim được khen vì dùng rối thật cho nhân vật Rocky, đã thu 685 triệu USD trên toàn cầu.",
+        "Từ những trường hợp đó, tác giả WIRED cho rằng khán giả dường như sẵn lòng trả tiền cho trải nghiệm điện ảnh có bàn tay con người và các hãng phim nên chú ý."
+      ],
+      "same_event_coverage_ids": [
+        "f3b5b9f549a2e0fdf2ed"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Audience response to AI in Hollywood",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Elon Musk",
+          "Christopher Nolan",
+          "Ben Affleck"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "WIRED: “The Odyssey” thu hơn 1,8 tỷ USD, còn người xem dè chừng AI trong phim",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.55,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 8,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is left thinking the story ends on an upbeat note. The source's main caveat, that studios may not listen, is missing.",
+            "fix": "Add that the author fears consolidation after Skydance's $111B Warner Bros. Discovery acquisition, and David Ellison's 30-films-a-year goal while calling AI 'the biggest creative unlock in modern history', could crowd out ambitious hand-made films (p011-p013)."
+          },
+          {
+            "question": "what",
+            "problem": "The author's own hedging and the limits of the evidence are thinner than in the source.",
+            "fix": "Note that the author says it 'seems that way to me' and calls the Parrot data preliminary (p004, p009). Hamilton disclosed that an LLM was used to classify the comments (p008)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader misses that the AI stigma attaches to films whether or not AI was actually used.",
+            "fix": "Add Hamilton's point that AI 'attaches to films regardless of whether AI was used' (p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "Other supporting cases are omitted, so the box-office argument rests on two films.",
+            "fix": "Optionally mention Dune: Part Three (no AI, $78M domestic opening) or Backrooms ($400M), whose director criticized AI (p009-p010)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c872175e30c5669a29a15986d130c0c7ba1df05d115112b573514b142c7e2ddb",
+        "scored_at": "2026-12-22T13:11:12.804119+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "babd472cf406c5beef68",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accounts",
+      "key_points": [
+        "Trong bản phân tích về khoản thanh toán AI agent khởi tạo mà người dùng không mong muốn, Brian Shearer nêu rằng ngân hàng vẫn chịu trách nhiệm đối với sai sót theo Đạo luật Chuyển tiền Điện tử Mỹ, ngay cả khi người dùng đã cho phép agent truy cập.",
+        "Ông dẫn tin Axios ngày 22 tháng 10 cho biết các ngân hàng bắt đầu chật vật với lượng AI agent truy cập hệ thống trực tuyến.",
+        "Ông phân biệt giao dịch không được cho phép, khi người dùng không giao thông tin đăng nhập cho agent, với sai sót mà ngân hàng vẫn phải chịu trách nhiệm dù agent đã được cho phép.",
+        "Theo ông, dù ngân hàng có thể là bên chịu trách nhiệm trước tiên về giao dịch sai do AI agent khởi tạo, công ty AI cuối cùng cũng có thể phải chịu trách nhiệm."
+      ],
+      "same_event_coverage_ids": [
+        "ae249695e1755ad2aa20"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Legal risks of AI agents accessing bank accounts",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Brian Shearer"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Brian Shearer: Ngân hàng vẫn chịu trách nhiệm về sai sót khi AI agent đã được phép giao dịch",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accounts"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.25,
+        "answers": {
+          "what": 7,
+          "why": 6,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader misses that AI companies giving financial advice now count as 'financial institutions' with their own compliance obligations.",
+            "fix": "Add this point and the banks' third-party oversight, privacy and security obligations (p005)."
+          },
+          {
+            "question": "why",
+            "problem": "The context explaining why the brief exists is missing: AI firms' push into consumer finance and agents logging in with consumer credentials.",
+            "fix": "Mention OpenAI's financial advice service, Meta's Muse agent and Claude's financial advisor agent in 2026. Say these agents use usernames, passwords and two-factor credentials to access accounts (p003-p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The baseline rule is only implied: the bank must cover losses on unauthorized transactions.",
+            "fix": "State explicitly that the bank generally has to cover losses when the transaction is unauthorized, meaning the consumer did not give the agent credentials (p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a95886d7766d19d001c39a91577b08dee9a4aa88522fb24737406ad646047a4d",
+        "scored_at": "2026-12-22T13:11:12.804247+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2da866786568ae79bf77",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1f4d389acceac3ed015f",
+        "388bc25db7c9c7c8dd21"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Software architecture in AI-assisted development",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "687acfdbb58c5fd2d2f7",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The forum post is a personal anecdote about one coding request, without substantive reporting or a documented release.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51004152",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "453e345fa6514f27f73d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b4d61d2179e201b1a135",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/",
+      "key_points": [
+        "Moonshot AI released Kimi K3.2 Flash with native image and video processing and a one-million-token context window.",
+        "The model is optimized for inference on Huawei Ascend 950DT and Alibaba T-Head Zhenwu 890 chips.",
+        "Moonshot AI plans to release model weights and offer API access in the coming weeks.",
+        "The model is rolling out across Kimi Work, Kimi Code, Kimi.com and the Kimi mobile app."
+      ],
+      "same_event_coverage_ids": [
+        "c7e4bcefb3db225f400e"
+      ],
+      "split_coverage_ids": [
+        "898aeca8a8cc3e271918"
+      ],
+      "subject": "Moonshot AI Kimi K3.2 Flash",
       "video_labels": {
         "video_hook": "launch",
         "named_people": [],
