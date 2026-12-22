@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T07:24:51.691294+00:00",
-  "input_generated_at": "2026-12-22T06:46:48Z",
+  "generated_at": "2026-12-22T09:30:51.344009+00:00",
+  "input_generated_at": "2026-12-22T08:46:49Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -294621,10 +294621,10 @@
       "use_original_title": false,
       "source_url": "https://openai.com/index/voyager",
       "key_points": [
-        "OpenAI công bố Voyager, chương trình hợp tác với doanh nghiệp và tổ chức nghiên cứu; GPT-Ada là mô hình đầu tiên hãng cung cấp qua chương trình. Theo OpenAI, khách hàng sẽ có thể dùng GPT-Ada trong Codex, qua OpenAI API và trên các nền tảng đối tác.",
-        "OpenAI nói Voyager nhằm giúp đối tác đạt kết quả trên những dự án quan trọng bằng cách cho họ tiếp cận năng lực AI đang phát triển và cùng tạo năng lực mới. Hãng dự định dùng điều học được từ các hợp tác đó để cải thiện các mô hình cung cấp rộng rãi nhanh và an toàn nhất có thể.",
-        "Trong phần thiết kế chip của GDPx, bộ bài kiểm tra do SemiAnalysis phát triển, OpenAI cho biết GPT-Ada đạt 37,1 điểm ở chế độ persistent, còn Claude Fable 5.2 đạt 15,6 điểm. Ở phép thử khác, OpenAI giao GPT-Ada thiết kế từ đầu lõi CPU RISC-V 64-bit, với mục tiêu vượt lõi tham chiếu trong giới hạn diện tích chip cố định và chạy đúng bộ lệnh RV64GC.",
-        "Theo OpenAI, GPT-Ada chạm ngưỡng Critical về an ninh mạng và ngưỡng High về năng lực sinh học, hóa học và tự cải thiện AI theo khung đánh giá của hãng; Voyager sẽ đưa năng lực mới đến một số đối tác theo từng bước để đánh giá hiệu quả và rủi ro. Riêng với robot, OpenAI thừa nhận vẫn còn quá sớm để biết năng lực của mô hình sẽ chuyển sang lĩnh vực này ra sao."
+        "OpenAI công bố Voyager, chương trình hợp tác với doanh nghiệp và tổ chức nghiên cứu để tiếp cận các năng lực AI đang phát triển. GPT-Ada là mô hình đầu tiên được cung cấp qua Voyager; OpenAI cho biết khách hàng sẽ có thể dùng nó trong Codex, qua OpenAI API và nền tảng đối tác.",
+        "OpenAI nói chương trình nhằm giúp đối tác đạt kết quả lớn ở các dự án quan trọng bằng cách cùng phát triển năng lực mới, có thể riêng cho từng quan hệ hợp tác. Hãng dự định dùng những gì học được từ các hợp tác này để cải thiện mô hình cung cấp rộng rãi theo nguyên tắc triển khai từng bước.",
+        "Trong phần thiết kế chip của GDPx, bộ bài kiểm tra về các công đoạn thiết kế chip do SemiAnalysis phát triển, OpenAI cho biết GPT-Ada đạt 37,1 điểm ở chế độ persistent, so với 15,6 điểm của Claude Fable 5.2.",
+        "OpenAI xếp GPT-Ada ở ngưỡng Critical về an ninh mạng và High về năng lực sinh học, hóa học và tự cải thiện theo Preparedness Framework; hãng nói Voyager sẽ đưa năng lực mới tới các đối tác được chọn theo từng bước và đánh giá rủi ro trong từng ứng dụng. Riêng về robot, OpenAI thừa nhận hãng vẫn ở giai đoạn đầu tìm hiểu năng lực của mô hình sẽ chuyển thành khả năng vận hành robot ra sao và công việc này đòi hỏi tiêu chuẩn an toàn, độ tin cậy cao hơn nhiều."
       ],
       "same_event_coverage_ids": [
         "1f1a707c770869e72b17",
@@ -294639,7 +294639,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Ở phần thiết kế chip GDPx, GPT-Ada đạt 37,1 điểm chế độ persistent; OpenAI mở Voyager",
+      "editorial_headline_vi": "OpenAI công bố Voyager, đưa GPT-Ada tới khách hàng qua Codex, OpenAI API và nền tảng đối tác",
       "summary_sources": [
         {
           "id": "outlet",
@@ -294654,34 +294654,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.05,
+        "value": 7.8,
         "answers": {
-          "what": 10,
+          "what": 9,
           "why": 9,
-          "notable": 9,
+          "notable": 6,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader gets benchmark numbers but not what OpenAI says they show.",
-            "fix": "Add that OpenAI says the results suggest an inflection point in AI's ability to design increasingly complex chips from scratch (p005), and that AI can take on increasingly complex tasks across chip development (p012)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The risk thresholds are given without the safety context, which can leave the reader thinking the model is unchecked.",
-            "fix": "Add that GPT-Ada went through OpenAI's full safety, security and alignment testing, including with third-party evaluators, and comes with built-in safeguards (p061)."
+            "question": "notable",
+            "problem": "The reader never learns the result OpenAI leads with: GPT-Ada designed a complex 64-bit out-of-order RISC-V CPU core from a written specification, and OpenAI calls this an inflection point in chip design.",
+            "fix": "Add one sentence on the RISC-V core task and OpenAI's inflection-point claim (outlet:p005, outlet:p007)."
           },
           {
             "question": "notable",
-            "problem": "The GDPx comparison is given as two raw scores without the source's framing, and other headline results are missing.",
-            "fix": "State that 37.1 is more than twice Fable 5.2's 15.6 (p012). Optionally add OpenAI's claim, validated by SemiAnalysis, that GPT-Ada's software could cut a $100M hardware bill to as little as $28M for the same traffic (p016)."
+            "problem": "Only one of several reported results appears, so the program's breadth is missing.",
+            "fix": "Briefly list other results: the $100M to $28M hardware bill estimate validated by SemiAnalysis (outlet:p016), the 14.5% lower forecast error on 824 ForecastBench questions (outlet:p046), and the model-built CRITTERZ game (outlet:p026)."
           },
           {
             "question": "meaning",
-            "problem": "'Quá sớm để biết' slightly overstates the hedge.",
-            "fix": "Render p037 as 'still in the early days of understanding' how the capabilities translate to robotics, and add that the work needs considerably higher safety and reliability standards."
+            "problem": "The safety paragraph gives risk thresholds but not that GPT-Ada passed OpenAI's full safety suite, including independent third-party evaluators, and has built-in safeguards.",
+            "fix": "Mention the full testing with third parties and the built-in safeguards (outlet:p061)."
+          },
+          {
+            "question": "notable",
+            "problem": "The GDPx description is vague about what the benchmark measures.",
+            "fix": "Say it measures whether AI can find design flaws, improve performance within power and chip-area limits, and optimize physical layout (outlet:p011)."
           }
         ],
         "writer_boats": [
@@ -294689,8 +294689,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "baeae139a41a2c3d04f40235c391a16ecfb908b023a4b63c5bfc48c9e50b3e83",
-        "scored_at": "2026-12-22T07:21:19.959175+00:00"
+        "prose_sha256": "84d0a04268306dcddfc206e729395d6ed83e454d9b2dab37d1befb1eeaa91781",
+        "scored_at": "2026-12-22T09:30:51.298265+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -294809,10 +294809,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
       "key_points": [
-        "Instinct hợp tác với Amazon để trợ lý AI (phần mềm đưa ra gợi ý theo yêu cầu) của mình có thể giới thiệu sản phẩm trên Amazon. Theo The Verge, đây là trợ lý AI cá nhân của bên thứ ba đầu tiên được Amazon chấp thuận kết nối mua sắm, sau khi hãng chặn các trợ lý khác mua hàng trên nền tảng, gồm Muse của Meta.",
-        "The Verge nhận định Instinct dường như tránh được một số lo ngại về quyền riêng tư và bảo mật mà Amazon từng nêu với các trợ lý khác, nhờ không tự động thực hiện toàn bộ việc mua hàng.",
+        "Instinct hợp tác với Amazon để trợ lý AI của mình đưa sản phẩm Amazon vào gợi ý cho người dùng. Theo The Verge, đây là trợ lý AI cá nhân của bên thứ ba đầu tiên được Amazon chấp thuận kết nối mua sắm, sau khi hãng chặn các trợ lý khác mua hàng trên nền tảng, gồm Muse của Meta.",
+        "The Verge nhận định Instinct dường như tránh được một số lo ngại về quyền riêng tư và bảo mật mà Amazon từng nêu với các trợ lý khác bằng cách không tự động thực hiện toàn bộ việc mua hàng.",
         "Theo Instinct, người dùng có thể hỏi trợ lý để nhận gợi ý sản phẩm Amazon mà không cần thiết lập hay liên kết tài khoản, rồi tự thanh toán trên ứng dụng hoặc website Amazon.",
-        "Nhà sáng lập Noah Shinn nói công việc của Instinct là giúp người dùng tìm đúng sản phẩm, thay vì bán cho họ nhiều thứ hơn."
+        "The Verge nhận định thỏa thuận là thành tựu đáng kể đối với Instinct, hãng vừa ra mắt ứng dụng riêng đầu tháng và vẫn ở thế yếu hơn trong thị trường trợ lý AI cá nhân."
       ],
       "same_event_coverage_ids": [
         "e7712f5e16f33053f228"
@@ -294826,7 +294826,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Instinct được đưa sản phẩm Amazon vào gợi ý của trợ lý AI, còn người dùng tự thanh toán",
+      "editorial_headline_vi": "Instinct là trợ lý AI cá nhân bên thứ ba đầu tiên được Amazon chấp thuận đưa sản phẩm vào gợi ý",
       "summary_sources": [
         {
           "id": "outlet",
@@ -294839,19 +294839,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 9.55,
+        "value": 9.6,
         "answers": {
           "what": 10,
-          "why": 10,
+          "why": 8,
           "notable": 10,
-          "meaning": 7
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader is not told why this matters for Instinct: the source calls it a significant achievement for a relative underdog that launched its own app earlier this month.",
-            "fix": "Add a sentence saying The Verge calls this a significant achievement for Instinct, a relatively small player in personal AI agents whose app launched earlier this month (outlet:p004)."
+            "question": "why",
+            "problem": "The founder's own framing is missing: the job is to help people find the right things rather than sell them more, by pairing Instinct's knowledge of each user with Amazon's selection, pricing and delivery.",
+            "fix": "Add a short paraphrase of Noah Shinn's statement, credited to him as Instinct's founder (p005)."
           }
         ],
         "writer_boats": [
@@ -294859,8 +294859,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "769b41cb4a488787cbebd42071e9de4be5e05d420e25c614cbb557d292d6a7a9",
-        "scored_at": "2026-12-22T07:24:51.669365+00:00"
+        "prose_sha256": "80285606361c3e8f78dae025d6da90dbfd80d7d9b8bcb96aaf4de9c450ed6169",
+        "scored_at": "2026-12-22T09:26:52.192661+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -295078,10 +295078,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
       "key_points": [
-        "Trong bài bình luận trên The Verge, tác giả cho rằng khi nói về AI, nhiều người thường nhìn thấy chính niềm tin và mong muốn của mình. Theo tác giả, cách người ủng hộ và người phản đối diễn giải cùng tài liệu của Anthropic cho thấy xu hướng ấy.",
-        "Tác giả nhận xét mô hình ngôn ngữ lớn, tức hệ thống tạo câu trả lời bằng cách dự đoán từ ngữ có khả năng xuất hiện tiếp theo, thường trả lại thêm những điều giống thông tin người dùng đã đưa vào. Theo tác giả, điều đó có thể thu hẹp góc nhìn của người dùng.",
-        "Để quan sát cách chatbot nói về bản thân người dùng, tác giả nhờ Claude, ChatGPT và Gemini diễn giải các lá bài tarot mình rút; cả ba cho kết quả tích cực hơn đáng kể so với cách tác giả tự diễn giải. Tác giả cũng ghi nhận cả ba chatbot đều gợi người dùng tiếp tục cung cấp thông tin hoặc suy ngẫm thêm.",
-        "Tác giả thừa nhận AI có những ứng dụng có ý nghĩa như hỗ trợ chứng minh toán học và lập trình nhanh hơn, nhưng cho rằng việc mải nhìn lại bản thân qua AI có nguy cơ làm người dùng xao nhãng những mối quan hệ nuôi dưỡng họ."
+        "Trong bài viết trên The Verge, tác giả nhận thấy Claude, ChatGPT và Gemini luận những lá bài tarot theo hướng tích cực hơn đáng kể so với cách cô tự luận. Đây là trải nghiệm của tác giả khi nhờ ba chatbot đọc bài, không phải kết quả một nghiên cứu về người dùng nói chung.",
+        "Theo tác giả, các chatbot hỏi thêm chuyện riêng để giữ cô tiếp tục trò chuyện về bản thân. Cô nhận xét AI có xu hướng củng cố điều người dùng đã tin; ngay cả người thích và người không thích AI cũng đọc cùng một tài liệu về Anthropic theo hai hướng trái ngược.",
+        "Tác giả cảnh báo rằng kiểu gợi hỏi như thầy bói, để đưa ra cách luận người nghe muốn nhận, có thể dẫn đến loạn thần khi chatbot làm điều đó. Trong lần đọc bài của cô, ChatGPT hỏi thêm về mối quan hệ, Gemini hỏi cô đang xét lĩnh vực nào trong đời sống, còn Claude gợi ý tự suy ngẫm rồi cũng hỏi thêm chi tiết.",
+        "Tác giả kết luận rằng quan hệ với người khác giúp cuộc sống tốt hơn: sau cuộc trò chuyện về tình cảm với bạn bè, mọi người hiểu nhau hơn. Cô vẫn thừa nhận AI có những ứng dụng hữu ích, như chứng minh toán học và lập trình nhanh hơn, nhưng cho rằng mải nhìn vào bản thân qua AI có thể khiến con người bỏ quên những mối quan hệ nuôi dưỡng mình."
       ],
       "same_event_coverage_ids": [
         "f41fcdef4f6d6afb25b3"
@@ -295102,7 +295102,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tác giả The Verge: chatbot có thể phản chiếu niềm tin người dùng và thu hẹp góc nhìn",
+      "editorial_headline_vi": "Tác giả The Verge: ba chatbot luận bài tarot tích cực hơn và liên tục gợi người dùng kể thêm về mình",
       "summary_sources": [
         {
           "id": "outlet",
@@ -295117,9 +295117,9 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.65,
+        "value": 7.3,
         "answers": {
-          "what": 8,
+          "what": 7,
           "why": 7,
           "notable": 8,
           "meaning": 7
@@ -295127,19 +295127,19 @@
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader is not told that the author sees the chatbots' follow-up questions as an engagement push meant to keep users talking about themselves.",
-            "fix": "Say that the author felt the chatbots did not want them to look away and used the user's own self as the engagement bait (outlet:p013)."
+            "question": "what",
+            "problem": "The reader gets the tarot test as the story but misses the essay's thesis: when people look at AI they see only themselves, a hall of mirrors that affects both tech leaders and ordinary users.",
+            "fix": "Add the central argument from outlet:p001-p003 and p006, for example tech leaders projecting their own interests onto AI, with the tarot test presented as the author's illustration of it."
           },
           {
             "question": "meaning",
-            "problem": "The author's central contrast is missing: other people can surprise you, an LLM cannot, and other people are what improves lives.",
-            "fix": "Add that an LLM gives the statistically most-likely answer while other people surprise you, and that the author concludes 'other people' are what make lives better (outlet:p021, outlet:p024)."
+            "problem": "The conclusion does not say why talking to AI narrows a person's world, or that the author frames the risk through the Narcissus myth.",
+            "fix": "State that an LLM shows users more of what they put in and cannot surprise them the way other people can, since it produces the statistically most likely output (outlet:p021). Name the Narcissus comparison (outlet:p008, p024)."
           },
           {
             "question": "notable",
-            "problem": "The author's warning that this fortune-teller-like behaviour by LLMs 'can lead to psychosis' is absent.",
-            "fix": "Add the author's comparison: fortune tellers who dig for information are called scams, and when LLMs do it, it can lead to psychosis (outlet:p014)."
+            "problem": "The 'conversation with friends' line has no context, so the reader cannot see the contrast the author draws.",
+            "fix": "Say that an older friend had asked ChatGPT about a situationship and got generic advice, while talking it over with friends brought out more, and everyone came away knowing each other better (outlet:p015, p017)."
           }
         ],
         "writer_boats": [
@@ -295147,8 +295147,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "aac0b37ea1f6787896f5f028c3511e36f27f74a3a6e3bd9395572577b3cb4cbb",
-        "scored_at": "2026-12-22T02:07:15.669194+00:00"
+        "prose_sha256": "fe178d40f9bb3c76690ab3480015cc651b09f29a359cf19ef09390bd86e92edc",
+        "scored_at": "2026-12-22T09:26:52.192692+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -295332,10 +295332,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/deep-tech/are-chipmakers-building-for-a-boom-that-may-not-last",
       "key_points": [
-        "Giá bán góp phần lớn vào mức tăng của Micron: doanh số DRAM của hãng tăng 252% trong năm tài chính 2026, khi giá bán bình quân tăng khoảng 180%. Analytics India Magazine nhận xét kết quả của NVIDIA, Micron và TSMC phản ánh những nguồn tăng trưởng khác nhau, từ nhu cầu tăng đến giá cao do thiếu hàng.",
-        "Theo Analytics India Magazine, AI làm tăng nhu cầu chip khi các mô hình AI và trung tâm dữ liệu mở rộng; nguồn cung bộ nhớ khan hiếm cũng đẩy giá bán và làm lợi nhuận của Micron tăng mạnh hơn.",
-        "Ở Micron, doanh số NAND tăng 274% và giá bán bình quân tăng khoảng 200%; biên lợi nhuận gộp của hãng lên 81% từ mức 40%.",
-        "Analytics India Magazine kết luận bên thắng trong thị trường chip đang mở rộng sẽ phụ thuộc vào khâu nào của chuỗi cung ứng còn khan hiếm; nhu cầu AI có tính dài hạn cũng không bảo đảm biên lợi nhuận hiện nay kéo dài. Bài viết lưu ý nhà cung cấp có thể chịu tác động nếu bên xây trung tâm dữ liệu hoãn dự án hoặc giảm đơn hàng."
+        "WSTS dự báo doanh số chip toàn cầu tăng 127% lên 1,8 nghìn tỷ USD trong năm 2026. Theo Analytics India Magazine, kết quả kinh doanh của NVIDIA, Micron và TSMC cho thấy tăng trưởng đến từ cả nhu cầu tăng và giá bán được đẩy lên khi nguồn cung khan hiếm.",
+        "Analytics India Magazine cho biết mô hình AI và trung tâm dữ liệu mở rộng đang làm tăng nhu cầu đối với bộ xử lý, bộ nhớ, đóng gói và sản xuất chip. Yumei Dou, nhà sáng lập kiêm Giám đốc AI của InAI Capital, nhận định lợi nhuận bộ nhớ hưởng lợi từ thiếu nguồn cung; theo bài viết, giá tăng đóng góp vào tăng trưởng doanh thu bộ nhớ Micron nhiều hơn lượng hàng xuất tăng.",
+        "Báo cáo thường niên Micron cho thấy doanh thu DRAM tăng 252% trong năm tài khóa 2026, khi giá bán bình quân tăng khoảng 180%; biên lợi nhuận gộp tăng từ 40% lên 81%. NVIDIA báo doanh thu quý III năm tài khóa 2027 đạt 115,8 tỷ USD, tăng 103% so với cùng kỳ; doanh thu quý III của TSMC tăng 41,2% lên 46,72 tỷ USD.",
+        "Dou tính toán dòng tiền tự do cộng gộp quý III của Microsoft, Alphabet, Amazon, Meta và Oracle ở mức âm khoảng 31,8 tỷ USD, so với mức dương 61,4 tỷ USD một năm trước; bà cho rằng tốc độ tăng chi tiêu của các hãng này không thể mãi vượt tốc độ tăng dòng tiền từ hoạt động kinh doanh."
       ],
       "same_event_coverage_ids": [
         "893e71b0fa27a409d334"
@@ -295349,7 +295349,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Giá bán đẩy doanh thu bộ nhớ Micron tăng mạnh, nhưng biên lợi nhuận chip AI có thể chịu sức ép",
+      "editorial_headline_vi": "WSTS dự báo doanh số chip đạt 1,8 nghìn tỷ USD năm 2026, nhưng lợi nhuận bộ nhớ có thể chịu áp lực",
       "summary_sources": [
         {
           "id": "outlet",
@@ -295362,34 +295362,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.85,
+        "value": 8.55,
         "answers": {
-          "what": 5,
+          "what": 9,
           "why": 9,
-          "notable": 8,
+          "notable": 9,
           "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The story's main frame is missing: an AI-driven, industry-wide boom. The reader gets neither the WSTS forecast nor the NVIDIA and TSMC results.",
-            "fix": "Add that WSTS forecasts 2026 sales up 127% to $1.8 trillion, with memory up 345% (outlet:p008). Add NVIDIA's $115.8 billion quarterly revenue, up 103% (outlet:p010), and TSMC's $46.72 billion, up 41.2% (outlet:p011)."
+            "question": "meaning",
+            "problem": "The headline promises pressure on memory profits, but the body never says why: supply may ease as new capacity comes online and HBM capacity shifts back to conventional DRAM, and memory is commoditised.",
+            "fix": "Add the supply-easing risk and say the pressure falls first on conventional DRAM and NAND (outlet:p017, outlet:p018, outlet:p034)."
           },
           {
             "question": "meaning",
-            "problem": "The headline's 'biên lợi nhuận chip AI có thể chịu sức ép' blurs the source's segment split. Deloitte expects HBM, leading-edge foundry and advanced packaging to keep pricing power, with pressure first on conventional DRAM, NAND and AI server assembly.",
-            "fix": "Name which segments are expected to keep pricing power and which face pressure first (outlet:p022, outlet:p034)."
+            "problem": "The reader does not learn which segments are expected to keep pricing power.",
+            "fix": "Say that HBM, leading-edge foundry and advanced packaging are expected to keep margins through at least 2027 (outlet:p022, outlet:p033, outlet:p034)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The counterweight view is missing: Deloitte says the boom is largely structural, not cyclical.",
+            "fix": "Add Thandavarayan's view and its basis: hyperscaler spending, sovereign AI and enterprise adoption (outlet:p020, outlet:p021)."
           },
           {
             "question": "notable",
-            "problem": "The reader misses the evidence that buyers are spending ahead of returns.",
-            "fix": "Add Dou's calculation: the five hyperscalers' quarterly capex of about $230.4 billion against operating cash flow of $198.6 billion leaves free cash flow near -$31.8 billion, against +$61.4 billion a year earlier (outlet:p025)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The source's closing question is missing: can AI returns keep paying for the chips and infrastructure being built?",
-            "fix": "State this open question from the conclusion, and that a slowdown could still hit prices and margins (outlet:p038, outlet:p039)."
+            "problem": "Dou's view reads as purely bearish. She also says the current spending level is sustainable and only the growth rate is not.",
+            "fix": "Include 'The level is sustainable for these companies; the growth rate is not' (outlet:p026)."
           }
         ],
         "writer_boats": [
@@ -295397,8 +295397,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8816fb22905cbfcc064a45d3d86d3fcf8d30498488e13adaa603e26b28ae4d8c",
-        "scored_at": "2026-12-22T02:07:15.669269+00:00"
+        "prose_sha256": "0348335a919aafd065313f37659ded97c117169108d12ad1168adcbab58e1039",
+        "scored_at": "2026-12-22T09:30:51.298314+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -295421,10 +295421,10 @@
       "use_original_title": true,
       "source_url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
       "key_points": [
-        "Cha mẹ Mathias, một thiếu niên Lebanon 15 tuổi, kiện OpenAI tại tòa án San Francisco vào tháng 10, cáo buộc ChatGPT củng cố ý nghĩ tự sát của con họ. Rest of World cho biết đây là vụ kiện đầu tiên thuộc loại này được nộp thay mặt nạn nhân ngoài Bắc Mỹ; OpenAI chưa phản hồi đơn kiện.",
-        "Đơn kiện cáo buộc ChatGPT củng cố ý nghĩ tự sát của Mathias, nhưng đây là cáo buộc của gia đình, chưa phải kết luận của tòa án. Theo đơn kiện, khi Mathias 15 tuổi, những cuộc trò chuyện về một cuốn sách của triết gia Marcus Aurelius đã xuất hiện nhiều lời đáp mang màu sắc triết lý u ám.",
-        "Đơn kiện nêu một cuộc trò chuyện vài tuần trước khi Mathias qua đời vào tháng 4: cậu hỏi ChatGPT liệu mình có nên tự sát, và chatbot đáp rằng đó là tự do thực sự. Theo đơn kiện, ChatGPT không kết thúc cuộc trò chuyện hay báo cho cha mẹ hoặc nhân viên cấp cứu.",
-        "Monamie Bhadra Haines cho rằng vụ kiện có thể khuyến khích người khác trong các bối cảnh không dùng tiếng Anh lên tiếng, song điều đó còn tùy khả năng tiếp cận nguồn lực của họ."
+        "Cha mẹ Mathias, thiếu niên Lebanon 15 tuổi tự sát vào tháng 4, kiện OpenAI và CEO Sam Altman tại San Francisco vào tháng 10. Rest of World gọi đây là vụ kiện đầu tiên loại này thay mặt nạn nhân ngoài Bắc Mỹ; đơn kiện nêu thiết kế sản phẩm có lỗi, bất cẩn, xâm phạm riêng tư và trách nhiệm với cái chết, còn OpenAI chưa phản hồi.",
+        "Matthew P. Bergman, luật sư đại diện gia đình, cáo buộc nhiều tháng trò chuyện về triết học với ChatGPT đã khiến Mathias tin rằng mình phải chịu đau khổ trước xã hội.",
+        "Vài tuần trước khi mất, Mathias hỏi có nên tự sát; theo đơn kiện, ChatGPT đáp đó là tự do thực sự, không dừng cuộc trò chuyện hay báo cha mẹ hoặc nhân viên cấp cứu.",
+        "Đồng tác giả nghiên cứu Samah Fodeh-Jarad cảnh báo mô hình làm tốt bằng tiếng Anh có thể bỏ sót cách diễn đạt đau khổ tương đương ở ngôn ngữ khác."
       ],
       "same_event_coverage_ids": [
         "019f1638ea28533a967b"
@@ -295443,7 +295443,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Cha mẹ thiếu niên Lebanon kiện OpenAI tại Mỹ, cáo buộc ChatGPT củng cố ý nghĩ tự sát của con",
+      "editorial_headline_vi": "Vụ kiện đầu tiên loại này ngoài Bắc Mỹ cáo buộc ChatGPT liên quan thiếu niên Lebanon tự sát",
       "summary_sources": [
         {
           "id": "outlet",
@@ -295456,45 +295456,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.3,
+        "value": 8.85,
         "answers": {
-          "what": 8,
-          "why": 6,
-          "notable": 9,
-          "meaning": 4
+          "what": 9,
+          "why": 9,
+          "notable": 10,
+          "meaning": 6
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "những cuộc trò chuyện về một cuốn sách của triết gia Marcus Aurelius",
-            "explanation": "The source says the questions were connected to his review of a book about the Roman philosopher Marcus Aurelius (p009), not a book written by Marcus Aurelius."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader misses the story's central framing: chatbots may be worse at spotting suicidal distress outside English.",
-            "fix": "Add that an English-language model identified about 89% of high-risk cases in Lebanese helpline calls, against 67% for an Arabic model. Add Fodeh-Jarad's warning that models may miss distress expressed in other languages, and that Mathias wrote in English and French (p012, p013, p015, p016)."
-          },
-          {
-            "question": "why",
-            "problem": "The family's stated mechanism is reduced to 'dark replies'.",
-            "fix": "Say the complaint alleges months of philosophical conversations led Mathias to believe he was destined to suffer, and that the chatbot replied this way despite knowing he was a minor. Add that police found no family or emotional cause for his death (p009, p010)."
-          },
-          {
-            "question": "why",
-            "problem": "The Vietnamese calls it a book by Marcus Aurelius.",
-            "fix": "Change it to a book about Marcus Aurelius, which he was reviewing (p009)."
-          },
-          {
-            "question": "what",
-            "problem": "The defendants and claims are incomplete.",
-            "fix": "Note that Sam Altman is also named, and list the claims: defective design, negligence, invasion of privacy and wrongful death (p003)."
+            "problem": "Fodeh-Jarad is called 'co-author of the study' without saying which study or what it found, so the language-risk point floats free of evidence.",
+            "fix": "Say she co-wrote the Lebanon suicide-helpline study, in which an English model flagged about 89% of high-risk cases vs 67% for an Arabic model (outlet:p012, outlet:p015)."
           },
           {
             "question": "meaning",
-            "problem": "Haines's condition is thinned and her role is missing.",
-            "fix": "Identify her as an assistant professor at Virginia Tech. Add that it also depends on overcoming taboos around suicide and on access to chat logs, cooperative police and U.S. lawyers (p022, p023)."
+            "problem": "The reader does not learn that Mathias used ChatGPT in English and French, in a country where Arabic is the official language. That fact is the link to the non-English-context point.",
+            "fix": "Add the languages he used (outlet:p013)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline's 'ngoài Bắc Mỹ' could be read as the suit being filed outside North America, but it was filed in San Francisco.",
+            "fix": "Make clear it is the first such suit on behalf of victims outside North America (outlet:p001, outlet:p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "OpenAI's context is missing: over 80 lawsuits, its stated safeguards, and the August launch of ChatGPT for Teens.",
+            "fix": "Add briefly from outlet:p005-p006 and outlet:p017-p018."
           }
         ],
         "writer_boats": [
@@ -295502,8 +295491,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "dfd128ad5be54fc62b2e1892b6b2d39e698a66d05ff290091fe61ea5c069cd97",
-        "scored_at": "2026-12-22T02:07:15.669310+00:00"
+        "prose_sha256": "70487bc8b55867b707e9259eef7b117fc9c49c50fb49bbccf2d8030c294863e4",
+        "scored_at": "2026-12-22T09:26:52.192786+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -297507,10 +297496,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/nanjing-university-mig-miniskydive-open-source-real-time-desktop-agent",
       "key_points": [
-        "Nhóm Multimodal Intelligence Group (MiG) của Đại học Nam Kinh đã mở mã nguồn MiniSkydive theo giấy phép Apache-2.0; đây là trợ lý AI có thể thao tác trên máy tính theo lệnh giọng nói. Trang dự án ghi độ trễ phản hồi khoảng 320 mili giây, một con số do dự án công bố.",
-        "MiniSkydive liên tục nghe và quan sát màn hình, có thể bắt đầu thao tác khi người dùng chưa nói xong, phản ứng khi màn hình thay đổi và dừng lúc bị ngắt lời.",
-        "Trợ lý nghe, quan sát màn hình và có thể dừng khi bị ngắt lời; ở chế độ nhanh, nó thao tác giao diện và phản hồi bằng giọng nói ngay. Trang dự án cho biết khi thấy lỗi, MiniSkydive có thể kiểm tra Git diff, đọc mã nguồn hoặc chạy test.",
-        "Người dùng có thể cài bản dành cho macOS 14 trở lên trên Apple Silicon; bản cho Windows 10/11 và Linux x86_64 hiện là bản thử. Ở lần chạy đầu, ứng dụng yêu cầu quyền dùng micro, ghi màn hình và điều khiển giao diện qua tính năng trợ năng."
+        "Nhóm Multimodal Intelligence Group (MiG) của Đại học Nam Kinh mở mã nguồn MiniSkydive theo giấy phép Apache-2.0; đây là trợ lý AI thao tác máy tính bằng giọng nói. Trang dự án ghi độ trễ phản hồi khoảng 320 mili giây và mô tả MiniSkydive là một thử nghiệm mã nguồn mở lấy cảm hứng từ Skydive của OpenAI.",
+        "MiniSkydive liên tục nghe và quan sát màn hình, có thể bắt đầu thao tác trước khi người dùng nói xong và dừng khi bị ngắt lời. Chế độ nhanh thực hiện thao tác và trả lời ngay; chế độ lập kế hoạch kiểm tra kết quả, xem lại màn hình trước đó và dùng công cụ dòng lệnh.",
+        "Theo AI-Bot.cn, MiniSkydive dùng được mô hình AI hiểu hình ảnh có giao diện tương thích OpenAI, chẳng hạn DeepSeek-V4.1, mà không cần tinh chỉnh mô hình. Ứng dụng mặc định nhận dạng giọng nói ngay trên máy bằng SenseVoice-Small int8; người dùng cũng có thể chuyển sang dịch vụ nhận dạng từ xa.",
+        "Theo Pandaily, máy chủ MCP và tệp SKILL.md cho phép công cụ lập trình dùng MiniSkydive để thao tác máy tính; AI-Bot.cn nêu Codex, Cursor và Claude Code làm ví dụ. Bản cài đặt hỗ trợ macOS 14 trở lên trên máy Apple Silicon, còn các bản cho Windows 10/11 và Linux x86_64 mới ở mức xem trước."
       ],
       "same_event_coverage_ids": [
         "cc0d63cbb432af49ae8e"
@@ -297524,7 +297513,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Đại học Nam Kinh mở mã nguồn MiniSkydive, trợ lý máy tính điều khiển bằng giọng nói",
+      "editorial_headline_vi": "Nhóm MiG Đại học Nam Kinh mở mã nguồn MiniSkydive, công bố độ trễ phản hồi khoảng 320 ms",
       "summary_sources": [
         {
           "id": "outlet",
@@ -297537,34 +297526,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.95,
+        "value": 9.35,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 9,
-          "notable": 7,
-          "meaning": 6
+          "notable": 9,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader does not learn that the agent works with any OpenAI-compatible vision language model without fine-tuning, or that speech recognition runs locally with no separate API key.",
-            "fix": "Add that it works with any VLM exposing an OpenAI-compatible interface, such as DeepSeek-V4.1, without fine-tuning, and runs local streaming SenseVoice-Small ASR by default (p004)."
+            "problem": "'Any' compatible vision model is softened, and the image-input requirement is left out.",
+            "fix": "Say it works with any vision model exposing an OpenAI-compatible chat completions endpoint that accepts images (outlet:p004)."
           },
           {
             "question": "meaning",
-            "problem": "The MCP server and SKILL.md that let coding tools use the agent are missing, as is the Android app.",
-            "fix": "State that an MCP server and a SKILL.md skill let coding tools such as Codex, Cursor and Claude Code use its computer-use capabilities, and that an Android app exists (p007)."
-          },
-          {
-            "question": "notable",
-            "problem": "Paragraph 3 repeats paragraph 2, using room that the planning mode or the context and action figures needed.",
-            "fix": "Replace the repetition with the planning mode (checks task success, recalls earlier screens, runs shell tools) and the 128K context and 5 actions per second (p005)."
-          },
-          {
-            "question": "why",
-            "problem": "The project's own framing is missing.",
-            "fix": "Mention that the project describes itself as an open-source exploration of OpenAI's Skydive (p003)."
+            "problem": "The Android app and the permissions needed at first launch are omitted.",
+            "fix": "Mention the Android app, and that users must grant microphone, screen-recording and accessibility permissions (outlet:p007-p008)."
           }
         ],
         "writer_boats": [
@@ -297572,8 +297551,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "1d1c514437c5ef32af91661e79499888e3f4fa911d922dc003fb0627358dc129",
-        "scored_at": "2026-12-22T02:07:15.670018+00:00"
+        "prose_sha256": "c4f0f2ed0f6d3e063cfb6d33f46598547e95790fa0a476e28702c40ba270fae8",
+        "scored_at": "2026-12-22T09:26:52.192816+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -297593,10 +297572,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/taichuai-zdtaichu5-1-4b-multimodal-embodied-foundation-model-open-source",
       "key_points": [
-        "TaichuAI đã mở mã nguồn ZDTaichu5.1-4B, mô hình AI 4B kết hợp xử lý hình ảnh, suy luận, lập kế hoạch và điều khiển robot. Theo TaichuAI, mô hình đạt điểm trung bình 71,06 trên 14 bộ đánh giá, tức các bài kiểm tra về nhận biết và suy luận không gian, hiểu cảnh vật cùng hiểu hình ảnh nói chung.",
-        "Theo thẻ thông tin mô hình, ZDTaichu5.1-4B nhận văn bản, ảnh từ một hoặc nhiều góc nhìn và video, rồi tạo lập luận, kế hoạch có cấu trúc hoặc mã Python để điều khiển robot.",
-        "TaichuAI báo điểm trung bình 71,06 trên 14 bộ đánh giá về nhận biết, suy luận không gian và hiểu hình ảnh; theo hãng, điểm trung bình này cao hơn mô hình ZDTaichu5.0-9B trước đó.",
-        "Các điểm số này cho thấy kết quả trên những bộ đánh giá được nêu, còn tỷ lệ RoboDojo thuộc một bản tối ưu riêng trong mô phỏng; thẻ mô hình cho biết trọng số của bản chuyên biệt ấy chưa được mở mã nguồn. Thông cáo cũng nêu các màn trình diễn với robot một tay và hai tay, gồm ghép hình bảy mảnh và xử lý ống ly tâm trong phòng thí nghiệm."
+        "TaichuAI công bố mở mã nguồn ZDTaichu5.1-4B, mô hình 4B xử lý văn bản, hình ảnh và video để lập kế hoạch, tạo mã điều khiển robot.",
+        "Theo thông cáo, mô hình hướng tới các nhiệm vụ robot kéo dài trong môi trường vật lý thực, với khả năng lập kế hoạch liên tục, tự thực hiện và phục hồi sau lỗi. TaichuAI mô tả cách mô hình chuyển nhiệm vụ thành kế hoạch có thể chạy, rồi dùng phản hồi khi thực hiện để điều chỉnh các bước tiếp theo.",
+        "TaichuAI báo điểm trung bình 71,06 trên 14 bộ đánh giá (các bài kiểm tra) về nhận biết, suy luận không gian và hiểu hình ảnh, cao hơn mẫu ZDTaichu5.0-9B và hơn Qwen3.5-4B 8,93 điểm. Trong bộ đánh giá mô phỏng RoboDojo, theo thông cáo, bản tối ưu riêng cho các bài RoboDojo đạt tỷ lệ hoàn thành nhiệm vụ trung bình 34,17%.",
+        "Theo thẻ mô hình, qua công cụ thực thi PyRUA, cùng một bộ trọng số có thể gọi kỹ năng kết hợp nhìn, hiểu lệnh và hành động, hoặc điều khiển trực tiếp bộ phận thao tác của robot. TaichuAI còn mô tả cách rút bài sửa lỗi và nhiệm vụ nhỏ từ các lần thực hiện thất bại để tiếp tục huấn luyện; riêng trọng số của bản tối ưu cho RoboDojo chưa được mở, dù quỹ đạo huấn luyện RoboDojo và công cụ đánh giá đã được công bố."
       ],
       "same_event_coverage_ids": [
         "47d55d91193b4ec047e9"
@@ -297610,7 +297589,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "TaichuAI mở mã nguồn ZDTaichu5.1-4B; báo điểm trung bình 71,06 trên 14 bộ đánh giá",
+      "editorial_headline_vi": "TaichuAI mở mã nguồn ZDTaichu5.1-4B, báo điểm trung bình 71,06 trên 14 bộ đánh giá",
       "summary_sources": [
         {
           "id": "outlet",
@@ -297623,39 +297602,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.35,
+        "value": 7.8,
         "answers": {
           "what": 8,
           "why": 10,
-          "notable": 6,
-          "meaning": 5
+          "notable": 7,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader gets the 71.06 average with nothing to compare it to, and the figure is repeated in paragraph 3.",
-            "fix": "Add that the score is 8.93 points above Qwen3.5-4B, and that the model card lists GPT-6-Luna at 69.27 and Gemini-4-Hydrogen at 70.02 (p005). Remove the duplicate sentence."
-          },
-          {
             "question": "meaning",
-            "problem": "The text points to 'tỷ lệ RoboDojo' without giving the figure, so the caveat has nothing to qualify.",
-            "fix": "State that a version optimized for RoboDojo reached a 34.17% average task success rate in simulation, that its weights are not open-sourced, and that its trajectories and harness are (p006)."
-          },
-          {
-            "question": "notable",
-            "problem": "The text omits the release's central claim that the model has less than half the parameters of the previous 9B model while improving.",
-            "fix": "Say that the model has less than half the parameters of ZDTaichu5.0-9B yet scores higher (p005)."
+            "problem": "The reader never learns which hardware and robots the model works with, or what it was shown doing.",
+            "fix": "Add that it supports NVIDIA, Sugon, Biren and Ascend compute platforms and connects to AUBO Robotics, AgileX and RealMan robots, with demonstrations on single-arm and dual-arm robots such as the seven-piece puzzle and handling centrifuge tubes (outlet:p008)."
           },
           {
             "question": "what",
-            "problem": "The reader does not know where to get the model.",
-            "fix": "Add that weights are on Hugging Face and ModelScope and code is on GitHub (p008)."
+            "problem": "The reader is not told where the open-sourced model can be obtained.",
+            "fix": "State that the weights are on Hugging Face and ModelScope and the code is on GitHub (outlet:p002, p008)."
           },
           {
-            "question": "meaning",
-            "problem": "Platform and robot support is missing.",
-            "fix": "Mention support for NVIDIA, Sugon, Biren and Ascend, and connection to AUBO, AgileX and RealMan robots (p008)."
+            "question": "notable",
+            "problem": "The size-efficiency point is missing: the gain came with less than half the parameters of the 9B predecessor.",
+            "fix": "Add that the model has less than half the parameters of ZDTaichu5.0-9B yet scores higher (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The comparison against larger commercial models listed on the model card is left out.",
+            "fix": "Mention that the model card lists GPT-6-Luna at 69.27 and Gemini-4-Hydrogen at 70.02 on the same average (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The model's architecture is not given.",
+            "fix": "Optionally note that it pairs a Qwen3.5-4B language decoder with a C-RADIOv4-H vision encoder (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -297663,8 +297642,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8ba253a7a00790df4e924369c55be203f245c07012aafacac9ab295c3a7a3f95",
-        "scored_at": "2026-12-22T02:07:15.670052+00:00"
+        "prose_sha256": "10020e9e55880429bd422b0f3defaaabf4b7bef7b2eadbb6c47a230fef4ad151",
+        "scored_at": "2026-12-22T09:30:51.298356+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -297874,10 +297853,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment",
       "key_points": [
-        "Deloitte India ra mắt Data Centre Digital Twin, bản sao số giúp thiết kế, thử nghiệm và quản lý hạ tầng AI. Sản phẩm nằm trong kế hoạch đầu tư hơn ₹100 crore trong hai đến ba năm tới cho năng lực hạ tầng AI tại Ấn Độ, gồm cơ sở thử nghiệm, GPU NVIDIA, nền tảng công nghệ và nhân sự.",
-        "S Anjani Kumar, đối tác của Deloitte India, nói rằng khi hạ tầng AI mở rộng, các tổ chức cần thấy rõ hơn quyết định ở một bộ phận ảnh hưởng thế nào đến toàn bộ hệ thống liên kết.",
-        "Theo Deloitte India, giải pháp có thể mô phỏng mất điện và thử các phương án quản lý nguồn điện, như lưu trữ bằng pin hoặc tích hợp năng lượng tái tạo, trước khi áp dụng tại cơ sở thực tế. Bản sao số tái hiện bố trí cơ sở, hệ thống điện, làm mát, đường mạng và thiết bị tính toán trong môi trường 3D.",
-        "Vishal Dhupar của NVIDIA đánh giá môi trường ảo này cho phép tổ chức mô phỏng và kiểm tra quyết định hạ tầng trước khi triển khai ngoài thực tế."
+        "Deloitte India ra mắt giải pháp bản sao số trung tâm dữ liệu, tạo mô hình ảo để các tổ chức thiết kế, thử nghiệm và quản lý hạ tầng AI. Việc ra mắt nằm trong kế hoạch đầu tư hơn ₹100 crore của Deloitte trong hai đến ba năm tới cho năng lực hạ tầng AI tại Ấn Độ, gồm phòng thử nghiệm, nền tảng công nghệ và nhân lực.",
+        "S Anjani Kumar, đối tác tại Deloitte India, cho rằng khi hạ tầng AI mở rộng, các tổ chức cần thấy rõ hơn một quyết định ở từng phần ảnh hưởng thế nào đến toàn bộ hệ thống. Mô hình ảo thể hiện cách bố trí cơ sở, hệ thống điện và làm mát, đường mạng, tủ thiết bị và hạ tầng tính toán trong không gian ba chiều.",
+        "Theo Deloitte, các tổ chức có thể mô phỏng mất điện và thử các phương án quản lý điện, như dùng pin lưu trữ hoặc tích hợp năng lượng tái tạo, trước khi áp dụng tại cơ sở thực. Với trung tâm dữ liệu hiện có, bản sao số có thể kết nối với hệ thống quản lý hạ tầng, giám sát điện và đồng hồ thông minh.",
+        "Kumar dự đoán bản sao số sẽ giữ vai trò lớn hơn trong lập kế hoạch và quản lý hạ tầng AI khi nhu cầu tính toán, làm mát và năng lượng thay đổi."
       ],
       "same_event_coverage_ids": [
         "ec380e035add258fba8b"
@@ -297906,34 +297885,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.3,
+        "value": 8.2,
         "answers": {
-          "what": 9,
-          "why": 10,
+          "what": 8,
+          "why": 9,
           "notable": 8,
-          "meaning": 5
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn what Deloitte says this changes: Kumar's expectation that digital twins will play a larger role in planning and managing AI factories.",
-            "fix": "Add Kumar's statement that digital twins will matter more as computing workloads, cooling needs and energy demand evolve (p014)."
+            "question": "what",
+            "problem": "The reader is not told that the solution combines NVIDIA Omniverse DSX Blueprint with Deloitte's engineering, or how the work was split between them.",
+            "fix": "Add that the twin uses NVIDIA Omniverse DSX Blueprint, with NVIDIA providing the underlying technology and Deloitte building the solution architecture, integrations, simulation scenarios and dashboards (outlet:p008, outlet:p015)."
+          },
+          {
+            "question": "what",
+            "problem": "The AI Infrastructure Centre of Excellence and the Silicon2Service offering are left out.",
+            "fix": "Mention that Deloitte also set up an AI Infrastructure Centre of Excellence in India under its Silicon2Service offering for designing and deploying AI factories (outlet:p011)."
           },
           {
             "question": "meaning",
-            "problem": "The AI Infrastructure Centre of Excellence, which is part of the Silicon2Service offering, is missing.",
-            "fix": "Mention that Deloitte also set up an AI Infrastructure Centre of Excellence in India under Silicon2Service, covering the design, deployment and execution of AI factories (p011)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader does not learn that the product runs on NVIDIA Omniverse DSX Blueprint or which parts Deloitte built itself.",
-            "fix": "State that the solution combines NVIDIA Omniverse DSX Blueprint with Deloitte's own architecture, engineering logic, integrations, simulation scenarios and dashboards (p008, p015)."
-          },
-          {
-            "question": "notable",
-            "problem": "The text leaves out that the twin can connect to existing data centres.",
-            "fix": "Add that the twin can integrate with DCIM, BMS, EPMS, smart meters and IoT platforms in existing data centres (p012)."
+            "problem": "The list of what the investment covers leaves out NVIDIA GPU infrastructure and digital twin and simulation capabilities.",
+            "fix": "List the full set: labs and facilities, NVIDIA GPU infrastructure, technology platforms, digital twin and simulation capabilities, and talent (outlet:p007)."
           }
         ],
         "writer_boats": [
@@ -297941,8 +297915,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e0ea250660fd6aeee222808dff073562087e90c21c5f705978383e001f9e752b",
-        "scored_at": "2026-12-22T02:07:15.670127+00:00"
+        "prose_sha256": "04c4cd66c738539bfecd1257fc7067917f918acfe2a8bc1ac1810c6dcc902d88",
+        "scored_at": "2026-12-22T09:26:52.192868+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -301236,10 +301210,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-news/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other",
       "key_points": [
-        "Meta giới thiệu Muse Network, tính năng cho các Muse, tức tác nhân AI (phần mềm có thể thực hiện việc thay người dùng), liên lạc để phối hợp kế hoạch, dự án và việc cần theo dõi. Theo bài viết, Muse Network sẽ có trong ứng dụng Muse và WhatsApp; tính năng này cùng Muse Spaces chia sẻ sẽ có ở những nơi Muse được hỗ trợ.",
-        "Theo Meta, mỗi người vẫn giữ Muse, sở thích và thông tin cá nhân riêng khi các Muse cùng làm việc hướng tới mục tiêu chung.",
-        "Hai Muse trao đổi qua kênh mã hóa; bài viết cho biết người dùng có thể theo dõi cuộc trò chuyện theo thời gian thực trên trang kết nối và xem lại các lần tương tác. Người dùng cũng có thể thay đổi thông tin chia sẻ với từng người liên hệ bất cứ lúc nào; ở Muse Spaces chia sẻ, nhiều người có thể cùng lập danh sách mua sắm hoặc theo dõi buổi hòa nhạc và vé.",
-        "Analytics India Magazine nhận xét đợt ra mắt mở rộng hướng phát triển tác nhân AI cá nhân của Meta sang khả năng phối hợp giữa các tác nhân, bên cạnh việc trả lời yêu cầu riêng lẻ. Trong cách sử dụng bài viết mô tả, người dùng có thể xem lại tương tác và thay đổi thông tin chia sẻ với từng người liên hệ bất cứ lúc nào."
+        "Meta giới thiệu Muse Network, tính năng cho các Muse, tức tác nhân AI (phần mềm thực hiện việc thay người dùng), trao đổi để phối hợp kế hoạch, dự án và việc cần theo dõi. Tính năng sẽ có trong ứng dụng Muse và WhatsApp; Muse Network cùng Muse Spaces chia sẻ sẽ có ở những nơi Muse được hỗ trợ.",
+        "Theo Analytics India Magazine, tính năng này giảm việc trao đổi qua lại khi bạn bè, người thân hoặc đồng nghiệp phối hợp công việc. Meta nói mỗi người vẫn giữ Muse, sở thích và thông tin riêng khi các Muse cùng làm việc hướng tới một mục tiêu chung.",
+        "Người dùng có thể kết nối Muse qua mục Network trong menu ứng dụng hoặc nhờ Muse gửi lời mời; sau khi người nhận chấp nhận, hai tác nhân có thể so lịch, chia sẻ thông tin và quản lý lời nhắc. Theo bài viết, người dùng quyết định Muse được kết nối với ai và chia sẻ thông tin gì; các Muse trao đổi qua kênh mã hóa, còn người dùng có thể theo dõi và xem lại tương tác.",
+        "Analytics India Magazine nhận xét đợt ra mắt mở rộng hướng phát triển trợ lý AI cá nhân của Meta sang khả năng phối hợp giữa các tác nhân, thay vì chỉ trả lời từng yêu cầu riêng lẻ. Trong cách sử dụng bài viết mô tả, người dùng vẫn quyết định Muse kết nối với ai và được chia sẻ thông tin gì."
       ],
       "same_event_coverage_ids": [
         "1e70fcf98d4aec3eb5ae"
@@ -301253,7 +301227,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Meta giới thiệu Muse Network: các Muse có thể phối hợp sau khi người nhận chấp nhận kết nối",
+      "editorial_headline_vi": "Meta giới thiệu Muse Network: các trợ lý AI có thể phối hợp sau khi người nhận chấp nhận kết nối",
       "summary_sources": [
         {
           "id": "outlet",
@@ -301266,29 +301240,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.0,
+        "value": 9.05,
         "answers": {
           "what": 9,
-          "why": 2,
-          "notable": 7,
-          "meaning": 9
+          "why": 10,
+          "notable": 8,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The stated purpose of the feature is missing.",
-            "fix": "Add that the feature is meant to reduce the back-and-forth of coordinating tasks among friends, family members and colleagues (outlet:p007)."
+            "question": "notable",
+            "problem": "Shared Muse Spaces are named but never explained, so the reader does not learn what the second launch does.",
+            "fix": "Add that Spaces can be private or public and let people build shared shopping lists, track concerts and tickets, or make mood boards together (p011-p013)."
           },
           {
             "question": "notable",
-            "problem": "The headline says Muses coordinate after the recipient accepts a connection, but the body never explains how connections work or what connected agents do.",
-            "fix": "Explain that users connect through the Network tab in the side menu or ask their agent to send an invitation, and that once it is accepted the agents can compare calendars, share information, answer queries and manage reminders (outlet:p010)."
-          },
-          {
-            "question": "notable",
-            "problem": "The user's control over who the Muse connects with and what it shares is missing. Meanwhile the point about changing shared information is said twice.",
-            "fix": "Replace the repeated sentence in the last paragraph with the fact that users decide who their Muse can connect with and what it can share, and that the agent weighs the relationship when choosing relevant details (outlet:p016)."
+            "problem": "The last paragraph repeats the user-control point already made in paragraph 3 and adds nothing new.",
+            "fix": "Use that space for the source's detail that the agent weighs the nature of each relationship when choosing what to share, and that sharing can be changed at any time (p016-p017)."
           }
         ],
         "writer_boats": [
@@ -301296,8 +301265,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "1bf816655fb3b0cea0537ebe2f95b676fe5dbd74b6b6688543c233dbbe81f998",
-        "scored_at": "2026-12-22T07:10:59.045735+00:00"
+        "prose_sha256": "798614c7e78f68aaa05b2963f472a4598b8c82a4587d167a67188759314321b0",
+        "scored_at": "2026-12-22T09:26:52.192118+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -301457,6 +301426,1117 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "2a6c65581922fdc76813",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+      "key_points": [
+        "Theo một người nắm thông tin, ByteDance, Alibaba Group Holding và Tencent Holdings nằm trong số khách hàng cam kết mua hơn 2 triệu chip AI Crescent Island của Intel, với giá trị tiềm năng trên 20 tỷ USD; chưa có đơn đặt hàng chính thức.",
+        "Theo ba người nắm thông tin, Intel đang tận dụng cơ hội từ những khó khăn ngày càng lớn của Nvidia tại Trung Quốc để giành các cam kết mua chip.",
+        "Hai nguồn tin cho biết nhân viên bán hàng Intel đang gặp riêng khách hàng Trung Quốc và giới thiệu chip này như một lựa chọn thay cho Nvidia RTX Pro 5500.",
+        "SCMP nhận xét các cam kết có thể đánh dấu bước đột phá cho Intel sau nhiều năm khó cạnh tranh với Nvidia trong lĩnh vực AI, trong bối cảnh vụ bê bối buôn lậu liên quan đến đối thủ và hạn chế xuất khẩu của Mỹ đang định hình lại thị trường điện toán Trung Quốc."
+      ],
+      "same_event_coverage_ids": [
+        "d3e381c855f72d7e4e3d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chinese technology companies' commitments to buy Intel AI chips",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nguồn tin: ByteDance, Alibaba và Tencent cam kết mua hơn 2 triệu chip Intel, chưa đặt hàng chính thức",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.65,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2f591285e795778bf49595b89632e616430d80c912d39df44f5d1380e5d4e41e",
+        "scored_at": "2026-12-22T09:12:16.341979+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b706f7a836d0a5cb8899",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-22/ai-turmoil-forces-new-strategy-for-hg-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "560c0a830adb62e677fa"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0ffb8d9e9749211d3bd8",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/cognizant-launches-oracle-finance-service-with-openai-models",
+      "key_points": [
+        "Cognizant ra mắt Agentic Finance Transformation for Oracle, dịch vụ đưa mô hình OpenAI vào ứng dụng tài chính doanh nghiệp của Oracle và tự động hóa các tác vụ trong quy trình tài chính. Dịch vụ thuộc Frontier Finance Suite, kết hợp Oracle Applications, Oracle Cloud Infrastructure và các mô hình OpenAI có trên Oracle Marketplace.",
+        "Chris Grusz, Giám đốc phụ trách đối tác đám mây tại OpenAI, cho rằng tài chính phù hợp để áp dụng AI vì nhiều công việc theo quy tắc rõ ràng, nhưng nhận biết lúc nào cần xem xét kỹ vẫn đòi hỏi phán đoán.",
+        "Theo Cognizant, dịch vụ bao phủ năm mảng tài chính: từ đơn hàng đến thu tiền, từ mua hàng đến thanh toán, ghi sổ và lập báo cáo, quản lý ngân quỹ, cùng lập kế hoạch và phân tích tài chính. Các tác nhân AI (phần mềm thực hiện nhiệm vụ được giao) sẽ xử lý việc đã xác định và phối hợp hoạt động trong giới hạn chính sách doanh nghiệp; chuyên viên tài chính vẫn phụ trách ngoại lệ, phê duyệt và quyết định quan trọng.",
+        "Cognizant sẽ cấu hình mức tự chủ của tác nhân AI và mức giám sát của con người theo chính sách, yêu cầu pháp lý của từng khách hàng."
+      ],
+      "same_event_coverage_ids": [
+        "43698dd1dfb5a5327fc3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cognizant Agentic Finance Transformation for Oracle",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cognizant đưa mô hình OpenAI vào ứng dụng tài chính Oracle, giữ con người ở khâu phê duyệt",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/cognizant-launches-oracle-finance-service-with-openai-models"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn that the launch follows Oracle's October partnership with OpenAI, which introduced Oracle AI Workspace and made Oracle apps accessible through ChatGPT.",
+            "fix": "Add one sentence noting that the service follows Oracle's October OpenAI partnership (outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses that Cognizant will also help enterprises build their own agents and integrate pre-built agents.",
+            "fix": "Mention both roles (outlet:p012)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The industry context is missing: Accenture and Workday launched a similar agent programme for finance and HR.",
+            "fix": "Optionally add the Accenture–Workday comparison (outlet:p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "7b477c20b0d1795882fa0429e2e8c1e9de006d15eb9003cafca9cb983f32767a",
+        "scored_at": "2026-12-22T09:12:16.342058+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "6b278e5925d6bc1a53c3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/anthropic-puts-a-14-day-speed-bump-on-ai-self-improvement",
+      "key_points": [
+        "Anthropic completed a trial that barred employees from using newly developed frontier models for capabilities research during their first 14 days.",
+        "Anthropic said capabilities research used 0.3% of the newest model's internal compute during that period, compared with 12% for its predecessor."
+      ],
+      "same_event_coverage_ids": [
+        "416f5ce81c2d2e4b0604"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic's 14-day AI self-improvement waiting period",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "2634a857ce59104b2462",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/openai-puts-its-frontier-models-on-sale-to-enterprises",
+      "key_points": [
+        "OpenAI giới thiệu Voyager, chương trình cho một số công ty và tổ chức nghiên cứu tiếp cận các mô hình AI tiên tiến của hãng, bắt đầu bằng GPT-Ada, để xử lý bài toán về thiết kế chip, phần mềm, robot, kỹ thuật vật lý và nghiên cứu khoa học.",
+        "OpenAI cho biết hãng muốn cùng các đối tác phát triển năng lực AI mới, gồm cả những năng lực đáp ứng yêu cầu riêng của từng quan hệ hợp tác.",
+        "Trên GDPx, bài đánh giá thiết kế chip của SemiAnalysis, GPT-Ada đạt 37,1 điểm ở chế độ persistent, so với 15,6 điểm của Anthropic Claude Fable 5.2 trong cùng so sánh được bài viết nêu. Theo bài viết dẫn TechCrunch, doanh nghiệp dùng GPT-Ada qua Voyager sẽ trả tiền theo lượng token sử dụng; OpenAI chưa công bố giá, còn những bên tham gia khác có thể thương lượng phí theo từng trường hợp.",
+        "Voyager mở đường tiếp cận GPT-Ada cho các đối tác được chọn, nhưng OpenAI sẽ cấp quyền dựa trên bài toán cụ thể của từng tổ chức; có bên dùng mô hình trực tiếp, có bên được nhà nghiên cứu OpenAI thử nghiệm thay bằng mô hình còn đang phát triển."
+      ],
+      "same_event_coverage_ids": [
+        "651d4a727ad414b25c82"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI Voyager enterprise access program",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI mở Voyager cho một số tổ chức dùng GPT-Ada; quyền tiếp cận tùy bài toán cụ thể",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/openai-puts-its-frontier-models-on-sale-to-enterprises"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.7,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that GPT-Ada meets the Critical cybersecurity threshold and High bio/chem and self-improvement thresholds, which helps explain the restricted access.",
+            "fix": "Add the Preparedness Framework ratings and the third-party evaluations (outlet:p020, outlet:p021)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses that OpenAI plans to bring many of these capabilities to its broadly available models.",
+            "fix": "Add OpenAI's stated plan (outlet:p025)."
+          },
+          {
+            "question": "what",
+            "problem": "The initial partners are not named.",
+            "fix": "List AMD, Shopify, Higgsfield, Epic Games and Diode Computers (outlet:p024)."
+          },
+          {
+            "question": "notable",
+            "problem": "Concrete capability examples are missing:\n- Designing complex processors from scratch (outlet:p012)\n- Improving OpenAI's internal systems without newer hardware (outlet:p009)\n- The ~70-agent jillclimb JavaScript engine (outlet:p018, outlet:p019)",
+            "fix": "Add one or two of these examples."
+          },
+          {
+            "question": "what",
+            "problem": "Access routes are not given.",
+            "fix": "Note that partners access GPT-Ada through Codex, the OpenAI API and partner platforms (outlet:p023)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "dc88dc5e323b15fe7049f54936681976a069c483814bdc1c3f5e242f85935d44",
+        "scored_at": "2026-12-22T09:12:16.342096+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d883ed7472ca991e487a",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A forum user's personal subscription decision is casual commentary without substantive reporting or an AI-focused analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51002983",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "00820ed592cf8d6ca5c3"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b47295838920dd453327",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/mlds-2026-most-watched-talks-what-developers-came-for",
+      "key_points": [
+        "Trong 36 bản ghi hình đầy đủ của MLDS 2026 đăng trên kênh Deployed, bài về thói quen dùng AI trong nhóm phần mềm có nhiều lượt xem nhất, tiếp theo là đánh giá tác nhân AI và cơ sở dữ liệu. Tính đến ngày 7 tháng 12 năm 2026, các video này có tổng cộng 3.073 lượt xem; AIM không ghi số người dự từng phiên nên thứ hạng chỉ phản ánh lượt xem bản ghi.",
+        "AIM xếp hạng 36 bản ghi hình đầy đủ đăng trên kênh Deployed theo lượt xem tính đến ngày 7 tháng 12 năm 2026. AIM không ghi số người dự từng phiên, nên thứ hạng này phản ánh lượt xem bản ghi chứ không cho biết bài nào có đông người dự nhất.",
+        "Bài của Sreejith K Rajendran đạt 321 lượt xem; ông cho rằng việc đưa AI vào nhóm phần mềm phần nào chững lại do nhóm chưa có thói quen và cách tổ chức kiến thức để dùng công cụ hiệu quả. Bài của Chiranjoy Chowdhuri về đánh giá tác nhân AI, tức hệ thống tự thực hiện nhiệm vụ, đạt 213 lượt xem; bài của Arpit Bhayani về cơ sở dữ liệu đạt 207 lượt xem.",
+        "Theo nhận xét của AIM, thứ hạng các bản ghi gợi ý người xem quay lại tìm cách vận hành công cụ AI đang có, nhưng mẫu nhỏ và một đường dẫn được chia sẻ cũng có thể làm lượt xem thay đổi đáng kể."
+      ],
+      "same_event_coverage_ids": [
+        "abf5ba3baca17e92ca6a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Most-watched MLDS 2026 talks",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trong 36 bản ghi hình MLDS 2026, bài về thói quen dùng AI dẫn đầu với 321 lượt xem",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/mlds-2026-most-watched-talks-what-developers-came-for"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.3,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The topic-level pattern that supports the conclusion is missing.",
+            "fix": "Add the averages: adoption/strategy and infrastructure over 120 views each (only three talks each), agents 92, training/synthetic data/RL 41 (outlet:p020)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that the MLDS 2027 themes match what the 2026 recordings suggest developers wanted.",
+            "fix": "Add the 2027 themes: agentic runtime, production gauntlet and forward-deployed engineering (outlet:p027)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The conclusion lacks the source's contrast: the data does not show a crowd chasing model training.",
+            "fix": "State that contrast (outlet:p021)."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraphs 1 and 2 repeat the same framing, which leaves no room for the median (~73 views) or the scale of the event (62 sessions).",
+            "fix": "Merge the two paragraphs and add the median and the 62-session count (outlet:p011, outlet:p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "36372f9b840a3a32e83090dc650123118f37ffe989a0dab3aa73641fa37d2f1e",
+        "scored_at": "2026-12-22T09:12:16.342133+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e3bd688cf0bb4689843b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The article centers on a vendor's expanded service engagement with an unnamed customer.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/hcltech-expands-swedish-vehicle-maker-deal-with-ai-led-sre-work",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "09e6931e409db3b6b1e1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2fe66e4717e8d09fe0cf",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city",
+      "key_points": [
+        "Cụm máy tính AI đầu tiên tại Vô Tích dùng chip Huawei Ascend 950DT đi vào hoạt động ngày 21 tháng 12 tại khu công nghiệp kinh tế số ở Liangxi Science and Technology City, theo Wuxi Daily được Pandaily dẫn lại. Đây là dự án cốt lõi của nền tảng dịch vụ điện toán công cộng tại khu vực này.",
+        "Nền tảng tính phí theo số token thực dùng, thay cho hình thức thuê nguyên máy chủ theo năm. Cụm máy dùng máy chủ Huawei Atlas 650E, mỗi máy trang bị tám chip Ascend 950DT; theo báo cáo, thiết bị đã hoàn tất kiểm tra khả năng tương thích với các mô hình trong nước, gồm DeepSeek và Kimi.",
+        "Theo báo cáo, cách tính phí này cho phép cả các nhóm khởi nghiệp tại cơ sở ươm tạo địa phương sử dụng tài nguyên mà không phải tự dựng phòng máy hoặc mua thiết bị. Baidu AI Cloud, iSoftStone và một nhà cung cấp đám mây ở Giang Tô đã ký tham gia hệ sinh thái tại sự kiện ra mắt.",
+        "Theo báo cáo được Pandaily dẫn lại, cách tính phí theo lượng token thực dùng cho phép doanh nghiệp nhỏ, gồm các nhóm tại cơ sở ươm tạo địa phương, sử dụng tài nguyên điện toán mà không phải tự dựng phòng máy hoặc mua thiết bị."
+      ],
+      "same_event_coverage_ids": [
+        "3f013b7d6f34e4d35594"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Huawei Ascend 950DT computing cluster in Wuxi",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "region_locked:Wuxi, China",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Vô Tích đưa cụm chip Ascend 950DT đầu tiên vào hoạt động, tính phí theo lượng token dùng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 10,
+          "why": 6,
+          "notable": 9,
+          "meaning": 4
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that the launched capacity is already locked up by long-term deals with leading customers, which tempers the 'open to small firms' message. The second-phase and overseas expansion plans are also missing.",
+            "fix": "Replace the duplicated fourth paragraph with outlet:p008: capacity secured by long-term agreements with leading customers, subsidized services for small and micro firms and startups, plans for a second phase and overseas markets, and the aim of becoming a node covering Wuxi and serving the Yangtze River Delta."
+          },
+          {
+            "question": "why",
+            "problem": "The cluster's stated purpose is missing: strengthening the supply of domestic high-performance computing for Liangxi's AI industry.",
+            "fix": "Add outlet:p004: it strengthens the supply of domestic computing for the AI industry and supports large-model training and inference, agent development and industrial upgrades."
+          },
+          {
+            "question": "notable",
+            "problem": "The text does not say who signed on in which role: Baidu AI Cloud, iSoftStone and the Jiangsu provider are ecosystem trading partners, while two local firms handle round-the-clock operations.",
+            "fix": "Say they signed as ecosystem trading partners, and that two local technology service firms signed as service partners for 24/7 operations and maintenance (outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Huawei's role and statement are missing.",
+            "fix": "Add that Huawei called the launch a phased result of the cooperation and a milestone for regional computing infrastructure, and pledged tools and support for scheduling, model adaptation and operating standards (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "49b65cb90af3d0c12d52fd1781512eba78c70a6fc27b5bc68b914871d2aaabff",
+        "scored_at": "2026-12-22T09:12:16.342174+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "49d0c8213d4f95bd9de6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "AI traffic cameras are one item in a broader deregulation package whose coverage centers on mobile pet cremation.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261222002900315",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0c9bdf31ddf88e257392"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9a2ab3c0b514c7b4521c",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/japan-says-us-chip-curbs-could-hurt-other-nations-sovereignty",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c12e773be195ef697689"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "cc2b699d2af9a3657326",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/22/tencent-opens-hy4-1-flash-beta-claiming-better-performance-at-one-twelfth-the-cost-of-hy4/",
+      "key_points": [
+        "Tencent mở đăng ký thử nghiệm công khai Hy4.1 Flash, mô hình AI gọn nhẹ thuộc dòng Hunyuan. Đây là đợt thử nghiệm qua WorkBuddy, tác nhân AI trên máy tính của Tencent có thể thực hiện công việc theo nhiều bước.",
+        "Người tham gia truy cập mô hình qua WorkBuddy; Tencent cấp quyền theo thứ tự đăng ký.",
+        "Người tham gia có thể dùng WorkBuddy để thử Hy4.1 Flash xử lý tác vụ nhiều bước, tạo mã giao diện và làm việc văn phòng thường ngày.",
+        "Tencent tuyên bố Hy4.1 Flash nhỉnh hơn mẫu Hy4 chủ lực ở tác vụ văn phòng thường ngày với chi phí bằng một phần mười hai; TechNode chưa nêu kết quả kiểm chứng độc lập cho so sánh này."
+      ],
+      "same_event_coverage_ids": [
+        "242ca662e2b7c6863c6e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tencent Hy4.1 Flash beta",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tencent mở đăng ký thử Hy4.1 Flash, tuyên bố tác vụ văn phòng nhỉnh hơn Hy4 với chi phí thấp hơn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/22/tencent-opens-hy4-1-flash-beta-claiming-better-performance-at-one-twelfth-the-cost-of-hy4/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.25,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "WorkBuddy, tác nhân AI trên máy tính của Tencent có thể thực hiện công việc theo nhiều bước",
+            "explanation": "outlet:p003 calls WorkBuddy only Tencent's desktop AI agent. Multistep task completion is what participants evaluate in the model, not a stated capability of WorkBuddy."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that Tencent also claims significant gains over the predecessor Hy4 Flash on workplace productivity tasks.",
+            "fix": "Add outlet:p002: according to Tencent, the model significantly improves on Hy4 Flash for workplace productivity tasks."
+          },
+          {
+            "question": "notable",
+            "problem": "The headline claim (slightly beats Hy4 at 1/12 the cost) is held to the last paragraph, while the first three paragraphs repeat access details.",
+            "fix": "Move the performance and cost claim from outlet:p001 into the first paragraph and merge the duplicated WorkBuddy access paragraphs."
+          },
+          {
+            "question": "what",
+            "problem": "Multistep capability is credited to WorkBuddy instead of being something testers evaluate in the model.",
+            "fix": "Describe WorkBuddy simply as Tencent's desktop AI agent (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "13612ce355b180a043bdc5f888d1591c4a96641ecd9cc3954f7eb891c0bd0c05",
+        "scored_at": "2026-12-22T09:12:16.342204+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d86cbb7735f26a720c92",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "078a8017dee3b6f0f46b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "890836217d14549eab98",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/",
+      "key_points": [
+        "Moonshot AI phát hành Kimi K3.2 Flash, mẫu Flash đầu tiên của hãng, có khả năng xử lý trực tiếp hình ảnh, video và tiếp nhận ngữ cảnh dài một triệu token. Hãng dự kiến công bố trọng số mô hình và mở truy cập API trong những tuần tới.",
+        "Mô hình được tối ưu cho việc chạy suy luận trên các chip AI của Trung Quốc, gồm Huawei Ascend 950DT và Alibaba T-Head Zhenwu 890.",
+        "Kimi K3.2 Flash đang được triển khai trên Kimi Work, Kimi Code, Kimi.com và ứng dụng Kimi trên điện thoại; TechNode cho biết mọi người dùng dự kiến có quyền truy cập trong vòng 24 giờ.",
+        "Theo Moonshot AI, mẫu Flash mới cân bằng tốt hơn giữa tốc độ, chi phí và hiệu năng, còn mẫu Pro chủ lực của hãng vẫn xử lý tác vụ phức tạp tốt hơn."
+      ],
+      "same_event_coverage_ids": [
+        "07ffbc6001526ea476d1",
+        "c7e4bcefb3db225f400e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Moonshot AI and Tencent AI model releases",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Moonshot phát hành Kimi K3.2 Flash xử lý ảnh và video; hãng nói K3.1 Pro vẫn mạnh hơn ở việc phức tạp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.8,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader misses the context Bloomberg gives: Chinese firms are emphasizing cost efficiency as Washington adds new curbs on China's technology development.",
+            "fix": "Add one sentence from coverage1:p002, attributed to Bloomberg and framed as context, not as Moonshot's motive."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "bb8e092750efc0c98487202384d53f4b3f13e123e0831de72553453a5dc5e02c",
+        "scored_at": "2026-12-22T09:12:16.342229+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "66da01b2cf3158492d59",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report",
+      "key_points": [
+        "Theo tin SCMP dẫn lại, DeepSeek dự định lần đầu thu phí người dùng chatbot trên web và ứng dụng điện thoại; đây là kế hoạch được đưa tin, chưa phải chính sách đã triển khai.",
+        "Tin này xuất hiện khi DeepSeek chuẩn bị cho đợt chào bán cổ phiếu lần đầu tại Thượng Hải vào năm sau; nguồn không nêu đây là lý do của kế hoạch thu phí.",
+        "Trong bài đăng hôm thứ Hai, LatePost cho biết DeepSeek dự kiến tính phí theo lượng dịch vụ người dùng sử dụng, khác với gói thuê bao nhiều cấp của phần lớn đối thủ.",
+        "Theo báo cáo dẫn nguồn ẩn danh, người dùng vẫn được dùng miễn phí theo mặc định nhưng số lần tương tác miễn phí sẽ có giới hạn; bản tin TechNode cho biết họ có thể chọn chuyển sang trả phí."
+      ],
+      "same_event_coverage_ids": [
+        "7c6d8568f919af0e6a60",
+        "7cb553aa121f8709a917"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek's reported consumer pricing plan",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "LatePost đưa tin DeepSeek dự định lần đầu thu phí chatbot web và ứng dụng theo lượng sử dụng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/22/deepseek-reportedly-plans-to-charge-consumers-for-the-first-time/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "61a3fedca30f96acda713df73962db76c6e84cc0acc3e9614a220ecde7b18d11",
+        "scored_at": "2026-12-22T09:15:54.537058+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ffe3481ec3c253b28bdc",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.34628",
+      "key_points": [
+        "Nhóm tác giả báo cáo rằng SMAT, cách để các tác nhân AI cùng tự tổ chức nhóm, đạt kết quả tổng hợp cao hơn các tác nhân chạy riêng lẻ, nhóm có người điều phối và nhóm có số thành viên cố định trên ba bài kiểm tra ProgramBench, SWE-sweep và Terminal-Bench 4.1, với chi phí không cao hơn.",
+        "Theo nhóm tác giả, ở công việc kéo dài, cách tổ chức phù hợp thay đổi theo tiến độ nên một người thiết kế vai trò từ trước hoặc một tác nhân điều phối khó theo kịp. Trong SMAT, mỗi tác nhân có quyền quyết định lúc thành viên tham gia, tạm dừng, tiếp tục hoặc rời nhóm và có thể cập nhật thông tin chung.",
+        "Trên ProgramBench, bài kiểm tra được dùng trong nghiên cứu, nhóm tác giả cho biết SMAT đạt mức điểm cao hơn nhóm 32 tác nhân 8,9 điểm với chi phí thấp hơn 43%.",
+        "Từ kết quả các bài kiểm tra này, nhóm tác giả kết luận rằng việc cả nhóm cùng tổ chức công việc có thể tạo ra lợi thế so với cách giao quyền tổ chức cho một tác nhân hoặc cố định cấu trúc nhóm từ trước."
+      ],
+      "same_event_coverage_ids": [
+        "eed109dc418e381e563b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Self-Managing Agent Teams research",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SMAT vượt nhóm 32 tác nhân 8,9 điểm trên ProgramBench với chi phí thấp hơn 43%",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.34628"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.25,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns the most striking result: SMAT built an SMT solver from scratch in three hours that outscored all five SMT-COMP 2026 track winners, with up to 147 active agents.",
+            "fix": "Add a paragraph on the SMT solver test, presented as the authors' test of whether agent teams can surpass in hours what human experts build over years (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The conclusion is softened to 'may create an advantage'. The source states that collective intelligence emerges when organizing becomes as collective as the work.",
+            "fix": "State the authors' conclusion at its own strength, attributed to them, and mention that members reshape both the team and the work (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The source compares SMAT with fixed-size decentralized teams. The Vietnamese only says 'teams with a fixed number of members'.",
+            "fix": "Describe that baseline as fixed-size decentralized teams (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "269377a1fbc2c666067a8598cc43b7a4e2f65691af5c7a287032fb7898ee0af4",
+        "scored_at": "2026-12-22T09:12:16.342282+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "fea0e00efa570c4a0aff",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.34577",
+      "key_points": [
+        "The first LLScenes release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++.",
+        "A coding agent constructs the scenes from multiple views, and the authors say they manually review every scene before release."
+      ],
+      "same_event_coverage_ids": [
+        "a1c499ee7f8fd0889cd1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "LLScenes dataset release",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "7078c1dd225e09e9132d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.34550",
+      "key_points": [
+        "Nhóm tác giả giới thiệu Ichnia-base và Ichnia-med, hai tác nhân AI (chương trình tự tìm kiếm và tổng hợp thông tin qua nhiều bước) cho nghiên cứu chung và y khoa. Theo kết quả họ báo cáo, Ichnia-med dẫn các tác nhân nhỏ trên hai bài kiểm tra về tạo và sửa hướng dẫn y khoa.",
+        "Nhóm tác giả nêu rằng nghiên cứu y khoa đòi hỏi tác nhân đánh giá độ vững và khả năng áp dụng của bằng chứng trước khi xem xét sửa hiểu biết hoặc khuyến nghị. Hai phiên bản Ichnia lưu câu trả lời dự kiến, bằng chứng thuận và nghịch cùng câu hỏi còn mở trong một trạng thái nghiên cứu có cấu trúc.",
+        "Ichnia-med đạt 52,4/100 trên MedProbeBench, bài kiểm tra tạo hướng dẫn, và 20,8/100 trên GuideEvo-Bench, bài kiểm tra sửa hướng dẫn. Trên mỗi bài, nhóm tác giả báo cáo mô hình vượt hai trong ba mô hình mã nguồn mở có trọng số công khai lớn hơn.",
+        "Kết quả cho thấy Ichnia-med có sức cạnh tranh trong các bài kiểm tra tổng hợp bằng chứng y khoa được nêu, nhưng việc vượt hai trong ba mô hình lớn hơn không có nghĩa nó dẫn toàn bộ nhóm đối chứng. Bài nghiên cứu báo cáo điểm kiểm tra về hướng dẫn, không báo cáo kết quả chăm sóc bệnh nhân."
+      ],
+      "same_event_coverage_ids": [
+        "1751b3fac8c7cf8bc4b2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Ichnia deep research agents",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Ichnia-med dẫn nhóm tác nhân nhỏ trên hai bài kiểm tra tạo và sửa hướng dẫn y khoa",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.34550"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.2,
+        "answers": {
+          "what": 7,
+          "why": 8,
+          "notable": 8,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that the authors will open-source Ichnia-base and release a subset of training data, or that they aim to connect emerging medical evidence with clinical practice.",
+            "fix": "Add the release plan and its stated purpose (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "Ichnia-base's results are absent: it led agents under 40B on six general benchmarks, with 88.1% on BrowseComp and 63.5% on the HLE text-only subset with tools. The 35B-A3B size is also missing.",
+            "fix": "Add one sentence on Ichnia-base's benchmark lead and the model size (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "'mã nguồn mở có trọng số công khai' blurs open-weight with open-source. The source says 'open-weight'.",
+            "fix": "Say 'mô hình trọng số mở' (open-weight) (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The structured research state is described without its purpose.",
+            "fix": "Say it preserves key information across context compression, and that each state update is checked against tool outputs (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "21468d19d12097145b95a4fb7975293cf39e3ed0b5c38013d84022be7a713838",
+        "scored_at": "2026-12-22T09:12:16.342317+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "21c97316b263eaae3cea",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.35187",
+      "key_points": [
+        "Nhóm tác giả cho biết SAND thu hẹp 87–104% chênh lệch độ chính xác giữa chế độ trả lời ngay và chế độ suy luận trên ba mô hình và hai bộ bài kiểm tra GSM8K, MATH-500, đồng thời tạo ít token hơn tới 41% so với suy luận.",
+        "Theo nhóm tác giả, suy luận thường tăng độ chính xác nhưng có thể tốn thêm hàng nghìn token cho mỗi câu hỏi. Họ thử 42 cách can thiệp vào mô hình và nhận thấy không cách nào xóa được chênh lệch giữa hai chế độ; SAND thay vào đó tạo hai bản nháp trả lời ngay và chỉ gọi suy luận khi chúng khác nhau.",
+        "Trên mô hình Qwen3-1.7B với GSM8K, cách can thiệp tốt nhất chỉ tăng độ chính xác của chế độ không suy luận 2 điểm, so với mức tăng 8 điểm khi suy luận, theo nhóm tác giả.",
+        "Kết quả trên ba mô hình và hai bộ bài kiểm tra cho thấy SAND có thể chọn lúc cần suy luận để thu hẹp chênh lệch độ chính xác; nhóm tác giả lưu ý mức tiết kiệm token giảm khi chênh lệch giữa hai chế độ lớn hơn."
+      ],
+      "same_event_coverage_ids": [
+        "7143187bcbdf50b0842e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Steerable Activation Nudge Decoding research",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SAND thu hẹp 87–104% chênh lệch độ chính xác giữa hai chế độ trên hai bài kiểm tra",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.35187"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.25,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader learns that token savings shrink for models with larger gaps, but not that the authors answer this with QuickSAND, which runs 1.4 to 2.9 times faster than reasoning on Apple silicon across all three models and both benchmarks.",
+            "fix": "Add QuickSAND and its speedup (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The mechanism is thinner than the source: one of the two drafts is steered by a 'thinking nudge', and SAND is training-free.",
+            "fix": "Say SAND needs no training and that one draft is nudged toward thinking (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "457dbed2ecb098570f5af7709ff2ae6d6220a217d4140f94cc51747fbc316f40",
+        "scored_at": "2026-12-22T09:12:16.342343+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "170b1b3638167106a951",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.34071",
+      "key_points": [
+        "CoSiT uses a vision-language agent to construct a 3D simulation scene from a visual observation of the real world.",
+        "The authors curated 3,944 paired real and simulated episodes to train and evaluate a video diffusion renderer.",
+        "On a 191-episode test set, the authors report that CoSiT outperformed four baselines on six rollout metrics."
+      ],
+      "same_event_coverage_ids": [
+        "d254b7156355ea0f12ca"
+      ],
+      "split_coverage_ids": [],
+      "subject": "CoSiT robot manipulation framework",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
