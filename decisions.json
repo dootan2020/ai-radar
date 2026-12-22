@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T05:16:42.337279+00:00",
-  "input_generated_at": "2026-12-22T04:47:13Z",
+  "generated_at": "2026-12-22T07:24:51.691294+00:00",
+  "input_generated_at": "2026-12-22T06:46:48Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -294621,10 +294621,10 @@
       "use_original_title": false,
       "source_url": "https://openai.com/index/voyager",
       "key_points": [
-        "OpenAI công bố Voyager, chương trình hợp tác với doanh nghiệp và tổ chức nghiên cứu; GPT-Ada là mô hình đầu tiên hãng cung cấp qua chương trình này. Theo OpenAI, khách hàng sẽ có thể dùng GPT-Ada trong Codex, qua OpenAI API và trên các nền tảng đối tác.",
-        "OpenAI nói Voyager cho đối tác tiếp cận các năng lực AI đang phát triển và cùng hãng tạo năng lực mới, một số có thể riêng cho từng quan hệ hợp tác. Hãng muốn dùng những gì học được từ các dự án đó để cải thiện các mô hình cung cấp rộng rãi.",
-        "Trong phần thiết kế chip của GDPx, bộ bài kiểm tra do SemiAnalysis phát triển để đánh giá nhiều tác vụ thiết kế, OpenAI cho biết GPT-Ada đạt 37,1 điểm ở chế độ persistent, còn Claude Fable 5.2 đạt 15,6 điểm. Ở một phép thử khác, OpenAI giao GPT-Ada bản yêu cầu bằng văn bản để thiết kế từ đầu lõi CPU RISC-V 64-bit phức tạp hơn loại 32-bit từng dùng để đánh giá mô hình.",
-        "OpenAI cho rằng kết quả GDPx gợi ra khả năng AI đảm nhận các tác vụ ngày càng phức tạp trong quá trình phát triển chip, từ thiết kế mạch đến kiểm tra hoạt động của mạch. Với robot, hãng nói vẫn còn quá sớm để biết năng lực của mô hình sẽ chuyển sang lĩnh vực này ra sao và công việc đó đòi hỏi tiêu chuẩn an toàn, độ tin cậy cao hơn nhiều."
+        "OpenAI công bố Voyager, chương trình hợp tác với doanh nghiệp và tổ chức nghiên cứu; GPT-Ada là mô hình đầu tiên hãng cung cấp qua chương trình. Theo OpenAI, khách hàng sẽ có thể dùng GPT-Ada trong Codex, qua OpenAI API và trên các nền tảng đối tác.",
+        "OpenAI nói Voyager nhằm giúp đối tác đạt kết quả trên những dự án quan trọng bằng cách cho họ tiếp cận năng lực AI đang phát triển và cùng tạo năng lực mới. Hãng dự định dùng điều học được từ các hợp tác đó để cải thiện các mô hình cung cấp rộng rãi nhanh và an toàn nhất có thể.",
+        "Trong phần thiết kế chip của GDPx, bộ bài kiểm tra do SemiAnalysis phát triển, OpenAI cho biết GPT-Ada đạt 37,1 điểm ở chế độ persistent, còn Claude Fable 5.2 đạt 15,6 điểm. Ở phép thử khác, OpenAI giao GPT-Ada thiết kế từ đầu lõi CPU RISC-V 64-bit, với mục tiêu vượt lõi tham chiếu trong giới hạn diện tích chip cố định và chạy đúng bộ lệnh RV64GC.",
+        "Theo OpenAI, GPT-Ada chạm ngưỡng Critical về an ninh mạng và ngưỡng High về năng lực sinh học, hóa học và tự cải thiện AI theo khung đánh giá của hãng; Voyager sẽ đưa năng lực mới đến một số đối tác theo từng bước để đánh giá hiệu quả và rủi ro. Riêng với robot, OpenAI thừa nhận vẫn còn quá sớm để biết năng lực của mô hình sẽ chuyển sang lĩnh vực này ra sao."
       ],
       "same_event_coverage_ids": [
         "1f1a707c770869e72b17",
@@ -294639,7 +294639,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "OpenAI mở chương trình Voyager với GPT-Ada; hãng công bố kết quả thử nghiệm thiết kế chip",
+      "editorial_headline_vi": "Ở phần thiết kế chip GDPx, GPT-Ada đạt 37,1 điểm chế độ persistent; OpenAI mở Voyager",
       "summary_sources": [
         {
           "id": "outlet",
@@ -294654,29 +294654,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.2,
+        "value": 9.05,
         "answers": {
-          "what": 9,
-          "why": 8,
-          "notable": 8,
+          "what": 10,
+          "why": 9,
+          "notable": 9,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader is not told that GPT-Ada meets OpenAI's Critical cybersecurity threshold and High thresholds for bio/chem and AI self-improvement. This is the main stated limit on the model.",
-            "fix": "Add one sentence that, under OpenAI's Preparedness Framework, GPT-Ada (like GPT-6.3 Astra) meets the Critical cybersecurity threshold and High bio/chem and self-improvement thresholds, which is why it is introduced iteratively through Voyager (outlet:p061)."
+            "problem": "The reader gets benchmark numbers but not what OpenAI says they show.",
+            "fix": "Add that OpenAI says the results suggest an inflection point in AI's ability to design increasingly complex chips from scratch (p005), and that AI can take on increasingly complex tasks across chip development (p012)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The risk thresholds are given without the safety context, which can leave the reader thinking the model is unchecked.",
+            "fix": "Add that GPT-Ada went through OpenAI's full safety, security and alignment testing, including with third-party evaluators, and comes with built-in safeguards (p061)."
           },
           {
             "question": "notable",
-            "problem": "The RISC-V test is described without its goal, so the reader does not know what GPT-Ada was asked to achieve.",
-            "fix": "State that the goal was to outperform an out-of-order RISC-V reference core within a fixed chip-area limit while correctly running RV64GC, with the microarchitecture left to the model (outlet:p007)."
+            "problem": "The GDPx comparison is given as two raw scores without the source's framing, and other headline results are missing.",
+            "fix": "State that 37.1 is more than twice Fable 5.2's 15.6 (p012). Optionally add OpenAI's claim, validated by SemiAnalysis, that GPT-Ada's software could cut a $100M hardware bill to as little as $28M for the same traffic (p016)."
           },
           {
-            "question": "why",
-            "problem": "The program's stated aim of helping partners get transformative results on their most important projects is missing.",
-            "fix": "Add that Voyager aims to help partners achieve transformative results on their most important projects, and that OpenAI will feed lessons into general models 'as quickly and safely as' possible (outlet:p002)."
+            "question": "meaning",
+            "problem": "'Quá sớm để biết' slightly overstates the hedge.",
+            "fix": "Render p037 as 'still in the early days of understanding' how the capabilities translate to robotics, and add that the work needs considerably higher safety and reliability standards."
           }
         ],
         "writer_boats": [
@@ -294684,8 +294689,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "9b98bbc5bf2c960e3e4ea519c3eaea0706ba40944e32d7f5dfc26f5693d47a74",
-        "scored_at": "2026-12-22T02:07:15.669063+00:00"
+        "prose_sha256": "baeae139a41a2c3d04f40235c391a16ecfb908b023a4b63c5bfc48c9e50b3e83",
+        "scored_at": "2026-12-22T07:21:19.959175+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -294804,10 +294809,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
       "key_points": [
-        "Instinct hợp tác với Amazon để AI agent (phần mềm AI thực hiện tác vụ) của mình có thể đưa sản phẩm trên Amazon vào gợi ý mua sắm. Theo The Verge, đây là trợ lý AI cá nhân của bên thứ ba đầu tiên có kết nối mua sắm Amazon được chấp thuận.",
-        "The Verge nhận định Instinct dường như tránh được một số lo ngại về quyền riêng tư và bảo mật mà Amazon từng nêu với các trợ lý AI khác, nhờ không tự động thực hiện toàn bộ việc mua hàng.",
-        "Người dùng nhận gợi ý sản phẩm Amazon trong Instinct rồi tự thanh toán trên ứng dụng hoặc website Amazon. Theo Instinct, tính năng này không cần thiết lập hay liên kết tài khoản.",
-        "Việc được chấp thuận đánh dấu một kết nối mua sắm mới cho trợ lý AI bên thứ ba, song phạm vi Instinct được nêu ở đây chỉ là gợi ý sản phẩm và chuyển người dùng sang Amazon để thanh toán."
+        "Instinct hợp tác với Amazon để trợ lý AI (phần mềm đưa ra gợi ý theo yêu cầu) của mình có thể giới thiệu sản phẩm trên Amazon. Theo The Verge, đây là trợ lý AI cá nhân của bên thứ ba đầu tiên được Amazon chấp thuận kết nối mua sắm, sau khi hãng chặn các trợ lý khác mua hàng trên nền tảng, gồm Muse của Meta.",
+        "The Verge nhận định Instinct dường như tránh được một số lo ngại về quyền riêng tư và bảo mật mà Amazon từng nêu với các trợ lý khác, nhờ không tự động thực hiện toàn bộ việc mua hàng.",
+        "Theo Instinct, người dùng có thể hỏi trợ lý để nhận gợi ý sản phẩm Amazon mà không cần thiết lập hay liên kết tài khoản, rồi tự thanh toán trên ứng dụng hoặc website Amazon.",
+        "Nhà sáng lập Noah Shinn nói công việc của Instinct là giúp người dùng tìm đúng sản phẩm, thay vì bán cho họ nhiều thứ hơn."
       ],
       "same_event_coverage_ids": [
         "e7712f5e16f33053f228"
@@ -294821,7 +294826,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Instinct được đưa sản phẩm Amazon vào gợi ý của AI, nhưng người dùng vẫn tự thanh toán",
+      "editorial_headline_vi": "Instinct được đưa sản phẩm Amazon vào gợi ý của trợ lý AI, còn người dùng tự thanh toán",
       "summary_sources": [
         {
           "id": "outlet",
@@ -294834,29 +294839,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.1,
+        "value": 9.55,
         "answers": {
-          "what": 8,
+          "what": 10,
           "why": 10,
-          "notable": 8,
-          "meaning": 6
+          "notable": 10,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader does not learn that Amazon blocked other agents, including Meta's Muse, which is what makes being first notable.",
-            "fix": "Add that Amazon had blocked other AI agents, including Meta's Muse, from shopping on its platform (outlet:p001)."
-          },
-          {
             "question": "meaning",
-            "problem": "The closing paragraph does not say why the deal matters for Instinct.",
-            "fix": "Say that The Verge calls it a significant achievement for Instinct, which launched its own app earlier this month and is a relative underdog among personalized AI agents (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The company's stated rationale is absent.",
-            "fix": "Add founder Noah Shinn's statement that Instinct's job is to help people find the right things, not sell more, combining its user understanding with Amazon's selection, pricing and delivery (outlet:p005)."
+            "problem": "The reader is not told why this matters for Instinct: the source calls it a significant achievement for a relative underdog that launched its own app earlier this month.",
+            "fix": "Add a sentence saying The Verge calls this a significant achievement for Instinct, a relatively small player in personal AI agents whose app launched earlier this month (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -294864,8 +294859,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "608237f8a43d35a4ba29f38a1aa54668bfe6520a53318a7c688fe65ab95d1b00",
-        "scored_at": "2026-12-22T02:07:15.669129+00:00"
+        "prose_sha256": "769b41cb4a488787cbebd42071e9de4be5e05d420e25c614cbb557d292d6a7a9",
+        "scored_at": "2026-12-22T07:24:51.669365+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -294937,10 +294932,10 @@
       "use_original_title": false,
       "source_url": "https://www.scmp.com/tech/big-tech/article/3378882/anthropics-claude-research-ban-goes-against-spirit-science-chinese-expert",
       "key_points": [
-        "Anthropic dự định chặn các nhà nghiên cứu bên ngoài dùng Claude để nghiên cứu và xây dựng mô hình AI, trong đó có nghiên cứu cách huấn luyện ban đầu với Claude Opus kế tiếp.",
-        "Kế hoạch được SCMP mô tả là hạn chế quyền tiếp cận của giới nghiên cứu bên ngoài; bài viết không nêu lý do Anthropic đưa ra hạn chế này.",
-        "Xiang Ligang, người sáng lập cổng viễn thông cctime.com, cho rằng động thái này cản trở phát triển công nghệ.",
-        "Theo Xiang, tiến bộ công nghệ dựa vào việc học hỏi lẫn nhau, nên việc dựng rào cản đi ngược tinh thần khoa học."
+        "Anthropic dự định chặn các nhà nghiên cứu bên ngoài dùng Claude để nghiên cứu và xây dựng mô hình AI, trong đó có nghiên cứu cách huấn luyện ban đầu bằng Claude Opus kế tiếp. Theo SCMP, kế hoạch gây phản ứng trên phạm vi toàn cầu; các nhà nghiên cứu và nhà phát triển Trung Quốc tham gia chỉ trích cùng những tiếng nói công nghệ như Elon Musk.",
+        "Phạm vi hạn chế mà SCMP nêu là việc nhà nghiên cứu bên ngoài dùng Claude để nghiên cứu và xây dựng mô hình AI.",
+        "Xiang Ligang, một người hoạt động lâu năm trong ngành công nghệ Trung Quốc và là người sáng lập cổng viễn thông cctime.com, cho rằng động thái của Anthropic cản trở phát triển công nghệ.",
+        "Theo Xiang, tiến bộ công nghệ đến từ học hỏi lẫn nhau, nên việc dựng rào cản đi ngược tinh thần khoa học. Ông cho rằng tiến bộ của con người không thể chỉ dựa vào một công ty hay một quốc gia."
       ],
       "same_event_coverage_ids": [
         "0a8f185106f0247f0832"
@@ -294957,7 +294952,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Kế hoạch hạn chế nghiên cứu dùng Claude Opus kế tiếp của Anthropic vấp phản đối",
+      "editorial_headline_vi": "Kế hoạch hạn chế nghiên cứu với Claude Opus kế tiếp của Anthropic vấp phản ứng toàn cầu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -294970,29 +294965,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.25,
+        "value": 9.7,
         "answers": {
-          "what": 6,
+          "what": 10,
           "why": 10,
-          "notable": 7,
-          "meaning": 7
+          "notable": 9,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The body never says who is objecting, so the reader does not learn that the backlash is global and includes Chinese researchers and Elon Musk.",
-            "fix": "Add that the plan triggered global backlash, with Chinese researchers and developers joining tech voices including Elon Musk (outlet:p003)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Xiang's broader point is dropped.",
-            "fix": "Add his remark that human progress cannot rely on just a single company or country (outlet:p005)."
-          },
-          {
-            "question": "notable",
-            "problem": "Xiang's standing is thinner than the source gives it.",
-            "fix": "Describe him as a Chinese tech veteran as well as founder of cctime.com (outlet:p004)."
+            "problem": "Paragraph 2 only repeats the scope already given in paragraph 1 and adds nothing for the reader.",
+            "fix": "Cut paragraph 2, or use it for something the source supports, such as SCMP calling the move 'sweeping' (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -295000,8 +294985,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "cee9c69c7380acc15896a898e7f14cc118e43201b1f931fc5f1b184f4eacd835",
-        "scored_at": "2026-12-22T02:07:15.669158+00:00"
+        "prose_sha256": "d66c170a57f4e037c239ff5954d1e1db0408f40550b4be8e56b9cd288d45839c",
+        "scored_at": "2026-12-22T07:21:19.959267+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -296032,10 +296017,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/deep-tech/tracing-the-nvidia-gpu-smuggling-trail",
       "key_points": [
-        "Chip AI NVIDIA đang được đưa vào Trung Quốc qua các bên trung gian, lô hàng bị đánh cắp và tuyến thương mại khác; Analytics India Magazine tổng hợp những vụ việc được đưa tin tại Đài Loan, Singapore, Hong Kong và Hàn Quốc.",
-        "Theo Analytics India Magazine, người mua Trung Quốc vẫn tìm bộ xử lý Blackwell của NVIDIA trong khi sản phẩm này bị hạn chế xuất khẩu trực tiếp sang nước họ. Bài báo nhận xét các bên trung gian có thể tận dụng nhiều khâu, từ mua hàng, khai báo người dùng cuối đến thông quan và lắp đặt máy chủ ở nước ngoài.",
-        "TVBS đưa tin gần 100 chip NVIDIA bị đánh cắp tại Ingrasys Technology, công ty con của Foxconn ở Đài Loan, và được cho là đã bán cho người mua tại Hong Kong và Trung Quốc đại lục. Ở một vụ khác, cáo trạng của Mỹ cáo buộc Shuwei Shao cùng các bên trung gian chuyển hơn 2,5 tỷ USD máy chủ chứa công nghệ NVIDIA tới Trung Quốc thay mặt Megaspeed.",
-        "Analytics India Magazine nhận xét việc thiết bị đi qua nhiều công ty và quốc gia cho thấy giới hạn của kiểm soát xuất khẩu, đồng thời đặt câu hỏi về khả năng NVIDIA theo dõi phần cứng sau khi bán. Riêng Megaspeed chưa bị nêu là bị cáo, và các hợp đồng mua phần cứng của công ty không chứng minh toàn bộ số hàng đã tới Trung Quốc."
+        "Ngày 17/12, Bộ trưởng Thương mại Mỹ Howard Lutnick thừa nhận một phần chip NVIDIA mua qua công ty điện toán đám mây Megaspeed ở Singapore đã tới Trung Quốc. Ông nói điều tra viên tin công ty đã chuyển hướng một số, nhưng không phải toàn bộ, chip mua được.",
+        "Theo Reuters được Analytics India Magazine dẫn lại, các công ty Trung Quốc đang tìm tuyến quá cảnh qua Hàn Quốc, Ba Lan và các nước Đông Âu khác sau khi Mỹ siết yêu cầu cấp phép chip tiên tiến tới một số nước Đông Nam Á.",
+        "Một điện tín ngoại giao Mỹ tháng 6/2026 do CBS News xem xét ước tính ít nhất 1,2 tỷ USD chip và phần cứng khác đã tới Trung Quốc qua các mạng lưới liên quan Đài Loan trong 18 tháng. TVBS đưa tin gần 100 chip NVIDIA bị lấy cắp khỏi Ingrasys Technology, công ty con của Foxconn tại Đài Loan, và bị cáo buộc bán cho người mua ở Hong Kong cùng Trung Quốc đại lục.",
+        "Analytics India Magazine nhận xét việc thiết bị đi qua nhiều công ty và quốc gia cho thấy giới hạn của kiểm soát xuất khẩu Mỹ, đồng thời đặt câu hỏi NVIDIA có thể theo dõi phần cứng sau bán hàng hiệu quả đến đâu. Riêng vụ Megaspeed, bài viết lưu ý các hợp đồng mua phần cứng AI NVIDIA trị giá 13,3 tỷ USD mà Reuters đưa tin không chứng minh toàn bộ số hàng đã tới Trung Quốc."
       ],
       "same_event_coverage_ids": [
         "3aba84d096cb60af1cf5"
@@ -296051,7 +296036,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nhiều tuyến đưa chip NVIDIA vào Trung Quốc bị điều tra, từ chip mất cắp đến máy chủ qua trung gian",
+      "editorial_headline_vi": "Bộ trưởng Mỹ thừa nhận một phần chip NVIDIA mua qua Megaspeed đã tới Trung Quốc",
       "summary_sources": [
         {
           "id": "outlet",
@@ -296066,29 +296051,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.8,
+        "value": 6.45,
         "answers": {
-          "what": 7,
-          "why": 8,
-          "notable": 8,
+          "what": 6,
+          "why": 6,
+          "notable": 6,
           "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "notable",
+            "problem": "The reader never learns of the December 8 DOJ indictment, the story's biggest concrete case: Shuwei Shao and two former Super Micro executives charged over more than $2.5 billion in servers diverted on behalf of Megaspeed.",
+            "fix": "Add the DOJ charges, the defendants and the $2.5 billion figure, and note that Megaspeed itself is not a defendant (p020-p021, p028)."
+          },
+          {
             "question": "what",
-            "problem": "The reader misses the US government's own admission that enforcement failed.",
-            "fix": "Add that on December 17 Lutnick told the Senate Banking Committee 'Smuggling happens' and that some chips bought through Megaspeed reached China (outlet:p008, outlet:p009)."
+            "problem": "The story reads as a single admission by an official, not an expanding smuggling network across several countries.",
+            "fix": "Open with the network of intermediaries, thefts and alternative routes bypassing export controls (p006-p007), with Lutnick's admission as one piece of evidence. Say he made it while testifying to the Senate Banking Committee and quote \"Smuggling happens\" (p009)."
           },
           {
             "question": "why",
-            "problem": "The reader does not learn that routes are moving as enforcement tightens.",
-            "fix": "Add that Chinese companies are exploring routes through South Korea, Poland and Eastern Europe after the US tightened licensing for Southeast Asia (outlet:p029)."
+            "problem": "The reader is not told what drives the smuggling.",
+            "fix": "State that Chinese buyers keep seeking Blackwell processors, which are barred from direct export to China (p010)."
           },
           {
             "question": "notable",
-            "problem": "The scale of the wider network is missing.",
-            "fix": "Mention the US cable estimate of at least $1.2 billion diverted through Taiwan-linked networks over 18 months (outlet:p014)."
+            "problem": "The black-market prices and the Taiwan prosecutions are missing.",
+            "fix": "Add the B300 servers advertised at about $2.7 million each with 32-unit minimums (p032-p033), or the August indictment of eight people over 74 Supermicro B300 servers (p016)."
           }
         ],
         "writer_boats": [
@@ -296096,8 +296086,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b1617f5fb2ca5c062813847557944f3a2ca9b0dc03e0e3a33557f505772314c7",
-        "scored_at": "2026-12-22T02:07:15.669396+00:00"
+        "prose_sha256": "b615d72073b11a06ce8ce2d71fa83d8dbb651c03934ec5ebad56c2236c6152cb",
+        "scored_at": "2026-12-22T07:21:19.959314+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -296705,10 +296695,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-news/coforge-adds-azure-based-ai-agents-to-its-it-operations-platform",
       "key_points": [
-        "Coforge mở rộng EvolveOps.AI cho vận hành công nghệ thông tin doanh nghiệp bằng các tác nhân AI (phần mềm nhận việc và thực hiện các bước xử lý) xây trên Microsoft Azure. Công ty cho biết nền tảng thuộc bộ Nuuron, có 28 tác nhân AI kết nối hơn 120 công cụ.",
-        "Coforge nói họ chọn Azure vì hạ tầng đám mây cùng các dịch vụ AI, giám sát, quản lý chi phí, bảo mật và quản trị.",
-        "Các tính năng mới trải từ quản lý dịch vụ, hạ tầng và đám mây đến FinOps, tức quản lý chi phí công nghệ. Trong an ninh mạng, Coforge cũng dùng tác nhân AI để tìm lỗ hổng và phối hợp khắc phục, nhưng các hành động rủi ro cao vẫn cần con người phê duyệt.",
-        "Coforge nói EvolveOps.AI đang hỗ trợ hơn 160 doanh nghiệp phát triển hoạt động dùng tác nhân AI. Tuy vậy, công ty chưa công bố bao nhiêu trường hợp đã vận hành thực tế hoặc khách hàng tiết kiệm được bao nhiêu chi phí."
+        "Coforge mở rộng nền tảng vận hành công nghệ thông tin EvolveOps.AI trên Microsoft Azure; công ty cho biết nền tảng có 28 tác nhân AI (phần mềm thực hiện các bước xử lý) kết nối hơn 120 công cụ. EvolveOps.AI thuộc bộ sản phẩm Nuuron và dùng các dịch vụ Azure, trong đó có máy ảo hỗ trợ GPU, Azure Monitor và Microsoft Cost Management.",
+        "Coforge nói họ chọn Azure vì hạ tầng đám mây, dịch vụ AI, khả năng giám sát, quản lý chi phí, bảo mật và quản trị của nền tảng này.",
+        "Các tính năng mở rộng bao gồm vận hành hệ thống tin cậy, quản lý dịch vụ, thiết bị người dùng cuối, hạ tầng, đám mây và FinOps (quản lý chi phí công nghệ). Coforge cũng giới thiệu quy trình bảy giai đoạn trong Nuuron để phát triển, thử nghiệm và triển khai tác nhân, với các điểm kiểm tra hiệu năng và quản trị; ở mảng an ninh mạng, hành động rủi ro cao vẫn cần con người phê duyệt.",
+        "Coforge nói EvolveOps.AI đang hỗ trợ hơn 160 doanh nghiệp phát triển hoạt động dùng tác nhân AI, nhưng bài báo lưu ý công ty chưa công bố bao nhiêu trường hợp đã vận hành thực tế hoặc khách hàng tiết kiệm được bao nhiêu chi phí."
       ],
       "same_event_coverage_ids": [
         "f27359fefd95520c90e5"
@@ -296722,7 +296712,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Coforge bổ sung 28 tác nhân AI trên Azure cho EvolveOps.AI, chưa công bố số triển khai thực tế",
+      "editorial_headline_vi": "Coforge thêm tác nhân AI trên Azure cho EvolveOps.AI, chưa công bố số triển khai thực tế",
       "summary_sources": [
         {
           "id": "outlet",
@@ -296735,24 +296725,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.9,
+        "value": 9.4,
         "answers": {
           "what": 10,
-          "why": 9,
-          "notable": 7,
+          "why": 10,
+          "notable": 8,
           "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The new seven-stage Agent Development Lifecycle platform is missing.",
-            "fix": "Add the seven-stage lifecycle for developing, testing and deploying agents, with its performance and governance checkpoints (outlet:p010)."
-          },
-          {
-            "question": "notable",
-            "problem": "The coverage list leaves out site reliability engineering and end-user computing.",
-            "fix": "Include SRE and end-user computing (outlet:p009)."
+            "problem": "The cybersecurity extension appears only as a human-approval condition, so the reader does not learn what was added.",
+            "fix": "Say Nuuron was extended into cybersecurity with agents that identify vulnerabilities and coordinate remediation, with human approval kept for high-risk actions (p011)."
           }
         ],
         "writer_boats": [
@@ -296760,8 +296745,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "4452701782be44dcac6cc685efae2045c4d4dbb952e0ca8418c107a5ee261f3e",
-        "scored_at": "2026-12-22T02:07:15.669786+00:00"
+        "prose_sha256": "3c56053f1680bd1504a8b7d26ca316be0bb3c568d9a8841dd9a200fae2073fb2",
+        "scored_at": "2026-12-22T07:21:19.959350+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -297199,10 +297184,10 @@
       "use_original_title": false,
       "source_url": "https://technode.com/2026/12/21/moonshot-ai-reportedly-begins-testing-kimi-k3-2-flash-with-1-million-token-context-window/",
       "key_points": [
-        "Theo TechNode dẫn thông tin từ tài khoản @lyraxana trên X, Moonshot AI được cho là đã bắt đầu thử Kimi K3.2 Flash, mẫu đầu tiên thuộc dòng Flash, với một nhóm nhỏ người dùng ban đầu.",
-        "Mẫu này được nói là giữ cửa sổ ngữ cảnh một triệu token, tức lượng nội dung có thể xử lý trong một lượt, đồng thời hỗ trợ ảnh, video và suy luận.",
-        "Theo thông tin được TechNode thuật lại, Kimi K3.2 Flash được nói là hỗ trợ ngữ cảnh một triệu token, xử lý ảnh và video, đồng thời có khả năng suy luận.",
-        "Thông tin hiện mô tả một đợt thử nghiệm với nhóm nhỏ theo nguồn tin @lyraxana, chưa xác nhận Kimi K3.2 Flash đã được phát hành rộng rãi."
+        "Theo TechNode dẫn thông tin từ @lyraxana trên X, Moonshot AI được cho là đã bắt đầu thử Kimi K3.2 Flash, mẫu đầu tiên của dòng Flash, với một nhóm nhỏ người dùng ban đầu.",
+        "Mẫu này được nói là có cửa sổ ngữ cảnh một triệu token (lượng nội dung có thể tiếp nhận trong một lượt), đồng thời xử lý ảnh, video và suy luận.",
+        "@lyraxana trước đó nói Kimi K3.2 đã tới mốc phát triển cuối và dự kiến ra mắt trong tháng 12.",
+        "Theo TechNode, LatePost từng đưa tin mẫu Flash sắp ra mắt sẽ hỗ trợ chạy suy luận trên chip AI nội địa; Moonshot cũng đã hợp tác với Huawei để điều chỉnh Kimi K3.1 Pro cho việc huấn luyện và suy luận trên phần cứng Ascend."
       ],
       "same_event_coverage_ids": [
         "2c1dd757fb8279255f24"
@@ -297229,38 +297214,22 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.65,
+        "value": 10.0,
         "answers": {
           "what": 10,
           "why": 10,
-          "notable": 9,
-          "meaning": 3
+          "notable": 10,
+          "meaning": 10
         },
         "hard_errors": [],
-        "findings": [
-          {
-            "question": "meaning",
-            "problem": "The reader misses the reported support for inference on domestic Chinese AI chips and the Huawei Ascend adaptation of K3.1 Pro.",
-            "fix": "Add LatePost's report on domestic-chip inference and the Ascend work, with attribution (p003)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The expected December release of Kimi K3.2 is missing.",
-            "fix": "Add that the tipster says K3.2 hit its final development milestone with release expected in December (p002)."
-          },
-          {
-            "question": "notable",
-            "problem": "Paragraph 3 repeats paragraph 2's specs word for word and wastes the room the chip and release points need.",
-            "fix": "Replace the duplicate paragraph with the p002 release timing and p003 chip details."
-          }
-        ],
+        "findings": [],
         "writer_boats": [
           "codex"
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "791b1c20bc57c2fd8c3f10ddaab84adbb83adc0e9e79d6a8b47a9afc23e8f443",
-        "scored_at": "2026-12-22T02:07:15.669865+00:00"
+        "prose_sha256": "5e7e151c2135ba6ef0f20c4429350a1524945afb83de80eaa2aab0713b45c2bd",
+        "scored_at": "2026-12-22T07:24:51.669411+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -297349,10 +297318,10 @@
       "use_original_title": false,
       "source_url": "https://technode.com/2026/12/21/deepseek-sweeps-top-three-spots-on-openrouter-as-latest-flash-model-hits-110-trillion-tokens-in-first-week/",
       "key_points": [
-        "Ba mẫu DeepSeek giữ ba vị trí đầu trên chợ mô hình AI OpenRouter theo lượng token được xử lý trong tuần; V4.1 Flash 1214 mới ra mắt xử lý 110 nghìn tỷ token trong tuần đầu.",
-        "Bảng xếp hạng đo lượng token sử dụng trên OpenRouter: V4.1 Flash 1214 chiếm 35,7% tổng lượng token của nền tảng.",
-        "V4.1 Flash 1214 xử lý 110 nghìn tỷ token trên OpenRouter trong tuần đầu; V4.1 Flash 1017 đứng thứ hai với 50,7 nghìn tỷ token, còn V4.1 Flash ban đầu đạt 11,6 nghìn tỷ token.",
-        "Trong giai đoạn 14–20/12, ba mẫu DeepSeek chiếm gần 56% số token được xử lý qua OpenRouter, cho thấy mức sử dụng tập trung trên nền tảng này. Theo phép tính của National Business Daily dựa trên dữ liệu OpenRouter, lượng token của các mẫu AI Trung Quốc tăng 47,2% so với tuần trước, còn các mẫu Mỹ giảm 22,1% trong cùng giai đoạn."
+        "Ba mẫu DeepSeek đứng đầu OpenRouter, chợ mô hình AI, theo lượng token được xử lý trong tuần; mẫu mới V4.1 Flash 1214 đạt 110 nghìn tỷ token trong tuần đầu, chiếm 35,7% tổng lượng của nền tảng.",
+        "Thứ hạng của OpenRouter dựa trên lượng token sử dụng hằng tuần; trong bảng này, V4.1 Flash 1017 đứng thứ hai và V4.1 Flash ban đầu đứng thứ ba.",
+        "V4.1 Flash 1017 xử lý 50,7 nghìn tỷ token, giảm 40% so với tuần trước, còn V4.1 Flash ban đầu xử lý 11,6 nghìn tỷ token qua OpenRouter.",
+        "Trong giai đoạn 14–20/12, ba mẫu DeepSeek chiếm gần 56% toàn bộ token được xử lý qua OpenRouter. Theo tính toán của National Business Daily từ dữ liệu OpenRouter cùng kỳ, các mẫu Trung Quốc xử lý 192,63 nghìn tỷ token, tăng 47,2% so với tuần trước, còn các mẫu Mỹ xử lý 26,88 nghìn tỷ token, giảm 22,1%."
       ],
       "same_event_coverage_ids": [
         "45c9250527bc59c40911"
@@ -297366,7 +297335,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Ba mẫu DeepSeek dẫn đầu OpenRouter theo lượng token tuần, chiếm gần 56% từ 14 đến 20/12",
+      "editorial_headline_vi": "Ba mẫu DeepSeek dẫn đầu OpenRouter theo token dùng trong tuần, chiếm gần 56% từ 14 đến 20/12",
       "summary_sources": [
         {
           "id": "outlet",
@@ -297379,38 +297348,22 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.95,
+        "value": 10.0,
         "answers": {
           "what": 10,
           "why": 10,
-          "notable": 8,
-          "meaning": 7
+          "notable": 10,
+          "meaning": 10
         },
         "hard_errors": [],
-        "findings": [
-          {
-            "question": "meaning",
-            "problem": "Without the absolute volumes, the reader cannot see how large the gap between Chinese and US models is.",
-            "fix": "Add 192.63 trillion tokens for Chinese models versus 26.88 trillion for US models (p003)."
-          },
-          {
-            "question": "notable",
-            "problem": "The 40% week-over-week drop for V4.1 Flash 1017 is missing, so the reader misses that the new version drew usage away from the old one.",
-            "fix": "Add that V4.1 Flash 1017's 50.7T was down 40% from the previous week (p002)."
-          },
-          {
-            "question": "notable",
-            "problem": "The 110T figure for V4.1 Flash 1214 is repeated across paragraphs 1 and 3, and the writer adds commentary ('cho thấy mức sử dụng tập trung') that the source does not state.",
-            "fix": "Remove the repetition and the commentary, and use the space for the p002 and p003 figures above."
-          }
-        ],
+        "findings": [],
         "writer_boats": [
           "codex"
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "5eefe4f1b62eca8fdf6c286c434548acc8d1b89d2d4f97d9eacf1c98e55d6d12",
-        "scored_at": "2026-12-22T02:07:15.669937+00:00"
+        "prose_sha256": "04db9c5172aee44bd741900febff2bb667454081452fb3ccbc4d3dfe3e134d26",
+        "scored_at": "2026-12-22T07:24:51.669470+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -300511,10 +300464,10 @@
       "use_original_title": false,
       "source_url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "key_points": [
-        "Trong một bài bình luận, tác giả nghi giá thấp của DeepSeek có thể làm Anthropic khó cạnh tranh và thúc đẩy hãng vận động dùng quy định để kiểm soát thị trường AI.",
-        "Tác giả cho rằng Anthropic đã biết từ ít nhất năm 2025 rằng mô hình của mình sẽ đắt hơn, không thể nhanh chóng hạ giá nên cần cách cạnh tranh khác. Ông cũng nói mô hình Anthropic đắt gấp sáu lần mỗi tác vụ so với một mô hình OpenAI tương đương.",
-        "Trong bảng giá API ước tính của tác giả, mỗi lượt gọi DS v4.1 Flash 1214 qua ModelRun tốn 0,000586 USD, thấp hơn 56,5 lần so với Claude Sonnet 5.5 qua Anthropic ở mức 0,033100 USD. Về chính sách, tác giả nói Anthropic muốn chính phủ phê duyệt mọi mô hình AI, kể cả mô hình mở, và là hãng AI tiên tiến duy nhất không ký thư kêu gọi chính phủ đừng chặn mô hình mở.",
-        "Tác giả thừa nhận các mô hình AI tiên tiến vẫn thông minh nhất, nhưng cho rằng không phải công việc nào cũng đáng trả mức giá cao. Ông cho rằng các bài đăng của Anthropic về nguy cơ AI và nỗi lo kéo theo dường như đang phát huy tác dụng; bài viết nêu việc hãng ủng hộ luật quản lý phòng thí nghiệm AI được California thông qua năm 2025."
+        "Trong bảng giá API ước tính mỗi lượt gọi, tác giả ghi DS v4.1 Flash 1214 qua ModelRun tốn 0,000586 USD, thấp hơn 56,5 lần so với Claude Sonnet 5.5 qua Anthropic ở mức 0,033100 USD. Từ mức giá thấp của DeepSeek, tác giả nghi Anthropic khó cạnh tranh và có thể đang vận động quy định để kiểm soát thị trường AI.",
+        "Theo tác giả, Anthropic đã biết từ ít nhất năm 2025 rằng mô hình của mình sẽ đắt hơn; tác giả cho rằng hãng khó nhanh chóng hạ giá nên cần cách cạnh tranh khác.",
+        "Bảng giá của tác giả ghi DS v4.1 Flash 1214 qua ModelRun rẻ hơn Claude Sonnet 5.5 qua Anthropic 56,5 lần theo chi phí ước tính mỗi lượt gọi API; qua Fireworks và Together, mức chênh lệch được ghi lần lượt là 51,9 và 39,4 lần.",
+        "Tác giả cho rằng các bài viết của Anthropic về rủi ro AI dường như đang có tác dụng, nhưng vẫn thừa nhận các mô hình AI tiên tiến là loại “thông minh nhất”. Tác giả đề xuất buộc doanh nghiệp chứng minh nguồn gốc dữ liệu và chịu trách nhiệm khi vi phạm pháp luật, đồng thời quy trách nhiệm cho người dùng nếu họ dùng AI gây hại."
       ],
       "same_event_coverage_ids": [
         "bf1b18c3754a8b228815"
@@ -300528,7 +300481,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tác giả nghi giá DeepSeek có thể thúc đẩy Anthropic vận động kiểm soát cả mô hình AI mở",
+      "editorial_headline_vi": "Tác giả ghi API DeepSeek qua ModelRun rẻ hơn Sonnet 5.5 56,5 lần, nghi Anthropic vận động siết AI mở",
       "summary_sources": [
         {
           "id": "outlet",
@@ -300543,34 +300496,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.6,
+        "value": 8.45,
         "answers": {
           "what": 9,
           "why": 10,
           "notable": 8,
-          "meaning": 7
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader sees only one California bill as proof that the lobbying is working. The source lists a broader push: the ASSURE Act putting state regulators inside AI companies, New York's bill, attorneys general asking courts to halt 'high-risk AI', and Super PACs funded by AI companies, including Anthropic's Public First PAC.",
-            "fix": "Add one sentence on the wider regulatory push and the Anthropic-linked Public First PAC (p051, p055-p057, p059-p060)."
+            "problem": "The reader never learns what lobbying the author accuses Anthropic of, so the headline's 'vận động siết AI mở' claim has no substance in the body.",
+            "fix": "Add the author's key evidence: Anthropic wants government approval for all AI models including open models (p046), and it was the only frontier provider that refused to sign the letter urging the government not to block open models (p045)."
           },
           {
             "question": "meaning",
-            "problem": "The reader does not learn what the author proposes instead: hold lawbreakers and harmful users liable, and require proof of where training data came from.",
-            "fix": "State briefly the author's alternative of holding companies and users accountable (p075-p076)."
+            "problem": "'Đang có tác dụng' is left vague; the source ties it to regulation actually being passed.",
+            "fix": "Say what the author means by working: California's 2025 AI-lab bill, which Anthropic supported (p050); the ASSURE Act (p051); and New York's own bill (p055)."
           },
           {
             "question": "notable",
-            "problem": "Only the single cheapest provider is shown, so the reader may think the gap is one outlier. The source shows seven providers all 34-56x cheaper, and DeepSeek's models are 3 of OpenRouter's top 5.",
-            "fix": "Say that every listed DeepSeek API provider is roughly 34-56x cheaper than Sonnet 5.5, and mention the OpenRouter ranking (p026-p032, p034)."
+            "problem": "Paragraph 3 repeats the 56.5x figure from paragraph 1 and leaves out other specifics the author uses.",
+            "fix": "Replace the repetition with the subscription comparison (DeepSeek on OpenCode Go is 3.5x cheaper than Claude, p019) or with DeepSeek holding 3 of OpenRouter's top 5 models (p034)."
           },
           {
-            "question": "what",
-            "problem": "The Vietnamese calls the author 'Ông' (he). The source never states the author's gender.",
-            "fix": "Use a gender-neutral reference such as 'tác giả' (p004)."
+            "question": "meaning",
+            "problem": "The concession that frontier models are 'smartest' is given without the author's point that follows it.",
+            "fix": "Add the author's point that you do not need the strongest model to write a CRUD app, so paying far more for the same work makes no sense (p035)."
           }
         ],
         "writer_boats": [
@@ -300578,8 +300531,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "fd18ee5b08d6a46e73280e9c724daeec698c78d2b71123ff52a4701f8337b550",
-        "scored_at": "2026-12-22T05:16:42.323911+00:00"
+        "prose_sha256": "23ee950e09cc1587aa0a8e4f7d75cec47763e3fe409ab45de132b632c74c0fe2",
+        "scored_at": "2026-12-22T07:21:19.959070+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -301006,6 +300959,504 @@
         "76b19a3245c9f66ce8ba"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "9de4126c63de1aecf3ba",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The fund targets several B2B technology sectors; AI is only one of them.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/triton-investment-advisors-closes-second-vc-fund-at-275-crore-exceeds-target-1",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e19fdd0525bb52ddf369"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f4d285c35f490b19debe",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261222005700320",
+      "key_points": [
+        "KT và LG Uplus ký các biên bản ghi nhớ riêng với Pickle, công ty khởi nghiệp AI của Mỹ.",
+        "Theo Yonhap, hai nhà mạng ký thỏa thuận để tìm cơ hội kinh doanh và mở rộng hạ tầng AI, viễn thông. KT cho biết sẽ kết nối ứng dụng Pickle với hệ thống token của mình để hỗ trợ dịch vụ vận hành ổn định và giảm chi phí.",
+        "Dữ liệu được Yonhap dẫn cho thấy Muse của Meta có 1,41 triệu người dùng, còn Dr.TalkTalk của Kakao có 1,23 triệu.",
+        "Yonhap nhận xét các thỏa thuận diễn ra khi Pickle tiếp tục là ứng dụng tác nhân AI (phần mềm thay người dùng thực hiện tác vụ) phổ biến nhất tại Hàn Quốc."
+      ],
+      "same_event_coverage_ids": [
+        "6794a3d10bfb24da2d7e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "KT and LG Uplus agreements with Pickle",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "KT và LG Uplus ký thỏa thuận riêng với Pickle khi ứng dụng đạt 2,68 triệu người dùng trong một tuần",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261222005700320"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.3,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 6,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader learns nothing about what LG Uplus agreed to.",
+            "fix": "Add that LG Uplus will support Pickle through its cloud and data center infrastructure, and that the two will look for joint AI-agent services by integrating Pickle with LG's free on-device AI calling and assistant app ixi-O (outlet:p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "KT's second commitment, authentication and identification systems for AI agents, is missing.",
+            "fix": "Add that KT and Pickle will build authentication and identification systems for AI agents that contact outside parties such as call centers for their users (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Muse and Dr.TalkTalk figures appear without Pickle's own figure in the body, so the reader cannot see the ranking or Pickle's growth.",
+            "fix": "In the body, state that Pickle had 2.68 million active users from Dec. 14 to Sunday, up about 62% week-on-week (Ideaware), and that Muse (1.41 million) and Dr.TalkTalk (1.23 million) came second and third (outlet:p007, outlet:p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ef5ab7b3bcbab271d404247c7a224a4892575b9a47ad146b71b07d2974156ce1",
+        "scored_at": "2026-12-22T07:10:59.045646+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2ba06075422a32877e2c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://technode.com/2026/12/22/china-mobile-places-3-9-billion-order-for-52000-ai-chips-all-from-huaweis-ascend-ecosystem/",
+      "key_points": [
+        "Đợt mua sắm thiết bị AI thứ hai cho giai đoạn 2026–2027 của China Mobile tiến gần hoàn tất, gồm 52.160 thẻ tăng tốc AI trị giá khoảng 26,656 tỷ nhân dân tệ trước thuế. Cả bảy nhà cung cấp vào danh sách đều là đối tác trong hệ sinh thái máy chủ Ascend của Huawei.",
+        "TechNode nhận định việc chia đơn hàng giữa nhiều nhà cung cấp có thể giảm rủi ro chuỗi cung ứng và giúp China Mobile linh hoạt hơn trong các đợt mua sau. Phần phân bổ của từng bên dao động từ 8,77% đến 21,05%; theo TechNode, kết quả này cho thấy China Mobile đang tránh phụ thuộc quá nhiều vào một nhà cung cấp.",
+        "Giá trị mua sắm bình quân mỗi thẻ tăng tốc AI là khoảng 570.000 nhân dân tệ trong đợt đầu tháng 9 gồm 20.480 thẻ, so với khoảng 510.900 nhân dân tệ trong đợt hai gồm 52.160 thẻ, giảm khoảng 10%. TechNode lưu ý cấu hình và dịch vụ đi kèm có thể khác nhau giữa hai đợt, nên các mức bình quân này không phải giá riêng của chip.",
+        "TechNode cho rằng cạnh tranh trong chuỗi cung ứng điện toán AI nội địa Trung Quốc đang chuyển từ việc có được chip sang khả năng đưa chúng vào hoạt động; hạn giao hàng 30 ngày sẽ là phép thử đầu tiên với các nhà cung cấp trong đợt mua này."
+      ],
+      "same_event_coverage_ids": [
+        "4311cfc6964da137bb48"
+      ],
+      "split_coverage_ids": [],
+      "subject": "China Mobile AI accelerator procurement",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "China Mobile tiến gần hoàn tất đợt mua thứ hai gồm 52.160 thẻ tăng tốc AI từ hệ sinh thái Ascend",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/22/china-mobile-places-3-9-billion-order-for-52000-ai-chips-all-from-huaweis-ascend-ecosystem/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader is not told why per-card values fell.",
+            "fix": "Add TechNode's explanation that Ascend supply capacity is improving and more server makers are competing, which makes quotations across the Ascend supply chain more competitive (outlet:p013, outlet:p014)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The scale of what comes next is missing.",
+            "fix": "Mention that China Mobile says its computing-related investment will exceed RMB 100 billion in 2027, and that TechNode calls this deal a possible preview of a much larger market (outlet:p018, outlet:p019)."
+          },
+          {
+            "question": "notable",
+            "problem": "The near-identical bids, which show suppliers have little room to win on price, are not mentioned.",
+            "fix": "Add that the seven total bids ranged from RMB 26.573 billion to RMB 26.739 billion, a spread under 0.7% (outlet:p010)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d60f39adbd20143e53c70f4343e5a927997f77c85b2794c9920f25f2447031d2",
+        "scored_at": "2026-12-22T07:10:59.045702+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c29f4b23a5aef2642461",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The source is a brief personal complaint with no substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ce63c4882bbc6dfb347a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c7b5321875453e45ab91",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/article/3378951/nvidias-jensen-huang-stresses-us-national-security-importance-letter-staff",
+      "key_points": [
+        "Jensen Huang apologized to Nvidia employees for personal failings in an internal letter.",
+        "Huang pledged tighter technology safeguards and new board oversight and compliance, security, and intelligence leadership."
+      ],
+      "same_event_coverage_ids": [
+        "1d0db976ed0142a81483"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Jensen Huang's letter to Nvidia staff",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      }
+    },
+    {
+      "id": "54aaebcec65e9cbc75ad",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/ai-agent-pickle-fund-capital-korea-altos-ventures-hongshan",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c0f3e1cf642c5b5327ae"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ebde1dda27c2a5efde77",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other",
+      "key_points": [
+        "Meta giới thiệu Muse Network, tính năng cho các Muse, tức tác nhân AI (phần mềm có thể thực hiện việc thay người dùng), liên lạc để phối hợp kế hoạch, dự án và việc cần theo dõi. Theo bài viết, Muse Network sẽ có trong ứng dụng Muse và WhatsApp; tính năng này cùng Muse Spaces chia sẻ sẽ có ở những nơi Muse được hỗ trợ.",
+        "Theo Meta, mỗi người vẫn giữ Muse, sở thích và thông tin cá nhân riêng khi các Muse cùng làm việc hướng tới mục tiêu chung.",
+        "Hai Muse trao đổi qua kênh mã hóa; bài viết cho biết người dùng có thể theo dõi cuộc trò chuyện theo thời gian thực trên trang kết nối và xem lại các lần tương tác. Người dùng cũng có thể thay đổi thông tin chia sẻ với từng người liên hệ bất cứ lúc nào; ở Muse Spaces chia sẻ, nhiều người có thể cùng lập danh sách mua sắm hoặc theo dõi buổi hòa nhạc và vé.",
+        "Analytics India Magazine nhận xét đợt ra mắt mở rộng hướng phát triển tác nhân AI cá nhân của Meta sang khả năng phối hợp giữa các tác nhân, bên cạnh việc trả lời yêu cầu riêng lẻ. Trong cách sử dụng bài viết mô tả, người dùng có thể xem lại tương tác và thay đổi thông tin chia sẻ với từng người liên hệ bất cứ lúc nào."
+      ],
+      "same_event_coverage_ids": [
+        "1e70fcf98d4aec3eb5ae"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Meta Muse Network",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Meta giới thiệu Muse Network: các Muse có thể phối hợp sau khi người nhận chấp nhận kết nối",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.0,
+        "answers": {
+          "what": 9,
+          "why": 2,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The stated purpose of the feature is missing.",
+            "fix": "Add that the feature is meant to reduce the back-and-forth of coordinating tasks among friends, family members and colleagues (outlet:p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The headline says Muses coordinate after the recipient accepts a connection, but the body never explains how connections work or what connected agents do.",
+            "fix": "Explain that users connect through the Network tab in the side menu or ask their agent to send an invitation, and that once it is accepted the agents can compare calendars, share information, answer queries and manage reminders (outlet:p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The user's control over who the Muse connects with and what it shares is missing. Meanwhile the point about changing shared information is said twice.",
+            "fix": "Replace the repeated sentence in the last paragraph with the fact that users decide who their Muse can connect with and what it can share, and that the agent weighs the relationship when choosing relevant details (outlet:p016)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1bf816655fb3b0cea0537ebe2f95b676fe5dbd74b6b6688543c233dbbe81f998",
+        "scored_at": "2026-12-22T07:10:59.045735+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3aea4b631f275b6a20be",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-22/japan-s-ibiden-says-production-capacity-all-taken-up-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "781de1336f60b2d08c41"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9ef1661d8046dc2d986a",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6c5b865e2cd8e7e9a09c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Public pushback against AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b2c3eb94e3426c1af9ab",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "key_points": [
+        "Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6 cho công việc lập trình, phân tích và thiết kế, kèm biện pháp bảo vệ ở các lĩnh vực rủi ro cao.",
+        "Anthropic cho biết họ đã hoãn phát hành Opus 5.6 vì biện pháp bảo vệ trước rủi ro sinh học cần được cải thiện thêm. Theo hãng, hệ thống sàng lọc thường chuyển yêu cầu có nguy cơ gây hại sang mô hình ít năng lực hơn và thông báo cho người dùng.",
+        "Chẳng hạn, hệ thống sàng lọc của Anthropic thường chuyển yêu cầu có nguy cơ gây hại sang mô hình ít năng lực hơn và báo cho người dùng; với Opus 5.6, yêu cầu liên quan đến huấn luyện ban đầu mô hình AI sẽ được chuyển sang Opus 5.5. Anthropic ước tính bộ lọc riêng cho loại công việc này tác động đến dưới 0,1% phiên sử dụng và cho biết nó không nhằm chặn công việc lập trình thông thường.",
+        "Anthropic thừa nhận các biện pháp bảo vệ hiện còn nghiêm ngặt và có thể ngăn một số người dùng làm công việc có ích. Hãng cho biết họ chọn bắt đầu với mức hạn chế chặt rồi thu hẹp dần khi giảm được các trường hợp chặn nhầm."
+      ],
+      "same_event_coverage_ids": [
+        "23287ee23216ff03a428",
+        "998aea55a85b711a698f",
+        "ae420655b4e759e6ca15",
+        "b17a4dcbe00e94fd3893",
+        "c94c35ddd30f2e8262f7",
+        "f14d8a0a84d1834f5547"
+      ],
+      "split_coverage_ids": [
+        "0656b5f9e81dcace0a99",
+        "ad1516f973f8c1c49d6b",
+        "d283ac2749260821fa68"
+      ],
+      "subject": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6 sau khi hoãn Opus để tăng cường bảo vệ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.05,
+        "answers": {
+          "what": 7,
+          "why": 9,
+          "notable": 3,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader learns nothing about what the new models can do. The text is all safeguards, and the classifier sentence is repeated almost word for word in paragraphs 2 and 3.",
+            "fix": "Replace the repeated sentence with the capability evidence: in 10 minutes Opus 5.6 built a working in-browser virtual computer in 3 of 5 attempts while Opus 5.5 failed (p089), and it finished a jigsaw puzzle in all 5 runs while Opus 5.5 finished none (p095)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told about cost or pricing, which is a central practical takeaway.",
+            "fix": "State that both models cost the same as their predecessors: Opus 5.6 at $4/$20 and Sonnet 5.6 at $2/$10 per million input/output tokens (p163). Add that Opus 5.6 beats Opus 5.5 at similar or lower cost per task, while Sonnet 5.6 costs about 10% more at default effort in Claude Code (p085)."
+          },
+          {
+            "question": "what",
+            "problem": "The source calls the models 'much more intelligent', and the Vietnamese leaves that out.",
+            "fix": "Keep 'much more intelligent models' from p001 in the lead."
+          },
+          {
+            "question": "what",
+            "problem": "The reader does not learn where the models are available or about the temporary usage increase.",
+            "fix": "Mention availability on Amazon Bedrock (coverage1:p002) and GitHub Copilot (coverage2:p002), and the up-to-2x usage limits on eligible paid plans from December 21 to January 3 (p005)."
+          },
+          {
+            "question": "why",
+            "problem": "The safeguards' scope is narrowed to biology and pretraining work, and a caveat about Sonnet 5.6 is missing.",
+            "fix": "Say the safeguards cover biology, cybersecurity, a narrow slice of AI research (LLM pretraining) and cryptography (p006). Note that Sonnet 5.6 does not have the pretraining classifier (p147)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f23e5e6ed297f61c2f2a4129182546716aab9545a716d5a4f4597c33f9408c29",
+        "scored_at": "2026-12-22T07:07:43.240287+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
