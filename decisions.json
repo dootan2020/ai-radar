@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T15:32:54.718125+00:00",
-  "input_generated_at": "2026-12-22T14:46:58Z",
+  "generated_at": "2026-12-22T17:22:53.250037+00:00",
+  "input_generated_at": "2026-12-22T16:47:02Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -303497,10 +303497,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-features/des-2026-data-stack-what-indian-data-teams-kept-and-dropped",
       "key_points": [
-        "Phân tích của Analytics India Magazine cho thấy hạ tầng và chất lượng dữ liệu dẫn đầu chương trình DES 2026: trong 49 phiên, mỗi nhóm chủ đề xuất hiện ở 20 phiên. Tạp chí phân loại theo tên hoặc bản tóm tắt phiên, và một phiên có thể được tính vào nhiều nhóm.",
-        "Theo Analytics India Magazine, ý tưởng data mesh được trình bày lại dưới tên platform engineering: không còn tên phiên nào nhắc data mesh hoặc data as a product trong năm 2026, so với ba phiên năm 2023. Một tọa đàm năm 2026 với đại diện GE Aerospace, Philips, Happiest Health và Intuit vẫn bàn về cách đội dữ liệu tư duy như đội sản phẩm.",
-        "Tên phiên nhắc agent (hệ thống AI thực hiện tác vụ) tăng từ năm phiên năm 2025 lên sáu phiên năm 2026; lớp ngữ nghĩa và ngữ cảnh xuất hiện trong 12 phiên năm 2026. Chẳng hạn, redBus trình bày lớp tri thức xây trên lakehouse, còn Tiger Analytics đề xuất một lớp tri thức giữa dữ liệu thô và agent.",
-        "Theo Analytics India Magazine, các chủ đề mới gồm agent sử dụng dữ liệu, lớp ngữ nghĩa và ngữ cảnh, danh mục và nguồn gốc dữ liệu, cùng kiểm soát chi phí. Chương trình hội nghị chỉ cho thấy điều giới kỹ sư muốn thảo luận, không chứng minh họ thực sự xây dựng gì; phần lớn phiên về agent bàn về những gì hệ thống dữ liệu cần cung cấp cho chúng."
+        "Theo phân tích của Analytics India Magazine (AIM), hạ tầng xử lý dữ liệu và chất lượng, độ tin cậy dữ liệu mỗi nhóm xuất hiện trong 20 trong số 49 phiên trình bày, tọa đàm và hội thảo tại Data Engineering Summit (DES) 2026. AIM phân loại các phiên theo tên hoặc bản tóm tắt được công bố; một phiên có thể thuộc nhiều chủ đề.",
+        "AIM ghi nhận phần lớn phiên về tác nhân AI (phần mềm thực hiện công việc qua nhiều bước) bàn về những gì hệ thống dữ liệu phải cung cấp cho chúng. Chẳng hạn, VeloDB trình bày cách kết hợp tìm kiếm theo vector và từ khóa trong Apache Doris để truy xuất dữ liệu cho tác nhân.",
+        "Tỷ lệ tên phiên nhắc đến AI tăng từ 8% tại DES 2023 lên 59% năm 2026, theo AIM. Tên phiên về data mesh (cách tổ chức dữ liệu thành sản phẩm do các nhóm phụ trách) giảm từ ba năm 2023 xuống không có năm 2026, nhưng AIM nhận xét ý tưởng vận hành nền tảng dữ liệu như sản phẩm vẫn còn.",
+        "AIM cho rằng chương trình hội nghị cho thấy kỹ sư muốn thảo luận điều gì và doanh nghiệp sẵn sàng đưa chủ đề nào lên sân khấu, nhưng không phản ánh đầy đủ những gì họ thực sự xây dựng."
       ],
       "same_event_coverage_ids": [
         "41be5d812299d0aca5fe"
@@ -303514,7 +303514,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "DES 2026: Hạ tầng dữ liệu vẫn dẫn đầu, agent tăng, còn data mesh đổi cách gọi",
+      "editorial_headline_vi": "DES 2026: 59% tên phiên nhắc AI, nhưng hạ tầng và chất lượng dữ liệu vẫn dẫn đầu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -303527,39 +303527,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.65,
+        "value": 8.55,
         "answers": {
           "what": 8,
           "why": 10,
-          "notable": 6,
+          "notable": 9,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The headline statistic is missing: the share of session titles mentioning AI rose from 8% in 2023 to 59% in 2026.",
-            "fix": "Add the AI-share trend, 8% to 31% to 42% to 59% (outlet:p025)."
-          },
-          {
-            "question": "notable",
-            "problem": "Agent growth is shown as five to six, which hides that no title used the word in 2023 or 2024.",
-            "fix": "Say agent titles went from zero in 2023 and 2024 to five in 2025 and six in 2026 (outlet:p026)."
+            "question": "meaning",
+            "problem": "The reader does not learn what was added besides AI. Semantic/context layers appeared in 12 sessions, and cost/ROI came up as a new thread in 8 sessions.",
+            "fix": "Add a sentence that semantic and context layers featured in 12 sessions and cost, spend or ROI in 8, as new themes for 2026 (outlet:p015, p026, p030)."
           },
           {
             "question": "what",
-            "problem": "The reader is never told what DES is, who runs it, or where and when the 2026 edition took place.",
-            "fix": "Identify DES as AIM's Data Engineering Summit, held in Bengaluru on May 14-15, 2026 (outlet:p010, p011)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The things teams kept, and the generic GenAI talks they dropped, are missing.",
-            "fix": "Mention that pipelines, streaming and lakehouses stayed, generic 'GenAI for data engineering' talks were dropped, and DES 2027 is organised around four matching tracks (outlet:p028-p031)."
+            "problem": "The topic ranking stops at the top two. The reader misses governance/lineage/privacy (17), streaming (15) and the 14 sessions each for agents and generative AI, which would show how AI compares with the infrastructure topics.",
+            "fix": "List the next topics with their counts: governance 17, streaming 15, AI agents and GenAI 14 each (outlet:p013, p014)."
           },
           {
             "question": "notable",
-            "problem": "Cost, a new thread, is listed without any figure.",
-            "fix": "Add that eight sessions raised cost or ROI, including Slice's 'Building AI Infrastructure Your CFO Can Defend' (outlet:p015)."
+            "problem": "The rise of agents as a title word is not quantified. The reader sees data mesh fall but not agents rise.",
+            "fix": "Add that no title used 'agent' in 2023 or 2024, five did in 2025 and six in 2026 (outlet:p026)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The forward-looking signal is missing: the organisers built DES 2027 around tracks that match the pattern.",
+            "fix": "Mention that DES 2027 (May 13-14, NIMHANS Convention Centre, Bengaluru) has four tracks: data for agents, real-time and streaming, trust and governance, and platform engineering (outlet:p031)."
           }
         ],
         "writer_boats": [
@@ -303567,8 +303562,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "2a20a3ed90cd44916e9528fc0736a10d944a2b39cbf9ce0a764a43f6ed9860cc",
-        "scored_at": "2026-12-22T15:30:06.535795+00:00"
+        "prose_sha256": "ce6bead7de1868359f1886a8099309fa02faaaada4dbd0cff24171a3be35e9fb",
+        "scored_at": "2026-12-22T17:20:29.430817+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -303650,10 +303645,10 @@
       "use_original_title": false,
       "source_url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
       "key_points": [
-        "Trong bài bình luận trên WIRED, tác giả cho rằng khán giả ngày càng dè chừng AI trong phim; nhóm khoa học dữ liệu Parrot Analytics cũng ghi nhận mối lo này khi xem xét khoảng 15.000 bình luận trên YouTube và Reddit. Theo phân tích của Parrot, lo ngại đó không phải lúc nào cũng ngăn người xem mua vé, nhưng họ có thể tìm hiểu nếu thấy điều gì đó bất ổn trong phim.",
-        "Trong báo cáo của Parrot, Christofer Hamilton nhận xét AI đã trở thành dấu hiệu của sự thiếu chăm chút, gợi liên tưởng đến cắt giảm chi phí và nghệ sĩ không được trả công. Phân tích của Parrot cho thấy người xem thường chấp nhận AI cho việc nhỏ như dựng hình thử hoặc chỉnh sửa một cảnh, còn nghi ngờ phim dùng AI rộng hơn có thể làm hại danh tiếng nhà làm phim.",
-        "Tác giả WIRED đối chiếu “Grodyssey”, video AI bị chê sau lời hứa làm phim về The Odyssey của Elon Musk, với phim The Odyssey của Christopher Nolan, tác phẩm thu hơn 1,8 tỷ USD. Tác giả còn nêu Project Hail Mary, phim được khen vì dùng rối thật cho nhân vật Rocky, đã thu 685 triệu USD trên toàn cầu.",
-        "Từ những trường hợp đó, tác giả WIRED cho rằng khán giả dường như sẵn lòng trả tiền cho trải nghiệm điện ảnh có bàn tay con người và các hãng phim nên chú ý."
+        "Nhóm khoa học dữ liệu của Parrot ghi nhận người xem lo ngại việc dùng AI trong phim qua khoảng 15.000 bình luận trên YouTube và Reddit, dù điều đó không phải lúc nào cũng ngăn họ mua vé. Theo WIRED, The Odyssey của Christopher Nolan thu hơn 1,8 tỷ USD.",
+        "Theo báo cáo của Christofer Hamilton, AI bị gắn với hình ảnh thiếu chăm chút và cắt giảm chi phí, ngay cả khi phim không dùng AI. Phân tích của Parrot cho thấy người xem thường chấp nhận AI ở việc nhỏ như dựng hình thử hoặc chỉnh một cảnh, nhưng nghi ngờ dùng AI rộng hơn có thể hại danh tiếng nhà làm phim.",
+        "Tác giả WIRED đối chiếu video AI “Grodyssey” bị chê với The Odyssey của Nolan; tác giả cũng nêu Project Hail Mary được khen vì dùng rối thật cho nhân vật Rocky và thu 685 triệu USD toàn cầu. Một ví dụ khác là Dune: Part Three, phim không dùng AI và đạt 78 triệu USD doanh thu nội địa cuối tuần ra mắt, theo bài viết.",
+        "Tác giả WIRED cho rằng khán giả có vẻ sẵn lòng trả tiền cho trải nghiệm điện ảnh chân thực, nhưng các hãng phim chưa chắc sẽ lắng nghe. Sau thương vụ Skydance mua Warner Bros. Discovery trị giá 111 tỷ USD, tác giả nêu lo ngại rằng mục tiêu phát hành ít nhất 30 phim mỗi năm của David Ellison, người ca ngợi AI, có thể không đi cùng những dự án tham vọng như trước."
       ],
       "same_event_coverage_ids": [
         "f3b5b9f549a2e0fdf2ed"
@@ -303671,7 +303666,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "WIRED: “The Odyssey” thu hơn 1,8 tỷ USD, còn người xem dè chừng AI trong phim",
+      "editorial_headline_vi": "The Odyssey thu hơn 1,8 tỷ USD; WIRED cho rằng khán giả dè chừng AI, nhưng hãng phim chưa chắc lắng nghe",
       "summary_sources": [
         {
           "id": "outlet",
@@ -303684,34 +303679,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.55,
+        "value": 8.5,
         "answers": {
           "what": 8,
-          "why": 8,
-          "notable": 8,
-          "meaning": 5
+          "why": 9,
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader is left thinking the story ends on an upbeat note. The source's main caveat, that studios may not listen, is missing.",
-            "fix": "Add that the author fears consolidation after Skydance's $111B Warner Bros. Discovery acquisition, and David Ellison's 30-films-a-year goal while calling AI 'the biggest creative unlock in modern history', could crowd out ambitious hand-made films (p011-p013)."
+            "question": "what",
+            "problem": "The reader takes WIRED's claim about audiences as an established finding. The source frames it as the writer's hunch from their own feeds, which Parrot's limited comment data 'validated'.",
+            "fix": "Note that the writer calls this a hunch, possibly skewed by cinephile feeds, and that Parrot's analysis of 15,000 comments supported it (outlet:p004, outlet:p005)."
           },
           {
-            "question": "what",
-            "problem": "The author's own hedging and the limits of the evidence are thinner than in the source.",
-            "fix": "Note that the author says it 'seems that way to me' and calls the Parrot data preliminary (p004, p009). Hamilton disclosed that an LLM was used to classify the comments (p008)."
+            "question": "meaning",
+            "problem": "Ellison comes across only as an AI booster. The source also reports that he believes audiences want hand-crafted movies.",
+            "fix": "Add that Ellison has said audiences want hand-crafted films, while the worry is whether that holds at 30 films a year (outlet:p012)."
           },
           {
             "question": "why",
-            "problem": "The reader misses that the AI stigma attaches to films whether or not AI was actually used.",
-            "fix": "Add Hamilton's point that AI 'attaches to films regardless of whether AI was used' (p007)."
-          },
-          {
-            "question": "notable",
-            "problem": "Other supporting cases are omitted, so the box-office argument rests on two films.",
-            "fix": "Optionally mention Dune: Part Three (no AI, $78M domestic opening) or Backrooms ($400M), whose director criticized AI (p009-p010)."
+            "problem": "The unpaid-artists part of the AI stigma is dropped, and Hamilton's role is not given.",
+            "fix": "Identify Hamilton as an industry insights manager at Parrot Analytics and include 'unpaid artists' in the stigma (outlet:p005, outlet:p007)."
           }
         ],
         "writer_boats": [
@@ -303719,8 +303709,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "c872175e30c5669a29a15986d130c0c7ba1df05d115112b573514b142c7e2ddb",
-        "scored_at": "2026-12-22T13:11:12.804119+00:00"
+        "prose_sha256": "389bd8fbe7bac23dbf83ed84d847352c896fb0f33ee3921d387ed78ed153c01c",
+        "scored_at": "2026-12-22T17:20:29.430854+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -303742,10 +303732,10 @@
       "use_original_title": false,
       "source_url": "https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accounts",
       "key_points": [
-        "Trong bản phân tích về khoản thanh toán AI agent khởi tạo mà người dùng không mong muốn, Brian Shearer nêu rằng ngân hàng vẫn chịu trách nhiệm đối với sai sót theo Đạo luật Chuyển tiền Điện tử Mỹ, ngay cả khi người dùng đã cho phép agent truy cập.",
-        "Ông dẫn tin Axios ngày 22 tháng 10 cho biết các ngân hàng bắt đầu chật vật với lượng AI agent truy cập hệ thống trực tuyến.",
-        "Ông phân biệt giao dịch không được cho phép, khi người dùng không giao thông tin đăng nhập cho agent, với sai sót mà ngân hàng vẫn phải chịu trách nhiệm dù agent đã được cho phép.",
-        "Theo ông, dù ngân hàng có thể là bên chịu trách nhiệm trước tiên về giao dịch sai do AI agent khởi tạo, công ty AI cuối cùng cũng có thể phải chịu trách nhiệm."
+        "Brian Shearer phân tích rằng ngân hàng thường phải bù tổn thất từ giao dịch không được cho phép, tức người dùng không giao thông tin đăng nhập cho AI agent (chương trình AI có thể thực hiện tác vụ thay người dùng). Theo ông, ngân hàng còn chịu trách nhiệm về “sai sót” theo Đạo luật Chuyển tiền Điện tử Mỹ, kể cả khi agent đã được cho phép.",
+        "Ông nêu rằng các công ty AI đã mở rộng sang dịch vụ tài chính tiêu dùng trong năm 2026.",
+        "Trong các ví dụ Shearer nêu, Meta ra mắt Muse vào tháng 9; agent này có thể mua sắm và giao dịch thay người dùng. Ông cũng nêu dịch vụ tư vấn tài chính của OpenAI và agent tư vấn tài chính của Claude.",
+        "Theo ông, dù ngân hàng có thể chịu trách nhiệm trước tiên về giao dịch sai do agent khởi tạo, công ty AI cuối cùng cũng có thể phải chịu trách nhiệm."
       ],
       "same_event_coverage_ids": [
         "ae249695e1755ad2aa20"
@@ -303761,7 +303751,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Brian Shearer: Ngân hàng vẫn chịu trách nhiệm về sai sót khi AI agent đã được phép giao dịch",
+      "editorial_headline_vi": "Brian Shearer: Ngân hàng có thể chịu trách nhiệm cả khi AI agent được phép vào tài khoản",
       "summary_sources": [
         {
           "id": "outlet",
@@ -303785,18 +303775,18 @@
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader misses that AI companies giving financial advice now count as 'financial institutions' with their own compliance obligations.",
-            "fix": "Add this point and the banks' third-party oversight, privacy and security obligations (p005)."
-          },
-          {
-            "question": "why",
-            "problem": "The context explaining why the brief exists is missing: AI firms' push into consumer finance and agents logging in with consumer credentials.",
-            "fix": "Mention OpenAI's financial advice service, Meta's Muse agent and Claude's financial advisor agent in 2026. Say these agents use usernames, passwords and two-factor credentials to access accounts (p003-p004)."
+            "problem": "The reader does not learn that AI companies giving financial advice now count as 'financial institutions' with their own compliance duties, or that banks carry oversight, privacy and security obligations.",
+            "fix": "Add both points from outlet:p005."
           },
           {
             "question": "what",
-            "problem": "The baseline rule is only implied: the bank must cover losses on unauthorized transactions.",
-            "fix": "State explicitly that the bank generally has to cover losses when the transaction is unauthorized, meaning the consumer did not give the agent credentials (p005)."
+            "problem": "The mechanism is missing: agents enter bank systems with the consumer's own credentials, including 2FA, as if they were the consumer.",
+            "fix": "State that agents use consumer usernames, passwords and two-factor credentials to access accounts (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The pressure behind the brief is left out: banks are struggling with the new volume of AI agents.",
+            "fix": "Add the Axios report of October 22 that banks are struggling with the agent volume (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -303804,8 +303794,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "a95886d7766d19d001c39a91577b08dee9a4aa88522fb24737406ad646047a4d",
-        "scored_at": "2026-12-22T13:11:12.804247+00:00"
+        "prose_sha256": "369fde2177f45c5d426dbab01447e12eb26a95269fa8b7829d11102f96132de0",
+        "scored_at": "2026-12-22T17:20:29.430880+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -303913,10 +303903,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-features/the-ai-startups-that-made-it-to-the-billion-dollar-club-in-2026",
       "key_points": [
-        "Theo số liệu BestBrokers được Analytics India Magazine dẫn lại, 54 startup AI đạt định giá từ 1 tỷ USD trong năm 2026 tính đến tháng 9; 35 công ty đặt tại Mỹ. Bài viết ghi nhận các công ty theo đuổi nhiều hướng, từ hạ tầng tính toán và mô hình AI đến công cụ viết mã, tạo nội dung và tự động hóa công việc.",
-        "Suhani Doshi của Mela Ventures cho rằng vốn và khả năng đưa sản phẩm đến khách hàng là hai yếu tố phân biệt các startup AI thành công. Theo bà, nhà đầu tư năm nay trả mức định giá kỳ lân cho sức hút thực tế với khách hàng, chứ không chỉ cho một mô hình mạnh.",
-        "Sarvam phát triển mô hình cho ngôn ngữ Ấn Độ và đạt định giá 1,5 tỷ USD, còn nền tảng Emergent dùng tác nhân AI (phần mềm thực hiện nhiều bước công việc) để tạo ứng dụng từ yêu cầu bằng ngôn ngữ tự nhiên.",
-        "Analytics India Magazine nhận xét định giá tỷ USD mới là một cột mốc: sau vòng gọi vốn, các công ty vẫn phải biến niềm tin của nhà đầu tư thành khách hàng trả tiền, sản phẩm đáng tin cậy và tăng trưởng có thể duy trì."
+        "Theo BestBrokers được Analytics India Magazine dẫn lại, 54 startup AI thành kỳ lân trong năm 2026 tính đến tháng 9, gồm 35 công ty đặt tại Mỹ; tổng định giá của 54 công ty là 164 tỷ USD. Bài viết tập trung vào các kỳ lân gắn với Ấn Độ: Neysa cung cấp hạ tầng điện toán, Sarvam phát triển mô hình cho ngôn ngữ Ấn Độ, còn Emergent tạo ứng dụng từ yêu cầu bằng ngôn ngữ tự nhiên.",
+        "Suhani Doshi, Phó chủ tịch phụ trách đầu tư tại Mela Ventures, xem vốn và khả năng đưa sản phẩm đến khách hàng là hai yếu tố phân biệt các startup AI thành công. Theo Doshi, nhà đầu tư trả mức định giá kỳ lân cho khả năng thu hút khách hàng thực tế, chứ không chỉ cho một mô hình mạnh.",
+        "Sarvam đạt định giá 1,5 tỷ USD vào tháng 6 sau khi huy động 234 triệu USD trong đợt chốt đầu tiên của vòng Series B; Emergent đạt cùng mức định giá vào tháng 7 và cho biết đã có khách hàng trả tiền.",
+        "Analytics India Magazine nhận xét định giá tỷ USD mới là một cột mốc: sau vòng gọi vốn, các công ty còn phải biến niềm tin của nhà đầu tư thành khách hàng trả tiền, sản phẩm đáng tin cậy và tăng trưởng bền vững."
       ],
       "same_event_coverage_ids": [
         "5b76c5ec6d7daed50d0c"
@@ -303930,7 +303920,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "BestBrokers: 54 startup AI thành kỳ lân tính đến tháng 9/2026, nhưng định giá chỉ là một cột mốc",
+      "editorial_headline_vi": "BestBrokers: 54 startup AI thành kỳ lân tính đến tháng 9/2026; Neysa, Sarvam và Emergent góp mặt",
       "summary_sources": [
         {
           "id": "outlet",
@@ -303945,39 +303935,40 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.45,
+        "value": 6.9,
         "answers": {
-          "what": 6,
-          "why": 9,
-          "notable": 4,
+          "what": 7,
+          "why": 8,
+          "notable": 5,
           "meaning": 9
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "BestBrokers: 54 startup AI thành kỳ lân tính đến tháng 9/2026; Neysa, Sarvam và Emergent góp mặt",
+            "explanation": "The source gives BestBrokers' 54 count (p039) in the US section and never says Neysa, Sarvam or Emergent are on BestBrokers' list. The headline credits their inclusion to BestBrokers without support. The three companies come from the outlet's own India section (p010-p028)."
+          }
+        ],
         "findings": [
           {
-            "question": "what",
-            "problem": "Neysa is left out entirely, although the key takeaways highlight it as a headline Indian unicorn (p004). The India focus of the piece is also lost.",
-            "fix": "Add Neysa: a Mumbai GPU-cloud provider that became a unicorn in February with up to $1.2B in financing led by Blackstone, at about a $1.4B valuation (p014-p015). Frame the story as a 2026 unicorn roundup centred on India (p010-p011)."
-          },
-          {
             "question": "notable",
-            "problem": "Emergent appears without the traction numbers that back Doshi's point about customer traction.",
-            "fix": "Add that Emergent raised $130M at a $1.5B valuation and reported a $120M annualised revenue run rate and more than 200,000 paying customers (p026-p027)."
+            "problem": "Neysa, the first unicorn the article profiles, gets no specifics. The reader never learns about its funding, valuation or GPU build-out.",
+            "fix": "Add that Neysa became a unicorn in February via a financing arrangement of up to $1.2B led by Blackstone, at about a $1.4B valuation (p015). Also add that it plans more than 20,000 GPUs in India and has an 8,192-GPU cluster online in Mumbai (p016-p017)."
           },
           {
             "question": "what",
-            "problem": "The BestBrokers statistic leaves out the combined value.",
-            "fix": "Add that the 54 companies were valued at a combined $164B (p039)."
+            "problem": "The headline links the three Indian companies to BestBrokers' 54-company count, which the source does not do.",
+            "fix": "Split the claims. Credit the 54 count to BestBrokers (p039) and present Neysa, Sarvam and Emergent as the outlet's own profiles of India's new AI unicorns (p010-p011)."
           },
           {
             "question": "notable",
-            "problem": "Sarvam's round details are missing.",
-            "fix": "Add the $234M Series B first close, led by HCLTech, in June (p021)."
+            "problem": "Emergent's traction is reduced to 'has paying customers', which drops the figures the source gives.",
+            "fix": "Add the $130M Series C (p026), the $120M annualised revenue run rate and the more than 200,000 paying customers at the time of funding (p027)."
           },
           {
             "question": "why",
-            "problem": "Calling Doshi 'bà' assigns a gender the source does not state.",
-            "fix": "Refer to her by name and title, VP of Investments at Mela Ventures (p029), without a gendered pronoun."
+            "problem": "The second expert view on where value went is missing.",
+            "fix": "Add Mehta's view that value went to the infrastructure layer and to companies that own the customer's outcome, while thin wrappers got squeezed (p036)."
           }
         ],
         "writer_boats": [
@@ -303985,8 +303976,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "183d20588be232955f321fdd3b1821504448d909abe3a109cd8b93151bcca7ec",
-        "scored_at": "2026-12-22T15:14:12.402470+00:00"
+        "prose_sha256": "ecd4de242b07dcaa2aaea51aeae1254dc5fa53a352e280835cd5a8d42254bf29",
+        "scored_at": "2026-12-22T17:20:29.430688+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -304041,10 +304032,10 @@
       "use_original_title": false,
       "source_url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
       "key_points": [
-        "Trong bài viết nêu quan điểm cá nhân trên 404 Media, tác giả kể rằng mình nhận ngày càng nhiều tin nhắn Signal rõ ràng do AI viết, đôi khi chính người gửi cũng thừa nhận điều đó. Tác giả nói đây không phải thay đổi do Signal tạo ra: ứng dụng từng là nơi họ trò chuyện trực tiếp với nguồn tin, bạn bè và gia đình.",
-        "Tác giả 404 Media đoán một số người dùng AI vì thấy ngại khi liên hệ nhà báo hoặc không biết nên viết gì, rồi nghĩ công cụ sẽ soạn lời nhắn tốt hơn. Theo tác giả, câu chữ do AI tạo ra dễ nhận thấy và làm họ không muốn tiếp tục trò chuyện.",
-        "Một người gửi tin về Proton’s Lumo LLM đã xin lỗi và xác nhận dùng Lumo sau khi tác giả đề nghị họ đừng viết bằng AI. Ở cuộc phỏng vấn về một sự cố an ninh mạng, người được hỏi gửi bản tường thuật ngôi thứ nhất do AI viết và nói nội dung chính xác; tác giả cho biết họ không thể trích dẫn nó như lời người ấy đã nói.",
-        "Với tác giả 404 Media, những tin nhắn đó làm Signal không còn là nơi họ có thể chắc mình đang trò chuyện bằng lời của người khác; đây là trải nghiệm và nhận định của tác giả, không phải kết luận về mọi người dùng."
+        "Trong bài viết trên 404 Media, tác giả kể rằng những tin nhắn do AI viết đã xuất hiện trên tài khoản Signal cá nhân mà ông dùng để trao đổi với nguồn tin, bạn bè và gia đình. Tác giả nói sự thay đổi này đến từ người gửi tin, không phải từ Signal.",
+        "Theo tác giả, người liên hệ với nhà báo có thể thấy e ngại hoặc không biết nên viết gì, rồi nghĩ ChatGPT hay Claude sẽ soạn lời nhắn tốt hơn. Ông nhận xét văn bản do AI tạo ra dễ nhận biết và khiến ông không muốn tiếp tục trò chuyện với người gửi.",
+        "Trong một cuộc phỏng vấn qua tin nhắn về sự cố an ninh mạng, người được hỏi gửi bản tường thuật ở ngôi thứ nhất rồi cho biết đã dùng AI để viết; tác giả nói ông không thể dùng văn bản đó làm lời trích dẫn của người này. Ở trường hợp khác, một người nhắn cho ông về Proton’s Lumo LLM và sau đó thừa nhận đã dùng Lumo để soạn tin.",
+        "Với tác giả, Signal từng là nơi cuối cùng trên mạng mà ông tin mình đang trò chuyện trực tiếp với người khác; giờ ông nói mình không còn chắc điều đó. Ông phân biệt trải nghiệm này với email, nơi tin nhắn do AI tạo ra đã xuất hiện và người dùng đã quen với bộ lọc thư rác."
       ],
       "same_event_coverage_ids": [
         "2a3332fdbeb7903c488e"
@@ -304058,7 +304049,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nhà báo 404 Media nói không thể trích dẫn lời phỏng vấn do AI viết, dù người gửi khẳng định nội dung đúng",
+      "editorial_headline_vi": "Nhà báo 404 Media nói tin nhắn do AI viết đã xuất hiện trên Signal cá nhân, nơi từng dành cho trò chuyện trực tiếp",
       "summary_sources": [
         {
           "id": "outlet",
@@ -304071,29 +304062,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 8.5,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 8,
-          "notable": 9,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The headline puts a secondary anecdote (p007) ahead of the main point.",
-            "fix": "Lead with the main point: AI-generated messages are now reaching the journalist's personal Signal, the last place they felt sure they were talking to humans (p002, p011)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The added hedge 'not a conclusion about all users' understates the author's suggestion that readers have likely seen a similar shift. The email and SMS contrast is also dropped.",
-            "fix": "Say the author imagines readers may see the same shift in their own apps (p002). Add that email and phone channels were already flooded with spam, which made Signal different (p010)."
-          },
-          {
             "question": "why",
-            "problem": "The author's stated objection is missing.",
-            "fix": "Add that the author finds being addressed through AI text dismissive and condescending, because they want to hear a human's own experience (p006)."
+            "problem": "The author's main objection is missing: they want to hear from a person, and AI-written messages are dismissive and condescending.",
+            "fix": "Add that the author is not a customer-support bot to deploy AI against, and finds AI-generated messages dismissive and condescending (p006)."
+          },
+          {
+            "question": "what",
+            "problem": "The Vietnamese calls the author 'ông' (he), but the source never states the author's gender.",
+            "fix": "Use a neutral reference such as 'tác giả' or 'nhà báo' instead of 'ông' throughout."
           }
         ],
         "writer_boats": [
@@ -304101,8 +304087,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "464a537a3b1cbd16838860118c7c50d165ee44c6453b380686d74c46fbd9fe34",
-        "scored_at": "2026-12-22T15:14:12.402541+00:00"
+        "prose_sha256": "68149676aa51213620a46d1a95ad8b537c83447b8cb1f44868ae022fe410d9f2",
+        "scored_at": "2026-12-22T17:20:29.430751+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -304345,10 +304331,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/22/2026/amazon-opens-up-to-ai-agents-with-instinct-deal",
       "key_points": [
-        "Amazon công bố thỏa thuận cho Instinct, trợ lý AI trò chuyện bằng văn bản, duyệt danh sách sản phẩm của hãng; Muse của Meta vẫn bị chặn. Kết nối này còn giới hạn: khách phải thanh toán trên Amazon, nơi hãng có thể hiển thị quảng cáo.",
-        "Ông không tiết lộ điều khoản tài chính của thỏa thuận.",
-        "Khi tác giả bài Semafor yêu cầu Instinct mua găng tay sưởi, trợ lý đưa liên kết tới trang Amazon có ba lựa chọn. Tác giả thấy chuyến mua sắm nhanh và hợp yêu cầu hơn, nhưng chưa phải thay đổi lớn.",
-        "Semafor đặt câu hỏi liệu Muse, Dots và các đối thủ sẽ ký thỏa thuận công khai tương tự hay tìm quan hệ sâu hơn để tự xử lý thanh toán và hưởng phần từ mỗi giao dịch."
+        "Amazon cho trợ lý AI Instinct duyệt danh sách sản phẩm, nhưng người dùng vẫn phải thanh toán trên trang Amazon. Thỏa thuận này chỉ mở quyền truy cập ở mức hạn chế; Meta’s Muse vẫn bị Amazon chặn.",
+        "Ben Schwerin, giám đốc kinh doanh Instinct, cho rằng hoa hồng và phí liên kết là mô hình lâu dài khả thi hơn quảng cáo; mức hoa hồng có thể tới 10% trong một số chương trình Amazon. Ông từ chối tiết lộ điều khoản tài chính của thỏa thuận.",
+        "Khi tác giả Semafor yêu cầu Instinct mua găng tay sưởi, trợ lý đưa liên kết tới trang Amazon có ba lựa chọn. Theo Schwerin, sản phẩm được tài trợ có thể xuất hiện trên trang Amazon, nhưng không hiện trong chatbot.",
+        "Ben Schwerin, giám đốc kinh doanh Instinct, coi thỏa thuận là bước đầu có thể dẫn tới trải nghiệm mua sắm liền mạch hơn, dù hiện tại khách vẫn phải hoàn tất giao dịch trên Amazon."
       ],
       "same_event_coverage_ids": [
         "311adf0ae4bf4beeea58"
@@ -304364,7 +304350,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Amazon cho Instinct duyệt sản phẩm, nhưng khách vẫn phải thanh toán trên trang của hãng",
+      "editorial_headline_vi": "Amazon cho Instinct duyệt sản phẩm nhưng giữ thanh toán trên trang của hãng; Muse vẫn bị chặn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -304377,34 +304363,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.2,
+        "value": 7.65,
         "answers": {
           "what": 9,
           "why": 6,
-          "notable": 6,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "Paragraph 2 says 'Ông không tiết lộ điều khoản tài chính' but no man has been introduced, so the reader cannot tell who declined to disclose the terms.",
-            "fix": "Name him as Ben Schwerin, Instinct's chief business officer, who declined to discuss the financial terms of the Amazon deal (outlet:p003)."
-          },
-          {
             "question": "why",
-            "problem": "Instinct's business reason for the deal is missing.",
-            "fix": "Add that Schwerin suggested Instinct sees commissions and affiliate fees as a more viable long-term model than ads: \"We want to monetize outcomes\" (outlet:p003)."
-          },
-          {
-            "question": "notable",
-            "problem": "The commission figure and how ads are handled are missing.",
-            "fix": "Add that commissions can reach 10% under certain Amazon programs (outlet:p003), and that sponsored listings may appear only on Amazon's own site, not in the chatbot (outlet:p004)."
+            "problem": "The reader does not learn why checkout stays on Amazon.",
+            "fix": "Add that users must check out on Amazon itself, where the company can serve ads (p002)."
           },
           {
             "question": "meaning",
-            "problem": "The reader does not learn that Instinct calls this a first step toward more seamless shopping.",
-            "fix": "Add Schwerin's framing of the partnership as a first step toward a more 'seamless' shopping experience (outlet:p003)."
+            "problem": "The source's closing question about competitors is missing.",
+            "fix": "Add that the open question is whether Muse, Dots and other rivals strike their own public deals or hold out for deeper partnerships that let them handle checkout and take a cut of each sale (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told why keeping sponsored listings out of the chatbot matters.",
+            "fix": "Add that this could appease shoppers who don't want their agents swayed by pay-to-play arrangements (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The writer's hands-on verdict is missing.",
+            "fix": "Add that the test was essentially a faster, more personalized shopping trip: not bad, but not life-changing (p002)."
           }
         ],
         "writer_boats": [
@@ -304412,8 +304398,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "3c056274ef4cee8872f45c721d6852619175245088d3cb5b9a8abaf18fbae2b9",
-        "scored_at": "2026-12-22T15:19:04.711580+00:00"
+        "prose_sha256": "56a589350235cc6f6fb1ac27f37b08a2beb7d1817f71f9ab557ae03adce24a82",
+        "scored_at": "2026-12-22T17:20:29.430786+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -304564,10 +304550,10 @@
       "use_original_title": false,
       "source_url": "https://metr.org/blog/2026-12-22-amazon-ergo/",
       "key_points": [
-        "Sau khi xem xét lượng bằng chứng hạn chế, METR nhận định rủi ro mất kiểm soát từ Amazon Ergo khó cao hơn rủi ro từ những mô hình AI tiên tiến mạnh nhất đang được công khai.",
-        "METR cho rằng nguyên nhân chính là năng lực của Ergo chưa đủ để gây rủi ro mất kiểm soát nghiêm trọng. Do dự kiến rủi ro thấp hơn các mô hình công khai mạnh nhất, METR đề xuất cách xem xét bằng chứng ở phạm vi hạn chế cho đợt làm việc này.",
-        "METR nói bằng chứng đã xem không cho thấy Ergo lệch khỏi mục tiêu đáng kể hơn hoặc khó kiểm soát hơn các mô hình công khai khác; tuy nhiên, phạm vi xem xét này không thể loại trừ khả năng đó.",
-        "Theo METR, kết luận hiện tại chỉ dựa trên một đợt xem xét dùng ít thời gian chuyên trách của nhân viên; đánh giá toàn diện rủi ro mất kiểm soát sẽ cần quyền tiếp cận sâu hơn và số giờ làm việc lớn hơn nhiều."
+        "Dựa trên lượng bằng chứng hạn chế, METR nhận định rủi ro mất kiểm soát từ Amazon Ergo khó cao hơn rủi ro từ những mô hình AI công khai mạnh nhất.",
+        "METR cho rằng năng lực của Ergo chưa đủ để gây rủi ro mất kiểm soát nghiêm trọng. Nhóm cũng nói bằng chứng đã xem không cho thấy Ergo lệch khỏi mục tiêu đáng kể hơn hoặc khó kiểm soát hơn các mô hình công khai khác, nhưng phạm vi đánh giá này không thể loại trừ khả năng đó.",
+        "Amazon còn xem bài viết trước khi đăng và góp ý phần mô tả đợt làm việc; METR nói họ đã tiếp thu góp ý mà không lược bỏ kết luận hay thông tin quan trọng.",
+        "METR nhấn mạnh đây chỉ là lần xem xét dùng ít thời gian chuyên trách của nhân viên; theo nhóm, đánh giá toàn diện sẽ cần quyền tiếp cận sâu hơn và số giờ làm việc lớn hơn nhiều bậc độ lớn. Vì vậy, nhận định rủi ro của METR chỉ nằm trong phạm vi bằng chứng đã xem và không loại trừ khả năng Ergo khó kiểm soát hơn các mô hình công khai khác."
       ],
       "same_event_coverage_ids": [
         "6ba0a79f73ba686f2cca"
@@ -304581,7 +304567,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Qua đánh giá bằng chứng hạn chế, METR thấy rủi ro mất kiểm soát của Amazon Ergo khó vượt các mô hình công khai mạnh nhất",
+      "editorial_headline_vi": "Qua đánh giá bằng chứng hạn chế, METR thấy rủi ro mất kiểm soát từ Amazon Ergo khó vượt các mô hình công khai mạnh nhất",
       "summary_sources": [
         {
           "id": "outlet",
@@ -304594,29 +304580,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.65,
+        "value": 7.5,
         "answers": {
-          "what": 10,
+          "what": 8,
           "why": 10,
-          "notable": 6,
-          "meaning": 9
+          "notable": 5,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader does not know what evidence the conclusion rests on.",
-            "fix": "State that Amazon supplied capability benchmark scores and answers to a questionnaire on capabilities, alignment and control factors (outlet:p002-p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "The disclosure that Amazon reviewed the post before publication is missing.",
-            "fix": "Add that Amazon reviewed the post and gave feedback on how the engagement was described, which METR incorporated without redacting conclusions (outlet:p001)."
+            "problem": "The reader does not know what evidence METR reviewed.",
+            "fix": "State that Amazon supplied capability benchmark scores, alongside other public models, and questionnaire answers on capabilities, alignment and control factors (outlet:p002-p004)."
           },
           {
             "question": "meaning",
-            "problem": "'Orders of magnitude more' employee-hours is softened to 'much larger'.",
-            "fix": "Keep the 'orders of magnitude' scale from outlet:p006."
+            "problem": "The reason for the limited format is missing: METR chose it because it expected lower risk, and would have asked for much more access if it had greater concerns.",
+            "fix": "Add the rationale from outlet:p006."
+          },
+          {
+            "question": "what",
+            "problem": "The engagement's nature as light-touch and experimental is not conveyed.",
+            "fix": "Describe it as a light-touch, experimental engagement (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -304624,8 +304610,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "f04b2d0fdc417e8b0c5959439402a9f2bb4090e933157a6e1f6b21222643c1ed",
-        "scored_at": "2026-12-22T15:14:12.402702+00:00"
+        "prose_sha256": "4ed61778ad72b8b2e8c85bbd74085dab3e9cc99c58d3199ce4adde339ebe1f8d",
+        "scored_at": "2026-12-22T17:20:29.430904+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -304890,6 +304876,637 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "fe5c30f30227b2e6a0ee",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "key_points": [
+        "Cognition đã đưa Devin, trợ lý AI viết mã, lên iPhone và iPad sau giai đoạn thử nghiệm iOS có danh sách chờ. Ứng dụng đã được phép phát hành trên App Store.",
+        "Devin chạy trên đám mây và tiếp tục làm việc khi lập trình viên đóng ứng dụng; lúc cần họ góp ý, ứng dụng gửi thông báo đến điện thoại hoặc máy tính bảng.",
+        "Lập trình viên có thể bắt đầu một phiên viết mã trên điện thoại, rồi duyệt và hợp nhất PR (đề nghị đưa phần mã đã sửa vào dự án) ngay tại đó. Ứng dụng cho tải miễn phí; gói Devin Pro và Max mua trong ứng dụng lần lượt có giá 25,99 USD và 259,99 USD mỗi tháng.",
+        "TechCrunch nhận xét lần phát hành này cho thấy AI agent (công cụ tự thực hiện các bước công việc) đang tự động hóa nhiều phần viết mã, trong khi con người vẫn giám sát."
+      ],
+      "same_event_coverage_ids": [
+        "dc16451ed9a374001222"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Devin for iPhone and iPad",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Cognition đưa Devin lên iPhone và iPad, cho phép duyệt và hợp nhất mã ngay trên điện thoại",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that in-app prices are slightly higher than prices on Devin's website.",
+            "fix": "Add that the in-app prices are a bit higher than buying directly from Devin's website, likely to cover App Store fees (outlet:p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "Two telling details are missing: one of Devin's bots built the Android app, and the app has live voice sessions.",
+            "fix": "Mention that a Devin bot built the Android app, now in open testing (outlet:p002), and that live voice sessions allow hands-free use (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "947b6f0b9c663b7a7ec71887cd79af5bfe1f8e7750c3ed69c3f6e72ab8ca6751",
+        "scored_at": "2026-12-22T17:07:08.762976+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1847ea4fb5a34b43f86e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "key_points": [
+        "Meta ra mắt Muse Network, nơi các Muse của những người tin cậy có thể liên lạc và phối hợp với nhau. Muse là AI agent (trợ lý AI có thể thực hiện các bước công việc) gắn với từng người dùng.",
+        "Theo TechCrunch, mạng này được thiết kế để Muse của người thân hoặc bạn bè cùng xử lý việc chung, như đối chiếu lịch tìm giờ gặp, trả lời câu hỏi và lập kế hoạch theo sở thích chung.",
+        "Theo Meta, người dùng có thể chia sẻ “spaces” — ứng dụng nhỏ hoặc công cụ tương tác tạo bằng cách mô tả cho Muse — như danh sách mua sắm và kế hoạch chuyến đi; chúng có thể đặt công khai hoặc riêng tư.",
+        "TechCrunch nhận xét lần ra mắt này gợi ra khả năng AI agent sẽ hỗ trợ kết nối giữa người với người trong tương lai. Meta cho rằng sự phối hợp ấy có thể giúp người dùng bớt lo việc sắp xếp; mỗi Muse cũng có thể nhắc hoặc xin người dùng chấp thuận khi cần."
+      ],
+      "same_event_coverage_ids": [
+        "29cb55c9ce6b0f052c05"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Meta Muse Network",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Meta ra mắt Muse Network để trợ lý AI của những người tin cậy phối hợp lịch hẹn và kế hoạch",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.4,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns how privacy is handled when agents exchange information.",
+            "fix": "Add that Muse-to-Muse communication runs over an encrypted channel and that each Muse decides which details to share based on the relationship, for example sharing more with a partner's Muse than with a colleague's, as Meta claims (p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text doesn't say that each Muse knows its user's preferences and context, such as a connected calendar.",
+            "fix": "Mention that each Muse understands its user's preferences and context, including a connected calendar, and can handle logistics such as scheduling pickups or adjusting travel plans (p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader doesn't learn how to join or invite someone.",
+            "fix": "Add that users open the Muse Network from the side menu of the Muse app, or ask their Muse to send an invitation directly to another person (p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "9ad2c9ecc4361071757ed70deff528740f17c9cf636e335640fa0e47e6f39696",
+        "scored_at": "2026-12-22T17:10:38.285989+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b9942d251297383d3aff",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported succession plan concerns Nvidia leadership; AI is not the story's main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ad792cd2c0fb214ca86b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fe5b08f752c018d44dd3",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "key_points": [
+        "Một số y tá tại Mỹ phản đối việc bệnh viện đưa công cụ AI vào xếp lịch, theo dõi bệnh nhân và ghi hồ sơ khi họ có ít cơ hội góp ý. Trong khảo sát của công đoàn NNU với hơn 250 y tá về phần mềm xếp lịch Timpani, nhiều người nói lịch làm việc gây thiếu nhân sự và tăng lo ngại về an toàn người bệnh.",
+        "Các bệnh viện và công ty công nghệ nói AI giúp cải thiện quy trình làm việc trong hệ thống y tế đang chịu nhiều áp lực; một số y tá lại cho rằng các công cụ này khiến công việc của họ khó hơn.",
+        "Tại một bệnh viện ở Fort Walton, Florida, công cụ xếp lịch phân công y tá chăm sóc tới 15 bệnh nhân và làm tới sáu ngày liên tiếp, mỗi ngày 12 giờ. Y tá Drew Davis nói công cụ không tính đến sự khác biệt về kinh nghiệm, có lúc xếp y tá mới vào khoa mà không có y tá lâu năm; HCA thì nói Timpani giúp đổi ca dễ hơn.",
+        "Lo ngại về thiếu nhân sự và an toàn người bệnh là ý kiến của nhiều y tá trong khảo sát của NNU, chưa phải kết quả đo tác động của Timpani lên bệnh nhân. Ở chiều ngược lại, HCA nói các y tá của hệ thống nhận được 98% nguyện vọng xếp lịch qua hàng triệu ca làm việc mỗi năm."
+      ],
+      "same_event_coverage_ids": [
+        "b2bc3f22990cc4f4c986",
+        "e394ff620247fbb3233f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI tools in hospital nursing",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [
+          "Drew Davis"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Y tá Mỹ lo công cụ AI xếp lịch gây thiếu người trực; HCA nói phần mềm đáp ứng 98% nguyện vọng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.3,
+        "answers": {
+          "what": 8,
+          "why": 6,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader gets only the hospitals' rationale, not the union's argument for why the tools are being deployed.",
+            "fix": "Add NNU's argument that the tools are deployed to cut labor costs amid a nurse retention crisis (outlet:p009), and Wells's view that management uses them to obscure decisions (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The concrete consequence, union action, is missing.",
+            "fix": "Mention that Timpani's rollout spurred HCA Fort Walton nurses to unionize with NNU in 2025, and that HCA Mission nurses made new technology subject to collective bargaining (outlet:p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "Readers are not told that Palantir built Timpani for HCA, or what Palantir says in its defence.",
+            "fix": "State that Timpani was built by Palantir for HCA (outlet:p010), and give Palantir's statement that its software does not make decisions for hospitals (outlet:p020)."
+          },
+          {
+            "question": "what",
+            "problem": "The AI Now Institute report is omitted.",
+            "fix": "Add that an AI Now Institute report found problems with scheduling, data-privacy transparency and new pressure metrics (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f336eba652062c993cb1e89899f8c0350fb99c08b2eaf8048b826618c10cf081",
+        "scored_at": "2026-12-22T17:07:08.763127+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e3a8bc350aa065c05836",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1d3862a78b2a0b735a51"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI companies' efforts to shape US rules",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b73896b84bc1f87705b8",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-22/wedbush-sees-long-term-opportunity-for-anthropic-shares-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1e8638f852499639ca28"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b2b5db507dd9beec8080",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.404media.co/stop-talking-to-me-with-ai/",
+      "key_points": [
+        "Tác giả 404 Media cho biết gần đây nhận nhiều tin nhắn trên Signal mà người gửi dùng AI để viết. Đây là trải nghiệm cá nhân của một nhà báo dùng Signal để liên lạc với nguồn tin, bạn bè và gia đình.",
+        "Theo tác giả, sự thay đổi đến từ người gửi tin nhắn do AI tạo, đôi khi chính họ thừa nhận điều đó; tác giả nói rõ Signal không gây ra việc này.",
+        "Một người gửi tin mách chuyện về Proton’s Lumo LLM; tác giả nhận ra dấu hiệu văn bản AI qua nhịp câu, dấu gạch ngang dài và cụm từ như “documentation package”. Khi tác giả đề nghị đừng viết cho mình bằng AI, người gửi xin lỗi và cho biết đã dùng Lumo.",
+        "Từ trải nghiệm trên Signal, tác giả nói mình không còn chắc đang thực sự trò chuyện với ai. Tác giả cho rằng độc giả cũng có thể đã thấy sự thay đổi tương tự trong ứng dụng nhắn tin trực tiếp của mình."
+      ],
+      "same_event_coverage_ids": [
+        "f799b9f5ee7fc17dec2f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-generated personal messages",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Người gửi tin trên Signal thừa nhận dùng Lumo; tác giả 404 Media lo khó biết mình đang trò chuyện với ai",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "404-media",
+          "url": "https://www.404media.co/stop-talking-to-me-with-ai/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not get the author's main point: Signal was the one place he felt free of AI, and he has now lost it.",
+            "fix": "State that the author saw his Signal account as an 'island away from AI' and a sanctuary for real human conversations, and that this is now lost (p001, p004)."
+          },
+          {
+            "question": "what",
+            "problem": "'Nhiều tin nhắn' (many messages) is weaker than the source, which describes a recent big spike.",
+            "fix": "Say there has recently been a sharp rise in the number of people using AI to message him on Signal (p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "345ae93c7c6270c2e49a19989d656f64f4d5085a5bf2ea7d9f151d53a762f575",
+        "scored_at": "2026-12-22T17:10:38.286041+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "47faceabab2e388ea559",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "key_points": [
+        "Theo TechCrunch, khoản bổ sung 2 tỷ USD cho NSA đã được ký thành luật ngày 12/12, sau các cuộc họp kín tại Quốc hội Mỹ về nguy cơ AI đối với mã hóa.",
+        "OpenAI và Anthropic thông báo các mô hình AI của họ đã giúp phát hiện những điểm yếu toán học chưa từng được biết đến trong một dạng mã hóa Internet phổ biến. TechCrunch cho biết NSA được tường thuật là đã thúc giục các phòng thí nghiệm AI hạn chế việc dùng mô hình mạnh để kiểm tra mã hóa; OpenAI và Anthropic sau đó công bố các biện pháp hạn chế.",
+        "Gần 300 chuyên gia mật mã ký thư ngỏ kêu gọi các phòng thí nghiệm AI đổi quyết định hạn chế.",
+        "Theo TechCrunch, những người phản đối như Paul Grubbs và Soghoian lo giới hạn công cụ AI có thể làm nghiên cứu mật mã công khai yếu đi, trong khi chính phủ và một nhóm nhỏ vẫn được tiếp cận công cụ mạnh hơn. Đó là lo ngại về quyền tiếp cận nghiên cứu, còn nhận định rằng điểm yếu mã hóa sẽ được khai thác rộng rãi bị Soghoian đặt dấu hỏi vì chi phí tấn công được dẫn lại rất cao."
+      ],
+      "same_event_coverage_ids": [
+        "e9d0242600cc5c94b6de"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI and cryptanalysis restrictions",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Mỹ bổ sung 2 tỷ USD cho NSA giữa tranh cãi về giới hạn AI nghiên cứu mã hóa",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 5.95,
+        "answers": {
+          "what": 6,
+          "why": 5,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The lead and headline put the $2B appropriation first. The source's main story is the NSA-backed restriction of frontier-AI cryptanalysis and the cryptographers' backlash, so the reader misses the central fight.",
+            "fix": "Lead with the labs restricting AI cryptanalysis to insiders and the government after NSA pressure, and the open letter from nearly 300 cryptographers (p006-p007). Then present the $2B as Soghoian's evidence of what the NSA gained (p018-p019)."
+          },
+          {
+            "question": "notable",
+            "problem": "The encryption is never named, so the reader cannot tell how widely the weakness matters.",
+            "fix": "State that it is elliptic curve encryption, used by Bitcoin and by many websites and services (p005)."
+          },
+          {
+            "question": "why",
+            "problem": "The critics' central charge is missing: that the restrictions are a power grab and that the NSA used the panic to win funding.",
+            "fix": "Add Grubbs' view that the NSA 'could win the next Crypto War without firing a shot' (p010) and Soghoian's claim that the NSA terrified Congress into giving it more money (p017-p020), credited to each of them."
+          },
+          {
+            "question": "what",
+            "problem": "The trigger is missing: the NSA alert that started the episode.",
+            "fix": "Mention the NSA's Dec. 2 alert warning that AI advances had 'real implications for the digital security system', and its call to move to post-quantum encryption (p003-p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The attack cost is described only as 'very high', and the context of 'cited' is lost.",
+            "fix": "Give the figure: hundreds of millions to billions of dollars in computing, per The New York Times, as quoted by Soghoian (p013-p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "58301d64f2b749661eec8d48cb83231b778ba74e342bcfb57a144c2a64b2d452",
+        "scored_at": "2026-12-22T17:07:08.763198+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2a519ed88fc78ce24f5d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://mistral.ai/news/mistral-discovery",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3215fe4e64e082a4c9c7",
+        "7df41f54efbf66da7d90",
+        "a7ce2622b9fe50a59958"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Mistral Discovery",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "f0d10c2831494cc6f6ac",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "key_points": [
+        "OpenAI công bố văn phòng mới tại Toronto, Canada, trong bối cảnh hãng cho biết hoạt động kinh doanh tại nước này đang tăng trưởng. Theo OpenAI, Canada hiện nằm trong 10 thị trường lớn nhất toàn cầu của hãng xét theo số nhà phát triển dùng API (giao diện để tích hợp mô hình vào phần mềm).",
+        "OpenAI cho biết hãng chọn phát triển tại Toronto vì thành phố có nguồn nhân lực giỏi và cộng đồng công nghệ sôi động. George Osborne, người phụ trách hoạt động của OpenAI với các quốc gia, nói hãng dự kiến mở rộng đáng kể đội ngũ tại Toronto và tạo việc làm mới.",
+        "OpenAI nêu hai cách doanh nghiệp Canada đang dùng sản phẩm của hãng: Loblaw xây dựng Robin để giúp quản lý cửa hàng phát hiện hàng còn trong kho thay vì trên kệ; KPMG Canada triển khai ChatGPT Enterprise cho hơn 3.000 nhân viên. Theo OpenAI, các nhóm tư vấn giao dịch của KPMG Canada còn dùng Codex để rà soát hàng nghìn trang dữ liệu tài chính và tài liệu giao dịch.",
+        "Theo OpenAI, việc mở văn phòng tiếp nối hợp tác với Creative Destruction Lab, qua đó các nhà sáng lập trong mạng lưới toàn cầu của tổ chức này được tiếp cận tín dụng sử dụng sản phẩm OpenAI và chuyên môn kỹ thuật."
+      ],
+      "same_event_coverage_ids": [
+        "8cfa8243d149d2aabbf7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI Toronto office",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [
+          "George Osborne"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI công bố văn phòng mới tại Toronto, nơi hãng đã có khách hàng và đối tác tại Canada",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "openai",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn the stated aim of letting Canadians build AI careers at home, or the Village Media partnership on local information and the Open Door service.",
+            "fix": "Add that the expansion is meant to open more opportunities for Canadians to build AI careers at home (p003), and mention the Village Media partnership and Open Door (p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Ontario figures that show the size of the ecosystem are missing.",
+            "fix": "Optionally add the Ontario minister's figures: more than 26,000 tech and AI firms employing 450,000 workers (p007), credited to him."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b82a3e550d32eead469883f7da5d5840f876ce2373672fd42179b35ee6d593bc",
+        "scored_at": "2026-12-22T17:07:08.763236+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7b7b20ab21fc9e46d386",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The repository description pitches features and a demo without documenting a substantive release or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/Limbo0x01/osm",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0fdaa7c5db8dc7183759"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
