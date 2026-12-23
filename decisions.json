@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T13:19:18.785935+00:00",
-  "input_generated_at": "2026-12-23T12:47:03Z",
+  "generated_at": "2026-12-23T15:19:39.823146+00:00",
+  "input_generated_at": "2026-12-23T14:46:45Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -311300,6 +311300,562 @@
       ],
       "split_coverage_ids": [],
       "subject": "Pangram AI detector false positives",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "c15b0ff93dd083537dba",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "podcast",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-23/power-on-will-apple-roll-out-agentic-siri-ai-in-2027-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "eb4bd1a515a88f0d7dc9"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e10f4596ef21797d250b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The available description presents a broad technology recap, with no clear AI-focused main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-23/power-on-podcast-2026-tech-recap-look-ahead-to-2027-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e5fec96d63d0d81d3883"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4b1f23ca91df43fb5e16",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://compilecad.com/claude-3d-builds",
+      "key_points": [
+        "Mechanical parts export to STEP as boundary representations without feature history.",
+        "Sculpted and scanned shapes are meshes and cannot be exported as STEP."
+      ],
+      "same_event_coverage_ids": [
+        "40fd94b4f4717c1a5fdc"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude 3D Builds capabilities",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "a56637d7990721539c6e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://github.com/erfanzar/inferrex",
+      "key_points": [
+        "Nhóm phát triển Inferrax công bố công cụ chạy mô hình ngôn ngữ lớn viết bằng Rust và Metal 4.1, có thể nạp mô hình MoE 95B-A7B với khoảng 23 GiB bộ nhớ hợp nhất trên Apple Silicon chạy macOS. Các số đo hiệu năng của dự án được thực hiện trên M5 Max 64 GiB, với trọng số đã nạp sẵn và 128 token đầu ra.",
+        "Theo nhóm phát triển, mỗi token chỉ kích hoạt 10 trong 512 chuyên gia (các phần chuyên xử lý của mô hình), và hơn nửa dữ liệu trọng số không cần rời SSD trong những phiên sử dụng mà họ mô tả. Inferrax đọc dữ liệu mô hình trực tiếp từ tệp và chỉ tải những chuyên gia còn thiếu sau khi bộ định tuyến chọn chúng.",
+        "Với cấu hình mxfp4 + MTP giới hạn cache chuyên gia ở 19 GiB, bảng đo trên M5 Max của dự án ghi tốc độ sinh 91,1 token/giây, mức dùng bộ nhớ vật lý đỉnh 23,19 GiB và không tăng bộ nhớ hoán đổi. Trong bảng đo đó, Apple MLX nạp toàn bộ mô hình đạt 58,8 token/giây, dùng 42,62 GiB bộ nhớ vật lý đỉnh và tăng 5,20 GiB bộ nhớ hoán đổi.",
+        "Theo nhóm phát triển, mức đỉnh 23,19 GiB thấp hơn ngưỡng bộ nhớ GPU mặc định khoảng 27 GiB mà họ nêu cho M5 Pro 36 GiB; kết quả hiệu năng được đo trên M5 Max."
+      ],
+      "same_event_coverage_ids": [
+        "5bcf91da1e6f388624f7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Inferrax inference engine",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm phát triển Inferrax công bố phép đo chạy mô hình MoE 95B-A7B với 23,19 GiB bộ nhớ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://github.com/erfanzar/inferrex"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.3,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn that Inferrax is also an OpenAI/Anthropic-compatible server that any OpenAI SDK or Claude Code can use, or that it runs without Python, MLX or llama.cpp.",
+            "fix": "Add that it ships an OpenAI/Anthropic HTTP server usable from OpenAI SDKs and Claude Code, and reads MLX SafeTensors directly without Python, MLX or llama.cpp (p001, p012, p022)."
+          },
+          {
+            "question": "why",
+            "problem": "The concrete problem it solves is only implied: full-model loading needs 42.6 GiB in MLX, which overflows 32–36 GiB Pro Macs.",
+            "fix": "State that conventional runtimes load the whole model (42.6 GiB in MLX), overflowing 32–36 GiB Macs and adding swap even on 64 GiB (p014)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that smaller cache caps degrade gracefully rather than crashing.",
+            "fix": "Mention that a 16 GiB cap gives 20.3 GiB at 52.8 tok/s and a 12 GiB cap gives 16.1 GiB at 25.5 tok/s, with no OOM or swap (p021)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5f31e41aa8ea1efcae72cb911dd4782b14a4b53d0b7d67c9db213d4cb7a1103a",
+        "scored_at": "2026-12-23T15:11:16.857831+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "462a08d85d7aead4fd1d",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "key_points": [
+        "Tác giả bài viết dự đoán công chúng toàn cầu sẽ phản ứng dữ dội với AI trong khoảng một năm tới; đây là dự đoán, chưa phải phản ứng đã xảy ra trên diện rộng. Ông cho rằng lý do công chúng lo lắng có thể khác với lý do của những người vận động về an toàn AI.",
+        "Theo tác giả, AI đang thay đổi nhanh đời sống, trong khi lập luận ủng hộ nó có lúc thiếu sức thuyết phục, có lúc đáng sợ; ông cũng cho rằng phát biểu của lãnh đạo công ty AI sẽ gây bất an khi được biết đến rộng rãi. Ông dự đoán tác động ngày càng rõ, đặc biệt với việc làm, sẽ thúc đẩy phản ứng ấy.",
+        "Về tác động hiện tại của AI, ông dẫn một khảo sát gần đây trong đó khoảng một nửa họa sĩ minh họa cho biết họ đã mất việc vào tay AI.",
+        "Tác giả cảnh báo người lập kế hoạch an toàn AI cần tính đến phản ứng công chúng, nếu không họ có thể mất quyền chủ động khi phản ứng ấy đến. Ông cũng lưu ý một phản ứng dữ dội có thể vượt khỏi tầm kiểm soát."
+      ],
+      "same_event_coverage_ids": [
+        "031475d2847fe53ce753",
+        "088b7067ffcfe432cefe"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Predicted public backlash against AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả dự đoán công chúng sẽ sớm phản ứng dữ dội với AI khi tác động đời sống rõ hơn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.65,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 5,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader misses the article's central mechanism: public freakouts follow how scary a threat is, not how large it is. The 9/11 and COVID comparisons that illustrate this are also gone.",
+            "fix": "Add that the author argues reactions depend on scariness rather than scale. Cite 9/11 and COVID, which drew huge responses while larger yearly death tolls from traffic and obesity did not (p006-p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The illustrator figure has no trend. 'Mất việc' can also read as losing jobs outright, while the source says losing work.",
+            "fix": "Say about half of illustrators report losing work (commissions) to AI, up from 32% the previous year (p021)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source calls the freakout predictable, which is why planners can and should factor it in. The Vietnamese drops this.",
+            "fix": "Add that the author says the freakout, though often out of control, is predictable and should be built into planning (p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "343bc158533a66441f92faad59ff0213a089840753e65fbcd9b91a08ac43e346",
+        "scored_at": "2026-12-23T15:13:52.376479+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1b674748035c255fce6a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "key_points": [
+        "Anthropic cập nhật tài liệu đầu ra theo cấu trúc: với các model sau Claude 5.5, câu trả lời có thể không khớp khuôn mẫu JSON mà ứng dụng yêu cầu. Theo Notebookcheck, yêu cầu dùng khuôn mẫu chỉ được chuyển sang các model mới hơn khi nhà phát triển chủ động chọn; Claude 5.5, Fable 5.2 và Mythos Preview không chịu thay đổi này.",
+        "Khi Claude 5.6 trả về dữ liệu sai khuôn mẫu, API trực tiếp vẫn báo yêu cầu thành công và đặt cờ lỗi trong câu trả lời; ứng dụng có thể nhận JSON viết dở hoặc thiếu lệnh gọi công cụ. Theo Notebookcheck, bộ SDK chính thức của Anthropic không tự thử lại hoặc báo rõ lỗi đó, nên nhà phát triển phải kiểm tra từng đầu ra.",
+        "Anthropic nói khách hàng vẫn bị tính phí cho câu trả lời sai khuôn mẫu, kể cả trong tác vụ hàng loạt mà hệ thống ghi là thành công. Notebookcheck còn nêu trường hợp người dùng trả tiền cho phần văn bản model tạo trước đầu ra JSON dù API không gửi phần đó về; Anthropic gợi ý tăng khoảng gấp đôi giới hạn max_tokens để tránh câu trả lời bị cắt.",
+        "Notebookcheck nhận xét nhóm chuyển sang Claude 5.6 sẽ phải tự kiểm tra lỗi định dạng và dành giới hạn token cao hơn, dù các model mới cho phép tối đa 256 công cụ nghiêm ngặt trong mỗi yêu cầu, thay cho 20 trước đây."
+      ],
+      "same_event_coverage_ids": [
+        "0a61ba36d84844e3271e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude Structured Outputs guarantee",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic cảnh báo đầu ra JSON trên Claude 5.6 có thể sai khuôn mẫu nhưng vẫn bị tính phí",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.45,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [
+          {
+            "kind": "name",
+            "summary_text": "Theo Notebookcheck",
+            "explanation": "The source never names Notebookcheck. Its publisher field is hacker-news and the text names no outlet (p001-p005). The claims credited to Notebookcheck are the source's own reporting or Anthropic's documentation."
+          },
+          {
+            "kind": "name",
+            "summary_text": "Notebookcheck nhận xét nhóm chuyển sang Claude 5.6",
+            "explanation": "The closing judgment comes from the supplied source (p005), and the source names no Notebookcheck."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns that even valid JSON from Claude 5.6 has new problems: invented values for missing fields, ignored optional data, lists cut after one item, and compile-time rate limits that can block already-compiled schemas.",
+            "fix": "Add a sentence on these quirks, as reported in p004."
+          },
+          {
+            "question": "notable",
+            "problem": "The text misattributes its source to Notebookcheck, which the source never mentions.",
+            "fix": "Drop the Notebookcheck attribution, or credit the outlet as given (p001-p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text leaves out that behavior differs by platform: Bedrock rejects bad calls, while OpenAI-compatible setups are wrongly told they hit a length limit.",
+            "fix": "Add the platform difference from p002."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text leaves out the streaming pauses of up to 30 seconds and the loss of citations when used with web search.",
+            "fix": "Mention both briefly, as in p004."
+          },
+          {
+            "question": "what",
+            "problem": "The text doesn't say the update was made quietly, or that the cutoff follows version numbers rather than release dates.",
+            "fix": "Add 'quietly' and the version-number condition from p001."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2292d3f6908a2cd3ffbc663e8e1c9a2924794212e96a01a4835e317a17695314",
+        "scored_at": "2026-12-23T15:11:16.858076+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "628615a1e24cf3a6553c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/23/2026/nvidias-downgrade-threatens-its-role-as-the-ai-industrys-backstop",
+      "key_points": [
+        "S&P Global downgraded Nvidia's credit rating one notch to AA-.",
+        "The rating remains investment grade.",
+        "The article says S&P cited weaknesses in oversight and internal controls."
+      ],
+      "same_event_coverage_ids": [
+        "e53736d1929058f52c50"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia credit rating downgrade",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "d3c2d72a354ec1fa2c27",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The announced work is a cybersecurity platform; AI appears as a source of threats, not the main subject of the product report.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "fd792ace400e8c5ffc0e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ebce42f63eaa8d49913b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
+      "key_points": [
+        "The article says Chinese AI developers narrowed the technological gap with US rivals in 2026.",
+        "It identifies AI agents, investment, US chip curbs and safety concerns as defining trends."
+      ],
+      "same_event_coverage_ids": [
+        "608b4283456663e24b26"
+      ],
+      "split_coverage_ids": [],
+      "subject": "China's AI industry trends",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "a3ea4b4f5ecc921c781e",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "key_points": [
+        "Anthropic công bố cùng lúc 222 ghi chú về mật mã và toán học do Claude viết trong tháng 12/2026; theo tác giả bài viết trên symbolic.software, gần như mọi ghi chú đều có phần trình bày bằng Lean 4, công cụ kiểm tra chứng minh hình thức. Tác giả cho rằng nhãn chứng minh dễ khiến người đọc tin kết quả trước khi kiểm tra kỹ từng tài liệu.",
+        "Theo tác giả, khó có thể kiểm tra 222 tài liệu kỹ thuật dày đặc trong một tuần, trong khi người đọc có xu hướng lướt nhan đề và mặc định kết quả đúng như cách chúng được giới thiệu.",
+        "Trong nghiên cứu thống kê về các thiết kế mã hóa, tác giả phát hiện hai hệ thống AI dùng để chấm điểm đã nhận đúng tên cả 125 hồ sơ dự thi, dù các mô tả được gọi là đã ẩn danh. Theo tác giả, phần Lean của nghiên cứu chỉ xác nhận phép tính cho tỷ lệ 57% và 7% trên bảng dữ liệu đó, chứ không kiểm tra thiết kế nào thực sự bị phá hoặc được chấm công bằng.",
+        "Tác giả kết luận chứng minh hình thức vẫn bảo đảm kết luận suy ra từ định nghĩa và giả định đã đặt ra, nhưng không tự xác nhận các định nghĩa ấy phù hợp với phần cứng thực tế hay các giả định có đứng vững hay không."
+      ],
+      "same_event_coverage_ids": [
+        "792d9d9217864a33f31f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic's Claude-written cryptography notes",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả phân tích 222 ghi chú của Claude: chứng minh Lean chưa xác nhận dữ liệu và giả định mật mã",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.95,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 6,
+          "meaning": 9
+        },
+        "hard_errors": [
+          {
+            "kind": "name",
+            "summary_text": "theo tác giả bài viết trên symbolic.software",
+            "explanation": "The supplied source never names symbolic.software. The publisher is given as hacker-news, and the author only refers to their own work (Verification Theatre, CE Labs) (p006, p036)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader sees only one of the ten cases, so how serious and how broad the critique is gets lost.",
+            "fix": "Add one or two more concrete cases. Options: the standards library that 13 other notes depend on missed 1,711 conditions and had two wrong values (p038-p039), or Apple M2's GoFetch probe catching the planted cache line 25-26% of the time with no mitigation (p034)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text names an outlet, symbolic.software, that the source never mentions.",
+            "fix": "Drop the outlet name, or credit the source as supplied."
+          },
+          {
+            "question": "what",
+            "problem": "The reader doesn't learn that the article is built around the ten worst cases in the repository.",
+            "fix": "Say the author examines the ten worst cases (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The conclusion leaves out whether the bounds mean anything at real sizes, a point the source makes with the FAEST′ and quantum-bound examples.",
+            "fix": "Add the third point about bounds at real sizes (p075, p019, p027)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1907abc48c8a3cdc1fb0158aafdb6d6f891c88d8394a90b451ff9dab23093dbb",
+        "scored_at": "2026-12-23T15:11:16.858188+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "99d03789724cd1bb9e41",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/",
+      "key_points": [
+        "The article says a newly published Nature Climate Change paper projects AI could increase global climate pollution by as much as 11% over 15 years without policies aligning AI development with climate goals.",
+        "It reports plans for off-grid gas power at 59 US data centers."
+      ],
+      "same_event_coverage_ids": [
+        "cac3741f2c0de164550a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Research on AI's climate impact",
       "video_labels": {
         "video_hook": "other",
         "named_people": [],
