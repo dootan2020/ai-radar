@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T07:14:29.912824+00:00",
-  "input_generated_at": "2026-12-23T06:46:55Z",
+  "generated_at": "2026-12-23T09:15:58.428723+00:00",
+  "input_generated_at": "2026-12-23T08:46:42Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -308603,10 +308603,10 @@
       "use_original_title": false,
       "source_url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
       "key_points": [
-        "Bài viết ghi nhận tại các lĩnh vực như công nghệ, dịch vụ chuyên môn và tài chính, nhân viên mới ngày càng điều phối dự án và kiểm tra việc AI làm, những nhiệm vụ trước đây thuộc cấp quản lý.",
-        "Laura Ullrich, giám đốc nghiên cứu kinh tế tại Indeed, nói nhiệm vụ trong công việc đang thay đổi khi AI tiếp nhận việc lặp lại như xếp lịch, chép lời và viết mã; bà không cho rằng các công việc đang biến mất.",
-        "Tại một công ty phần mềm ở Wisconsin, kỹ sư 21 tuổi Michael Wood nói anh chủ yếu giám sát các tác nhân AI (hệ thống AI thực hiện nhiệm vụ) và làm nhiều tính năng cùng lúc. Ở Okta, Becks Port cho biết AI giúp nhân viên tuyển dụng mới bớt lọc hồ sơ, nhưng đội của bà chỉ giao họ tuyển các vị trí cấp thấp trong lúc học việc.",
-        "Theo Evelina Samuels, không phải mọi nhà tuyển dụng đều đòi nhân viên mới làm việc ở cấp cao; kỳ vọng thay đổi rõ nhất trong các việc hành chính, nghiên cứu, báo cáo và xử lý thông tin."
+        "Trong công nghệ, dịch vụ chuyên môn và tài chính, nhân viên mới ngày càng được giao việc phức tạp hơn khi AI tiếp nhận những việc thường lệ từng giúp họ học nghề.",
+        "Laura Ullrich, giám đốc nghiên cứu kinh tế tại Indeed, nói nhiệm vụ trong công việc đang thay đổi khi AI xử lý việc lặp lại như xếp lịch, chép lời và viết mã.",
+        "Tại một công ty phần mềm ở Wisconsin, kỹ sư 21 tuổi Michael Wood nói anh và các đồng nghiệp trẻ chủ yếu giám sát tác nhân AI (hệ thống AI thực hiện nhiệm vụ), còn anh làm nhiều tính năng cùng lúc. Ở Okta, Becks Port cho biết AI giúp nhân viên tuyển dụng mới bớt lọc hồ sơ và xếp lịch phỏng vấn; trong lúc họ học việc, đội của bà chỉ giao họ tuyển vị trí cấp thấp.",
+        "Helen Russell tại HubSpot cho rằng doanh nghiệp phải cân bằng việc cho nhân viên thử nghiệm với kiểm soát rủi ro khi họ đảm nhận việc phức tạp hơn."
       ],
       "same_event_coverage_ids": [
         "8d9daca4e35f34516869"
@@ -308622,7 +308622,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Khảo sát tại Mỹ: Gần 30% quản lý giữ nguyên tuyển người mới nhưng giao thêm việc với AI",
+      "editorial_headline_vi": "Khảo sát tại Mỹ: Gần 30% quản lý tuyển dụng giữ nguyên số người mới nhưng giao thêm việc với AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -308637,45 +308637,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.1,
+        "value": 7.45,
         "answers": {
           "what": 8,
-          "why": 8,
-          "notable": 6,
-          "meaning": 6
+          "why": 9,
+          "notable": 7,
+          "meaning": 5
         },
-        "hard_errors": [
-          {
-            "kind": "role",
-            "summary_text": "Gần 30% quản lý",
-            "explanation": "The survey figure refers to hiring managers (quản lý tuyển dụng), not managers in general (outlet:p005)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The headline's figure has no source in the body, so the reader never learns where it comes from or whom it covers.",
-            "fix": "Add a sentence: a Northeastern University survey of more than 38,000 US adults, published in November, found nearly 30% of hiring managers keep entry-level hiring flat while asking those workers to do more or take on higher-level responsibilities with AI (outlet:p005)."
+            "question": "meaning",
+            "problem": "The reader does not learn the source's main conclusion that entry-level roles are being 'seniorised', or Ullrich's point that jobs are not vanishing even though the tasks within them are changing.",
+            "fix": "Add PwC's Peter Brown saying entry-level roles are increasingly 'seniorised' (p030), and Ullrich's point that jobs aren't vanishing while the market tilts toward senior roles (p006)."
           },
           {
             "question": "notable",
-            "problem": "'Quản lý' widens the group the survey describes.",
-            "fix": "Write 'quản lý tuyển dụng' (hiring managers) (outlet:p005)."
+            "problem": "The survey's source and scale are missing, so the headline figure has no attribution.",
+            "fix": "Say the survey was published in November by Northeastern University and covered more than 38,000 US adults (p005)."
           },
           {
             "question": "meaning",
-            "problem": "The reader misses the article's central conclusion that the bar for entry-level workers is rising and roles are being 'seniorised'.",
-            "fix": "State that the bar is rising for entry-level workers and quote Peter Brown (PwC): entry-level roles are increasingly being 'seniorised' (outlet:p003, p030)."
+            "problem": "The trade-off is missing: the old low-stakes tasks trained juniors, while giving them earlier hands-on work may benefit both sides.",
+            "fix": "Mention Zweig's view that earlier hands-on experience could benefit employers and workers (p033), and Karunakaran's point that the old training model 'was there for a reason' (p040)."
           },
           {
-            "question": "why",
-            "problem": "The cause for juniors taking on more is not tied to the main claim.",
-            "fix": "Link it explicitly: AI absorbs the routine work that used to teach juniors, so employers expect them to take on more (outlet:p004, p028)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The trade-off and risk side is thin.",
-            "fix": "Mention that companies walk a 'tightrope' between experimentation and risk, and that the old low-stakes training model 'was there for a reason' (outlet:p025, p040)."
+            "question": "what",
+            "problem": "The specific new duties are thin. Juniors now orchestrate projects and review bots' work, which used to fall to managers.",
+            "fix": "State that entry-level staff increasingly do managers' work, orchestrating projects and reviewing AI output instead of producing code, presentations and documents (p004)."
           }
         ],
         "writer_boats": [
@@ -308683,8 +308672,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0340e1d2a319af3192dea11cbc2ebd84ff6301478a9b271ee8469a405df6cde3",
-        "scored_at": "2026-12-23T07:10:51.222788+00:00"
+        "prose_sha256": "79ac0b80d571275457ca56d8f6ea3c0ea8e155da9e03094f7a44516e20483e76",
+        "scored_at": "2026-12-23T09:15:14.210616+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -309087,6 +309076,889 @@
         "7d742d19f4942b55fc7c"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "665e7ba55a52f921f0ea",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/23/bytedances-doubao-takes-control-of-in-car-features-in-aivas-36000-electric-suv/",
+      "key_points": [
+        "AIVA đã mở đặt trước SUV điện ME7, tích hợp trợ lý AI Doubao của ByteDance để điều khiển thiết bị trong xe và phản hồi hành vi hành khách. Giá dự kiến của xe là 250.000–350.000 nhân dân tệ, tương đương 36.000–50.000 USD.",
+        "Doubao có thể theo dõi nội dung hành khách xem trên màn hình giải trí 17,3 inch, gợi ý cách chơi game và cung cấp thông tin về chương trình truyền hình.",
+        "Trong một buổi trình diễn, Doubao tự tạm dừng video và chỉnh điều hòa khi phát hiện hành khách ngủ; tài xế cũng có thể tạo quy trình nối biến động giá cổ phiếu với đèn trang trí trong xe. ME7 có màn hình tròn riêng hiển thị biểu cảm của Doubao và màn hình toàn cảnh cho lời nhắc do AI tạo ra.",
+        "AIVA dự kiến đưa xe trình diễn tới 17 thành phố Trung Quốc trước cuối tháng 12, rồi mở rộng tới 46 thành phố trong tháng 1."
+      ],
+      "same_event_coverage_ids": [
+        "74dd6c9d985c6f4bc0fe"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AIVA ME7 and ByteDance Doubao",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "AIVA mở đặt trước SUV điện ME7 tích hợp Doubao, dự kiến đưa xe trình diễn tới 17 thành phố Trung Quốc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/23/bytedances-doubao-takes-control-of-in-car-features-in-aivas-36000-electric-suv/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.7,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The Vietnamese presents the custom routines as linking stock price moves to the lighting, which narrows the feature. The source says routines link online information, with stock price movements given as one example.",
+            "fix": "Make clear that stock prices are only an example, e.g. 'nối thông tin trực tuyến, chẳng hạn biến động giá cổ phiếu, với đèn trang trí' (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4327ca314729b1c285ff676fbc625161c720a96e6960c033500d5864e42b2774",
+        "scored_at": "2026-12-23T09:11:49.322049+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2956713f80844818108a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/23/kimi-k3-2-flash-matches-moonshots-flagship-model-and-beats-deepseek-in-ai-benchmark/",
+      "key_points": [
+        "Kimi K3.2 Flash scored 43 on the Artificial Analysis Intelligence Index, matching Kimi K3.1 Pro and MiniMax M4.",
+        "It scored 1,747 on AA-Briefcase.",
+        "It generated an average of 277,000 output tokens per Intelligence Index task, 3.4 times as many as K3.1 Pro."
+      ],
+      "same_event_coverage_ids": [
+        "07ffbc6001526ea476d1",
+        "901a206ae79f9ff29dd9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Moonshot AI Kimi K3.2 Flash",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "cccbe430dd140758a460",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/23/tencent-launches-hy-world-3-to-turn-images-into-editable-3d-worlds/",
+      "key_points": [
+        "Tencent giới thiệu Hy World 3, mô hình AI tạo môi trường 3D có thể khám phá và chỉnh sửa từ mô tả bằng chữ, một hoặc nhiều ảnh tham chiếu, hay ảnh toàn cảnh.",
+        "Mô hình tạo ảnh toàn cảnh 8K, tổng hợp thêm các góc nhìn rồi dựng lại cảnh ba chiều. Nó cũng dùng tác nhân AI (phần mềm thực hiện các bước xử lý) để tách cảnh thành từng thành phần và thay vật thể 3D.",
+        "Trong một buổi trình diễn, Tencent dùng Blender di chuyển chiếc ghế trong căn phòng đã tạo mà không phải dựng lại phần còn lại của cảnh.",
+        "Theo TechNode, cơ chế nhận ra góc nhìn từng xuất hiện sau hàng trăm khung hình giúp cảnh giữ hình ảnh nhất quán hơn khi người dùng di chuyển trong môi trường ảo."
+      ],
+      "same_event_coverage_ids": [
+        "6172382910467b255817"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tencent Hy World 3",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tencent giới thiệu Hy World 3 tạo cảnh 3D có thể chỉnh sửa từ văn bản hoặc ảnh, trình diễn di chuyển đồ vật",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/23/tencent-launches-hy-world-3-to-turn-images-into-editable-3d-worlds/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.85,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The viewpoint-memory mechanism is framed as TechNode's claim, which blurs who built it.",
+            "fix": "State that Tencent introduced the mechanism (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f214074ab5c31a324f6a5a1f90e3291a1abf402c68a6d07bf9b8b6ecf20e28b9",
+        "scored_at": "2026-12-23T09:09:27.807396+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a32de432523694ad0a53",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-23/ai-investment-cycle-has-longevity-says-jpmorgan-s-clee-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1954ab6e20b08ecc3f67"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8e679f17649034c097b4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018",
+      "key_points": [
+        "SAP đang đàm phán độc quyền mua hãng phần mềm Pháp Pigment; thương vụ được đưa tin trị giá khoảng 3,2 tỷ USD, nhưng SAP và Pigment chưa công bố điều khoản tài chính. Thương vụ còn phụ thuộc vào việc tham vấn hội đồng lao động của Pigment và phê duyệt của cơ quan quản lý; thời điểm hoàn tất được dự kiến trong nửa đầu năm 2027.",
+        "Analytics India Magazine cho biết SAP đang đẩy mạnh đưa AI vào lập kế hoạch và ra quyết định kinh doanh. CEO Christian Klein của SAP nói thương vụ sẽ thúc đẩy cách ra quyết định dựa trên AI của công ty.",
+        "Phần mềm Pigment nối dữ liệu công việc của các bộ phận như tài chính, bán hàng, chuỗi cung ứng và nhân sự để lập dự báo, mô phỏng kịch bản kinh doanh. SAP dự định tích hợp nền tảng này với Autonomous Suite, Business AI Platform, Business Data Cloud và trợ lý Joule.",
+        "Nếu thương vụ hoàn tất, Pigment dự kiến trở thành nền tảng lập kế hoạch doanh nghiệp được SAP ưu tiên, đồng thời tiếp tục phục vụ khách hàng dùng phần mềm của nhà cung cấp khác."
+      ],
+      "same_event_coverage_ids": [
+        "07221a366618dfc41514"
+      ],
+      "split_coverage_ids": [],
+      "subject": "SAP acquisition talks with Pigment",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Christian Klein"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SAP đàm phán độc quyền mua Pigment, thương vụ được đưa tin trị giá khoảng 3,2 tỷ USD và còn chờ phê duyệt",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.8,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 5,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn how significant the deal is for SAP.",
+            "fix": "Add that, per Bloomberg, it would be SAP's largest acquisition since the $8 billion Qualtrics purchase in 2018 and the biggest under CEO Christian Klein (outlet:p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "No context on Pigment's value or traction is given.",
+            "fix": "Mention the October Series E at a $2.3 billion valuation and that ARR passed $100 million after doubling year-on-year (outlet:p013, outlet:p015)."
+          },
+          {
+            "question": "why",
+            "problem": "Klein's quote is flattened; 'leapfrogging traditional enterprise planning' is lost.",
+            "fix": "Render the quote closer to the source: with Pigment, SAP is leapfrogging traditional enterprise planning and speeding toward a new era of AI-driven decision-making (outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Readers may think Pigment replaces SAP's existing planning products.",
+            "fix": "Add that SAP said Analytics Cloud and Integrated Business Planning remain core parts of its planning portfolio (outlet:p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "04e579fe5f6907717c4e26715b480fb6f9ab9de43c97a18801fdd81c0c95df8d",
+        "scored_at": "2026-12-23T09:09:27.807467+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "0af3c2ed5162bc5d0c93",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/features/2026-12-23/palantir-faces-rivals-and-mistrust-at-nato-ai-targeting-project",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "45f2623c638a2de98593"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8f24d1ed7c20e7645ab5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/westlake-university-alibaba-damo-ai-parkinson-stem-cell-candidate-alc01-fda-ind",
+      "key_points": [
+        "Alibaba DAMO Academy cho biết ứng viên liệu pháp tế bào ALC01 cho bệnh Parkinson, do nhóm Xiaodong Liu tại Westlake University phát triển với mô hình AI chung, đã được FDA cho phép theo diện nghiên cứu thuốc mới IND.",
+        "Theo bài viết, các phương pháp hiện có có thể giảm triệu chứng Parkinson nhưng không thay thế được những tế bào thần kinh sản xuất dopamine đã mất. Nhóm Xiaodong Liu chọn tế bào gốc iPSC để tạo tế bào tiền thân thần kinh sản xuất dopamine có thể cấy ghép; bài viết cho biết sản phẩm này cần có độ tinh khiết cao và ổn định giữa các lô.",
+        "Liu nói mô hình hỗ trợ thiết kế quá trình biệt hóa tế bào và tối ưu quy trình sản xuất ALC01.",
+        "Nhóm nghiên cứu báo cáo ALC01 cải thiện vận động và hành vi trong các nghiên cứu trên động vật nhỏ và lớn; bằng chứng được nêu ở đây vẫn là kết quả trên động vật."
+      ],
+      "same_event_coverage_ids": [
+        "395b57eabbe9b8e5aa14"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ALC01 Parkinson's stem cell candidate",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Xiaodong Liu"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Alibaba DAMO Academy cho biết ứng viên tế bào ALC01 điều trị Parkinson được FDA cho phép nghiên cứu thuốc mới",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/westlake-university-alibaba-damo-ai-parkinson-stem-cell-candidate-alc01-fda-ind"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 5.85,
+        "answers": {
+          "what": 7,
+          "why": 8,
+          "notable": 3,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The figures that show the AI's role are missing.",
+            "fix": "Add the model's training on 1,444 experimental workflows and over 19 million cells, its prediction of more than 40 billion stem cell changes over 20 days (outlet:p007), and Liu's claim of 3-5x core production metrics versus comparable products (outlet:p008)."
+          },
+          {
+            "question": "what",
+            "problem": "'mô hình AI chung' is ambiguous and hides that this is a virtual stem cell model co-developed with DAMO, and that AI simulated and screened the full preparation plan.",
+            "fix": "Say the candidate was built with a virtual stem cell AI model jointly developed by Westlake and DAMO Academy, which simulated and screened the full preparation plan (outlet:p003, outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The broader significance of the platform is lost.",
+            "fix": "Add that, together with the July reprogramming model, it forms a general AI platform for stem cell drugs that is already being used for epilepsy, ALS and stroke research (outlet:p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Part of the animal evidence is left out.",
+            "fix": "Add that the transplanted cells survived long-term in the brain and differentiated functionally (outlet:p009)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told why AI was needed for stem cell differentiation.",
+            "fix": "Explain that differentiation involves a full preparation plan in which timing and order change the outcome, unlike single-operation cell models (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "abe351e68575f6f2fb94b0e569e11536a77fbfeae7b94be6167c50fbce557892",
+        "scored_at": "2026-12-23T09:09:27.807526+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "120c0919947a7735b661",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The card points to a product site with no supported announcement or independent reporting; its second coverage item concerns a different event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://silkcompute.com/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e302552482d53d972239"
+      ],
+      "split_coverage_ids": [
+        "c8f9cf5e8d083f36ebd8"
+      ]
+    },
+    {
+      "id": "c3791a9a24c696cf2812",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.36354",
+      "key_points": [
+        "Trong bảy benchmark (bài đo) về hội thoại, tóm tắt và dịch máy, nhóm tác giả phát hiện sáu mô hình chấm kết quả AI đồng thuận với nhau hơn với đánh giá của con người.",
+        "Theo nhóm nghiên cứu, chênh lệch đồng thuận đó chưa cho biết nguyên nhân là đánh giá của con người thiếu nhất quán hay các mô hình cùng thiên lệch. Nhóm dùng chỉ số SDP để ước tính phần biến thiên chung trong điểm của các mô hình mà sở thích con người không giải thích được, sau khi loại nhiễu độc lập giữa người chấm.",
+        "Trên năm trong bảy bài đo, SDP ước tính 19–48% phần biến thiên chung giữa các mô hình không được sở thích con người giải thích, với giả định người chấm không cùng có thiên lệch có hệ thống.",
+        "Nhóm tác giả kết luận việc mô hình chấm khớp hơn với con người không nhất thiết làm giảm phần sai lệch chung; trong năm cách cải thiện được thử, không cách nào giảm phần này một cách nhất quán trên các nhiệm vụ đã kiểm tra."
+      ],
+      "same_event_coverage_ids": [
+        "a32c32a920326bb2e0b6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Shared divergence in LLM judge panels",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nghiên cứu bảy bài đo: các mô hình chấm AI thường đồng thuận với nhau hơn với người, nhưng có giới hạn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.36354"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.15,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that some mitigation strategies made shared divergence worse, or that the authors recommend measuring both human agreement and shared judge divergence.",
+            "fix": "Add that some strategies increased divergence and that the authors call for measuring both quantities (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The context is missing: judge panels are widely used, and their agreement is often taken as evidence of alignment with humans. The headline's 'nhưng có giới hạn' is vague.",
+            "fix": "Explain that agreement among judges is commonly read as alignment with humans, which this study challenges (p004). Replace 'có giới hạn' with the actual finding."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4bab56d355ecb1113d05f2a5f2ee077d26ca24f69380fd75809f0a8bcf35972c",
+        "scored_at": "2026-12-23T09:09:27.807630+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a41fe3632e1522eb8cbf",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.37754",
+      "key_points": [
+        "Nhóm tác giả giới thiệu EgoUniVerse, mô hình xử lý đồng thời video góc nhìn người đeo, đường đi của camera gắn trên đầu và chuyển động toàn thân.",
+        "Theo nhóm tác giả, chuyển động của người đeo định hình cả đường đi của camera lẫn hình ảnh thu được, nên ba loại dữ liệu này gắn chặt với nhau.",
+        "Cùng một mô hình có thể tạo cả ba loại dữ liệu từ khung hình đầu và câu mô tả, suy ra chuyển động từ video, hoặc tạo video theo chuyển động camera và cơ thể được đưa vào.",
+        "Nhóm tác giả báo cáo EgoUniVerse vượt các mô hình chuyên biệt trong tái dựng và mô phỏng trên NymeriaPlus và Ego-Exo4D, đồng thời tạo video nhất quán với chuyển động camera và cơ thể."
+      ],
+      "same_event_coverage_ids": [
+        "d53acb00241063c22b78"
+      ],
+      "split_coverage_ids": [],
+      "subject": "EgoUniVerse egocentric world model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "EgoUniVerse vượt mô hình chuyên biệt trong tái dựng và mô phỏng trên hai bộ dữ liệu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.37754"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.95,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn how the model works: camera and body pose are represented as video-like 2D maps, including a body map that covers parts outside the view, so a pretrained video transformer's priors can be used.",
+            "fix": "Add one sentence on the 2D map representation and the pretrained video transformer (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'Mô hình chuyên biệt' does not say the comparison covers both specialized estimators and video generators.",
+            "fix": "Say it outperforms both specialized estimators and video generators (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f63c8c76ee1c2b74079c4f6a52bfe120fcac725db7b5e3a01b1a813be64681b2",
+        "scored_at": "2026-12-23T09:09:27.807737+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "98311cb3aba0a1825fcf",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.37373",
+      "key_points": [
+        "Nhóm tác giả giới thiệu VAgentX, bộ bài kiểm tra (benchmark) đánh giá cả quá trình tác nhân tạo video (hệ thống thực hiện các bước sản xuất video) làm phim, với 150 yêu cầu gốc và các ca sửa lỗi từ 30 phim cơ sở.",
+        "Theo nhóm tác giả, cách chấm chỉ xem video cuối không cho biết quy trình có còn hiệu quả khi chuyển sang bộ công cụ dùng chung, hoặc tác nhân xử lý ra sao khi quá trình tạo video gặp lỗi. Trong phép thử, mọi tác nhân dùng cùng mô hình lập kế hoạch và công cụ tạo video.",
+        "Ở bài kiểm tra phục hồi lỗi, nhóm tác giả thấy không tác nhân nào kiểm tra sản phẩm trước khi giao; clip bị hỏng mà không báo lỗi vẫn còn trong 38–54% số phim có thể kiểm chứng của các tác nhân chạy trong bộ công cụ dùng chung. Trong bài tạo video nhiều cảnh, chất lượng nội dung giữa các hệ thống lại gần nhau: danh tính hệ thống giải thích tối đa 3,5% độ biến thiên chất lượng giữa các phim.",
+        "Từ các phép thử này, nhóm tác giả cho rằng cần chấm cả cách tác nhân đi đến thành phẩm, thay vì chỉ nhìn phim cuối; kết luận dựa trên các tác vụ và phim trong VAgentX."
+      ],
+      "same_event_coverage_ids": [
+        "c72499b5eacb5b5ae902"
+      ],
+      "split_coverage_ids": [],
+      "subject": "VAgentX video-agent benchmark",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Thử nghiệm VAgentX: clip hỏng còn sót trong 38–54% phim kiểm chứng được của tác nhân dùng bộ công cụ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.37373"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.95,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 9,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The defect-repair finding is missing: earlier outcome-based benchmarks are severely biased because they ignore the agent's diagnosis and cost-effectiveness.",
+            "fix": "Add the defect-repair result (p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader is not told what 'chuyển sang bộ công cụ dùng chung' refers to. Specialized agents' workflows are loaded into general harnesses as skills, and the authors rebuilt three of them to compare against their source agents and the harness alone.",
+            "fix": "Explain the transfer of workflows as skills and the three-agent comparison (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "030a7232124c3b24ce4f23267e78e8b7090d1dca0b74fc1fcb54403199f30d4a",
+        "scored_at": "2026-12-23T09:09:27.807802+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "794c449e5c24063d7181",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.36757",
+      "key_points": [
+        "Nhóm tác giả giới thiệu S2S3D, cách chỉnh diện mạo cảnh 3D nhất quán giữa các góc nhìn bằng việc sửa một số hình mốc rồi tạo tiếp hình cho những góc nhìn khác.",
+        "Theo nhóm tác giả, việc thu thập nhiều cặp dữ liệu trước và sau chỉnh sửa của cùng cảnh từ nhiều góc nhìn ở quy mô lớn vẫn là trở ngại. S2S3D dùng cấu trúc không gian của cảnh để dẫn hướng quá trình tạo video, trong khi mô hình video chỉ được tinh chỉnh bằng video chưa chỉnh sửa.",
+        "Các thử nghiệm nhóm tác giả nêu gồm đổi phong cách nghệ thuật, thiết kế lại nội thất, thay đổi môi trường và chỉnh ánh sáng.",
+        "Theo nhóm tác giả, S2S3D đạt mức ngang các phương pháp chuyên biệt trong bốn dạng chỉnh sửa đó mà không cần huấn luyện lại riêng cho từng tác vụ."
+      ],
+      "same_event_coverage_ids": [
+        "2f27422dd5dd100f6999"
+      ],
+      "split_coverage_ids": [],
+      "subject": "S2S3D scene-to-scene translation",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "S2S3D chỉnh diện mạo cảnh 3D ở nhiều góc nhìn, ngang phương pháp chuyên biệt trong bốn dạng chỉnh sửa",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.36757"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.85,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that the result is a renderable 3D scene, or that the Gaussian scene serves as an evolving memory that keeps clips consistent.",
+            "fix": "Mention the spatial memory and the final joint geometry and appearance fitting into a renderable scene (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "237d6e2e856500add9b8265632cd44c44d14041c8d8b79dc6052dea9b846e262",
+        "scored_at": "2026-12-23T09:09:27.807847+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "4d580e7d6ca99858ea76",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.36271",
+      "key_points": [
+        "Nhóm tác giả đề xuất RwR để khôi phục đặc trưng hình ảnh độ phân giải cao từ đầu ra độ phân giải thấp của các mô hình thị giác nền tảng.",
+        "Theo nhóm tác giả, cách huấn luyện trước đây chỉ đánh giá gián tiếp quy tắc kết hợp đặc trưng qua hình tái dựng, nên mô hình có thể dựa vào màu sắc hoặc vị trí gần nhau. RwR học trực tiếp quy tắc đó từ mức độ tương ứng giữa đặc trưng độ phân giải cao và thấp.",
+        "Trong so sánh nhóm tác giả báo cáo, quy tắc tham chiếu tạo trực tiếp từ mức độ tương ứng này đã vượt các phương pháp tăng độ phân giải đặc trưng bằng học máy gần đây, dù bản thân nó chưa qua huấn luyện.",
+        "Theo nhóm tác giả, RwR vượt các phương pháp tăng độ phân giải đặc trưng dùng chung trước đây, chuyển được giữa các mô hình thị giác nền tảng và ưu tiên vùng có cùng ý nghĩa hình ảnh."
+      ],
+      "same_event_coverage_ids": [
+        "89aeac4e78cec28e39b5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "RwR feature upsampling method",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "RwR vượt các cách tăng độ phân giải đặc trưng trước đây bằng học trực tiếp quy tắc kết hợp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.36271"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.5,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The source says RwR 'significantly' outperforms prior universal upsamplers, but the Vietnamese gives no sense of how large the gain is.",
+            "fix": "Say RwR outperforms prior universal upsamplers significantly (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "Paragraph 1 does not say the method is universal, meaning it works with arbitrary vision foundation models. That is only implied later by 'dùng chung'.",
+            "fix": "State in the opening that RwR is a universal upsampler for arbitrary VFMs (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5413f2099a5f9a7ba81e95589ba1a07bf96ab8a03232e661ddf62e4c5f6e0a95",
+        "scored_at": "2026-12-23T09:09:27.807902+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3f9de6e502cba9873fa9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.37737",
+      "key_points": [
+        "Nhóm tác giả giới thiệu VOVR, mô hình phục hồi video được huấn luyện bằng dữ liệu hình ảnh và hoàn thành quá trình tạo kết quả trong một bước suy luận.",
+        "Theo nhóm tác giả, các cách chuyển mô hình tạo ảnh từ chữ hoặc video từ chữ sang phục hồi video thường gặp vấn đề về sự nhất quán giữa các khung hình hoặc việc tạo chi tiết.",
+        "VOVR lấy đặc trưng hình ảnh và tín hiệu chuyển động từ video chất lượng thấp, rồi dùng chúng để dẫn hướng quá trình phục hồi bám theo hình ảnh đầu vào.",
+        "Trong các thử nghiệm nhóm tác giả báo cáo, VOVR cho chất lượng video tốt so với các phương pháp phục hồi video bằng mô hình tạo sinh tiên tiến, giữ chi tiết và sự nhất quán giữa các khung hình với một bước suy luận."
+      ],
+      "same_event_coverage_ids": [
+        "b41a5d9a904e975d8ca4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "VOVR vision-only video restoration model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "VOVR phục hồi video bằng dữ liệu hình ảnh; thử nghiệm ghi nhận chất lượng tốt với một bước suy luận",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.37737"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.45,
+        "answers": {
+          "what": 7,
+          "why": 7,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "'huấn luyện bằng dữ liệu hình ảnh' does not say the training is purely visual, with no text. That is the paper's central contrast with T2I/T2V-based methods.",
+            "fix": "Say VOVR is trained only on visual data, without the text-visual pretraining that T2I/T2V models use (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The Vietnamese leaves out the third motivation: synthesis-oriented T2I/T2V backbones struggle to keep generated details faithful to the input, even after fine-tuning on paired data.",
+            "fix": "Add that these backbones find it hard to keep generated details faithful to the low-quality input even after fine-tuning (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told the research question the results answer: whether purely visual training is an effective alternative to adapting T2I/T2V backbones.",
+            "fix": "Frame the results as evidence that vision-only training can be an effective alternative (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The bidirectional video autoencoder, which captures temporal context and improves fine-detail reconstruction, is missing.",
+            "fix": "Briefly mention that a bidirectional video autoencoder captures temporal context (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4766adcff833118c959d8ff0b939b12c511ef42a25c46f066d03110e16060a0a",
+        "scored_at": "2026-12-23T09:09:27.807944+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
