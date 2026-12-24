@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T09:24:09.141590+00:00",
-  "input_generated_at": "2026-12-24T08:47:04Z",
+  "generated_at": "2026-12-24T11:12:27.672972+00:00",
+  "input_generated_at": "2026-12-24T10:46:55Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -315677,10 +315677,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/sensetime-sensenova-decision-4b-multimodal-decision-grounding-model-open-source",
       "key_points": [
-        "SenseTime công bố và mở mã nguồn SenseNova Decision 4B, mô hình xử lý văn bản, hình ảnh và video để đưa ra lựa chọn hoặc xác định vị trí đối tượng, sự kiện. Mô hình hỗ trợ ngữ cảnh tối đa 256K token; mã nguồn và trọng số được phát hành theo giấy phép Apache 2.0.",
-        "SenseTime nói việc bỏ qua bước tạo văn bản tuần tự giúp giảm độ trễ và mức dùng bộ nhớ. Thay vào đó, mô hình xuất xác suất cho các phương án, tọa độ đối tượng trong ảnh hoặc khoảng thời gian của sự kiện trong video.",
-        "Bài đánh giá Decision Index 0.4.1 của SenseTime ghi nhận 77,41 điểm tổng thể cho SenseNova Decision 4B, theo IT Home; điểm quyết định trên văn bản là 75,80 và trên hình ảnh là 79,02. Trong thử nghiệm triển khai cục bộ trên một card của SenseTime, IT Home ghi nhận độ trễ trung vị 41 mili giây cho quyết định trên văn bản và 125 mili giây cho hình ảnh.",
-        "SenseTime xem điểm tin cậy từ thử nghiệm cục bộ trên một card của hãng là tín hiệu để hệ thống doanh nghiệp chọn phê duyệt tự động, chặn hoặc chuyển cho người xem xét."
+        "SenseTime đã phát hành và mở mã nguồn SenseNova Decision 4B, mô hình có thể chọn phương án và xác định vị trí đối tượng trong ảnh hoặc sự kiện trong video. Mô hình nhận văn bản, ảnh và video, với cửa sổ ngữ cảnh tối đa 256K token.",
+        "Theo SenseTime, việc bỏ qua bước tạo văn bản tuần tự giúp giảm độ trễ xử lý và mức dùng bộ nhớ. Thay vì viết câu trả lời, một bộ phận của mô hình xuất trực tiếp xác suất cho từng phương án; bộ phận khác xác định tọa độ trong ảnh và khoảng thời gian trong video.",
+        "Trong đánh giá Decision Index 0.4.1 của SenseTime, IT Home đưa tin SenseNova Decision 4B đạt 79,02 điểm ở phần quyết định dựa trên hình ảnh và đứng đầu nhóm mô hình cùng kích thước ở phần này. Ở thử nghiệm chạy cục bộ trên một card của SenseTime, IT Home ghi nhận độ trễ trung vị là 41 mili giây cho quyết định bằng văn bản và 125 mili giây cho quyết định bằng hình ảnh.",
+        "Theo IT Home, bản 8-bit cần 6,2 GB bộ nhớ để tải và độ chính xác chỉ thay đổi ít, nên có thể dùng cục bộ trên Mac mini hoặc GPU phổ thông có ít nhất 8 GB bộ nhớ như RTX 3060."
       ],
       "same_event_coverage_ids": [
         "1e9a5a8cee9854789b09",
@@ -315695,7 +315695,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "SenseTime mở mã nguồn SenseNova Decision 4B; bài đánh giá của hãng ghi nhận 77,41 điểm tổng thể",
+      "editorial_headline_vi": "SenseTime mở mã nguồn SenseNova Decision 4B; bản 8-bit cần 6,2 GB bộ nhớ để chạy cục bộ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -315708,34 +315708,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.95,
+        "value": 8.45,
         "answers": {
-          "what": 10,
+          "what": 9,
           "why": 10,
           "notable": 8,
-          "meaning": 7
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn that the model runs on consumer hardware, which is the practical payoff of the lightweight design.",
-            "fix": "Add that the 8-bit version needs 6.2GB of memory with little accuracy loss and runs on a Mac mini or GPUs with at least 8GB such as the RTX 3060, and that GGUF Q8/Q4 downloads of about 4.5GB and 2.8GB were added on December 24 (outlet:p009)."
+            "problem": "The reader does not learn the business use SenseTime claims. The calibrated probabilities are meant to give business systems a confidence signal for automatic approval, blocking or human review.",
+            "fix": "Add the expected calibration error (2.28% text, 2.64% visual) and SenseTime's claim that this gives business systems a confidence signal for automatic approval, blocking or human review (outlet:p008)."
           },
           {
             "question": "meaning",
-            "problem": "The confidence-signal claim has no figure behind it, and 'điểm tin cậy' blurs that the measure is calibration error.",
-            "fix": "State the expected calibration error of 2.28% on text and 2.64% on visual tasks as the basis for SenseTime's claim (outlet:p008)."
+            "problem": "The licence terms are missing, so the reader cannot tell how freely the open weights can be used.",
+            "fix": "State that the code and weights are released under the Apache 2.0 licence (outlet:p002, outlet:p009)."
           },
           {
             "question": "notable",
-            "problem": "The comparison that shows where the model stands is missing.",
-            "fix": "Add IT Home's report that the visual score ranked first among same-size models and beat closed decision models including Google Gemini Decision 1 and OpenAI GPT-6 Luna (outlet:p007)."
+            "problem": "Only the visual score is given. The overall and text scores are left out, and so is the reported edge over closed decision models.",
+            "fix": "Add the overall 77.41 and text 75.80 scores. Add IT Home's report that the model outperformed closed decision models, including Google Gemini Decision 1 and OpenAI GPT-6 Luna (outlet:p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The smaller quantized downloads, which make local use even easier, are not mentioned.",
+            "fix": "Mention that on December 24 the repository added GGUF Q8 and Q4 downloads of about 4.5GB and 2.8GB (outlet:p009)."
           },
           {
             "question": "what",
-            "problem": "What the model can actually be asked is left vague.",
-            "fix": "Briefly list the question types: choice questions with up to 255 options, scores on up to 10 levels, true/false probability for a statement, bounding boxes, and video start/end times (outlet:p005); optionally note it is built on Qwen3.5-4B (outlet:p006)."
+            "problem": "The reader does not learn what kinds of questions the model can answer.",
+            "fix": "Briefly list the five question types: choices with up to 255 options, scores on a rubric of up to 10 levels, probability that a statement is true, bounding boxes, and video start and end times (outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -315743,8 +315748,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "158d6501dd7a5ba4cf329d2464be9a57d36398ead39efb3323465f4a80b0d3c1",
-        "scored_at": "2026-12-24T09:12:25.268399+00:00"
+        "prose_sha256": "ff952376bd597d2170b074baef93f577e28abd5ac14c0a8ff4e366e3f7cb7c85",
+        "scored_at": "2026-12-24T11:11:39.170277+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -316139,6 +316144,279 @@
       "subject": "Attention in PITT operator learning",
       "video_labels": {
         "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "85040f7b25602da6b9ac",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "key_points": [
+        "Theo ước tính tháng 10 của Heatmap, phản đối tại địa phương khiến ít nhất 260 tỷ USD dự án trung tâm dữ liệu ở Mỹ bị hủy trong năm 2026. Tác giả MIT Technology Review nói nhiều người cảm thấy AI đổi thay quá nhanh để ứng phó, nhưng chưa có thước đo khách quan để so thời kỳ này với những giai đoạn biến động trước.",
+        "Theo tác giả, sự bất định xuất hiện khi công nghệ vẫn biến đổi, chưa rõ hình hài cuối cùng và cũng chưa rõ người dân hay các tổ chức sẽ sử dụng nó ra sao.",
+        "Louis Hyman chỉ dẫn các tác tử Claude (phần mềm thực hiện việc theo chỉ dẫn) lập chương trình, tìm diễn giả và soạn email cho hội nghị hơn 1.600 người; ông nói hội nghị sẽ không diễn ra nếu thiếu AI.",
+        "Theo tác giả, AI có thể tạo giá trị và thêm thời gian rảnh như trường hợp Hyman, nhưng cũng có thể khiến công việc căng thẳng hoặc khan hiếm hơn, thậm chí dẫn tới thảm họa tồi tệ hơn như Coxon và các nhà nghiên cứu khác cảnh báo. Tác giả cho rằng hiểu thay đổi công nghệ và chính trị diễn ra theo chu kỳ, với xã hội mới ở giai đoạn đầu, có thể giúp giảm nỗi sợ; quy định thường dần theo kịp khi người dân thử nghiệm và đòi cải cách."
+      ],
+      "same_event_coverage_ids": [
+        "31b4c34215e1c40b97c1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI and future shock",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Louis Hyman",
+          "Jacob Coxon",
+          "Dario Amodei",
+          "Sam Altman"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo ước tính của Heatmap, phản đối tại Mỹ khiến ít nhất 260 tỷ USD dự án trung tâm dữ liệu bị hủy",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "mit-tech-review",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.0,
+        "answers": {
+          "what": 6,
+          "why": 8,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The headline and lead make the $260B data center cancellation figure the main story. In the source it is a supporting detail about the political risks facing AI elites (p028).",
+            "fix": "Lead with the essay's argument (p005, p006): many people feel AI is changing things faster than society can handle, and the author argues that change comes in cycles and we are in the first stage. Use the $260B figure as evidence of backlash."
+          },
+          {
+            "question": "notable",
+            "problem": "Coxon is mentioned only by surname, so the reader does not know who he is or what he warned.",
+            "fix": "Add from p002: AI researcher Jacob Coxon resigned from Anthropic, saying the labs are racing toward self-improving superintelligence and 'gambling with our lives', and Dario Amodei and Sam Altman then publicly called for a slowdown in AI development."
+          },
+          {
+            "question": "notable",
+            "problem": "Hyman is not identified, and the conference topic is missing.",
+            "fix": "Add from p001 that he is a history professor at Johns Hopkins and that the conference was about AI and the history profession."
+          },
+          {
+            "question": "notable",
+            "problem": "The $260B figure is given without its political context.",
+            "fix": "Add from p028 that Democrats using anti-Big Tech rhetoric did very well in the US midterms. Both points are offered as signs of AI elites' precarious political futures."
+          },
+          {
+            "question": "meaning",
+            "problem": "The point about the long timescale of a technology's effects is omitted.",
+            "fix": "Add Paul David's argument (p010) that a technology's full economic and social effects take decades to emerge."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "be6b353417458191b7f40d528267279f99e1dc42e33a3aced2b86654e37656d8",
+        "scored_at": "2026-12-24T11:08:06.140222+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "614a9ea0233e82117a43",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/gigawatts-gpus-and-groundwater-decoding-indias-ai-data-centre-boom-in-2026",
+      "key_points": [
+        "Theo Bộ Điện tử và Công nghệ thông tin Ấn Độ, công suất trung tâm dữ liệu đã lắp đặt tại nước này đạt 1,8 GW, gần gấp năm lần năm 2020. Analytics India Magazine cho biết các nhà vận hành trong nước huy động tổng cộng 1,6 tỷ USD qua sáu vòng gọi vốn tính đến tháng 11/2026, khi những kế hoạch đầu tư lớn bắt đầu được triển khai.",
+        "Theo Analytics India Magazine, khối lượng công việc AI đòi hỏi năng lực tính toán lớn hơn, mật độ sử dụng điện cao hơn và hệ thống làm mát phức tạp hơn. Khi nhu cầu năng lực tính toán tăng, nhiều công ty toàn cầu thuê cơ sở của các nhà vận hành tại Ấn Độ để mở rộng mà không phải tự xây và vận hành mọi trung tâm.",
+        "Trung tâm AI trị giá 15 tỷ USD của Google tại Visakhapatnam bước vào giai đoạn xây dựng tháng 4/2026, với AdaniConneX và Nxtra by Airtel là hai đối tác hạ tầng chính.",
+        "Analytics India Magazine nhận xét các dự án lớn hơn làm tăng nhu cầu đất, điện và nước, đưa những lo ngại về tài nguyên tới cộng đồng địa phương. Tại Thane, chính quyền Maharashtra vẫn chưa cấp chấp thuận cuối cùng cho dự án Amazon, trong lúc chờ hội đồng chuyên gia đánh giá."
+      ],
+      "same_event_coverage_ids": [
+        "94c1d06ae8117eadf5d9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "India's AI data centre expansion",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Công suất trung tâm dữ liệu Ấn Độ đạt 1,8 GW, dự án AI mở rộng giữa lo ngại về điện và nước",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/gigawatts-gpus-and-groundwater-decoding-indias-ai-data-centre-boom-in-2026"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.6,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 7,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The Thane case loses its substance. The reader is not told that residents pushed back against a 422 MW project over closeness to homes and existing water and power shortages (a 50 million litre daily deficit), or that Amazon says its closed-loop cooling needs no water.",
+            "fix": "Add the residents' objections, the 422 MW size, the water deficit and Amazon's closed-loop cooling claim before the note that clearance is on hold (outlet:p038)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The scale of the resource problem is missing.",
+            "fix": "Add Mordor Intelligence's estimate that data centres used about 150 billion litres of water in 2024 and about 0.5% of India's electricity, both projected to more than double by 2030 (outlet:p040)."
+          },
+          {
+            "question": "notable",
+            "problem": "Only Google is named among the hyperscalers, so the reader misses the breadth of investment.",
+            "fix": "Add Amazon's extra $13 billion, which lifts its 2026–2030 AI and cloud plan above $21 billion (outlet:p013), and Microsoft's fourth Indian cloud region in Hyderabad (outlet:p014)."
+          },
+          {
+            "question": "notable",
+            "problem": "The $1.6 billion figure has no comparison, so the reader cannot see the leap.",
+            "fix": "Note that it compares with $26.7 million across eight rounds in 2025, and that four operators (Nxtra, CtrlS, Sify Infinit Spaces, Yotta) took almost all of it (outlet:p018)."
+          },
+          {
+            "question": "what",
+            "problem": "States competing for projects and the policy push are missing.",
+            "fix": "Mention that state governments competed for large projects and that the Union Budget proposed a tax holiday until 2047 for eligible foreign cloud providers (outlet:p008, outlet:p031)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "420eab7582cd85382e89bd1c1a9374403c24f120488f419914f530b9ba4d6819",
+        "scored_at": "2026-12-24T11:05:43.192617+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c511d07ac0e539b95a0e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The paper's main subject is an ontology for evaluating economic and financial claims, rather than AI developments.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://arxiv.org/abs/2612.39004",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "61c6c3f4867d5c1c38e3"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c4403d761590c2bdc33e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.39690",
+      "key_points": [
+        "The paper presents Session Master Kit as an open-source coordination kit for long-running LLM coding-agent work.",
+        "One developer used the kit across four projects."
+      ],
+      "same_event_coverage_ids": [
+        "8d5e645bf29a1739dea4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Session Master Kit",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "a72e8cdb2d44e91f00f9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.39766",
+      "key_points": [
+        "WebsiteBench contains 70 expert-built and reviewed full-stack websites.",
+        "Across eight frontier models, overall test pass rates ranged from 7.3% to 26.1%."
+      ],
+      "same_event_coverage_ids": [
+        "d72c8076f7319f409d37"
+      ],
+      "split_coverage_ids": [],
+      "subject": "WebsiteBench",
+      "video_labels": {
+        "video_hook": "launch",
         "named_people": [],
         "availability": "unknown",
         "is_leak": false
