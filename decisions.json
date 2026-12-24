@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T03:17:39.566316+00:00",
-  "input_generated_at": "2026-12-24T02:46:26Z",
+  "generated_at": "2026-12-24T05:15:28.589442+00:00",
+  "input_generated_at": "2026-12-24T04:47:01Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -313803,10 +313803,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/autokernel-deepseek-v4-1-flash-inference-huawei-ascend-950dt-open-source",
       "key_points": [
-        "AutoKernel mở mã nguồn giải pháp chạy DeepSeek-V4.1-Flash trên Huawei Ascend 950DT. Trong thử nghiệm trực tuyến trộn yêu cầu ngắn và dài, hệ thống xử lý 12,22 yêu cầu đạt chuẩn mỗi giây, so với 3,64 của DeepInfer, với điều kiện ít nhất 90% yêu cầu đạt mục tiêu dịch vụ.",
-        "Báo cáo được Pandaily thuật lại quy mức tăng cho việc tùy chỉnh mô hình, cách phân việc và phần cứng. Đường suy luận (quá trình mô hình tạo câu trả lời) được làm lại theo cấu trúc DeepSeek-V4.1-Flash, dùng bộ nhớ đệm từ 20 lớp đầu cho 20 lớp sau.",
-        "Trong thử nghiệm áp lực nhiều yêu cầu cùng lúc, tốc độ xuất dữ liệu đỉnh đạt 188,30 token mỗi giây trên mỗi chip, so với 149,21 của DeepInfer. Trên một máy chủ Ascend 950DT, AutoKernel xử lý khoảng 13,1 truy vấn mỗi giây trong khi đáp ứng yêu cầu về tốc độ phản hồi và độ mượt khi truyền nội dung, còn DeepInfer xử lý khoảng 5,1.",
-        "Kho mã nguồn theo giấy phép Apache 2.0 có bản cho máy chủ Ascend 950DT tám chip và B200 tám GPU, mỗi bản chia bốn thiết bị xử lý đầu vào và bốn thiết bị tạo đầu ra. Theo báo cáo, mức cải thiện trên Ascend đi kèm việc bỏ tương thích với các mẫu DeepSeek Pro khi AutoKernel làm lại đường suy luận cho DeepSeek-V4.1-Flash."
+        "AutoKernel đã mở mã nguồn giải pháp chạy DeepSeek-V4.1-Flash trên Huawei Ascend 950DT. Công ty cho biết trong thử nghiệm ở mức vận hành thực tế, số yêu cầu trực tuyến xử lý đạt chuẩn cao gấp 3,36 lần DeepInfer, nền tảng suy luận do DeepSeek mở mã nguồn.",
+        "Theo báo cáo được Pandaily dẫn, mức cải thiện đến từ việc tùy chỉnh mô hình, cách xử lý yêu cầu và phần cứng. Ở lớp mô hình, AutoKernel thiết kế lại quy trình chạy riêng cho DeepSeek-V4.1-Flash, giảm bộ nhớ cần dùng trên chip nhưng không còn tương thích với các mẫu DeepSeek Pro.",
+        "Trong thử nghiệm nhiều yêu cầu đồng thời, tốc độ tạo đầu ra cao nhất đạt 188,30 token mỗi giây trên mỗi chip, so với 149,21 của DeepInfer. Ở phép thử trực tuyến trộn yêu cầu ngắn và dài, với ngưỡng ít nhất 90% yêu cầu đáp ứng chuẩn dịch vụ, giải pháp AutoKernel xử lý 12,22 yêu cầu đạt chuẩn mỗi giây, còn DeepInfer đạt 3,64.",
+        "AutoKernel cho biết cách tối ưu này cũng tăng 38,7% năng lực xử lý trực tuyến trên máy chủ NVIDIA B200 so với bản DeepInfer đã được tinh chỉnh. Công ty báo cáo tốc độ tạo đầu ra cao nhất trên mỗi GPU tăng 40,4% trong thử nghiệm tải ngoại tuyến trên B200; đây vẫn là kết quả đo trong các điều kiện thử nghiệm được nêu."
       ],
       "same_event_coverage_ids": [
         "985a6c6922cfa281112f"
@@ -313820,7 +313820,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AutoKernel mở mã nguồn giải pháp cho Ascend 950DT, đạt 12,22 yêu cầu đạt chuẩn mỗi giây trong thử nghiệm",
+      "editorial_headline_vi": "AutoKernel báo cáo xử lý yêu cầu đạt chuẩn gấp 3,36 lần DeepInfer trong thử nghiệm Ascend 950DT",
       "summary_sources": [
         {
           "id": "outlet",
@@ -313835,32 +313835,32 @@
         "version": "cham-4-cau-1",
         "value": 8.0,
         "answers": {
-          "what": 8,
-          "why": 8,
-          "notable": 9,
-          "meaning": 6
+          "what": 9,
+          "why": 7,
+          "notable": 8,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "Readers are not told that DeepInfer is DeepSeek's own open-source inference framework, so they cannot tell how significant the comparison is. The headline figures (3.36x goodput, +26.2% peak output per chip) are also missing.",
-            "fix": "Describe DeepInfer as DeepSeek's own open-source high-performance inference framework and add the 3.36x and 26.2% figures (p002, p003)."
+            "question": "why",
+            "problem": "Only the model-level change is explained. The reader does not learn about the prefill/decode split and adaptive batching (84% lower P90 queueing), or the cache growth from 1 GB to over 5 GB plus the faster Lingqu handoff.",
+            "fix": "Add one sentence on the workload and hardware changes (outlet:p007)."
           },
           {
             "question": "meaning",
-            "problem": "Two points are missing: the method was applied to NVIDIA B200 with 38.7% higher online capacity, 26.1% higher peak goodput and 40.4% higher peak output per GPU, and the optimizations were found by KernelCAT with humans setting goals.",
-            "fix": "Add the B200 results and the KernelCAT-driven process (p008)."
+            "problem": "The reader is not told that the system runs on AutoKernel's KernelCAT platform, which found the optimization points itself with humans setting goals.",
+            "fix": "Mention KernelCAT and its role (outlet:p004, outlet:p008)."
           },
           {
-            "question": "why",
-            "problem": "Only the model-level change is explained. The workload split and the hardware changes are missing.",
-            "fix": "Briefly add the prefill/decode split with adaptive batching (P90 queueing time down 84%), and the per-chip cache growing from 1 GB to more than 5 GB with the handoff falling from 7 ms to 0.75 ms (p007)."
+            "question": "meaning",
+            "problem": "The open-source details are missing: the Apache 2.0 license and builds for 8-device B200 and Ascend 950DT servers split 4 prefill / 4 decode.",
+            "fix": "Add the license and the hardware configurations (outlet:p009)."
           },
           {
             "question": "what",
-            "problem": "Readers are not told that the figures come from a report by Synced.",
-            "fix": "Attribute the test figures to the Synced report of December 23 (p003)."
+            "problem": "The figures are not attributed to the Synced report of December 23, which is where the source says they come from.",
+            "fix": "Credit the Synced report (outlet:p003)."
           }
         ],
         "writer_boats": [
@@ -313868,8 +313868,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "4f59809de830c1a4a84917bb45d1ff2405859fa8c652344881b69c7f98e805e4",
-        "scored_at": "2026-12-24T03:11:04.136436+00:00"
+        "prose_sha256": "619b505762103e70d8a61f1e1e7a25da9dec34c0380404f12e7a4c1868d9995a",
+        "scored_at": "2026-12-24T05:13:40.046975+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -313893,10 +313893,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-problem-statements-most-entries",
       "key_points": [
-        "Tại vòng tuyển chọn Code Kitchen 2026 của AIM, đề bài 24/7 Intelligent Code Reviewer nhận 606 trong 1.358 bản mô tả cách làm, nhiều nhất trong ba lựa chọn. Từ tháng 7 đến ngày 21/9, 1.316 lập trình viên gửi bài; mỗi bản trình bày cách xây dựng sản phẩm trong dưới 200 từ.",
-        "Tác giả bài viết trên Analytics India Magazine nhận xét đề kiểm tra mã gần với công việc hằng ngày của lập trình viên. Đề yêu cầu hệ thống nhận mã, báo lỗi, góp ý kiến trúc, chấm từ 1 đến 10 và lưu lịch sử đánh giá.",
-        "AI Job Application Tracker nhận 467 bài, còn Startup Pitch Builder nhận 285; đề pitch deck yêu cầu dùng ít nhất 10 tệp PDF tham khảo. Theo vòng chấm bằng bộ tiêu chí tự động, tỷ lệ đạt của đề pitch là 75%, so với 87% ở đề kiểm tra mã và 88% ở đề theo dõi xin việc.",
-        "Ở bước nộp mã và video thử, 114 người tiếp tục tham gia: 60 chọn đề kiểm tra mã, 36 chọn đề theo dõi xin việc và 18 chọn đề pitch. Analytics India Magazine cho biết thứ tự ba đề tài giữ nguyên qua các vòng tuyển chọn, với đề kiểm tra mã tiếp tục dẫn đầu ở bước nộp mã và video."
+        "Đề xây dựng công cụ kiểm tra mã 24/7 nhận nhiều bản mô tả cách làm nhất tại vòng tuyển chọn Code Kitchen 2026: 606 trong tổng số 1.358 bài. Cuộc tuyển chọn của chương trình Code Kitchen thuộc AIM yêu cầu lập trình viên chọn một trong ba đề và trình bày cách xây dựng trong chưa đến 200 từ; 1.316 người đã gửi bài.",
+        "Tác giả bài viết trên Analytics India Magazine cho rằng đề kiểm tra mã dẫn đầu vì gần với công việc hằng ngày của lập trình viên. Đề bài yêu cầu hệ thống nhận mã, báo lỗi, góp ý về cấu trúc phần mềm, chấm điểm và lưu lịch sử đánh giá của từng người dùng.",
+        "Đề tạo bài thuyết trình gọi vốn có tỷ lệ đạt thấp nhất: 215 trong 285 bản mô tả, tương ứng 75%, so với 87% ở đề kiểm tra mã và 88% ở đề theo dõi hồ sơ xin việc. Đề theo dõi hồ sơ xin việc nhận 467 bài, còn đề thuyết trình gọi vốn nhận 285 bài.",
+        "Analytics India Magazine cho biết thứ tự ba đề tài vẫn giữ nguyên ở bước nộp mã và video thử: 60 người chọn kiểm tra mã, 36 người chọn theo dõi hồ sơ và 18 người chọn thuyết trình gọi vốn. Đó là 114 người tiếp tục sau khi vượt qua vòng chấm bản mô tả bằng thang điểm tự động, nên kết quả phản ánh lựa chọn trong cuộc tuyển chọn này."
       ],
       "same_event_coverage_ids": [
         "3e5f568bf54e406f0a75"
@@ -313910,7 +313910,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Đề kiểm tra mã nhận nhiều bài dự thi nhất tại vòng tuyển chọn Code Kitchen 2026, vượt hai đề tài AI khác",
+      "editorial_headline_vi": "Đề kiểm tra mã dẫn đầu vòng tuyển chọn Code Kitchen 2026 với 606 bài mô tả cách làm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -313923,34 +313923,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 7.7,
         "answers": {
           "what": 9,
           "why": 7,
-          "notable": 9,
-          "meaning": 6
+          "notable": 8,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "Readers are not told why the pitch builder scored lowest.",
-            "fix": "Add that its brief required a PDF extraction and retrieval pipeline before any slide, and that investor decks were far from most entrants' minds (p021)."
+            "problem": "The reader misses the article's main claim: entrants picked problems close to their own lives, and most had two years or less of experience.",
+            "fix": "State the conclusion and the 73% early-career figure (outlet:p011, outlet:p017)."
           },
           {
             "question": "why",
-            "problem": "The timing reason is missing.",
-            "fix": "Add that 2026 saw coding agents move from demos to budgets and growing worry about AI slop in software, which made a reviewer a natural choice (p015)."
+            "problem": "The reasons for the pitch builder's weak showing are absent: a PDF extraction and retrieval pipeline was required, and investor decks were far from entrants' minds.",
+            "fix": "Add one sentence with these reasons (outlet:p021)."
+          },
+          {
+            "question": "why",
+            "problem": "The second reason for the reviewer's lead, 2026 timing with coding agents moving to budgets and AI-slop concerns, is missing.",
+            "fix": "Mention the timing factor (outlet:p015)."
           },
           {
             "question": "meaning",
-            "problem": "The source's framing (what young Indian developers want to build) and the next stages are absent.",
-            "fix": "Mention that the leaderboard cuts the field to 100, followed by a screen test, with 12 developers in six pairs reaching the studio (p011, p028)."
+            "problem": "The next stages are missing: a leaderboard of 100, a screen test, and twelve developers in six pairs for a seven-episode YouTube season.",
+            "fix": "Add the next steps (outlet:p028)."
           },
           {
-            "question": "why",
-            "problem": "The tracker's appeal is not explained.",
-            "fix": "Add that 73% of the registrants who gave their experience had two years or less in the workforce, so job hunting is a daily problem for them (p017)."
+            "question": "notable",
+            "problem": "The percentage shares (45%, 34%, 21%) that show how clear the lead was are omitted.",
+            "fix": "Include the shares (outlet:p012)."
           }
         ],
         "writer_boats": [
@@ -313958,8 +313963,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "f2be8262423de32791c8b5398c0370d9b8e178d07e5c7abfd6a682403378c1c1",
-        "scored_at": "2026-12-24T03:11:04.136729+00:00"
+        "prose_sha256": "8ee9d2aa49532273bb74afaa91d07bcc1ee3630160f7a9f2300ffeba3a353dd0",
+        "scored_at": "2026-12-24T05:13:40.047121+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -314013,10 +314018,10 @@
       "use_original_title": false,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
       "key_points": [
-        "AWS công bố hỗ trợ rộng rãi bộ lọc an toàn bên thứ ba trong chính sách của Amazon Bedrock AgentCore tại AWS re:Invent 2026. Theo AWS, bộ lọc có thể kiểm tra câu lệnh, phản hồi của mô hình và tương tác với công cụ; AgentCore quyết định cho phép hoặc chặn trước khi hành động đã chọn của tác nhân AI (chương trình thực hiện các bước để xử lý yêu cầu) tiếp tục.",
-        "AWS cho biết khi từng tác nhân tự gọi nhà cung cấp bộ lọc, các nhóm phải lặp lại việc tích hợp và thiếu một nơi chung để áp dụng chính sách hoặc xem lý do yêu cầu được cho phép hay từ chối. Các kiểm soát trong AgentCore chỉ áp dụng cho yêu cầu đi qua gateway và khớp hành động, đường dẫn dữ liệu được nêu trong chính sách.",
-        "Trong ví dụ của AWS, câu lệnh không được hồ sơ bảo mật cho phép sẽ bị chặn trước khi tới tác nhân, và bên gọi nhận phản hồi HTTP 403 nêu chính sách đã chặn.",
-        "Theo AWS, việc kiểm tra chạy ngoài từng tác nhân đối với lưu lượng được quản lý qua AgentCore gateway, giúp bỏ mã tích hợp nhà cung cấp khỏi từng tác nhân. AWS lưu ý phản hồi truyền liên tục có thể bị nhà cung cấp đánh giá nhiều lần, ảnh hưởng đến độ trễ, giới hạn tần suất và phí."
+        "AWS công bố cung cấp rộng rãi bộ lọc an toàn bên thứ ba trong chính sách Amazon Bedrock AgentCore tại AWS re:Invent 2026. Theo AWS, bộ lọc kiểm tra câu lệnh, phản hồi mô hình và tương tác công cụ trước khi AgentCore cho phép hoặc chặn một số hành động của tác nhân AI (chương trình có thể gọi công cụ để xử lý yêu cầu).",
+        "AWS giải thích rằng để từng tác nhân tự gọi nhà cung cấp khiến các nhóm lặp lại việc tích hợp, đồng thời thiếu nơi chung để áp dụng chính sách và xem lý do cho phép hoặc từ chối. Theo AWS, các kiểm soát chỉ áp dụng cho yêu cầu đi qua AgentCore gateway và khớp hành động cùng đường dẫn dữ liệu ghi trong chính sách.",
+        "Trong quy trình AWS mô tả, yêu cầu bị chặn nếu không thể liên lạc với nhà cung cấp, hết thời gian chờ, thông tin xác thực bị từ chối hoặc nhà cung cấp trả về lỗi.",
+        "AWS cho rằng nhóm bảo mật có thể dùng lại hồ sơ nhà cung cấp đã điều chỉnh, còn AgentCore tổng hợp kết quả từ Bedrock Guardrails và bên thứ ba thành một quyết định cho phép hoặc chặn nhất quán, có thể theo dõi tập trung. AWS lưu ý chính sách sẽ gửi nội dung được chỉ định cho nhà cung cấp, nên khách hàng cần xem điều khoản xử lý dữ liệu của họ và chỉ gửi phần cần đánh giá."
       ],
       "same_event_coverage_ids": [
         "f3c4f6ade0fd57e4cd24"
@@ -314030,7 +314035,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AWS mở hỗ trợ bộ lọc an toàn bên thứ ba trong AgentCore cho yêu cầu qua gateway khớp chính sách",
+      "editorial_headline_vi": "AWS mở bộ lọc an toàn bên thứ ba trong AgentCore cho yêu cầu qua gateway khớp chính sách",
       "summary_sources": [
         {
           "id": "outlet",
@@ -314045,34 +314050,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.0,
+        "value": 7.8,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 10,
           "notable": 6,
-          "meaning": 7
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader is not told which providers can be used, which is the most concrete detail in the announcement.",
-            "fix": "Name the five launch providers (Check Point AI Guardrails, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, Zscaler AI Guard) and say CrowdStrike support is pre-announced (outlet:p004)."
+            "problem": "The reader is not told which security providers can be used at launch, which is the most concrete detail of the announcement.",
+            "fix": "Name the five launch providers (Check Point AI Guardrails, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, Zscaler AI Guard) and say CrowdStrike support is planned (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses that checks run outside the agent, which removes provider code from each agent and is designed to stop the agent from changing the decision.",
+            "fix": "Add that enforcement runs through AgentCore policy outside the agent, removing per-agent integration code and helping keep the agent from altering the policy decision (outlet:p015)."
           },
           {
             "question": "notable",
-            "problem": "The fail-closed behaviour is missing.",
-            "fix": "Add that a request is denied if the provider cannot be reached, times out, rejects the credentials or returns an error (outlet:p010)."
+            "problem": "The reader is not told that provider detection can be probabilistic while the enforcement decision is deterministic.",
+            "fix": "State that the provider performs detection, which can be probabilistic, while AgentCore policy applies a deterministic decision (outlet:p009)."
           },
           {
             "question": "meaning",
-            "problem": "The core benefits are thinner than the source: one consistent decision point, and reuse of the provider profiles security teams already tune.",
-            "fix": "Say AgentCore policy combines results from Bedrock Guardrails and third-party providers into one deterministic allow or deny decision with central visibility, and that security teams keep using their existing profiles (outlet:p013, outlet:p014)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The data-handling caveat is missing.",
-            "fix": "Note that AgentCore sends the content referenced by the policy to the provider, so customers should review the provider's data-handling terms (outlet:p085)."
+            "problem": "A production caveat is missing: streamed responses can trigger several provider evaluations, which affects latency, rate limits and provider charges.",
+            "fix": "Add AWS's advice to test representative response sizes and traffic volumes before turning on enforcement, because streaming can add latency and provider cost (outlet:p086)."
           }
         ],
         "writer_boats": [
@@ -314080,8 +314085,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0f7cd3734e13676782cbaed3e1233c420b309d627b1f4745058487ed04bdbe34",
-        "scored_at": "2026-12-24T03:11:04.136828+00:00"
+        "prose_sha256": "8ba74a21c32711d32a177bfdde35c77f2f848502b3292e84e4a659cfafa63d52",
+        "scored_at": "2026-12-24T05:13:40.047212+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -314306,6 +314311,236 @@
         "af20a30ff3cd50b0e4fc"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "b84e4f06dc9f18e5bdc5",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "562c747ecb3d90c7d4f6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d3cd5d84a6bbe43a66c5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "key_points": [
+        "Palo Alto Networks thông báo sẽ mua công ty khởi nghiệp Israel Terra Security, nhưng không công bố giá trị thương vụ. Calcalist đưa tin mức giá là 550 triệu USD, theo TechCrunch.",
+        "TechCrunch cho biết thương vụ nhằm củng cố nỗ lực phòng vệ của Palo Alto trước các cuộc tấn công ngày càng dùng AI. Theo bài báo, những cuộc tấn công này tăng trong các tháng gần đây cùng sự phổ biến của công cụ tấn công mã nguồn mở.",
+        "Sản phẩm Terra cho doanh nghiệp thử sức chịu đựng của mạng và ứng dụng web: tác nhân AI (phần mềm tự thực hiện các bước) cùng con người mô phỏng tấn công để tìm điểm yếu.",
+        "Palo Alto nói họ dự định tích hợp phần mềm Terra vào bộ sản phẩm hiện có. CEO Nikesh Arora cho rằng Terra sẽ giúp các tổ chức tìm và sửa lỗ hổng có thể bị khai thác trước khi kẻ tấn công dùng AI tận dụng chúng."
+      ],
+      "same_event_coverage_ids": [
+        "77f6e9e4b395c060ae27"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Palo Alto Networks' acquisition of Terra Security",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Nikesh Arora"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Palo Alto Networks thông báo mua Terra Security; giá 550 triệu USD do Calcalist đưa tin",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.55,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f3a2a1ff01e11b07cb9c8b6a679969c2995746a43a040f1cefa679c0afe35ad5",
+        "scored_at": "2026-12-24T05:06:24.690177+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "af9d240234716c7b4da2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.38228",
+      "key_points": [
+        "Nhóm tác giả báo cáo GDL-2 có perplexity (chỉ số độ khó khi dự đoán từ tiếp theo) thấp nhất trên phép thử LAMBADA ở cùng ngân sách tiền huấn luyện, khi trọng số ban đầu ưu tiên khóa hiện tại.",
+        "Theo nhóm tác giả, phương pháp DDL trước đó chỉ sửa một dự đoán khóa–giá trị ở mỗi lớp con; họ xây dựng các biến thể có cơ chế điều tiết trạng thái và sửa đồng thời nhiều dự đoán gần nhất.",
+        "Khi khởi tạo các trọng số bằng nhau, nhóm tác giả ghi nhận độ chính xác trung bình cao nhất trên BABILong QA1-QA5 có thông tin gây nhiễu. Trên hai phép thử MQAR và StateBench, biến thể GDL hạng 1 lại dẫn đầu.",
+        "Ở bốn bản lưu mô hình được thử, nhóm tác giả thấy thành phần chính chiếm trung bình 95,8–98,7% năng lượng hiệu chỉnh. Dù vậy, chỉ giữ thành phần đó làm tăng lỗi dự đoán từ tiếp theo trên mọi cửa sổ đã thử, kể cả khi khôi phục độ lớn ban đầu."
+      ],
+      "same_event_coverage_ids": [
+        "0562bf3ee90a6c86dd36"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Gated and higher-rank delta learning",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "GDL-2 dẫn đầu chỉ số LAMBADA ở cùng ngân sách huấn luyện, nhưng kết quả đổi theo phép thử",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.38228"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.65,
+        "answers": {
+          "what": 7,
+          "why": 8,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader gets the energy figures but not the conclusion the authors draw from them.",
+            "fix": "State plainly that the trained models rely on directions carrying little energy (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The finding on layer influence and gating is missing.",
+            "fix": "Add that a layer's influence can persist as its write fades. Gating reduces how much of a write remains six layers later, yet skipping the source layer changes later updates by similar amounts with or without the gate (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The method is described vaguely and the theoretical contribution is missing.",
+            "fix": "Say that GDL and DDL-2 come from one shared weighted ridge regression objective, that DDL-2 makes a rank-at-most-r update over the r most recent predictions, that GDL-2 combines the two, and that the authors derive a descent condition and the spectrum of the homogeneous operator (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text says 'four model checkpoints' but drops that they are windowed checkpoints.",
+            "fix": "Write 'four windowed checkpoints' (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d0aef4230047af63eb98b9b8cb202770183ff6ead540d725712678de6712afac",
+        "scored_at": "2026-12-24T05:06:24.690343+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8d8f622093b5e50c70d1",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.38896",
+      "key_points": [
+        "The paper studies how to improve language agents using recorded trajectories without rebuilding their deployment environments.",
+        "The authors report that context distillation methods work well on some benchmarks but yield limited gains on others."
+      ],
+      "same_event_coverage_ids": [
+        "4f81a32ac0d2265af029"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Environment-free learning from agent trajectories",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "0c32b0359290f13ca228",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.38982",
+      "key_points": [
+        "The authors propose SunyaWM, an end-to-end World Action Model.",
+        "The model plans by completing a trajectory between current and goal images and checks plans by predicting their outcomes."
+      ],
+      "same_event_coverage_ids": [
+        "baa12ea3b37770e6312e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "SunyaWM visual world action model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
