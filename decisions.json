@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T05:15:28.589442+00:00",
-  "input_generated_at": "2026-12-24T04:47:01Z",
+  "generated_at": "2026-12-24T07:21:22.955854+00:00",
+  "input_generated_at": "2026-12-24T06:47:18Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -313803,10 +313803,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/autokernel-deepseek-v4-1-flash-inference-huawei-ascend-950dt-open-source",
       "key_points": [
-        "AutoKernel đã mở mã nguồn giải pháp chạy DeepSeek-V4.1-Flash trên Huawei Ascend 950DT. Công ty cho biết trong thử nghiệm ở mức vận hành thực tế, số yêu cầu trực tuyến xử lý đạt chuẩn cao gấp 3,36 lần DeepInfer, nền tảng suy luận do DeepSeek mở mã nguồn.",
-        "Theo báo cáo được Pandaily dẫn, mức cải thiện đến từ việc tùy chỉnh mô hình, cách xử lý yêu cầu và phần cứng. Ở lớp mô hình, AutoKernel thiết kế lại quy trình chạy riêng cho DeepSeek-V4.1-Flash, giảm bộ nhớ cần dùng trên chip nhưng không còn tương thích với các mẫu DeepSeek Pro.",
-        "Trong thử nghiệm nhiều yêu cầu đồng thời, tốc độ tạo đầu ra cao nhất đạt 188,30 token mỗi giây trên mỗi chip, so với 149,21 của DeepInfer. Ở phép thử trực tuyến trộn yêu cầu ngắn và dài, với ngưỡng ít nhất 90% yêu cầu đáp ứng chuẩn dịch vụ, giải pháp AutoKernel xử lý 12,22 yêu cầu đạt chuẩn mỗi giây, còn DeepInfer đạt 3,64.",
-        "AutoKernel cho biết cách tối ưu này cũng tăng 38,7% năng lực xử lý trực tuyến trên máy chủ NVIDIA B200 so với bản DeepInfer đã được tinh chỉnh. Công ty báo cáo tốc độ tạo đầu ra cao nhất trên mỗi GPU tăng 40,4% trong thử nghiệm tải ngoại tuyến trên B200; đây vẫn là kết quả đo trong các điều kiện thử nghiệm được nêu."
+        "AutoKernel mở mã nguồn giải pháp chạy DeepSeek-V4.1-Flash trên Huawei Ascend 950DT; hãng cho biết giải pháp vượt DeepInfer trong các thử nghiệm ở mức vận hành. Theo báo cáo được Pandaily dẫn, lưu lượng xử lý trực tuyến của giải pháp đạt 3,36 lần DeepInfer, còn lượng đầu ra tối đa trên mỗi chip cao hơn 26,2%.",
+        "Báo cáo quy mức cải thiện này cho việc tùy chỉnh mô hình, cách xử lý yêu cầu và phần cứng. Ở phần mô hình, AutoKernel thiết kế lại đường suy luận (quá trình chạy mô hình để tạo đầu ra) theo cấu trúc của DeepSeek-V4.1-Flash và chuyển một bảng nhớ 189 GB sang bộ nhớ máy chủ để tám chip cùng dùng.",
+        "Trong phép thử trực tuyến trộn yêu cầu ngắn và dài, với điều kiện ít nhất 90% yêu cầu đạt mục tiêu dịch vụ, AutoKernel xử lý 12,22 yêu cầu đạt chuẩn mỗi giây, so với 3,64 của DeepInfer. Trong thử nghiệm tải đồng thời cao, đầu ra tối đa đạt 188,30 token mỗi giây trên mỗi chip, so với 149,21 của DeepInfer.",
+        "Kho mã nguồn theo giấy phép Apache 2.0 có bản chạy cho máy chủ tám chip NVIDIA B200 và tám chip Ascend 950DT, mỗi bản chia bốn chip xử lý đầu vào và bốn chip tạo đầu ra. Đổi lại, báo cáo cho biết phần tùy chỉnh mô hình đã bỏ khả năng tương thích với các mô hình Pro của DeepSeek."
       ],
       "same_event_coverage_ids": [
         "985a6c6922cfa281112f"
@@ -313820,7 +313820,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AutoKernel báo cáo xử lý yêu cầu đạt chuẩn gấp 3,36 lần DeepInfer trong thử nghiệm Ascend 950DT",
+      "editorial_headline_vi": "AutoKernel mở mã nguồn giải pháp DeepSeek-V4.1-Flash, báo cáo vượt DeepInfer trong thử nghiệm Ascend 950DT",
       "summary_sources": [
         {
           "id": "outlet",
@@ -313833,9 +313833,9 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.0,
+        "value": 7.65,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 7,
           "notable": 8,
           "meaning": 7
@@ -313843,24 +313843,29 @@
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "Only the model-level change is explained. The reader does not learn about the prefill/decode split and adaptive batching (84% lower P90 queueing), or the cache growth from 1 GB to over 5 GB plus the faster Lingqu handoff.",
-            "fix": "Add one sentence on the workload and hardware changes (outlet:p007)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader is not told that the system runs on AutoKernel's KernelCAT platform, which found the optimization points itself with humans setting goals.",
-            "fix": "Mention KernelCAT and its role (outlet:p004, outlet:p008)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The open-source details are missing: the Apache 2.0 license and builds for 8-device B200 and Ascend 950DT servers split 4 prefill / 4 decode.",
-            "fix": "Add the license and the hardware configurations (outlet:p009)."
-          },
-          {
             "question": "what",
-            "problem": "The figures are not attributed to the Synced report of December 23, which is where the source says they come from.",
-            "fix": "Credit the Synced report (outlet:p003)."
+            "problem": "The reader is not told that DeepInfer is the high-performance inference framework DeepSeek itself open-sourced, so the size of the result is unclear.",
+            "fix": "Describe DeepInfer as DeepSeek's own open-source inference framework (outlet:p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The B200 results are missing, so the reader thinks the gains apply only to Ascend.",
+            "fix": "Add that the same method on NVIDIA B200 gave 38.7% higher online capacity, 26.1% higher peak online goodput and 40.4% higher peak output per GPU against a tuned DeepInfer (outlet:p008)."
+          },
+          {
+            "question": "why",
+            "problem": "Only the model-level change is explained; the workload and hardware levels are named but not described.",
+            "fix": "Mention prefill and decode on separate chip groups with adaptive batching (84% lower P90 queueing), per-chip cache raised from 1 GB to more than 5 GB, and the handoff cut from about 7 ms to 0.75 ms (outlet:p007)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn that the optimizations were found by AutoKernel's KernelCAT AI platform, with human experts setting goals.",
+            "fix": "Add that KernelCAT identified the optimization points and iterated through repeated tests while humans set goals and confirmed key choices (outlet:p004, outlet:p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The per-server capacity figure, the most concrete measure of serving capacity, is left out.",
+            "fix": "Add that one Ascend 950DT server handled about 13.1 queries per second against 5.1 for DeepInfer, or 2.56 times as many (outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -313868,8 +313873,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "619b505762103e70d8a61f1e1e7a25da9dec34c0380404f12e7a4c1868d9995a",
-        "scored_at": "2026-12-24T05:13:40.046975+00:00"
+        "prose_sha256": "e35602efc9e19dfbd5d7a4c1a68c634aeeed2c934076fa25b3d6c8e669634223",
+        "scored_at": "2026-12-24T07:18:58.167708+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -313893,10 +313898,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-problem-statements-most-entries",
       "key_points": [
-        "Đề xây dựng công cụ kiểm tra mã 24/7 nhận nhiều bản mô tả cách làm nhất tại vòng tuyển chọn Code Kitchen 2026: 606 trong tổng số 1.358 bài. Cuộc tuyển chọn của chương trình Code Kitchen thuộc AIM yêu cầu lập trình viên chọn một trong ba đề và trình bày cách xây dựng trong chưa đến 200 từ; 1.316 người đã gửi bài.",
-        "Tác giả bài viết trên Analytics India Magazine cho rằng đề kiểm tra mã dẫn đầu vì gần với công việc hằng ngày của lập trình viên. Đề bài yêu cầu hệ thống nhận mã, báo lỗi, góp ý về cấu trúc phần mềm, chấm điểm và lưu lịch sử đánh giá của từng người dùng.",
-        "Đề tạo bài thuyết trình gọi vốn có tỷ lệ đạt thấp nhất: 215 trong 285 bản mô tả, tương ứng 75%, so với 87% ở đề kiểm tra mã và 88% ở đề theo dõi hồ sơ xin việc. Đề theo dõi hồ sơ xin việc nhận 467 bài, còn đề thuyết trình gọi vốn nhận 285 bài.",
-        "Analytics India Magazine cho biết thứ tự ba đề tài vẫn giữ nguyên ở bước nộp mã và video thử: 60 người chọn kiểm tra mã, 36 người chọn theo dõi hồ sơ và 18 người chọn thuyết trình gọi vốn. Đó là 114 người tiếp tục sau khi vượt qua vòng chấm bản mô tả bằng thang điểm tự động, nên kết quả phản ánh lựa chọn trong cuộc tuyển chọn này."
+        "Đề 24/7 Intelligent Code Reviewer nhận nhiều bài dự tuyển Code Kitchen 2026 nhất: 606 bản trình bày cách làm, chiếm 45% tổng số bài. Trong vòng tuyển chọn của chương trình do Analytics India Magazine tổ chức, 1.316 lập trình viên nộp 1.358 bản trình bày, mỗi bản chọn một trong ba đề và giải thích cách thực hiện bằng dưới 200 từ.",
+        "Tác giả bài viết trên Analytics India Magazine cho rằng đề kiểm tra mã gần với công việc hằng ngày của lập trình viên nhất. Đề yêu cầu một hệ thống nhận mã của người dùng đã đăng nhập, báo lỗi, góp ý về cấu trúc phần mềm và lưu lịch sử đánh giá.",
+        "Ba đề nhận lần lượt 45%, 34% và 21% số bài: sau đề kiểm tra mã là AI Job Application Tracker với 467 bài và Startup Pitch Builder với 285 bài. Startup Pitch Builder có tỷ lệ qua vòng chấm thấp nhất, 75%, so với 87% của đề kiểm tra mã và 88% của đề theo dõi hồ sơ xin việc; mỗi bản trình bày được chấm theo thang tự động 100 điểm.",
+        "Tác giả bài viết trên Analytics India Magazine xem lựa chọn của người dự tuyển là dấu hiệu về thứ các lập trình viên trẻ ở Ấn Độ muốn xây dựng bằng AI, trong phạm vi ba đề của Code Kitchen."
       ],
       "same_event_coverage_ids": [
         "3e5f568bf54e406f0a75"
@@ -313910,7 +313915,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Đề kiểm tra mã dẫn đầu vòng tuyển chọn Code Kitchen 2026 với 606 bài mô tả cách làm",
+      "editorial_headline_vi": "Đề kiểm tra mã chiếm 45% bài dự tuyển Code Kitchen 2026, vượt đề theo dõi hồ sơ xin việc và gọi vốn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -313923,39 +313928,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.7,
+        "value": 8.3,
         "answers": {
           "what": 9,
           "why": 7,
-          "notable": 8,
-          "meaning": 5
+          "notable": 9,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader misses the article's main claim: entrants picked problems close to their own lives, and most had two years or less of experience.",
-            "fix": "State the conclusion and the 73% early-career figure (outlet:p011, outlet:p017)."
-          },
-          {
             "question": "why",
-            "problem": "The reasons for the pitch builder's weak showing are absent: a PDF extraction and retrieval pipeline was required, and investor decks were far from entrants' minds.",
-            "fix": "Add one sentence with these reasons (outlet:p021)."
-          },
-          {
-            "question": "why",
-            "problem": "The second reason for the reviewer's lead, 2026 timing with coding agents moving to budgets and AI-slop concerns, is missing.",
-            "fix": "Mention the timing factor (outlet:p015)."
+            "problem": "The timing reason is missing, so the reader gets only half the explanation the source gives.",
+            "fix": "Add that 2026 was the year coding agents moved from demos to budgets, with growing worry about AI slop and distrust of AI code (outlet:p015)."
           },
           {
             "question": "meaning",
-            "problem": "The next stages are missing: a leaderboard of 100, a screen test, and twelve developers in six pairs for a seven-episode YouTube season.",
-            "fix": "Add the next steps (outlet:p028)."
+            "problem": "The reader is not told why the pitch builder lagged.",
+            "fix": "Add that its brief needed a PDF extraction and retrieval pipeline and that investor decks were far from entrants' concerns (outlet:p021)."
           },
           {
-            "question": "notable",
-            "problem": "The percentage shares (45%, 34%, 21%) that show how clear the lead was are omitted.",
-            "fix": "Include the shares (outlet:p012)."
+            "question": "meaning",
+            "problem": "The later stages and the stability of the ranking are missing.",
+            "fix": "Add that 114 developers submitted code (60, 36 and 18 by brief) with the ranking unchanged, and that the leaderboard cuts the field to 100 before twelve developers reach the studio (outlet:p026, outlet:p028)."
+          },
+          {
+            "question": "what",
+            "problem": "The programme's nature and the audition dates are missing.",
+            "fix": "Call Code Kitchen AIM's coding reality show and say the auditions ran from July to September 21, 2026 (outlet:p011)."
           }
         ],
         "writer_boats": [
@@ -313963,8 +313963,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8ee9d2aa49532273bb74afaa91d07bcc1ee3630160f7a9f2300ffeba3a353dd0",
-        "scored_at": "2026-12-24T05:13:40.047121+00:00"
+        "prose_sha256": "f884eadcea965935e20581d813bb26d4515907f943cdf02e979d5f4ed2aa0d37",
+        "scored_at": "2026-12-24T07:18:58.167758+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -314018,10 +314018,10 @@
       "use_original_title": false,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
       "key_points": [
-        "AWS công bố cung cấp rộng rãi bộ lọc an toàn bên thứ ba trong chính sách Amazon Bedrock AgentCore tại AWS re:Invent 2026. Theo AWS, bộ lọc kiểm tra câu lệnh, phản hồi mô hình và tương tác công cụ trước khi AgentCore cho phép hoặc chặn một số hành động của tác nhân AI (chương trình có thể gọi công cụ để xử lý yêu cầu).",
-        "AWS giải thích rằng để từng tác nhân tự gọi nhà cung cấp khiến các nhóm lặp lại việc tích hợp, đồng thời thiếu nơi chung để áp dụng chính sách và xem lý do cho phép hoặc từ chối. Theo AWS, các kiểm soát chỉ áp dụng cho yêu cầu đi qua AgentCore gateway và khớp hành động cùng đường dẫn dữ liệu ghi trong chính sách.",
-        "Trong quy trình AWS mô tả, yêu cầu bị chặn nếu không thể liên lạc với nhà cung cấp, hết thời gian chờ, thông tin xác thực bị từ chối hoặc nhà cung cấp trả về lỗi.",
-        "AWS cho rằng nhóm bảo mật có thể dùng lại hồ sơ nhà cung cấp đã điều chỉnh, còn AgentCore tổng hợp kết quả từ Bedrock Guardrails và bên thứ ba thành một quyết định cho phép hoặc chặn nhất quán, có thể theo dõi tập trung. AWS lưu ý chính sách sẽ gửi nội dung được chỉ định cho nhà cung cấp, nên khách hàng cần xem điều khoản xử lý dữ liệu của họ và chỉ gửi phần cần đánh giá."
+        "AWS công bố tại re:Invent 2026 rằng bộ lọc an toàn bên thứ ba đã được cung cấp rộng rãi trong chính sách Amazon Bedrock AgentCore. Bộ lọc kiểm tra câu lệnh, phản hồi mô hình và tương tác công cụ trước khi AgentCore cho phép hoặc chặn hành động của tác nhân AI (chương trình có thể gọi công cụ).",
+        "Theo AWS, khi từng tác nhân tự gọi nhà cung cấp, việc tích hợp bị lặp lại và thiếu nơi chung để áp dụng chính sách. Nhóm bảo mật có thể đăng ký bằng giấy phép sẵn có và dùng cấu hình kiểm tra đã quản lý; việc kiểm tra chỉ áp dụng cho yêu cầu qua cổng AgentCore khớp hành động và đường dẫn dữ liệu trong chính sách.",
+        "Trong ví dụ của AWS, câu lệnh bị cấu hình chặn nhận HTTP 403 trước khi tới tác nhân; nếu nhà cung cấp không kết nối được, quá hạn, bác thông tin đăng nhập hoặc trả lỗi, yêu cầu cũng bị chặn.",
+        "Theo AWS, với yêu cầu qua cổng khớp chính sách, việc phát hiện có thể mang tính xác suất nhưng AgentCore thực thi một quyết định cho phép hoặc chặn nhất quán từ các kết quả kiểm tra. AWS cho biết quyết định được ghi trong AgentCore Observability và Amazon CloudWatch; khi bật truy vết ở chế độ thực thi, hệ thống còn ghi độ trễ của từng nhà cung cấp."
       ],
       "same_event_coverage_ids": [
         "f3c4f6ade0fd57e4cd24"
@@ -314035,7 +314035,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AWS mở bộ lọc an toàn bên thứ ba trong AgentCore cho yêu cầu qua gateway khớp chính sách",
+      "editorial_headline_vi": "AWS đưa bộ lọc an toàn của năm hãng vào AgentCore cho yêu cầu qua cổng khớp chính sách",
       "summary_sources": [
         {
           "id": "outlet",
@@ -314050,34 +314050,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.8,
+        "value": 7.3,
         "answers": {
           "what": 8,
-          "why": 10,
+          "why": 9,
           "notable": 6,
-          "meaning": 8
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader is not told which security providers can be used at launch, which is the most concrete detail of the announcement.",
-            "fix": "Name the five launch providers (Check Point AI Guardrails, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, Zscaler AI Guard) and say CrowdStrike support is planned (outlet:p004)."
+            "problem": "The headline says five companies, but the reader is never told which ones.",
+            "fix": "Name Check Point AI Guardrails, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security and Zscaler AI Guard, and say CrowdStrike support is planned (p004)."
           },
           {
             "question": "meaning",
-            "problem": "The reader misses that checks run outside the agent, which removes provider code from each agent and is designed to stop the agent from changing the decision.",
-            "fix": "Add that enforcement runs through AgentCore policy outside the agent, removing per-agent integration code and helping keep the agent from altering the policy decision (outlet:p015)."
+            "problem": "The source's stated production limits are missing.",
+            "fix": "Add that the content a policy references is sent to the provider, so teams should check its data-handling terms (p085). Also add that streamed responses can trigger several evaluations, which affects latency, rate limits and provider charges (p086)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text leaves out the benefit of keeping enforcement outside the agent.",
+            "fix": "Say that checks run in AgentCore policy rather than in each agent. This removes provider integration code from agents and is designed to help stop the agent changing the policy decision (p015)."
           },
           {
             "question": "notable",
-            "problem": "The reader is not told that provider detection can be probabilistic while the enforcement decision is deterministic.",
-            "fix": "State that the provider performs detection, which can be probabilistic, while AgentCore policy applies a deterministic decision (outlet:p009)."
-          },
-          {
-            "question": "meaning",
-            "problem": "A production caveat is missing: streamed responses can trigger several provider evaluations, which affects latency, rate limits and provider charges.",
-            "fix": "Add AWS's advice to test representative response sizes and traffic volumes before turning on enforcement, because streaming can add latency and provider cost (outlet:p086)."
+            "problem": "The text says the prompt itself 'receives' HTTP 403, which is imprecise.",
+            "fix": "Say the prompt is denied before it reaches the agent and the caller gets an HTTP 403 naming the policy that denied it (p072)."
           }
         ],
         "writer_boats": [
@@ -314085,8 +314085,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8ba74a21c32711d32a177bfdde35c77f2f848502b3292e84e4a659cfafa63d52",
-        "scored_at": "2026-12-24T05:13:40.047212+00:00"
+        "prose_sha256": "b0a5aa361c2c72dbecffe3683fd6316e141d65f9316014a69d2ef6dc0a8cbb66",
+        "scored_at": "2026-12-24T07:21:22.948529+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -314535,6 +314535,815 @@
       ],
       "split_coverage_ids": [],
       "subject": "SunyaWM visual world action model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "0c5b51c037ecefda44e7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/sk-hynix-to-route-10-bn-into-ai-semiconductor-investments",
+      "key_points": [
+        "SK Hynix dự kiến góp 10 tỷ USD, tương đương 13,4 nghìn tỷ won, vào quỹ AI và bán dẫn năm 2027; công ty công bố kế hoạch ngày 24/12 sau khi hội đồng quản trị thông qua hôm trước. Số tiền và thời hạn có thể thay đổi theo tiến độ đầu tư và tình hình kinh doanh.",
+        "SK Hynix cho biết khoản góp quỹ nhằm tham gia tăng trưởng dài hạn của ngành AI và cải thiện lợi nhuận đầu tư. Công ty sẽ góp tiền mặt theo quý sau khi quỹ bên ngoài được thành lập, rồi đầu tư gián tiếp vào AI, bán dẫn và các ngành liên quan.",
+        "Trong kết quả quý III/2026, SK Hynix báo doanh thu 104,6 nghìn tỷ won, tương đương 78,4 tỷ USD, và lợi nhuận hoạt động 83,3 nghìn tỷ won, tương đương 62,4 tỷ USD. Công ty cũng đã ký các thỏa thuận dài hạn bao phủ hơn một nửa năng lực sản xuất trong năm 2027 và 2028.",
+        "Micron dự báo thị trường bộ nhớ băng thông cao HBM sẽ tăng gấp ba lần trong năm 2027 và tiến gần 200 tỷ USD; đó là dự báo của Micron về nhu cầu, chưa phải kết quả đã xảy ra. Bài viết nhận xét khoản góp quỹ của SK Hynix khác hướng rót nhiều vốn vào năng lực sản xuất của các hãng chip khác; SK Hynix nói cam kết mới sẽ không làm xáo trộn kế hoạch đầu tư vốn hay lợi ích cổ đông hiện có."
+      ],
+      "same_event_coverage_ids": [
+        "4a1e6fbcdcbb47b42d46"
+      ],
+      "split_coverage_ids": [],
+      "subject": "SK Hynix AI and semiconductor fund",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SK Hynix dự kiến góp 10 tỷ USD vào quỹ AI năm 2027; quy mô và thời hạn có thể đổi",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/sk-hynix-to-route-10-bn-into-ai-semiconductor-investments"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.2,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told that SK Hynix will invest indirectly through the fund rather than buying stakes.",
+            "fix": "Add that SK Hynix will not take direct stakes and will invest only through the fund (outlet:p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The contrast with capacity spending is stated without the examples the source gives, so it stays abstract.",
+            "fix": "Briefly mention Micron's $25B New York HBM packaging site or Samsung's plan to scale HBM4E production (outlet:p015, outlet:p016)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4fb9afc972ffcb73ab10413fc536a93de9912fef3ef2849c7266b2c73c0a21c5",
+        "scored_at": "2026-12-24T07:14:12.861013+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "24dbb8b7d70a49ad76ac",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
+      "key_points": [
+        "Theo Business Insider, nhà chiêm tinh Amy Angelo nói công ty của bà thường cung cấp dịch vụ liên quan đến chiêm tinh cho các doanh nghiệp lớn, trong đó có Meta và OpenAI. Firstpost thuật lại một dịch vụ được cung cấp cho OpenAI là xem cung hoàng đạo của nhân viên để đánh giá cách các thành viên phối hợp trong nhóm.",
+        "Hey June Jeon, người làm dịch vụ ngoại cảm được cho là từng hợp tác với Meta và Salesforce, nhận định một số lãnh đạo công nghệ tìm đến những cách này vì muốn có lợi thế, bất kể lợi thế đến từ đâu.",
+        "Một dịch vụ cho OpenAI được Firstpost thuật lại là xem cung hoàng đạo của nhân viên để đánh giá nhóm; nhà chiêm tinh được cho là nhận định nhóm mang đặc trưng Cự Giải. Ở trường hợp khác, Corbin Chamberlin nói lãnh đạo công nghệ đã thuê người hành nghề phù thủy; dịch vụ của ông gồm gợi ý ngày họp và tư vấn về quyết định nhân sự.",
+        "Tác giả bài viết trên Firstpost cho rằng những trường hợp được thuật lại đặt ra câu hỏi về văn hóa cạnh tranh ngày càng gay gắt ở Thung lũng Silicon. Đó là nhận xét về một xu hướng được thuật lại, còn thông tin cụ thể về OpenAI và Meta trong bài dựa trên lời kể của những người cung cấp dịch vụ và một nhân viên giấu tên."
+      ],
+      "same_event_coverage_ids": [
+        "9b954229502acae7edd3",
+        "e819debe9c79a1ca1fd9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Spiritual advisers in the AI industry",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhà chiêm tinh nói từng phục vụ OpenAI và Meta; một nhóm tại OpenAI được xem cung hoàng đạo",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.45,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [
+          {
+            "kind": "name",
+            "summary_text": "Firstpost thuật lại một dịch vụ được cung cấp cho OpenAI",
+            "explanation": "The supplied source never names Firstpost; the only outlet it cites is Business Insider (outlet:p004, outlet:p007, outlet:p008)."
+          },
+          {
+            "kind": "name",
+            "summary_text": "Tác giả bài viết trên Firstpost cho rằng",
+            "explanation": "The source does not identify its outlet as Firstpost; the concluding remark is unattributed article text (outlet:p021)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is told the report comes from Firstpost, a name absent from the source.",
+            "fix": "Attribute to Business Insider's report (outlet:p004), or to 'bài viết' without naming an outlet."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 repeats the sun-sign service from paragraph 1, and the anonymous OpenAI employee's reaction is lost.",
+            "fix": "Drop the repeat and add the employee's shift from disbelief to curiosity plus the quote about cause and effect (outlet:p010, outlet:p013)."
+          },
+          {
+            "question": "notable",
+            "problem": "Chamberlin's line 'The tech bros are hiring witches. It's a thing' and the sage smudging are missing.",
+            "fix": "Add his quote and the office smudging in Palo Alto (outlet:p016, outlet:p018)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ef8bea35375174b4c521f421e9c6054006556e92303b6e951b07b141e1d5e6f1",
+        "scored_at": "2026-12-24T07:11:32.580248+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "13e728a061169b33a49d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The parliamentary update concerns overall data centre capacity and electricity demand; AI is mentioned as one demand driver.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/indias-data-centre-capacity-rises-nearly-five-fold-since-2020-to-1800-mw",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "df83b6735b6947f95f84"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b40aa049eb85a811a298",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The story is about Gujarat's global capability centres, workforce growth and incentives, with no substantive AI development.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/gift-city-gccs-see-fivefold-workforce-growth-as-gujarat-courts-more-centres",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b6e87982a30c15ad5fb2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f125a5f2b791524ff6d8",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6fd9786c6a699e8e4a76"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b2733e77f47da75bba80",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An inaccessible Reddit discussion with no supporting teaser does not establish a substantive reported policy change.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "87f1c796909d6971285f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "19a5e50865063ef6cd30",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "cdc35849bff87e99237c"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ecac0d090e344ca4467e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.39633",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4b3cb3589c3b7727e6f2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Locally Linear World Model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e2bba0534baf11a34026",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.39740",
+      "key_points": [
+        "ALBUM is a feed-forward model that combines asset retrieval and layout estimation for instance-level geometric reconstruction.",
+        "Its design allows the asset library to be replaced at inference time without fine-tuning the model."
+      ],
+      "same_event_coverage_ids": [
+        "87048bc540a4ed79c40a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ALBUM asset localization model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "d7f2c0ab49b50257d046",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.37438",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e1585fa02f9a1250470a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Roll-JEPA robot representation model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "d38583a002c6c209b88c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.39625",
+      "key_points": [
+        "The paper introduces Agent-Venus-125BA6B and Agent-Venus-35BA3B as Mixture-of-Experts agents.",
+        "The authors describe training controls over intent, evidence and permission to address execution and content safety."
+      ],
+      "same_event_coverage_ids": [
+        "4ece1c47be43ed9c4ed9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Agent-Venus models",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "d1c09fc1d3692e9fe0f3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.39286",
+      "key_points": [
+        "MEPVA turns a static image-mask pair into a short, mask-consistent training episode with controlled motion and degradation.",
+        "The resulting model remains a single-frame segmenter at test time without extra parameters or multi-frame inference."
+      ],
+      "same_event_coverage_ids": [
+        "11daa0151743537378b3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MEPVA polyp segmentation method",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b9e7aace8e2f72428c19",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.39200",
+      "key_points": [
+        "See2Work contains 120 visual work tasks across nine occupational domains and 24 scenarios.",
+        "Its evaluation focuses on final work products using validity checks, content assessment and agent-based verification."
+      ],
+      "same_event_coverage_ids": [
+        "fb3c1685fe085bc791f7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "See2Work benchmark",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "9f3e6ba9623f49ddf909",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.38455",
+      "key_points": [
+        "Nhóm nghiên cứu báo cáo ZPressor++ tránh tình trạng cạn bộ nhớ trong các phép thử dựng góc nhìn mới từ tối đa 120 ảnh đầu vào, trên sáu mô hình nền thuộc hai cách dựng ảnh 3D. Kết quả được ghi nhận trên DL3DV-10K, RealEstate10K và phép đánh giá trực tiếp trên ACID chưa dùng để huấn luyện.",
+        "Theo nhóm nghiên cứu, cả cách dùng các phần tử 3D tường minh lẫn cách dựng ảnh qua biểu diễn nén đều suy giảm mạnh khi số góc nhìn tăng. Cách thứ nhất có thể tạo bề mặt trùng, vật thể nhiễu và cạn bộ nhớ; cách thứ hai chậm đi do phép chú ý giữa quá nhiều điểm dữ liệu.",
+        "Trong các phép thử, mỗi mô hình nền dùng một checkpoint; ZPressor++ tự điều chỉnh số điểm đại diện cho các góc nhìn mà không cần tinh chỉnh lại. Phương pháp chỉ xử lý đặc trưng hình ảnh đã mã hóa và chọn các góc nhìn đại diện theo mức tương đồng, thay vì cần tư thế máy quay hoặc góc nhìn sẽ được hỏi.",
+        "Nhóm nghiên cứu còn báo cáo ZPressor++ tăng tốc đáng kể cách dựng góc nhìn mới bằng biểu diễn nén dày đặc, đồng thời cải thiện độ trung thực ảnh tái tạo trong các bộ dữ liệu và mô hình nền được thử."
+      ],
+      "same_event_coverage_ids": [
+        "760f54353f69475422c7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ZPressor++ view compression framework",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "ZPressor++ tránh cạn bộ nhớ khi thử dựng góc nhìn mới với tối đa 120 ảnh đầu vào",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.38455"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.95,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that code, pretrained checkpoints and video results are public.",
+            "fix": "Add that video results, code and pretrained checkpoints are available (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The shortcomings of existing compression methods (fixed anchor budgets, clean camera poses, per-query merge trees) are not stated.",
+            "fix": "Briefly name these limits to show what ZPressor++ is fixing (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1ec5acab15146d83a00850df5152b2a8ee7d0b423d7dde00a83dbd3711992296",
+        "scored_at": "2026-12-24T07:11:32.580281+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "890684a9186dfbc361ee",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.38570",
+      "key_points": [
+        "Nhóm tác giả báo cáo MemAP hoàn thành 61,9% nhiệm vụ trên WebArena với GPT-4o, vượt các phương pháp dùng ký ức được thử về tỷ lệ thành công chung; với GPT-5, hệ thống đạt 68,7%.",
+        "Theo nhóm tác giả, nhiều agent (chương trình AI thực hiện công việc qua nhiều bước) chỉ đọc lại ký ức trong ngữ cảnh, nên kinh nghiệm cũ mang tính gợi ý mà không quyết định hành động nào được phép. MemAP dùng chương trình để tìm kinh nghiệm phù hợp, đánh giá và giới hạn hành động; phản hồi sau tương tác cập nhật trạng thái chương trình, còn định nghĩa chương trình giữ nguyên.",
+        "Trong phép thử dùng cùng kinh nghiệm, nhóm tác giả thấy cách thực thi kinh nghiệm bằng chương trình thành công hơn cách chỉ đưa nó vào ngữ cảnh; cập nhật trạng thái chương trình còn cải thiện kết quả.",
+        "Theo nhóm tác giả, ở quy mô bộ nhớ lớn nhất được thử, Hit@5 của MemAP, thước đo tìm đúng kinh nghiệm trong năm kết quả đầu, gấp đôi A-MEM; trên các trang web thực được giữ lại để kiểm tra, MemAP cũng thành công hơn với các lượt hoàn thành ngắn hơn A-MEM."
+      ],
+      "same_event_coverage_ids": [
+        "b3f8fd936a561db2ce97"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Memory as Program (MemAP)",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "MemAP đạt 61,9% thành công trên WebArena với GPT-4o, vượt các cách dùng ký ức được thử",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.38570"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that MemAP uses novelty to guide exploration when past returns give too little support.",
+            "fix": "Add that the programs use novelty to guide exploration when return support is insufficient (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The transfer result leaves out that the memory came fixed from the source sites, which is what makes it a transfer test.",
+            "fix": "State that MemAP reused fixed memory from the source sites on held-out real-world websites (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2e935e5e693caa02dc414e76712cc82d59cc6049312c615c8ef21b91533ae8ff",
+        "scored_at": "2026-12-24T07:14:12.861100+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "883abb0708e8615ddc53",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.39464",
+      "key_points": [
+        "Nhóm tác giả giới thiệu SegScale, mô hình nhận ảnh và yêu cầu bằng văn bản rồi xuất tọa độ đường viền của cấu trúc cần tìm. Trong các bộ kiểm tra của nghiên cứu, nhóm đánh giá mô hình trên 774.619 cặp ảnh và đối tượng từ các tập công khai, nội bộ và bên ngoài.",
+        "Theo nhóm tác giả, các cách phân đoạn ảnh y khoa hiện có thường cần mạng riêng cho từng tác vụ hoặc bộ giải mã để xác định từng điểm ảnh thuộc vùng cần tìm hay không. Họ nhận thấy việc lần theo đường viền từng điểm phù hợp với cách mô hình ngôn ngữ tạo văn bản từng bước.",
+        "Nhóm tác giả thử mô hình trên 774.619 cặp ảnh và đối tượng, gồm 34 tập con công khai, 77 tập con nội bộ và 24 bộ dữ liệu bên ngoài.",
+        "Nhóm tác giả đánh giá SegScale đạt kết quả phân đoạn mạnh trên cả ba nhóm kiểm tra, qua đó cho thấy cách xuất đường viền như văn bản có triển vọng trong phạm vi các phép thử này."
+      ],
+      "same_event_coverage_ids": [
+        "674c316eb5121c54553e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "SegScale medical image segmentation model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SegScale tạo đường viền ảnh y khoa bằng văn bản, đạt kết quả phân đoạn mạnh trên ba nhóm kiểm tra",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.39464"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.75,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 4,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns the paper's main finding: larger models and more training data improve segmentation. This is what the title 'Exploring Scaling Laws' refers to.",
+            "fix": "Add that the authors found larger models and more training data improve segmentation performance (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The conclusion is reduced to a vague 'shows promise'. The source's stated meaning is missing: segmentation becomes a built-in capability of vision-language models that benefits from advances in LLM training, post-training and inference.",
+            "fix": "Say that framing segmentation as next-token prediction makes it a built-in capability of vision-language models, so it benefits directly from progress in the LLM ecosystem (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The training scale and coverage are missing, and the 774,619 test figure appears twice instead.",
+            "fix": "Replace the repeated test figure with the training scale: 3.62M images and 16.15M annotations from 246 datasets, 270 datasets in total across 12 imaging modalities (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The reinforcement-learning step that improved mask overlap is not mentioned.",
+            "fix": "Mention briefly that reinforcement learning improved mask overlap (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e0a526d1701ad75c1192e658d813ce444d84aa157aeb1aa45b2c8bae7e9e6486",
+        "scored_at": "2026-12-24T07:11:32.580340+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "392421a120813f7133e3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.38306",
+      "key_points": [
+        "Trên RoboTwin 2.0, nhóm tác giả báo cáo WorldRUA hoàn thành 90,6% lượt thử, so với 85,0% của tác nhân điều khiển robot tốt nhất dùng cùng mô hình tác nhân. WorldRUA thử từng chương trình trong mô hình thế giới tự xây, rồi chỉ chạy trên robot những bước được mô hình xác nhận an toàn.",
+        "Theo nhóm tác giả, robot không có cách hoàn tác hay nơi lưu điều đã học như môi trường lập trình, nên tác nhân thường thử sai trên robot và phần lớn học lại ở mỗi tác vụ. WorldRUA lưu mô hình theo cảnh và di chuyển camera để quan sát thêm khi chưa thể xác nhận bước tiếp theo.",
+        "Trong thử nghiệm với robot hai tay thật, WorldRUA hoàn thành 8/12 lượt ở ba tác vụ nhiều bước mà không cần người can thiệp, so với 5 lượt của tác nhân trước đó tốt nhất. Trên LIBERO-PRO, với mô hình tác nhân yếu hơn, hệ thống dùng ít hơn 58% bước tương tác với môi trường so với cùng đối chứng; mô hình yếu hơn cũng cần số lần gọi mô hình gấp đôi so với mô hình mạnh hơn.",
+        "Nhóm tác giả báo cáo bộ nhớ cảnh giúp các tác vụ sau trong cảnh quen thuộc nhanh gấp 1,7 lần."
+      ],
+      "same_event_coverage_ids": [
+        "d8f01a6ee43ae76e66ce"
+      ],
+      "split_coverage_ids": [],
+      "subject": "WorldRUA robot-use agent",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "WorldRUA đạt 90,6% lượt thành công trên RoboTwin 2.0, so với 85,0% của tác nhân đối chứng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.38306"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.1,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The doubled model calls are given without their point. The source says the weaker model adds only a tenth more environment steps, because its extra trial and error stays in the world model, off the robot.",
+            "fix": "Add that despite doubling model calls, the weaker model adds only about a tenth more environment steps, so its extra trial and error stays in the world model rather than on the robot (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The 37% shorter time per episode on RoboTwin 2.0 is missing.",
+            "fix": "Add that WorldRUA also takes 37% less time per episode than the baseline on RoboTwin 2.0 (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told that these agents work zero-shot: an off-the-shelf language-model agent runs the robot with no robot data and no training.",
+            "fix": "Mention that robot-use agents, WorldRUA included, run an off-the-shelf language-model agent with no robot data and no training (outlet:p002, outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The model's design rule is missing: model only enough to decide the next step ('plan sufficiency'), coarse everywhere and precise where the next contact depends on it.",
+            "fix": "Briefly add that the world model is coarse everywhere and precise only where the next contact depends on it (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a023178b0e46affb479a4756e7219b75fdf5df75b4997215775a7a730d1ef46e",
+        "scored_at": "2026-12-24T07:11:32.580367+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "329abbc3d3a58ce06949",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.38446",
+      "key_points": [
+        "JevBot uses a decision model that selects the arm's next keyframe without generating text.",
+        "The authors report success in 100 of 120 real-robot trials without real-robot training data."
+      ],
+      "same_event_coverage_ids": [
+        "2702f0027b1d956ad9d2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "JevBot robot-use agent",
       "video_labels": {
         "video_hook": "launch",
         "named_people": [],
