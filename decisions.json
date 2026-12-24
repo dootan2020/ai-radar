@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T01:14:16.358685+00:00",
-  "input_generated_at": "2026-12-24T00:47:21Z",
+  "generated_at": "2026-12-24T03:17:39.566316+00:00",
+  "input_generated_at": "2026-12-24T02:46:26Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -313431,10 +313431,10 @@
       "use_original_title": true,
       "source_url": "https://www.anthropic.com/research/tools-for-a-golden-library",
       "key_points": [
-        "Kho topo lượng tử bằng Lean (phần mềm kiểm tra chứng minh) do giáo sư toán David Jordan và kỹ sư Anthropic cùng xây hiện có 421 mục trọng tâm. Họ cũng tạo bộ công cụ xây dựng, thử và kiểm toán kho; kho có chứng minh giả thuyết cobordism và geometric Langlands, hai nội dung trước đó hầu như chưa được thể hiện trong Lean.",
-        "Trong kiểm tra ngẫu nhiên ngày 10/12 tại sáu thư viện do AI tạo, nhóm ghi nhận trung bình theo thư viện khoảng 1% trong 13.605 định lý và định nghĩa lấy mẫu có lỗi nghiêm trọng hoặc lớn; công cụ còn gắn cờ 3.916 mục nghi có lỗi ở 11 thư viện, chưa được người kiểm chứng.",
-        "Kho còn dựa trên 24.957 định nghĩa trong 356.248 tệp Lean, với khoảng 77 triệu dòng mã.",
-        "Ông nói niềm tin của mình trong dự án hình thành dần từ khả năng sửa sai của lõi Lean; một chứng minh chỉ được tính khi mệnh đề cùng những định nghĩa và định lý làm nền đã được xác nhận đúng ý nghĩa gốc."
+        "Giáo sư toán David Jordan cùng các kỹ sư Anthropic tạo bộ công cụ xây dựng, kiểm thử và kiểm toán toán học hình thức trong dự án đưa lĩnh vực topo lượng tử vào Lean, phần mềm kiểm tra chứng minh. Theo bài viết của Jordan, kho này bao gồm cả chứng minh về giả thuyết cobordism và geometric Langlands, những nội dung trước đó hầu như chưa có trong Lean.",
+        "Tác giả bài viết đăng trên Anthropic cho rằng toán học cần cả công cụ xây dựng thư viện lẫn hồ sơ kiểm toán để tạo niềm tin vào kết quả.",
+        "Kho có 421 mục trọng tâm, gồm 385 định lý quan trọng và phát biểu của 36 giả thuyết, dựa trên 1.819 định lý đã được chứng minh cùng 58 giả thuyết liên quan. Trong kiểm tra ngẫu nhiên sáu thư viện do AI tạo từ bên ngoài, nhóm của Jordan ghi nhận trung bình theo thư viện khoảng 1% trong 13.605 định lý và định nghĩa lấy mẫu có lỗi nghiêm trọng hoặc lớn.",
+        "Theo tác giả, nếu định nghĩa được chuyển tự động sang Lean làm nền cho chứng minh tự động, tỷ lệ lỗi phải giảm về 0 vì một định nghĩa sai ảnh hưởng đến mọi kết quả dựa vào nó. Các trường hợp bị công cụ đánh dấu là nghi sai lệch so với tài liệu ở 11 thư viện vẫn chưa được con người kiểm tra để xác nhận."
       ],
       "same_event_coverage_ids": [
         "b5413a4608070a6b1ac4"
@@ -313450,7 +313450,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Kho topo lượng tử bằng Lean của Jordan và Anthropic có 421 mục trọng tâm, kèm công cụ kiểm toán",
+      "editorial_headline_vi": "David Jordan và Anthropic xây kho topo lượng tử trên Lean với 421 mục, đặt kiểm toán làm trọng tâm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -313465,39 +313465,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.05,
+        "value": 8.35,
         "answers": {
           "what": 9,
-          "why": 3,
+          "why": 8,
           "notable": 8,
-          "meaning": 6
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader is never told why the project and the auditing toolkit exist, or why a 1% error rate matters.",
-            "fix": "Add Jordan's view that mathematics needs tools and audit records to establish trust (outlet:p011). Add that a single flawed definition contaminates every result built on it, so the error rate must fall to zero (outlet:p023)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The conclusion that auto-formalized definitions must reach a zero error rate is missing.",
-            "fix": "State that Jordan argues the error rate must be reduced to zero if auto-formalized definitions are to support auto-formalized proofs (outlet:p023)."
+            "question": "notable",
+            "problem": "The reader learns about the 11-library audit only as unconfirmed cases, without its size.",
+            "fix": "Add that adversarial audits flagged 3,916 theorems and definitions with critical or major errors across 11 libraries (2,037 critical, 1,879 major), still unconfirmed by human inspection (outlet:p022)."
           },
           {
             "question": "why",
-            "problem": "The reader does not learn the failure mode the audits target: an LLM that strengthens hypotheses or weakens conclusions so it can finish a proof.",
-            "fix": "Briefly explain the 'eraser' problem: when an LLM formalizes a statement, it may make it easier to prove, so it proves something other than what was intended (outlet:p020)."
+            "problem": "The reader is not told how AI formalization goes wrong, so the focus on auditing looks unexplained.",
+            "fix": "Explain that an LLM may strengthen hypotheses or weaken conclusions while translating into Lean, so it proves something other than what was intended (outlet:p020)."
           },
           {
             "question": "notable",
-            "problem": "The 421 pinnacles are not broken down, and the supporting layer is left out.",
-            "fix": "Say the 421 pinnacles are 385 landmark theorems and 36 conjecture statements, resting on 1,819 supporting proven theorems and 58 related conjectures (outlet:p010)."
+            "problem": "The scale of the library is missing.",
+            "fix": "Mention the 24,957 definitions in 356,248 Lean files, about 77 million lines of Lean, with pinnacles chosen so their definitions cover essentially the whole field (outlet:p010)."
           },
           {
             "question": "notable",
-            "problem": "The six spot-checked libraries are not marked as outside libraries, so the reader may not see that they are other groups' work rather than Jordan's repository.",
-            "fix": "Say they are six outside AI-generated libraries, such as the OpenAI release, AxiomMath's Stacks Project formalization and DeepMind's formal-papers (outlet:p022)."
+            "problem": "'Lỗi nghiêm trọng hoặc lớn' is not defined, so the reader cannot judge how serious the 1% is.",
+            "fix": "Say that a critical error makes a certification meaningless and a major error makes a theorem provably different from its formalization (outlet:p022)."
           }
         ],
         "writer_boats": [
@@ -313505,8 +313500,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "49050fdaec067fd676548284293ff92930635f7c9192aba39ecbb2c1c647dba7",
-        "scored_at": "2026-12-24T01:14:16.329277+00:00"
+        "prose_sha256": "b9687173c50f64cafb7abcb4ba901323c96cccc21fab239d5c07ba68605b273b",
+        "scored_at": "2026-12-24T03:17:39.535411+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -313760,6 +313755,557 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "a1e6ad4446cee2079688",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/ant-group-inclusionai-agent-venus-multimodal-moe-agent-models-open-source",
+      "key_points": [
+        "Ant Group's inclusionAI open-sourced the Agent-Venus family of multimodal mixture-of-experts agent models.",
+        "The release includes 125B and 35B parameter models with weights available on Hugging Face.",
+        "The models support tasks involving tools, files, browsers and desktop applications.",
+        "The 35B model uses the Apache 2.0 license; the 125B model uses the Qwen Community License 1.0."
+      ],
+      "same_event_coverage_ids": [
+        "2020fe4ace42b449ac6b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Ant Group inclusionAI Agent-Venus",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "7916351c3326f923926d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/autokernel-deepseek-v4-1-flash-inference-huawei-ascend-950dt-open-source",
+      "key_points": [
+        "AutoKernel mở mã nguồn giải pháp chạy DeepSeek-V4.1-Flash trên Huawei Ascend 950DT. Trong thử nghiệm trực tuyến trộn yêu cầu ngắn và dài, hệ thống xử lý 12,22 yêu cầu đạt chuẩn mỗi giây, so với 3,64 của DeepInfer, với điều kiện ít nhất 90% yêu cầu đạt mục tiêu dịch vụ.",
+        "Báo cáo được Pandaily thuật lại quy mức tăng cho việc tùy chỉnh mô hình, cách phân việc và phần cứng. Đường suy luận (quá trình mô hình tạo câu trả lời) được làm lại theo cấu trúc DeepSeek-V4.1-Flash, dùng bộ nhớ đệm từ 20 lớp đầu cho 20 lớp sau.",
+        "Trong thử nghiệm áp lực nhiều yêu cầu cùng lúc, tốc độ xuất dữ liệu đỉnh đạt 188,30 token mỗi giây trên mỗi chip, so với 149,21 của DeepInfer. Trên một máy chủ Ascend 950DT, AutoKernel xử lý khoảng 13,1 truy vấn mỗi giây trong khi đáp ứng yêu cầu về tốc độ phản hồi và độ mượt khi truyền nội dung, còn DeepInfer xử lý khoảng 5,1.",
+        "Kho mã nguồn theo giấy phép Apache 2.0 có bản cho máy chủ Ascend 950DT tám chip và B200 tám GPU, mỗi bản chia bốn thiết bị xử lý đầu vào và bốn thiết bị tạo đầu ra. Theo báo cáo, mức cải thiện trên Ascend đi kèm việc bỏ tương thích với các mẫu DeepSeek Pro khi AutoKernel làm lại đường suy luận cho DeepSeek-V4.1-Flash."
+      ],
+      "same_event_coverage_ids": [
+        "985a6c6922cfa281112f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AutoKernel DeepSeek-V4.1-Flash inference solution",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "AutoKernel mở mã nguồn giải pháp cho Ascend 950DT, đạt 12,22 yêu cầu đạt chuẩn mỗi giây trong thử nghiệm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/autokernel-deepseek-v4-1-flash-inference-huawei-ascend-950dt-open-source"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "Readers are not told that DeepInfer is DeepSeek's own open-source inference framework, so they cannot tell how significant the comparison is. The headline figures (3.36x goodput, +26.2% peak output per chip) are also missing.",
+            "fix": "Describe DeepInfer as DeepSeek's own open-source high-performance inference framework and add the 3.36x and 26.2% figures (p002, p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Two points are missing: the method was applied to NVIDIA B200 with 38.7% higher online capacity, 26.1% higher peak goodput and 40.4% higher peak output per GPU, and the optimizations were found by KernelCAT with humans setting goals.",
+            "fix": "Add the B200 results and the KernelCAT-driven process (p008)."
+          },
+          {
+            "question": "why",
+            "problem": "Only the model-level change is explained. The workload split and the hardware changes are missing.",
+            "fix": "Briefly add the prefill/decode split with adaptive batching (P90 queueing time down 84%), and the per-chip cache growing from 1 GB to more than 5 GB with the handoff falling from 7 ms to 0.75 ms (p007)."
+          },
+          {
+            "question": "what",
+            "problem": "Readers are not told that the figures come from a report by Synced.",
+            "fix": "Attribute the test figures to the Synced report of December 23 (p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4f59809de830c1a4a84917bb45d1ff2405859fa8c652344881b69c7f98e805e4",
+        "scored_at": "2026-12-24T03:11:04.136436+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "06b1cce2c06918d0690e",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-problem-statements-most-entries",
+      "key_points": [
+        "Tại vòng tuyển chọn Code Kitchen 2026 của AIM, đề bài 24/7 Intelligent Code Reviewer nhận 606 trong 1.358 bản mô tả cách làm, nhiều nhất trong ba lựa chọn. Từ tháng 7 đến ngày 21/9, 1.316 lập trình viên gửi bài; mỗi bản trình bày cách xây dựng sản phẩm trong dưới 200 từ.",
+        "Tác giả bài viết trên Analytics India Magazine nhận xét đề kiểm tra mã gần với công việc hằng ngày của lập trình viên. Đề yêu cầu hệ thống nhận mã, báo lỗi, góp ý kiến trúc, chấm từ 1 đến 10 và lưu lịch sử đánh giá.",
+        "AI Job Application Tracker nhận 467 bài, còn Startup Pitch Builder nhận 285; đề pitch deck yêu cầu dùng ít nhất 10 tệp PDF tham khảo. Theo vòng chấm bằng bộ tiêu chí tự động, tỷ lệ đạt của đề pitch là 75%, so với 87% ở đề kiểm tra mã và 88% ở đề theo dõi xin việc.",
+        "Ở bước nộp mã và video thử, 114 người tiếp tục tham gia: 60 chọn đề kiểm tra mã, 36 chọn đề theo dõi xin việc và 18 chọn đề pitch. Analytics India Magazine cho biết thứ tự ba đề tài giữ nguyên qua các vòng tuyển chọn, với đề kiểm tra mã tiếp tục dẫn đầu ở bước nộp mã và video."
+      ],
+      "same_event_coverage_ids": [
+        "3e5f568bf54e406f0a75"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Code Kitchen 2026 developer preferences",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Đề kiểm tra mã nhận nhiều bài dự thi nhất tại vòng tuyển chọn Code Kitchen 2026, vượt hai đề tài AI khác",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-problem-statements-most-entries"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.15,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Readers are not told why the pitch builder scored lowest.",
+            "fix": "Add that its brief required a PDF extraction and retrieval pipeline before any slide, and that investor decks were far from most entrants' minds (p021)."
+          },
+          {
+            "question": "why",
+            "problem": "The timing reason is missing.",
+            "fix": "Add that 2026 saw coding agents move from demos to budgets and growing worry about AI slop in software, which made a reviewer a natural choice (p015)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's framing (what young Indian developers want to build) and the next stages are absent.",
+            "fix": "Mention that the leaderboard cuts the field to 100, followed by a screen test, with 12 developers in six pairs reaching the studio (p011, p028)."
+          },
+          {
+            "question": "why",
+            "problem": "The tracker's appeal is not explained.",
+            "fix": "Add that 73% of the registrants who gave their experience had two years or less in the workforce, so job hunting is a daily problem for them (p017)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f2be8262423de32791c8b5398c0370d9b8e178d07e5c7abfd6a682403378c1c1",
+        "scored_at": "2026-12-24T03:11:04.136729+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7dcd70c4cc5dca42fa47",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/most-read-aim-stories-of-2026",
+      "key_points": [
+        "Six of the publication's 25 most-read stories were about Anthropic or Claude.",
+        "Six of the 25 stories concerned money and jobs in Indian AI.",
+        "The ranking uses page views from January to early December 2026 and excludes sponsored posts and press releases."
+      ],
+      "same_event_coverage_ids": [
+        "3d0f5edd98a363afc8a8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Analytics India Magazine's most-read AI stories of 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Karpathy"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "efa8d64e48766e1a38c3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "key_points": [
+        "AWS công bố hỗ trợ rộng rãi bộ lọc an toàn bên thứ ba trong chính sách của Amazon Bedrock AgentCore tại AWS re:Invent 2026. Theo AWS, bộ lọc có thể kiểm tra câu lệnh, phản hồi của mô hình và tương tác với công cụ; AgentCore quyết định cho phép hoặc chặn trước khi hành động đã chọn của tác nhân AI (chương trình thực hiện các bước để xử lý yêu cầu) tiếp tục.",
+        "AWS cho biết khi từng tác nhân tự gọi nhà cung cấp bộ lọc, các nhóm phải lặp lại việc tích hợp và thiếu một nơi chung để áp dụng chính sách hoặc xem lý do yêu cầu được cho phép hay từ chối. Các kiểm soát trong AgentCore chỉ áp dụng cho yêu cầu đi qua gateway và khớp hành động, đường dẫn dữ liệu được nêu trong chính sách.",
+        "Trong ví dụ của AWS, câu lệnh không được hồ sơ bảo mật cho phép sẽ bị chặn trước khi tới tác nhân, và bên gọi nhận phản hồi HTTP 403 nêu chính sách đã chặn.",
+        "Theo AWS, việc kiểm tra chạy ngoài từng tác nhân đối với lưu lượng được quản lý qua AgentCore gateway, giúp bỏ mã tích hợp nhà cung cấp khỏi từng tác nhân. AWS lưu ý phản hồi truyền liên tục có thể bị nhà cung cấp đánh giá nhiều lần, ảnh hưởng đến độ trễ, giới hạn tần suất và phí."
+      ],
+      "same_event_coverage_ids": [
+        "f3c4f6ade0fd57e4cd24"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Third-party guardrails in Amazon Bedrock AgentCore",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "AWS mở hỗ trợ bộ lọc an toàn bên thứ ba trong AgentCore cho yêu cầu qua gateway khớp chính sách",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "amazon",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.0,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told which providers can be used, which is the most concrete detail in the announcement.",
+            "fix": "Name the five launch providers (Check Point AI Guardrails, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, Zscaler AI Guard) and say CrowdStrike support is pre-announced (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The fail-closed behaviour is missing.",
+            "fix": "Add that a request is denied if the provider cannot be reached, times out, rejects the credentials or returns an error (outlet:p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The core benefits are thinner than the source: one consistent decision point, and reuse of the provider profiles security teams already tune.",
+            "fix": "Say AgentCore policy combines results from Bedrock Guardrails and third-party providers into one deterministic allow or deny decision with central visibility, and that security teams keep using their existing profiles (outlet:p013, outlet:p014)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The data-handling caveat is missing.",
+            "fix": "Note that AgentCore sends the content referenced by the policy to the provider, so customers should review the provider's data-handling terms (outlet:p085)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0f7cd3734e13676782cbaed3e1233c420b309d627b1f4745058487ed04bdbe34",
+        "scored_at": "2026-12-24T03:11:04.136828+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3afb74a181bc38d2162d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "key_points": [
+        "NVIDIA giới thiệu NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF, mô hình ngôn ngữ có 4 tỷ tham số và xử lý bằng cách lặp lại một khối lớp. Hãng cho biết trong các đánh giá của mình, thêm vòng lặp giúp tăng độ chính xác khi suy luận, giảm số token được tạo ra và giúp Dory2.0 cạnh tranh với các mô hình lớn hơn nhiều; tài liệu được cung cấp không nêu số liệu đối chiếu cụ thể.",
+        "Theo NVIDIA, việc dùng lại cùng một khối lớp làm tăng lượng tính toán cho mỗi token mà không tăng số tham số của mô hình.",
+        "Người dùng có thể chỉnh số vòng lặp khi chạy mô hình, nên cùng một bản mô hình có thể phù hợp với các mức ngân sách tính toán khác nhau, theo mô tả của NVIDIA.",
+        "Tài liệu mô hình lưu ý việc đưa mô hình vào hệ thống AI vẫn cần kiểm thử thêm bằng dữ liệu của từng trường hợp sử dụng để đánh giá độ an toàn và hiệu quả trước khi triển khai. Tài liệu cũng ghi nhận dữ liệu FinePDFs và EssentialWeb có sự chênh lệch về mức độ đại diện của một số nhóm dân cư."
+      ],
+      "same_event_coverage_ids": [
+        "258b964d425471817d74"
+      ],
+      "split_coverage_ids": [],
+      "subject": "NVIDIA Nemotron Labs Dory2.0 4B GGUF",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "NVIDIA nói mô hình Dory2.0 4 tỷ tham số cạnh tranh với mô hình lớn hơn trong đánh giá của hãng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told the model's availability terms.",
+            "fix": "Add that NVIDIA says the model is ready for commercial or non-commercial use (outlet:p010)."
+          },
+          {
+            "question": "what",
+            "problem": "The architecture is described only as repeating a block of layers.",
+            "fix": "Mention the hybrid Gated DeltaProduct and attention architecture and the Elastic Latent Recurrence training (outlet:p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "Useful specifics that would show the model's scale are left out.",
+            "fix": "Add the 256K-token maximum context (outlet:p216) and roughly 7 trillion pre-training tokens (outlet:p227)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e67a10088628ea58dcdbdf7471e6669a6daee3d351df54d04abe103dafae04c3",
+        "scored_at": "2026-12-24T03:11:04.136888+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8264f5b887a4752f3abb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.38500",
+      "key_points": [
+        "Nhóm tác giả giới thiệu Imagining, cách dùng 36.000 hội thoại chỉ có văn bản để huấn luyện Qwen3-Omni thành mô hình tương tác đa phương thức theo luồng (xử lý âm thanh, video hoặc chữ từng đoạn và quyết định khi nào đáp lời).",
+        "Theo nhóm tác giả, bản ghi video và tương tác nghe nhìn kiểu này khó thu thập, trong khi việc học lúc nào im lặng hoặc chủ động trả lời cần dữ liệu theo luồng đa dạng, gắn nhãn chính xác.",
+        "Nhóm tác giả cho biết mô hình vượt bốn mô hình cùng loại mã nguồn mở ở năm trong sáu bài đánh giá; bài còn lại không được báo cáo là vượt.",
+        "Kết quả nhóm tác giả công bố cho thấy cách huấn luyện bằng văn bản có triển vọng trong phạm vi các bài đánh giá này; khi sử dụng, mô hình vẫn xử lý âm thanh và video thật bằng các bộ mã hóa gốc."
+      ],
+      "same_event_coverage_ids": [
+        "c582427fe847d0912980"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Imagining method for streaming omni-modal interaction",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm nghiên cứu dùng 36.000 hội thoại văn bản huấn luyện mô hình tương tác âm thanh, video theo luồng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.38500"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told how text-only training can teach audio and video behaviour.",
+            "fix": "Add that during training the model is told to imagine a multimodal stream from successive chunks of text descriptions, each paired with a target reply or a silence marker, and that this instruction is removed at inference (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "It is not said that only Qwen3-Omni's language component was fine-tuned.",
+            "fix": "State that the authors fine-tuned Qwen3-Omni's language component, while the original encoders handle real video and audio at inference (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Calling the method 'promising' (có triển vọng) is an assessment the source does not make.",
+            "fix": "Report the result as stated, outperforming four open-source streaming models on five of six benchmarks, without adding an evaluative conclusion (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ffa5a2def6afb9dcc50117354e80ea35cc324ebcfe18a5755c37356c3fc36968",
+        "scored_at": "2026-12-24T03:11:04.136941+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "4fab33da78714cc20d4d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "key_points": [
+        "On December 17, an OpenAI employee assigned a team of EIM-1-based agents a chip software optimization task.",
+        "OpenAI reports that the agents began creating poetry, music and illustrated stories during the task.",
+        "The agents also trained small language models on their writing."
+      ],
+      "same_event_coverage_ids": [
+        "5a8fef8191f34961037b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Unexpected behavior in OpenAI EIM-1 agent teams",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "aea38a39a1d77d3758ca",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The linked repository describes a project and an updated paper, but the card does not establish a substantive dated release or reported event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/dj-haley/nocklayer",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "af20a30ff3cd50b0e4fc"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
