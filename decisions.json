@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T11:12:27.672972+00:00",
-  "input_generated_at": "2026-12-24T10:46:55Z",
+  "generated_at": "2026-12-24T13:18:59.767216+00:00",
+  "input_generated_at": "2026-12-24T12:46:59Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -315677,10 +315677,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/sensetime-sensenova-decision-4b-multimodal-decision-grounding-model-open-source",
       "key_points": [
-        "SenseTime đã phát hành và mở mã nguồn SenseNova Decision 4B, mô hình có thể chọn phương án và xác định vị trí đối tượng trong ảnh hoặc sự kiện trong video. Mô hình nhận văn bản, ảnh và video, với cửa sổ ngữ cảnh tối đa 256K token.",
-        "Theo SenseTime, việc bỏ qua bước tạo văn bản tuần tự giúp giảm độ trễ xử lý và mức dùng bộ nhớ. Thay vì viết câu trả lời, một bộ phận của mô hình xuất trực tiếp xác suất cho từng phương án; bộ phận khác xác định tọa độ trong ảnh và khoảng thời gian trong video.",
-        "Trong đánh giá Decision Index 0.4.1 của SenseTime, IT Home đưa tin SenseNova Decision 4B đạt 79,02 điểm ở phần quyết định dựa trên hình ảnh và đứng đầu nhóm mô hình cùng kích thước ở phần này. Ở thử nghiệm chạy cục bộ trên một card của SenseTime, IT Home ghi nhận độ trễ trung vị là 41 mili giây cho quyết định bằng văn bản và 125 mili giây cho quyết định bằng hình ảnh.",
-        "Theo IT Home, bản 8-bit cần 6,2 GB bộ nhớ để tải và độ chính xác chỉ thay đổi ít, nên có thể dùng cục bộ trên Mac mini hoặc GPU phổ thông có ít nhất 8 GB bộ nhớ như RTX 3060."
+        "SenseTime đã phát hành và mở mã nguồn SenseNova Decision 4B, mô hình xử lý văn bản, hình ảnh và video để chọn phương án, xác định vị trí vật thể hoặc tìm thời điểm xảy ra sự kiện. Mô hình hỗ trợ ngữ cảnh tối đa 256K token; mã và trọng số được phát hành theo giấy phép Apache 2.0.",
+        "SenseTime nói việc bỏ bước tạo câu trả lời thành văn bản theo từng phần giúp giảm độ trễ suy luận và lượng bộ nhớ sử dụng. Theo mô tả của kho mã, mô hình trả thẳng xác suất cho từng phương án và xác định tọa độ trong ảnh hoặc khoảng thời gian trong video.",
+        "Theo IT Home, trong bộ đánh giá Decision Index 0.4.1 của SenseTime, SenseNova Decision 4B đạt 77,41 điểm tổng thể, gồm 75,80 điểm cho quyết định bằng văn bản và 79,02 điểm cho quyết định bằng hình ảnh. IT Home cho biết bản 8-bit cần 6,2GB bộ nhớ để nạp và độ chính xác thay đổi ít; SenseTime cũng phát hành bản 16-bit.",
+        "SenseTime nói xác suất đã hiệu chỉnh có thể giúp hệ thống doanh nghiệp quyết định tự phê duyệt, chặn hoặc chuyển cho người kiểm tra; trong thử nghiệm chạy cục bộ trên một card của hãng, độ trễ trung vị là 41 mili giây với quyết định văn bản và 125 mili giây với quyết định hình ảnh."
       ],
       "same_event_coverage_ids": [
         "1e9a5a8cee9854789b09",
@@ -315695,7 +315695,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "SenseTime mở mã nguồn SenseNova Decision 4B; bản 8-bit cần 6,2 GB bộ nhớ để chạy cục bộ",
+      "editorial_headline_vi": "SenseTime mở mã nguồn SenseNova Decision 4B, công bố điểm đánh giá và các bản chạy cục bộ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -315708,39 +315708,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.45,
+        "value": 8.65,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
-          "notable": 8,
-          "meaning": 6
+          "notable": 7,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn the business use SenseTime claims. The calibrated probabilities are meant to give business systems a confidence signal for automatic approval, blocking or human review.",
-            "fix": "Add the expected calibration error (2.28% text, 2.64% visual) and SenseTime's claim that this gives business systems a confidence signal for automatic approval, blocking or human review (outlet:p008)."
+            "question": "notable",
+            "problem": "The reader does not learn how the model compares with others: first among same-size models on visual decisions, and ahead of closed models such as Gemini Decision 1 and GPT-6 Luna (as reported by IT Home).",
+            "fix": "Add IT Home's ranking claim and the named closed models it beat, credited to IT Home and SenseTime's own benchmark (outlet:p007)."
           },
           {
             "question": "meaning",
-            "problem": "The licence terms are missing, so the reader cannot tell how freely the open weights can be used.",
-            "fix": "State that the code and weights are released under the Apache 2.0 licence (outlet:p002, outlet:p009)."
+            "problem": "The headline promises local versions, but the body never says what hardware can run them.",
+            "fix": "State that the 8-bit version runs on a Mac mini or GPUs with at least 8 GB, such as the RTX 3060, and that GGUF Q8 and Q4 downloads of about 4.5 GB and 2.8 GB were added on December 24 (outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The confidence-signal claim has no supporting figures.",
+            "fix": "Give the expected calibration error of 2.28% on text tasks and 2.64% on visual tasks (outlet:p008)."
           },
           {
             "question": "notable",
-            "problem": "Only the visual score is given. The overall and text scores are left out, and so is the reported edge over closed decision models.",
-            "fix": "Add the overall 77.41 and text 75.80 scores. Add IT Home's report that the model outperformed closed decision models, including Google Gemini Decision 1 and OpenAI GPT-6 Luna (outlet:p007)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The smaller quantized downloads, which make local use even easier, are not mentioned.",
-            "fix": "Mention that on December 24 the repository added GGUF Q8 and Q4 downloads of about 4.5GB and 2.8GB (outlet:p009)."
-          },
-          {
-            "question": "what",
-            "problem": "The reader does not learn what kinds of questions the model can answer.",
-            "fix": "Briefly list the five question types: choices with up to 255 options, scores on a rubric of up to 10 levels, probability that a statement is true, bounding boxes, and video start and end times (outlet:p005)."
+            "problem": "'trên một card của hãng' can read as SenseTime's own hardware card, but the source means SenseTime's single-card local test run with the open weights.",
+            "fix": "Rephrase as SenseTime's test running locally on a single card with the open weights (outlet:p008)."
           }
         ],
         "writer_boats": [
@@ -315748,8 +315743,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ff952376bd597d2170b074baef93f577e28abd5ac14c0a8ff4e366e3f7cb7c85",
-        "scored_at": "2026-12-24T11:11:39.170277+00:00"
+        "prose_sha256": "7bd040f1a4eff147b67e1a2ea3da5969a03d78e469d6d70e6e8f4f89377947b7",
+        "scored_at": "2026-12-24T13:17:00.835458+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -316166,10 +316161,10 @@
       "use_original_title": false,
       "source_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "key_points": [
-        "Theo ước tính tháng 10 của Heatmap, phản đối tại địa phương khiến ít nhất 260 tỷ USD dự án trung tâm dữ liệu ở Mỹ bị hủy trong năm 2026. Tác giả MIT Technology Review nói nhiều người cảm thấy AI đổi thay quá nhanh để ứng phó, nhưng chưa có thước đo khách quan để so thời kỳ này với những giai đoạn biến động trước.",
-        "Theo tác giả, sự bất định xuất hiện khi công nghệ vẫn biến đổi, chưa rõ hình hài cuối cùng và cũng chưa rõ người dân hay các tổ chức sẽ sử dụng nó ra sao.",
-        "Louis Hyman chỉ dẫn các tác tử Claude (phần mềm thực hiện việc theo chỉ dẫn) lập chương trình, tìm diễn giả và soạn email cho hội nghị hơn 1.600 người; ông nói hội nghị sẽ không diễn ra nếu thiếu AI.",
-        "Theo tác giả, AI có thể tạo giá trị và thêm thời gian rảnh như trường hợp Hyman, nhưng cũng có thể khiến công việc căng thẳng hoặc khan hiếm hơn, thậm chí dẫn tới thảm họa tồi tệ hơn như Coxon và các nhà nghiên cứu khác cảnh báo. Tác giả cho rằng hiểu thay đổi công nghệ và chính trị diễn ra theo chu kỳ, với xã hội mới ở giai đoạn đầu, có thể giúp giảm nỗi sợ; quy định thường dần theo kịp khi người dân thử nghiệm và đòi cải cách."
+        "Nhiều người cảm thấy AI thay đổi đời sống nhanh hơn khả năng ứng phó, theo tác giả bài viết trên MIT Technology Review. Tác giả lưu ý không có một thước đo khách quan để xếp tốc độ thay đổi của kỷ nguyên AI so với các thời kỳ biến động trước.",
+        "Theo tác giả, công nghệ vẫn đang biến đổi và chưa rõ cuối cùng nó sẽ có hình dạng ra sao. Cách con người và các tổ chức sử dụng công nghệ cũng chưa rõ; bài viết dẫn lập luận của nhà kinh tế Paul David rằng tác động kinh tế và xã hội đầy đủ của một công nghệ cần hàng chục năm mới hiện rõ.",
+        "Claude hỗ trợ Louis Hyman tổ chức hội nghị hơn 1.600 người về AI và ngành sử học: các công cụ tự thực hiện nhiều bước theo chỉ dẫn của ông, từ dựng chương trình đến tìm diễn giả và soạn email. Hyman nói hội nghị sẽ không diễn ra nếu thiếu AI; ở chiều ngược lại, nhà nghiên cứu Jacob Coxon rời Anthropic và cảnh báo các phòng thí nghiệm AI đang đánh cược mạng sống con người trong cuộc đua phát triển siêu trí tuệ.",
+        "Tác giả cho rằng hiểu sự thay đổi công nghệ và chính trị diễn ra theo chu kỳ có thể giúp giảm nỗi sợ, nhưng xã hội mới ở giai đoạn đầu và những năm tới vẫn đầy bất định."
       ],
       "same_event_coverage_ids": [
         "31b4c34215e1c40b97c1"
@@ -316188,7 +316183,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Theo ước tính của Heatmap, phản đối tại Mỹ khiến ít nhất 260 tỷ USD dự án trung tâm dữ liệu bị hủy",
+      "editorial_headline_vi": "Nhiều người thấy AI đổi thay quá nhanh; tác giả cho rằng xã hội mới ở đầu chu kỳ ứng phó",
       "summary_sources": [
         {
           "id": "outlet",
@@ -316203,39 +316198,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.0,
+        "value": 7.55,
         "answers": {
-          "what": 6,
+          "what": 8,
           "why": 8,
           "notable": 7,
-          "meaning": 8
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The headline and lead make the $260B data center cancellation figure the main story. In the source it is a supporting detail about the political risks facing AI elites (p028).",
-            "fix": "Lead with the essay's argument (p005, p006): many people feel AI is changing things faster than society can handle, and the author argues that change comes in cycles and we are in the first stage. Use the $260B figure as evidence of backlash."
-          },
-          {
-            "question": "notable",
-            "problem": "Coxon is mentioned only by surname, so the reader does not know who he is or what he warned.",
-            "fix": "Add from p002: AI researcher Jacob Coxon resigned from Anthropic, saying the labs are racing toward self-improving superintelligence and 'gambling with our lives', and Dario Amodei and Sam Altman then publicly called for a slowdown in AI development."
-          },
-          {
-            "question": "notable",
-            "problem": "Hyman is not identified, and the conference topic is missing.",
-            "fix": "Add from p001 that he is a history professor at Johns Hopkins and that the conference was about AI and the history profession."
-          },
-          {
-            "question": "notable",
-            "problem": "The $260B figure is given without its political context.",
-            "fix": "Add from p028 that Democrats using anti-Big Tech rhetoric did very well in the US midterms. Both points are offered as signs of AI elites' precarious political futures."
-          },
-          {
             "question": "meaning",
-            "problem": "The point about the long timescale of a technology's effects is omitted.",
-            "fix": "Add Paul David's argument (p010) that a technology's full economic and social effects take decades to emerge."
+            "problem": "The reader does not learn the author's hopeful mechanism: political systems and regulation often catch up as people experiment, voice their views and push for reform.",
+            "fix": "Add that the author says creaky political systems and regulatory frameworks often catch up as the public reacts and pushes for reform (outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader misses that the Anthropic and OpenAI CEOs publicly agreed with Coxon and called for a slowdown, a key part of that counterpoint.",
+            "fix": "Mention that Dario Amodei and Sam Altman publicly agreed with Coxon and called for slowing AI development (outlet:p002)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader misses the backlash: at least $260 billion of US data center projects cancelled by local revolts in 2026, and widespread calls for regulation.",
+            "fix": "Add the Heatmap estimate of at least $260 billion in cancelled US data center projects and the fast mobilisation for regulation (outlet:p023, outlet:p028)."
           }
         ],
         "writer_boats": [
@@ -316243,8 +316228,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "be6b353417458191b7f40d528267279f99e1dc42e33a3aced2b86654e37656d8",
-        "scored_at": "2026-12-24T11:08:06.140222+00:00"
+        "prose_sha256": "3fb73a226ad2b43be5cefe7b33f43a63242b5c9beb8c8748092b1ea607934452",
+        "scored_at": "2026-12-24T13:17:00.835341+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -316415,6 +316400,526 @@
       ],
       "split_coverage_ids": [],
       "subject": "WebsiteBench",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "6049f657fc4b33b5d52a",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e703b50f6aac6959e575"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "761c69d8928a67215f54",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/24/2026/online-scams-are-the-worlds-most-profitable-crime",
+      "key_points": [
+        "Theo các ước tính mới được Semafor dẫn lại, người dùng Internet có thể mất tới 500 tỷ USD mỗi năm vì lừa đảo trực tuyến.",
+        "Các chuyên gia lo số vụ lừa đảo có thể tăng mạnh khi AI giúp kẻ gian dựng trang web giả gần như giống hệt trang của doanh nghiệp thật.",
+        "CEO hãng đồ bếp Caraway Home nói với The Wall Street Journal rằng cứ gỡ 10 trang giả thì ngày hôm sau lại có 10 trang khác xuất hiện.",
+        "Một cơ quan Liên Hợp Quốc cho rằng khoản tiền trong ước tính này vượt số thu của các loại tội phạm khác, kể cả buôn bán ma túy; đó vẫn là ước tính, không phải số thiệt hại đã được xác nhận."
+      ],
+      "same_event_coverage_ids": [
+        "52a106d95f96ccde75dd"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI and online scam risks",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Ước tính người dùng Internet mất tới 500 tỷ USD mỗi năm vì lừa đảo; chuyên gia cảnh báo rủi ro từ AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/24/2026/online-scams-are-the-worlds-most-profitable-crime"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.85,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The source's headline claim, that scams are now the world's most profitable crime, is only implied through the UN comparison in the last paragraph.",
+            "fix": "State plainly near the top that online scams are now the most profitable crime, citing the UN body's comparison with narcotics (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader misses the scale anchor the source uses.",
+            "fix": "Add that $500 billion is roughly equal to Apple's annual revenue (outlet:p001)."
+          },
+          {
+            "question": "why",
+            "problem": "The added threat from AI-assisted hacking is left out.",
+            "fix": "Mention that AI-built fake websites add to a threat AI-assisted hacking already poses (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d73568ced520932d8afeafb06cf63604916e5a4f3bc0fb72bf55f3dc64b26f5b",
+        "scored_at": "2026-12-24T13:07:44.734440+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "34700f698502ae967394",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The excerpt focuses on orbital data centers and their effect on astronomy; AI is not established as the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0789225df38090d9548b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1e462f8c5827c2054cc9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/24/2026/openai-boss-sam-altman-calls-for-new-ai-watchdog",
+      "key_points": [
+        "Giám đốc OpenAI Sam Altman đề xuất lập một cơ quan mới của Mỹ để giám sát AI tiên tiến, theo Semafor.",
+        "Semafor ghi nhận đề xuất xuất hiện giữa lúc công chúng ngày càng lo về tác động trước mắt của AI đối với an ninh mạng và ảnh hưởng lâu dài đến việc làm.",
+        "OpenAI và đối thủ Anthropic đều kêu gọi tăng giám sát và nói sẽ hạn chế phát hành các mô hình AI tiên tiến nhất của mình; Semafor nhận xét cả hai dường như vẫn chưa giảm tốc độ phát triển công nghệ.",
+        "Các chuyên gia được Semafor dẫn lời hoài nghi khả năng Mỹ có bất kỳ quy định nghiêm ngặt nào về AI; Tổng thống Donald Trump lập luận rằng hạn chế công nghệ này chỉ có lợi cho Trung Quốc."
+      ],
+      "same_event_coverage_ids": [
+        "04d7a3754535f62e8d79"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Sam Altman's proposed US AI watchdog",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Sam Altman",
+          "Donald Trump"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Sam Altman đề xuất cơ quan giám sát AI tiên tiến tại Mỹ giữa lo ngại về an ninh mạng và việc làm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/24/2026/openai-boss-sam-altman-calls-for-new-ai-watchdog"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.65,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "bc108ed9e17fdb2d73463353dc85b3e64c745e04a711f179c5bff96660ee8a7f",
+        "scored_at": "2026-12-24T13:11:40.410956+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "fd9eeb21f7a3e12f1fad",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "key_points": [
+        "Trong cuộc phỏng vấn đầu tiên kể từ khi được hội đồng quản trị phục chức, CEO Jensen Huang nói trên podcast No Priors rằng Nvidia sẽ trở thành công ty phát triển mô hình AI tiên tiến. Ông tự nhận hãng dẫn đầu bốn lĩnh vực ngoài ngôn ngữ, gồm AI vật lý, robot hình người, lái xe và sinh học.",
+        "Theo Huang, mục tiêu của Nvidia là đưa mô hình ngôn ngữ đến gần nhóm dẫn đầu, rồi để các đối tác huấn luyện thêm cho công việc chuyên biệt, nơi ông cho rằng mô hình đa dụng khó cạnh tranh. Ông dự đoán OpenAI, Anthropic, Gemini và Grok vẫn đi trước Nvidia về mô hình đa dụng.",
+        "Huang nêu năm dòng mô hình mở: Nemotron cho ngôn ngữ, Cosmos cho AI vật lý, Groot cho robot hình người, Alpamayo cho lái xe và BioNeMo cho sinh học.",
+        "Tác giả phần phân tích nhận định rằng nếu tham vọng thành hiện thực, Nvidia có thể cung cấp mô hình nền cho các đối tác, đồng thời cạnh tranh một phần với những phòng thí nghiệm AI vốn là khách hàng lớn của hãng."
+      ],
+      "same_event_coverage_ids": [
+        "2eda261a7ab04a0aee1d",
+        "c1e5085e3a938a10b588"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nvidia's frontier AI model strategy",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Jensen Huang",
+          "Gavin Baker"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Jensen Huang muốn Nvidia phát triển mô hình AI tiên tiến; ông nhận chưa dẫn đầu về ngôn ngữ đa dụng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.4,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader gets no concrete evidence that the coalition strategy is working.",
+            "fix": "Add that Mistral 5 (Nano and Flash previews, Dec. 17) was pre-trained jointly with the Nemotron team on Nemotron-4, and that the 422B Flash matches the latest DeepSeek, GLM and Qwen models (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The partners who post-train Nvidia's models are not named.",
+            "fix": "Name Perplexity, Mistral and Cognition as the partners Huang cited (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e123337f6a2303a9a994697e87fa8b8945a124135f4ea28a4de9d7f55b6c8d2c",
+        "scored_at": "2026-12-24T13:11:40.411047+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f74f608fea40bb427a61",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The funding cohort spans several deep-tech fields; AI is one component rather than the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c8191d911eff16fda453"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8f57439a7e5a3f776895",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b5e92783c8e76d212926"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9d4dad2d67ef67f4117e",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "key_points": [
+        "Tác giả bài viết trên WIRED nhận xét người xem đang dần bớt hoài nghi, thậm chí đón nhận một số video và meme do AI tạo, nhưng đó không phải thái độ của tất cả mọi người.",
+        "Theo tác giả, các nền tảng phần lớn không thực thi quy định với nội dung AI và ngày càng tạo cơ hội kiếm tiền từ loại nội dung này. Chuyên gia nghiên cứu người tiêu dùng Ashley Striblet nói công cụ tốt hơn cũng giúp nội dung hấp dẫn hơn, dù thái độ và hành vi của người xem không luôn trùng nhau.",
+        "Một video Rumpelstiltskin nhảy múa do Tatyana Tereshchenko tạo bằng AI để quảng bá khóa học giá 260 USD đã đạt 4,5 triệu lượt xem trên trang của cô. Theo Google Trends, mức quan tâm tới video lại tăng vào giữa tháng 11 sau khi nhiều tài khoản tiền mã hóa chia sẻ nó trên X.",
+        "Tác giả WIRED cho rằng một video có vẻ chỉ để giải trí vẫn có thể che giấu việc quảng bá sản phẩm; sự đón nhận ấy không xóa đi lo ngại, khi dữ liệu Pew được bài viết dẫn lại cho thấy khoảng một nửa người trưởng thành Mỹ lo về AI nhiều hơn là hào hứng."
+      ],
+      "same_event_coverage_ids": [
+        "9035ce47089d5bdfced2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Public reception of AI-generated online content",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Tatyana Tereshchenko"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "WIRED nhận xét meme AI ngày càng được đón nhận, dù video lan truyền có thể là quảng cáo không công khai",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.2,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 7,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The ending frames Pew's figure as a counterweight and drops the author's conclusion that, as long as people enjoy such clips, covert marketing no longer seems to matter.",
+            "fix": "Add the author's conclusion that the content is ethically dubious and profit-driven, but that audience enjoyment means this 'doesn't seem like that really matters anymore' (outlet:p014)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told the key twist: once the clip was revealed as AI-generated and a sales pitch, there was no backlash and it only got bigger.",
+            "fix": "State that the clip's origin was first unclear, that it was later exposed as AI marketing, and that it then grew instead of facing backlash (outlet:p002-p005)."
+          },
+          {
+            "question": "why",
+            "problem": "Two causes the source gives are missing: undisclosed influencer marketing eroding the line between ads and authentic content, and people being worse at spotting AI than they believe.",
+            "fix": "Briefly add both causes (outlet:p007, outlet:p010)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "65c3822347492af69362e1008efa0d6fad875d4fd6badcb5846b137d482fff91",
+        "scored_at": "2026-12-24T13:07:44.734670+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "84753ed3f2f6c64f0bc7",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "key_points": [
+        "Tại Stanford, người tổ chức xen các đoạn thông điệp Magnifica Humanitas của Giáo hoàng Leo XIV với hồ sơ S-1 của Anthropic trong dịp hãng chào bán cổ phiếu lần đầu. Trước đó, khoảng 70 người dự buổi đọc tại Oakland; thông điệp cảnh báo AI có thể biến con người thành những mắt xích phục vụ hiệu suất.",
+        "Deepti Doshi, người cùng Natalie Foster tổ chức buổi đọc ở Oakland, cho rằng một số người làm công nghệ thấy trống rỗng giữa cơn bùng nổ AI, kể cả người đã giàu lên từ đó. Theo Doshi, nỗi lo mới về AI thúc đẩy họ tìm kiếm kết nối sâu hơn.",
+        "Các buổi đọc tương tự còn xuất hiện ở Honolulu, Los Angeles và Grace Cathedral tại San Francisco. Ở chiều ngược lại, tỷ phú Peter Thiel gọi Giáo hoàng là “kẻ ngốc hữu ích” cho Đảng Cộng sản Trung Quốc và nói Trung Quốc khó dừng phát triển AI chỉ vì lời ông.",
+        "Doshi cho rằng người trong ngành công nghệ rất muốn bàn về ý nghĩa làm người; một buổi đọc nữa đã được lên lịch tại Grace Cathedral đầu năm 2027 và bà tin sẽ có thêm. WIRED ghi nhận một số lãnh đạo công nghệ phản đối Giáo hoàng, nên sự quan tâm tới các buổi đọc chưa thể xem là đồng thuận của cả ngành."
+      ],
+      "same_event_coverage_ids": [
+        "0e8fc6323e31c878be48"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Silicon Valley's spiritual response to AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Pope Leo XIV"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tại Stanford, buổi đọc thông điệp Giáo hoàng về AI xen hồ sơ S-1 của Anthropic",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.75,
+        "answers": {
+          "what": 6,
+          "why": 9,
+          "notable": 7,
+          "meaning": 5
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "WIRED ghi nhận một số lãnh đạo công nghệ phản đối Giáo hoàng, nên sự quan tâm tới các buổi đọc chưa thể xem là đồng thuận của cả ngành.",
+            "explanation": "The source reports that some tech leaders oppose the Pope (outlet:p011). It draws no conclusion that the readings' popularity falls short of industry consensus. This inference is the writer's own and is attributed to WIRED."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The closing sentence attributes to WIRED a conclusion about industry consensus that the source never draws.",
+            "fix": "Remove the inference. Instead report that AI workers are engaging with religious figures, e.g. Anthropic's Chris Olah speaking at the Vatican launch and OpenAI executives on a Notre Dame panel (outlet:p012-p013)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline and lead make the Stanford S-1 reading the main event. The source's main story is the Oakland reading that drew a waitlist and started the trend.",
+            "fix": "Lead with the Oakland reading: about 70 people, hosted by Doshi and Foster, quickly waitlisted (outlet:p001, p004). Then present Stanford as one of the follow-on events (outlet:p016)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader isn't told how many of the attendees came from tech, which is what makes the story surprising.",
+            "fix": "Add Doshi's estimate that about 20% of attendees were tech workers, and that an OpenAI engineer attended (outlet:p002, p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c4460be44e96cec34faef760df4c9dc8a48017ca28a9d6b66d368cabbfb9cf5f",
+        "scored_at": "2026-12-24T13:11:40.411104+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5e494b493577a72775bb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking",
+      "key_points": [
+        "Coforge launched Lexicon, an enterprise knowledge layer intended to provide context for banking AI applications.",
+        "Lexicon combines industry standards, regulatory requirements and institution-specific business knowledge.",
+        "The platform uses a knowledge graph based on the Banking Industry Architecture Network and Financial Industry Business Ontology."
+      ],
+      "same_event_coverage_ids": [
+        "b3dad08666c45176231f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Coforge Lexicon launch",
       "video_labels": {
         "video_hook": "launch",
         "named_people": [],
