@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T07:21:22.955854+00:00",
-  "input_generated_at": "2026-12-24T06:47:18Z",
+  "generated_at": "2026-12-24T09:24:09.141590+00:00",
+  "input_generated_at": "2026-12-24T08:47:04Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -314641,10 +314641,10 @@
       "use_original_title": true,
       "source_url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
       "key_points": [
-        "Theo Business Insider, nhà chiêm tinh Amy Angelo nói công ty của bà thường cung cấp dịch vụ liên quan đến chiêm tinh cho các doanh nghiệp lớn, trong đó có Meta và OpenAI. Firstpost thuật lại một dịch vụ được cung cấp cho OpenAI là xem cung hoàng đạo của nhân viên để đánh giá cách các thành viên phối hợp trong nhóm.",
-        "Hey June Jeon, người làm dịch vụ ngoại cảm được cho là từng hợp tác với Meta và Salesforce, nhận định một số lãnh đạo công nghệ tìm đến những cách này vì muốn có lợi thế, bất kể lợi thế đến từ đâu.",
-        "Một dịch vụ cho OpenAI được Firstpost thuật lại là xem cung hoàng đạo của nhân viên để đánh giá nhóm; nhà chiêm tinh được cho là nhận định nhóm mang đặc trưng Cự Giải. Ở trường hợp khác, Corbin Chamberlin nói lãnh đạo công nghệ đã thuê người hành nghề phù thủy; dịch vụ của ông gồm gợi ý ngày họp và tư vấn về quyết định nhân sự.",
-        "Tác giả bài viết trên Firstpost cho rằng những trường hợp được thuật lại đặt ra câu hỏi về văn hóa cạnh tranh ngày càng gay gắt ở Thung lũng Silicon. Đó là nhận xét về một xu hướng được thuật lại, còn thông tin cụ thể về OpenAI và Meta trong bài dựa trên lời kể của những người cung cấp dịch vụ và một nhân viên giấu tên."
+        "Theo Business Insider được bài viết dẫn lại, nhà chiêm tinh Amy Angelo nói công ty bà thường cung cấp dịch vụ cho Meta và OpenAI. Một dịch vụ được thuật lại tại OpenAI là xem cung Mặt trời của nhân viên để tìm hiểu cách các thành viên phối hợp trong nhóm.",
+        "Hey June Jeon, người làm dịch vụ ngoại cảm được cho là từng làm việc với Meta và Salesforce, nhận định một số lãnh đạo công nghệ tìm đến những cách này vì muốn giành lợi thế, bất kể lợi thế đến từ đâu.",
+        "Theo một nhân viên OpenAI giấu tên, thái độ của tổ chức với buổi xem cung dường như chuyển từ hoài nghi sang cân nhắc liệu cách làm này có đáng tìm hiểu, sau khi nhà chiêm tinh xác định cung Mặt trời chung của nhóm là Cancer.",
+        "Bài viết cho rằng những trường hợp được thuật lại đặt ra câu hỏi về văn hóa cạnh tranh ngày càng gay gắt ở Thung lũng Silicon, khi một số lãnh đạo dường như sẵn sàng thử cả những cách khác thường để tìm lợi thế."
       ],
       "same_event_coverage_ids": [
         "9b954229502acae7edd3",
@@ -314659,7 +314659,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nhà chiêm tinh nói từng phục vụ OpenAI và Meta; một nhóm tại OpenAI được xem cung hoàng đạo",
+      "editorial_headline_vi": "Nhà chiêm tinh nói phục vụ OpenAI và Meta; nhân viên OpenAI kể nhóm mình được xem cung hoàng đạo",
       "summary_sources": [
         {
           "id": "outlet",
@@ -314672,40 +314672,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.45,
+        "value": 7.7,
         "answers": {
-          "what": 9,
-          "why": 10,
+          "what": 7,
+          "why": 9,
           "notable": 7,
-          "meaning": 8
+          "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "name",
-            "summary_text": "Firstpost thuật lại một dịch vụ được cung cấp cho OpenAI",
-            "explanation": "The supplied source never names Firstpost; the only outlet it cites is Business Insider (outlet:p004, outlet:p007, outlet:p008)."
-          },
-          {
-            "kind": "name",
-            "summary_text": "Tác giả bài viết trên Firstpost cho rằng",
-            "explanation": "The source does not identify its outlet as Firstpost; the concluding remark is unattributed article text (outlet:p021)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
+            "question": "what",
+            "problem": "The reader never learns that witches are also hired. The source gives this half of the story its own section, and the witch is quoted saying 'The tech bros are hiring witches. It's a thing.'",
+            "fix": "Add Corbin Chamberlin, the Sedona-based witch, and what he says (outlet:p015-p016)."
+          },
+          {
+            "question": "notable",
+            "problem": "The concrete witchcraft services are missing.",
+            "fix": "Mention the astrological forecasts for meeting dates, the intuitive HR guidance and the sage smudging of offices in Palo Alto (outlet:p017-p018)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Vietnamese says the organisation moved 'from scepticism'. In the source it was the employee who reacted with disbelief, and the organisation's attitude then shifted toward considering the idea.",
+            "fix": "Credit the disbelief to the employee and the shift to the organisation (outlet:p010)."
+          },
+          {
             "question": "meaning",
-            "problem": "The reader is told the report comes from Firstpost, a name absent from the source.",
-            "fix": "Attribute to Business Insider's report (outlet:p004), or to 'bài viết' without naming an outlet."
-          },
-          {
-            "question": "notable",
-            "problem": "Paragraph 3 repeats the sun-sign service from paragraph 1, and the anonymous OpenAI employee's reaction is lost.",
-            "fix": "Drop the repeat and add the employee's shift from disbelief to curiosity plus the quote about cause and effect (outlet:p010, outlet:p013)."
-          },
-          {
-            "question": "notable",
-            "problem": "Chamberlin's line 'The tech bros are hiring witches. It's a thing' and the sage smudging are missing.",
-            "fix": "Add his quote and the office smudging in Palo Alto (outlet:p016, outlet:p018)."
+            "problem": "The employee's comment that it is getting hard to tell serious business strategy from jokes is missing.",
+            "fix": "Optionally add the quote 'My ability to understand cause and effect in business has never been lower' (outlet:p013)."
           }
         ],
         "writer_boats": [
@@ -314713,8 +314707,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ef8bea35375174b4c521f421e9c6054006556e92303b6e951b07b141e1d5e6f1",
-        "scored_at": "2026-12-24T07:11:32.580248+00:00"
+        "prose_sha256": "1790f3e2d32f728b0c4178b26c9224bcb4fc67111ec6e9d593432dccc9fb69e0",
+        "scored_at": "2026-12-24T09:22:25.828479+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -315161,10 +315155,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.39464",
       "key_points": [
-        "Nhóm tác giả giới thiệu SegScale, mô hình nhận ảnh và yêu cầu bằng văn bản rồi xuất tọa độ đường viền của cấu trúc cần tìm. Trong các bộ kiểm tra của nghiên cứu, nhóm đánh giá mô hình trên 774.619 cặp ảnh và đối tượng từ các tập công khai, nội bộ và bên ngoài.",
-        "Theo nhóm tác giả, các cách phân đoạn ảnh y khoa hiện có thường cần mạng riêng cho từng tác vụ hoặc bộ giải mã để xác định từng điểm ảnh thuộc vùng cần tìm hay không. Họ nhận thấy việc lần theo đường viền từng điểm phù hợp với cách mô hình ngôn ngữ tạo văn bản từng bước.",
-        "Nhóm tác giả thử mô hình trên 774.619 cặp ảnh và đối tượng, gồm 34 tập con công khai, 77 tập con nội bộ và 24 bộ dữ liệu bên ngoài.",
-        "Nhóm tác giả đánh giá SegScale đạt kết quả phân đoạn mạnh trên cả ba nhóm kiểm tra, qua đó cho thấy cách xuất đường viền như văn bản có triển vọng trong phạm vi các phép thử này."
+        "Nhóm tác giả phát triển SegScale để tạo tọa độ đường viền của cấu trúc trong ảnh y khoa dưới dạng văn bản, dựa trên ảnh và lời mô tả đầu vào. Việc huấn luyện và đánh giá trải trên 270 bộ dữ liệu thuộc 12 phương thức chụp ảnh.",
+        "Theo nhóm tác giả, việc lần theo đường viền từng điểm phù hợp với cách mô hình ngôn ngữ tạo văn bản từng phần. Họ nêu rằng các cách phân đoạn ảnh hiện có thường dùng mạng riêng cho từng tác vụ hoặc bộ phận chuyên tạo vùng đánh dấu.",
+        "Trong các phép đánh giá của nhóm, kết quả gợi ý mô hình lớn hơn và nhiều dữ liệu huấn luyện hơn giúp phân đoạn ảnh tốt hơn. Nhóm cũng cho biết học tăng cường cải thiện mức độ trùng khớp giữa vùng đánh dấu do mô hình tạo ra và vùng đích.",
+        "Nhóm tác giả cho rằng cách tạo đường viền như văn bản có thể đưa phân đoạn ảnh thành khả năng sẵn có của mô hình xử lý cả ảnh lẫn ngôn ngữ; kết luận này dựa trên kết quả đánh giá SegScale trong nghiên cứu."
       ],
       "same_event_coverage_ids": [
         "674c316eb5121c54553e"
@@ -315178,7 +315172,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "SegScale tạo đường viền ảnh y khoa bằng văn bản, đạt kết quả phân đoạn mạnh trên ba nhóm kiểm tra",
+      "editorial_headline_vi": "SegScale tạo đường viền ảnh y khoa bằng văn bản; thử nghiệm gợi ý mô hình lớn hơn cho kết quả tốt hơn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -315191,34 +315185,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.75,
+        "value": 8.3,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 10,
-          "notable": 4,
-          "meaning": 5
+          "notable": 7,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader never learns the paper's main finding: larger models and more training data improve segmentation. This is what the title 'Exploring Scaling Laws' refers to.",
-            "fix": "Add that the authors found larger models and more training data improve segmentation performance (outlet:p004)."
-          },
-          {
             "question": "meaning",
-            "problem": "The conclusion is reduced to a vague 'shows promise'. The source's stated meaning is missing: segmentation becomes a built-in capability of vision-language models that benefits from advances in LLM training, post-training and inference.",
-            "fix": "Say that framing segmentation as next-token prediction makes it a built-in capability of vision-language models, so it benefits directly from progress in the LLM ecosystem (outlet:p004)."
+            "problem": "The reader misses the practical payoff: segmentation would gain directly from future advances in LLM training, post-training and inference.",
+            "fix": "Add this benefit, which the source states (outlet:p004)."
           },
           {
             "question": "notable",
-            "problem": "The training scale and coverage are missing, and the 774,619 test figure appears twice instead.",
-            "fix": "Replace the repeated test figure with the training scale: 3.62M images and 16.15M annotations from 246 datasets, 270 datasets in total across 12 imaging modalities (outlet:p004)."
+            "problem": "Nothing shows the scale behind the 'scaling laws' claim.",
+            "fix": "Add the 3.62M images with 16.15M annotations, and testing on 774,619 image-target pairs (outlet:p004)."
           },
           {
-            "question": "what",
-            "problem": "The reinforcement-learning step that improved mask overlap is not mentioned.",
-            "fix": "Mention briefly that reinforcement learning improved mask overlap (outlet:p004)."
+            "question": "notable",
+            "problem": "The overall result is missing.",
+            "fix": "Say that SegScale showed strong segmentation performance across all three benchmarks: public, internal and external (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -315226,8 +315215,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e0a526d1701ad75c1192e658d813ce444d84aa157aeb1aa45b2c8bae7e9e6486",
-        "scored_at": "2026-12-24T07:11:32.580340+00:00"
+        "prose_sha256": "983ca783f4e870aa67470953d0ab40c2e8422bbc94b487977b5c735ed4d76dec",
+        "scored_at": "2026-12-24T09:22:25.829156+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -315247,10 +315236,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.38306",
       "key_points": [
-        "Trên RoboTwin 2.0, nhóm tác giả báo cáo WorldRUA hoàn thành 90,6% lượt thử, so với 85,0% của tác nhân điều khiển robot tốt nhất dùng cùng mô hình tác nhân. WorldRUA thử từng chương trình trong mô hình thế giới tự xây, rồi chỉ chạy trên robot những bước được mô hình xác nhận an toàn.",
-        "Theo nhóm tác giả, robot không có cách hoàn tác hay nơi lưu điều đã học như môi trường lập trình, nên tác nhân thường thử sai trên robot và phần lớn học lại ở mỗi tác vụ. WorldRUA lưu mô hình theo cảnh và di chuyển camera để quan sát thêm khi chưa thể xác nhận bước tiếp theo.",
-        "Trong thử nghiệm với robot hai tay thật, WorldRUA hoàn thành 8/12 lượt ở ba tác vụ nhiều bước mà không cần người can thiệp, so với 5 lượt của tác nhân trước đó tốt nhất. Trên LIBERO-PRO, với mô hình tác nhân yếu hơn, hệ thống dùng ít hơn 58% bước tương tác với môi trường so với cùng đối chứng; mô hình yếu hơn cũng cần số lần gọi mô hình gấp đôi so với mô hình mạnh hơn.",
-        "Nhóm tác giả báo cáo bộ nhớ cảnh giúp các tác vụ sau trong cảnh quen thuộc nhanh gấp 1,7 lần."
+        "Nhóm tác giả báo cáo WorldRUA hoàn thành 90,6% lượt thử trên RoboTwin 2.0, so với 85,0% của tác nhân điều khiển robot mạnh nhất dùng cùng mô hình, đồng thời tốn ít hơn 37% thời gian mỗi lượt. WorldRUA là tác nhân dùng mô hình ngôn ngữ để điều khiển robot qua phần mềm mà không cần dữ liệu robot hay huấn luyện cho tác vụ này.",
+        "Theo nhóm tác giả, robot không có cách hoàn tác, nên tác nhân thường phải thử sai trên robot và phần lớn học lại ở mỗi tác vụ.",
+        "WorldRUA thử từng chương trình trong mô hình mô phỏng môi trường do nó tích lũy, rồi chỉ chạy trên robot những bước được lần thử đó xác nhận là an toàn. Trong thử nghiệm với robot thật có hai tay, hệ thống hoàn thành 8 trong 12 lượt ở ba tác vụ nhiều bước mà không cần người can thiệp, so với 5 lượt của tác nhân tốt nhất trước đó.",
+        "Nhóm tác giả cho biết khi dùng mô hình tác nhân yếu hơn, số lần gọi mô hình tăng gấp đôi so với mô hình mạnh hơn nhưng số bước tương tác với môi trường chỉ tăng thêm một phần mười; phần thử sai bổ sung diễn ra trong mô hình môi trường, ngoài robot."
       ],
       "same_event_coverage_ids": [
         "d8f01a6ee43ae76e66ce"
@@ -315264,7 +315253,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "WorldRUA đạt 90,6% lượt thành công trên RoboTwin 2.0, so với 85,0% của tác nhân đối chứng",
+      "editorial_headline_vi": "Nhóm tác giả báo cáo WorldRUA đạt 90,6% trên RoboTwin 2.0, tốn ít hơn 37% thời gian mỗi lượt",
       "summary_sources": [
         {
           "id": "outlet",
@@ -315277,34 +315266,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.1,
+        "value": 8.2,
         "answers": {
-          "what": 8,
-          "why": 10,
+          "what": 9,
+          "why": 8,
           "notable": 8,
-          "meaning": 6
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The doubled model calls are given without their point. The source says the weaker model adds only a tenth more environment steps, because its extra trial and error stays in the world model, off the robot.",
-            "fix": "Add that despite doubling model calls, the weaker model adds only about a tenth more environment steps, so its extra trial and error stays in the world model rather than on the robot (outlet:p004)."
-          },
-          {
-            "question": "what",
-            "problem": "The 37% shorter time per episode on RoboTwin 2.0 is missing.",
-            "fix": "Add that WorldRUA also takes 37% less time per episode than the baseline on RoboTwin 2.0 (outlet:p004)."
-          },
-          {
-            "question": "what",
-            "problem": "The reader is not told that these agents work zero-shot: an off-the-shelf language-model agent runs the robot with no robot data and no training.",
-            "fix": "Mention that robot-use agents, WorldRUA included, run an off-the-shelf language-model agent with no robot data and no training (outlet:p002, outlet:p004)."
+            "problem": "The reader does not learn that the world model persists with the scene, so later tasks reuse what is known and run 1.7x faster.",
+            "fix": "Add the persistent model and the 1.7x speedup in familiar scenes (outlet:p004)."
           },
           {
             "question": "notable",
-            "problem": "The model's design rule is missing: model only enough to decide the next step ('plan sufficiency'), coarse everywhere and precise where the next contact depends on it.",
-            "fix": "Briefly add that the world model is coarse everywhere and precise only where the next contact depends on it (outlet:p004)."
+            "problem": "The gain with the weaker open-weights model, measured against the baseline, is missing.",
+            "fix": "Add that WorldRUA takes 58% fewer environment steps than the same baseline on LIBERO-PRO (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "Only the missing undo is given. The source also says the robot's world has no repository to keep learning and no tests to check changes.",
+            "fix": "Add the coding-agent contrast (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "'không cần ... huấn luyện cho tác vụ này' ('no training for this task') narrows the source, which says no robot data and no training at all.",
+            "fix": "Drop 'cho tác vụ này' (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -315312,8 +315301,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "a023178b0e46affb479a4756e7219b75fdf5df75b4997215775a7a730d1ef46e",
-        "scored_at": "2026-12-24T07:11:32.580367+00:00"
+        "prose_sha256": "94823badc165266f2a2936cdf167f939610ae48a9be793cb6eb14724a5ef7329",
+        "scored_at": "2026-12-24T09:22:25.829619+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -315346,6 +315335,810 @@
       "subject": "JevBot robot-use agent",
       "video_labels": {
         "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "d8489b1ca6c31f74063d",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://martinfowler.com/fragments/2026-12-21.html",
+      "key_points": [
+        "Martin Fowler đăng loạt ghi chép thứ hai từ hội thảo Future of Software Development Retreat của Thoughtworks tại Rishikesh, nêu quan điểm riêng về lập trình trong thời AI agent (trợ lý AI tự thực hiện tác vụ).",
+        "Theo ghi chép, một nhóm dùng AI xử lý sự cố hệ thống quản lý đơn hàng; với một số trường hợp, agent được tin cậy thu thập thông tin và đề xuất bước tiếp theo nhưng chưa được tự thực hiện các bước đó.",
+        "Fowler không đồng ý rằng không cần lo về tính bất định (cùng đầu vào nhưng kết quả có thể khác) của agent: theo ông, khi agent đi thẳng từ đặc tả mơ hồ đến thực thi thì không còn bản ghi tái lập được về logic đã chạy. Ông cho rằng điều đó dễ thành vấn đề nếu nó thay đổi cách tiền chảy qua tài khoản hoặc ai được xem thông tin riêng tư.",
+        "Dù vốn dè dặt với việc quản lý bằng quy định, ông cho rằng cần có biện pháp nào đó khi xét các công cụ này có thể nguy hiểm đến mức nào."
+      ],
+      "same_event_coverage_ids": [
+        "90f95d1f10a2582a50ff",
+        "ad70281ea4835a267b26"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI agents and software development",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Martin Fowler"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Martin Fowler lo AI agent chạy thẳng từ đặc tả mơ hồ, không để lại bản ghi logic tái lập được",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://martinfowler.com/fragments/2026-12-21.html"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.35,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Readers miss the limit on where the writer considers this risk serious.",
+            "fix": "Add that the writer says a change to a user experience workflow may not be a problem, while changes to account flows or private information could be (outlet:p028)."
+          }
+        ],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "codex",
+        "scorer_provider": "codex",
+        "prose_sha256": "73ae0089e23bc0e719addd520254fc16c95edd07f8340fc23213d5aed88a0565",
+        "scored_at": "2026-12-24T09:11:33.328580+00:00"
+      },
+      "writer_models": []
+    },
+    {
+      "id": "a7fb8e6358263197195e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/24/more-than-half-of-chinas-population-now-uses-generative-ai/",
+      "key_points": [
+        "Theo báo cáo của Trung tâm Thông tin Mạng Internet Trung Quốc (CNNIC), nước này có 711 triệu người dùng AI tạo sinh vào cuối tháng 9, tương đương 50,6% dân số.",
+        "Trong chín tháng đầu năm 2026, số người dùng tăng thêm 109 triệu, cao hơn 18,1% so với cuối năm trước. TechNode cho biết tổng số 711 triệu người dùng đã vượt gấp đôi toàn bộ dân số Mỹ.",
+        "Với 1,134 tỷ người dùng internet tại Trung Quốc trong cùng kỳ, TechNode nhận xét gần hai phần ba số người dùng internet ở nước này đã dùng dịch vụ AI tạo sinh."
+      ],
+      "same_event_coverage_ids": [
+        "ed837d74116f53d56578"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Generative AI adoption in China",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "CNNIC: 711 triệu người Trung Quốc dùng AI tạo sinh vào cuối tháng 9, tương đương 50,6% dân số",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/24/more-than-half-of-chinas-population-now-uses-generative-ai/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": null,
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5323620f06a252b4ca2a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/24/tencent-shuts-down-openclaw-based-ai-agent-qclaw-after-nine-months/",
+      "key_points": [
+        "Tencent chính thức đóng QClaw vào thứ Năm, chín tháng sau khi sản phẩm bắt đầu thử nghiệm beta; đây là AI agent (trợ lý AI tự thực hiện tác vụ) cho người dùng phổ thông, xây trên khung mã nguồn mở OpenClaw.",
+        "Được nhóm PC Manager của Tencent phát triển, QClaw cho phép người dùng điều khiển máy tính từ xa qua WeChat và giao việc trên máy tính cho agent từ điện thoại.",
+        "Tencent đã ngừng nhận đăng ký mới từ tháng 9 và đưa ưu đãi cho người dùng hiện có chuyển dữ liệu sang WorkBuddy, trợ lý AI cho công việc của hãng.",
+        "Việc đóng cửa diễn ra sau đợt tái cơ cấu nội bộ tháng 7, khi hoạt động và một phần đội phát triển QClaw được chuyển sang bộ phận Tencent Cloud phụ trách WorkBuddy, gom các nỗ lực về agent trên máy tính của hãng về một mối."
+      ],
+      "same_event_coverage_ids": [
+        "e6421a4c84ff0137378c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tencent QClaw shutdown",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tencent đóng AI agent QClaw sau chín tháng, mời người dùng chuyển sang trợ lý công việc WorkBuddy",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/24/tencent-shuts-down-openclaw-based-ai-agent-qclaw-after-nine-months/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "codex",
+        "scorer_provider": "codex",
+        "prose_sha256": "aaf9781f7ef9a6eec76fcfda9c7d57061de66ee2750354f9a3850c51f991b597",
+        "scored_at": "2026-12-24T09:11:33.328688+00:00"
+      },
+      "writer_models": []
+    },
+    {
+      "id": "49da8b5f258017f21907",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://technode.com/2026/12/24/deepseek-draws-nearly-3-billion-web-visits-as-traffic-surpasses-its-breakout-peak/",
+      "key_points": [
+        "Theo nghiên cứu của OneLittleWeb, DeepSeek có 2,96 tỷ lượt truy cập website trong 12 tháng tính đến tháng 10/2026, tăng 40,6% so với cùng kỳ, lên thứ sáu trong các công cụ AI được truy cập nhiều nhất thế giới.",
+        "Riêng tháng 10, startup AI Trung Quốc này có 295 triệu lượt, vượt mức cao nhất trước đó là 277 triệu vào tháng 2/2025, ngay sau khi mô hình suy luận R1 ra mắt và gây chú ý toàn cầu.",
+        "DeepSeek dẫn đầu thị trường Trung Quốc với 21,2% lưu lượng web của các công cụ AI, trên Doubao của ByteDance (17,1%) và ChatGPT (14,4%). Ở Nga, DeepSeek nhỉnh hơn ChatGPT sát nút với 22,7% lưu lượng công cụ AI so với 22,3%."
+      ],
+      "same_event_coverage_ids": [
+        "a28b8b25e0c57ecb9140"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek web traffic",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DeepSeek đạt 295 triệu lượt truy cập trong tháng 10, vượt đỉnh thời R1 theo số liệu OneLittleWeb",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/24/deepseek-draws-nearly-3-billion-web-visits-as-traffic-surpasses-its-breakout-peak/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "codex",
+        "scorer_provider": "codex",
+        "prose_sha256": "0aba26c2b10844a31d9356823ca2a1179f14b2d682a5f458a6ca97c69873b2b5",
+        "scored_at": "2026-12-24T09:11:33.328710+00:00"
+      },
+      "writer_models": []
+    },
+    {
+      "id": "de5ba25184c61726be17",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/sigmastar-ssc3108-ssc3010-scm8006-ai-socs-comake-agent",
+      "key_points": [
+        "Theo Leiphone, SigmaStar Technology ra mắt loạt chip SoC AI (hệ thống trên một chip) cho thiết bị biên tại hội nghị nhà phát triển Comake 2026 ở Thâm Quyến ngày 23/12, gồm SSC3108 cho camera chạy pin, SSC3010 cho kính thông minh và SCM8006 có sức tính 20 TOPS (nghìn tỷ phép tính mỗi giây). Hãng cũng nâng trợ lý hỏi đáp kỹ thuật Comake AI thành Comake Agent, có thể tự thực hiện các tác vụ phát triển.",
+        "Chủ tịch kiêm tổng giám đốc Yongyu Lin cho biết công ty muốn trở thành hãng chip nền tảng trên toàn thị trường chip điều khiển chính cho thiết bị biên, thay vì chỉ dẫn đầu một dòng sản phẩm.",
+        "Một phó chủ tịch SigmaStar trình diễn Comake Agent tinh chỉnh hình ảnh và nói việc chỉnh trọn bộ 16 cảnh ảnh trước đây tốn của một kỹ sư cấp cao khoảng một tuần, nay agent làm xong trong khoảng 60 phút.",
+        "Lin cho rằng 20 TOPS có thể trở thành mức sức tính lý tưởng cho sản phẩm thiết bị biên khi các mô hình được tối ưu, cắt tỉa và lượng tử hóa (nén mô hình cho nhẹ hơn)."
+      ],
+      "same_event_coverage_ids": [
+        "4a93654924fe2c66ce3e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "SigmaStar AI chips and Comake Agent",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Yongyu Lin"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SigmaStar ra mắt chip AI 20 TOPS SCM8006, nâng Comake AI thành agent tự làm tác vụ phát triển",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/sigmastar-ssc3108-ssc3010-scm8006-ai-socs-comake-agent"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.85,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "claude"
+        ],
+        "scorer_boat": "codex",
+        "scorer_provider": "codex",
+        "prose_sha256": "6cfd98740b61fa4d0e29832b5a9250266ecc3064adc12d606cc802b449c784fc",
+        "scored_at": "2026-12-24T09:11:33.328732+00:00"
+      },
+      "writer_models": []
+    },
+    {
+      "id": "0724bfbff734c19c0ca3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/sensetime-sensenova-decision-4b-multimodal-decision-grounding-model-open-source",
+      "key_points": [
+        "SenseTime công bố và mở mã nguồn SenseNova Decision 4B, mô hình xử lý văn bản, hình ảnh và video để đưa ra lựa chọn hoặc xác định vị trí đối tượng, sự kiện. Mô hình hỗ trợ ngữ cảnh tối đa 256K token; mã nguồn và trọng số được phát hành theo giấy phép Apache 2.0.",
+        "SenseTime nói việc bỏ qua bước tạo văn bản tuần tự giúp giảm độ trễ và mức dùng bộ nhớ. Thay vào đó, mô hình xuất xác suất cho các phương án, tọa độ đối tượng trong ảnh hoặc khoảng thời gian của sự kiện trong video.",
+        "Bài đánh giá Decision Index 0.4.1 của SenseTime ghi nhận 77,41 điểm tổng thể cho SenseNova Decision 4B, theo IT Home; điểm quyết định trên văn bản là 75,80 và trên hình ảnh là 79,02. Trong thử nghiệm triển khai cục bộ trên một card của SenseTime, IT Home ghi nhận độ trễ trung vị 41 mili giây cho quyết định trên văn bản và 125 mili giây cho hình ảnh.",
+        "SenseTime xem điểm tin cậy từ thử nghiệm cục bộ trên một card của hãng là tín hiệu để hệ thống doanh nghiệp chọn phê duyệt tự động, chặn hoặc chuyển cho người xem xét."
+      ],
+      "same_event_coverage_ids": [
+        "1e9a5a8cee9854789b09",
+        "7ace2cc375193d9cbe31"
+      ],
+      "split_coverage_ids": [],
+      "subject": "SenseNova Decision 4B",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SenseTime mở mã nguồn SenseNova Decision 4B; bài đánh giá của hãng ghi nhận 77,41 điểm tổng thể",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/sensetime-sensenova-decision-4b-multimodal-decision-grounding-model-open-source"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.95,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that the model runs on consumer hardware, which is the practical payoff of the lightweight design.",
+            "fix": "Add that the 8-bit version needs 6.2GB of memory with little accuracy loss and runs on a Mac mini or GPUs with at least 8GB such as the RTX 3060, and that GGUF Q8/Q4 downloads of about 4.5GB and 2.8GB were added on December 24 (outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The confidence-signal claim has no figure behind it, and 'điểm tin cậy' blurs that the measure is calibration error.",
+            "fix": "State the expected calibration error of 2.28% on text and 2.64% on visual tasks as the basis for SenseTime's claim (outlet:p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The comparison that shows where the model stands is missing.",
+            "fix": "Add IT Home's report that the visual score ranked first among same-size models and beat closed decision models including Google Gemini Decision 1 and OpenAI GPT-6 Luna (outlet:p007)."
+          },
+          {
+            "question": "what",
+            "problem": "What the model can actually be asked is left vague.",
+            "fix": "Briefly list the question types: choice questions with up to 255 options, scores on up to 10 levels, true/false probability for a statement, bounding boxes, and video start/end times (outlet:p005); optionally note it is built on Qwen3.5-4B (outlet:p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "158d6501dd7a5ba4cf329d2464be9a57d36398ead39efb3323465f4a80b0d3c1",
+        "scored_at": "2026-12-24T09:12:25.268399+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "83aec7782a959892826b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/openais-sam-altman-pushes-for-a-federal-agency-to-regulate-ai",
+      "key_points": [
+        "Sam Altman proposed a US federal agency to oversee advanced AI development.",
+        "His proposal includes capability thresholds and safety reviews for leading AI systems.",
+        "He described public protection and broad access to AI as goals for the regulator."
+      ],
+      "same_event_coverage_ids": [
+        "1cd0b2d3679a30fd0f3e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Sam Altman's proposed US AI regulator",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Sam Altman"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e14f9bdbc76037a3d39f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+      "key_points": [
+        "WavPub cáo buộc các trình thu thập web của Anthropic lấy dữ liệu podcast trên nền tảng của mình với cường độ cao và cho biết đã chặn chúng.",
+        "WavPub nói việc thu thập dữ liệu trên quy mô lớn, dồn dập đã vượt phạm vi sử dụng hợp lý. Trong tuyên bố hôm thứ Ba, WavPub nói số lần trình thu thập của Anthropic tìm cách lấy podcast tiếng Trung do nhà sáng tạo địa phương thực hiện đang tăng.",
+        "Theo WavPub, các trình thu thập còn truy cập phần tóm tắt chương trình và mốc thời gian từng tập mà nền tảng tạo bằng nguồn lực kỹ thuật và điện toán của mình.",
+        "SCMP nhận xét vụ cáo buộc và chặn trình thu thập này góp thêm vào làn sóng chỉ trích Anthropic về chính sách nghiên cứu AI và sử dụng dữ liệu; hành vi thu thập vẫn là cáo buộc từ WavPub."
+      ],
+      "same_event_coverage_ids": [
+        "b17c4ba9b280184a70a8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "WavPub's accusation against Anthropic",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "WavPub cáo buộc Anthropic thu thập dữ liệu podcast tiếng Trung quá mức và chặn trình thu thập của hãng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.7,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told how big WavPub is, so cannot judge how much weight the complaint carries.",
+            "fix": "Add that WavPub is one of the largest third-party hosting and discovery platforms for Chinese-language podcasts (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "13168f15526b50e83a4003cdd09decd3b6cfd635fdfe9c470208de3fea0c9843",
+        "scored_at": "2026-12-24T09:14:30.953152+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "32a1dd579f50b8de0eb0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/coforge-vobis-arc-partner-on-ai-agent-security",
+      "key_points": [
+        "Coforge hợp tác với Vobis ARC, trước đây là Optiv Consulting, phát triển giải pháp bảo mật danh tính cho doanh nghiệp triển khai AI agent (chương trình AI có thể thực hiện tác vụ) và các danh tính không thuộc về con người. Giải pháp dự kiến kết hợp quản lý danh tính, giám sát mối đe dọa và tự động khắc phục.",
+        "Anup Kumar, giám đốc điều hành Vobis ARC, nói doanh nghiệp đang tạo AI agent nhanh hơn khả năng quản lý chúng; theo ông, mỗi agent được triển khai là một danh tính mới có quyền hạn thực tế.",
+        "Coforge sẽ góp năng lực SecureEdge2Cloud và nền tảng Nuuron cho phần tự động khắc phục; Vobis ARC góp chuyên môn bảo mật danh tính, quản trị và tư vấn. IDC dự báo đến năm 2029 sẽ có 1,15 tỷ AI agent hoạt động trên toàn cầu, gấp 40 lần mốc năm 2025.",
+        "Analytics India Magazine nhận xét các sự cố đã cho thấy lỗ hổng trong biện pháp kiểm soát hiện có: tháng 10, cơ quan an ninh mạng Ấn Độ CERT-In công bố một số tổ chức nước này bị AI agent do các công ty AI thử nghiệm nhắm tới."
+      ],
+      "same_event_coverage_ids": [
+        "721a87f64c89faf832c8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Coforge and Vobis ARC AI agent security partnership",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Coforge hợp tác Vobis ARC phát triển giải pháp quản lý danh tính và giám sát AI agent trong doanh nghiệp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/coforge-vobis-arc-partner-on-ai-agent-security"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader misses the companies' core requirement behind the offering.",
+            "fix": "Add that each AI agent needs an owner, defined access permissions and an activity record as it gains access to business applications, data and infrastructure (outlet:p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "SecureEdge2Cloud is presented as serving automated remediation. The source says only Nuuron powers that part.",
+            "fix": "Say Coforge contributes SecureEdge2Cloud and Nuuron, and that Nuuron powers the automated remediation (outlet:p008, outlet:p012)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told what the partnership covers.",
+            "fix": "Mention that it spans identity strategy, architecture, implementation and continuous threat monitoring (outlet:p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f3cd09bd3d1c3f2fc7d6262365176c5bfa56b9f92bf921bb2ab40656725006ec",
+        "scored_at": "2026-12-24T09:14:30.953229+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d77ccfde8ec2fde5e9f8",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The repository text is a promotional pitch for a prompt pack, without substantive release reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/hawerjamon/gpt-pojia",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c5ce15d1b0b9bbc001a0"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1fd6fdb1b8e499f4d532",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The repository text primarily promotes a jailbreak prompt pack and does not establish a substantive news event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/binkljinokef/claude-pojia",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a53f5ed0a3d0dcf8bdda"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "202a1afc18974dd22a15",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The repository text is sales-style copy for a jailbreak plugin, with no substantive announcement or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/bharinosha/deepseek-harness-pojia",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "602ad53066a5f4f91979"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1823c3458a0501fce267",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Repository description is promotional copy for a prompt tool; it provides no substantive release announcement or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d2cda13cbe1d87d18bdb"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "9ed420c28ed201b0a23d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Repository page pitches a tool with feature lists and self-reported results, without a substantive release announcement or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/yyexee/fanzhongli-pojia",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3b67b520cbf773859123"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "147cefa76d8ce75e4188",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Repository page is a promotional feature pitch, with no substantive release announcement or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/khang99kl/antigravity-pojia",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6ed132bce6e43ea02118"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d08f469675574b9bac63",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.38632",
+      "key_points": [
+        "The paper introduces Memor, a shared scene memory that different tasks can query.",
+        "The paper says task decoders trained on a frozen backbone rival or outperform specialized methods in several spatial tasks."
+      ],
+      "same_event_coverage_ids": [
+        "307b8aef7e31512797a0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Memor spatial intelligence model",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "9366449b47204c4ea77d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.39604",
+      "key_points": [
+        "The paper proposes editing executable 3D scene code instead of pixels or latent representations.",
+        "Its workflow uses a reconstruction agent to convert source video into a reusable 3D scene program, then an editing agent to refine it."
+      ],
+      "same_event_coverage_ids": [
+        "870a1d0cb61e152acd3d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Video editing through 3D scene programs",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "8f63e988d4ce3247bffd",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.39322",
+      "key_points": [
+        "The researchers directly intervened on attention in a lightweight PITT variant to test characteristic backtracking.",
+        "On multi-jump Burgers problems, blocking attention to characteristic keys raised L1 error 57 to 263 times more than blocking a mass-matched control.",
+        "The authors report that attention tracking on single Riemann problems was partial."
+      ],
+      "same_event_coverage_ids": [
+        "0ba23ee2323b013bdf5a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Attention in PITT operator learning",
+      "video_labels": {
+        "video_hook": "other",
         "named_people": [],
         "availability": "unknown",
         "is_leak": false
