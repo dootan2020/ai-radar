@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T19:10:09.768013+00:00",
-  "input_generated_at": "2026-12-25T18:46:35Z",
+  "generated_at": "2026-12-25T21:06:55.595190+00:00",
+  "input_generated_at": "2026-12-25T20:47:13Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -321380,10 +321380,10 @@
       "use_original_title": true,
       "source_url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
       "key_points": [
-        "Trong bài luận “AI Is an Anti-Tool”, tác giả cho rằng chatbot AI trái ngược với công cụ, rồi lần lượt xét việc rèn kỹ năng, tính ổn định, hiệu quả, khả năng phục vụ người dùng và sự tập trung. Tác giả đặt lập luận này đối diện câu đáp thường gặp rằng AI chỉ là công cụ, quan trọng là cách sử dụng.",
-        "Tác giả nói mình mệt mỏi vì nội dung AI kém chất lượng tràn trên mạng, từ phần mềm nhiều lỗi đến kết quả tìm kiếm chứa bài viết cẩu thả. Tác giả tuyên bố muốn bác bỏ quan điểm AI chỉ là công cụ bằng cách xem xét từng đặc tính cơ bản của công cụ.",
-        "Để minh họa nhận định dùng AI làm mai một kỹ năng, tác giả dẫn tin của 404 Media về một lập trình viên nói mình sửa lỗi chậm hơn trước và phải dừng việc khi hết hạn mức dùng Claude. Về hiệu quả công việc, tác giả dẫn báo cáo ActivTrak năm 2026: sau khi AI được đưa vào nơi làm việc, hoạt động email tăng 104% và tin nhắn chat tăng 145%; tác giả xem đây là bằng chứng AI không tiết kiệm thời gian.",
-        "Từ những đối chiếu đó, tác giả bài luận kết luận AI thiếu các phẩm chất đáng muốn ở một công cụ, mang những đặc tính đối nghịch và làm cuộc sống tệ hơn về mọi mặt."
+        "Tác giả bài luận gọi chatbot AI là “phản công cụ”: theo bài viết, chúng làm mai một kỹ năng, cho kết quả khó đoán và cản trở sự tập trung.",
+        "Tác giả mở đầu bằng sự mệt mỏi với phần mềm lỗi, chatbot tràn lên mạng xã hội, kết quả tìm kiếm kém chất lượng, cùng biển quảng cáo và thực đơn tạo bằng AI. Bài viết muốn bác bỏ lời đáp của người dùng rằng AI chỉ là công cụ, còn điều quan trọng là cách sử dụng.",
+        "Dẫn lời David Gerard, tác giả cho rằng đầu ra thất thường khiến chatbot dễ gây nghiện: người dùng có thể mất hàng giờ thử thêm câu lệnh, dù đôi lúc kết quả có vẻ ổn nếu không xem kỹ.",
+        "Tác giả kết luận AI là “phản công cụ” và khiến đời sống tệ hơn về mọi mặt; đó là đánh giá của người viết bài luận. Với công việc nghiêm túc, tác giả cho rằng dùng AI chậm và tốn kém hơn: nhân viên phải dò sửa nhiều lỗi trong đầu ra, giá dịch vụ tăng, còn một số công ty đánh giá nhân viên theo mức dùng AI."
       ],
       "same_event_coverage_ids": [
         "8ebedd7bcaf6a5caa20e"
@@ -321397,7 +321397,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bài luận phản bác quan điểm AI chỉ là công cụ, xét từ kỹ năng, hiệu quả đến sự tập trung",
+      "editorial_headline_vi": "Tác giả gọi chatbot AI là “phản công cụ”, dẫn kỹ năng mai một và công sửa lỗi tăng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -321412,40 +321412,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.7,
+        "value": 7.45,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 9,
-          "notable": 8,
+          "notable": 5,
           "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "Trong bài luận “AI Is an Anti-Tool”",
-            "explanation": "The supplied source paragraphs give no title for the essay. The phrase 'anti-tool' appears only in the conclusion (p038), so the quoted title is not supported by the supplied text."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
+            "question": "notable",
+            "problem": "The reader never sees the essay's only measured evidence on efficiency, so the claim that AI is slower reads as bare opinion.",
+            "fix": "Add the ActivTrak 2026 State of the Workplace finding: after AI was introduced, e-mail activity rose 104% and chat messages 145%, as cited by the author (outlet:p016)."
+          },
+          {
+            "question": "notable",
+            "problem": "Skill erosion is stated with no example behind it.",
+            "fix": "Add the developer reported by 404 Media who got slower at fixing bugs and had to stop work when their Claude tokens ran out, and the England teachers who say students are not building core skills (outlet:p008, outlet:p009)."
+          },
+          {
             "question": "what",
-            "problem": "The Vietnamese gives the essay a title, “AI Is an Anti-Tool”, that the supplied source text does not contain.",
-            "fix": "Drop the quoted title or describe the essay without naming it. The source only says AI is 'an anti-tool' in its conclusion (p038)."
+            "problem": "The 'tools work for us, not the other way around' point is missing. In it the author describes AI-first companies, token leaderboards at Amazon, Salesforce and Meta, and developers choosing a language to suit the chatbot.",
+            "fix": "Add one sentence on the author's claim that users bend their work around AI, including the token leaderboards that employees gamed (outlet:p023-p025)."
           },
           {
-            "question": "notable",
-            "problem": "The claim that AI does not save time is presented as the author's own interpretation of the ActivTrak figures. The source attributes it to the report itself.",
-            "fix": "Say that ActivTrak's 2026 State of the Workplace report shows AI does not save time and instead increases workload, with email up 104% and chat up 145% (p016)."
-          },
-          {
-            "question": "notable",
-            "problem": "The 404 Media item is narrowed to one developer. The source describes several developers forgetting how to do tasks after relying on AI, with this developer as one example.",
-            "fix": "Mention that 404 Media reported developers forgetting how to do certain tasks, then give the one developer's case (p008)."
-          },
-          {
-            "question": "notable",
-            "problem": "The determinism criterion is named, but the reader never learns the author's argument: chatbots give different outputs for the same prompt, which makes them addictive.",
-            "fix": "Add that chatbots return different results for the same prompt and that, citing David Gerard, this randomness makes them addictive, with users trying 'just one more prompt' (p013)."
+            "question": "why",
+            "problem": "Mandated use appears only as a passing detail and loses the author's reasoning: people adopted washing machines and tractors willingly, while AI has to be forced on workers.",
+            "fix": "Say that the author treats CEOs ordering staff to use AI or leave as evidence that AI does not save effort (outlet:p019-p020)."
           }
         ],
         "writer_boats": [
@@ -321453,8 +321447,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "2c4814f2c0da74f931e1b67e971d90bb6c9c27c3a553540a9099a33e81d11f6c",
-        "scored_at": "2026-12-25T19:06:41.396009+00:00"
+        "prose_sha256": "0299319b7757d3cf552768bc60b816fa18034f312872fe415307752859c425b7",
+        "scored_at": "2026-12-25T21:06:55.586332+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -321476,6 +321470,126 @@
       "key_points": [],
       "same_event_coverage_ids": [
         "107363a1314421adbbcd"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1259f653ad5863e4995a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "37e4c3772afc1e13c4dd"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic Opus 5.6 guardrail behavior",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "665579fa7487e75b4c76",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The repository excerpt pitches the gateway and its demo without establishing a dated release announcement.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/farrashaykar/AnywhereMCP",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e66c0e90a9335724448d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a6995c58c35bac430c54",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "key_points": [
+        "Pope Leo XIV used his Christmas Day message to warn about risks from artificial intelligence and the misuse of power.",
+        "He called for an awakening of conscience amid technological advances."
+      ],
+      "same_event_coverage_ids": [
+        "29afc0b9ce93f54ea4a5",
+        "b2cc20b80efacf6ffd43"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Pope Leo XIV's Christmas message on AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Pope Leo XIV"
+        ],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "039e875e65cd9b2e22fb",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Google describes how it built and used its internal AI platform; the article is a deployment case study.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "321b1cf2655822f3e5dc",
+        "bf66ffcb5652ba02551d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "76f95cf22013f56e5028",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is an open discussion asking for opinions, with no reported event or substantive analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51051232",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "064a6d8bc0cbcb1df5ba"
       ],
       "split_coverage_ids": []
     }
