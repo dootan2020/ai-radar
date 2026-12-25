@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T11:19:44.780929+00:00",
-  "input_generated_at": "2026-12-25T10:46:56Z",
+  "generated_at": "2026-12-25T13:12:57.166032+00:00",
+  "input_generated_at": "2026-12-25T12:46:34Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -319231,10 +319231,10 @@
       "use_original_title": false,
       "source_url": "https://technode.com/2026/12/25/obsbot-wants-to-turn-you-into-a-one-person-film-crew-can-it/",
       "key_points": [
-        "Remo Tech, công ty đứng sau OBSBOT, ghi nhận doanh thu 381 triệu nhân dân tệ năm 2025; Tom’s Guide chọn Tiny 3 là webcam cao cấp tốt nhất năm 2026. Trong một giờ Andy Zahn của SlashGear tự quay làm nhà cho chim ở xưởng, Tail 2 giá 1.199 USD theo được anh cả khi bị vật khác che một phần, nhưng cử chỉ tay của anh vô tình làm máy ngừng theo dõi.",
-        "Theo TechNode, người sáng tạo độc lập khó vừa di chuyển tự do trước camera vừa kiểm soát khung hình; Remo Tech đã dành nhiều năm tìm cách giao bớt thao tác quay cho camera.",
-        "Tại cuộc họp của một câu lạc bộ thuyền buồm Đức, Jan-Markus Rupprecht đặt trước ba góc quay cho Tail 2; theo TechNode, máy có thể lia qua mặt khán giả ở cỡ cực gần vì xoay nhanh hơn tốc độ thu nhỏ khung hình.",
-        "TechNode kết luận AI có thể giảm nhiều thao tác camera cho người quay một mình, nhưng làm chuyển động máy trông tự nhiên vẫn là thách thức. CEO OBSBOT Liu Bo tin rằng, nếu AI đảm nhận thêm vai trò đạo diễn khi phát trực tiếp, ê-kíp có thể cần ít người hơn và giảm chi phí."
+        "Trong một giờ tự quay làm nhà cho chim tại xưởng, Andy Zahn của SlashGear thấy OBSBOT Tail 2 giá 1.199 USD vẫn theo được anh khi có vật che một phần.",
+        "TechNode nhận xét người tự quay lâu nay phải đánh đổi giữa di chuyển tự do và kiểm soát khung hình. CEO Liu Bo cho rằng nếu AI đảm nhận thêm vai trò đạo diễn trong phát sóng trực tiếp, ê kíp có thể dùng ít người hơn và giảm chi phí.",
+        "Trong bài thử của Zahn, Tail 2 mất dấu chim ruồi ngay khi chúng bay khỏi máng ăn; dù có cảm biến 50 megapixel, ảnh tĩnh của máy chỉ khoảng 8,3 megapixel.",
+        "Tại cuộc họp câu lạc bộ thuyền buồm ở Đức, Jan-Markus Rupprecht thử dùng Tail 2 và GoPro thay cho bộ máy từng có tới ba camera; Tail 2 có lúc lia qua mặt khán giả ở cỡ rất gần trước khi mở ra toàn cảnh. TechNode kết luận AI có thể giảm nhiều thao tác cho người quay một mình, nhưng làm chuyển động camera trông tự nhiên vẫn là thách thức."
       ],
       "same_event_coverage_ids": [
         "ace8e7adea5699a8422a"
@@ -319250,7 +319250,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Qua các bài thử, OBSBOT Tail 2 theo được người tự quay nhưng chuyển sang cảnh rộng còn khó tự nhiên",
+      "editorial_headline_vi": "Qua các bài thử, camera OBSBOT theo được người tự quay nhưng còn vấp khi theo chim và chuyển cảnh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -319263,29 +319263,45 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.7,
+        "value": 8.2,
         "answers": {
-          "what": 7,
+          "what": 8,
           "why": 9,
-          "notable": 7,
-          "meaning": 9
+          "notable": 8,
+          "meaning": 8
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "Tail 2 có lúc lia qua mặt khán giả ở cỡ rất gần trước khi mở ra toàn cảnh",
+            "explanation": "p021 says the camera panned faster than it zoomed out, 'potentially' sweeping across faces in extreme close-up. It describes a risk that came from the speed mismatch. It does not report that this actually happened at the meeting."
+          }
+        ],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader learns nothing about how the $349 Tiny 3 performed. It appears only as an award winner, although the source reviews it: responsive autofocus with footage detailed enough to show freckles, voice commands inconsistent even with exaggerated pronunciation, and a comparison with Insta360's $250 Link 2 Pro.",
-            "fix": "Add a sentence on PC Gamer's finding that Tiny 3 voice commands were inconsistent (outlet:p013), and say that Stream Tech Reviews found it broadly similar to the Link 2 Pro, with better colors but less sharpness, and with both struggling in dim light (outlet:p014-p015)."
+            "question": "meaning",
+            "problem": "The sweep across faces is presented as something that happened, and its cause is dropped.",
+            "fix": "Say the camera panned faster than it zoomed out, so it could sweep across rows of faces in close-up before reaching the wide shot (p021)."
           },
           {
             "question": "notable",
-            "problem": "The Tail 2's limits are understated. The reader does not learn that it lost hummingbirds once they flew off, that its autofocus struggled with fast, erratic movement, or that its stills come out at about 8.3 MP despite the 50 MP sensor.",
-            "fix": "Add the hummingbird test (outlet:p009) and the roughly 8.3 MP still-image limit, which leaves little room for cropping (outlet:p010)."
+            "problem": "The hand-gesture problem is missing. It is the main practical limit for self-filming creators.",
+            "fix": "Add that Zahn's gestures while talking accidentally signalled the camera to stop tracking him, a problem for creators who talk with their hands (p008)."
           },
           {
-            "question": "meaning",
-            "problem": "The sailing-club example is not tied to the cost argument. The reader does not learn that Rupprecht, a DigitalEyes reviewer, had used up to three cameras and was trying to simplify to a Tail 2 plus a GoPro.",
-            "fix": "Say that Rupprecht, a DigitalEyes reviewer, replaced a setup of up to three cameras with a Tail 2 and a GoPro (outlet:p019), and present it as the source's practical test of the CEO's fewer-people claim (outlet:p018)."
+            "question": "what",
+            "problem": "The Tiny 3 webcam half of the story is missing.",
+            "fix": "Add one sentence: the $349 Tiny 3 had responsive autofocus but inconsistent voice commands (p012-p013). A comparison found it broadly similar to Insta360's $250 Link 2 Pro, with both struggling in dim light (p014-p015)."
+          },
+          {
+            "question": "why",
+            "problem": "The CEO is not tied to the company, and the story does not say who makes OBSBOT.",
+            "fix": "Write 'CEO OBSBOT Liu Bo' and say OBSBOT is the brand of the Chinese company Remo Tech (p001, p017)."
+          },
+          {
+            "question": "notable",
+            "problem": "The hummingbird test leaves out that the camera did follow the birds while they fed, and that autofocus struggled.",
+            "fix": "Add that it tracked the birds while they fed and lost them only when they flew off, and that autofocus struggled with their fast, erratic movement (p009)."
           }
         ],
         "writer_boats": [
@@ -319293,8 +319309,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b3f32c0cb5b7169f8493aeab83a2572633c4dfcc8ba7a45f5d37d81d01dddd86",
-        "scored_at": "2026-12-25T11:19:44.759131+00:00"
+        "prose_sha256": "8a62eb42a9a3cc0b762794dc7f88421eb65f5e52f13f09cce129699b7a782163",
+        "scored_at": "2026-12-25T13:12:57.155712+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -319316,10 +319332,10 @@
       "use_original_title": false,
       "source_url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/",
       "key_points": [
-        "Baidu công bố Xiaoda, trợ lý AI theo dõi và thúc đẩy công việc, tại hội nghị ở Thượng Hải; hãng nói nền tảng Dazi hiện phục vụ hơn 7.000 doanh nghiệp trong hơn 70 trường hợp sử dụng.",
-        "Theo mô tả của TechNode, Xiaoda xử lý nhiều việc cùng lúc, liên tục theo dõi thay đổi trong hoạt động doanh nghiệp và hành động dựa trên tương tác trước đó cùng bối cảnh công việc. Baidu đã mở đăng ký thử nghiệm bản dành cho máy tính.",
-        "Xiaoda có thể theo dõi nhiều công việc cùng lúc và hành động dựa trên các tương tác trước đó cùng bối cảnh doanh nghiệp; Baidu đã mở đăng ký thử nghiệm bản dành cho máy tính.",
-        "TechNode cho biết bản tích hợp Dazi và Miaoda cho phép người dùng biến công việc lặp lại thành công cụ phần mềm có thể dùng lại và đưa tác nhân AI vào ứng dụng tự tạo."
+        "Baidu công bố Xiaoda, trợ lý AI có thể tự theo dõi và tiếp tục xử lý công việc; hãng nói nền tảng AI agent Dazi hiện phục vụ hơn 7.000 doanh nghiệp trong hơn 70 trường hợp sử dụng theo ngành.",
+        "Xiaoda có thể xử lý nhiều việc cùng lúc, theo dõi hoạt động doanh nghiệp liên tục và hành động dựa trên những lần tương tác trước cùng bối cảnh công việc; Baidu đã mở đăng ký thử nghiệm bản máy tính.",
+        "Baidu nói mức sử dụng mô hình AI trên Qianfan của khách hàng bên ngoài tăng 30 lần trong năm qua, còn mức sử dụng dịch vụ môi trường thử nghiệm trên đám mây tăng hơn 130 lần.",
+        "Baidu dự kiến đào tạo hơn 10.000 kỹ sư làm việc trực tiếp với doanh nghiệp trong năm 2027 để hỗ trợ họ tích hợp AI agent, tức phần mềm có thể thực hiện tác vụ, vào hoạt động."
       ],
       "same_event_coverage_ids": [
         "9b8283e08a32755b8d1f"
@@ -319333,7 +319349,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Baidu ra mắt trợ lý Xiaoda; hãng nói nền tảng Dazi đã phục vụ hơn 7.000 doanh nghiệp",
+      "editorial_headline_vi": "Baidu công bố trợ lý Xiaoda, nói nền tảng Dazi đã phục vụ hơn 7.000 doanh nghiệp",
       "summary_sources": [
         {
           "id": "outlet",
@@ -319346,29 +319362,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.0,
+        "value": 9.05,
         "answers": {
           "what": 9,
           "why": 10,
-          "notable": 7,
-          "meaning": 5
+          "notable": 8,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader misses Baidu's plan for rolling agents out to businesses.",
-            "fix": "Add the plan to train more than 10,000 forward-deployed engineers in 2027 (p003)."
-          },
-          {
             "question": "notable",
-            "problem": "Paragraph 3 repeats paragraph 2 and leaves out the usage-growth figures.",
-            "fix": "Replace it with external Qianfan model use up 30-fold and sandbox use up more than 130-fold, as Baidu says (p003)."
+            "problem": "The combined Dazi and Miaoda product is missing.",
+            "fix": "Add that Baidu launched an integrated version of Dazi and Miaoda that lets users turn recurring tasks into reusable software tools and embed agents in custom-built apps (outlet:p002)."
           },
           {
-            "question": "meaning",
-            "problem": "Miaoda is named but not explained.",
-            "fix": "Say Miaoda is Baidu's AI app-development platform (p002)."
+            "question": "what",
+            "problem": "The reader is not told where the announcement was made.",
+            "fix": "Say Xiaoda was unveiled at Baidu's AI agent conference in Shanghai (outlet:p001)."
           }
         ],
         "writer_boats": [
@@ -319376,8 +319387,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7e466755857e301a7f49affd0f9b41d102be320881460846a049c6d5a4516865",
-        "scored_at": "2026-12-25T09:09:41.970598+00:00"
+        "prose_sha256": "eacf93f54e499713ac7e3556d9b685807961f9cc2da48090e1382cfb1c4b76c1",
+        "scored_at": "2026-12-25T13:11:18.287169+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -320200,10 +320211,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.41084",
       "key_points": [
-        "Nhóm nghiên cứu giới thiệu World2Code và báo cáo kết quả định tính trên nhiều cảnh: hệ thống chuyển video một góc nhìn thành thế giới 3D có thể tương tác.",
-        "Theo nhóm, mô hình tạo thế giới bằng video khó giữ trạng thái nhất quán và quan hệ nhân quả, còn cách dùng mã thực thi thường tốn công mô tả chi tiết hình học cho chuyển động phức tạp. World2Code kết hợp video tạo cảnh và sự kiện với mã thực thi để lưu trạng thái cùng quy tắc tương tác.",
-        "Từ video có sẵn hoặc được tạo ra, hệ thống khôi phục một thế giới có thuộc tính vật lý, quy tắc tương tác và cách hoạt động của tác nhân tự động có thể chỉnh sửa.",
-        "Theo nhóm nghiên cứu, kết quả định tính trên nhiều cảnh cho thấy thế giới 3D tạo từ video một góc nhìn có thể được khám phá và thay đổi để quan sát tác động, trong phạm vi các cảnh họ đã thử."
+        "Nhóm nghiên cứu giới thiệu World2Code; kết quả định tính trên nhiều cảnh cho thấy hệ thống chuyển video từ một góc nhìn thành thế giới 3D tương tác.",
+        "Theo nhóm nghiên cứu, mô hình tạo thế giới bằng video khó duy trì trạng thái và quan hệ nhân quả nhất quán. Họ cho rằng mô hình thế giới dựa vào mã thực thi cần mô tả hình học chi tiết cho chuyển động phức tạp và thường chỉ dùng mô hình video để dựng hình.",
+        "World2Code khôi phục một thế giới có thể chỉnh sửa từ video bằng cách dựng lại hình học, suy luận về nội dung cảnh và kiểm chứng theo vật lý. Nhóm dùng đại diện sự kiện sơ lược để mô hình video tạo chuyển động, tương tác và hiệu ứng phụ mà không phải mô tả mọi chi tiết; vòng phản hồi tiếp tục chuyển nội dung được tạo thành trạng thái có thể điều khiển bằng mã.",
+        "Theo nhóm nghiên cứu, kết quả định tính trên nhiều cảnh cho thấy thế giới 3D tạo từ video một góc nhìn cho phép khám phá, can thiệp để quan sát tác động và tạo diễn biến phong phú."
       ],
       "same_event_coverage_ids": [
         "462ec635a87711d717b8"
@@ -320217,7 +320228,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "World2Code cho thấy trong thử nghiệm định tính cách biến video một góc nhìn thành thế giới 3D tương tác",
+      "editorial_headline_vi": "World2Code biến video một góc nhìn thành thế giới 3D tương tác trong thử nghiệm định tính nhiều cảnh",
       "summary_sources": [
         {
           "id": "outlet",
@@ -320230,29 +320241,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 8.8,
         "answers": {
-          "what": 9,
-          "why": 9,
-          "notable": 7,
-          "meaning": 8
+          "what": 10,
+          "why": 7,
+          "notable": 8,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader is not told how the executable world is recovered, nor about the two mechanisms the abstract highlights: coarse-grained event proxies that let the video model synthesize complex motion, interactions and secondary effects without modeling every detail, and the RSI-inspired feedback loop between video generation and inverse world modeling.",
-            "fix": "Add that the world is recovered through geometric reconstruction, semantic reasoning and physics-based verification, and briefly describe the event proxies and the feedback loop that progressively turns generated content into controllable world state (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The closing paragraph mentions exploration and causal intervention but drops 'rich dynamic generation', the third capability the source claims.",
-            "fix": "Mention that the qualitative results also show rich dynamic generation (outlet:p004)."
-          },
-          {
             "question": "why",
-            "problem": "The criticism of Code World Models leaves out that their reliance on detailed proxies often reduces video models to passive renderers, which is the source's motivation for giving video a generative role.",
-            "fix": "Add that in existing code world models the video model often becomes only a passive renderer (outlet:p004)."
+            "problem": "The reader does not get the core idea of how the work is divided.",
+            "fix": "State that video models handle world creation and dynamic events, while executable code keeps state persistent and governs cause and effect (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "What the recovered world contains is reduced to 'editable'.",
+            "fix": "Say it is an executable world with editable physical properties, interaction rules and autonomous agent policies (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -320260,8 +320266,234 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "eb5d9ca8679ce2f7356af5472fab1486208729a38fd9696624a1f6e6a74b8b66",
-        "scored_at": "2026-12-25T11:06:19.955488+00:00"
+        "prose_sha256": "188e8457ae663591c7ddb5f694689e41baf174462b0bb22337751073e7555455",
+        "scored_at": "2026-12-25T13:11:18.287222+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a1be8cfbe9fa6c0dc4c2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+      "key_points": [
+        "Theo SCMP, ngày càng nhiều nhà cung cấp dữ liệu AI của Mỹ rút khỏi Trung Quốc trong bối cảnh áp lực chính trị gia tăng.",
+        "Nhà sáng lập Noah Loal nói SourceX quyết định ngừng mọi trao đổi và hoạt động kinh doanh với các công ty Trung Quốc do môi trường pháp lý.",
+        "SourceX cho biết đã dừng giao dịch với doanh nghiệp Trung Quốc; công ty từng đàm phán với các đối tác tại đây và đã thông báo rằng những cuộc trao đổi đó kết thúc.",
+        "SCMP nhận xét xu hướng rút lui này cho thấy cạnh tranh công nghệ Mỹ - Trung đang lan từ chip tiên tiến sang cả nguồn chuyên môn con người cần để huấn luyện mô hình AI."
+      ],
+      "same_event_coverage_ids": [
+        "4fcb989ad5164d1a3fa8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "US AI data suppliers exiting China",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Noah Loal"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SourceX ngừng kinh doanh với công ty Trung Quốc giữa làn sóng nhà cung cấp dữ liệu AI Mỹ rút lui",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.3,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn that Washington is stepping up scrutiny of the industry over potential national security concerns. That is the context behind the 'political pressure'.",
+            "fix": "Add that the retreat comes as Washington steps up scrutiny of the AI data industry over potential national security concerns (p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5e7122aee227bde47dd9a86e0a31497412fd77834212b98191136d685ee7a276",
+        "scored_at": "2026-12-25T13:04:39.864956+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ffe6db58d84e6bd30132",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The excerpt focuses on Nvidia leadership and the founder myth; it does not establish AI as the article's main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "bcd1ed2df105f7e411ae"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "162fb660a9686de1649c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The Show HN card and landing page pitch a game creation product without a substantive release announcement or independent reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://pixelart.studio/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3706f36215944a4f1a93"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ab31e03bd1d23021b73e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The article teaches a plugin building process; Claude Code is only a supporting tool.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8be15b1627443725bf87"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4df89381a7fbbcc97364",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026",
+      "key_points": [
+        "Trong bài tổng kết các bước tiến AI năm 2026, Analytics India Magazine dẫn thông báo của OpenAI rằng một hệ thống AI nội bộ đã giải bài toán Navier–Stokes; Viện Toán học Clay vẫn chưa chính thức xác nhận bài toán được giải. Bài viết ghi nhận AI tham gia giải các vấn đề toán học và hỗ trợ nghiên cứu sinh học.",
+        "Tác giả bài viết trên Analytics India Magazine cho rằng AI đưa ra kết quả sai từng là trở ngại lớn khi ứng dụng vào lĩnh vực đòi hỏi độ tin cậy cao; cách phối hợp nhiều tác nhân AI và ngôn ngữ Lean, dùng để kiểm tra từng bước chứng minh, đã thay đổi tình hình.",
+        "OpenAI thông báo hệ thống nội bộ đã đưa ra chứng minh cho bài toán Navier–Stokes: chất lỏng không nén được trong không gian ba chiều có thể xuất hiện điểm kỳ dị dù ban đầu đứng yên và chịu một lực ngoài trơn. Theo Analytics India Magazine, chứng minh này được viết bằng Lean, ngôn ngữ dùng để kiểm tra chứng minh toán học.",
+        "Analytics India Magazine nhận định nghiên cứu AlphaGenome có thể giúp giới khoa học tìm biến thể gene liên quan đến bệnh và khảo sát mục tiêu phát triển thuốc. Riêng kết quả Navier–Stokes vẫn có giới hạn quan trọng: Viện Toán học Clay chưa chính thức xác nhận bài toán đã được giải."
+      ],
+      "same_event_coverage_ids": [
+        "9b44efde6b1a6f65a629"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI breakthroughs in 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tổng kết AI 2026: OpenAI tuyên bố giải bài toán Navier–Stokes, nhưng viện Clay chưa xác nhận",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.05,
+        "answers": {
+          "what": 6,
+          "why": 9,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader comes away thinking the article is mainly about Navier-Stokes. It is actually a top-10 roundup of AI breakthroughs across math, cryptography, security, robotics, weather and biology.",
+            "fix": "Frame the piece as a 10-item roundup and briefly name the other headline items: the Erdős unit distance disproof (p011-p014), the Riemann Hypothesis claim with Claude (p021-p022), the RSA weaknesses (p024-p026), Claude Mythos (p028-p029), WeatherNext 3 (p035-p036) and GPT-6.2 protein design (p042-p043)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told why Navier-Stokes matters: that it is a Millennium Prize Problem with a $1 million prize, unresolved for nearly 90 years.",
+            "fix": "Add that it is one of the Clay Institute's seven Millennium Prize Problems carrying $1 million, unresolved for nearly 90 years, announced by OpenAI in September (p016-p017)."
+          },
+          {
+            "question": "meaning",
+            "problem": "AlphaGenome appears with no introduction, so the reader does not know what it is or what it does.",
+            "fix": "Explain that Google DeepMind's AlphaGenome Atlas maps the predicted effects of all nine billion possible single-letter changes across the human genome (p038-p039) before giving its potential uses (p040)."
+          },
+          {
+            "question": "what",
+            "problem": "The Erdős result, which the source calls one of the year's most striking developments, is missing. It was achieved by a general-purpose model not specifically trained on the problem.",
+            "fix": "Add that in May an OpenAI reasoning model disproved the 1946 Erdős unit distance conjecture, finding configurations that beat the square-grid lower bound by a polynomial margin, without being specifically trained for it (p011-p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5e13a9a54d6a79d348df293711ae6d27d76fd56803aab227a3b5d70c78fe6564",
+        "scored_at": "2026-12-25T13:04:39.865010+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
