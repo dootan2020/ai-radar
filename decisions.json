@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T13:12:57.166032+00:00",
-  "input_generated_at": "2026-12-25T12:46:34Z",
+  "generated_at": "2026-12-25T15:10:23.402094+00:00",
+  "input_generated_at": "2026-12-25T14:46:33Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -319859,10 +319859,10 @@
       "use_original_title": false,
       "source_url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
       "key_points": [
-        "Wu Yonghui, cựu lãnh đạo mảng AI của ByteDance, đã rời công ty và hiện ở Mỹ, theo một người am hiểu sự việc nói với SCMP.",
+        "Theo một người am hiểu sự việc nói với SCMP, Wu Yonghui, cựu lãnh đạo AI của ByteDance, đã rời công ty và hiện ở Mỹ.",
         "Một nguồn tin khác nói Wu đã mất phần lớn quyền quyết định trước đợt thay đổi lãnh đạo của ByteDance hồi đầu tháng.",
-        "Một nguồn tin khác nói Wu đã mất phần lớn quyền quyết định trước đợt thay đổi lãnh đạo hồi đầu tháng; một người am hiểu hoạt động AI của ByteDance nói công ty đang chật vật bắt kịp các mô hình ngôn ngữ lớn tiên tiến nhất.",
-        "Theo người này, ban lãnh đạo dường như ngày càng không hài lòng với tiến độ phát triển các mô hình nền tảng của ByteDance."
+        "SCMP cho biết Wu rời đi chỉ vài tuần sau khi CEO Liang Rubo tiếp quản bộ phận AI, giữa lúc ByteDance tiến triển chậm với các mô hình ngôn ngữ lớn của mình.",
+        "Một người am hiểu hoạt động AI của ByteDance nhận định ban lãnh đạo dường như ngày càng không hài lòng với tiến độ phát triển mô hình nền tảng, khi công ty chật vật bắt kịp những mô hình ngôn ngữ lớn tiên tiến nhất."
       ],
       "same_event_coverage_ids": [
         "b64a96b4d75d3239d1aa"
@@ -319879,7 +319879,7 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nguồn tin nói cựu lãnh đạo AI Wu Yonghui đã rời ByteDance và hiện ở Mỹ",
+      "editorial_headline_vi": "Nguồn tin SCMP: Wu Yonghui rời ByteDance vài tuần sau khi CEO Liang Rubo tiếp quản mảng AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -319892,33 +319892,22 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 10.0,
         "answers": {
           "what": 10,
-          "why": 9,
-          "notable": 5,
-          "meaning": 9
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
         },
         "hard_errors": [],
-        "findings": [
-          {
-            "question": "notable",
-            "problem": "The reader never learns that CEO Liang Rubo took control of the AI division weeks before Wu left. That is the key context.",
-            "fix": "Add that Wu left just weeks after CEO Liang Rubo took control of ByteDance's AI division amid slow progress on its own LLMs (p002)."
-          },
-          {
-            "question": "why",
-            "problem": "Paragraph 3 repeats paragraph 2 word for word about Wu losing his decision-making authority. The space is wasted.",
-            "fix": "Delete the repeated clause from paragraph 3 and keep only the third source's point about the struggle to catch up with leading LLMs (p004, p005)."
-          }
-        ],
+        "findings": [],
         "writer_boats": [
           "codex"
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "59afe9c725b05033f864fd47357f190aec6005809083345455262ff216813ce2",
-        "scored_at": "2026-12-25T11:06:19.955313+00:00"
+        "prose_sha256": "02dfee9109f084c49a6130a8015ebef7fc06996e04e63a85f9d06765b3925ba4",
+        "scored_at": "2026-12-25T15:08:58.095095+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -320425,10 +320414,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026",
       "key_points": [
-        "Trong bài tổng kết các bước tiến AI năm 2026, Analytics India Magazine dẫn thông báo của OpenAI rằng một hệ thống AI nội bộ đã giải bài toán Navier–Stokes; Viện Toán học Clay vẫn chưa chính thức xác nhận bài toán được giải. Bài viết ghi nhận AI tham gia giải các vấn đề toán học và hỗ trợ nghiên cứu sinh học.",
-        "Tác giả bài viết trên Analytics India Magazine cho rằng AI đưa ra kết quả sai từng là trở ngại lớn khi ứng dụng vào lĩnh vực đòi hỏi độ tin cậy cao; cách phối hợp nhiều tác nhân AI và ngôn ngữ Lean, dùng để kiểm tra từng bước chứng minh, đã thay đổi tình hình.",
-        "OpenAI thông báo hệ thống nội bộ đã đưa ra chứng minh cho bài toán Navier–Stokes: chất lỏng không nén được trong không gian ba chiều có thể xuất hiện điểm kỳ dị dù ban đầu đứng yên và chịu một lực ngoài trơn. Theo Analytics India Magazine, chứng minh này được viết bằng Lean, ngôn ngữ dùng để kiểm tra chứng minh toán học.",
-        "Analytics India Magazine nhận định nghiên cứu AlphaGenome có thể giúp giới khoa học tìm biến thể gene liên quan đến bệnh và khảo sát mục tiêu phát triển thuốc. Riêng kết quả Navier–Stokes vẫn có giới hạn quan trọng: Viện Toán học Clay chưa chính thức xác nhận bài toán đã được giải."
+        "Trong bài điểm lại 10 bước tiến AI năm 2026, Analytics India Magazine nêu việc một mô hình OpenAI bác bỏ giả thuyết Erdős về khoảng cách đơn vị có từ năm 1946, dù không được huấn luyện riêng cho bài toán. OpenAI cũng thông báo hệ thống nội bộ giải bài toán Navier–Stokes, nhưng Viện Toán học Clay chưa chính thức công nhận kết quả.",
+        "Tác giả bài viết trên Analytics India Magazine cho rằng kết quả sai từng là trở ngại lớn khi dùng AI trong lĩnh vực đòi hỏi độ tin cậy cao; cách phối hợp nhiều tác nhân AI và ngôn ngữ Lean, dùng để kiểm tra từng bước chứng minh, đã thay đổi tình hình.",
+        "Mô hình OpenAI bác bỏ giả thuyết Erdős về khoảng cách đơn vị: theo Analytics India Magazine, mô hình tìm ra vô hạn cách sắp xếp điểm, cải thiện cận dưới đã biết của bài toán. Ở lĩnh vực dự báo thời tiết, Google DeepMind giới thiệu WeatherNext 3; theo Google, độ chính xác của dự báo mưa trước ít nhất một ngày tăng tới 50%.",
+        "Theo Analytics India Magazine, AlphaGenome Atlas của Google DeepMind lập bản đồ tác động dự đoán của chín tỷ thay đổi một ký tự DNA có thể có trong bộ gen người; nghiên cứu này có thể giúp tìm biến thể gene liên quan bệnh và khảo sát mục tiêu thuốc. Riêng kết quả Navier–Stokes vẫn chưa được Viện Toán học Clay chính thức công nhận."
       ],
       "same_event_coverage_ids": [
         "9b44efde6b1a6f65a629"
@@ -320442,7 +320431,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tổng kết AI 2026: OpenAI tuyên bố giải bài toán Navier–Stokes, nhưng viện Clay chưa xác nhận",
+      "editorial_headline_vi": "AI năm 2026: OpenAI bác bỏ giả thuyết Erdős, còn kết quả Navier–Stokes chưa được Viện Clay công nhận",
       "summary_sources": [
         {
           "id": "outlet",
@@ -320457,34 +320446,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.05,
+        "value": 7.1,
         "answers": {
-          "what": 6,
+          "what": 7,
           "why": 9,
-          "notable": 7,
+          "notable": 6,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader comes away thinking the article is mainly about Navier-Stokes. It is actually a top-10 roundup of AI breakthroughs across math, cryptography, security, robotics, weather and biology.",
-            "fix": "Frame the piece as a 10-item roundup and briefly name the other headline items: the Erdős unit distance disproof (p011-p014), the Riemann Hypothesis claim with Claude (p021-p022), the RSA weaknesses (p024-p026), Claude Mythos (p028-p029), WeatherNext 3 (p035-p036) and GPT-6.2 protein design (p042-p043)."
+            "question": "notable",
+            "problem": "Readers learn that OpenAI claimed to solve Navier–Stokes but not what the proof showed. The Clay caveat is repeated instead.",
+            "fix": "State that the proof shows a 3D incompressible fluid starting at rest under a smooth force can develop a singularity, and that it was formalised in Lean (outlet:p018). Remove the duplicate Clay sentence in the last paragraph."
           },
           {
-            "question": "notable",
-            "problem": "The reader is not told why Navier-Stokes matters: that it is a Millennium Prize Problem with a $1 million prize, unresolved for nearly 90 years.",
-            "fix": "Add that it is one of the Clay Institute's seven Millennium Prize Problems carrying $1 million, unresolved for nearly 90 years, announced by OpenAI in September (p016-p017)."
+            "question": "what",
+            "problem": "Major roundup items are missing, notably the Riemann Hypothesis proof claimed by Anthropic mathematician Levent Alpöge with Claude.",
+            "fix": "Briefly add the Riemann claim with its ~17 million lines of Lean (outlet:p021-p022) and the OpenAI/Anthropic cryptography findings (outlet:p024-p026)."
+          },
+          {
+            "question": "what",
+            "problem": "The Erdős result is said to improve the lower bound but loses its size and the prior belief it overturned.",
+            "fix": "Say it was a polynomial improvement over the previously known lower bound, overturning the long-held view that square grids were optimal (outlet:p013)."
           },
           {
             "question": "meaning",
-            "problem": "AlphaGenome appears with no introduction, so the reader does not know what it is or what it does.",
-            "fix": "Explain that Google DeepMind's AlphaGenome Atlas maps the predicted effects of all nine billion possible single-letter changes across the human genome (p038-p039) before giving its potential uses (p040)."
-          },
-          {
-            "question": "what",
-            "problem": "The Erdős result, which the source calls one of the year's most striking developments, is missing. It was achieved by a general-purpose model not specifically trained on the problem.",
-            "fix": "Add that in May an OpenAI reasoning model disproved the 1946 Erdős unit distance conjecture, finding configurations that beat the square-grid lower bound by a polynomial margin, without being specifically trained for it (p011-p014)."
+            "problem": "The roundup's overall conclusion is absent.",
+            "fix": "Add that the source sees these results as showing AI's potential to transform math and biological research (outlet:p006-p007)."
           }
         ],
         "writer_boats": [
@@ -320492,11 +320481,81 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "5e13a9a54d6a79d348df293711ae6d27d76fd56803aab227a3b5d70c78fe6564",
-        "scored_at": "2026-12-25T13:04:39.865010+00:00"
+        "prose_sha256": "7d4851dead7412b12de57568ae941332e351c6bacdaa5e0e18c1378075d43bfd",
+        "scored_at": "2026-12-25T15:08:58.095026+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "59dfe4b3e1da1147c786",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The post presents a Swift app framework; Claude Code is only mentioned as a development tool.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/cl3m/swift-native",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "220d2ea83d640d82ea35"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "936cc187fcacc9a236f4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c0385c08af95197e020b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Perplexity sessions",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "f128092988f09ffd0bb8",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported criminal charges concern a cloud-computing firm and an executive scandal; AI is not the story's main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "43590e989da0394880ea"
+      ],
+      "split_coverage_ids": [
+        "c6bfbde46be7f8d219e8"
       ]
     }
   ]
