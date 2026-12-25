@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T15:10:23.402094+00:00",
-  "input_generated_at": "2026-12-25T14:46:33Z",
+  "generated_at": "2026-12-25T17:10:04.881747+00:00",
+  "input_generated_at": "2026-12-25T16:46:49Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -320556,6 +320556,684 @@
       ],
       "split_coverage_ids": [
         "c6bfbde46be7f8d219e8"
+      ]
+    },
+    {
+      "id": "ac8e59e191cb5d5333fd",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027/",
+      "key_points": [
+        "Geely thông báo sẽ giới thiệu hệ thống sạc xe điện bằng robot và Super EVA, nền tảng trợ lý AI cho ô tô, tại CES 2027 ở Las Vegas.",
+        "Gian trưng bày còn có hệ thống truyền động điện thông minh, công nghệ pin Golden Brick và xe từ hai thương hiệu Zeekr, Galaxy.",
+        "Gian trưng bày có công nghệ pin Golden Brick và xe của Zeekr, Galaxy, gồm hai mẫu SUV Zeekr 9X, 8X, xe điện Zeekr 009 và Galaxy Battleship 700.",
+        "Theo TechNode, triển lãm tháng 1 sẽ là lần thứ tư liên tiếp Geely dự CES, với phần trưng bày ngày càng tập trung vào công nghệ từ nhiều thương hiệu ô tô của hãng."
+      ],
+      "same_event_coverage_ids": [
+        "0a3558b284dc7562adf9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Geely's CES 2027 technology showcase",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Geely sẽ mang hệ thống sạc bằng robot và nền tảng AI Super EVA tới CES 2027",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.25,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Paragraphs 2 and 3 repeat the booth contents (Golden Brick, Zeekr, Galaxy), which wastes room.",
+            "fix": "Merge them into one paragraph: drive systems, Golden Brick batteries, then the model list (outlet:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Zeekr 009 appears as just 'xe điện', and the premium Zeekr / mass-market Galaxy positioning is lost.",
+            "fix": "Call the Zeekr 009 an electric MPV and describe Zeekr as premium and Galaxy as mass-market (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn which technologies Geely's CES displays focus on.",
+            "fix": "Add the examples: powertrains, batteries and in-car AI (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "65d32651355852adcd38ec917ecdfcf20e76f787397a67f9491094e751c598cf",
+        "scored_at": "2026-12-25T17:07:05.598965+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "52810b26a31c84daa5a0",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://technode.com/2026/12/26/ai-recorder-maker-plaud-denies-china-exit-amid-reports-of-sweeping-layoffs/",
+      "key_points": [
+        "Plaud xác nhận đã điều chỉnh hoạt động tại Trung Quốc đại lục, nhưng phủ nhận thông tin hãng rút hoàn toàn khỏi thị trường này sau 15 tháng gia nhập.",
+        "Raymond Sun, phụ trách bán hàng toàn cầu và tiếp thị tăng trưởng của Plaud, nói việc điều chỉnh nhằm phân bổ lại nguồn lực và hỗ trợ tăng trưởng dài hạn.",
+        "Leiphone đưa tin hơn 40 nhân viên phụ trách mảng Trung Quốc được gọi họp ngắn và được báo rằng Plaud sẽ bỏ thị trường; theo bài báo này, nhân viên tại Trung Quốc hỗ trợ hoạt động quốc tế không bị ảnh hưởng.",
+        "Thông tin Leiphone đưa ra về việc rời thị trường khác với khẳng định của Plaud rằng các cửa hàng chính thức tại Trung Quốc đại lục vẫn mở và dịch vụ khách hàng tiếp tục bình thường."
+      ],
+      "same_event_coverage_ids": [
+        "ca2f291bed2df0a9d3e5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Plaud's mainland China restructuring",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [
+          "Raymond Sun"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Plaud xác nhận điều chỉnh hoạt động ở Trung Quốc, phủ nhận tin rút khỏi thị trường",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/26/ai-recorder-maker-plaud-denies-china-exit-amid-reports-of-sweeping-layoffs/"
+        }
+      ],
+      "summary_limitations": [
+        "source_conflict"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.9,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that Leiphone described a major restructuring across the algorithm, product, sales and logistics teams.",
+            "fix": "Add the restructuring and the teams affected (outlet:p002)."
+          },
+          {
+            "question": "what",
+            "problem": "Plaud is never identified, so the reader does not know what kind of company it is.",
+            "fix": "Describe Plaud as a maker of AI recording devices (outlet:p001)."
+          },
+          {
+            "question": "why",
+            "problem": "Raymond Sun's role as a Plaud partner is dropped.",
+            "fix": "Call him a partner at Plaud and head of global sales and growth marketing (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "994f47bd45aab407df35b471cc89d7997c13a451dd5ffbe5956241327feecc04",
+        "scored_at": "2026-12-25T17:07:05.599073+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "66b1bf8233e04aa06e88",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/",
+      "key_points": [
+        "Alibaba phát hành HappyShrimp 2.0, mô hình AI tạo nhạc có thể làm bài hát dài tới 10 phút và tái tạo đặc điểm giọng hát như cách hát, phát âm và giọng địa phương.",
+        "Người dùng có thể tải tối đa ba bản thu tham chiếu và chọn giai điệu, giọng hát, nhịp hoặc nhạc cụ từ từng bản cho sáng tác mới.",
+        "Với bài hát song ca, người dùng có thể viết chỉ dẫn bằng ngôn ngữ thường để phân phần hát từng đoạn, điệp khúc và bè hòa âm cho hai giọng khác nhau.",
+        "Theo TechNode, khả năng chỉnh riêng từng đoạn cho phép người dùng sửa lời hoặc đổi đặc điểm giọng hát mà không phải tạo lại toàn bộ bài."
+      ],
+      "same_event_coverage_ids": [
+        "297601e7ed3172c3e293"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Alibaba HappyShrimp 2.0",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Alibaba ra HappyShrimp 2.0, công bố khả năng tạo bài hát dài tới 10 phút và chỉnh từng đoạn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a0faab73654bda489557e021628ce06735ea26faf9dd5c92013c4eb5f749eb84",
+        "scored_at": "2026-12-25T17:07:05.599122+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "eb50caf3c6f83c17a619",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/",
+      "key_points": [
+        "DeepSeek bổ sung tìm kiếm ảnh vào Search API, cho phép nhà phát triển xây ứng dụng tìm ảnh bằng mô tả chữ, ảnh tham chiếu hoặc một vùng được chọn trong ảnh.",
+        "Dịch vụ chạy trên công cụ tìm kiếm riêng của DeepSeek; người dùng có thể ghép ảnh với chỉ dẫn bằng chữ để lọc kết quả.",
+        "Mỗi truy vấn có thể trả về tối đa 50 kết quả gồm ảnh và văn bản, với giá bằng truy vấn tìm kiếm văn bản thông thường.",
+        "Theo TechNode, tính năng này mở rộng Search và Fetch API sang tìm kiếm thông tin hình ảnh, chẳng hạn nhận diện sản phẩm hoặc tìm vật thể trông tương tự. DeepSeek ra mắt hai API đó vào tháng 10, cung cấp cho tác nhân AI (chương trình tự thực hiện tác vụ) kết quả tìm kiếm web theo thời gian thực và nội dung trang."
+      ],
+      "same_event_coverage_ids": [
+        "21bd9229e6cc062a74be"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek Search API image search",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DeepSeek mở tìm kiếm ảnh qua Search API, giá truy vấn ngang tìm kiếm văn bản",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0ae5fb573c08d405bc0ba752b53fc8adeb0d4b21c85783de1b83fa9d087e5e48",
+        "scored_at": "2026-12-25T17:09:47.393319+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7f368674fb07eba2b256",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is standing project documentation with no substantive release or reported event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://docs.inference.coop/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "37711c3b662cacfb9110",
+        "5bf06343c5d8d723864b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6808078777b577340b48",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The post showcases a Christmas animation; its mention of Claude does not make it substantive AI news.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c1ca41b89b5308af8406"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4b71c1cea26a96202c22",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/",
+      "key_points": [
+        "The requests covered 3,885 addresses on the NewsCompass site.",
+        "The report says Facebook's robots.txt tells AI crawlers, including Meta's, to stay away."
+      ],
+      "same_event_coverage_ids": [
+        "8371f1e33ccf61d791a8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Meta AI crawler activity on NewsCompass",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "977dd5f6b313084e6740",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The Ask HN post poses a speculative question without reporting evidence of the alleged practice.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51050528",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7c6fb245ad8cee625455"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "414d06010e291d0430e7",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "key_points": [
+        "Trong bài viết bổ sung không chính thức cho Grug Brained Developer, tác giả cho rằng LLM, mô hình ngôn ngữ lớn, hữu ích nhất khi người lập trình đã biết mình cần gì nhưng muốn tiết kiệm công hoặc quên cú pháp. Tác giả nêu việc nhắc lại cú pháp và viết các bài kiểm tra lặp lại với thay đổi nhỏ là những trường hợp có ích.",
+        "Theo tác giả, mã do LLM tạo có thể trông đúng nhưng sai ở chi tiết; việc sửa đòi hỏi người lập trình hiểu mã ấy, tìm lỗi rồi mới khắc phục.",
+        "Tác giả kể từng thấy LLM viết mã xác thực nhưng bỏ sót trường hợp token hết hạn khi yêu cầu đang được xử lý. Một trường hợp khác là thành phần giao diện trông ổn cho đến khi người dùng mở trên điện thoại.",
+        "Vì vậy, tác giả khuyên dùng LLM cho từng việc nhỏ và đọc từng dòng mã nó viết, đồng thời kiểm tra từng hàm. Đây là lời khuyên từ kinh nghiệm của tác giả: theo bài viết, công cụ kém phù hợp khi người dùng chưa hiểu vấn đề và trông chờ nó tự tìm lời giải."
+      ],
+      "same_event_coverage_ids": [
+        "50176054fc9490696a5e",
+        "77316fb5a25eec7922dd"
+      ],
+      "split_coverage_ids": [],
+      "subject": "LLM-assisted software development",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả Grug Brained AI-Developer cho rằng LLM giúp việc lập trình nhỏ, nhưng mã tạo ra cần kiểm tra",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.2,
+        "answers": {
+          "what": 7,
+          "why": 6,
+          "notable": 5,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "name",
+            "summary_text": "Tác giả Grug Brained AI-Developer",
+            "explanation": "The source does not name the author or the piece 'Grug Brained AI-Developer'. It describes an unofficial appendix to the Grug Brained Developer guide, written by 'a fellow grug' (outlet:p001)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader misses the author's central '70% problem': fixing the last 30% of LLM code takes longer than writing the whole thing from scratch.",
+            "fix": "Add that LLMs get you 70% of the way fast, but the last 30% takes more time than writing it all yourself (outlet:p025-p027, p034)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader misses the core warning that LLMs let developers generate far more bad code, which adds complexity: 10,000 lines in a day versus 100 lines in a week.",
+            "fix": "Mention the volume/complexity point (outlet:p011-p013)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader misses the security risk and its stated cause: LLMs learn from bad internet code and suggest SQL injection holes and hardcoded API keys.",
+            "fix": "Add the security examples and their stated cause (outlet:p039-p044)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn which areas the author says LLMs should not be used for.",
+            "fix": "List them: security-critical code, architecture, money, personal data, anything you cannot verify (outlet:p134-p141)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline attributes the piece to a title the source does not give.",
+            "fix": "Call it an unofficial appendix to the Grug Brained Developer guide (outlet:p001)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "37672018f2cd602c0c3c4b4cbfc12282ca85396cfec9d952817a5dae5f70698a",
+        "scored_at": "2026-12-25T17:07:05.599242+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "bcfdf35e8c7c752f7b6d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a casual discussion prompt without substantive reporting or a developed analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51049713",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ac9f283334df8b5df451"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0871f44c61ca3bc1c22a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
+      "key_points": [
+        "Cựu lãnh đạo bộ phận AI của ByteDance, Wu Yonghui, đã rời công ty và hiện ở Mỹ, theo một người am hiểu sự việc nói với South China Morning Post.",
+        "Theo một nguồn tin khác, trước đợt thay đổi lãnh đạo của ByteDance trong tháng này, ông Wu đã mất phần lớn quyền quyết định; việc ông rời công ty diễn ra sau đó.",
+        "Sự ra đi diễn ra giữa lúc một người thứ ba am hiểu hoạt động AI của ByteDance nhận thấy ban lãnh đạo ngày càng không hài lòng với tiến độ phát triển mô hình nền tảng, khi công ty gặp khó trong việc bắt kịp các mô hình ngôn ngữ lớn tiên tiến nhất."
+      ],
+      "same_event_coverage_ids": [
+        "9b37fa1a71377d34f6ef",
+        "b64a96b4d75d3239d1aa"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Wu Yonghui's departure from ByteDance",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Wu Yonghui",
+          "Liang Rubo"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nguồn tin SCMP: cựu lãnh đạo AI Wu Yonghui đã rời ByteDance và hiện ở Mỹ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source"
+        }
+      ],
+      "summary_limitations": [
+        "source_conflict"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.15,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn that CEO Liang Rubo had taken control of the AI division weeks before Wu left.",
+            "fix": "Add that Wu left weeks after CEO Liang Rubo took over the AI division amid slow LLM progress (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2e5b455f1c6dd278db46ff98de9f687fb3947a8f48c979474e4da3fa1b681973",
+        "scored_at": "2026-12-25T17:07:05.599287+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a82ca12f348045286351",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+      "key_points": [
+        "Tencent đã tái cơ cấu nhóm AI Hunyuan, theo một người am hiểu sự việc nói với South China Morning Post.",
+        "Một người am hiểu sự việc nói với South China Morning Post rằng Tencent tái cơ cấu nhóm Hunyuan để cạnh tranh tốt hơn trong cuộc đua AI ở Trung Quốc và trên thế giới. Người am hiểu sự việc cho biết đợt tái cơ cấu đã thay đổi vai trò của một số nhân viên Hunyuan.",
+        "Người am hiểu sự việc nói Tencent không sa thải hàng loạt nhân viên Hunyuan, trong lúc mạng xã hội Trung Quốc xuất hiện tin đồn về việc cắt giảm nhân sự của nhóm."
+      ],
+      "same_event_coverage_ids": [
+        "8949cc8800f8d1d6e9af"
+      ],
+      "split_coverage_ids": [
+        "b490fc1b370eaa83991d"
+      ],
+      "subject": "Tencent Hunyuan AI team restructuring",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nguồn tin SCMP: Tencent tái cơ cấu nhóm AI Hunyuan, không sa thải hàng loạt",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn the scale of the rumour being denied.",
+            "fix": "State that the rumours said 40% of the Hunyuan team had been laid off (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "efc880b6c11762d9db8349db20f76e1fd67e9d9a4e16b4d357288c42b47b2a7d",
+        "scored_at": "2026-12-25T17:07:05.599329+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
       ]
     }
   ]
