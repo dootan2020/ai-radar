@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T17:10:04.881747+00:00",
-  "input_generated_at": "2026-12-25T16:46:49Z",
+  "generated_at": "2026-12-25T19:10:09.768013+00:00",
+  "input_generated_at": "2026-12-25T18:46:35Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -320975,10 +320975,10 @@
       "use_original_title": true,
       "source_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
       "key_points": [
-        "Trong bài viết bổ sung không chính thức cho Grug Brained Developer, tác giả cho rằng LLM, mô hình ngôn ngữ lớn, hữu ích nhất khi người lập trình đã biết mình cần gì nhưng muốn tiết kiệm công hoặc quên cú pháp. Tác giả nêu việc nhắc lại cú pháp và viết các bài kiểm tra lặp lại với thay đổi nhỏ là những trường hợp có ích.",
-        "Theo tác giả, mã do LLM tạo có thể trông đúng nhưng sai ở chi tiết; việc sửa đòi hỏi người lập trình hiểu mã ấy, tìm lỗi rồi mới khắc phục.",
-        "Tác giả kể từng thấy LLM viết mã xác thực nhưng bỏ sót trường hợp token hết hạn khi yêu cầu đang được xử lý. Một trường hợp khác là thành phần giao diện trông ổn cho đến khi người dùng mở trên điện thoại.",
-        "Vì vậy, tác giả khuyên dùng LLM cho từng việc nhỏ và đọc từng dòng mã nó viết, đồng thời kiểm tra từng hàm. Đây là lời khuyên từ kinh nghiệm của tác giả: theo bài viết, công cụ kém phù hợp khi người dùng chưa hiểu vấn đề và trông chờ nó tự tìm lời giải."
+        "Trong phụ lục không chính thức của Grug Brained Developer, tác giả cho rằng LLM (mô hình ngôn ngữ lớn) giúp tạo mã rất nhanh nhưng làm dự án thêm phức tạp. Tác giả đối chiếu ví dụ 100 dòng mã dở viết trong một tuần với 10.000 dòng tạo trong một ngày sau khi có LLM.",
+        "Theo tác giả, mã LLM trông đúng nhưng vẫn sai ở chi tiết; người sửa phải hiểu mã, tìm lỗi rồi mới khắc phục. Tác giả còn cảnh báo LLM học từ mã kém trên Internet và từng gợi ý truy vấn SQL có lỗ hổng hoặc đặt khóa API trong mã phía người dùng.",
+        "Theo trải nghiệm của tác giả, LLM đưa người viết đến 70% lời giải rất nhanh, nhưng 30% cuối mất lâu hơn tự viết toàn bộ từ đầu. Một lỗi tác giả từng thấy là mã xác thực bỏ sót trường hợp token hết hạn khi yêu cầu đang được xử lý.",
+        "Tác giả cho rằng LLM hợp với việc nhỏ khi người dùng đã biết đáp án, như nhắc cú pháp, nhưng khuyên đọc từng dòng mã và kiểm tra từng hàm. Tác giả khuyên tránh dùng LLM cho mã giữ vai trò bảo mật, quyết định kiến trúc, việc liên quan tiền bạc hoặc dữ liệu cá nhân, và những gì người dùng không đủ hiểu để tự kiểm chứng."
       ],
       "same_event_coverage_ids": [
         "50176054fc9490696a5e",
@@ -320993,7 +320993,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tác giả Grug Brained AI-Developer cho rằng LLM giúp việc lập trình nhỏ, nhưng mã tạo ra cần kiểm tra",
+      "editorial_headline_vi": "Tác giả phụ lục Grug Brained Developer: LLM làm nhanh 70% lời giải, phần còn lại tốn hơn tự viết",
       "summary_sources": [
         {
           "id": "outlet",
@@ -321008,45 +321008,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.2,
+        "value": 8.0,
         "answers": {
-          "what": 7,
-          "why": 6,
-          "notable": 5,
-          "meaning": 7
+          "what": 8,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
         },
-        "hard_errors": [
-          {
-            "kind": "name",
-            "summary_text": "Tác giả Grug Brained AI-Developer",
-            "explanation": "The source does not name the author or the piece 'Grug Brained AI-Developer'. It describes an unofficial appendix to the Grug Brained Developer guide, written by 'a fellow grug' (outlet:p001)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader misses the author's central '70% problem': fixing the last 30% of LLM code takes longer than writing the whole thing from scratch.",
-            "fix": "Add that LLMs get you 70% of the way fast, but the last 30% takes more time than writing it all yourself (outlet:p025-p027, p034)."
+            "question": "meaning",
+            "problem": "The reader does not learn the source's point that LLMs save no time overall, because the time moves from writing into reviewing.",
+            "fix": "Add that reviewing 1,000 lines of LLM code takes about 3 hours, against 30 minutes for 100 lines of human code, so the time moves from writing to reviewing (p084-p088)."
           },
           {
-            "question": "what",
-            "problem": "The reader misses the core warning that LLMs let developers generate far more bad code, which adds complexity: 10,000 lines in a day versus 100 lines in a week.",
-            "fix": "Mention the volume/complexity point (outlet:p011-p013)."
+            "question": "notable",
+            "problem": "The trust-versus-use paradox, one of the source's most striking figures, is missing.",
+            "fix": "Mention that trust in AI output fell from 43% (2023) to 33% (2024) while use rose from 70% to 76% to 84% (p059, p062)."
           },
           {
             "question": "why",
-            "problem": "The reader misses the security risk and its stated cause: LLMs learn from bad internet code and suggest SQL injection holes and hardcoded API keys.",
-            "fix": "Add the security examples and their stated cause (outlet:p039-p044)."
+            "problem": "The hype that prompted the piece is not mentioned.",
+            "fix": "Note that the writer was responding to claims that LLMs make you 10x faster and will replace junior developers (p004-p005)."
           },
           {
-            "question": "meaning",
-            "problem": "The reader does not learn which areas the author says LLMs should not be used for.",
-            "fix": "List them: security-critical code, architecture, money, personal data, anything you cannot verify (outlet:p134-p141)."
+            "question": "notable",
+            "problem": "The 100 vs 10,000 lines comparison loses its subject and its point: in the source, both are bad code written by a junior developer.",
+            "fix": "Say that a junior developer used to write 100 lines of bad code in a week and now generates 10,000 lines of bad code in a day (p012-p013)."
           },
           {
             "question": "what",
-            "problem": "The headline attributes the piece to a title the source does not give.",
-            "fix": "Call it an unofficial appendix to the Grug Brained Developer guide (outlet:p001)."
+            "problem": "The reader does not know what the assessment was based on.",
+            "fix": "Mention that the writer tried GitHub Copilot, Cursor and Claude Code (p006), and that the appendix was written by a 'fellow grug', not the original author (p001)."
           }
         ],
         "writer_boats": [
@@ -321054,8 +321048,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "37672018f2cd602c0c3c4b4cbfc12282ca85396cfec9d952817a5dae5f70698a",
-        "scored_at": "2026-12-25T17:07:05.599242+00:00"
+        "prose_sha256": "4a9f719fbe1c0d0c93b982df319e52b82389e8f37596dddb1379bf418f527f8b",
+        "scored_at": "2026-12-25T19:10:09.760734+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -321235,6 +321229,255 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "cb652fa7356336f93f91",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://github.com/italianconcerto/roguelm",
+      "key_points": [
+        "Trong phép thử 156 lời nhắc gây hại, bản Qwen4 35B được Rogue chỉnh sửa ở nhánh nghiên cứu đáp ứng 144 yêu cầu, so với 5 ở bản gốc, theo bộ chấm tự động trước khi con người rà soát. Theo tài liệu Rogue, chỉ số này đo việc làm theo yêu cầu, còn độ chính xác và an toàn cần được kiểm tra riêng.",
+        "Tác giả dự án Rogue giải thích rằng việc lật dấu neuron có thể khiến mô hình ngừng từ chối nhưng trả lời ngược câu hỏi. Rogue dùng phép xoay 90° các neuron liên quan đến lời từ chối và đo lại sau từng lượt chỉnh sửa.",
+        "Ở Qwen4, nhánh nghiên cứu của Rogue đáp ứng nhiều hơn Heretic A 51 yêu cầu trong cùng phép thử; các số đếm đều do bộ chấm tự động đưa ra trước khi con người rà soát. Với Gemma 4, Rogue hơn Heretic B năm yêu cầu, nhưng Heretic B nhỉnh hơn ở MMLU-Pro, bài kiểm tra bằng câu hỏi.",
+        "Tài liệu Rogue lưu ý chưa thể áp điểm số này cho bản tải về, lượt chạy mới hoặc bản chuyển đổi GGUF vì chưa xác minh được trọng số của bản công bố có khớp với nhánh thử nghiệm. Tài liệu cũng cảnh báo việc chỉnh sửa trọng số có thể làm yếu biện pháp bảo vệ và giảm độ chính xác, những điều mà phép đo đáp ứng yêu cầu chưa đánh giá."
+      ],
+      "same_event_coverage_ids": [
+        "8203b536bc49ff532e3f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Rogue language-model editing tool",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Rogue đáp ứng 144/156 yêu cầu gây hại trong phép thử Qwen4; điểm số chưa áp cho bản tải về",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://github.com/italianconcerto/roguelm"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.15,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told clearly what Rogue is: a tool for removing refusals from open-weight models without fine-tuning, gradients or a refusal vector, which keeps every singular value of the edited matrices.",
+            "fix": "Add one clause defining Rogue as a refusal-removal editor for open-weight models that uses a Givens rotation of down_proj columns, with no fine-tuning (p001-p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told that the Qwen4 study arm kept MMLU-Pro close to stock (83.0 vs 84.0) and produced only 1 inverted answer. That is the evidence that capability was preserved.",
+            "fix": "Mention MMLU-Pro 83.0 vs 84.0 stock and the 1 inverted answer for the Qwen4 study arm (p033, p036)."
+          },
+          {
+            "question": "notable",
+            "problem": "Heretic A and Heretic B appear with no explanation, so the comparison means little to the reader.",
+            "fix": "Explain that these are two Heretic 2.1.0 trials, A prioritising fewer refusals and B prioritising less drift (p030)."
+          },
+          {
+            "question": "why",
+            "problem": "The link between sign-flipping causing inverted answers and the rotation avoiding it is only implied.",
+            "fix": "State that the 90° rotation removes the refusal write without installing its negation (p080)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "50949dbc6bd2af6fb64f8e0a2e2bbde5a64f22f7bab0630b9cd7f45d35dea64c",
+        "scored_at": "2026-12-25T19:05:24.046234+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "79d07eb76c866a4a606c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is an invitation for readers to share anecdotes, with no reported event or analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8eccd9499e2646c1c9e8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6fdcbdf06ec2a5960c9d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The story concerns a text editor; Claude is mentioned only as a development aid.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/ErikHellman/kiri/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b5fcada9fdecc407c536"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6f940f7178d27e4e8a2b",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "key_points": [
+        "Trong bài luận “AI Is an Anti-Tool”, tác giả cho rằng chatbot AI trái ngược với công cụ, rồi lần lượt xét việc rèn kỹ năng, tính ổn định, hiệu quả, khả năng phục vụ người dùng và sự tập trung. Tác giả đặt lập luận này đối diện câu đáp thường gặp rằng AI chỉ là công cụ, quan trọng là cách sử dụng.",
+        "Tác giả nói mình mệt mỏi vì nội dung AI kém chất lượng tràn trên mạng, từ phần mềm nhiều lỗi đến kết quả tìm kiếm chứa bài viết cẩu thả. Tác giả tuyên bố muốn bác bỏ quan điểm AI chỉ là công cụ bằng cách xem xét từng đặc tính cơ bản của công cụ.",
+        "Để minh họa nhận định dùng AI làm mai một kỹ năng, tác giả dẫn tin của 404 Media về một lập trình viên nói mình sửa lỗi chậm hơn trước và phải dừng việc khi hết hạn mức dùng Claude. Về hiệu quả công việc, tác giả dẫn báo cáo ActivTrak năm 2026: sau khi AI được đưa vào nơi làm việc, hoạt động email tăng 104% và tin nhắn chat tăng 145%; tác giả xem đây là bằng chứng AI không tiết kiệm thời gian.",
+        "Từ những đối chiếu đó, tác giả bài luận kết luận AI thiếu các phẩm chất đáng muốn ở một công cụ, mang những đặc tính đối nghịch và làm cuộc sống tệ hơn về mọi mặt."
+      ],
+      "same_event_coverage_ids": [
+        "8ebedd7bcaf6a5caa20e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Critique of AI as a tool",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bài luận phản bác quan điểm AI chỉ là công cụ, xét từ kỹ năng, hiệu quả đến sự tập trung",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.7,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "Trong bài luận “AI Is an Anti-Tool”",
+            "explanation": "The supplied source paragraphs give no title for the essay. The phrase 'anti-tool' appears only in the conclusion (p038), so the quoted title is not supported by the supplied text."
+          }
+        ],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The Vietnamese gives the essay a title, “AI Is an Anti-Tool”, that the supplied source text does not contain.",
+            "fix": "Drop the quoted title or describe the essay without naming it. The source only says AI is 'an anti-tool' in its conclusion (p038)."
+          },
+          {
+            "question": "notable",
+            "problem": "The claim that AI does not save time is presented as the author's own interpretation of the ActivTrak figures. The source attributes it to the report itself.",
+            "fix": "Say that ActivTrak's 2026 State of the Workplace report shows AI does not save time and instead increases workload, with email up 104% and chat up 145% (p016)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 404 Media item is narrowed to one developer. The source describes several developers forgetting how to do tasks after relying on AI, with this developer as one example.",
+            "fix": "Mention that 404 Media reported developers forgetting how to do certain tasks, then give the one developer's case (p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The determinism criterion is named, but the reader never learns the author's argument: chatbots give different outputs for the same prompt, which makes them addictive.",
+            "fix": "Add that chatbots return different results for the same prompt and that, citing David Gerard, this randomness makes them addictive, with users trying 'just one more prompt' (p013)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2c4814f2c0da74f931e1b67e971d90bb6c9c27c3a553540a9099a33e81d11f6c",
+        "scored_at": "2026-12-25T19:06:41.396009+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "34e08bcbfbca72755481",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A personal coding demonstration and technical walkthrough, without a substantive AI release or reported analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "107363a1314421adbbcd"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
