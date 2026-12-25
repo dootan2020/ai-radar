@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T21:06:55.595190+00:00",
-  "input_generated_at": "2026-12-25T20:47:13Z",
+  "generated_at": "2026-12-25T23:04:37.741423+00:00",
+  "input_generated_at": "2026-12-25T22:47:04Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -321380,10 +321380,10 @@
       "use_original_title": true,
       "source_url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
       "key_points": [
-        "Tác giả bài luận gọi chatbot AI là “phản công cụ”: theo bài viết, chúng làm mai một kỹ năng, cho kết quả khó đoán và cản trở sự tập trung.",
-        "Tác giả mở đầu bằng sự mệt mỏi với phần mềm lỗi, chatbot tràn lên mạng xã hội, kết quả tìm kiếm kém chất lượng, cùng biển quảng cáo và thực đơn tạo bằng AI. Bài viết muốn bác bỏ lời đáp của người dùng rằng AI chỉ là công cụ, còn điều quan trọng là cách sử dụng.",
-        "Dẫn lời David Gerard, tác giả cho rằng đầu ra thất thường khiến chatbot dễ gây nghiện: người dùng có thể mất hàng giờ thử thêm câu lệnh, dù đôi lúc kết quả có vẻ ổn nếu không xem kỹ.",
-        "Tác giả kết luận AI là “phản công cụ” và khiến đời sống tệ hơn về mọi mặt; đó là đánh giá của người viết bài luận. Với công việc nghiêm túc, tác giả cho rằng dùng AI chậm và tốn kém hơn: nhân viên phải dò sửa nhiều lỗi trong đầu ra, giá dịch vụ tăng, còn một số công ty đánh giá nhân viên theo mức dùng AI."
+        "Tác giả bài luận “AI Is an Anti-Tool” gọi chatbot AI là “phản công cụ”: theo tác giả, chúng thiếu những đặc điểm đáng mong muốn của công cụ và có những đặc điểm trái ngược. Với công việc nghiêm túc, tác giả khẳng định dùng AI chậm và tốn kém hơn không dùng AI.",
+        "Tác giả viết bài để bác bỏ lời đáp thường gặp của người dùng chatbot rằng AI chỉ là công cụ, quan trọng là cách dùng, mỗi khi có người phàn nàn về nội dung AI kém chất lượng. Theo tác giả, chatbot có thể tạo báo cáo 500 trang hoặc 10.000 dòng mã tức thì, nhưng nhân viên phải mất nhiều thời gian tìm và sửa lỗi trong kết quả.",
+        "Tác giả dẫn báo cáo ActivTrak 2026 để nói AI không tiết kiệm thời gian tại nơi làm việc mà làm tăng khối lượng công việc: sau khi đưa AI vào, hoạt động email tăng 104% và tin nhắn chat tăng 145%. Bài luận cũng dẫn tin của 404 Media về một lập trình viên cho biết họ mất nhiều thời gian sửa lỗi hơn trước và phải ngừng việc khi hết token Claude.",
+        "Dù thừa nhận chatbot đôi lúc cho kết quả tương đối tốt nếu không xem quá kỹ, tác giả kết luận AI có những đặc điểm trái ngược công cụ và làm đời sống tệ hơn ở mọi mặt."
       ],
       "same_event_coverage_ids": [
         "8ebedd7bcaf6a5caa20e"
@@ -321397,7 +321397,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tác giả gọi chatbot AI là “phản công cụ”, dẫn kỹ năng mai một và công sửa lỗi tăng",
+      "editorial_headline_vi": "Bài luận gọi AI là “phản công cụ”, dẫn email tăng 104% và tin nhắn chat tăng 145% sau khi đưa AI vào",
       "summary_sources": [
         {
           "id": "outlet",
@@ -321412,34 +321412,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.45,
+        "value": 8.7,
         "answers": {
           "what": 8,
-          "why": 9,
-          "notable": 5,
-          "meaning": 9
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader never sees the essay's only measured evidence on efficiency, so the claim that AI is slower reads as bare opinion.",
-            "fix": "Add the ActivTrak 2026 State of the Workplace finding: after AI was introduced, e-mail activity rose 104% and chat messages 145%, as cited by the author (outlet:p016)."
-          },
-          {
-            "question": "notable",
-            "problem": "Skill erosion is stated with no example behind it.",
-            "fix": "Add the developer reported by 404 Media who got slower at fixing bugs and had to stop work when their Claude tokens ran out, and the England teachers who say students are not building core skills (outlet:p008, outlet:p009)."
-          },
-          {
             "question": "what",
-            "problem": "The 'tools work for us, not the other way around' point is missing. In it the author describes AI-first companies, token leaderboards at Amazon, Salesforce and Meta, and developers choosing a language to suit the chatbot.",
-            "fix": "Add one sentence on the author's claim that users bend their work around AI, including the token leaderboards that employees gamed (outlet:p023-p025)."
+            "problem": "The reader learns the verdict ('anti-tool') but not how the essay reaches it. The essay goes feature by feature through what makes a tool and argues AI fails each test.",
+            "fix": "Add one sentence naming the features the author checks: tools build skills, are deterministic, improve efficiency, serve the user rather than the reverse, and enable focus. The author argues chatbots fail each one (outlet:p004, p005, p010, p014, p021, p026)."
           },
           {
-            "question": "why",
-            "problem": "Mandated use appears only as a passing detail and loses the author's reasoning: people adopted washing machines and tractors willingly, while AI has to be forced on workers.",
-            "fix": "Say that the author treats CEOs ordering staff to use AI or leave as evidence that AI does not save effort (outlet:p019-p020)."
+            "question": "meaning",
+            "problem": "The conclusion that AI makes life worse 'in every way' appears without the main supporting arguments beyond efficiency.",
+            "fix": "Briefly add the skill-atrophy claim (outlet:p007-p009) and the claim that chatbots give different outputs for the same prompt, which the author says makes them addictive (outlet:p013)."
+          },
+          {
+            "question": "notable",
+            "problem": "The forced-adoption point is missing. The author treats it as further evidence that AI does not improve efficiency.",
+            "fix": "Mention that companies rank employees by how much AI or how many tokens they use, and that CEOs tell staff to use AI or leave (outlet:p020, p023)."
           }
         ],
         "writer_boats": [
@@ -321447,8 +321442,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0299319b7757d3cf552768bc60b816fa18034f312872fe415307752859c425b7",
-        "scored_at": "2026-12-25T21:06:55.586332+00:00"
+        "prose_sha256": "b5c60b9b37735039f459603e44c1346252f40570f26ec06fe1f03082275891e0",
+        "scored_at": "2026-12-25T23:04:37.733092+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -321590,6 +321585,44 @@
       "key_points": [],
       "same_event_coverage_ids": [
         "064a6d8bc0cbcb1df5ba"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "7ea4e871c1dc1b413576",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The story is about a Ruby compiler. AI is mentioned only as a tool used to build it.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/ryanseys/zr",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "fe48034a5de895972db4"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "505b575b8c9296c12171",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a repository description of an AI assistant integration, with no supported announcement or reported event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/moysesinsan23/clickup-full-bajaren",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a2b6ba9cfafe4b6bafdc"
       ],
       "split_coverage_ids": []
     }
