@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T05:11:19.330120+00:00",
-  "input_generated_at": "2026-12-25T04:46:57Z",
+  "generated_at": "2026-12-25T07:10:43.753237+00:00",
+  "input_generated_at": "2026-12-25T06:46:56Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -318482,10 +318482,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.41443",
       "key_points": [
-        "Nhóm tác giả giới thiệu PixRenderer, hệ thống biến hình ảnh tham chiếu thô từ trò chơi hoặc mô phỏng thành video chân thực mà không dùng bộ mã hóa 3D VAE khi chạy. Theo nhóm, trên một GPU, hệ thống nhanh gấp đôi mô hình giống hệt có 3D VAE trong khi giữ cùng chất lượng tổng thể.",
-        "Theo nhóm tác giả, bộ mã hóa 3D VAE trong các hệ thống dựng hình hiện nay làm chậm việc xử lý đầu vào, khiến video bị ám màu từ hình tham chiếu và mất nhiều thời gian giải mã hơn bước tạo hình bằng ít lượt khử nhiễu.",
-        "Trong so sánh cùng chất lượng tổng thể với mô hình giống hệt có 3D VAE, nhóm báo cáo PixRenderer trên một GPU cần gần một nửa bộ nhớ đỉnh và cho phản hồi sớm hơn 2,3 lần. Với hai GPU máy trạm, nhóm đo tốc độ tạo video theo thời gian thực là 25,65 khung hình mỗi giây.",
-        "Nhóm tác giả kết luận các phép thử dựng hình với hệ thống cùng quy mô cho thấy tăng tốc có thể đi cùng chất lượng và khả năng điều khiển; kết quả thời gian thực được báo cáo trong cấu hình hai GPU máy trạm."
+        "Nhóm tác giả giới thiệu PixRenderer, hệ thống dựng video chân thực từ hình ảnh thô của game hoặc mô phỏng, không dùng bộ mã hóa 3D VAE khi chạy. Ở cùng chất lượng tổng thể với mô hình tương tự có 3D VAE, PixRenderer chạy nhanh gấp đôi trên một GPU, theo nhóm tác giả.",
+        "Theo nhóm tác giả, 3D VAE trong các hệ thống hiện nay làm chậm khâu xử lý đầu vào, khiến video bị ám màu từ hình tham chiếu và kéo dài khâu giải mã. PixRenderer xử lý cấu trúc của hình tham chiếu và chuyển trực tiếp đặc trưng bên trong thành điểm ảnh bằng bộ giải mã mới.",
+        "Người dùng có thể chỉnh mức bám theo từng hình tham chiếu, từ bản đồ độ sâu chi tiết đến vài khung hình thô; nhóm cho biết khả năng này vẫn giữ được sau khi rút quy trình tạo hình xuống bốn bước. Với hai GPU máy trạm, nhóm báo cáo tốc độ 25,65 khung hình mỗi giây.",
+        "Theo nhóm tác giả, PixRenderer còn vượt các hệ thống dựng hình trực tuyến cùng quy mô về dựng hình nói chung, duy trì kết quả qua chuỗi video dài và điều khiển khi các chỉ dẫn hình học xung đột."
       ],
       "same_event_coverage_ids": [
         "0355d5fd777971ed2ee6"
@@ -318499,7 +318499,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nhóm tác giả: PixRenderer chạy nhanh gấp đôi mô hình dùng 3D VAE trên một GPU, cùng chất lượng",
+      "editorial_headline_vi": "PixRenderer chạy nhanh gấp đôi mô hình dùng 3D VAE trên một GPU ở cùng chất lượng tổng thể",
       "summary_sources": [
         {
           "id": "outlet",
@@ -318512,24 +318512,40 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.4,
+        "value": 7.9,
         "answers": {
           "what": 9,
-          "why": 9,
-          "notable": 8,
+          "why": 8,
+          "notable": 7,
           "meaning": 7
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "từ bản đồ độ sâu chi tiết đến vài khung hình thô",
+            "explanation": "The source says a reference can be anything from a precise depth map to 'a few coarse boxes' (outlet:p004). 'Khung hình' means video frames, so the translation changes the kind of reference."
+          }
+        ],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader is not told that PixRenderer outperformed streaming renderers of similar size, or in which areas.",
-            "fix": "State that it beat similar-size streaming renderers in general rendering, long-horizon rollouts and geometry-conflict control (outlet:p004)."
+            "question": "notable",
+            "problem": "'a few coarse boxes' is mistranslated as 'vài khung hình thô' (rough frames), so readers misread what kind of reference is supported.",
+            "fix": "Write 'vài hộp/khối thô' (a few coarse boxes) (outlet:p004)."
           },
           {
             "question": "notable",
-            "problem": "The controllability feature is missing: a user-set adherence strength decides how closely each reference, from a precise depth map to coarse boxes, is followed, even after four-step distillation.",
-            "fix": "Add one sentence on the adjustable adherence strength and the range of reference inputs (outlet:p004)."
+            "problem": "Two of the three efficiency results are missing: nearly half the peak memory and a response 2.3x sooner.",
+            "fix": "Add that PixRenderer needs nearly half the peak memory and responds 2.3x sooner than the VAE version (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The authors' conclusion is missing, and readers are not told that 25.65 FPS is real time.",
+            "fix": "State that 25.65 FPS on two workstation GPUs is real time, and that the authors conclude speed need not come at the expense of quality or control (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The decoding bottleneck is blurred into 'kéo dài khâu giải mã' (lengthens decoding).",
+            "fix": "Say that decoding a chunk takes longer than few-step denoising takes to generate it (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -318537,8 +318553,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "16367ef5abc2cb63fdffb5f99b9b634b07808fa4ea26f7085d3b2faf996e8031",
-        "scored_at": "2026-12-25T05:10:09.063491+00:00"
+        "prose_sha256": "652fd5287cd5d2832061bd16ee10b2f3336dbba76dd81754b9f7da4d604c97af",
+        "scored_at": "2026-12-25T07:09:55.661903+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -318637,10 +318653,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.31967",
       "key_points": [
-        "Qua phân tích 210 kiến trúc và benchmark (bài đánh giá theo tiêu chí chung), nhóm tác giả nhận thấy các nhóm tác nhân AI có thể thay đổi cách phối hợp hoạt động tốt hơn quy trình cố định. Tác nhân AI ở đây là chương trình được giao thực hiện một phần việc trong nhóm.",
-        "Theo nhóm tác giả, quy trình cố định có thể hiệu quả với việc ngắn nhưng dễ mất ngữ cảnh qua các phiên, phát sinh lỗi dây chuyền khi sửa tài nguyên chung và mất kinh nghiệm phối hợp khi thay tác nhân.",
-        "Trong phân tích 210 kiến trúc và bài đánh giá, việc điều chỉnh cách trao đổi, cập nhật mã phối hợp từ các lượt chạy trước và lưu quy tắc làm việc chung giúp nhóm vượt quy trình cố định và giữ hiệu suất khi thay tác nhân.",
-        "Theo nhóm tác giả, độ tin cậy dài hạn của tổ chức tác nhân AI vẫn là thách thức lớn: độ chính xác giảm mạnh trong các nhiệm vụ doanh nghiệp phức tạp và mô phỏng kéo dài nhiều năm."
+        "Nhóm tác giả đề xuất Organizational AGI: một tổ chức các tác nhân AI (chương trình tự thực hiện nhiệm vụ) có thể tồn tại lâu dài và tự điều chỉnh vai trò, cách liên lạc, bộ nhớ chung cùng quy tắc phối hợp dưới các biện pháp kiểm soát an toàn nghiêm ngặt.",
+        "Theo nhóm tác giả, các quy trình tác nhân có vai trò cố định tuy hiệu quả với việc ngắn hạn nhưng dễ gặp lỗi khi làm việc kéo dài: ngữ cảnh mất đi giữa các phiên, còn những chỉnh sửa không được kiểm tra trong tệp hoặc cơ sở dữ liệu chung có thể gây lỗi dây chuyền.",
+        "Phân tích định lượng của nhóm tác giả trên 210 kiến trúc tác nhân và bài đánh giá (bộ tác vụ dùng để so sánh) cho thấy các nhóm điều chỉnh cách liên lạc, cập nhật mã phối hợp từ lần chạy trước và lưu quy tắc làm việc chung có hiệu quả cao hơn quy trình cố định. Trong phân tích đó, các nhóm này cũng duy trì được hiệu quả khi thay tác nhân.",
+        "Độ tin cậy dài hạn vẫn là thách thức lớn, theo nhóm tác giả: độ chính xác giảm mạnh trên các tác vụ doanh nghiệp phức tạp và trong mô phỏng kéo dài nhiều năm."
       ],
       "same_event_coverage_ids": [
         "eaac322f1631c1aa59e7"
@@ -318654,7 +318670,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Phân tích 210 kiến trúc và bài đánh giá AI: nhóm tác nhân thích nghi vượt quy trình cố định",
+      "editorial_headline_vi": "Nghiên cứu đề xuất Organizational AGI, nhưng độ tin cậy của tổ chức tác nhân AI dài hạn còn bỏ ngỏ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -318667,30 +318683,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.3,
+        "value": 8.7,
         "answers": {
-          "what": 4,
+          "what": 8,
           "why": 7,
           "notable": 10,
           "meaning": 10
         },
-        "hard_errors": [
-          {
-            "kind": "main_event_missing",
-            "summary_text": "",
-            "explanation": "The paper's main contribution is formulating Organizational AGI, a persistent self-evolving agent organization, together with five work levels, a two-axis maturity framework, a four-module architecture and a cost-benefit self-evolution objective (outlet:p004). The Vietnamese reports only the supporting 210-architecture analysis."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The reader never learns that the paper proposes Organizational AGI, a shift from a single model to a persistent, self-evolving agent organization that adapts its roles, communication, memory and rules under safety controls.",
-            "fix": "Lead with the proposal and briefly list its formal parts: five work levels, a maturity framework separating autonomy from assurance, a four-module architecture, and a cost-benefit self-evolution objective (outlet:p004)."
+            "problem": "Readers do not learn what the paper concretely contributes beyond the concept.",
+            "fix": "Briefly mention the five organizational work levels, the two-axis maturity framework (autonomy vs. assurance), the four-module reference architecture and the cost-benefit self-evolution objective (outlet:p004)."
           },
           {
             "question": "why",
-            "problem": "The motivating contrast is missing: human progress comes from lasting organizations, while AI concentrates capability in standalone models or temporary pipelines.",
-            "fix": "Add the human-organization analogy and say the shared-file errors come from unchecked edits (outlet:p004)."
+            "problem": "The third failure mode of static pipelines is missing, though it explains why the result about replacing agents matters.",
+            "fix": "Add that replacing one agent erases unwritten teamwork habits (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -318698,8 +318708,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "c179ef1b92af6c4d763b312aef6a7027abbae43d19aba4b30e11f82b8dc2b0db",
-        "scored_at": "2026-12-25T05:10:09.063635+00:00"
+        "prose_sha256": "db898ae120d86bd9be370ae1c047cedbb1c17dbd356fc1f6dd1d8d1a4d183137",
+        "scored_at": "2026-12-25T07:09:55.662046+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -318727,6 +318737,479 @@
       ],
       "split_coverage_ids": [],
       "subject": "Nesterov Policy Optimization",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "72d04d4d70cd0e3ea025",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "too few verified claims for summary; no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261225002400315",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3e74b3edfa63b4fe82b9",
+        "f33d0505fd47c5ba0e6c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Possible exposure of traveler data from South Korea's customs declaration website",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      }
+    },
+    {
+      "id": "c72857662e832272b808",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026",
+      "key_points": [
+        "NVIDIA đưa Jensen Huang trở lại vị trí lãnh đạo sau khi ông từ chức; cùng năm 2026, Apple đổi CEO, Google sắp xếp lại bộ máy AI, còn xAI mất toàn bộ đồng sáng lập. Bài viết của Analytics India Magazine ghi nhận nhiều biến động lãnh đạo và nhân sự cấp cao tại các hãng AI, nhưng mỗi trường hợp diễn ra theo một cách khác nhau.",
+        "Tại Apple, Tim Cook chuyển sang làm chủ tịch điều hành và John Ternus nhận chức CEO theo kế hoạch kế nhiệm dài hạn mà công ty công bố. Với OpenAI, báo cáo của Business Insider được bài viết dẫn lại đếm được 14 lãnh đạo cấp cao rời đi tính đến cuối tháng 8.",
+        "Hội đồng quản trị NVIDIA bỏ phiếu nhất trí đưa Huang trở lại ngày 23/11 và lập một ủy ban giám sát việc tuân thủ quy định xuất khẩu. Trong khi đó, cả 11 đồng sáng lập xAI đã rời công ty vào cuối tháng 3; Musk mô tả biến động này là việc tổ chức lại một công ty lớn hơn.",
+        "Theo nhận định của tác giả Analytics India Magazine, vốn, năng lực tính toán và kế hoạch niêm yết tự chúng không tạo ra sản phẩm AI; con người mới là lực lượng xây dựng sản phẩm và dẫn dắt đội ngũ."
+      ],
+      "same_event_coverage_ids": [
+        "578491965f95254dbff6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI industry leadership changes in 2026",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "NVIDIA đưa Jensen Huang trở lại; năm 2026 chứng kiến nhiều xáo trộn nhân sự tại các hãng AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 5.35,
+        "answers": {
+          "what": 6,
+          "why": 2,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "Readers are not told why Huang resigned, so his exit and return look unexplained.",
+            "fix": "Add that he resigned after reports of a relationship with Alice Huang, a former Megaspeed International executive whom US officials say was in contact with a Chinese spy agency, and that the board opened an independent investigation (p012, p013)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 11-day turnaround and the grounds for reinstatement are missing.",
+            "fix": "State that he returned 11 days later, after the board said it was satisfied with his candour and, with input from the US government, found no national-security risk (p008, p015)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Readers may think the reinstatement ended the affair.",
+            "fix": "Add the December 3 Senate Banking Committee hearing and the congressional and criminal probes into NVIDIA's export practices (p016, p017)."
+          },
+          {
+            "question": "what",
+            "problem": "Google's reshuffle is reduced to a vague reorganization, and the DeepMind brain drain is omitted.",
+            "fix": "Mention that Hassabis became DeepMind chair and Alphabet chief scientist, Kavukcuoglu took over Gemini, and Jeff Dean left to found Discovery Loop (p025, p026)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4e5ec0ef1c3321c3fb6726ab762ff838300967f4f4807f047fad6c4d98f54ae4",
+        "scored_at": "2026-12-25T07:06:46.927979+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "db36a13d158b563e917c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.41332",
+      "key_points": [
+        "Trong CADFlow, bài đánh giá AI làm nhiệm vụ thiết kế có máy tính hỗ trợ, nhóm nghiên cứu cho biết mô hình mạnh nhất trong 12 mô hình được thử chỉ đạt 71,93/100 điểm; phần lớn dưới 50.",
+        "Theo nhóm nghiên cứu, các bài đánh giá CAD trước đây chủ yếu xét chi tiết đơn giản hoặc thao tác riêng lẻ, nên chưa khảo sát đầy đủ quy trình làm việc chuyên nghiệp. CADFlow kiểm tra 130 nhiệm vụ thuộc năm lĩnh vực, với bản yêu cầu kỹ thuật và tài liệu như bản vẽ, thông số hoặc dự án CAD có sẵn.",
+        "Điểm CADFlow đánh giá sản phẩm thiết kế qua kiểm tra ràng buộc và xem xét riêng độ đúng chức năng, chất lượng kỹ thuật, hình thức; trong phép thử 12 mô hình, mô hình tốt nhất đạt 71,93/100, còn phần lớn dưới 50.",
+        "Nhóm tác giả kết luận rằng trong các nhiệm vụ CADFlow, mô hình hiện nay thường tạo được hình cơ bản trông hợp lý nhưng vẫn gặp khó khi giữ thiết kế nhất quán qua nhiều bước và đáp ứng yêu cầu lắp ráp, sản xuất chuyên nghiệp."
+      ],
+      "same_event_coverage_ids": [
+        "54cb83dfe4cbff7c41b9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "CADFlow benchmark",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trong bài đánh giá CADFlow, mô hình AI mạnh nhất đạt 71,93/100 điểm ở các nhiệm vụ thiết kế chuyên nghiệp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.41332"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.95,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 9,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Readers do not learn which fields the tasks cover or that the work happens in native CAD software.",
+            "fix": "Name the domains, from mechanical design and architecture to circuit and PCB design, and note that agents work in native CAD environments (p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The motivation is reduced to the benchmark gap.",
+            "fix": "Add that models are increasingly used as agents for professional work, so it matters whether they can reliably complete expert workflows (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "26f4899555d6d77a92523eaf90d2db9026228958ff0aa71d3a9ce6e2a4abe50c",
+        "scored_at": "2026-12-25T07:06:46.928034+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d65b6965c0b149e68cc4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.40097",
+      "key_points": [
+        "Nhóm nghiên cứu phát hiện việc bàn giao bằng ngôn ngữ có thể làm sai lệch trạng thái công việc của tác nhân AI (hệ thống tự thực hiện nhiệm vụ): trong 360 nhiệm vụ từ sáu bộ dữ liệu công khai, 16,8% lần bàn giao một bước làm thay đổi mức độ khẳng định của thông tin mà không có căn cứ.",
+        "Theo nhóm tác giả, mỗi bản bàn giao chọn lọc, rút gọn và sắp xếp lại thông tin trước khi biết bước tiếp theo sẽ cần điều gì. Khi bản ghi gốc không còn trước mắt, cách hiểu của bước trước có thể trở thành căn cứ cho bước sau.",
+        "Trong các lần bàn giao được nghiên cứu, một yêu cầu có thể thành gợi ý, hoặc một câu hỏi chưa giải quyết thành kết luận. Ngay cả khi vẫn truy lại được mọi chủ đề được hỏi, tác nhân đã đảo ngược 32,7% quyết định so với lúc có bản ghi đầy đủ.",
+        "Nhóm nghiên cứu kết luận rằng trong 360 nhiệm vụ được khảo sát, bàn giao bằng ngôn ngữ giúp lọc thông tin thừa nhưng cũng có thể bỏ mất bối cảnh quan trọng, làm thay đổi căn cứ cho công việc về sau."
+      ],
+      "same_event_coverage_ids": [
+        "54b07bdc12c9f0c0cec3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Reliability of natural-language LLM agent handoffs",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nghiên cứu 360 nhiệm vụ: 16,8% lần bàn giao một bước của AI làm lệch mức độ chắc chắn của thông tin",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.40097"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.35,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The findings on how handoff framing changes reader behaviour are missing.",
+            "fix": "Add that with the text held fixed, readers follow a plan more often when it is framed as a commitment, yet accuracy barely changes; and that highlighting unresolved issues can uphold restrictions but discourage warranted action (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "bb298802f342c61cf27afd4e2b5bd5cb45a614a2ee2cddfbed2f8a98e113ed42",
+        "scored_at": "2026-12-25T07:06:46.928067+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ba2890bfc57b747c99ac",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.41441",
+      "key_points": [
+        "Nhóm nghiên cứu giới thiệu RetakeBench, bộ bài kiểm tra video thật có chuyển động khi dựng lại từ góc nhìn cực khác, và phát hiện các thước đo phổ biến có thể bỏ sót lỗi đổi góc quay.",
+        "Theo nhóm nghiên cứu, việc đánh giá cần hình tham chiếu dọc đường đi của camera, nhưng dữ liệu hiện có bị hạn chế: dữ liệu tổng hợp khác video thật, còn nhiều video trên mạng chỉ có một góc quay.",
+        "Trên 83 trường hợp và bảy mô hình, CLIP, FID/FVD và VBench thường chấm tốt video đi sai đường camera hoặc làm hỏng chủ thể, còn thước đo của nhóm về độ chính xác camera và độ trung thực của chủ thể phù hợp với nhận xét của con người.",
+        "Theo nhóm nghiên cứu, điểm chân thực hoặc tương đồng nội dung chưa cho biết video thật được dựng lại từ góc nhìn cực khác có bám đường camera và giữ đúng chủ thể hay không."
+      ],
+      "same_event_coverage_ids": [
+        "16c12fe30a4fde3f89b0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "RetakeBench video model benchmark",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "RetakeBench cho thấy thước đo video phổ biến thường bỏ sót lỗi khi đổi góc quay cực lớn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.41441"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.45,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The task being evaluated, camera redirection by video models, is not clearly named.",
+            "fix": "Say the benchmark tests video models that replay a single-camera source video along a new target camera trajectory (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "How the benchmark gets ground truth is missing.",
+            "fix": "Add that a training-free pipeline reconstructs each source video as a 4D scene and completes the moving subject, so the same motion can be retaken along several trajectories (p004)."
+          },
+          {
+            "question": "why",
+            "problem": "One of the three data limitations is dropped.",
+            "fix": "Add that multi-camera capture covers only the recorded views (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "19fe35dc9490bebe33cd894170fa9e2b43d1b015e71069fb9d5a1a09be2a4971",
+        "scored_at": "2026-12-25T07:06:46.928092+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "8ae2ab7860864afe121c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.41454",
+      "key_points": [
+        "Trong phép so sánh có kiểm soát, nhóm nghiên cứu ghi nhận W-WAM thắng Q-VLA ở 62 trong 114 tác vụ trên ba bộ bài kiểm tra robot LIBERO, RoboTwin và RoboCasa; 20 tác vụ hòa. W-WAM thuộc nhóm mô hình dự đoán thế giới và hành động, còn Q-VLA thuộc nhóm mô hình dùng hình ảnh và ngôn ngữ để tạo hành động.",
+        "Theo nhóm nghiên cứu, các so sánh trước thường lẫn ảnh hưởng của mô hình nền, bộ phận tạo hành động và dữ liệu huấn luyện; phép thử này dùng hai mô hình nền có quy mô tương đương, cùng dữ liệu thao tác robot và lịch huấn luyện. Họ quy lợi thế của W-WAM cho việc học từ video: phần này tăng tỷ lệ hoàn thành tác vụ từ 10,65 đến 16,00 điểm phần trăm trong sáu điều kiện thử; khi bỏ nó, W-WAM kém Q-VLA ở cả sáu.",
+        "Trong bốn tác vụ với robot thật, W-WAM hoàn thành 78% lượt thử tiêu chuẩn so với 72% của Q-VLA; khi có vật gây nhiễu, hai tỷ lệ lần lượt là 40% và 26,67%.",
+        "Kết quả cho thấy việc học từ video có vai trò đáng kể trong thiết kế W-WAM được thử, nhưng không chứng minh mọi mô hình cùng loại đều vượt mô hình dùng hình ảnh và ngôn ngữ."
+      ],
+      "same_event_coverage_ids": [
+        "3e60473b230ffc05d323"
+      ],
+      "split_coverage_ids": [],
+      "subject": "World action model versus vision-language-action model performance",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trong phép so sánh có kiểm soát, W-WAM vượt Q-VLA ở phần lớn tác vụ robot được thử",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.41454"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.6,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 7,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The closing caveat about not proving all models of this type win is the writer's own limit, not one the source states. The source's actual takeaways are missing: the lead grows under perturbation and with more data.",
+            "fix": "Replace the closing caveat with the source's findings. W-WAM's lead grows from 1.05 points on LIBERO to 6.43 on LIBERO-Plus and 9.08 on LIBERO-Pro. On RoboCasa, doubling the demonstrations raises W-WAM from 60.25% to 64.92% while Q-VLA falls from 57.25% to 51.50% (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The perturbation-robustness results are missing.",
+            "fix": "Add that under perturbations W-WAM wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that W-WAM predicts future frames only during training, so both policies act directly from the current observation at inference. This condition matters for the fairness of the comparison.",
+            "fix": "State that, following Fast-WAM, video prediction is used only during training, and both policies generate actions from the current observation at inference (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The result that W-WAM had higher overall success on all three benchmarks is missing. So is the detail that the action experts were identical.",
+            "fix": "Add that W-WAM achieves higher overall success on all three benchmarks. Add that each backbone used an independently trained 638M-parameter flow-matching action expert of identical design (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The further gain from letting the action expert attend to future video tokens is missing.",
+            "fix": "Mention that attending to future video tokens during both training and inference adds a further 0.50 to 4.67 points over standard W-WAM (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "defc0161e0d0e32bc2ae44fefb385a6fd090e995f4ccaba2c1df9fab5c0122dc",
+        "scored_at": "2026-12-25T07:06:46.928121+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "176d8f12bd0c536fc36b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.39173",
+      "key_points": [
+        "The authors report that changing only the sampling seed can alter a pretrained world model's predicted interaction outcome under identical observations and actions.",
+        "The paper proposes DreamTamer, a reinforcement-learning post-training method."
+      ],
+      "same_event_coverage_ids": [
+        "c268b155920212ae3534"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DreamTamer world-model training method",
       "video_labels": {
         "video_hook": "launch",
         "named_people": [],
