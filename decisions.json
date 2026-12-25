@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T03:13:57.125275+00:00",
-  "input_generated_at": "2026-12-25T02:47:00Z",
+  "generated_at": "2026-12-25T05:11:19.330120+00:00",
+  "input_generated_at": "2026-12-25T04:46:57Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -318365,6 +318365,374 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "9185f122be6f4dc055c0",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2de74b9960db885a93de"
+      ],
+      "split_coverage_ids": [],
+      "subject": "China's progress in closing AI and technology gaps with the US",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "87a536c7066c748e2261",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+      "key_points": [
+        "A person familiar with the matter said Tencent restructured its Hunyuan AI team.",
+        "The source said the restructuring changed some employees' roles and did not involve mass layoffs."
+      ],
+      "same_event_coverage_ids": [
+        "8949cc8800f8d1d6e9af"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tencent's Hunyuan AI team restructuring",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      }
+    },
+    {
+      "id": "08a8b1763984a859dc68",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The main event is a broad ministry budget; AI is one of several funded initiatives.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "65a381d984d8b7855dbe"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e6bc67d4a912a55b525b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A repository description and usage instructions, with no documented release or independently reported launch.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/vixhal-baraiya/microgpt-blood",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e3ebd0462a538bd1ae78"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fb0998b456ae96f36ed8",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.41443",
+      "key_points": [
+        "Nhóm tác giả giới thiệu PixRenderer, hệ thống biến hình ảnh tham chiếu thô từ trò chơi hoặc mô phỏng thành video chân thực mà không dùng bộ mã hóa 3D VAE khi chạy. Theo nhóm, trên một GPU, hệ thống nhanh gấp đôi mô hình giống hệt có 3D VAE trong khi giữ cùng chất lượng tổng thể.",
+        "Theo nhóm tác giả, bộ mã hóa 3D VAE trong các hệ thống dựng hình hiện nay làm chậm việc xử lý đầu vào, khiến video bị ám màu từ hình tham chiếu và mất nhiều thời gian giải mã hơn bước tạo hình bằng ít lượt khử nhiễu.",
+        "Trong so sánh cùng chất lượng tổng thể với mô hình giống hệt có 3D VAE, nhóm báo cáo PixRenderer trên một GPU cần gần một nửa bộ nhớ đỉnh và cho phản hồi sớm hơn 2,3 lần. Với hai GPU máy trạm, nhóm đo tốc độ tạo video theo thời gian thực là 25,65 khung hình mỗi giây.",
+        "Nhóm tác giả kết luận các phép thử dựng hình với hệ thống cùng quy mô cho thấy tăng tốc có thể đi cùng chất lượng và khả năng điều khiển; kết quả thời gian thực được báo cáo trong cấu hình hai GPU máy trạm."
+      ],
+      "same_event_coverage_ids": [
+        "0355d5fd777971ed2ee6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "PixRenderer generative rendering system",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm tác giả: PixRenderer chạy nhanh gấp đôi mô hình dùng 3D VAE trên một GPU, cùng chất lượng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.41443"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.4,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that PixRenderer outperformed streaming renderers of similar size, or in which areas.",
+            "fix": "State that it beat similar-size streaming renderers in general rendering, long-horizon rollouts and geometry-conflict control (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The controllability feature is missing: a user-set adherence strength decides how closely each reference, from a precise depth map to coarse boxes, is followed, even after four-step distillation.",
+            "fix": "Add one sentence on the adjustable adherence strength and the range of reference inputs (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "16367ef5abc2cb63fdffb5f99b9b634b07808fa4ea26f7085d3b2faf996e8031",
+        "scored_at": "2026-12-25T05:10:09.063491+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "a261161f310d2673dc5c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.40964",
+      "key_points": [
+        "Nhóm nghiên cứu giới thiệu MoRA-World, môi trường mô phỏng kết hợp video và hướng dẫn 3D để tạo cảnh robot thao tác. Trong ba nhiệm vụ trên bàn và hai nhiệm vụ di chuyển, tỷ lệ thành công trung bình trên robot thật đạt 66% với các chính sách điều khiển được huấn luyện hoặc tinh chỉnh bằng dữ liệu OMP, so với 18% ở nhóm đối chứng.",
+        "Nhóm tác giả nêu khó khăn của việc thử nhiều lần trên robot thật: phần cứng tốn kém và phải đặt lại cảnh sau mỗi lượt. Họ dùng OMP để biến một lần làm mẫu thành chương trình tạo thao tác cho cách sắp xếp mới, rồi ghép các quỹ đạo đã kiểm chứng trong mô phỏng với hình ảnh do MoRA-World tạo.",
+        "Phép so sánh đo tỷ lệ hoàn thành nhiệm vụ trung bình trên robot thật: 18% với chính sách điều khiển gốc và 66% với chính sách học thêm từ dữ liệu OMP, trên đúng năm nhiệm vụ được nêu.",
+        "Nhóm tác giả kỳ vọng cách kết hợp này giúp biến trải nghiệm thực tế hạn chế thành nhiều tình huống mô phỏng để học và đánh giá robot; kết quả thành công nêu trên chỉ thuộc ba nhiệm vụ trên bàn và hai nhiệm vụ di chuyển đã thử."
+      ],
+      "same_event_coverage_ids": [
+        "c72b9be216d87c38be8b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MoRA-World robot-learning simulator",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nghiên cứu MoRA-World: robot học thêm từ dữ liệu mô phỏng đạt tỷ lệ thành công trung bình 66%",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.40964"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.5,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader misses the scale behind the simulator and its live use.",
+            "fix": "Mention pretraining on more than 5,000 hours of manipulation video across seven robot platforms and human hands, and live VR teleoperation at 24 fps (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The description of OMP leaves out that a coding agent writes the task program and that the program replans after failures.",
+            "fix": "Say a coding agent turns one demonstration into a task program that plans motions for new layouts and replans after failures (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "df8e9fdfb1a476af9f4e91cae5b860e3034719af02d15dec746f697fae864f6e",
+        "scored_at": "2026-12-25T05:10:09.063552+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7cc1fbd203bd91456a9f",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.31967",
+      "key_points": [
+        "Qua phân tích 210 kiến trúc và benchmark (bài đánh giá theo tiêu chí chung), nhóm tác giả nhận thấy các nhóm tác nhân AI có thể thay đổi cách phối hợp hoạt động tốt hơn quy trình cố định. Tác nhân AI ở đây là chương trình được giao thực hiện một phần việc trong nhóm.",
+        "Theo nhóm tác giả, quy trình cố định có thể hiệu quả với việc ngắn nhưng dễ mất ngữ cảnh qua các phiên, phát sinh lỗi dây chuyền khi sửa tài nguyên chung và mất kinh nghiệm phối hợp khi thay tác nhân.",
+        "Trong phân tích 210 kiến trúc và bài đánh giá, việc điều chỉnh cách trao đổi, cập nhật mã phối hợp từ các lượt chạy trước và lưu quy tắc làm việc chung giúp nhóm vượt quy trình cố định và giữ hiệu suất khi thay tác nhân.",
+        "Theo nhóm tác giả, độ tin cậy dài hạn của tổ chức tác nhân AI vẫn là thách thức lớn: độ chính xác giảm mạnh trong các nhiệm vụ doanh nghiệp phức tạp và mô phỏng kéo dài nhiều năm."
+      ],
+      "same_event_coverage_ids": [
+        "eaac322f1631c1aa59e7"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Organizational AGI and persistent multi-agent systems",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Phân tích 210 kiến trúc và bài đánh giá AI: nhóm tác nhân thích nghi vượt quy trình cố định",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.31967"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.3,
+        "answers": {
+          "what": 4,
+          "why": 7,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [
+          {
+            "kind": "main_event_missing",
+            "summary_text": "",
+            "explanation": "The paper's main contribution is formulating Organizational AGI, a persistent self-evolving agent organization, together with five work levels, a two-axis maturity framework, a four-module architecture and a cost-benefit self-evolution objective (outlet:p004). The Vietnamese reports only the supporting 210-architecture analysis."
+          }
+        ],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader never learns that the paper proposes Organizational AGI, a shift from a single model to a persistent, self-evolving agent organization that adapts its roles, communication, memory and rules under safety controls.",
+            "fix": "Lead with the proposal and briefly list its formal parts: five work levels, a maturity framework separating autonomy from assurance, a four-module architecture, and a cost-benefit self-evolution objective (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The motivating contrast is missing: human progress comes from lasting organizations, while AI concentrates capability in standalone models or temporary pipelines.",
+            "fix": "Add the human-organization analogy and say the shared-file errors come from unchecked edits (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c179ef1b92af6c4d763b312aef6a7027abbae43d19aba4b30e11f82b8dc2b0db",
+        "scored_at": "2026-12-25T05:10:09.063635+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2a2a7739e5b8bc18e23c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.41057",
+      "key_points": [
+        "The paper proposes Nesterov Policy Optimization, an off-policy reinforcement-learning algorithm derived from Policy Mirror Descent.",
+        "Its authors describe a Nesterov-updated anchor policy intended to stabilize learning from stale, mismatched rollouts."
+      ],
+      "same_event_coverage_ids": [
+        "4d44448bd0ec3c0a64a8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nesterov Policy Optimization",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
