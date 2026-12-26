@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T07:08:48.786985+00:00",
-  "input_generated_at": "2026-12-26T06:47:04Z",
+  "generated_at": "2026-12-26T09:08:38.449258+00:00",
+  "input_generated_at": "2026-12-26T08:46:59Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -322141,10 +322141,10 @@
       "use_original_title": false,
       "source_url": "https://news.ycombinator.com/item?id=51052163",
       "key_points": [
-        "Đoạn tin ghi nguồn CNBC cho biết AI đang đẩy nhanh các cuộc tấn công mạng vào doanh nghiệp hằng ngày, dù thủ đoạn vẫn quen thuộc; các sự cố được nêu trải từ tài khoản hưu trí, dây chuyền lắp ráp đến tủ lạnh tại một chuỗi siêu thị Pháp.",
-        "Theo đoạn tin này, kẻ tấn công vẫn vào hệ thống qua email lừa đảo và mật khẩu yếu, những sai sót con người dễ mắc phải.",
-        "Lior Div, CEO công ty bảo mật AI 7AI, nhận xét các cuộc tấn công không quá tinh vi nhưng diễn ra nhanh và dồn dập.",
-        "Herr cho rằng các biện pháp bảo vệ cơ bản vẫn cần thiết khi tin tặc tận dụng mật khẩu bị lộ và email giả mạo; ông nhấn mạnh xác thực nhiều yếu tố, công cụ tạo mật khẩu và cập nhật phần mềm."
+        "Đoạn tin ghi nguồn CNBC cho biết AI đang đẩy nhanh các cuộc tấn công mạng, gây gián đoạn từ tài khoản hưu trí, dây chuyền sản xuất đến tủ lạnh của một chuỗi siêu thị Pháp.",
+        "Theo đoạn tin, email lừa đảo và mật khẩu yếu vẫn giúp kẻ tấn công xâm nhập hệ thống, dù AI làm tăng tốc độ tấn công.",
+        "Herr nói các thủ đoạn hiện nay không khác những gì ông quan sát trong khoảng ba thập kỷ làm việc trong ngành. Lior Div, CEO của 7AI, nhận xét các cuộc tấn công không quá tinh vi nhưng diễn ra nhanh và dồn dập.",
+        "Herr nhấn mạnh các biện pháp bảo vệ cơ bản vẫn cần thiết: xác thực nhiều yếu tố, dùng công cụ tạo mật khẩu và cập nhật phần mềm. Đoạn tin đồng thời lưu ý những tiến bộ nhanh của AI cũng đem lại rủi ro mới."
       ],
       "same_event_coverage_ids": [
         "9a1e800322dd2b382842"
@@ -322161,7 +322161,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AI đẩy nhanh các cuộc tấn công mạng hằng ngày, nhưng email lừa đảo và mật khẩu yếu vẫn là lối vào",
+      "editorial_headline_vi": "AI đẩy nhanh tấn công mạng, làm ngưng hoạt động nhiều hệ thống; thủ đoạn vẫn quen thuộc",
       "summary_sources": [
         {
           "id": "outlet",
@@ -322178,25 +322178,20 @@
         "answers": {
           "what": 10,
           "why": 9,
-          "notable": 8,
-          "meaning": 6
+          "notable": 7,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "notable",
+            "problem": "The only concrete new-risk example is missing, so the 'new risks' line stays abstract.",
+            "fix": "Add that Artex, an AI-powered tool launched by researchers in China this year to make networks safer, was quickly exploited by hackers (outlet:p004)."
+          },
+          {
             "question": "meaning",
-            "problem": "The reader is not told the source's caveat that new AI risks are real. AI researchers in China launched Artex to make networks safer, and hackers quickly exploited it.",
-            "fix": "Add a sentence on Artex being exploited and on the source's point that it does not downplay the new risks from rapid AI advances (p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "Herr's evidence for 'familiar tactics' is missing: his observation that the methods have not changed over roughly three decades. So is the context of his webinar for retirement account holders and advisors.",
-            "fix": "Include Herr's three-decade comparison and the webinar context (p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "'các sự cố được nêu trải từ...' is weaker than the source, which says the attacks are shuttering those systems.",
-            "fix": "Say the attacks have shut down retirement accounts, assembly lines and refrigerators at a French supermarket chain (p004)."
+            "problem": "Herr's advice is not tied to its audience.",
+            "fix": "Mention that Herr gave the warning in a webinar for retirement account holders and advisors (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -322204,8 +322199,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "f3bd77017e457f2e64746941b232783465ca1fbc5d340a06d015d101b45acee7",
-        "scored_at": "2026-12-26T07:08:07.931398+00:00"
+        "prose_sha256": "0e33be05142e02e095d4ddea653cdc4fcfff42018b7736d847b28beef41effae",
+        "scored_at": "2026-12-26T09:07:50.253647+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -322228,10 +322223,10 @@
       "use_original_title": true,
       "source_url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
       "key_points": [
-        "Pydantic công bố bản 1.0 của AI Harness và Pax, bộ công cụ điều phối và chương trình AI chạy trong terminal, được xây trên các thành phần mới để xử lý thông điệp của AI agent (phần mềm AI thực hiện tác vụ qua công cụ).",
-        "Theo Pydantic, thông điệp từ người giám sát, agent khác hoặc nguồn dữ liệu bên ngoài xuất hiện giữa phiên làm việc không khớp rõ với các loại thông điệp mà nhiều API mô hình hỗ trợ.",
-        "Pydantic nêu trường hợp lời nhắn của agent khác: nếu không xác định đúng nguồn, mô hình có thể hiểu đó là lời của người dùng hoặc người vận hành hệ thống. Hãng cũng cho biết các bản chuyển tiếp API và mô hình cũ hoặc yếu hơn vẫn có thể thiếu khả năng nhận chỉ dẫn hệ thống xuất hiện giữa cuộc trò chuyện.",
-        "Pydantic kỳ vọng các thành phần mới giúp người xây dựng agent tránh lỗi gán sai nguồn chỉ dẫn; đây là đánh giá của hãng, trong khi nhiều bản chuyển tiếp API và mô hình vẫn thiếu hỗ trợ cần thiết."
+        "Ngày 22/12, Pydantic công bố Pydantic AI Harness và Pax 1.0: bộ công cụ điều phối agent (phần mềm AI thực hiện tác vụ qua công cụ) và agent chạy trong terminal. Theo hãng, Harness SDK đã có hơn 100 khả năng và tích hợp, gồm hơn một chục môi trường chạy cách ly và hệ thống duy trì tác vụ.",
+        "Pydantic giải thích rằng nguồn thông điệp ảnh hưởng đến cách mô hình phân biệt chỉ dẫn từ người vận hành, người dùng và dữ liệu không đáng tin. Theo hãng, thông báo từ agent khác, bộ giám sát và các cập nhật giữa phiên khó khớp với những loại thông điệp API hiện có.",
+        "Hãng nói API vẫn chưa có cách biểu diễn riêng cho dữ liệu ngoài không đến từ lệnh gọi công cụ, nên bộ điều phối phải dùng thẻ tùy chỉnh và chống thẻ giả.",
+        "Pydantic kỳ vọng các thành phần mới sẽ giúp người xây dựng bộ điều phối agent khó vô tình tạo ra lỗi xử lý thông điệp hơn. Hãng tự đánh giá agent xây trên bộ công cụ của mình thuộc nhóm đáng tin cậy và ổn định nhất vào cuối năm 2026; đó là nhận định của Pydantic."
       ],
       "same_event_coverage_ids": [
         "7d110aef1e22d3bab769"
@@ -322247,7 +322242,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Pydantic ra mắt AI Harness và Pax 1.0, tìm cách giữ đúng nguồn gốc thông điệp cho AI agent",
+      "editorial_headline_vi": "Pydantic công bố AI Harness và Pax 1.0, nói công cụ mới giúp tránh gán nhầm nguồn thông điệp",
       "summary_sources": [
         {
           "id": "outlet",
@@ -322262,34 +322257,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.25,
+        "value": 7.55,
         "answers": {
-          "what": 8,
-          "why": 8,
-          "notable": 6,
-          "meaning": 7
+          "what": 9,
+          "why": 7,
+          "notable": 7,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader hears only about missing support and does not learn that the major labs added native mid-conversation system messages starting in early summer, with Google last earlier this month.",
-            "fix": "Add the labs' native support and its timing, then say proxies, inference provider APIs and older or weaker models still lack it (outlet:p047)."
+            "question": "meaning",
+            "problem": "The reader misses the article's own stated limit: stronger models may need less harness, as Freehand shows.",
+            "fix": "Add that Pydantic admits 'as models grow stronger, the best harness is the one that decides the least' (Microsoft's Freehand), but says lower-tier models and many scenarios still need guardrails, durable execution and similar features (outlet:p004, p007, p022)."
           },
           {
             "question": "notable",
-            "problem": "The gap Pydantic stresses is missing: there is no native way to mark external data or alerts that are not tool results.",
-            "fix": "Say there is still no native way to represent external data or state updates that do not come from a tool call, so harnesses rely on custom tags and forgery protections (outlet:p047)."
+            "problem": "The reader is not told that labs have begun supporting mid-conversation system messages, so the remaining gap looks larger than the source states.",
+            "fix": "Say labs added native mid-conversation system messages from early summer, Google last this month, but many proxies, provider APIs and older models still lack it, and external data still has no native type (outlet:p047)."
+          },
+          {
+            "question": "why",
+            "problem": "The headline states that the new tools prevent misattributed message sources. p033 only says they address the root cause of 'these issues' (bugs of a kind described in paragraphs not supplied).",
+            "fix": "Keep the claim at the source's strength: the new primitives aim to make it hard for harness engineers to accidentally introduce bugs when handling agent transcripts (outlet:p033)."
           },
           {
             "question": "what",
-            "problem": "The release date and the size of the product are missing.",
-            "fix": "Add the December 22 release and that the Harness SDK has 100+ capabilities and integrations, including sandboxes and durable execution engines (outlet:p001)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Pydantic's stated conclusion is weaker in the Vietnamese than in the source.",
-            "fix": "Attribute to Pydantic its claim that agents built on its stack are the most trustworthy and reliable, and its hope that others handling agent transcripts will adopt similar primitives (outlet:p033)."
+            "problem": "The reader misses the named presets and the Pax beta timeline.",
+            "fix": "Mention the Coder() and Freehand() presets, computer and browser use, the June v0 and the November Pax beta (outlet:p001)."
           }
         ],
         "writer_boats": [
@@ -322297,8 +322292,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e67e9153dc718f9f5011a40891a81c29ad5affd43c33b6b848809d23dbe2344d",
-        "scored_at": "2026-12-26T05:05:30.324670+00:00"
+        "prose_sha256": "cf54669ecd3b505e1c5ddf8c399939320fa5ef56e530b98e81b32e5010cdc80f",
+        "scored_at": "2026-12-26T09:07:50.253688+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -322323,10 +322318,10 @@
       "use_original_title": false,
       "source_url": "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global",
       "key_points": [
-        "Hơn 3.000 robot làm việc tại nhà máy Longxing của Seres ở Trùng Khánh; các khâu vận chuyển vật liệu, hàn và sơn được tự động hóa hoàn toàn. SCMP cho biết nhà máy rộng gần một triệu mét vuông và được xây dựng với vốn đầu tư vượt 12,5 tỷ nhân dân tệ.",
-        "SCMP đặt việc Seres và Huawei ứng dụng AI cùng robot trong bối cảnh Trung Quốc muốn dùng các lực lượng sản xuất mới để nâng cấp nền công nghiệp.",
-        "Tại dây chuyền Aito, phóng viên SCMP thấy cánh tay robot thao tác trên xe đang lắp ráp và một màn hình hiển thị bản sao số của quá trình sản xuất. Bản sao số này cho phép theo dõi hoạt động nhà máy theo thời gian thực.",
-        "Qua chuyến thăm nhà máy, SCMP xem hoạt động của Seres và Huawei là một nỗ lực dùng AI và robot để thay đổi cách sản xuất ô tô và trải nghiệm lái xe."
+        "Hơn 3.000 robot vận hành tại nhà máy Longxing của Seres ở Trùng Khánh, nơi các khâu vận chuyển vật liệu, hàn và sơn được tự động hóa hoàn toàn. SCMP cho biết nhà máy rộng gần một triệu mét vuông, với vốn đầu tư vượt 12,5 tỷ nhân dân tệ.",
+        "Theo tác giả bài viết trên SCMP, Trung Quốc muốn dùng “lực lượng sản xuất chất lượng mới” để nâng cấp nền công nghiệp; Seres và Huawei đang ứng dụng AI cùng robot vào sản xuất ô tô.",
+        "Tại dây chuyền Aito, thương hiệu xe điện chung của Seres và Huawei, phóng viên SCMP thấy cánh tay robot thao tác trên xe đang lắp ráp. Một màn hình hiển thị bản sao số của quá trình sản xuất, cho phép theo dõi hoạt động nhà máy theo thời gian thực.",
+        "SCMP nhận xét AI vừa là lợi thế bán hàng của Seres vừa là rào cản khi hãng vươn ra quốc tế."
       ],
       "same_event_coverage_ids": [
         "270fb72bfa3dc71570a3"
@@ -322340,7 +322335,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Hơn 3.000 robot vận hành tại nhà máy Longxing của Seres, theo ghi nhận của SCMP",
+      "editorial_headline_vi": "Hơn 3.000 robot tại nhà máy Seres; SCMP nói AI vừa giúp bán xe vừa cản hãng vươn ra quốc tế",
       "summary_sources": [
         {
           "id": "outlet",
@@ -322353,29 +322348,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.4,
+        "value": 9.5,
         "answers": {
           "what": 9,
-          "why": 9,
-          "notable": 9,
-          "meaning": 5
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader never learns the source's main framing: at Seres, AI is both a selling point and a barrier to going global.",
-            "fix": "Add one sentence that SCMP presents AI as both a selling point for Seres and an obstacle to its overseas expansion (outlet:p001), without inventing why it is an obstacle, because the supplied text does not say."
-          },
-          {
-            "question": "notable",
-            "problem": "Aito appears without explanation, so the reader cannot tell it is the joint EV brand of Seres and Huawei.",
-            "fix": "Say that Aito is the joint electric-vehicle brand of Seres and Huawei (outlet:p005)."
-          },
-          {
-            "question": "why",
-            "problem": "The policy term loses \"quality\", which blurs China's official slogan.",
-            "fix": "Render it as \"lực lượng sản xuất chất lượng mới\" (new quality productive forces), as in outlet:p003."
+            "question": "what",
+            "problem": "The reader does not learn that Seres and Huawei apply AI to the driving experience as well as to manufacturing.",
+            "fix": "Add that AI and robotics are changing both how cars are made and the experience of driving them (outlet:p003)."
           }
         ],
         "writer_boats": [
@@ -322383,8 +322368,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7c1ab891f0354e1136f2a4d0bdde377ea93c8c9d0422f1a30b602e21065eb130",
-        "scored_at": "2026-12-26T07:03:35.160495+00:00"
+        "prose_sha256": "0ce99d82226c629f1c2b30d99c2cb69ef78a978f0dae2149f77f1964e03202ea",
+        "scored_at": "2026-12-26T09:07:50.253585+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -322476,6 +322461,206 @@
         "2102bf56ec25d6090738"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "ee7f21222a1f2197670c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source",
+      "key_points": [
+        "Theo Wallstreetcn được Pandaily dẫn lại, inclusionAI của Ant Group mở mã nguồn Ling-3.3-flash ngày 26/12. Mô hình có tổng cộng 560 tỷ tham số, kích hoạt 25 tỷ tham số cho mỗi token và hỗ trợ ngữ cảnh dài một triệu token.",
+        "Thẻ mô hình mô tả Ling-3.3-flash là mô hình đa phương thức, nhận văn bản, ảnh và video, với giấy phép MIT. Thẻ này cho biết mô hình dùng cấu trúc MoE, trong đó mỗi token chỉ kích hoạt một số nhóm xử lý thay cho toàn bộ nhóm.",
+        "Theo số liệu inclusionAI công bố, trên bài kiểm tra GDP.pdf, tỷ lệ tác vụ mà Ling-3.3-flash đáp ứng mọi yêu cầu tăng từ 24,8% ở Ling-3.2-flash lên 38,0%.",
+        "Các kết quả inclusionAI công bố cho thấy Ling-3.3-flash đạt điểm cao hơn Ling-3.2-flash trên một số bài đánh giá, nhưng thẻ mô hình lưu ý nhóm đã chỉnh sửa cách thiết lập một số bài kiểm tra. Cụ thể, inclusionAI nói họ đã sửa thang chấm hoặc tài liệu của 32 trong 87 tác vụ SkillsBench và bổ sung biện pháp chống khai thác bài kiểm tra ở Toolathlon."
+      ],
+      "same_event_coverage_ids": [
+        "a5c5e8997a511db13e41"
+      ],
+      "split_coverage_ids": [],
+      "subject": "inclusionAI Ling-3.3-flash",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "inclusionAI mở mã nguồn Ling-3.3-flash; hãng báo kết quả GDP.pdf cao hơn bản trước",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.85,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 6,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The headline and a full paragraph go to GDP.pdf, a secondary benchmark. The reader misses the main reported result.",
+            "fix": "Lead with the Artificial Analysis Intelligence Index v5.1.1 score of 41, up from 30 for Ling-3.2-flash at the same parameter scale, as reported by inclusionAI (outlet:p006). GDP.pdf can stay as a supporting figure."
+          },
+          {
+            "question": "notable",
+            "problem": "The hallucination result is missing.",
+            "fix": "Add that inclusionAI says the AA-Omniscience hallucination rate fell 40%, from 34.7% to 20.8%, while accuracy rose from 31.8% to 34.0% (outlet:p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told what the new version improves.",
+            "fix": "Say that, per Wallstreetcn, the model improves on complex agent tasks, multimodal understanding and inference efficiency, and keeps the same parameter scale as its predecessor (outlet:p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader gets no sense of what it takes to run the model.",
+            "fix": "Add that serving the 1M-token context needs eight 141GB-class GPUs such as H200 or B200, and that a four-GPU GB300 setup has been verified (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Toolathlon caveat is incomplete.",
+            "fix": "Add that inclusionAI also improved 28 of 108 Toolathlon tasks (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a1c3f5c95a3b2b683a26320057d8767733a48813b2c8d19f4d5efc6011ff41e6",
+        "scored_at": "2026-12-26T09:03:40.760448+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9b74696003489a3aa48d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b50fa950476b78683257"
+      ],
+      "split_coverage_ids": [],
+      "subject": "LLM medical advice under patient resistance",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "ff1b26fb61def49f92c9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/",
+      "key_points": [
+        "DeepSeek thêm khả năng tìm kiếm ảnh vào Search API, cho phép nhà phát triển tạo ứng dụng tìm ảnh bằng mô tả văn bản, ảnh mẫu hoặc một vùng được chọn trong ảnh.",
+        "Dịch vụ chạy trên công cụ tìm kiếm của DeepSeek; người dùng có thể kết hợp ảnh với chỉ dẫn bằng văn bản để điều chỉnh kết quả.",
+        "Theo TechNode, mỗi truy vấn có thể trả tối đa 50 kết quả gồm ảnh và văn bản, với mức giá giống tìm kiếm văn bản thông thường. Các cách dùng được bài viết nêu gồm nhận diện sản phẩm và tìm những vật thể có hình dáng tương tự.",
+        "TechNode cho biết tính năng mới mở rộng bộ công cụ Search và Fetch API của DeepSeek sang tìm kiếm thông tin hình ảnh, trong đó có nhận diện sản phẩm và tìm vật thể tương tự."
+      ],
+      "same_event_coverage_ids": [
+        "08c00be24aeda1200f13",
+        "21bd9229e6cc062a74be"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek Search API image search",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DeepSeek thêm tìm kiếm ảnh vào Search API, giá mỗi truy vấn bằng tìm kiếm văn bản",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.7,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn what the Search and Fetch APIs are or when they launched.",
+            "fix": "Add that the Search and Fetch APIs launched in October and give AI agents real-time web search results and webpage content (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "'vật thể có hình dáng tương tự' narrows 'visually similar' to shape only.",
+            "fix": "Use 'vật thể trông tương tự', which covers the full meaning of 'visually similar objects' (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "15ed9cf62809610f261ef144266cff5488daae76a123768938eee12255375269",
+        "scored_at": "2026-12-26T09:03:40.760494+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
