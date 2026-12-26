@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T11:06:19.824985+00:00",
-  "input_generated_at": "2026-12-26T10:47:07Z",
+  "generated_at": "2026-12-26T13:04:40.583948+00:00",
+  "input_generated_at": "2026-12-26T12:46:58Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -322793,6 +322793,40 @@
         "9d806f9505a6ed2f5cc7"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "905a1807e9d4dca99c1a",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en/",
+      "key_points": [
+        "The author says Claude Opus 5.6 merged 98 pull requests into the app’s main branch over 42 hours, from December 23 to December 25.",
+        "The author reports that builds, SwiftLint, and more than 600 unit and UI tests passed during the refactor.",
+        "The author says they installed the app on their iPhone and began a forensic audit after their Claude Pro quota reached 99%."
+      ],
+      "same_event_coverage_ids": [
+        "8ea3e43342fd6528e2ea"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude Opus 5.6 in an iOS and watchOS app refactor",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
