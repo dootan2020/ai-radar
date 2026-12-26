@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T09:08:38.449258+00:00",
-  "input_generated_at": "2026-12-26T08:46:59Z",
+  "generated_at": "2026-12-26T11:06:19.824985+00:00",
+  "input_generated_at": "2026-12-26T10:47:07Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -322661,6 +322661,138 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "aa2d3172dc2dfba8415e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "key_points": [
+        "Google đang thay Gems, các phiên bản Gemini tùy chỉnh cho từng việc, bằng Skills; tính năng mới có sẵn cho cả người dùng trả phí lẫn miễn phí. Với tài khoản Google cá nhân, quá trình chuyển đổi bắt đầu từ tháng 11/2026 và Gems đã lưu sẽ tự động thành Skills nếu người dùng không xóa trước.",
+        "Người dùng có thể gọi một Skill bằng dấu gạch chéo ngược kèm tên, hoặc Gemini sẽ tự nạp khi cho rằng Skill đó cần thiết. Mỗi Skill có tên, phần mô tả và chỉ dẫn bằng văn bản; trang tạo Skills cho phép nhập các phần này thủ công hoặc mô tả yêu cầu trong cuộc trò chuyện với Gemini.",
+        "Skills có thể tự nạp trong cuộc trò chuyện khi Gemini cho là cần; WIRED nêu ví dụ Skill gợi ý ý tưởng xuất hiện lúc người dùng động não. Một ví dụ khác của Google được WIRED dẫn là Skill chuẩn bị cuộc họp theo cùng các mục và định dạng mỗi lần.",
+        "Theo WIRED, điểm thay đổi là Skills dùng được trong bất kỳ cuộc trò chuyện Gemini nào và có thể kết hợp nhiều Skills, thay vì mỗi Gem nằm trong cuộc trò chuyện riêng. Skills đã dùng được, nhưng hiện chưa thể chia sẻ với người khác hoặc thêm tệp từ Google Drive và Gemini Notebook; Google nói các tính năng này sẽ được chuyển sang sau."
+      ],
+      "same_event_coverage_ids": [
+        "c4a2f17c1d8cdc8bd5a3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Gemini Skills",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google đang thay Gems bằng Skills trong Gemini, miễn phí nhưng hiện chưa thể chia sẻ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.85,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The text gives only the date for personal accounts. A Workspace reader would not know that their own switch comes later.",
+            "fix": "Add that Workspace Business accounts switch in March 2027 and Workspace Education accounts in June 2027 (outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 repeats the auto-load point already made in paragraph 2, and the reader never learns how to move a Gem over by hand to check that it still works.",
+            "fix": "Replace the repeated auto-load sentence with the manual path: copy the Gem's name, description and instructions into Settings > Skills > Create manually, and use Download and Replace Skill to bring over knowledge files (outlet:p007-p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "Only one of Google's own examples appears, so the reader sees less of what Skills can do.",
+            "fix": "Add Google's example of a Skill that gives multiple perspectives on a topic (outlet:p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5fec81b7b545f357e3b639182e9d986039216c446bdc4edb90dd590693ef72b3",
+        "scored_at": "2026-12-26T11:04:52.344966+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1bb7eec51b988618c5f9",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "key_points": [
+        "Apple cho biết AI đang buộc hãng rút ngắn thời gian từ khi phát hiện lỗ hổng đến khi phát hành bản vá.",
+        "Apple cho biết sẽ phát hành bản vá chỉ dành cho bảo mật khi cần.",
+        "Theo bài viết, Apple xử lý 798 lỗ hổng iOS trong năm 2026, so với 356 trong năm 2025."
+      ],
+      "same_event_coverage_ids": [
+        "e316c71b1b974cec90be"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI và tần suất cập nhật bảo mật phần mềm",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "a8a900a248434b4f46e6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trang README mô tả một repository và cách dùng, nhưng không đưa ra thông báo phát hành hay sự kiện cụ thể.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9d806f9505a6ed2f5cc7"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
