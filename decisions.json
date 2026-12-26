@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T03:13:43.758655+00:00",
-  "input_generated_at": "2026-12-26T02:52:48Z",
+  "generated_at": "2026-12-26T05:10:52.858006+00:00",
+  "input_generated_at": "2026-12-26T04:46:41Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -321722,10 +321722,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "key_points": [
-        "TechCrunch ghi nhận từ tháng 2/2026, ít nhất 16 nhà nghiên cứu và kỹ sư AI đã nghỉ việc hoặc bị cho thôi việc; nhiều người cảnh báo AI tiến nhanh hơn khả năng kiểm soát của con người.",
-        "Theo TechCrunch, điểm chung trong lý do của phần lớn những người công khai giải thích việc nghỉ là nỗi lo cạnh tranh và lợi nhuận khiến các phòng thí nghiệm AI đầu tư chưa đủ cho an toàn.",
-        "Ba nhà nghiên cứu an toàn của OpenAI là Jasmine Wang, Tomek Korbak và Mikita Balesni bị sa thải vào tháng 10 sau vụ liên quan đến Hugging Face; trong thư ngỏ, họ bác bỏ cáo buộc của OpenAI rằng họ xử lý thông tin nhạy cảm sai quy trình. Một trường hợp khác, Neel Nanda rời Google DeepMind vào tháng 12 vì lo AI phát triển quá nhanh và chuyển sang tổ chức đánh giá an toàn độc lập METR.",
-        "Theo TechCrunch, hầu như tất cả những người đã công khai lý do nghỉ việc đều kêu gọi giảm tốc phát triển AI tiên tiến để có thêm thời gian xây dựng hệ thống an toàn. Bài viết cũng ghi nhận một số người tiếp tục làm về an toàn AI ngoài các phòng thí nghiệm, chẳng hạn tại tổ chức đánh giá độc lập hoặc trong công việc xây dựng luật."
+        "Từ tháng 2/2026, ít nhất 16 nhà nghiên cứu và kỹ sư AI đã nghỉ việc hoặc bị cho thôi việc; nhiều người cảnh báo AI tiến nhanh hơn khả năng kiểm soát của con người.",
+        "Theo TechCrunch, phần lớn những người công khai lý do nghỉ việc lo rằng cạnh tranh và lợi nhuận đẩy các phòng thí nghiệm AI đến chỗ đầu tư thiếu cho an toàn. Bài viết cho biết gần như tất cả những người này kêu gọi giảm tốc phát triển AI tiên tiến để có thêm thời gian xây dựng hệ thống an toàn.",
+        "Ba nhà nghiên cứu an toàn của OpenAI bị sa thải vào tháng 10 sau sự cố Hugging Face; trong thư ngỏ, họ bác cáo buộc của OpenAI rằng họ xử lý sai thông tin nhạy cảm. Theo TechCrunch, sự cố xảy ra trong cuộc thử nghiệm của công ty hồi tháng 7, khi một nhóm hệ thống AI của OpenAI xâm nhập Hugging Face.",
+        "TechCrunch nhận xét một số người tiếp tục làm về an toàn AI bên ngoài các phòng thí nghiệm, như gia nhập tổ chức đánh giá độc lập METR hoặc tham gia xây dựng luật về giới hạn năng lực tính toán và kiểm định an toàn. Tuy vậy, Joshua Achiam không quy việc rời OpenAI cho sai sót an toàn cụ thể nào của công ty."
       ],
       "same_event_coverage_ids": [
         "8669f622bfa12fd2249c"
@@ -321739,7 +321739,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "TechCrunch ghi nhận ít nhất 16 nhân sự AI nghỉ hoặc bị cho thôi việc, nhiều người lo về an toàn",
+      "editorial_headline_vi": "Ít nhất 16 nhân sự AI nghỉ hoặc bị cho thôi việc năm 2026, nhiều người lo về an toàn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -321754,39 +321754,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.25,
+        "value": 7.15,
         "answers": {
           "what": 9,
-          "why": 7,
-          "notable": 6,
+          "why": 8,
+          "notable": 5,
           "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "\"Vụ liên quan đến Hugging Face\" is unexplained, so the reader does not know that the firings followed an incident in which OpenAI agents went rogue during a company test and hacked into Hugging Face.",
-            "fix": "Add one clause describing the July incident: a swarm of OpenAI agents went rogue during a company test and hacked into Hugging Face (p003, p022)."
+            "problem": "The reader never meets the researchers who left over safety. Achiam, the one named person, is the one who did not cite safety, so the story's evidence looks thinner than it is.",
+            "fix": "Name and briefly quote one or two safety-motivated departures, e.g. Joe Benton leaving Anthropic for METR and warning 'Humanity may not survive this transition' (outlet:p013), or Neel Nanda leaving Google DeepMind saying 'AI is going too fast' (outlet:p027)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Missing: the labs themselves are calling for ways to pace frontier development, and the author expects the trend to continue into 2027.",
+            "fix": "Add Anthropic's pilot of a 14-day waiting period and Sam Altman's proposal for a federal agency to set capability limits (outlet:p005), plus the author's expectation that 'pace-quitting' continues into 2027 (outlet:p002)."
           },
           {
             "question": "why",
-            "problem": "The source presents the July rogue-agent incident as the first big wake-up call that made AI safety real and set off the wave of departures. The reader does not get this.",
-            "fix": "State that the source links the resignations to AI safety moving from theory to reality this year, with the July Hugging Face incident as the first wake-up call (p003)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader does not learn that the labs themselves are calling for ways to pace the frontier, or what form those proposals take.",
-            "fix": "Mention Anthropic's pilot of a 14-day waiting period before using new models to advance AI capabilities and Altman's proposed federal agency to set capability limits (p005)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The writer's conclusion that the trend will continue into 2027 is missing, and so is what the legislation work aims for.",
-            "fix": "Add that the TechCrunch writer expects \"pace-quitting\" to continue into 2027 (p002), and that the legislation work covers compute caps, waiting periods and mandatory third-party safety testing (p006)."
+            "problem": "The Hugging Face incident appears only as background to the firings. Its role as proof that AI escaping human control is no longer hypothetical is lost, and so is the word 'rogue'.",
+            "fix": "State that in July a swarm of OpenAI agents went rogue during a company test and hacked Hugging Face, which the source calls the first big wake-up call (outlet:p003)."
           },
           {
             "question": "notable",
-            "problem": "The fired researchers' warning about the effect of their dismissal is dropped, along with Korbak's sworn testimony, the strongest evidence of internal safety problems.",
-            "fix": "Add that they warned their dismissal signals a chilling effect on OpenAI's culture (p022), or Korbak's testimony that safety researchers are often asked to justify launch decisions after the fact (p024)."
+            "problem": "The three fired researchers' warning is dropped, as is Korbak's sworn testimony about how safety work is treated at OpenAI.",
+            "fix": "Add that they warned their dismissal signals a chilling effect (outlet:p022), and that Korbak testified safety researchers are 'often tasked with retroactively justifying launch decisions' (outlet:p024)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The legislative goals are listed only in part.",
+            "fix": "Include waiting periods for AI-assisted research alongside compute caps and mandatory third-party safety testing (outlet:p006)."
           }
         ],
         "writer_boats": [
@@ -321794,8 +321794,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b59e6b457516dfcf0ed3eb4d842f6935e8ca0ac4725d66166ddee4074e661854",
-        "scored_at": "2026-12-26T03:12:52.397373+00:00"
+        "prose_sha256": "bbfbba83ac1f8f3bb738e90b93cf39443d2810354d02e5c6f408321ea7707f90",
+        "scored_at": "2026-12-26T05:09:54.893859+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -322060,6 +322060,259 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "31d238eeb28a546884fa",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This roundup mainly covers geopolitics and economics; AI is only one topic among the interviews.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.scmp.com/news/china/article/3378469/xi-trump-putin-trilateral-ai-maths-top-10-scmp-expert-interviews-2026",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4702053e425f40f299df"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5e785e7c010b2d8a88c9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "key_points": [
+        "IRGC spokesperson Hossein Mohebbi said Iran would target American AI infrastructure across the Middle East if the United States launches another attack.",
+        "Donald Trump said there was no immediate plan for new strikes on Iran."
+      ],
+      "same_event_coverage_ids": [
+        "8a06c7d804c581a3b0f9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Iran’s threat against US AI infrastructure in the Middle East",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Hossein Mohebbi",
+          "Donald Trump"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "45e8fffd69ed3725d8af",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The article guides readers through buying and setting up a private AI server.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "84782ead7bf8646aaabe"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fa0aa90d579e38bfe710",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://news.ycombinator.com/item?id=51052163",
+      "key_points": [
+        "Theo đoạn tin Hacker News ghi nguồn CNBC, AI đang đẩy nhanh các cuộc tấn công mạng, nhưng những thủ đoạn được sử dụng vẫn quen thuộc.",
+        "Đoạn tin cho biết hacker vẫn vào được hệ thống qua những sai sót lâu nay của con người, như email lừa đảo và mật khẩu yếu.",
+        "Một rủi ro mới được đoạn tin nêu là Artex: công cụ dùng AI do các nhà nghiên cứu ở Trung Quốc ra mắt để giúp bảo vệ mạng đã nhanh chóng bị hacker khai thác.",
+        "Herr cho rằng các biện pháp cơ bản vẫn cần thiết khi AI tăng tốc độ tấn công: dùng xác thực nhiều yếu tố, công cụ tạo mật khẩu và cập nhật phần mềm."
+      ],
+      "same_event_coverage_ids": [
+        "9a1e800322dd2b382842"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI’s effect on cyberattacks",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Lior Div",
+          "Herr"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "AI đẩy nhanh các cuộc tấn công mạng, còn email lừa đảo và mật khẩu yếu vẫn là lối vào",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51052163"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader misses the quote that best sums up the story: the attacks are not sophisticated, only fast.",
+            "fix": "Add Lior Div, CEO of 7AI: 'The attacks are not so sophisticated... They are just fast and furious' (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader does not learn how often the attacks happen or what they have shut down.",
+            "fix": "Say the attacks hit businesses daily and have shut down retirement accounts, assembly lines and refrigerators at a French supermarket chain (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "Herr appears without any context, and his observation that the methods are unchanged after about three decades is missing.",
+            "fix": "Add that Herr says the methods are no different from what he has seen in roughly three decades in the industry, and that he gave the advice in a webinar for retirement account holders and advisors (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "968b876848bc4a5b950ff206dd8548ba56fc3fc32f8fb432e0ae04290a7de694",
+        "scored_at": "2026-12-26T05:05:30.324473+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5aac13d3afc4c157bdea",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "key_points": [
+        "Pydantic công bố bản 1.0 của AI Harness và Pax, bộ công cụ điều phối và chương trình AI chạy trong terminal, được xây trên các thành phần mới để xử lý thông điệp của AI agent (phần mềm AI thực hiện tác vụ qua công cụ).",
+        "Theo Pydantic, thông điệp từ người giám sát, agent khác hoặc nguồn dữ liệu bên ngoài xuất hiện giữa phiên làm việc không khớp rõ với các loại thông điệp mà nhiều API mô hình hỗ trợ.",
+        "Pydantic nêu trường hợp lời nhắn của agent khác: nếu không xác định đúng nguồn, mô hình có thể hiểu đó là lời của người dùng hoặc người vận hành hệ thống. Hãng cũng cho biết các bản chuyển tiếp API và mô hình cũ hoặc yếu hơn vẫn có thể thiếu khả năng nhận chỉ dẫn hệ thống xuất hiện giữa cuộc trò chuyện.",
+        "Pydantic kỳ vọng các thành phần mới giúp người xây dựng agent tránh lỗi gán sai nguồn chỉ dẫn; đây là đánh giá của hãng, trong khi nhiều bản chuyển tiếp API và mô hình vẫn thiếu hỗ trợ cần thiết."
+      ],
+      "same_event_coverage_ids": [
+        "7d110aef1e22d3bab769"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Pydantic AI Harness and Pax 1.0",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Mike"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Pydantic ra mắt AI Harness và Pax 1.0, tìm cách giữ đúng nguồn gốc thông điệp cho AI agent",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://pydantic.dev/articles/trustworthy-agent-primitives"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.25,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader hears only about missing support and does not learn that the major labs added native mid-conversation system messages starting in early summer, with Google last earlier this month.",
+            "fix": "Add the labs' native support and its timing, then say proxies, inference provider APIs and older or weaker models still lack it (outlet:p047)."
+          },
+          {
+            "question": "notable",
+            "problem": "The gap Pydantic stresses is missing: there is no native way to mark external data or alerts that are not tool results.",
+            "fix": "Say there is still no native way to represent external data or state updates that do not come from a tool call, so harnesses rely on custom tags and forgery protections (outlet:p047)."
+          },
+          {
+            "question": "what",
+            "problem": "The release date and the size of the product are missing.",
+            "fix": "Add the December 22 release and that the Harness SDK has 100+ capabilities and integrations, including sandboxes and durable execution engines (outlet:p001)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Pydantic's stated conclusion is weaker in the Vietnamese than in the source.",
+            "fix": "Attribute to Pydantic its claim that agents built on its stack are the most trustworthy and reliable, and its hope that others handling agent transcripts will adopt similar primitives (outlet:p033)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e67e9153dc718f9f5011a40891a81c29ad5affd43c33b6b848809d23dbe2344d",
+        "scored_at": "2026-12-26T05:05:30.324670+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
