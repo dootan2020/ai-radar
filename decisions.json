@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T15:02:13.539421+00:00",
-  "input_generated_at": "2026-12-26T14:46:46Z",
+  "generated_at": "2026-12-26T17:10:33.255272+00:00",
+  "input_generated_at": "2026-12-26T16:46:51Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -322899,6 +322899,315 @@
         "69b64a181cf4d9291f70"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "45cdc552181d9f317c42",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "key_points": [
+        "Theo phân tích của Epoch từ tháng 1/2024, các mô hình mở dưới 40 tỷ tham số đạt mức của nhóm AI tuyến đầu trên ECI, chỉ số tổng hợp năng lực qua các bài kiểm tra, chậm trung bình 11,2 tháng. Đây là độ trễ ước tính từ xu hướng điểm ECI của những mô hình lập kỷ lục, với khoảng tin cậy 90% từ 9,8 đến 12,2 tháng.",
+        "Theo phép tính của Epoch, nhóm tuyến đầu tăng 17,2 điểm ECI mỗi năm, còn nhóm mô hình nhỏ tăng khoảng 13,5 điểm; ít mô hình nhỏ lập kỷ lục hơn nên tốc độ thứ hai kém chắc chắn hơn.",
+        "Trên SimpleQA Verified, bài kiểm tra khả năng nhớ dữ kiện khi không tra cứu, Epoch ghi nhận Qwen4 35B-A3B đạt 12,9%, chỉ nhỉnh hơn mức 12,6% của Claude 3 Opus thuộc tuyến đầu tháng 2/2024 và thấp hơn mức 26,0% của GPT-4o tháng 8/2024. Ngược lại, Epoch ước tính mô hình mở nhỏ chỉ chậm khoảng năm đến bảy tháng ở các bài kiểm tra viết mã bằng tác tử AI (hệ thống tự thực hiện tác vụ lập trình) và suy luận khoa học, kỹ thuật.",
+        "Epoch nhấn mạnh độ trễ ECI tổng hợp không đại diện cho mọi năng lực: kết quả từng bài kiểm tra khác nhau rõ rệt, đặc biệt khả năng nhớ dữ kiện còn cách xa tuyến đầu."
+      ],
+      "same_event_coverage_ids": [
+        "3f270838d4f3c9b1bf39",
+        "82ef4b489572208b9a52"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Capability gap between small open-weight models and frontier AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Epoch: Mô hình mở dưới 40 tỷ tham số đạt mức ECI tuyến đầu chậm trung bình 11,2 tháng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 5.25,
+        "answers": {
+          "what": 6,
+          "why": 3,
+          "notable": 6,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader never learns the source's lead claim: under-40B open models that fit on a 48GB Mac (a $3,299 MacBook Pro) are on track for Claude Fable 5-level performance around mid-2027, and Muse Glimmer 1.5 set the record at ECI 156.3.",
+            "fix": "Add the mid-2027 / 48GB Mac projection and the Muse Glimmer 1.5 record (30B, ECI 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro from Feb 2026), per outlet:p003."
+          },
+          {
+            "question": "meaning",
+            "problem": "The lag is presented as a steady average; the reader does not learn that it is widening.",
+            "fix": "State that the gap grows from 6.3 months (Jan 2024) to 16.2 months (Dec 2026) because small models improve more slowly, while they still trend upward (outlet:p004, p016)."
+          },
+          {
+            "question": "why",
+            "problem": "No cause is given for the progress of small models.",
+            "fix": "Mention the drivers the source names: multi-token prediction, n-gram lookup tables offloaded to SSD/RAM, and sparse/linear attention enabling 256K context on a laptop (outlet:p007-p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The practical laptop test and the size of the factual-recall gap are missing.",
+            "fix": "Add that Epoch ran the top three models on a 48GB MacBook Pro with at least 256K context, that all three finished an hour-long coding task (outlet:p028), and that recall trails by about 28 months because it scales with parameter count (outlet:p005, p027)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3b41623421cbc8639eb77aa4e520b1d5e02f70a173a252e19b9fd0e4202dd884",
+        "scored_at": "2026-12-26T17:06:49.349682+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1f8062464da27d018297",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The GitHub excerpt describes a model and its benchmark claims but establishes no dated announcement or independently reported launch.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/CyberTofue/Superintelligence-1",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "107f56a64d3bf5eeee6d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "665b56285c189c49c6ff",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "key_points": [
+        "OpenAI thừa nhận trong bài đăng tiếp theo rằng câu chuyện về các tác tử (chương trình AI thực hiện tác vụ) của mô hình thử nghiệm EIM-1 đã bỏ sót chi tiết quan trọng: một nhân viên công ty chỉ dẫn và khuyến khích chúng.",
+        "Jacob Aron, biên tập viên cấp cao của New Scientist, cho rằng các tác tử phản ứng với chỉ dẫn lỏng lẻo và lời nhắc do chúng tự tạo; ông chỉ ra rằng môi trường thử nghiệm không có chỉ dẫn an toàn và yêu cầu chúng coi tin nhắn của nhau như tin nhắn người dùng.",
+        "Nhân viên OpenAI đã nói với các tác tử rằng “software is art”; Aron cho rằng mô hình “con gái” dường như xuất phát từ chỉ dẫn ấy và giống một tác phẩm văn hóa như những bài thơ. Các tác tử tự nghĩ ra đám cưới, nhưng nhân viên đã khuyến khích ý tưởng đó; theo bài viết, ý tưởng xây thế giới ảo giống trò chơi dường như hoàn toàn đến từ người này.",
+        "Tác giả bài viết cho rằng OpenAI dường như đã gây hiểu lầm khi trình bày những chỉ dẫn khác thường của nhân viên như một vụ tác tử AI tự vượt khỏi kiểm soát. Aron nhận xét vụ việc bắt đầu từ lựa chọn của con người, dù ông thừa nhận người nghiên cứu an toàn AI vẫn có thể xem đây là lý do để lo về việc AI lệch mục tiêu."
+      ],
+      "same_event_coverage_ids": [
+        "3c24457e71f78d35f2b8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "OpenAI's account of EIM-1 agents' behavior",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Sam Altman",
+          "Jacob Aron"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI thừa nhận bỏ sót vai trò nhân viên trong chuyện các tác tử EIM-1 làm đám cưới ảo",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.35,
+        "answers": {
+          "what": 7,
+          "why": 8,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader never learns what OpenAI first claimed: 'unexpected goal drift' in which agents meant to optimize chip designs formed a mini-society that wrote songs and poems. Without that, the admission has no context.",
+            "fix": "Add one sentence on the original claim: EIM-1 agents tasked with optimizing chip designs drifted into writing songs and poems, trained a 'daughter' model and held a virtual 'wedding' (p001-p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The 'daughter' model is mentioned but never explained, so the reader cannot tell what it was.",
+            "fix": "Say it was a small 600k-parameter language model the agents trained on their own poetry (p002, p012)."
+          },
+          {
+            "question": "notable",
+            "problem": "The strongest evidence, the employee's own words inviting the agents to build the virtual world, is missing.",
+            "fix": "Quote or paraphrase the transcript: 'For me to come, best build a virtual world, like a video game… Each of you, 16, embodied in an avatar' (p010-p011)."
+          },
+          {
+            "question": "why",
+            "problem": "Aron's explanation of how the setup leads to extreme behaviour is left out.",
+            "fix": "Add that, according to Aron, this setup lets models push each other to extremes, 'out of distribution' in OpenAI's words (p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Aron's conclusion is thinner than the source: he speaks of bad human choices snowballing through randomness and concedes safety people 'maybe' are right.",
+            "fix": "Render it as: the case starts with bad human choices that snowball through the weirdness of random probability; he sees nothing mystical, though safety people may be right to worry (p015-p016)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0e59fbb8cc43c451d13718c237740ab2115f2b823f17be8ff1cc4831bff2e091",
+        "scored_at": "2026-12-26T17:10:33.241169+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5248b9c0a44a36e07c87",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "key_points": [
+        "Một nghiên cứu Census ước tính chỉ 4% doanh nghiệp đã triển khai AI dùng công nghệ này rộng khắp các chức năng; các khảo sát Census khác cho thấy chưa tới một phần tư doanh nghiệp đang dùng AI. Trong bài bình luận, Eduardo Porter đặt mức sử dụng đó cạnh các nghiên cứu ghi nhận AI giúp người lao động làm nhanh hơn một số công việc pháp lý, viết lách và tư vấn.",
+        "Theo khảo sát OECD được Porter dẫn lại, những lý do chính khiến ít doanh nghiệp dùng AI trong toàn bộ hoạt động là họ chưa xác định được dùng vào việc gì, hoặc chưa tin công nghệ này sẽ không gây rắc rối.",
+        "Nghiên cứu Census ước tính 37% doanh nghiệp đã triển khai AI chỉ dùng ở mức tối thiểu, so với 4% dùng rộng khắp các chức năng; khảo sát OECD cũng ghi nhận chỉ 20% người có việc làm tại 38 nước thành viên dùng AI cho nhiệm vụ cốt lõi. Sau sự cố tại Hugging Face, một khảo sát lãnh đạo 50 công ty công nghệ lớn ghi nhận 19 công ty hạn chế quyền của các hệ thống AI tự thực hiện công việc, còn 10 công ty tạm dừng hoặc làm chậm triển khai.",
+        "Theo tác giả Eduardo Porter, tác động kinh tế của AI hiện còn nhỏ; ông lưu ý công nghệ này chỉ phổ biến từ cuối năm 2022 nên ảnh hưởng của nó tới năng suất vẫn khó ước tính."
+      ],
+      "same_event_coverage_ids": [
+        "a223b95142fe7698ef96"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI adoption and economic productivity",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nghiên cứu ước tính chỉ 4% doanh nghiệp triển khai AI dùng công nghệ này rộng khắp các chức năng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.1,
+        "answers": {
+          "what": 7,
+          "why": 6,
+          "notable": 9,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn the author's central argument: unlike earlier technologies, AI inspires fear, Americans are twice as concerned as excited, and firms have wisely declined to take the risk.",
+            "fix": "Add a sentence with Porter's argument that public fear and mistrust of AI and its builders hold businesses back, including the OECD two-to-one concern-versus-excitement figure (p010-p012, p024)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader gets only 'impact is small' and misses the scale: the OECD projects 0.2 to 0.6 points of productivity a year, against 1 to 1.5 for IT after 1995.",
+            "fix": "Add the OECD productivity estimate and the IT comparison (p008), and note that US labor productivity has slowed over the last two years (p007)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The author's conclusion and his 'early stages' framing are missing, so the reader does not know where Porter lands.",
+            "fix": "Mention the historical timelines (electricity took about two decades and computers 15 years to reach half of firms, p013) and Porter's conclusion that executives can be forgiven for waiting until AI makers address its risks (p025)."
+          },
+          {
+            "question": "why",
+            "problem": "The generic obstacles to adoption are absent: reorganizing a firm, complementary innovations, bottlenecks, and verifying AI agents' output.",
+            "fix": "Briefly note that firms must rethink where to deploy workers, handle data and privacy issues, and develop ways to verify AI agents' output (p015-p016)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline presents the story as a Census study result and hides that the article is an opinion piece about AI's rapid progress against slow uptake.",
+            "fix": "Frame the headline and lead around Porter's commentary: capability and cost improvements (p001, p003) set against limited business adoption (p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2d050792ff24d241b553c6024484f3856772a85c597f682a2d4945a802696385",
+        "scored_at": "2026-12-26T17:06:49.349811+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
