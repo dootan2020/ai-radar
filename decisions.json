@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T11:12:37.376590+00:00",
-  "input_generated_at": "2026-12-27T10:46:50Z",
+  "generated_at": "2026-12-27T13:10:46.941766+00:00",
+  "input_generated_at": "2026-12-27T12:47:11Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -324488,10 +324488,10 @@
       "use_original_title": false,
       "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "key_points": [
-        "Intel công bố kết quả đo kỹ thuật ban đầu về khả năng chạy Qwen4-35B-A3B trên một GPU D270 bằng SGLang và vLLM, hai công cụ dùng để vận hành mô hình AI.",
-        "Theo Intel, mô hình lớn hơn, ngữ cảnh dài hơn và tác vụ AI phức tạp hơn đòi hỏi nền tảng xử lý yêu cầu AI phải cân bằng bộ nhớ, sức tính toán, điện năng và khả năng thích ứng của phần mềm. Hãng cho biết D270 có bộ nhớ LPDDR5X tối đa 480GB và mức công suất thiết kế 350W.",
-        "Trong phép đo của Intel trên một GPU D270 chạy Qwen4-35B-A3B, với đầu vào 8K token, đầu ra 1K token, định dạng MXFP4 và chế độ dự đoán nhiều token được bật, kịch bản tương tác đạt gần 1.000 token đầu ra mỗi giây; thời gian trung bình tạo một token đầu ra dưới 8 mili giây. Ở kịch bản phục vụ nhiều yêu cầu trong cùng điều kiện thử nghiệm, Intel báo cáo tốc độ hơn 2.000 token đầu ra mỗi giây, với thời gian trung bình tạo một token dưới 30 mili giây.",
-        "Từ hai kịch bản thử nghiệm bằng SGLang và vLLM, Intel cho rằng nhà phát triển có thể chọn công cụ chạy mô hình theo nhu cầu ứng dụng mà vẫn giữ hiệu năng. Hãng lưu ý đây là số đo kỹ thuật ban đầu; hiệu năng có thể thay đổi theo cách dùng, cấu hình và các yếu tố khác."
+        "Intel mở rộng hỗ trợ các mô hình AI mới trên dòng GPU của hãng, gồm D270 sắp ra mắt, và công bố kết quả đo hiệu năng ban đầu với Qwen4-35B-A3B trên một chiếc D270. GPU này dùng kiến trúc Xe3P, có thể trang bị tối đa 480 GB bộ nhớ LPDDR5X và được thiết kế với mức công suất 350 watt.",
+        "Theo Intel, mô hình lớn hơn, ngữ cảnh dài hơn và tác vụ AI phức tạp hơn đòi hỏi bộ tăng tốc cân bằng dung lượng bộ nhớ, sức tính toán, hiệu quả điện năng và khả năng thích ứng của phần mềm. Hãng cho rằng phần mềm cũng cần nhanh chóng hỗ trợ kiến trúc mô hình mới qua những công cụ mã nguồn mở mà nhà phát triển đang sử dụng.",
+        "Ở kịch bản tương tác với cùng các thiết lập được nêu, hãng ghi nhận tốc độ gần 1.000 token đầu ra mỗi giây và thời gian trung bình để tạo mỗi token dưới 8 mili giây.",
+        "Intel xem việc hỗ trợ các mô hình mới cùng kết quả với Qwen4 là minh họa ban đầu cho sự kết hợp giữa phần cứng D270 và hệ sinh thái phần mềm mở của hãng. Hãng lưu ý đây là các phép đo kỹ thuật ban đầu và hiệu năng có thể thay đổi theo cách sử dụng, cấu hình cùng những yếu tố khác."
       ],
       "same_event_coverage_ids": [
         "35ed5d2eb93e2da7ad78",
@@ -324506,7 +324506,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Intel báo cáo một GPU D270 vượt 2.000 token đầu ra mỗi giây với Qwen4 trong phép đo ban đầu",
+      "editorial_headline_vi": "Intel báo cáo GPU D270 sắp ra mắt đạt hơn 2.000 token đầu ra mỗi giây trong phép đo ban đầu với Qwen4",
       "summary_sources": [
         {
           "id": "outlet",
@@ -324521,29 +324521,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 7.6,
         "answers": {
-          "what": 7,
-          "why": 8,
-          "notable": 10,
+          "what": 8,
+          "why": 9,
+          "notable": 6,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader is not told that the D270 is an upcoming product, so they may assume it is already on sale.",
-            "fix": "State that the Intel GPU D270 is upcoming (p003) and built on the Xe3P architecture (p006)."
+            "question": "notable",
+            "problem": "The headline's 2,000 tok/s figure never appears in the body, and its condition is missing. The reader cannot tell that it is the high-throughput case with mean TPOT under 30 ms.",
+            "fix": "Add a sentence that in the high-throughput case the single D270 exceeded 2,000 output tok/s with mean TPOT under 30 ms (p052, p058)."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 says 'with the same stated settings', but the Vietnamese never states the settings.",
+            "fix": "State the test conditions: Qwen4-35B-A3B with MXFP4 quantization, 8K input / 1K output, MTP on, on one D270 (p049, p059)."
           },
           {
             "question": "what",
-            "problem": "Half of the source's main story is missing: Intel's expanded model support for the D270 and the demos.",
-            "fix": "Add a sentence saying Intel lists ten newly supported models, including Mistral-Large-4, DeepSeek V4.1 Flash and Muse Glimmer 1.5, and demoed several of them on D270 GPUs (p016-p026, p031)."
+            "problem": "The reader does not learn that the results were reached with both SGLang and vLLM, and Intel presents that framework choice as the point.",
+            "fix": "Mention that both serving frameworks reached these figures, and that Intel says developers can choose either without losing performance (p048, p050, p061)."
           },
           {
-            "question": "meaning",
-            "problem": "Intel's framing of the results as an early demonstration of its hardware and open software ecosystem working together is missing.",
-            "fix": "Add Intel's conclusion that the results are an early demonstration of D270 hardware and its open software ecosystem coming together (p071)."
+            "question": "what",
+            "problem": "The model support claim is generic. No model is named and the demos are not mentioned.",
+            "fix": "Name a few of the supported models (for example Mistral-Large-4, DeepSeek V4.1 Flash, Muse Glimmer 1.5) and note the demos run on D270 GPUs (p016-p026, p031)."
           }
         ],
         "writer_boats": [
@@ -324551,8 +324556,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "297a337f01efd1921fdeba5e1c437de167770f079e9b24dbc62d4581f68c3f9f",
-        "scored_at": "2026-12-27T09:03:29.090795+00:00"
+        "prose_sha256": "54111a2ccda9dc0f9202fc7593e1b48453216397a6d23f8fdcf23ec78d62cb24",
+        "scored_at": "2026-12-27T13:09:58.920421+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -324845,6 +324850,242 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "e47576676425218ae7ec",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "key_points": [
+        "Simon Willison giới thiệu bài tổng kết cuối năm của Armin Ronacher về lập trình với AI agent (phần mềm tự thực hiện nhiều bước theo yêu cầu) và những việc cần làm tiếp theo.",
+        "Cộng đồng phần mềm mở cần đổi góc nhìn, theo đoạn trích từ bài tổng kết của Armin Ronacher: các mô hình ngôn ngữ lớn học từ thông tin công khai, trong khi quyền tiếp cận đang khép lại sau những công ty đi trước.",
+        "Ronacher cho rằng công nghệ này sắp gây tác động đau đớn tới những cộng đồng ông gắn bó, dù họ dùng Python, Rust hay JavaScript.",
+        "Willison chia sẻ lo ngại của Ronacher rằng những người chọn đứng ngoài lại có tiếng nói và kinh nghiệm cần thiết để định hướng cuộc tranh luận. Ronacher muốn họ tham gia vì ông thấy những thách thức đạo đức và khả năng lao động bị sắp xếp lại sâu rộng."
+      ],
+      "same_event_coverage_ids": [
+        "56e091733cefe7f8cd8c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Agentic engineering and software communities",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Armin Ronacher"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Simon Willison lo người có kinh nghiệm đứng ngoài cuộc tranh luận về lập trình với AI agent",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "simon-willison",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.25,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn Ronacher's central nuance: the communities are right about the risks, yet much of what is happening matches the values they fought for.",
+            "fix": "Add a sentence that open-source communities see the change as a threat and are not wrong about the risks, but much of it matches the values they fought for (outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The open-source context is cut short. The reader does not learn that Ronacher says the fight for freely licensed software was won, which is why the new situation is framed as a shift.",
+            "fix": "Say that Ronacher calls the fight for freely available software under liberal licenses won, and that the view must now shift to the new environment (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "'Định hướng cuộc tranh luận' narrows what the source says. The source says these voices are needed to guide everyone in the right direction in this new world, not only to steer a debate.",
+            "fix": "Say their voices and experience are needed to help guide everyone in the right direction (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4855b50d3b250ed351db4ff73588e8e35fe0bcf53a798fab3ce5976c30a93b6c",
+        "scored_at": "2026-12-27T13:05:36.783656+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e1e5ff128266d6682bf2",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "key_points": [
+        "Andrew Imm dùng AI agent (phần mềm tự thực hiện nhiều bước theo yêu cầu) và máy in 3D làm vật dụng tại nhà; WIRED mô tả anh là một trong số ngày càng nhiều người làm theo cách này. Xu hướng đã lan sang kinh doanh: Tenderworld cho khách dùng AI thiết kế đèn Autumn Moon theo ý mình rồi in tại xưởng ở New York, dù linh kiện điện tử tùy chỉnh vẫn đến từ Trung Quốc.",
+        "Imm nói anh tự làm vì chán cuộc đua giảm chất lượng hàng hóa; WIRED nhận xét sự thất vọng với sản phẩm bán sẵn và khả năng dùng AI làm việc phức tạp đang thúc đẩy xu hướng này. Theo WIRED, sản xuất tại Mỹ trì trệ, còn thuế nhập khẩu của Tổng thống Donald Trump làm thiết bị và nguyên liệu cho nhà máy trong nước đắt hơn.",
+        "Imm còn dùng Claude Code viết mã Python để công cụ cli-cad của anh chuyển thành mẫu in 3D, với rất ít thao tác của con người theo lời anh.",
+        "WIRED cho rằng xưởng tại nhà như của Imm có thể đến với thêm hàng triệu người khi giá máy in 3D giảm, nhưng tác động môi trường vẫn chưa rõ. Theo WIRED, phần lớn sợi nhựa in 3D vẫn đến từ Trung Quốc và bản in thử lỗi tạo rác; một số nhà cung cấp ở Mỹ hoặc dùng nguyên liệu thực vật, còn AI có thể giúp phát hiện lỗi thiết kế trước khi in."
+      ],
+      "same_event_coverage_ids": [
+        "745733197d5dfcc55875"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-assisted home manufacturing",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Andrew Imm",
+          "Donald Trump"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Từ xưởng tại nhà của Andrew Imm đến đèn tùy chỉnh, AI lan vào thiết kế đồ in 3D",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "wired",
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.9,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 5,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns what Imm actually made or how quick and cheap it was. The concrete case that anchors the story is missing.",
+            "fix": "Add the Halloween case: ChatGPT designed a ghost keychain, it was rebuilt in Fusion, and about 20 were printed within minutes for his child's kindergarten class. Add that this job probably cost more than buying online, but he says other projects were cheaper and more durable than store goods (outlet:p010, outlet:p011)."
+          },
+          {
+            "question": "why",
+            "problem": "The tariff point says tariffs make inputs for domestic factories more expensive. That is p003's context about the failed manufacturing revival, not the reason WIRED gives for the home-making trend.",
+            "fix": "State that WIRED expects the movement to grow as US manufacturing stagnates and Trump's policies make imported goods more expensive (outlet:p005). Optionally add that nearly all toy spending goes to imports (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "'Vật dụng' is vague, and the story's own term and workflow are missing.",
+            "fix": "Name the practice 'vibe printing'. Describe the workflow: Imm queues a prompt on his phone, approves a design, and comes back later to a finished object with almost no involvement (outlet:p001, outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The research angle is missing: AI could replace hand-crafted design work.",
+            "fix": "Add that MIT CSAIL researchers describe an AI system that turns natural-language instructions into fabrication-ready robotic hand designs in under half an hour (outlet:p015)."
+          },
+          {
+            "question": "what",
+            "problem": "Tenderworld is credited with the lamp tool, but the source names two people behind it.",
+            "fix": "Say that Tenderworld founder Kelin Zhang and software designer Josh Puckett launched the tool, and that the lamps are printed at Zhang's New York studio (outlet:p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "06b5bb4aec7dce7776454cddddefced8421bb62fbb2f1b65c375f275bf6095f6",
+        "scored_at": "2026-12-27T13:07:40.293336+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "cc4855b0e4e38198d67e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "07899bae29276a9b83bd"
+      ],
+      "split_coverage_ids": [],
+      "subject": "PlayStation player-data policy",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "7a3c6d35cec6a7584d2b",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8c6cf0d871d06c7518ba",
+        "de18aa2f0f4972b44f73"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
