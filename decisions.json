@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T05:06:50.182576+00:00",
-  "input_generated_at": "2026-12-27T04:46:28Z",
+  "generated_at": "2026-12-27T07:07:14.445124+00:00",
+  "input_generated_at": "2026-12-27T06:47:02Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -324129,10 +324129,10 @@
       "use_original_title": true,
       "source_url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
       "key_points": [
-        "Trong một bài luận, tác giả tự nhận không phải chuyên gia AI nhưng cho rằng GPU Nvidia và mô hình nền tảng, tức mô hình AI tổng quát, đã lỗi thời.",
-        "Theo tác giả, GPU Nvidia và mô hình nền tảng vẫn kém hiệu quả hơn mô hình nhỏ cùng chip chuyên dụng cho AI, dù đã cải thiện so với năm 2023. Ông cho rằng ChatGPT và Claude chỉ có giá rẻ nhờ tiền từ Nvidia và vốn đầu tư tư nhân, đồng thời cảnh báo hình thức tài trợ vòng tròn sẽ không thể duy trì mãi.",
-        "Tác giả cho rằng nhiều tác vụ AI chỉ cần mô hình cỡ 20B và đặt vấn đề chạy mô hình tại chỗ cho công việc doanh nghiệp. Ông nêu MacBook cao cấp hoặc PC chơi game có thể chạy mô hình có trọng số mở, loại mô hình có thể tải về để chạy trên máy của người dùng.",
-        "Tác giả kêu gọi quản lý AI chặt hơn, buộc các tập đoàn công nghệ lớn chịu toàn bộ trách nhiệm về thiệt hại họ gây ra và đưa máy chủ AI về các trường cao đẳng cộng đồng hoặc thư viện. Ông thừa nhận dự đoán công nghệ gọn hơn sẽ thắng có thể sai; mô hình nền tảng vẫn có thể hữu ích khi tìm thông tin hiếm mà mô hình chạy tại chỗ thiếu."
+        "Trong bài luận, tác giả tự nhận không phải chuyên gia AI nhưng cho rằng GPU Nvidia và mô hình AI nền tảng đã lỗi thời.",
+        "Theo tác giả, ChatGPT và Claude chỉ có vẻ rẻ vì được Nvidia và vốn đầu tư tư nhân tài trợ; ông cũng nêu vấn đề dòng vốn luân chuyển trong ngành AI. Tác giả cho rằng nhiều tác vụ AI chỉ cần mô hình khoảng 20 tỷ tham số và đặt câu hỏi vì sao doanh nghiệp không chạy mô hình tại chỗ.",
+        "Tác giả nêu Amazon và E*Trade chuyển sang Linux trên máy x86 sau bong bóng dot-com, khi máy chủ x86 đã đủ khả năng và rẻ hơn máy Sun. Ông nói MacBook cao cấp hoặc PC chơi game có thể chạy mô hình tải về dùng tại chỗ, nhưng thừa nhận mô hình nền tảng có thể hữu ích khi tìm thông tin hiếm mà mô hình tại chỗ thiếu.",
+        "Tác giả dự đoán công nghệ tiết kiệm hơn sẽ dần đủ khả năng thay thế nếu lịch sử lặp lại, song thừa nhận dự đoán có thể sai và nêu MikroTik là trường hợp công nghệ giá thấp không vượt được Cisco. Ông kêu gọi quản lý AI chặt hơn, buộc các hãng công nghệ lớn chịu toàn bộ trách nhiệm về thiệt hại, đồng thời chuyển bớt hoạt động AI khỏi dịch vụ đám mây sang máy chủ tại cơ quan và cộng đồng."
       ],
       "same_event_coverage_ids": [
         "add2655e3a2d78a0d2f0"
@@ -324146,7 +324146,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tác giả cho rằng GPU Nvidia và mô hình AI nền tảng đã lỗi thời, kêu gọi dùng máy chủ AI địa phương",
+      "editorial_headline_vi": "Tác giả ví GPU Nvidia và mô hình AI nền tảng với công nghệ đắt đỏ thời dot-com",
       "summary_sources": [
         {
           "id": "outlet",
@@ -324159,39 +324159,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.55,
+        "value": 8.1,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 6,
-          "notable": 5,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "why",
-            "problem": "The reader never learns that the essay's central argument is a historical analogy, so the claim of obsolescence looks like bare assertion.",
-            "fix": "Add a sentence on the 1990s comparison: dot-com firms bet on expensive Sun, Cisco and Oracle gear and ATM, but after the crash the survivors moved to cheaper 'good enough' Linux-on-x86 and Ethernet (outlet:p013-p026)."
-          },
-          {
-            "question": "notable",
-            "problem": "The concrete case that best illustrates the story is missing: Amazon and E*Trade moved from Sun to Linux-on-x86 after the crash.",
-            "fix": "Name the case: surviving dot-com firms like Amazon and E*Trade moved to Linux-on-x86 because Sun servers were overengineered, power-hungry and expensive (outlet:p019-p021)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The author's forecast for Nvidia is left out.",
-            "fix": "Add that the author expects Nvidia at best to be stuck selling commodity GeForce GPUs, competing with Apple, AMD and Chinese vendors (outlet:p037), and wants the server market to shift away from hyperscalers and neoclouds (outlet:p041)."
+            "problem": "The reader never sees the author's core reason for calling Nvidia GPUs and foundation models obsolete: they are inefficient compared with smaller models and specialized AI-only silicon.",
+            "fix": "Add that the author says they are still inefficient compared with smaller models and dedicated AI chips (outlet:p033)."
           },
           {
             "question": "why",
-            "problem": "The supply-chain argument is missing: Nvidia now works against the PC supply chain, as the memory and gaming-GPU shortage shows.",
-            "fix": "Mention the author's claim that Nvidia works against the PC supply chain, with the memory and gaming-GPU shortage as evidence (outlet:p027, outlet:p035)."
+            "problem": "The analogy's key mechanism is missing. Linux and Ethernet won by riding the cheap PC supply chain, while Nvidia now works against it, which the author says the memory and gaming-GPU shortage proves.",
+            "fix": "Add one sentence on the PC supply chain argument and the shortage (outlet:p026, outlet:p027)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The author's view of where Nvidia ends up is left out: not dead, but at best stuck selling commodity GeForce GPUs against Apple, AMD and Chinese vendors.",
+            "fix": "Mention this predicted outcome for Nvidia (outlet:p037)."
           },
           {
             "question": "what",
-            "problem": "The Vietnamese calls the author 'ông', a male pronoun, but the source never states the author's gender.",
-            "fix": "Use a neutral reference such as 'tác giả' throughout (outlet:p001-p043 give no gender)."
+            "problem": "The Vietnamese calls the author 'ông' (he), but the source never states the author's gender.",
+            "fix": "Use 'tác giả' throughout instead of 'ông'."
           }
         ],
         "writer_boats": [
@@ -324199,8 +324194,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "13e30ce7d8e0a18d03a79e6d5e0e21b234b20311f38bad478957b9cf10c54012",
-        "scored_at": "2026-12-27T05:06:50.148101+00:00"
+        "prose_sha256": "087b1e55909b6a0bc57caa111818d637a8c8de98903193573ee26f7d6b1eb25e",
+        "scored_at": "2026-12-27T07:07:14.441999+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -324312,6 +324307,144 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "a1f4debe16fc172bacbf",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-features/the-best-of-aim-2026-25-stories-on-indias-ai-space-and-tech-turning-points",
+      "key_points": [
+        "Vụ phóng Vikram-1 của Skyroot Aerospace là một điểm nhấn trong các câu chuyện công nghệ năm 2026 được AIM chọn lại. Theo AIM, tên lửa có thân bằng vật liệu composite carbon và động cơ in 3D hoàn toàn; tạp chí xem vụ phóng là cột mốc đáng kể của ngành vũ trụ tư nhân Ấn Độ.",
+        "AIM xếp các bài được chọn theo thứ tự ngẫu nhiên, trải từ bãi phóng Sriharikota đến vùng nông nghiệp Bidadi và các phòng nghiên cứu tiếng nói ở Shillong.",
+        "Vụ phóng Vikram-1 và nỗi lo mất đất tại Bidadi là hai trường hợp AIM nêu trong loạt bài. AIM xem vụ phóng của Skyroot Aerospace là cột mốc của ngành vũ trụ tư nhân Ấn Độ; tại Bidadi, nông dân phản đối thông báo tháng 6 về việc thu hồi 518 mẫu Anh đất cho giai đoạn đầu dự án AI City và lo mất sinh kế.",
+        "Theo AIM, những câu chuyện này cho thấy AI vừa cải thiện vừa làm xáo trộn đời sống của người phát triển công nghệ và người phải thích nghi với nó. Riêng với NPSS, AIM nhận xét rằng thiếu đánh giá tác động có hệ thống nên chưa thể biết hệ thống đã giảm lượng thuốc trừ sâu sử dụng hay thiệt hại mùa màng hay chưa."
+      ],
+      "same_event_coverage_ids": [
+        "a845ef835cca6db48a1e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "India’s AI and deep-tech developments in 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Vikram-1 và tranh chấp đất cho AI City nằm trong loạt bài công nghệ 2026 AIM chọn lại",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/the-best-of-aim-2026-25-stories-on-indias-ai-space-and-tech-turning-points"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.8,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn that the roundup raises hard questions about state surveillance, cyber gaps, job loss and trillion-dollar valuations. They miss stories such as Sridhar Vembu warning of an AI bubble and Delhi Police using facial recognition, so the picture becomes mostly Vikram-1 plus a land dispute.",
+            "fix": "Add a sentence on the range of concerns AIM raised (outlet:p009), with one or two examples: Vembu's bubble warning (outlet:p018) or facial recognition at the Jantar Mantar protests (outlet:p020)."
+          },
+          {
+            "question": "meaning",
+            "problem": "NPSS appears without explanation, so the reader cannot tell what system is being assessed.",
+            "fix": "Explain that NPSS is India's National Pest Surveillance System, which uses AI to identify agricultural pests and advise farmers and has expanded to 31 states and union territories (outlet:p025)."
+          },
+          {
+            "question": "what",
+            "problem": "Paragraph 3 repeats the Vikram-1 milestone from paragraph 1 and takes space that could carry other stories from the list.",
+            "fix": "Drop the repeated Vikram-1 sentence and use the space for another story in the list, such as the exam-portal flaws found by young ethical hackers (outlet:p017) or MWire Labs' Northeast-language speech AI (outlet:p022)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not get AIM's framing that a technology meets its truest test when it enters the messy real world.",
+            "fix": "Add AIM's framing that AI has matured over the past 12 months but is now being tested in the wider world (outlet:p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Bidadi item leaves out the project's name and the farmers' doubts about what jobs the project will bring locals.",
+            "fix": "Name the project, the Greater Bengaluru Integrated Township promoted as India's first AI-driven township, and say the farmers question what jobs it will bring locals (outlet:p013)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0fe8d0b1ae01094454bcfbe54c4723fe02333d480d56392e5aade41151691c16",
+        "scored_at": "2026-12-27T07:03:36.128365+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "536132ab6abeaf0ecf12",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Advocacy website and forum homepage without a reported event or substantive article.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://osaidefense.org/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "930611487c842389e7cd",
+        "e83823fec057c6b8fa15"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1ff962e2e8d24a5c9ed4",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The excerpt promotes a paid newsletter and lists earlier articles without presenting substantive new analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d5ffff139515dda1bd04"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
