@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T17:11:38.844689+00:00",
-  "input_generated_at": "2026-12-27T16:46:19Z",
+  "generated_at": "2026-12-27T19:04:59.775130+00:00",
+  "input_generated_at": "2026-12-27T18:46:35Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -325192,10 +325192,10 @@
       "use_original_title": false,
       "source_url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
       "key_points": [
-        "Tác giả bài bình luận cho rằng chính sách LLM (mô hình ngôn ngữ lớn) của dự án Rust chủ yếu viết rõ những quy định đã có, chứ không mở rộng đáng kể phạm vi áp dụng. Theo tác giả, cả phe ủng hộ lẫn phản đối LLM đều không đạt điều họ muốn; những thay đổi rõ ràng kém chất lượng vẫn có thể bị từ chối như trước.",
-        "Tác giả quy phần lớn khiếm khuyết của chính sách cho quá trình thiết kế và thông qua bằng hội đồng, thay vì quyết định của cá nhân. Theo bài viết, phần lớn quy định do những người thích LLM, không thuộc nhóm luân phiên duyệt đóng góp và không muốn giới hạn việc dùng công cụ của mình, viết ra.",
-        "Tác giả nêu điều khoản thu xếp người duyệt trước không làm tăng số thay đổi do LLM viết được nhận vào dự án. Tác giả cũng chê giải pháp lập nhóm chính sách LLM gồm bốn người: những người đáp ứng yêu cầu về uy tín và trách nhiệm thường thuộc nhóm bận rộn nhất dự án.",
-        "Theo tác giả, lợi ích là có chính sách để dẫn chiếu, không phải nội dung của nó; chính sách chỉ tác động đến nhóm rất nhỏ người muốn tuân thủ nhưng không tự tìm đọc quy định. Tác giả dự báo mọi việc sẽ đình trệ và có người rời dự án trong ngắn hạn, nhưng cho rằng điều đó không ảnh hưởng dài hạn."
+        "Tác giả bài viết nhận định chính sách về LLM (mô hình ngôn ngữ lớn) của dự án Rust chưa đem lại điều cả phía ủng hộ lẫn phản đối LLM mong muốn. Theo tác giả, chính sách chủ yếu viết rõ hơn các quy tắc vốn đã có, chứ không mở rộng đáng kể phạm vi áp dụng của chúng.",
+        "Tác giả cho rằng phần lớn khiếm khuyết của chính sách bắt nguồn từ tác động gộp của quá trình thiết kế và thông qua bằng hội đồng, trong phạm vi những gì tác giả có thể công khai, chứ không quy cho quyết định của cá nhân nào.",
+        "Nhóm phụ trách chính sách được lập cuối tháng 8 và đến ít nhất giữa tháng 10 vẫn công khai xác nhận chưa họp lần đầu; tác giả đính chính rằng sau đó nhóm đã họp nhiều lần nhưng chưa có gì để công bố. Theo tác giả, điều khoản yêu cầu sắp xếp trước người đánh giá cũng không làm tăng số thay đổi do LLM tạo ra được chấp nhận.",
+        "Dù phê bình nội dung chính sách, tác giả cho rằng việc có một văn bản để dẫn chiếu vẫn hữu ích; lợi ích ấy đến từ sự tồn tại của chính sách, chứ không phải nội dung của nó."
       ],
       "same_event_coverage_ids": [
         "186beab7406a0157027a"
@@ -325209,7 +325209,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Theo tác giả, điều khoản thu xếp người duyệt của Rust không giúp thêm đóng góp do LLM viết được nhận",
+      "editorial_headline_vi": "Tác giả nhận định chính sách LLM của Rust không hiệu quả, cả hai phía đều chưa đạt điều mong muốn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -325224,29 +325224,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 7.05,
         "answers": {
           "what": 8,
-          "why": 9,
-          "notable": 8,
+          "why": 7,
+          "notable": 6,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "notable",
+            "problem": "The reader does not learn the central dynamic behind the author's critique.",
+            "fix": "Add that most LLM supporters are not on the review rotation, while most reviewers end up hating the effect LLMs have on contributions, even if they use LLMs themselves (p022-p025)."
+          },
+          {
+            "question": "why",
+            "problem": "Half of the stated cause is missing: who wrote the rules.",
+            "fix": "Add that, per the author, most of the rules were written by people who like LLMs and are not on the review rotation (p049). Also add that the policy team could only draw on the project's busiest people (p063)."
+          },
+          {
             "question": "meaning",
-            "problem": "The forecast of stalling and departures comes straight after criticism of the policy, so readers may think the policy causes it. The source ties it to potential sponsors passing on funding project goals because they think vibe-coded compilers are viable.",
-            "fix": "Say that the short-term stall and departures come with sponsors passing on funding because they think vibe-coded compilers are viable (outlet:p085)."
+            "problem": "The benefit of having a citable policy reads as unqualified.",
+            "fix": "Add that, per the author, it has caught only a tiny sliver of people who want to follow the rules but don't look them up first, 'admittedly not a lot' (p054)."
           },
           {
             "question": "what",
-            "problem": "The headline leads with one clause, which reads as a narrow technical point, rather than the author's central claim that Rust's LLM policy does not work.",
-            "fix": "Make the headline the author's overall verdict that Rust's LLM policy does not work and satisfies neither side (outlet:p016, outlet:p030)."
+            "problem": "The policy team appears only through its meeting timeline. The author's argument that the team is a poor solution is missing, and so is its size.",
+            "fix": "State that the author calls the LLM policy team a poor solution and that it has only four members (p058, p059)."
           },
           {
             "question": "notable",
-            "problem": "The Vietnamese leaves out the concrete sign of the team's slow start.",
-            "fix": "Add that the team was created at the end of August and had not met by mid-October, and that it has met since but has nothing public to report (outlet:p066)."
+            "problem": "The correction about meetings is anchored to the wrong point in time, and the disclosure hedge is shifted.",
+            "fix": "Say the team was described as 'still getting set up' in mid-November and has met multiple times since then (p066). Render the disclosure hedge as 'what the author wants to discuss publicly', not 'what the author can make public' (p007)."
           }
         ],
         "writer_boats": [
@@ -325254,8 +325264,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7cc16a0e2cf225a45185602f65102d32cb1a8bb87c2ba55c4c08073bf9afd1fb",
-        "scored_at": "2026-12-27T17:07:57.306709+00:00"
+        "prose_sha256": "8cff602670d3b1bd3638eb722ae77a179261babc57e4baf6330bb44e3a136e42",
+        "scored_at": "2026-12-27T19:04:17.552515+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -325353,6 +325363,44 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "13659c3ea51d6ddfee77",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A personal forum complaint seeking others’ experiences, without substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51076681",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "e8757b5df3b5a8ea6013"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c35754e170ee60530a80",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The broader story concerns regional cyberattacks and data breaches; AI’s suspected role is one element, not the main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "41aa7d0b2595e7405a4c"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
