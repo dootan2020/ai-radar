@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T13:10:46.941766+00:00",
-  "input_generated_at": "2026-12-27T12:47:11Z",
+  "generated_at": "2026-12-27T15:07:21.105789+00:00",
+  "input_generated_at": "2026-12-27T14:46:41Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -324579,10 +324579,10 @@
       "use_original_title": false,
       "source_url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
       "key_points": [
-        "Theo Caixin, tin tặc dùng công cụ AI tấn công hệ thống thanh toán kết nối trực tiếp doanh nghiệp với ngân hàng Trung Quốc; ít nhất một công ty mất hàng triệu nhân dân tệ.",
-        "Các cuộc tấn công nhắm vào tài khoản thanh toán thuộc dịch vụ kết nối trực tiếp ngân hàng với doanh nghiệp, liên quan hơn 50 nhà cung cấp thanh toán bên thứ ba, theo Caixin dẫn nguồn trong ngành.",
-        "Caixin cho biết đợt tấn công mới nhất diễn ra vào đêm Giáng sinh; bài báo không nêu tên công ty chịu khoản thiệt hại hàng triệu nhân dân tệ.",
-        "SCMP nhận xét vụ việc làm dấy lên lo ngại về an ninh của kết nối giữa phần mềm doanh nghiệp và hệ thống ngân hàng; thông tin thiệt hại trong bài được dẫn từ Caixin."
+        "Theo Caixin, tin tặc dùng công cụ AI tấn công hệ thống thanh toán nối trực tiếp doanh nghiệp với ngân hàng Trung Quốc; ít nhất một công ty mất hàng triệu nhân dân tệ.",
+        "Các cuộc tấn công nhắm vào tài khoản thanh toán gắn với dịch vụ kết nối trực tiếp ngân hàng và doanh nghiệp, theo Caixin.",
+        "Caixin dẫn nguồn trong ngành thanh toán cho biết những tài khoản bị nhắm đến liên quan hơn 50 nhà cung cấp thanh toán bên thứ ba. Đợt tấn công mới nhất diễn ra vào đêm Giáng sinh, theo Caixin.",
+        "Theo Caixin, đây là vụ đầu tiên được ghi nhận ở Trung Quốc đại lục kể từ khi làn sóng tấn công mạng có AI hỗ trợ liên quan các tổ chức tài chính bắt đầu vào cuối tháng 9. Caixin cho rằng vụ việc làm dấy lên lo ngại mới về an toàn của kết nối giữa phần mềm doanh nghiệp và hệ thống ngân hàng."
       ],
       "same_event_coverage_ids": [
         "260f14b7f7ace2af6e0d"
@@ -324596,7 +324596,7 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Caixin: Tin tặc dùng AI tấn công kết nối thanh toán doanh nghiệp với ngân hàng Trung Quốc, một công ty mất hàng triệu nhân dân tệ",
+      "editorial_headline_vi": "Caixin: Tin tặc dùng AI tấn công kết nối thanh toán với ngân hàng, một công ty mất hàng triệu nhân dân tệ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -324609,39 +324609,22 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.65,
+        "value": 9.7,
         "answers": {
           "what": 10,
           "why": 10,
-          "notable": 8,
-          "meaning": 5
+          "notable": 9,
+          "meaning": 10
         },
-        "hard_errors": [
-          {
-            "kind": "role",
-            "summary_text": "SCMP nhận xét vụ việc làm dấy lên lo ngại về an ninh của kết nối giữa phần mềm doanh nghiệp và hệ thống ngân hàng",
-            "explanation": "In outlet:p003 the clause about raising fresh security concerns belongs to a sentence attributed as a whole to Caixin ('according to Caixin'). It is not a separate SCMP remark."
-          }
-        ],
-        "findings": [
-          {
-            "question": "meaning",
-            "problem": "The reader never learns that this is the first reported mainland case since a wave of AI-assisted cyberattacks on financial institutions began in late September.",
-            "fix": "Add that, per Caixin, this is the first reported case on the mainland since AI-assisted attacks on financial institutions began in late September (outlet:p002)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The security-concern remark is credited to SCMP, but the source credits it to Caixin.",
-            "fix": "Credit the concern about links between corporate software and banking systems to Caixin (outlet:p003)."
-          }
-        ],
+        "hard_errors": [],
+        "findings": [],
         "writer_boats": [
           "codex"
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b521885ad8ccbb3357ce5612854989a33c2f312827fed6928fc2839660ff0741",
-        "scored_at": "2026-12-27T11:06:36.711373+00:00"
+        "prose_sha256": "a03e82109c007a2efbc9d8d06ef1a808424280f0c3d9c700bf332ded70918b35",
+        "scored_at": "2026-12-27T15:06:27.850562+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -324870,10 +324853,10 @@
       "use_original_title": false,
       "source_url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
       "key_points": [
-        "Simon Willison giới thiệu bài tổng kết cuối năm của Armin Ronacher về lập trình với AI agent (phần mềm tự thực hiện nhiều bước theo yêu cầu) và những việc cần làm tiếp theo.",
-        "Cộng đồng phần mềm mở cần đổi góc nhìn, theo đoạn trích từ bài tổng kết của Armin Ronacher: các mô hình ngôn ngữ lớn học từ thông tin công khai, trong khi quyền tiếp cận đang khép lại sau những công ty đi trước.",
-        "Ronacher cho rằng công nghệ này sắp gây tác động đau đớn tới những cộng đồng ông gắn bó, dù họ dùng Python, Rust hay JavaScript.",
-        "Willison chia sẻ lo ngại của Ronacher rằng những người chọn đứng ngoài lại có tiếng nói và kinh nghiệm cần thiết để định hướng cuộc tranh luận. Ronacher muốn họ tham gia vì ông thấy những thách thức đạo đức và khả năng lao động bị sắp xếp lại sâu rộng."
+        "Simon Willison giới thiệu bài tổng kết cuối năm của Armin Ronacher về lập trình với AI agent (công cụ AI tự thực hiện nhiều bước công việc).",
+        "Ronacher muốn họ tham gia cuộc trao đổi vì có những thách thức đạo đức và khả năng lao động bị sắp xếp lại sâu rộng. Ông cho rằng công nghệ này sắp gây tác động đau đớn tới những cộng đồng ông gắn bó, dù họ dùng Python, Rust hay JavaScript.",
+        "Theo ông, cách nhìn nay phải đổi khi mô hình ngôn ngữ lớn học từ thông tin công khai, còn các công ty đi trước đang khép cửa với người đến sau.",
+        "Ronacher nhìn nhận các cộng đồng có lý khi thấy rủi ro đe dọa sự tồn tại của họ, song nhiều thay đổi vẫn phù hợp với những giá trị họ từng đấu tranh."
       ],
       "same_event_coverage_ids": [
         "56e091733cefe7f8cd8c"
@@ -324889,7 +324872,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Simon Willison lo người có kinh nghiệm đứng ngoài cuộc tranh luận về lập trình với AI agent",
+      "editorial_headline_vi": "Simon Willison đồng tình với lời kêu gọi người làm phần mềm mở tham gia định hướng thời AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -324902,29 +324885,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 6.6,
         "answers": {
-          "what": 9,
-          "why": 9,
-          "notable": 8,
-          "meaning": 6
+          "what": 7,
+          "why": 8,
+          "notable": 5,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader does not learn Ronacher's central nuance: the communities are right about the risks, yet much of what is happening matches the values they fought for.",
-            "fix": "Add a sentence that open-source communities see the change as a threat and are not wrong about the risks, but much of it matches the values they fought for (outlet:p006)."
+            "question": "what",
+            "problem": "Paragraph 2 says 'Ronacher muốn họ tham gia' but never says who 'họ' are. The reader cannot tell that the call is aimed at people who have opted out of AI. The body also never states Willison's own position, which the headline promises.",
+            "fix": "Say that Willison shares Ronacher's concern that the people opting out of this new world are the ones whose voices and experience are most needed to steer it (outlet:p003), and that they are the 'họ' Ronacher wants in the conversation (outlet:p007)."
           },
           {
             "question": "notable",
-            "problem": "The open-source context is cut short. The reader does not learn that Ronacher says the fight for freely licensed software was won, which is why the new situation is framed as a shift.",
-            "fix": "Say that Ronacher calls the fight for freely available software under liberal licenses won, and that the view must now shift to the new environment (outlet:p005)."
+            "problem": "The Vietnamese drops the open-source fight for freely licensed software, which 'we won', so the shift reads as unexplained.",
+            "fix": "Add that the open-source and free-software communities won the fight for liberally licensed software, and that the environment is now different (outlet:p005)."
           },
           {
-            "question": "what",
-            "problem": "'Định hướng cuộc tranh luận' narrows what the source says. The source says these voices are needed to guide everyone in the right direction in this new world, not only to steer a debate.",
-            "fix": "Say their voices and experience are needed to help guide everyone in the right direction (outlet:p003)."
+            "question": "notable",
+            "problem": "The reader misses Ronacher's admission that many former colleagues think he has lost the plot, which shows how divided the community is.",
+            "fix": "Mention that, to many former colleagues, Ronacher has 'lost the plot', and that he writes anyway (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -324932,8 +324915,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "4855b50d3b250ed351db4ff73588e8e35fe0bcf53a798fab3ce5976c30a93b6c",
-        "scored_at": "2026-12-27T13:05:36.783656+00:00"
+        "prose_sha256": "c0ec9349aff68bba4f629eb9450e7705c5e927dfa81e57bad721337eb94e8dfb",
+        "scored_at": "2026-12-27T15:06:27.850437+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -324957,10 +324940,10 @@
       "use_original_title": true,
       "source_url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
       "key_points": [
-        "Andrew Imm dùng AI agent (phần mềm tự thực hiện nhiều bước theo yêu cầu) và máy in 3D làm vật dụng tại nhà; WIRED mô tả anh là một trong số ngày càng nhiều người làm theo cách này. Xu hướng đã lan sang kinh doanh: Tenderworld cho khách dùng AI thiết kế đèn Autumn Moon theo ý mình rồi in tại xưởng ở New York, dù linh kiện điện tử tùy chỉnh vẫn đến từ Trung Quốc.",
-        "Imm nói anh tự làm vì chán cuộc đua giảm chất lượng hàng hóa; WIRED nhận xét sự thất vọng với sản phẩm bán sẵn và khả năng dùng AI làm việc phức tạp đang thúc đẩy xu hướng này. Theo WIRED, sản xuất tại Mỹ trì trệ, còn thuế nhập khẩu của Tổng thống Donald Trump làm thiết bị và nguyên liệu cho nhà máy trong nước đắt hơn.",
-        "Imm còn dùng Claude Code viết mã Python để công cụ cli-cad của anh chuyển thành mẫu in 3D, với rất ít thao tác của con người theo lời anh.",
-        "WIRED cho rằng xưởng tại nhà như của Imm có thể đến với thêm hàng triệu người khi giá máy in 3D giảm, nhưng tác động môi trường vẫn chưa rõ. Theo WIRED, phần lớn sợi nhựa in 3D vẫn đến từ Trung Quốc và bản in thử lỗi tạo rác; một số nhà cung cấp ở Mỹ hoặc dùng nguyên liệu thực vật, còn AI có thể giúp phát hiện lỗi thiết kế trước khi in."
+        "Andrew Imm dùng AI agent (phần mềm tự thực hiện nhiều bước công việc) và máy in 3D làm đồ tại nhà, gọi cách này là “vibe printing”. Imm nói anh có thể gửi yêu cầu từ điện thoại, duyệt thiết kế rồi trở lại lấy món đồ đã in trong ngày với rất ít thao tác.",
+        "WIRED cho biết người dùng máy in 3D trước đây thường chọn mẫu có sẵn vì tự thiết kế đòi hỏi kỹ năng; khoảng một năm qua, AI bắt đầu thay đổi điều đó. Theo WIRED, xu hướng này có thể mở rộng khi sản xuất tại Mỹ trì trệ và chính sách của Tổng thống Donald Trump làm hàng nhập khẩu đắt hơn.",
+        "Trước Halloween, Imm dùng ChatGPT tạo hình móc khóa ma, chỉnh mẫu trong Fusion rồi in khoảng 20 chiếc cho lớp mẫu giáo của con; mẻ này có lẽ tốn hơn mua trực tuyến. Kelin Zhang, người sáng lập Tenderworld, và nhà thiết kế phần mềm Josh Puckett cũng ra công cụ cho khách tự thiết kế đèn Autumn Moon bằng AI, in tại xưởng New York của Zhang; linh kiện điện tử vẫn đến từ Trung Quốc.",
+        "WIRED nhận định xưởng tại nhà như của Imm có thể đến với hàng triệu người nữa khi giá máy in 3D giảm."
       ],
       "same_event_coverage_ids": [
         "745733197d5dfcc55875"
@@ -324977,7 +324960,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Từ xưởng tại nhà của Andrew Imm đến đèn tùy chỉnh, AI lan vào thiết kế đồ in 3D",
+      "editorial_headline_vi": "Andrew Imm dùng AI và máy in 3D làm khoảng 20 móc khóa ma cho lớp mẫu giáo của con",
       "summary_sources": [
         {
           "id": "outlet",
@@ -324990,39 +324973,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.9,
+        "value": 7.1,
         "answers": {
-          "what": 8,
-          "why": 7,
-          "notable": 5,
-          "meaning": 8
+          "what": 7,
+          "why": 6,
+          "notable": 8,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader never learns what Imm actually made or how quick and cheap it was. The concrete case that anchors the story is missing.",
-            "fix": "Add the Halloween case: ChatGPT designed a ghost keychain, it was rebuilt in Fusion, and about 20 were printed within minutes for his child's kindergarten class. Add that this job probably cost more than buying online, but he says other projects were cheaper and more durable than store goods (outlet:p010, outlet:p011)."
-          },
-          {
             "question": "why",
-            "problem": "The tariff point says tariffs make inputs for domestic factories more expensive. That is p003's context about the failed manufacturing revival, not the reason WIRED gives for the home-making trend.",
-            "fix": "State that WIRED expects the movement to grow as US manufacturing stagnates and Trump's policies make imported goods more expensive (outlet:p005). Optionally add that nearly all toy spending goes to imports (outlet:p004)."
+            "problem": "The reader never learns why makers print at home: frustration with low-cost, low-quality goods.",
+            "fix": "Add Imm's 'race to the bottom' view and the frustration with product quality that drives the movement (outlet:p005, outlet:p006)."
           },
           {
             "question": "what",
-            "problem": "'Vật dụng' is vague, and the story's own term and workflow are missing.",
-            "fix": "Name the practice 'vibe printing'. Describe the workflow: Imm queues a prompt on his phone, approves a design, and comes back later to a finished object with almost no involvement (outlet:p001, outlet:p002)."
+            "problem": "The headline reduces a trend story to one anecdote, so the reader misses that this is a growing movement of AI-assisted home manufacturing.",
+            "fix": "Frame the headline around vibe printing as a home-manufacturing movement, with Imm as the example (outlet:p001, outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader misses the strongest sign of automation: Imm's cli-cad tool, which turns the agent's Python scripts into printable models with almost no human involvement.",
+            "fix": "Mention cli-cad and the quote 'designed for almost no human in the loop' (outlet:p012)."
+          },
+          {
+            "question": "notable",
+            "problem": "'chỉnh mẫu trong Fusion' can read as Imm editing the design by hand. The source says he told ChatGPT to recreate and refine the ghost in Fusion.",
+            "fix": "Say that Imm had ChatGPT recreate the ghost in Fusion, asking for recessed eyes, softer edges and more pronounced ripples (outlet:p011)."
           },
           {
             "question": "meaning",
-            "problem": "The research angle is missing: AI could replace hand-crafted design work.",
-            "fix": "Add that MIT CSAIL researchers describe an AI system that turns natural-language instructions into fabrication-ready robotic hand designs in under half an hour (outlet:p015)."
-          },
-          {
-            "question": "what",
-            "problem": "Tenderworld is credited with the lamp tool, but the source names two people behind it.",
-            "fix": "Say that Tenderworld founder Kelin Zhang and software designer Josh Puckett launched the tool, and that the lamps are printed at Zhang's New York studio (outlet:p014)."
+            "problem": "The environmental limit is missing.",
+            "fix": "Note that whether vibe manufacturing is better for the environment is still open: most filament comes from China, and failed prints create waste (outlet:p016)."
           }
         ],
         "writer_boats": [
@@ -325030,8 +325013,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "06b5bb4aec7dce7776454cddddefced8421bb62fbb2f1b65c375f275bf6095f6",
-        "scored_at": "2026-12-27T13:07:40.293336+00:00"
+        "prose_sha256": "a019dadaa9faa92b65aeec897c0952c7c6eb10c7f3d64ada1e6364c7bbb1e655",
+        "scored_at": "2026-12-27T15:06:27.850519+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -325084,6 +325067,44 @@
       "same_event_coverage_ids": [
         "8c6cf0d871d06c7518ba",
         "de18aa2f0f4972b44f73"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a0e3e3a7b37f695cbdfa",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An Ask HN question seeking recommendations, without a reported event or substantive AI analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51073954",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9ec9b127ccf40827cc11"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "12a134bb469333dbd3a5",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The available title describes a console demonstration spanning several techniques; it does not establish an AI-focused news event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2ce1c858e58bbfe02039"
       ],
       "split_coverage_ids": []
     }
