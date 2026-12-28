@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T05:09:22.247141+00:00",
-  "input_generated_at": "2026-12-28T04:46:24Z",
+  "generated_at": "2026-12-28T07:15:51.478742+00:00",
+  "input_generated_at": "2026-12-28T06:47:14Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -326732,6 +326732,512 @@
         "availability": "unknown",
         "is_leak": true
       }
+    },
+    {
+      "id": "2cce6552504b5a40ee37",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia",
+      "key_points": [
+        "Larsen & Toubro (L&T) lên kế hoạch xây nhà máy AI quy mô gigawatt tại Ấn Độ qua nền tảng LTN Compute vừa công bố. Thông báo được đưa ra sau khi NVIDIA đầu tư ₹218,6 crore vào LTN hồi đầu tháng 12 và nắm 14,04% cổ phần.",
+        "L&T cho biết nhánh Vyoma.AI dự định xây hệ thống gồm nguồn điện, hạ tầng, năng lực tính toán, dịch vụ đám mây, phần mềm và dịch vụ vận hành để phục vụ huấn luyện, chạy mô hình AI cùng các ứng dụng tiếp theo.",
+        "Theo L&T, nhà máy được đề xuất dự kiến phục vụ các nhà cung cấp đám mây quy mô lớn, doanh nghiệp, nhà cung cấp đám mây mới và phòng thí nghiệm AI tiên phong. Công ty nói cơ sở này sẽ dùng nền tảng NVIDIA DSX để hỗ trợ tính toán hiệu năng cao và cải thiện hiệu năng trên mỗi watt điện.",
+        "Raj Mirpuri của NVIDIA nhận định các nhà máy AI sẽ là hạ tầng thiết yếu cho làn sóng đổi mới tiếp theo ở Ấn Độ. Ông nói nhà máy dự kiến của LTN sẽ theo nền tảng DSX, qua đó mở rộng khả năng tiếp cận điện toán tăng tốc cho nhà phát triển, nhà nghiên cứu và doanh nghiệp trên toàn thế giới."
+      ],
+      "same_event_coverage_ids": [
+        "d6df18a816658dc9034a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Nhà máy AI của L&T tại Ấn Độ",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Sau khi NVIDIA mua 14,04% cổ phần LTN, L&T lên kế hoạch xây nhà máy AI quy mô gigawatt tại Ấn Độ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn who owns the rest of LTN after NVIDIA's investment.",
+            "fix": "Add that Vyoma.AI now holds 85.96% and NVIDIA the rest (outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Only NVIDIA's view is given. L&T's own framing, and the speaker's role, are missing.",
+            "fix": "Add Prashant Chiranjive Jain, Managing Director of L&T Data Center Business, saying LTN is a significant step toward next-generation AI innovation (outlet:p011). Give Mirpuri's title, VP of Global AI Clouds and Infrastructure Ecosystem (outlet:p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4cb6b42b0113bef4626fadb18458edcd461280574c0e21cce307a26532d43969",
+        "scored_at": "2026-12-28T07:13:39.040211+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9cdcdd1d1d8277a17bf5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/thanks-to-c-musk-says-spacexai-can-train-36t-ai-model-in-20-days",
+      "key_points": [
+        "Elon Musk nói SpaceXAI dự kiến mất khoảng 20 ngày để huấn luyện mô hình AI lặp 3,6 nghìn tỷ tham số trên 220.000 GPU NVIDIA GB300. Theo bài đăng ngày 25/12 của Musk, mô hình dùng cấu trúc lặp k=2 và có kế hoạch huấn luyện với khoảng 130 nghìn tỷ token (đơn vị dữ liệu mà mô hình xử lý).",
+        "Musk cho rằng hệ thống phần mềm C/C++ do công ty tự xây đã cải thiện đáng kể hiệu quả huấn luyện, cho phép chạy khối lượng công việc trên 220.000 GPU GB300.",
+        "Với cùng lượt huấn luyện, Musk nói hệ thống JAX trước đây chỉ mở rộng tới khoảng 45.000 GPU và sẽ cần hơn sáu tháng. Ông cũng nói mô hình lặp 1,8 nghìn tỷ tham số cho Grok 4.8 vượt đáng kể mô hình không lặp 1,7 nghìn tỷ tham số trong thử nghiệm nội bộ; mô hình 1,8 nghìn tỷ đã bước vào giai đoạn học tăng cường, và xAI dự kiến phát hành ít nhất bản beta ngay sau Giáng sinh.",
+        "Analytics India Magazine cho biết Grok 4.7 vẫn đứng sau các mô hình dẫn đầu của OpenAI, Google và Anthropic trên các bảng đo năng lực AI rộng hơn: trong một bảng xếp hạng trước đó trong tháng 12, chỉ số Intelligence Index chấm Grok 4.7 được 34 điểm, Gemini 4 Neon 59 điểm và GPT-6.3 Astra 61 điểm."
+      ],
+      "same_event_coverage_ids": [
+        "da6c7b4ebb32c78b70bc"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tuyên bố của Elon Musk về hệ thống huấn luyện SpaceXAI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Elon Musk"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Musk nói SpaceXAI dự kiến huấn luyện mô hình 3,6 nghìn tỷ tham số trong khoảng 20 ngày",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/thanks-to-c-musk-says-spacexai-can-train-36t-ai-model-in-20-days"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The benchmark is not attributed to anyone, and all scores are dated to 'an earlier December leaderboard'. The source calls the index the latest and links only the comparison to the earlier snapshot.",
+            "fix": "Name Artificial Analysis' Intelligence Index as the source of the 34-point score, and say the 59/61 comparison comes from an earlier December snapshot (outlet:p017)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The smaller model in development is missing.",
+            "fix": "Add that Musk hinted at a 500B-parameter 'Baby Grok', which he called exceptionally fast, with no release date (outlet:p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "25adb6883aa336e4e9e1eb9c7046ec7326de9e322f7f4c3f2f8d45f32eda3b9a",
+        "scored_at": "2026-12-28T07:13:39.040329+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b40ccea1615678936d6a",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Bài Ask HN chỉ đặt câu hỏi suy đoán và mời thảo luận, không có tường thuật hay phân tích đáng kể.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51082303",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "62a8f8a9b5bd98870e93"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d31232c35ffdfd5b1577",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents",
+      "key_points": [
+        "Meesho đưa AI agent (chương trình AI thực hiện việc dưới sự điều phối của con người) thành cách làm mặc định trong phát triển phần mềm, đồng thời mở rộng sử dụng sang khoa học dữ liệu, bảo mật và hoạt động kinh doanh.",
+        "Theo bài viết, Meesho mở rộng năng lực GPU thêm 150% trước mùa lễ hội để đáp ứng khối lượng công việc AI tăng.",
+        "Meesho nói 65% nhóm kỹ thuật hiện có một kỹ sư điều phối các AI agent; thời gian phê duyệt thay đổi mã giảm 41% dù số thay đổi cần duyệt tăng gấp ba. Trong bài kiểm tra nội bộ của Meesho, công cụ AI rà soát mã phát hiện nhiều lỗi hơn 20% so với một công cụ thương mại hàng đầu; thời gian đưa mô hình học máy vào thử nghiệm trực tiếp giảm từ 17 xuống ba ngày.",
+        "Meesho dự kiến chi phí sẽ giảm khi tối ưu các mô hình riêng, chuyển việc xử lý sang GPU rẻ hơn và giúp hạ tầng linh hoạt hơn; đây vẫn là dự kiến của công ty. Hiện năng lực GPU của Meesho trải trên hai nhà cung cấp và gần một nửa số mô hình AI của hãng chạy được trên nhiều loại GPU, trong bối cảnh chi phí máy chủ đã tăng một phần vì đặt trước năng lực xử lý."
+      ],
+      "same_event_coverage_ids": [
+        "edd6d3eadeb00609ee72"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Meesho triển khai AI agents trong các nhóm kỹ thuật",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Meesho nói điểm năng suất kỹ thuật nội bộ tăng 171%, 65% nhóm có một kỹ sư điều phối AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.85,
+        "answers": {
+          "what": 7,
+          "why": 9,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The main productivity figure appears only in the headline, with no period or source.",
+            "fix": "State in the body that the internal productivity score rose 171% between March and September 2026, per the Q2 FY27 shareholders' letter. Add that experiments rose 73% and that features once taking two to three weeks now ship in days (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader learns that server costs rose but not by how much.",
+            "fix": "Add that server costs rose to 2.3% of net merchandise value in Q2 FY27 from 1.9% the quarter before (outlet:p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The results of the GPU expansion are missing.",
+            "fix": "Add that GPU use during the sale doubled year on year, peak compute rose 69%, and core systems held 99.99% availability (outlet:p010)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "00bdc6759ca07dd4d6f92a3d435b8dbf92a630b6c1bee05875e52d9599774fe5",
+        "scored_at": "2026-12-28T07:13:39.040407+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "35cba165aeed50bd50fb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c06a6bc62770e2773898",
+        "f26ae900fb3c25ea0b4f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Cáo buộc về thành phần trojan trong Claude Desktop",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "dc1a09d553b56b95e54a",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0559e97fedd4c7ad3278"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5cab52185447013eea29",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "key_points": [
+        "Anthropic cập nhật bộ nguyên tắc cho Claude, yêu cầu AI không giết hoặc tước quyền của một phần lớn nhân loại; giáo sư toán Daniel Litt đặt câu hỏi về những nhóm nhỏ hơn.",
+        "Graczyk so sánh quan điểm này với lý do cảnh sát và binh sĩ được mang súng; ông nói việc quyết định nên có tính dân chủ ở một mức độ nào đó và viện dẫn quyền tuyên chiến của Quốc hội. Ông cũng lập luận rằng con người hiện có rất ít quyền kiểm soát thế giới, và trao quyền cho AI siêu thông minh phù hợp với lợi ích con người có thể là điều tốt.",
+        "Nhà tâm lý Geoffrey Miller lên án các bình luận ấy; Graczyk nói ông chỉ đại diện cho bản thân và đề xuất kiểm soát, quản lý AI chặt chẽ bằng cơ chế dân chủ.",
+        "Anthropic khẳng định con người phải quyết định chính trị qua các thiết chế dân chủ, còn bộ nguyên tắc cấm Claude chiếm quyền kiểm soát cực đoan một cách phi pháp; CEO Dario Amodei gọi việc giao quyền cai trị cho AI là ý tưởng tồi. Theo phán quyết phúc thẩm được bài viết dẫn, Anthropic từng đồng ý để quân đội dùng Claude thiết kế vũ khí hiệu quả hơn nhưng không để AI tự chọn và tấn công mục tiêu; Amodei nói vũ khí hoàn toàn tự động có thể quan trọng cho quốc phòng, song các mô hình chưa đủ tin cậy."
+      ],
+      "same_event_coverage_ids": [
+        "3892701853172e170aa9",
+        "452b0b2d54c2464ede57",
+        "eaae886bf0dd3c733156"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Phát biểu của Michael Graczyk về quyền gây chết người của Claude",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Michael Graczyk",
+          "Daniel Litt"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Kỹ sư Anthropic nêu ý kiến cá nhân: Claude nên được phép giết người trong một số trường hợp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.8,
+        "answers": {
+          "what": 7,
+          "why": 9,
+          "notable": 5,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns of Graczyk's most widely shared statement, which drove the backlash.",
+            "fix": "Add that he wrote \"The elite who are in control do not need to be human\" when asked how people could take power back from a superintelligence, and that the post reached 729,000 views (p008-p010)."
+          },
+          {
+            "question": "what",
+            "problem": "The kill remark is presented as a standing statement. The source says it was a reply on X that has since been deleted, posted on Tuesday after the Monday constitution update.",
+            "fix": "Say that Graczyk wrote this in an X reply to Litt that has since been deleted, and identify him in the body as an Anthropic engineer who works on reinforcement learning (p002, p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The backlash is reduced to one critic, so the reader underestimates how wide the reaction was.",
+            "fix": "Mention that Gary Marcus called the post \"disturbing\" and that investor Gavin Baker and VC Sarah Guo also criticized it (p010, p035)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The accountability question that closes the source is missing.",
+            "fix": "Add Mark Kretschmann's point: a police officer who shoots someone unlawfully can go to prison, but what would be done with Claude, \"roll it back to a previous checkpoint?\" (p036-p037)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Amodei's \"terrible idea\" remark reads as a reply to this incident. In the source, it answered an Axios report from about a month earlier.",
+            "fix": "Make clear that Amodei said this about a month earlier, responding to an Axios report about Anthropic employees' views (p028-p029)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "69316f702aececc4d9b71cf70dd07b68119d33dba4fb3a25234647ec3d864cc7",
+        "scored_at": "2026-12-28T07:13:39.040482+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "cca88c815fa2c7a66b79",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trang repository mô tả công cụ và cách dùng nhưng không ghi nhận một bản phát hành hay thông báo mới.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/hawerjamon/graphify",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "eab7e99f5d65a7e6df10"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "178c6a4809d3aa842276",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trang repository chỉ giới thiệu bộ sưu tập Agent Skills, không có sự kiện phát hành cụ thể.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/binkljinokef/anthropics-skills",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c312b30cf6247e38d7bc"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6756405e9fbdc5c75e7f",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trang repository mô tả một kho lưu trữ đang được duy trì, không nêu bản cập nhật hay sự kiện mới.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/joranemla/system-prompts-ai-tools",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1bdfdec613d4193a0af1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d3279f6069533a97f019",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trang repository mô tả tính năng và cách cài công cụ, không có thông báo phát hành cụ thể.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/zeeekh35k/agent-browser",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9597aef850374b3c6608"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "98027c9b822b643ebf1a",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trang repository giới thiệu PyRIT và cách dùng, nhưng không xác định một bản phát hành mới.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/yyexee/pyrit",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d1cc02daeed54a842cb9"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
