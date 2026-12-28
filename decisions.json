@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T01:07:40.154749+00:00",
-  "input_generated_at": "2026-12-28T00:46:58Z",
+  "generated_at": "2026-12-28T03:09:51.729272+00:00",
+  "input_generated_at": "2026-12-28T02:46:26Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -326047,6 +326047,504 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "5985dd2823f835e19976",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A forum post alleges that Anthropic is hiding submissions but provides no substantive reporting or evidence establishing the allegation.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51080871",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a795c68b8977c7a15986"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4f4606ca8f8048a74795",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The chairman's broader New Year's message concerns the retail group's growth and shareholder value; AI is one proposed approach.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261228003700320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "126149505008f811be8f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2641a77016e4bd7088b4",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261228003300320",
+      "key_points": [
+        "Pickle tiếp tục là ứng dụng tác nhân AI (phần mềm có thể tự thực hiện công việc cho người dùng) phổ biến nhất tại Hàn Quốc, theo số liệu ngành được Yonhap dẫn lại.",
+        "Bảng số liệu của Wiseapp Retail so sánh số người dùng hoạt động hằng tuần của các ứng dụng, thay vì tổng lượt cài đặt.",
+        "Pickle vượt Muse của Meta Platforms và A.ll của SK Telecom về số người dùng hoạt động hằng tuần tại Hàn Quốc. Trong kỳ bảy ngày được Wiseapp Retail theo dõi, Pickle có 3,14 triệu người dùng hoạt động hằng tuần, so với 1,73 triệu của Muse và 1,2 triệu của A.ll.",
+        "Yonhap nhận định Pickle đang củng cố vị trí dẫn đầu thị trường tác nhân AI Hàn Quốc; bài báo cũng ghi nhận hãng hợp tác với KT và LG Uplus về cơ hội kinh doanh và hạ tầng viễn thông."
+      ],
+      "same_event_coverage_ids": [
+        "ca6ea251b7ba11297c31"
+      ],
+      "split_coverage_ids": [],
+      "subject": "South Korean AI agent app usage",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "region_locked:South Korea",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Pickle dẫn đầu ứng dụng tác nhân AI tại Hàn Quốc với 3,14 triệu người dùng hoạt động hằng tuần",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261228003300320"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "so sánh số người dùng hoạt động hằng tuần của các ứng dụng, thay vì tổng lượt cài đặt",
+            "explanation": "The source only says the figures are weekly active users compiled by Wiseapp Retail (p003). It never contrasts them with total installs."
+          }
+        ],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "Paragraph 2 adds a contrast with total installs that the source does not make.",
+            "fix": "Say only that the figures are Wiseapp Retail's weekly active user counts for Dec. 21 to Dec. 27 (p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses that Pickle has raised about 100 billion won (US$74.7 million) from local investors.",
+            "fix": "Add the fundraising and name the investors: Altos Ventures, DSC Investment and BASS Ventures (p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "Naver's Bird nearly tripling its weekly users is left out.",
+            "fix": "Add that Bird grew from 341,610 to 900,628 weekly users (p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told that Pickle is a U.S. (Silicon Valley) startup, or which week the figures cover.",
+            "fix": "Identify Pickle as a U.S. startup and give the Dec. 21 to Dec. 27 period (p002, p003, p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3a48697253e982fb2fc90463f420e2f84fbdbcc18ac64826856db9f8cbb12ac6",
+        "scored_at": "2026-12-28T03:08:04.594947+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "462ddb3d9a6f407a2151",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3379441/after-turbulent-2026-global-ai-booms-reality-check-2027-memory-money-and-megawatts",
+      "key_points": [
+        "The article says demand for Nvidia AI chips exceeded supply throughout 2026.",
+        "It says some major customers accelerated development of their own processors to secure computing capacity."
+      ],
+      "same_event_coverage_ids": [
+        "bb7fe440621e933b7079"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Outlook for the global AI hardware boom",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jensen Huang"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "af77657cade607aac8f2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/china-mobile-beijing-computing-center-moore-threads-mtt-s5000-first-month-full-load",
+      "key_points": [
+        "Moore Threads said on December 27 that the center ran at full load during its first month of operation.",
+        "The center's first phase was powered on in November 2026 and uses Moore Threads MTT S5000 GPUs.",
+        "The first phase deploys 1,500P of AI computing power."
+      ],
+      "same_event_coverage_ids": [
+        "bbbd71c15c376d1aa371"
+      ],
+      "split_coverage_ids": [],
+      "subject": "China Mobile Beijing's AI computing center",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "region_locked:China",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "d00592be7e7c29847158",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-features/26-indian-ai-stories-that-defined-2026",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d058267ad14a5d47b62a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Indian AI industry in 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "a22bfa4272c07438daef",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://echo.ls/smb1-ace/",
+      "key_points": [
+        "Tác giả bài viết trên echo.ls cho biết đã dùng Gemini 4 Neon tạo chuỗi thao tác tay cầm để chèn một mạng nơ-ron nhỏ vào RAM của Super Mario Bros.; sau khi thao tác dừng, mạng tự vượt màn 1-1 trong trò chơi.",
+        "Cách làm dựa trên lỗi bộ nhớ ở màn World 1-2 mà Mikola Lysenko khai thác: theo tác giả, lỗi cho phép chèn lệnh 6502 vào RAM và thay đổi trò chơi đang chạy chỉ bằng thao tác tay cầm.",
+        "Mạng vượt màn là mô hình nhận bốn đầu vào, đọc RAM của trò chơi ngay trong vòng chạy gốc; tác giả cũng nói Neon đã tạo một mô hình Transformer cơ bản bên trong Super Mario Bros. Theo tác giả, mô hình Transformer phải rất nhỏ để chạy trên bộ xử lý 6502 được mô phỏng và toàn bộ phần tải lên dùng 1.797 byte trong 2.048 byte RAM CPU của NES.",
+        "Tác giả cho rằng lỗi này còn có thể dùng để tạo tính năng hoặc trò chơi khác bên trong Super Mario Bros., nhưng ví dụ mạng nơ-ron ở đây là mô hình rất nhỏ chạy qua bộ xử lý 6502 được mô phỏng."
+      ],
+      "same_event_coverage_ids": [
+        "2558b2e755452df6ba31"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Neural networks running inside Super Mario Bros.",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Mikola Lysenko"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả dùng lỗi bộ nhớ để đưa mạng nơ-ron vào Super Mario Bros. và cho nó tự vượt màn 1-1",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://echo.ls/smb1-ace/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "name",
+            "summary_text": "Tác giả bài viết trên echo.ls",
+            "explanation": "The source never names a site called echo.ls. The author is unnamed and writes in the first person (p005)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The Vietnamese names a publication, echo.ls, that does not appear in the source.",
+            "fix": "Refer to the author only as the writer of the post (p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses that others have already used the exploit to run Pong, Doom, Minesweeper and a calculator, which is the clearest evidence of what it enables.",
+            "fix": "Add the projects listed in p012-p016."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader is not told that the exploit came from Lysenko's record TAS of 0:56.839, posted on Christmas Day.",
+            "fix": "Add Lysenko's 3,416-frame TAS record and that he found the bug with the ratnes emulator (p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The perceptron is not described as tiny and quantized, and the Transformer's dimensions are missing.",
+            "fix": "Describe it as a tiny, quantized perceptron (p006). Give the 1-layer, 1-head, D=4, T=8, V=32 design and the 284-byte weights (p008, p009)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3a260bb59f4f8597745e2226c0ee24e494cf11fcf2825bf8ddc3c5b3e6ae8d82",
+        "scored_at": "2026-12-28T03:08:04.595023+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "72209a6e923f295fd9a8",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "40e4a5e6b8b8f446118e",
+        "c59ba9d54bd32e666291"
+      ],
+      "split_coverage_ids": [],
+      "subject": "A proposed path to beneficial AI by 2050",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "7bba698e06b332624e02",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "key_points": [
+        "Michael Graczyk, một kỹ sư của Anthropic, viết trên X rằng theo quan điểm của ông, Claude nên được phép giết người trong một số trường hợp; bài đăng sau đó đã bị xóa. Graczyk không nêu rõ đó là những trường hợp nào hoặc liệu con người có phải phê chuẩn từng phát bắn hay không.",
+        "Graczyk lý giải quan điểm của mình bằng cách so sánh với việc cảnh sát và binh sĩ được mang súng; ông nói việc quyết định nên có tính dân chủ ở mức độ nào đó. Ông khẳng định mình chỉ nói cho bản thân.",
+        "Trong một trao đổi khác, Graczyk cho rằng trao quyền cho siêu trí tuệ AI phù hợp với lợi ích con người có thể là điều tốt, nhưng cũng nói tập trung quyền lực là một trong những nỗi lo lớn nhất của ông. Theo bài báo, điều khoản thông thường của Anthropic cấm dùng Claude hỗ trợ bạo lực hoặc vận hành vũ khí, dù khách hàng chính phủ có thể đàm phán điều khoản khác.",
+        "Anthropic khẳng định con người phải đưa ra quyết định chính trị qua các thể chế dân chủ, khác với ý kiến cá nhân mà Graczyk nêu về khả năng trao quyền cho AI."
+      ],
+      "same_event_coverage_ids": [
+        "3892701853172e170aa9",
+        "452b0b2d54c2464ede57",
+        "eaae886bf0dd3c733156"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Michael Graczyk's statement about Claude and lethal authority",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Michael Graczyk",
+          "Daniel Litt"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Kỹ sư Anthropic nói Claude nên được phép giết người trong một số hoàn cảnh rồi xóa bài đăng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.3,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 4,
+          "meaning": 6
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "rồi xóa bài đăng",
+            "explanation": "The source calls it only a 'now-deleted tweet' (p002). It does not say Graczyk deleted it himself."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The story's best-known line, 'The elite who are in control do not need to be human,' and the backlash it drew are missing.",
+            "fix": "Add the quote, its 729,000 views, and criticism from Baker, Marcus and Miller (p009, p010, p025, p035)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader does not learn that the reply answered Daniel Litt's question about Anthropic's constitution update.",
+            "fix": "Add that Anthropic's updated constitution bans killing 'a large fraction of humanity,' and that Litt asked about smaller fractions (p001)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline credits the deletion to Graczyk, which the source does not state.",
+            "fix": "Say the post was later deleted, without naming who deleted it (p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Amodei's statement that 'turning over governance to AI is a terrible idea' and the limits on the constitution's scope are missing.",
+            "fix": "Add Amodei's quote (p029), the exclusion of specialized models (p031), and his remark that autonomous weapons 'may prove critical' (p034)."
+          },
+          {
+            "question": "why",
+            "problem": "The 'democratic to some extent' remark loses its example.",
+            "fix": "Add that Graczyk cited congressional declarations of war (p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d2b8e5c181d71f63eb7a06b600d24088be2f82b37b211def5a5bc1cf1a9e5d11",
+        "scored_at": "2026-12-28T03:08:04.595070+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "63fa802176bfcb49a341",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The article is primarily an engineering walkthrough for optimizing inference on one machine.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "45873da3fa451c57c55d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d20a89e59d7f0e3aee3f",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An Ask HN prompt solicits personal preferences and anecdotes without substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51072284",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2c6c7cd75a75245a1c9a"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
