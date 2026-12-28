@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T03:09:51.729272+00:00",
-  "input_generated_at": "2026-12-28T02:46:26Z",
+  "generated_at": "2026-12-28T05:09:22.247141+00:00",
+  "input_generated_at": "2026-12-28T04:46:24Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -326105,10 +326105,10 @@
       "use_original_title": true,
       "source_url": "https://en.yna.co.kr/view/AEN20261228003300320",
       "key_points": [
-        "Pickle tiếp tục là ứng dụng tác nhân AI (phần mềm có thể tự thực hiện công việc cho người dùng) phổ biến nhất tại Hàn Quốc, theo số liệu ngành được Yonhap dẫn lại.",
-        "Bảng số liệu của Wiseapp Retail so sánh số người dùng hoạt động hằng tuần của các ứng dụng, thay vì tổng lượt cài đặt.",
-        "Pickle vượt Muse của Meta Platforms và A.ll của SK Telecom về số người dùng hoạt động hằng tuần tại Hàn Quốc. Trong kỳ bảy ngày được Wiseapp Retail theo dõi, Pickle có 3,14 triệu người dùng hoạt động hằng tuần, so với 1,73 triệu của Muse và 1,2 triệu của A.ll.",
-        "Yonhap nhận định Pickle đang củng cố vị trí dẫn đầu thị trường tác nhân AI Hàn Quốc; bài báo cũng ghi nhận hãng hợp tác với KT và LG Uplus về cơ hội kinh doanh và hạ tầng viễn thông."
+        "Pickle, công ty khởi nghiệp Mỹ, tiếp tục dẫn đầu ứng dụng tác nhân AI (AI thực hiện tác vụ theo yêu cầu) tại Hàn Quốc với 3,14 triệu người dùng hoạt động hằng tuần.",
+        "Wiseapp Retail, đơn vị theo dõi thị trường ứng dụng di động, ghi nhận số người dùng hoạt động hằng tuần của Pickle trong kỳ bảy ngày kết thúc vào Chủ nhật.",
+        "Trong cùng kỳ, Muse của Meta Platforms có 1,73 triệu người dùng hoạt động hằng tuần, còn A.ll của SK Telecom có 1,2 triệu.",
+        "Yonhap nhận xét Pickle đang củng cố vị trí dẫn đầu thị trường tác nhân AI Hàn Quốc, đồng thời hợp tác với KT và LG Uplus về cơ hội kinh doanh và hạ tầng viễn thông. Theo Yonhap, Pickle đã huy động khoảng 100 tỷ won (74,7 triệu USD) từ các nhà đầu tư trong nước, gồm Altos Ventures, DSC Investment và BASS Ventures."
       ],
       "same_event_coverage_ids": [
         "ca6ea251b7ba11297c31"
@@ -326122,7 +326122,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Pickle dẫn đầu ứng dụng tác nhân AI tại Hàn Quốc với 3,14 triệu người dùng hoạt động hằng tuần",
+      "editorial_headline_vi": "Pickle dẫn đầu ứng dụng tác nhân AI tại Hàn Quốc với 3,14 triệu người dùng mỗi tuần",
       "summary_sources": [
         {
           "id": "outlet",
@@ -326135,40 +326135,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.6,
+        "value": 8.9,
         "answers": {
           "what": 9,
           "why": 10,
           "notable": 8,
-          "meaning": 7
+          "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "so sánh số người dùng hoạt động hằng tuần của các ứng dụng, thay vì tổng lượt cài đặt",
-            "explanation": "The source only says the figures are weekly active users compiled by Wiseapp Retail (p003). It never contrasts them with total installs."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "Paragraph 2 adds a contrast with total installs that the source does not make.",
-            "fix": "Say only that the figures are Wiseapp Retail's weekly active user counts for Dec. 21 to Dec. 27 (p003)."
+            "question": "notable",
+            "problem": "The reader never learns that Naver's Bird nearly tripled its weekly users, the fastest-moving figure in the data.",
+            "fix": "Add that Bird grew from 341,610 weekly active users in the week of Dec. 14-20 to 900,628 in the latest week (outlet:p005)."
           },
           {
-            "question": "meaning",
-            "problem": "The reader misses that Pickle has raised about 100 billion won (US$74.7 million) from local investors.",
-            "fix": "Add the fundraising and name the investors: Altos Ventures, DSC Investment and BASS Ventures (p008)."
+            "question": "what",
+            "problem": "The measurement period is given only as 'seven days ending Sunday'. No date appears anywhere, so the reader cannot tell which week is meant.",
+            "fix": "State the period as Dec. 21-27 (outlet:p003, dateline Dec. 28 in outlet:p002)."
           },
           {
             "question": "notable",
-            "problem": "Naver's Bird nearly tripling its weekly users is left out.",
-            "fix": "Add that Bird grew from 341,610 to 900,628 weekly users (p005)."
-          },
-          {
-            "question": "what",
-            "problem": "The reader is not told that Pickle is a U.S. (Silicon Valley) startup, or which week the figures cover.",
-            "fix": "Identify Pickle as a U.S. startup and give the Dec. 21 to Dec. 27 period (p002, p003, p008)."
+            "problem": "The rest of the ranking is left out, including KT's eeumcube and Anthropic's Claude Duet.",
+            "fix": "Optionally add eeumcube at 465,951 and Claude Duet at 315,455 weekly active users (outlet:p006)."
           }
         ],
         "writer_boats": [
@@ -326176,8 +326165,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "3a48697253e982fb2fc90463f420e2f84fbdbcc18ac64826856db9f8cbb12ac6",
-        "scored_at": "2026-12-28T03:08:04.594947+00:00"
+        "prose_sha256": "049c9b0b91fc771a2d5f0305d06bda19a5c35328ecadcac216820e42855b1bda",
+        "scored_at": "2026-12-28T05:09:22.236617+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -326545,6 +326534,204 @@
         "2c6c7cd75a75245a1c9a"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "31e642d5ed87ed8a68e1",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A standalone social-media quote with no substantive reporting or identifiable event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://xxcancel.com/mgrczyk/status/2136614860826067238",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ea3b362dda8db3885e69"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8dadd6103f782cd5456c",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "432ba0458fc302b09f2f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "795a79fcaa7b96bfddee",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+      "key_points": [
+        "Satya Nadella wrote that he sometimes wonders whether advances in AI will leave people better off.",
+        "Nadella argued that the ambition should be to improve the lives of people living now."
+      ],
+      "same_event_coverage_ids": [
+        "55c14489032fc6dee3f8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Satya Nadella's assessment of AI's benefits",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Satya Nadella",
+          "Ada Palmer"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "cced47638bc53bf44454",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-features/three-markets-three-playbooks-how-us-chinese-and-indian-ai-ipos-fared-in-2026",
+      "key_points": [
+        "Theo Analytics India Magazine, SpaceX huy động 75 tỷ USD trong đợt chào bán cổ phiếu lần đầu ra công chúng (IPO) vào tháng 6 và lập kỷ lục; năm tháng sau, Anthropic phá kỷ lục đó. Tạp chí nhận định Mỹ vẫn dẫn đầu thị trường công ty AI niêm yết, trong khi Trung Quốc tăng hoạt động IPO và Ấn Độ xây dựng hệ sinh thái AI riêng.",
+        "Analytics India Magazine cho rằng vốn đầu tư mạo hiểm đã thúc đẩy AI và đẩy định giá lên cao. Riêng tại Trung Quốc, tạp chí liên hệ làn sóng IPO công nghệ với nỗ lực phát triển chip nội địa của chính phủ, trong bối cảnh hạn chế xuất khẩu của Mỹ làm giảm khả năng tiếp cận chip tiên tiến.",
+        "Cổ phiếu Anthropic mở cửa cao hơn giá IPO 34% rồi giảm xuống dưới mức đó, theo bài viết; tại Hong Kong, EY ghi nhận 55 đợt IPO công nghệ huy động khoảng 213,4 tỷ HKD tính đến ngày 20/11. Ở Ấn Độ, dữ liệu Tracxn được bài viết dẫn cho thấy startup huy động 11,7 tỷ USD qua 1.362 vòng góp vốn từ tháng 1 đến tháng 11; đây là số liệu gọi vốn, không phải IPO.",
+        "Analytics India Magazine nhận định tăng trưởng đầu tư dài hạn của các công ty AI niêm yết còn phụ thuộc vào cách họ xử lý rủi ro, gồm mở rộng bằng nợ, quy định an toàn AI và khả năng duy trì nhu cầu."
+      ],
+      "same_event_coverage_ids": [
+        "babaceefbaa7134ef4be"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI IPO trends across three markets",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo AIM, SpaceX và Anthropic lần lượt phá kỷ lục IPO năm 2026, nhưng cổ phiếu AI biến động",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/three-markets-three-playbooks-how-us-chinese-and-indian-ai-ipos-fared-in-2026"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.25,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader learns that Anthropic's shares fell below the IPO price but not that they recovered, so they come away thinking the stock is still underwater. The headline figures are also missing.",
+            "fix": "Add that the stock had recovered to around $112 by December 2 (p018). Also add the roughly $1.5 trillion valuation (p017) and the revenue jump of 1,206% to $33.2 billion in the first nine months of 2026 (p020)."
+          },
+          {
+            "question": "what",
+            "problem": "The text does not say by how much Anthropic broke SpaceX's record.",
+            "fix": "State that Anthropic raised an additional $6 billion beyond SpaceX's $75 billion (p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text omits that neither OpenAI nor Anthropic is profitable, which is central to the source's caution about valuations. It also drops circular funding from the list of risks.",
+            "fix": "Add that neither company is profitable and that heavy compute spending raises doubts about their valuations (p025). Add circular funding to the risks (p027), and optionally Tan's Amazon comparison (p026)."
+          },
+          {
+            "question": "notable",
+            "problem": "The headline says AI stocks are volatile, but SpaceX's share path is not given as evidence.",
+            "fix": "Add that SpaceX's shares gained 19% on debut, then gave up most of the gain and traded slightly below the issue price on December 4 (p023)."
+          },
+          {
+            "question": "why",
+            "problem": "The text gives only the chip push as China's driver and leaves out the funding shift the source describes.",
+            "fix": "Add McGrath's point that private VC fundraising for China collapsed and government capital filled the vacuum (p037)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "6ccf8671cf4fc6f9f7b6be93c5eebccd96a776fffd2a3e7f18119a2913298786",
+        "scored_at": "2026-12-28T05:04:48.495253+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "73de1b25833fd6257a10",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c06a6bc62770e2773898",
+        "f26ae900fb3c25ea0b4f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Alleged Trojan in Claude Desktop",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      }
     }
   ]
 }
