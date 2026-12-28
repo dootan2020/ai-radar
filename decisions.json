@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T19:06:09.240959+00:00",
-  "input_generated_at": "2026-12-28T18:46:29Z",
+  "generated_at": "2026-12-28T21:08:51.514381+00:00",
+  "input_generated_at": "2026-12-28T20:47:03Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -329448,10 +329448,10 @@
       "use_original_title": false,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
       "key_points": [
-        "AWS giới thiệu bản xem trước Amazon Bedrock Managed Agents for OpenAI (BMA), dịch vụ chạy tác nhân dùng mô hình OpenAI; tác nhân là chương trình dùng mô hình và công cụ để xử lý một nhiệm vụ qua nhiều bước. Theo AWS, BMA lưu trạng thái phiên trên Amazon Bedrock, còn công cụ thực thi trên môi trường do người dùng kiểm soát.",
-        "AWS cho biết việc tự vận hành tác nhân đòi hỏi các nhóm viết và lưu trữ vòng xử lý, quản lý phiên, chạy công cụ an toàn và xử lý gián đoạn; nhiều nhóm phải dựng lại những phần này cho từng tác nhân. BMA đảm nhận vòng xử lý đó dưới dạng dịch vụ được quản lý, sử dụng Codex harness của OpenAI trên Amazon Bedrock.",
-        "Trong ví dụ kiểm tra hóa đơn của AWS, tác nhân đối chiếu hóa đơn với đơn mua hàng và hàng đã giao, phát hiện khoản tính vượt 2.400 USD rồi gọi công cụ hold_payment để giữ thanh toán. Quy tắc của nhóm tài chính yêu cầu giữ khoản có giá cao hơn đơn mua hàng trên 2%, nhưng AWS lưu ý hướng dẫn này chỉ chỉ đường cho tác nhân, không tự thực thi quy tắc.",
-        "AWS cho rằng khi BMA vận hành vòng xử lý, người dùng có thể tập trung vào chỉ dẫn, công cụ, môi trường và giới hạn của tác nhân. Với những hành động tác động ra bên ngoài, AWS khuyến nghị vẫn để con người tham gia quyết định."
+        "AWS giới thiệu bản xem trước Amazon Bedrock Managed Agents for OpenAI (BMA), dịch vụ chạy tác nhân dùng mô hình OpenAI để xử lý nhiệm vụ qua nhiều bước và giữ trạng thái phiên. Theo AWS, phiên được lưu bền nên tác nhân có thể tiếp tục việc dang dở sau nhiều ngày.",
+        "AWS nói việc tự vận hành tác nhân đòi hỏi nhóm phát triển viết và lưu trữ vòng xử lý, quản lý phiên, chạy công cụ an toàn và xử lý gián đoạn. BMA đảm nhận vòng xử lý đó dưới dạng dịch vụ được quản lý, chạy Codex harness của OpenAI trên Amazon Bedrock.",
+        "Trong ví dụ của AWS, hóa đơn ban đầu cao hơn đơn đặt hàng đã duyệt 15%; tác nhân kiểm tra lại trong cùng phiên sau khi nhà cung cấp sửa hóa đơn. Ở lượt kiểm tra đầu, tác nhân phát hiện khoản tính vượt 2.400 USD và gọi hold_payment; AWS nói bản ghi giữ mã thoát từng lệnh cùng kết quả công cụ để nhóm tài chính xem lại lý do giữ thanh toán.",
+        "Theo AWS, BMA giữ suy luận và trạng thái phiên trên Bedrock, để công cụ chạy trong môi trường người dùng kiểm soát; yêu cầu dùng IAM và SigV4, có thể ghi vào CloudTrail, còn API theo OpenAI Agents API. AWS cảnh báo tài liệu và kết quả công cụ có thể chứa chỉ dẫn đánh lạc hướng tác nhân, nên khuyên giữ con người tham gia các hành động có tác động bên ngoài."
       ],
       "same_event_coverage_ids": [
         "478dec2229a18a20a9f5"
@@ -329465,7 +329465,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AWS giới thiệu BMA bản xem trước: tác nhân dùng mô hình OpenAI, công cụ chạy trên môi trường người dùng",
+      "editorial_headline_vi": "AWS giới thiệu BMA bản xem trước: tác nhân dùng mô hình OpenAI có thể tiếp tục phiên sau nhiều ngày",
       "summary_sources": [
         {
           "id": "outlet",
@@ -329480,39 +329480,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 9.2,
         "answers": {
-          "what": 8,
+          "what": 10,
           "why": 9,
-          "notable": 7,
+          "notable": 9,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "Readers are not told that BMA is for stateful, long-running agents whose durable sessions can resume where they stopped, even days later.",
-            "fix": "Add that BMA runs stateful, long-running agents and that sessions are durable and can be resumed days later (p002, p018)."
+            "question": "meaning",
+            "problem": "The reader is not told that BMA lets teams focus on what makes the agent theirs (instructions, tools, environment, limits) while AWS runs the loop. They also do not learn that BMA is meant for long multi-step tasks such as codebase investigation, document processing or contract review.",
+            "fix": "Add one clause on the intended use (p017-p018) and on what teams keep control of (p015)."
           },
           {
             "question": "notable",
-            "problem": "The invoice example leaves out its point about the session: the invoice starts 15% over the order, and the agent checks it again in the same session after the supplier corrects it.",
-            "fix": "Mention the 15% overrun and the re-check in the same session after the supplier's correction (p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The human-in-the-loop advice appears without its reason, so readers miss the prompt-injection risk from untrusted documents and tool results.",
-            "fix": "Add that AWS advises treating input content and tool results as untrusted, because they can carry instructions that redirect the agent (prompt injection) (p117)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The identity and audit side is missing: requests are authorized with IAM and SigV4 instead of an API key, and can be logged in CloudTrail.",
-            "fix": "Briefly mention IAM/SigV4 authorization and CloudTrail logging (p019), and that the API follows OpenAI's Agents API (p020)."
-          },
-          {
-            "question": "notable",
-            "problem": "The durable record of each step, which lets the finance team see why a payment was held, is not mentioned.",
-            "fix": "Note that every command's exit code and every tool result is kept as a durable item that can be reviewed afterwards (p078)."
+            "problem": "The example leaves out that the 2% hold rule comes from an invoice-policy skill that guides the agent but does not enforce the rule. The finance API decides which actions the caller may take. That limit is worth stating.",
+            "fix": "Mention that the skill only guides the agent, while the finance API behind the AgentCore gateway controls what actions are allowed (p069-p070)."
           }
         ],
         "writer_boats": [
@@ -329520,8 +329505,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7dfe866a8ca813cd58abd051fea2aaee8a730234d84f7f2dffe43ae6ed08511c",
-        "scored_at": "2026-12-28T19:03:48.142238+00:00"
+        "prose_sha256": "b26d5e4b79502b1189b7c51cccd82ecd3cd48077db5056ff91082f33488e40ab",
+        "scored_at": "2026-12-28T21:08:51.502525+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -329562,6 +329547,158 @@
       "key_points": [],
       "same_event_coverage_ids": [
         "4d6e8bb49e40d0be4369"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "20ef8f16fc8bf7619158",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "key_points": [
+        "Từ cuộc thảo luận tại TechCrunch Disrupt tháng 10, TechCrunch tổng hợp năm bài học về cách startup AI cạnh tranh hoặc hợp tác với các phòng lab phát triển mô hình AI. TechCrunch ghi nhận một số startup AI thành công trong năm 2026 vẫn hoạt động ở những lĩnh vực mà các phòng lab lớn cũng theo đuổi.",
+        "Theo TechCrunch, AI tạo sinh đã giúp công cụ của các phòng lab làm được việc tạo website, vốn là sản phẩm ban đầu của Webflow. Michel Tricot nhận xét OpenAI và Anthropic thường làm sản phẩm phục vụ số đông; theo ông, startup có thể tìm cơ hội ở nhóm người dùng hẹp với nhu cầu riêng.",
+        "Webflow mở rộng sang toàn bộ vòng đời website, gồm lưu trữ, phân tích, thử nghiệm và tối ưu; CEO Linda Tong nói công ty đã tích hợp công cụ của các phòng lab.",
+        "Toews cho rằng tốc độ thực thi và khả năng liên tục thích nghi là điều quan trọng nhất, đồng thời nêu khả năng OpenAI về lý thuyết có thể thay thế Harvey, một startup AI pháp lý. Tong cho rằng lợi thế cạnh tranh có thể giúp startup có thêm thời gian xây lợi thế kế tiếp, nhưng người sáng lập vẫn phải theo dõi các mối đe dọa."
+      ],
+      "same_event_coverage_ids": [
+        "426aeec17e35ad05d7b1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI startup competition with OpenAI and Anthropic",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Rob Toews",
+          "Linda Tong",
+          "Michel Tricot"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Webflow mở rộng từ tạo website sang quản lý toàn vòng đời giữa sức ép từ các phòng lab AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 5.1,
+        "answers": {
+          "what": 5,
+          "why": 7,
+          "notable": 4,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The headline makes Webflow's pivot the story. Readers will think the article is about one company's expansion, but it is a five-lesson piece from a Disrupt panel on how AI startups can survive the labs entering their markets.",
+            "fix": "Make the headline about the panel's lessons for AI startups facing OpenAI and Anthropic (p002-p004). Keep Webflow as one example (p018)."
+          },
+          {
+            "question": "notable",
+            "problem": "The strongest specifics are missing: ElevenLabs became a $20 billion voice leader despite starting at the same time as OpenAI, Cursor, Cognition and Factory succeeded in coding, and Toews passed on deals because he overestimated OpenAI.",
+            "fix": "Add Toews' ElevenLabs and coding-startup examples and his admission about missed investments (p006-p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Lessons 2, 4 and 5 are absent or only half there: the test of whether better models make the business more valuable or obsolete, the point that proprietary data no longer guarantees an advantage, and the advice to follow the labs' roadmaps and disrupt yourself.",
+            "fix": "Summarize the product-versus-feature test (p017), the proprietary-data lesson (p027, p030) and the self-disruption advice (p034-p036, p039)."
+          },
+          {
+            "question": "what",
+            "problem": "Toews is quoted without any introduction, so readers do not know who he is.",
+            "fix": "Identify Rob Toews as a partner at the venture capital firm Radical Ventures (p003)."
+          },
+          {
+            "question": "why",
+            "problem": "The text drops Toews' reasoning for why startups can win: few categories are winner-take-all, markets are growing fast, and a focused startup beats an incumbent doing many things.",
+            "fix": "Add Toews' winner-take-all and focus arguments (p010, p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "6068af60093384c9f14ce4f2fcda6e0b802aba4ffb65c89b7388d45c7a85cf0c",
+        "scored_at": "2026-12-28T21:06:30.880132+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "098daeb30475237df460",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "717c814fbe90595da2fe"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Liu Shengyu's views on AI development",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Liu Shengyu"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "6b86f54f163f01fae04c",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A personal forum post expressing doubts about AI coding, without substantive reporting or a reported event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51092820",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9155ec0ba5529e542324"
       ],
       "split_coverage_ids": []
     }
