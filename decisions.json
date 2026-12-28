@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T07:15:51.478742+00:00",
-  "input_generated_at": "2026-12-28T06:47:14Z",
+  "generated_at": "2026-12-28T11:17:05.409597+00:00",
+  "input_generated_at": "2026-12-28T10:47:03Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -327238,6 +327238,1132 @@
         "d1cc02daeed54a842cb9"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "66d8d2a2b62d5fb3ba06",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The annual list covers internet threats broadly; AI is only one part of it.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "508e13f7946c03321928"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "fed18a4fb361e15732b5",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported guidance cut and share moves concern supply constraints; AI is not the main subject of the business event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/cyient-dlms-guidance-cut-puts-parent-cyients-earnings-in-focus",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a3bab7ee4fb78f05808e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a443d64af61d7ee74dc9",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
+      "key_points": [
+        "The article argues that AI demand is real but that the boom depends on revenue, electricity, chips, credit and public support arriving in time.",
+        "It identifies financing as the likeliest source of a serious break and points to 2027 as a test."
+      ],
+      "same_event_coverage_ids": [
+        "d64e88664ad557714e23"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Financial fault lines in the AI boom",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "d6c94e4545edb5ef6842",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The available reporting focuses on attacks against payment links and other institutions; AI is a brief characterization of the attacks.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "068b6e55b465a1c8ff66"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8c0c08e16f8b7b8598bb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
+      "key_points": [
+        "Telegram đã phát hành TinyASR, thư viện nhận dạng giọng nói mã nguồn mở với mô hình nặng 30–38 MiB cho mỗi ngôn ngữ. Theo Analytics India Magazine, thư viện hỗ trợ 75 ngôn ngữ và chạy trực tiếp trên điện thoại, máy tính hoặc trình duyệt mà không cần hạ tầng đám mây.",
+        "Bài viết cho biết TinyASR dùng lượng tử hóa INT4 (biểu diễn mô hình bằng ít bit hơn) để giảm kích thước trong khi vẫn giữ độ chính xác phiên âm ở mức cạnh tranh. Thư viện viết bằng Rust và hỗ trợ phiên âm theo luồng ngay trên thiết bị, chấm câu, viết hoa cùng mốc thời gian cho từng từ.",
+        "Trên FLEURS, một bộ kiểm chuẩn (bài thử dùng để so sánh) nhận dạng tiếng Anh, tỷ lệ lỗi từ WER của TinyASR là 7,77%, so với 14,15% của Whisper Tiny và 11,67% của Whisper Base. Trên bộ dữ liệu tiếng Anh Common Voice 17, tỷ lệ lỗi từ lần lượt là 13,48%, 29,44% và 21,66% cho ba mô hình đó.",
+        "Kết quả của TinyASR không vượt mọi bản Whisper lớn hơn: Whisper Small có tỷ lệ lỗi từ thấp hơn trên FLEURS, 6,69% so với 7,77%, còn Whisper Large v3 và Large v3 Turbo thấp hơn trên cả hai bộ dữ liệu."
+      ],
+      "same_event_coverage_ids": [
+        "6c00fe886117f33f6f0e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Telegram TinyASR",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Telegram mở mã nguồn TinyASR cho 75 ngôn ngữ, vượt Whisper Tiny và Base trên hai bài thử tiếng Anh",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.1,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that TinyASR is especially competitive in Indian languages. The source puts this in its key takeaways.",
+            "fix": "Add the FLEURS Hindi WER of 10.4% against 26.5% for Google ML Kit and 26.1% for Apple Speech (p015)."
+          },
+          {
+            "question": "notable",
+            "problem": "The on-device speed figures, a concrete sign of practical use, are missing.",
+            "fix": "Add that it transcribes about 120x real time on an Apple M5 Pro (an hour of audio in about 30 seconds) and about 39x on a Galaxy Z Fold7 (p018–p019)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The licence condition that affects developers who adopt it is missing.",
+            "fix": "Mention the GPL v3.0-or-later licence, which requires apps distributing the library or models to comply with source-disclosure provisions (p023)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The limit leaves out that Apple Speech also did slightly better on English FLEURS.",
+            "fix": "Add Apple Speech's 7.43% WER on English FLEURS (p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5d30a8b72e4329fc7210388459d2c0daf417a0a086a2271f54344d6d4a76385a",
+        "scored_at": "2026-12-28T11:11:40.075094+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "891fbff2114c5187fd20",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Axis Bank reported a security incident, but the source explicitly says AI involvement has not been disclosed.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/indian-banks-face-cyber-threat-wave-axis-bank-latest-to-report-security-incident",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4220621ef5773babc585"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8a8ccd0a6c75faf65d59",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261228008900315",
+      "key_points": [
+        "Chính phủ Hàn Quốc đã ra mắt dịch vụ trực tuyến AI for All do nhà nước dẫn dắt. Thư ký tổng thống Lee Hai-min cho biết chính phủ dự kiến mở rộng khả năng tiếp cận AI và thu hẹp chênh lệch trong việc sử dụng công nghệ này.",
+        "Lee nói trọng tâm là mở rộng tiếp cận AI, đồng thời ngăn chênh lệch trong việc sử dụng công nghệ này làm gia tăng khoảng cách kinh tế và xã hội.",
+        "Lee cho biết chính phủ dự kiến hỗ trợ người dân hiểu AI và rèn khả năng sử dụng công nghệ này, bên cạnh việc tạo điều kiện cho mọi người tiếp cận.",
+        "Lee thừa nhận nền tảng được chính phủ hỗ trợ còn kém các đối thủ hàng đầu thế giới về chất lượng; chính phủ đang thử nghiệm nhiều công cụ AI để cải thiện dịch vụ."
+      ],
+      "same_event_coverage_ids": [
+        "cc9eea169502b698b019"
+      ],
+      "split_coverage_ids": [],
+      "subject": "South Korea's AI for All service",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Lee Hai-min"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Hàn Quốc ra mắt AI for All để mở rộng tiếp cận AI; quan chức thừa nhận khoảng cách chất lượng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261228008900315"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.65,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 10,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader does not learn the three pillars of next year's AI strategy.",
+            "fix": "Add that Lee named growth, safety and an 'AI Basic Society' as the three pillars (p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The economic-growth side of the plan is missing.",
+            "fix": "Add that the government will promote AI full-stack exports to drive AI-led growth (p006)."
+          },
+          {
+            "question": "what",
+            "problem": "The speaker's title is thinner than the source.",
+            "fix": "Call Lee the presidential secretary for AI strategy (p002)."
+          },
+          {
+            "question": "why",
+            "problem": "The inclusiveness aim is blurred.",
+            "fix": "Say the service aims to promote AI use regardless of age or economic or social status (p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8d86c82affe4c7030f4cf14a45231ff5f07014f3d8633a122fb34272dabcdbb9",
+        "scored_at": "2026-12-28T11:11:40.075159+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d29ef7fb3b08e1f657fb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/28/rokid-to-showcase-full-color-ai-glasses-and-gesture-control-ring-at-ces-2027/",
+      "key_points": [
+        "TechNode đưa tin Rokid sẽ trưng bày kính AI Rokid Color, Rokid Glasses 2 và nhẫn điều khiển bằng cử chỉ Rokid Ring tại CES 2027 ở Las Vegas.",
+        "Rokid Color dùng hai màn hình Micro LED đủ màu, có góc nhìn 25 độ và độ sáng tối đa 1.500 nit; kính hiển thị chỉ dẫn đường, phụ đề trực tiếp và thông tin theo ngữ cảnh trước mắt người đeo.",
+        "Rokid Color có thể hiển thị chỉ dẫn đường và phụ đề trực tiếp trước mắt người đeo; việc giao kính tại Trung Quốc dự kiến bắt đầu vào tháng 4/2027. Rokid Glasses 2 có camera 12 megapixel, còn Rokid Ring hỗ trợ điều khiển bằng cử chỉ, theo dõi nhịp tim và nồng độ oxy trong máu.",
+        "Cả ba sản phẩm đã được giới thiệu tại Trung Quốc, nhưng thông số, giá và thời điểm bán trên thị trường quốc tế vẫn chưa được công bố, theo TechNode."
+      ],
+      "same_event_coverage_ids": [
+        "57c27aa38b642263af60"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Rokid AI glasses and smart ring",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "region_locked:China",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Rokid sẽ giới thiệu kính AI màu và nhẫn điều khiển cử chỉ tại CES 2027, chưa công bố giá quốc tế",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/28/rokid-to-showcase-full-color-ai-glasses-and-gesture-control-ring-at-ces-2027/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Paragraph 3 repeats the navigation and subtitles point, while the 55 g weight and Glasses 2's display type are missing.",
+            "fix": "Replace the repeat with Color's 55-gram weight and Glasses 2's monochrome green Micro LED display (p002–p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "659ee9f0dd09c3899d902bdc88df38170d8de42559d340a33f65079b08ff4bdb",
+        "scored_at": "2026-12-28T11:11:40.075224+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "6283cfae734afdc4b614",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/28/meizu-teases-pocket-sized-ai-device-designed-to-complement-smartphones/",
+      "key_points": [
+        "Meizu đã mở đặt trước AI Cube, thiết bị AI nhỏ gọn có màn hình vuông 4 inch và dự kiến ra mắt ngày 6/1. Meizu định vị sản phẩm là thiết bị cầm tay thứ hai để mang cùng điện thoại thông minh.",
+        "Bản mẫu chạy hệ điều hành Flyme AIOS và tích hợp WorkBuddy, không gian làm việc trên đám mây của Tencent.",
+        "Bản mẫu chạy Flyme AIOS và tích hợp WorkBuddy, cho phép người dùng truy cập các công cụ hỗ trợ làm việc bằng AI trên một thiết bị cầm tay riêng.",
+        "Theo TechNode, AI Cube được giới thiệu như thiết bị dùng bên cạnh điện thoại, nhưng Meizu chưa công bố giá hoặc cấu hình đầy đủ."
+      ],
+      "same_event_coverage_ids": [
+        "43288cbdc5ceaa9fba03"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Meizu AI Cube",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Meizu mở đặt trước AI Cube màn hình vuông 4 inch, dự kiến ra mắt ngày 6/1",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/28/meizu-teases-pocket-sized-ai-device-designed-to-complement-smartphones/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Paragraphs 2 and 3 repeat the Flyme AIOS and WorkBuddy point, while the device's origin is missing.",
+            "fix": "Merge the duplicates and add that Meizu first showed a prototype in September at an event for Tencent's WorkBuddy AI productivity platform (p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ef8f8c71a9d8ef19dd22d5bcea396e4df536364ef63c94d1fa6843b709971d1c",
+        "scored_at": "2026-12-28T11:11:40.075246+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "49da0d7f8a3e61cde746",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/28/byd-plans-to-increase-stake-in-horizon-robotics-with-investment-of-up-to-100-million/",
+      "key_points": [
+        "BYD dự kiến đầu tư tối đa 780 triệu HKD, tương đương 100 triệu USD, vào nhà sản xuất chip lái xe tự động Horizon Robotics.",
+        "Theo TechNode, thỏa thuận diễn ra khi hai công ty tăng cường hợp tác về công nghệ ô tô và AI hiện thân (AI gắn với hoạt động trong thế giới vật lý).",
+        "Theo thỏa thuận công bố hôm Chủ nhật, BYD sẽ mua khoảng 113,4 triệu cổ phiếu phổ thông loại B, giá 3,439 HKD mỗi cổ phiếu, với khoản đầu tư ban đầu khoảng 390 triệu HKD. Horizon Robotics còn phát hành khoảng 92,9 triệu chứng quyền chưa niêm yết cho BYD với giá thực hiện ban đầu 4,20 HKD; tổng đầu tư tiềm năng chỉ đạt 780 triệu HKD nếu toàn bộ chứng quyền được thực hiện.",
+        "Hai công ty còn ký thỏa thuận hợp tác chiến lược năm năm về phát triển công nghệ, ứng dụng mới và chuỗi cung ứng toàn cầu; BYD đồng ý không chuyển nhượng số cổ phiếu mới mua trong một năm."
+      ],
+      "same_event_coverage_ids": [
+        "59f3500b14c56582d035"
+      ],
+      "split_coverage_ids": [],
+      "subject": "BYD investment in Horizon Robotics",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "BYD dự kiến đầu tư tối đa 780 triệu HKD vào Horizon Robotics, tùy việc thực hiện chứng quyền",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/28/byd-plans-to-increase-stake-in-horizon-robotics-with-investment-of-up-to-100-million/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.65,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "'công nghệ ô tô' (automotive technology) is broader than the source's 'automotive intelligence', so the reader loses the smart-vehicle focus of the partnership.",
+            "fix": "Use 'trí tuệ ô tô' or 'công nghệ thông minh cho ô tô' to match 'automotive intelligence' (outlet:p001)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The cooperation scope drops 'advanced', so it reads as generic technology development.",
+            "fix": "Write 'phát triển công nghệ tiên tiến' to match 'advanced technology development' (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "37916e90ec7e49017206991ce062c8687921d33d7ee4c1159923aa9b990b5940",
+        "scored_at": "2026-12-28T11:13:53.702887+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "12a41826fcbba0a3151c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/28/tencent-begins-testing-cloud-storage-built-for-ai-agents-including-deepseek-and-openclaw/",
+      "key_points": [
+        "Tencent bắt đầu cấp quyền dùng thử kho lưu trữ đám mây để tác nhân AI (phần mềm tự dùng công cụ thực hiện tác vụ) chia sẻ tệp và thông tin giữa các ứng dụng, thiết bị.",
+        "Theo TechNode, kho này gom tài liệu, tư liệu tham khảo và công việc trước đó nằm rải rác ở nhiều ứng dụng cho trợ lý WorkBuddy. Dịch vụ kết nối trực tiếp với Tencent Docs và thư viện tri thức của WorkBuddy.",
+        "Dịch vụ hỗ trợ DeepSeek Harness và OpenClaw; nhà phát triển có thể nối thêm công cụ qua MCP (giao thức kết nối mô hình AI với công cụ) hoặc tự tạo bộ kết nối.",
+        "Theo TechNode, hỗ trợ này mở kho lưu trữ ra ngoài hệ sinh thái AI của Tencent, nhưng dịch vụ hiện mới ở giai đoạn dùng thử. Gói miễn phí có 5 GB, còn thành viên Buddy One nhận 1 TB."
+      ],
+      "same_event_coverage_ids": [
+        "a62dc52036add2d2442d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Tencent AI agent cloud storage",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tencent thử nghiệm kho lưu trữ dùng chung cho tác nhân AI, hỗ trợ cả DeepSeek Harness và OpenClaw",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/28/tencent-begins-testing-cloud-storage-built-for-ai-agents-including-deepseek-and-openclaw/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "04ed9fd91ae89cc98132aa97b6fc06d75ed65247b26bc06142484eec15e5cfcf",
+        "scored_at": "2026-12-28T11:11:40.075294+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e7b2fb2cb8ea8c8408c2",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://technode.com/2026/12/28/ant-group-bars-anthropic-from-using-its-ai-model-as-chinese-platforms-restrict-claude/",
+      "key_points": [
+        "Nhóm nghiên cứu inclusionAI của Ant Group bổ sung điều khoản cấm Anthropic và các bên liên kết dùng mô hình RefineICL-2 cùng tài liệu liên quan để huấn luyện hoặc đánh giá hệ thống AI.",
+        "Giấy phép sửa đổi mang tên “MIT + NO CLAUDE”, bao gồm mã nguồn gốc, hai bộ trọng số mô hình, báo cáo kỹ thuật và tài liệu hướng dẫn.",
+        "Riêng nền tảng podcast WavPub cũng hạn chế trình thu thập dữ liệu của Claude sau khi ghi nhận 11.857 yêu cầu âm thanh tự động trong một năm, so với 96 yêu cầu từ người dùng Claude. WavPub cho biết các trình thu thập đã truy cập 7.567 tập thuộc 207 podcast nhưng tạo thêm ít lượt truy cập cho nhà sáng tạo.",
+        "Lệnh cấm trong giấy phép nhắm vào việc Anthropic dùng RefineICL-2 để huấn luyện hoặc đánh giá AI; nhà phát triển độc lập vẫn được tự chọn công cụ AI cho dự án cá nhân."
+      ],
+      "same_event_coverage_ids": [
+        "8f21148feabfd25b0259"
+      ],
+      "split_coverage_ids": [],
+      "subject": "RefineICL-2 licensing restriction",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "inclusionAI cấm Anthropic dùng RefineICL-2 để huấn luyện AI; WavPub hạn chế trình thu thập của Claude",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/28/ant-group-bars-anthropic-from-using-its-ai-model-as-chinese-platforms-restrict-claude/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The Vietnamese drops that WavPub is a Chinese podcast hosting platform, which is context for why it is paired with the Ant Group story.",
+            "fix": "Call WavPub a Chinese podcast hosting platform (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4ee7f19a6359e7bc9ff8fc530213d94cfeb43f95f09722fa15d7b58c416020b9",
+        "scored_at": "2026-12-28T11:11:40.075315+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "0a30db7dc4a8ff7399e6",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/28/ant-group-open-sources-ling-3-3-flash-with-million-token-context-window/",
+      "key_points": [
+        "Nhóm inclusionAI của Ant Group phát hành mã nguồn mở Ling-3.3-Flash, mô hình xử lý văn bản, hình ảnh và video trong cửa sổ ngữ cảnh một triệu token.",
+        "Mô hình dùng kiến trúc kết hợp nhiều nhóm xử lý chuyên biệt, có 560 tỷ tham số và kích hoạt 25 tỷ tham số cho mỗi token.",
+        "Theo benchmark (bài kiểm tra chuẩn) do Ant công bố, Ling-3.3-Flash đạt 41 điểm trên Artificial Analysis Intelligence Index, so với 30 điểm của Ling-3.2-Flash dù có cùng số tham số. Lượng token đầu ra trung bình cho mỗi tác vụ benchmark giảm khoảng 27%, từ 267.000 xuống 195.000.",
+        "Các số liệu do Ant công bố cho thấy kết quả trên bài kiểm tra chuẩn, trong khi trọng số mô hình đã được cung cấp để tải về và mô hình cũng có trên Ling Studio cùng API."
+      ],
+      "same_event_coverage_ids": [
+        "fcc30d3b294e91b76b09"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Ant Group’s Ling-3.3-Flash",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Ant Group mở mã nguồn Ling-3.3-Flash, hỗ trợ văn bản, hình ảnh và video trong ngữ cảnh một triệu token",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/28/ant-group-open-sources-ling-3-3-flash-with-million-token-context-window/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3c9e72dc5b79e492191cff2bad72a8e434d5079d87755dd714767cceec62240d",
+        "scored_at": "2026-12-28T11:11:40.075335+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "24ff3761a4f77da4c750",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A personal account of exhaustion and changing habits, without substantive AI reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51083345",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "933c28dd5913dcdaeb08"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "257fcf93b3de418db47e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261228006200315",
+      "key_points": [
+        "South Korea’s Personal Information Protection Commission issued guidelines on data protection for agentic AI.",
+        "The guidelines say companies are generally responsible for protecting personal data on their agentic AI platforms.",
+        "They require AI agents to access only the minimum personal data needed and call for human approval before high-risk or irreversible actions such as payments."
+      ],
+      "same_event_coverage_ids": [
+        "23ec6391beb76d6977e9"
+      ],
+      "split_coverage_ids": [],
+      "subject": "South Korean agentic AI privacy guidelines",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "93c8f371644cc9d6a49a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/sk-hynix-begins-mass-production-of-next-generation-hbm4e-memory",
+      "key_points": [
+        "SK hynix hoàn tất phát triển và bắt đầu sản xuất hàng loạt bộ nhớ băng thông cao HBM4E, trước mắt tập trung vào bản 8 tầng dung lượng 32 GB. Đây là cấu hình xếp tám chip DRAM 32 gigabit để tạo thành bộ nhớ 32 GB.",
+        "SK hynix cho biết họ bắt đầu sản xuất sớm hơn kế hoạch khi nhu cầu đối với bản 8 tầng tăng lên. Công ty nói nhu cầu đang chuyển sang cấu hình này cùng với sự thay đổi của thuật toán AI và thiết kế hệ thống.",
+        "HBM4E mới đạt tốc độ trên 16 Gbps mỗi chân kết nối và hiệu quả điện năng cao hơn 20% so với thế hệ HBM4 trước đó. SK hynix đã gửi mẫu bản 12 tầng, 48 GB từ tháng 6/2026, đồng thời chuẩn bị bản 8 tầng trước khi nhu cầu chuyển sang cấu hình ít tầng hơn.",
+        "SK hynix dự định cung cấp sản phẩm sản xuất hàng loạt cho khách hàng toàn cầu để họ đánh giá và tối ưu ở cấp hệ thống; đây vẫn là kế hoạch cung ứng được công bố. Công ty nói bản 8 tầng đã cho kết quả về hiệu năng và độ ổn định vượt kỳ vọng của khách hàng trong quá trình đánh giá."
+      ],
+      "same_event_coverage_ids": [
+        "b0f7ece2c72c4a5137bb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "SK hynix HBM4E production",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SK hynix bắt đầu sản xuất hàng loạt HBM4E bản 8 tầng, 32 GB khi nhu cầu khách hàng chuyển hướng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/sk-hynix-begins-mass-production-of-next-generation-hbm4e-memory"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader does not learn SK hynix's next steps.",
+            "fix": "Add that SK hynix will scale HBM4E production, expand standard 8-High and 12-High supply, and develop customised HBM with key customers (p016, p017)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not get the technical make-up of the chip.",
+            "fix": "Optionally mention the 1c-process 32Gb DRAM dies, the 12nm base die chosen for supply stability, and MR-MUF packaging (p014, p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "d14ef180dae7f022aa8860cc519feb5bab85a87a1defc5013cec6bb4ab671b44",
+        "scored_at": "2026-12-28T11:11:40.075360+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "3ba9ffa877f2a3cdd94c",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms",
+      "key_points": [
+        "Theo báo cáo 36Kr được Pandaily dẫn lại, Baidu, Tencent, Alibaba và ByteDance đã liên tiếp đóng, gộp hoặc thu hẹp các nền tảng tác nhân AI độc lập. Tác nhân AI là phần mềm dùng công cụ để thực hiện tác vụ; ở các trường hợp này, tính năng của chúng đang được đưa vào phần mềm văn phòng, dịch vụ đám mây hoặc sản phẩm chính.",
+        "Theo báo cáo được Pandaily dẫn lại, thế hệ nền tảng tác nhân AI độc lập đầu tiên chưa vận hành hiệu quả về kinh doanh. Báo cáo cho rằng việc người dùng phải tự viết yêu cầu, thiết lập kho kiến thức và chỉnh quy trình khiến họ khó tiếp tục sử dụng và trả tiền.",
+        "AgentBuilder của Baidu dự kiến ngừng ngày 31/12; các tác nhân, tiện ích và kho kiến thức trên nền tảng sẽ không còn dùng được, nên Baidu đã yêu cầu người dùng sao lưu và chuyển dữ liệu. Tencent đã dừng Yuanqi và hướng người dùng sang Tencent Cloud ADP, còn phiên bản Coze cho doanh nghiệp của ByteDance ngừng nhận khách hàng mới.",
+        "Theo báo cáo được Pandaily dẫn lại, điểm truy cập độc lập nơi người dùng tự dựng trợ lý đang lùi lại, trong khi công nghệ tác nhân AI vẫn được đưa vào phần mềm văn phòng, nền tảng đám mây và hệ thống kinh doanh."
+      ],
+      "same_event_coverage_ids": [
+        "e1f7576d95d23d3608af"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chinese vendors’ shift away from standalone AI agent platforms",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Baidu, Tencent, Alibaba và ByteDance thu hẹp nền tảng tác nhân AI độc lập, chuyển tính năng vào sản phẩm khác",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.55,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "Alibaba is in the headline but no Alibaba action appears in the body.",
+            "fix": "Add that Alibaba Cloud's JVS Claw stops service in March 2027 and that QoderWork, Wukong and MuleRun are being merged into an office AI product (p006)."
+          },
+          {
+            "question": "why",
+            "problem": "Only the consumer reason is given.",
+            "fix": "Add that businesses value workflows linking inventory, orders and data permissions over another question-answering bot (p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn where Baidu's capabilities go or that Tencent's QClaw also closed.",
+            "fix": "Add that Baidu's capabilities fold into its digital-human platform, and that QClaw stopped on December 24 (p004, p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "54bae331fa39419fe006f64d88a493f316b7b8a94ed4621e5bdf11376aaca7b4",
+        "scored_at": "2026-12-28T11:11:40.075388+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7025401a8dcd210152ec",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/cverc-warns-trojan-targets-windows-ai-development-environments",
+      "key_points": [
+        "Trung tâm Ứng cứu khẩn cấp virus máy tính quốc gia Trung Quốc (CVERC) cảnh báo đã phát hiện trong nước một mã độc nhắm vào máy Windows dùng để phát triển AI. Theo cảnh báo, mã độc giả dạng dịch vụ hệ thống, chạy ngầm để đào tiền mã hóa bằng CPU và GPU, đồng thời tìm thông tin đăng nhập lưu trong trình duyệt và công cụ hỗ trợ viết mã AI.",
+        "Theo CVERC, năng lực tính toán của GPU có giá trị cao ngày càng hấp dẫn tội phạm mạng khi việc dùng AI lan rộng.",
+        "CVERC cho biết mã độc có thể chạy ngầm bảy chương trình đào hơn 30 loại tiền mã hóa bằng CPU hoặc GPU của máy bị nhiễm. Nó còn tìm thông tin đăng nhập từ các công cụ hỗ trợ viết mã AI và dữ liệu đăng nhập đã lưu trong 18 trình duyệt phổ biến, theo trung tâm.",
+        "Theo CVERC, thông tin đăng nhập công cụ viết mã AI bị lấy cắp có thể đe dọa các kho mã riêng tư của người dùng; hoạt động đào tiền mã hóa cũng có thể làm tăng tiền điện và khiến thiết bị hao mòn sớm. Nếu phát hiện máy nhiễm mã độc, trung tâm khuyến nghị cách ly máy ngay và đổi những thông tin đăng nhập có thể đã bị lộ."
+      ],
+      "same_event_coverage_ids": [
+        "9f50d3e5541c38e8fb7a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Trojan targeting Windows AI development environments",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "CVERC cảnh báo mã độc trên máy Windows phát triển AI đào tiền mã hóa và tìm thông tin đăng nhập",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/cverc-warns-trojan-targets-windows-ai-development-environments"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.1,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Readers get no preventive advice.",
+            "fix": "Add CVERC's advice not to save important logins in browsers, to manage AI agent tool credentials and permissions, and to get software from official channels (p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "One of the stated harms is missing.",
+            "fix": "Add that stolen credentials can be used to consume AI tokens the victim already paid for (p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "Why the trojan is hard to detect is not explained.",
+            "fix": "Briefly add its evasion methods (ConfuserEx, process hollowing, forged certificates) and that it throttles mining by GPU temperature (p005, p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "24efb76b8d26997da960506e61bae29fea6e5fc44ba27fa26957f99731af320c",
+        "scored_at": "2026-12-28T11:11:40.075414+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5fdbf79dcc2fcba21cf0",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The opinion piece primarily advocates housing construction; Anthropic is used as the proposed developer, rather than AI being the subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "33c837471099f4634011"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "b219bb2441694cbb4066",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/the-first-country-to-charge-megaspeed-is-singapore",
+      "key_points": [
+        "Theo Bloomberg, Singapore là nước đầu tiên truy tố hình sự Megaspeed International; hai cáo buộc liên quan vụ chuyển trái phép bị nghi ngờ đối với 576 máy chủ chứa chip NVIDIA sang Superphi. Bài báo cho biết số máy chủ này trị giá khoảng 161,84 triệu USD và các cáo buộc được đưa ra ngày 28/12.",
+        "Theo cáo buộc, Megaspeed đã thông đồng với Aperia International để chuyển thiết bị bị cho là tài sản thu được từ hành vi phạm tội. Các vụ chuyển giao bị cáo buộc diễn ra từ tháng 1 đến tháng 5/2024.",
+        "Lô hàng gồm 512 máy chủ Dell chứa chip NVIDIA H800, trị giá 142,8 triệu USD, và 64 máy chủ Asus trị giá khoảng 19,04 triệu USD. Nếu bị kết tội, Megaspeed có thể bị phạt tối đa 1 triệu đô la Singapore hoặc gấp đôi giá trị khoản thu phạm tội liên quan, tùy mức nào cao hơn; vụ án được hoãn đến ngày 22/2/2027 để luật sư công ty xem xét cáo buộc.",
+        "Trong phần điều tra liên quan cựu CEO Alice Huang, nhà chức trách Singapore trước đó nói chưa đủ bằng chứng xác lập bà phạm tội về các khai báo bị nghi không chính xác."
+      ],
+      "same_event_coverage_ids": [
+        "0559e97fedd4c7ad3278",
+        "8aa9712b6632b1d048d6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Singapore’s charges against Megaspeed International",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo Bloomberg, Singapore là nước đầu tiên truy tố Megaspeed trong vụ chuyển máy chủ chứa chip NVIDIA",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/the-first-country-to-charge-megaspeed-is-singapore"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.85,
+        "answers": {
+          "what": 8,
+          "why": 3,
+          "notable": 10,
+          "meaning": 3
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "Readers are not told why the case matters: the alleged diversion of NVIDIA chips to China around US export controls.",
+            "fix": "Add that the charges follow Singapore and US investigations into Megaspeed allegedly diverting advanced NVIDIA chips to China in breach of US export restrictions (outlet:p014; coverage1:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The wider picture is missing.",
+            "fix": "Add that five people and seven companies have been charged in the ongoing investigation, and that the US added Megaspeed to its Entity List in November 2026 (outlet:p013, p015)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Industry consequences are missing.",
+            "fix": "Add that NVIDIA now requires Southeast Asian cloud partners to join Fleet Intelligence, which tracks GPU locations, and will keep ownership of chips sent to higher-risk customers (outlet:p026-p028)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Alice Huang line has no context, so readers cannot tell why she matters.",
+            "fix": "Either add her link to Jensen Huang and his denial that he shared confidential information (outlet:p024), or drop the line in favour of the points above."
+          },
+          {
+            "question": "notable",
+            "problem": "The H800's export-control status is not explained.",
+            "fix": "Optionally note that the H800 was made for China and came under US export controls in October 2023 (outlet:p017)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "bbbd0081cfd4ebb0a2bd7390e2e3d2aadcc97632b0358d816508104ad91bf0ac",
+        "scored_at": "2026-12-28T11:11:40.075441+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
