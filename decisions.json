@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T21:18:26.903370+00:00",
-  "input_generated_at": "2026-12-29T20:46:32Z",
+  "generated_at": "2026-12-29T23:14:46.734710+00:00",
+  "input_generated_at": "2026-12-29T22:47:08Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -334317,10 +334317,10 @@
       "use_original_title": false,
       "source_url": "https://fedscoop.com/federal-agencies-invisible-workforce-ai-agents/",
       "key_points": [
-        "Bộ Ngoại giao Mỹ đang đưa tác nhân AI (phần mềm có thể tự thực hiện nhiều bước công việc) vào xử lý việc hành chính bằng khoản đầu tư 17,3 triệu USD. Theo bài viết của Catherine Ganduri trên FedScoop, khi triển khai đầy đủ, dự án được dự báo tiết kiệm hơn 100.000 giờ làm việc mỗi năm cho các nhóm hỗ trợ và chính sách.",
-        "Ngay cả việc kiểm tra tình trạng thị thực hoặc gửi yêu cầu công tác cũng có thể phải đi qua ít nhất 15 ứng dụng, theo bài viết.",
-        "Trong một sự cố vận hành của Grafana Labs, tác nhân AI xác định vấn đề sau tám phút, so với 28 phút của nhóm kỹ sư, theo Ganduri. Tại Spotify, tác nhân lập trình ban đầu hiểu sai cách ánh xạ dữ liệu; sau khi kỹ sư bổ sung chỉ dẫn và yêu cầu con người rà soát trường hợp mơ hồ, nhóm tạo ra 240 đề xuất chuyển đổi tự động.",
-        "Bà nhấn mạnh nhân viên vẫn phải có năng lực và thẩm quyền phán đoán khi máy móc đảm nhận thêm việc hành chính."
+        "Trong bài bình luận trên FedScoop, Catherine Ganduri đề xuất cơ quan liên bang Mỹ giao một phần đáng kể việc hành chính thường lệ cho tác nhân AI (phần mềm có thể tự thực hiện nhiều bước), ngay trên các hệ thống hiện có. Bà lấy Bộ Ngoại giao Mỹ làm ví dụ: cơ quan này đang triển khai AI bằng khoản đầu tư 17,3 triệu USD từ Technology Modernization Fund, với mức tiết kiệm dự kiến hơn 100.000 giờ mỗi năm cho nhóm hỗ trợ và chính sách khi hoàn tất.",
+        "Ganduri đặt đề xuất trong bối cảnh các cơ quan liên bang Mỹ nâng cấp hệ thống công nghệ thông tin trong lúc nhân lực bị hạn chế.",
+        "Bà nêu thêm trường hợp Spotify: tác nhân viết mã ban đầu hiểu sai cách đối chiếu dữ liệu, rồi nhóm kỹ sư bổ sung chỉ dẫn và yêu cầu con người xem xét các trường hợp chưa rõ trước khi tạo 240 đề xuất chuyển đổi tự động.",
+        "Ganduri đề xuất mỗi tác nhân phải có người phụ trách, nhiệm vụ được ghi rõ, quyền truy cập được cấp phép và điều kiện cụ thể để xin con người phê duyệt. Bà cho rằng khi mua sắm công nghệ, cơ quan liên bang nên thử cách tác nhân nhận ra và chuyển trường hợp bất thường cho người xử lý, trong khi nhân viên vẫn giữ năng lực và thẩm quyền phán đoán."
       ],
       "same_event_coverage_ids": [
         "c3a264b4a84e078c7613"
@@ -334334,7 +334334,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bộ Ngoại giao Mỹ đưa tác nhân AI vào việc hành chính, dự kiến tiết kiệm hơn 100.000 giờ mỗi năm",
+      "editorial_headline_vi": "Từ khoản đầu tư 17,3 triệu USD ở Bộ Ngoại giao Mỹ, tác giả đề xuất giao việc hành chính cho AI",
       "summary_sources": [
         {
           "id": "outlet",
@@ -334347,29 +334347,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.15,
+        "value": 7.9,
         "answers": {
-          "what": 7,
+          "what": 10,
           "why": 7,
-          "notable": 8,
-          "meaning": 6
+          "notable": 6,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "The reader takes this for a State Department news report. It is an opinion piece arguing that agencies can deploy agents within their existing infrastructure, with the State Department as the example.",
-            "fix": "Say this is the author's argument, that agencies can give administrative work to AI agents without replacing existing systems (p001, p003), and present the State Department as her example. Name the Technology Modernization Fund as the source of the $17.3M (p002)."
+            "question": "why",
+            "problem": "The reader is not told the concrete reason the State Department needs agents. The piece gives only a generic note about IT upgrades and staff constraints.",
+            "fix": "Add that the department runs more than 450 technology systems for about 80,000 users, and that routine tasks such as checking visa status or submitting a travel request can require 15 or more applications (outlet:p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "The only example given is Spotify, without its scale or purpose. The stronger evidence for agents handling exception work is missing.",
+            "fix": "Add Grafana's AI agents finding the root cause of an incident in 8 minutes versus 28 for engineers (outlet:p006), and Asurion processing more than 70% of invoices without manual intervention (outlet:p007). Also note that the Spotify change affected about 1,800 downstream pipelines and was used to show that legacy modernization can be made less risky (outlet:p012)."
           },
           {
             "question": "meaning",
-            "problem": "The author's central recommendation is missing.",
-            "fix": "Add that each agent should have an owner, documented responsibilities, authorized access and explicit conditions for seeking human approval (p015), and that procurement should test how an agent escalates exceptions (p016)."
+            "problem": "The text states that employees keep their capacity and authority to judge as if it were a given. The source frames this as a challenge federal leaders must ensure.",
+            "fix": "Rephrase it as the challenge leaders face: ensuring that employees retain the capacity and authority to exercise judgment as machines take on more admin work (outlet:p019)."
           },
           {
-            "question": "why",
-            "problem": "The scale that motivates the investment is missing, and the 15-application burden is not tied to it.",
-            "fix": "Add the 450+ systems and roughly 80,000 users (p002) and present the 15-plus applications as the problem the agents are meant to solve."
+            "question": "meaning",
+            "problem": "The author's measure of success and her accountability requirement are omitted.",
+            "fix": "Add that federal AI investments should be measured by shorter processing queues, fewer financial errors, reduced administrative delays and hours returned to mission work, and that a successful agent leaves a clear record of how the work was done (outlet:p018, outlet:p019)."
           }
         ],
         "writer_boats": [
@@ -334377,8 +334382,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e32e468de23a78d8222e5ebd2559037c22a197b226c5378799bc99797a105670",
-        "scored_at": "2026-12-29T19:07:06.507383+00:00"
+        "prose_sha256": "c9dae904468f14e0348e8e35d51f38f54e686ad3e35be2e329110860648b4a9c",
+        "scored_at": "2026-12-29T23:14:04.545238+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -334977,6 +334982,556 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "4acce908c77442a165b3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "too few verified claims for summary; no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen",
+      "key_points": [
+        "Google cho biết hacker đã lấy mã từ hai mô hình AI Gemini của hãng. Semafor mô tả đây là vụ xâm nhập mạng nghiêm trọng hiếm thấy ở một công ty công nghệ hàng đầu.",
+        "Mistral, hãng AI của Pháp, nói hãng cũng bị tấn công mạng vào tháng trước. Theo Semafor, các ngân hàng châu Á vẫn cảnh giác trước những vụ tấn công bị nghi ngờ, còn Wyoming vừa trở thành bang thứ tư của Mỹ trong tháng tuyên bố tình trạng khẩn cấp sau các vụ tấn công mạng.",
+        "Một chuyên gia được Semafor dẫn lời cho rằng các vụ xâm nhập tại phòng thí nghiệm AI hàng đầu có thể nhiều hơn số đã biết; chuyên gia cũng nhận định Google có thể dễ phát hiện một vụ rò rỉ như vậy hơn. Semafor đặt những vụ việc này trong bối cảnh doanh nghiệp và chính phủ khắp thế giới đang tăng cường bảo vệ hệ thống."
+      ],
+      "same_event_coverage_ids": [
+        "96adbac4e7b167b8bdfd"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Theft of Google Gemini model code",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google nói hacker lấy mã từ hai mô hình Gemini; Semafor gọi đây là vụ xâm nhập nghiêm trọng hiếm thấy",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The expert's two statements read as separate points ('chuyên gia cũng nhận định'). The reader misses that the expert expects more undetected hacks because Google's excellent security makes it unusually likely to spot a leak.",
+            "fix": "Join the two as cause and effect: say Google's excellence at security makes it more likely to detect such a leak, which is why hacks elsewhere may be more common than known (outlet:p002)."
+          },
+          {
+            "question": "what",
+            "problem": "The timing of Google's statement is missing.",
+            "fix": "Say that Google made the statement on Tuesday (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Asian banks' alert has lost its time frame.",
+            "fix": "Add that the banks stayed on guard over the holidays because of suspected cyberattacks (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4aa1460121408f421a180e5e40e70b2b21bd7c7312b955fac8eff785bbe3c264",
+        "scored_at": "2026-12-29T23:11:02.485997+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f9294b343177dd951ae8",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/29/2026/ohio-state-university-pushes-ai-first-education",
+      "key_points": [
+        "Ohio State University is embedding AI in curricula and classrooms.",
+        "Administrators cited demand for AI-related professional skills as a reason for the shift."
+      ],
+      "same_event_coverage_ids": [
+        "76aaf0f89bfbb2b3ff2e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Ohio State University's AI-first education shift",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "706825df825499b86585",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "46b0eae604c4f3d10a10"
+      ],
+      "split_coverage_ids": [],
+      "subject": "US policy on AI chip exports to China",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Donald Trump",
+          "Xi Jinping"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "ffc20baa3bedf4da5190",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261229009000320",
+      "key_points": [
+        "Chính quyền Seoul cho biết hệ thống hỗ trợ cứu người bằng AI sẽ hoạt động tại cầu Banpo từ tháng 2 với ba drone. Trong buổi diễn tập được Yonhap ghi nhận, drone tìm một hình nộm rơi xuống sông Hàn, thả phao gần đó và lực lượng cứu hộ đưa hình nộm lên thuyền trong khoảng năm phút.",
+        "Theo Yonhap, việc xác định vị trí người rơi từ cầu xuống sông từ lâu là trở ngại, nhất là trong bóng tối, thời điểm các vụ tự tử thường xảy ra nhất. Hệ thống Pungdeong dùng AI nhận tiếng vật chạm mặt nước cùng ảnh nhiệt để xác định vị trí người rơi.",
+        "Buổi diễn tập cứu hình nộm kéo dài khoảng năm phút; hình nộm có gắn miếng sưởi dùng một lần trước khi rơi từ cầu Banpo xuống sông Hàn. Một quan chức Seoul cho biết trong thử nghiệm sơ bộ, drone thả phao trong bán kính 1,5 mét quanh mục tiêu ở chín trên mười lần.",
+        "Bộ Khoa học Hàn Quốc cho biết hệ thống vẫn cần cải thiện độ chính xác nhận âm thanh và rút ngắn thời gian điều drone, hiện khoảng hai phút. Một quan chức của bộ cảnh báo tiếng ồn từ người đi bộ và xe cộ tại cầu Banpo có thể khiến AI báo động nhầm với xác suất rất cao, nên kết quả diễn tập chưa chứng minh hiệu quả trong vận hành thực tế."
+      ],
+      "same_event_coverage_ids": [
+        "7b1aa47b41b17f3b8f8c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Seoul's AI-assisted suicide prevention system",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "region_locked:Seoul",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Seoul dự kiến dùng ba drone hỗ trợ cứu người tại cầu Banpo từ tháng 2 sau buổi diễn tập bằng AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261229009000320"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.85,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "nên kết quả diễn tập chưa chứng minh hiệu quả trong vận hành thực tế",
+            "explanation": "No speaker in the source draws this conclusion. The ministry official only says false alarms are very likely at Banpo and that better accuracy there would make it easy to apply the system to other bridges (outlet:p018-p019)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The writer adds an unsupported conclusion and leaves out the forward path the source gives.",
+            "fix": "Drop the 'chưa chứng minh hiệu quả' clause. Add that if accuracy improves at Banpo the system could go to other bridges, and that Seoul plans to refine it by 2029 before expanding (outlet:p019-p020)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn the scale of the problem behind the system.",
+            "fix": "Add the figure of 5,341 suicide attempts at 20 Han bridges from 2022 to 2024 (more than 1,700 a year), and the 97.2% survival rate thanks to rescues (outlet:p006-p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The details of how the system was built and the target accuracy are missing.",
+            "fix": "Mention that the sound AI was trained on about 1,500 clips from Gwangjin Bridge, and that the goal is to narrow the drop radius to 1 meter (outlet:p011, p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "076abd36b013dd867ebcd542cde5836de3bbe76dc1aa7b5a4a8aedfc39cd25a7",
+        "scored_at": "2026-12-29T23:08:17.768049+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "70961d99ec51cab74dd1",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The available excerpt is primarily a personal year-end account of career and readership, without substantive AI reporting or analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "75aee216075b8d186cf8"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "2d38ce66f12f8f0cb456",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "1b690bcf24de32931b4a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a5373f407438b2b73cc1",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-29/s-p-500-sends-death-cross-signal-on-ai-selloff-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "da8a0d7174f02acb4e5f"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "3f78c05e3ecfa6642f3d",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7e4177e8c20e70829e67"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Researchers' trust in Claude and Anthropic",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "John Gruber",
+          "Martin Steinegger"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "bf8e788179db7ae033fd",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a casual forum roundup of trending links, without substantive reporting on one event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51109643",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9fdadbed80fed63d9c92",
+        "dc3b4b36d7a0052a221a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ceaa8aa84b3d55a2612f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "33c85b651d68ac132637",
+        "470c26e6a413f7b93414"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Japan's AI job-loss term chosen as word of the year",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "43e544b96f4c2fdbbe51",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The URL dates this opinion piece to November, while the December card provides no new development.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "260ed39cc9f1ce11be26"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "aff7d12319ca2adaf722",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://darklight1.substack.com/p/stop-taking-ai-ceos-at-face-value",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "de745174d9605156f8e2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI executives' public safety arguments",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Dario Amodei",
+          "Sam Altman",
+          "Demis Hassabis"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e6025eb1c3526c6a3def",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://lemire.me/blog/2026/12/29/ai-will-take-us-out-of-the-scientific-stagnation/",
+      "key_points": [
+        "Theo tác giả bài blog, ngày 10/12/2026, Kauffman công bố danh sách 500 bài báo trình bày số do bộ sinh số ngẫu nhiên dùng cùng giá trị khởi tạo tạo ra như dữ liệu; Kauffman ước tính hơn 1% bài báo thực nghiệm trình bày số ngẫu nhiên như dữ liệu đo.",
+        "Tác giả cho rằng ít người thử tái lập công trình để tìm sai sót, trong khi kết quả ấn tượng được đăng ở nơi danh giá có lợi cho sự nghiệp; ông xem đây là một lời giải thích có thể có cho sự trì trệ khoa học. Ông lưu ý không phải mọi kết quả không tái lập được đều do gian lận: nhóm khác vẫn có thể khó lặp lại kết quả của một nghiên cứu được làm đúng quy trình.",
+        "Tác giả cũng kể rằng khi dùng AI kiểm tra các bài của chính mình, ông phát hiện ít nhất một chứng minh toán học được công bố sai như đã viết và vài chỗ trích sai số.",
+        "Tác giả cho rằng AI có thể giúp rà soát nghiên cứu trong 50 năm qua, làm lung lay niềm tin rằng bình duyệt bảo đảm độ tin cậy và mở đường cho nghiên cứu đáng tin cậy hơn; đó vẫn là dự đoán của ông. Ông cũng dự đoán các đại học sẽ ít thay đổi, ít nhất trong ngắn hạn, còn tiến bộ và uy tín sẽ xuất hiện ở nơi khác."
+      ],
+      "same_event_coverage_ids": [
+        "09c51ecc4fc41ec8135c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI's potential effect on scientific progress",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Kauffman liệt kê 500 bài báo dùng số ngẫu nhiên làm dữ liệu; tác giả kỳ vọng AI giúp rà soát khoa học",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://lemire.me/blog/2026/12/29/ai-will-take-us-out-of-the-scientific-stagnation/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.55,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that a Nobel laureate's recent Nature paper is on Kauffman's list. That is the case that shows the scale and reach of the problem.",
+            "fix": "Add that David Baker, 2024 Chemistry Nobel laureate, has a May 2026 Nature paper on the list, apologised on 12 December, and said a review of over 200 papers found potential concerns in four (outlet:p018)."
+          },
+          {
+            "question": "notable",
+            "problem": "The replication crisis behind the argument has no numbers.",
+            "fix": "Mention that a 2012 Nature effort reproduced only 6 of 53 landmark cancer papers and that the 2015 Open Science Collaboration replicated only 36 of 100 psychology studies (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The author's main forward claim is thinner than in the source.",
+            "fix": "Add the predictions that serious science will happen in an AI-driven way and that doing research without AI may soon seem reckless, keeping these clearly as the author's view (outlet:p025, outlet:p027)."
+          },
+          {
+            "question": "why",
+            "problem": "The text drops the source's point that self-checking was very expensive before AI. That is what explains why AI changes things now.",
+            "fix": "Add that checking one's own work was tremendously expensive until AI made it cheap (outlet:p007)."
+          },
+          {
+            "question": "what",
+            "problem": "The text refers to the blog author as 'ông', but the source never states the author's gender.",
+            "fix": "Use a neutral reference such as 'tác giả' throughout (outlet:p021)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4939cf6954a977589473bcbe5abe017a93012883f235bd4a2866257e140765f6",
+        "scored_at": "2026-12-29T23:11:02.486070+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ed9098a7bc84453f3ed5",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The Show HN card and repository excerpt pitch and demonstrate the creator's tool without independent reporting or a substantive release announcement.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/colombo-77/trapman",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "d50b5203cc44641c14e4"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
