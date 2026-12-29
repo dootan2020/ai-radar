@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T01:12:12.756052+00:00",
-  "input_generated_at": "2026-12-29T00:47:13Z",
+  "generated_at": "2026-12-29T03:11:11.324006+00:00",
+  "input_generated_at": "2026-12-29T02:46:35Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -329718,10 +329718,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "key_points": [
-        "TechCrunch cho biết Cơ sở dữ liệu Lỗ hổng Quốc gia Mỹ công bố hồ sơ về hơn 107.000 lỗi phần mềm từ tháng 1 đến tháng 11, hơn gấp đôi tổng số cả năm 2025. Bài viết nhận định năm 2027 có thể mở thêm cơ hội việc làm an ninh mạng.",
-        "Theo TechCrunch, đội bảo mật còn phải chọn lỗi khẩn cấp để vá, trong khi bên tấn công cũng dùng AI để hành động nhanh; bài viết gọi hệ quả là tình trạng vá lỗi trong hoảng hốt.",
-        "Trong khi đó, nghiên cứu của MIT và Microsoft cho thấy các công ty công nghệ dùng AI tuyển ít lập trình viên mới hơn, còn tuyển dụng ở các vị trí duy trì máy chủ và mạng không bị ảnh hưởng.",
-        "TechCrunch đánh giá triển vọng dài hạn của việc làm an ninh mạng là tích cực: Cục Thống kê Lao động Mỹ dự báo việc làm của chuyên viên an ninh thông tin tăng 21% trong thập kỷ tới, so với 3% ở tất cả ngành nghề."
+        "Theo số liệu Challenger, Gray & Christmas được TechCrunch dẫn lại, các hãng công nghệ Mỹ công bố cắt 178.450 việc làm tính đến hết tháng 11, tăng 16%; không phải tất cả đều được quy cho AI. TechCrunch cho biết việc tuyển lập trình viên mới giảm mạnh tại các công ty dùng công cụ AI, còn tuyển người có kinh nghiệm và tuyển vào một số vị trí ít viết mã hơn vẫn duy trì.",
+        "TechCrunch mô tả đội bảo mật phải xác định lỗi nào cần xử lý gấp rồi vá chúng, trong khi bên tấn công cũng dùng AI để hành động nhanh.",
+        "Cơ sở dữ liệu lỗ hổng quốc gia Mỹ ghi nhận hơn 107.000 lỗi phần mềm từ tháng 1 đến hết tháng 11, hơn gấp đôi tổng số của cả năm 2025.",
+        "Triển vọng dài hạn của việc làm an ninh mạng được Cục Thống kê Lao động Mỹ dự báo tích cực: số việc làm chuyên viên an ninh thông tin sẽ tăng 21% trong thập kỷ tới, so với 3% của toàn bộ các nghề."
       ],
       "same_event_coverage_ids": [
         "44caad3498eb758ee51b"
@@ -329735,7 +329735,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Mỹ ghi nhận hơn 107.000 hồ sơ lỗi phần mềm; TechCrunch nhận định việc làm an ninh mạng có thể tăng",
+      "editorial_headline_vi": "Công nghệ Mỹ công bố cắt 178.450 việc làm; cơ hội an ninh mạng có thể tăng trong năm 2027",
       "summary_sources": [
         {
           "id": "outlet",
@@ -329748,29 +329748,45 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.0,
+        "value": 6.8,
         "answers": {
-          "what": 6,
-          "why": 8,
+          "what": 7,
+          "why": 6,
           "notable": 7,
-          "meaning": 8
+          "meaning": 7
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "role",
+            "summary_text": "TechCrunch cho biết việc tuyển lập trình viên mới giảm mạnh tại các công ty dùng công cụ AI",
+            "explanation": "TechCrunch does not report this finding on its own account. It attributes it to The Wall Street Journal and to MIT and Microsoft research (outlet:p003)."
+          }
+        ],
         "findings": [
           {
+            "question": "notable",
+            "problem": "The Epoch AI figure the source gives as the basis for more cybersecurity opportunities in 2027 is missing.",
+            "fix": "Add that nearly 19,000 security flaws were found so far this month, up from about 5,400 a year earlier, according to Epoch AI as cited by the WSJ (outlet:p004)."
+          },
+          {
             "question": "what",
-            "problem": "The reader does not learn that the story is a 2026 tech-jobs review: large layoffs that still do not add up to a job apocalypse yet. The cybersecurity angle reads as the whole story.",
-            "fix": "Add that US tech employers announced 178,450 job cuts through November, up 16% (Challenger, Gray & Christmas), not all blamed on AI, and that the picture 'doesn't scream job apocalypse, at least not yet' (outlet:p001, outlet:p002)."
+            "problem": "The junior-programmer hiring finding is credited to TechCrunch rather than its actual source.",
+            "fix": "Attribute it to MIT and Microsoft research reported by The Wall Street Journal (outlet:p003)."
           },
           {
-            "question": "notable",
-            "problem": "The sharpest sign of the flaw surge is missing.",
-            "fix": "Add that nearly 19,000 security flaws were identified this month alone, up from about 5,400 a year earlier, per Epoch AI (outlet:p004)."
+            "question": "meaning",
+            "problem": "The reader misses the source's framing that the layoffs do not yet amount to a job apocalypse.",
+            "fix": "State that, looking back at the year, the picture is not a job apocalypse, at least not yet (outlet:p001)."
           },
           {
-            "question": "notable",
-            "problem": "The junior-programmer finding is thinner than the source. It leaves out that senior hiring held up and that the unaffected roles were entry-level ones.",
-            "fix": "Say that firms using AI tools hired far fewer junior programmers, senior hiring held up (especially for more experienced and educated people), and entry-level hiring in less coding-heavy roles such as server and network maintenance was unaffected (outlet:p003)."
+            "question": "why",
+            "problem": "The flaw surge and the pressure on security teams are not linked to the improved cybersecurity job outlook.",
+            "fix": "Connect them: the surge in flaws and AI-assisted attackers create 'panic patching', which is why cybersecurity may offer more opportunities (outlet:p004-p006)."
+          },
+          {
+            "question": "what",
+            "problem": "The Amazon example, which shows the scale of the layoffs, is missing.",
+            "fix": "Mention Amazon's January announcement of about 16,000 corporate job cuts (outlet:p001)."
           }
         ],
         "writer_boats": [
@@ -329778,8 +329794,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "f92ee2e7421663fec6288efb656a2dfe4815d270d00fd675fa5cd382e4a9684d",
-        "scored_at": "2026-12-28T23:08:08.440509+00:00"
+        "prose_sha256": "b8500f0269d716e688e8f4ad36bf4b24c9a3b5674f7b859358541ecc7bc60816",
+        "scored_at": "2026-12-29T03:10:27.340443+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -330285,10 +330301,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/28/2026/ai-firm-mistral-hit-by-cyberattack-underscoring-hacking-threats",
       "key_points": [
-        "Mistral AI, startup Pháp được Semafor gọi là nhà vô địch AI châu Âu, nói đã bị tấn công mạng trong tháng 11.",
-        "Theo Semafor, mối đe dọa này thúc đẩy làn sóng chi tiêu cho an ninh mạng.",
-        "Mistral AI cho biết sự cố ảnh hưởng đến một số sandbox (môi trường thử nghiệm). Thales nói họ dự kiến hưởng lợi nhiều năm từ hàng tỷ USD đổ vào lĩnh vực an ninh mạng; Semafor cho biết giá cổ phiếu CrowdStrike đã tăng hơn gấp đôi trong năm 2026.",
-        "Semafor xem vụ việc là dấu hiệu ngay cả công ty AI hàng đầu cũng gặp khó khăn trước tin tặc. Các chuyên gia được Semafor dẫn lại dự báo các tổ chức vẫn sẽ lép vế trước tin tặc trong tương lai gần, dù đã cam kết tăng cường phòng vệ."
+        "Mistral AI nói một sự cố an ninh mạng trong tháng 11 đã ảnh hưởng đến một số sandbox (môi trường thử nghiệm) của startup Pháp này. Semafor mô tả sự việc là một vụ tấn công mạng.",
+        "Theo Semafor, làn sóng tấn công có AI hỗ trợ đang gia tăng trên thế giới và mối đe dọa rộng hơn này đã thúc đẩy chi tiêu cho an ninh mạng.",
+        "Semafor cho biết các tổ chức lớn bị tấn công gồm cả cơ quan chính phủ và ngân hàng trung ương. Hãng quốc phòng Pháp Thales dự kiến hưởng lợi nhiều năm từ hàng tỷ USD đổ vào lĩnh vực này; theo Semafor, giá cổ phiếu CrowdStrike đã tăng hơn gấp đôi trong năm 2026.",
+        "Semafor nhận xét vụ Mistral cho thấy ngay cả các công ty AI hàng đầu cũng khó chống đỡ tin tặc. Dù các tổ chức cam kết tăng cường phòng vệ, các chuyên gia được Semafor dẫn lại dự báo họ vẫn sẽ lép vế trước tin tặc trong tương lai gần."
       ],
       "same_event_coverage_ids": [
         "8e9001ff066a471465b2",
@@ -330303,7 +330319,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Mistral AI nói bị tấn công mạng trong tháng 11, một số môi trường thử nghiệm bị ảnh hưởng",
+      "editorial_headline_vi": "Mistral AI nói sự cố an ninh mạng tháng 11 ảnh hưởng một số môi trường thử nghiệm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -330322,34 +330338,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.0,
+        "value": 9.35,
         "answers": {
           "what": 9,
-          "why": 7,
-          "notable": 7,
-          "meaning": 9
+          "why": 10,
+          "notable": 9,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader never learns that the story's context is an escalating wave of AI-assisted attacks hitting major organizations, including government agencies and central banks.",
-            "fix": "Add that Semafor places the incident in an escalating wave of AI-assisted attacks on major organizations worldwide, including government agencies and central banks (outlet:p001)."
-          },
-          {
-            "question": "why",
-            "problem": "'Mối đe dọa này' in paragraph 2 reads as if the Mistral attack alone drove the security spending. In the source, 'the threat' is the broader wave of AI-assisted attacks.",
-            "fix": "Make the referent the broader wave of AI-assisted attacks before saying it drives security spending (outlet:p001-p002)."
-          },
-          {
             "question": "what",
-            "problem": "The company's own description of the event, a 'security incident' that affected some sandboxes, is not attributed as Mistral's wording.",
-            "fix": "Note that Mistral called it a 'security incident' affecting some of its sandboxes (coverage1:p002)."
-          },
-          {
-            "question": "notable",
-            "problem": "Thales appears without identification, so the reader does not know why its outlook matters.",
-            "fix": "Identify Thales as a French defense firm (outlet:p002)."
+            "problem": "By saying only Semafor describes the event as a cyberattack, the Vietnamese suggests Mistral itself called it only a 'security incident'. The source reports that Mistral said it was hit by a cyberattack.",
+            "fix": "State that Mistral said it was hit by a cyberattack in November, which affected some sandboxes (outlet:p001, coverage1:p001-p002)."
           }
         ],
         "writer_boats": [
@@ -330357,8 +330358,256 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7e0556fe6e5f73667e5f3466a0e980692773444127ef1b720800b62dbdf581c7",
-        "scored_at": "2026-12-29T01:05:26.217355+00:00"
+        "prose_sha256": "1e6e1f37ef73db9ac758c32531d589211e9dfe80ea5ea142a0a9d11d61f37d98",
+        "scored_at": "2026-12-29T03:10:27.340518+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "15dc13641dbb7cbda395",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The year-in-review covers China's broader semiconductor industry; AI chips are one sector among several.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "97deede4bfc5e165dc2a"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5e46ee111f3be16e3afe",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/baidu-kunlunxin-space-computing-radiation-resistant-chip-joint-validation",
+      "key_points": [
+        "Baidu AI Cloud cho biết đang cùng các startup điện toán không gian nghiên cứu điều chỉnh chip Kunlunxin để chịu bức xạ, dự kiến bắt đầu kiểm chứng chung với một số đối tác vào nửa cuối năm 2027.",
+        "Theo Pandaily, bức xạ là một trở ngại khi đưa phần cứng điện toán lên quỹ đạo, nơi thiết bị điện tử gặp điều kiện khác với trung tâm dữ liệu trên mặt đất.",
+        "Theo IT Home dẫn National Business Daily, Baidu đang hợp tác với một số startup điện toán không gian, nhưng chỉ dự kiến bắt đầu kiểm chứng chung với một số đối tác trong nhóm này vào nửa cuối năm 2027.",
+        "Pandaily lưu ý mốc 2027 chỉ là thời điểm dự kiến bắt đầu kiểm chứng chung, chưa phải ngày triển khai. Khi chưa có kết quả từ các đối tác, hiệu năng của chip điều chỉnh trên quỹ đạo và dự án nào sẽ dùng chúng vẫn chưa rõ."
+      ],
+      "same_event_coverage_ids": [
+        "3cc177cd963df4586bc1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Radiation-resistant changes to Baidu Kunlunxin chips",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Baidu dự kiến kiểm chứng chip Kunlunxin điều chỉnh để chịu bức xạ từ nửa cuối 2027, chưa công bố kế hoạch đưa lên quỹ đạo",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/baidu-kunlunxin-space-computing-radiation-resistant-chip-joint-validation"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.9,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 6,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told what remains undisclosed beyond a launch plan. Paragraph 3 only repeats paragraph 1.",
+            "fix": "Replace the repeated paragraph with p007: Kunlunxin has not named the chip models, validation methods, satellites or partner companies, and no technical specs or test results have been released."
+          },
+          {
+            "question": "what",
+            "problem": "The reader does not learn who made the disclosure, or when and where.",
+            "fix": "Add that the head of Baidu AI Cloud's space intelligence business disclosed it on December 26 at the first Future Space Industry Conference in Beijing (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The executive's assessment of progress is missing.",
+            "fix": "Add that the executive said progress on the modifications has been relatively fast (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told the form of the modifications is unknown.",
+            "fix": "Add that the companies have not said whether the changes will be hardware, software or both (p006)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b647ebf16b77648239a1eb6fac23c7a0214f16a07f5f8d042b1b9beb912355b9",
+        "scored_at": "2026-12-29T03:05:26.180207+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "0ccc7434297a006c0151",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "12a89d2c3d13e0e27966"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e348331de84c7c668327",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "key_points": [
+        "Anthropic says it turned off a fraud prevention test run across fewer than 10% of Claude Free, Pro, Max, and Ultra accounts.",
+        "Anthropic says the test did not read chats, documents, or typed content.",
+        "Anthropic says it is deleting information collected during the test.",
+        "The test was not run on Team or Enterprise accounts."
+      ],
+      "same_event_coverage_ids": [
+        "1fcfd6c6a8527cb0922d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Removal of Claude Desktop fraud prevention test",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "aee40ad89eeb7dd8fd30",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "key_points": [
+        "Tác giả bài bình luận trên Fortune cảnh báo TRACE Act có thể khiến doanh nghiệp Mỹ tránh dùng AI mở trọng số, tức mô hình có thể tải trọng số về sử dụng. Theo tác giả, dự luật này yêu cầu trang lưu trữ tại Mỹ theo dõi người dùng và lượt tải mô hình liên hệ với đối thủ nước ngoài, với mức phạt 50.000 USD mỗi vi phạm; vì các mô hình thường được xây tiếp từ nhau, doanh nghiệp ngại rủi ro có thể tránh dùng chúng thay vì truy nguồn từng mô hình.",
+        "Tác giả cho rằng mô hình mở trọng số miễn phí, có thể tải về, đạt hiệu năng ngang mẫu chủ lực của Anthropic sáu tháng trước với chi phí thấp hơn 10 đến 100 lần, tạo sức ép cạnh tranh lên Anthropic và OpenAI. Theo lập luận của tác giả, hai hãng vì thế có động cơ ủng hộ quy định hạn chế mô hình mở trọng số trong doanh nghiệp.",
+        "Theo khảo sát Enterprise Technology Research được tác giả dẫn, 85% trong 200 doanh nghiệp được hỏi dùng mô hình mở trọng số trong vận hành hoặc thử nghiệm; tác giả cũng nêu các hãng luật, bệnh viện và ngân hàng Mỹ đang đầu tư máy để chạy chúng tại chỗ.",
+        "Tác giả cảnh báo nếu AI mở trọng số bị hạn chế, bệnh viện, ngân hàng và nhà sản xuất có thể mất lựa chọn sản phẩm cùng sức mặc cả về giá."
+      ],
+      "same_event_coverage_ids": [
+        "8ad20863bcba28ba7174"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Open-weight AI and regulatory capture",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả Fortune cảnh báo TRACE Act có thể đẩy doanh nghiệp Mỹ rời xa AI mở trọng số, đề xuất hướng quản lý khác",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.4,
+        "answers": {
+          "what": 6,
+          "why": 8,
+          "notable": 7,
+          "meaning": 4
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The headline promises 'đề xuất hướng quản lý khác', but the body never says what the author proposes, so the reader cannot learn the piece's conclusion.",
+            "fix": "Add the author's proposal: the bipartisan Frontier Model Visibility Act (Senators Banks and Kim, Dec. 14) targets national-security reporting only at frontier AI firms and explicitly exempts open-weight models. Pair it with the Open Source AI Leadership Act and the House China Committee recommendations to get guardrails without a cartel (outlet:p008)."
+          },
+          {
+            "question": "what",
+            "problem": "Only the TRACE Act is covered. The author's main claim rests on two bills, and the second is missing.",
+            "fix": "Mention the SAFE AI Act, still a House discussion draft. It would attach sweeping legal and financial liability to fine-tuned or derivative models that only the biggest frontier companies could afford. The author says either bill would hand closed labs the monopoly moat the market refused them (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The piece's framing contrast is dropped: Wall Street prices the labs like monopolies while customers treat them like commodities.",
+            "fix": "Add that Anthropic joined the Nasdaq-100 at a $1.6 trillion valuation even as its revenue growth slowed, and that OpenAI missed its enterprise revenue target by 42% (outlet:p001)."
+          },
+          {
+            "question": "why",
+            "problem": "The reason the labs lack a moat is thinner than in the source.",
+            "fix": "Add that corporate switching costs are near zero, so teams can move traffic to another model within days. Unlike Google, Meta and Amazon, Anthropic and OpenAI compete only at the model layer (outlet:p002, p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The author's point on lobbying and urgency is missing.",
+            "fix": "Add that the author says Anthropic and OpenAI are spending heavily in Washington on rules that both answer safety fears and wall off open models. Corporate leaders must act now because regulation is coming amid a surge in automated cyberattacks (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e4ddd5df92adf286ca13016ac9ae3a37e4136a27f3c9e27d95ae2e4d71c002e8",
+        "scored_at": "2026-12-29T03:07:00.275745+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
