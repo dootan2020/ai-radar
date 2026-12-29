@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T17:25:46.831719+00:00",
-  "input_generated_at": "2026-12-29T16:47:04Z",
+  "generated_at": "2026-12-29T19:20:35.357866+00:00",
+  "input_generated_at": "2026-12-29T18:56:47Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -333489,10 +333489,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "key_points": [
-        "Trong bài bình luận trên The Verge, tác giả mô tả Claude có công cụ tạo tài liệu, bảng tính và slide ngay trong thẻ thư viện: người dùng có thể tự viết, yêu cầu Claude điền nội dung hoặc chuyển cuộc trò chuyện thành tài liệu. Sau một tuần dùng thử, tác giả lo các công cụ đặt ngay cạnh ứng dụng trò chuyện sẽ làm mờ ranh giới giữa ý của người dùng và nội dung AI tạo ra, dù vẫn có thể soạn tài liệu mà không dùng AI.",
-        "Tác giả The Verge cho rằng chatbot như Claude dễ tạo slide trông nghiêm túc, thuyết phục nhưng thiếu ý nghĩa, khiến người làm bỏ qua bước suy nghĩ xem mình thực sự muốn nói gì.",
-        "Một lần bấm nhầm còn khiến Claude tạo năm slide về việc mua quà Giáng sinh, với những thống kê mà tác giả thấy vô nghĩa.",
-        "Tác giả The Verge lo nhân viên mới có thể nhận góp ý cho slide từ Claude thay cho người có kinh nghiệm, trong khi hai kiểu góp ý không tương đương. Tác giả đánh giá AI có thể giúp bớt việc định dạng tài liệu, nhưng lo công việc sẽ thêm lộn xộn khi các công cụ này ngày càng phổ biến ở nơi làm việc."
+        "Claude có công cụ soạn tài liệu, bảng tính và slide trong thẻ thư viện, theo bài bình luận của The Verge sau một tuần tác giả dùng thử. Người dùng có thể tự viết, yêu cầu Claude điền nội dung, chuyển cuộc trò chuyện thành tài liệu hoặc tạo slide từ tài liệu bằng câu lệnh.",
+        "Tác giả The Verge cho rằng cách dùng các công cụ này cùng AI dễ làm mờ ranh giới giữa nội dung do người và máy tạo ra trong công việc văn phòng. Theo tác giả, đặt tài liệu ngay trong cuộc trò chuyện giúp lưu lại thông tin thuận tiện hơn, nhưng cũng dễ làm người dùng mất dấu ý tưởng nào là của mình.",
+        "Tác giả không phân biệt được một số ý trong tài liệu chuẩn bị họp mà mình đã cùng Claude chỉnh sửa qua nhiều lượt. Dù vậy, tác giả thấy tài liệu đó dùng được làm điểm khởi đầu cho cuộc thảo luận.",
+        "Tác giả lo công việc sẽ thêm lộn xộn khi chatbot ngày càng giống phần mềm doanh nghiệp, dù ủng hộ việc dùng công nghệ để bớt công định dạng tài liệu. Theo tác giả, người mới đi làm còn có thể mất cơ hội nhận góp ý từ đồng nghiệp có kinh nghiệm nếu thay bằng nhận xét của Claude về slide."
       ],
       "same_event_coverage_ids": [
         "fa0a879b5247190f1db9"
@@ -333506,7 +333506,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tác giả The Verge lo công cụ văn phòng Claude làm khó phân biệt ý người viết với phần AI tạo ra",
+      "editorial_headline_vi": "Tác giả The Verge lo công cụ văn phòng trong Claude làm mờ ranh giới giữa ý người viết và phần AI tạo ra",
       "summary_sources": [
         {
           "id": "outlet",
@@ -333519,34 +333519,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.75,
+        "value": 8.0,
         "answers": {
           "what": 9,
-          "why": 8,
-          "notable": 6,
-          "meaning": 8
+          "why": 7,
+          "notable": 7,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "why",
+            "problem": "The argument that AI decks project fake confidence and remove the step of thinking about what to say is missing.",
+            "fix": "Add the writer's point that chatbots are good at faking confidence and let users turn notes into convincing decks without critical thinking (outlet:p014)."
+          },
+          {
             "question": "notable",
-            "problem": "The reader never sees the case that backs the headline: the author's own content-planning doc, where they cannot tell their contributions from Claude's.",
-            "fix": "Add the example. After several rounds of editing a meeting-prep doc with Claude, the author knew they had added the word 'shitpost' but could not say whether the point about AI assistants being pushed on unwilling users came from them or from Claude (p009-p010)."
-          },
-          {
-            "question": "why",
-            "problem": "The author's point that documents usually record who contributed which idea is missing, and so is the line that a glossy deck can hide a lot.",
-            "fix": "Mention that a document normally serves as the record of who brought which idea, and that the author says 'a glossy PowerPoint can hide a multitude of sins' (p010-p011)."
-          },
-          {
-            "question": "why",
-            "problem": "The author's argument that AI-free use is not how the tools are designed is missing. Without it, 'can still write without AI' reads as a reassurance.",
-            "fix": "Add that the author says AI-free creation isn't how the tools are meant to be used (p006). Also note that a doc can be turned into slides with a prompt or one click (p005, p012)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The closing worry is reduced to the tools becoming more common. The source ties it to chatbots turning into enterprise software.",
-            "fix": "Say the author expects more mess as AI tools spread through the workplace and chatbots morph into enterprise software (p015)."
+            "problem": "The most vivid example, Claude accidentally making five serious slides about Christmas shopping, is missing.",
+            "fix": "Mention the accidental five-slide deck of meaningless stats from a Christmas-gift tracking doc (outlet:p013)."
           }
         ],
         "writer_boats": [
@@ -333554,8 +333544,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "e58825394b04ea85f5cc1f222c847bfa62754b3ddd2a0ef1b551df1ed5c94192",
-        "scored_at": "2026-12-29T15:13:20.457246+00:00"
+        "prose_sha256": "58eaa73d184b0e2655b92b4684636a0fdd6ccba4f839872714742b71623b35cb",
+        "scored_at": "2026-12-29T19:17:26.464255+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -333871,10 +333861,10 @@
       "use_original_title": false,
       "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "key_points": [
-        "Google cho biết kẻ tấn công đã sao chép mã của Gemini 4 Hydrogen và Gemini 4 Carbon, hai mô hình được cung cấp rộng rãi, từ một môi trường thử nghiệm đám mây riêng trong ngày 24 và 25/12/2026.",
+        "Google cho biết kẻ tấn công lấy bản sao mã Gemini 4 Hydrogen và Gemini 4 Carbon, hai mô hình được cung cấp rộng rãi, từ một môi trường thử nghiệm đám mây riêng trong ngày 24 và 25/12/2026.",
         "Theo Google, kẻ tấn công khai thác một lỗ hổng liên quan đến thông tin xác thực của nhân viên để lấy các bản sao mã.",
-        "Hãng cũng nói chưa thấy dấu hiệu kẻ tấn công tiếp cận các mô hình khác, kể cả thế hệ kế tiếp chưa phát hành; sản phẩm vẫn hoạt động bình thường và hãng đang phối hợp với cơ quan thực thi pháp luật để điều tra.",
-        "Google đặt vụ việc trong bối cảnh hãng ghi nhận nhiều nỗ lực tiếp cận hoặc lấy mã mô hình AI của mình và các công ty khác. Theo Google, hãng dùng công cụ phát hiện tự động và các biện pháp kiểm soát tài khoản để đối phó những đợt tấn công này."
+        "Google cũng chưa thấy dấu hiệu kẻ tấn công tiếp cận các mô hình khác, kể cả mẫu chưa phát hành; sản phẩm vẫn hoạt động bình thường và hãng đang phối hợp với cơ quan thực thi pháp luật để điều tra.",
+        "Google cho biết đây là một trong nhiều nỗ lực tiếp cận, chắt lọc hoặc lấy mã mô hình AI từ hãng và các công ty khác; hãng đối phó bằng phát hiện tự động, lấy mẫu chống chắt lọc, xử lý nhanh tài khoản và các lớp bảo vệ thuộc SAIF."
       ],
       "same_event_coverage_ids": [
         "d7136920d51ecc7c8a9c"
@@ -333888,7 +333878,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Google nói mã hai mô hình Gemini bị sao chép sau vụ xâm nhập môi trường thử nghiệm đám mây",
+      "editorial_headline_vi": "Google xác nhận mã hai mô hình Gemini bị lấy từ môi trường thử nghiệm đám mây riêng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -333901,29 +333891,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.8,
+        "value": 8.75,
         "answers": {
-          "what": 10,
+          "what": 9,
           "why": 10,
-          "notable": 7,
-          "meaning": 8
+          "notable": 9,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader is not told that Google sees no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data. That is the key limit on how far the breach reached.",
-            "fix": "Add that Google sees no signs of model tampering, insider involvement, or access to customer, user or training data (outlet:p003)."
+            "question": "meaning",
+            "problem": "A reader is not told that Google found no signs of model tampering or insider involvement, or of unauthorized access to customer, user or training data. These are the source's main reassurances about how far the damage went.",
+            "fix": "Add that Google saw no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data (outlet:p003)."
           },
           {
-            "question": "notable",
-            "problem": "The text leaves out that Google's security teams blocked the attacker's access to the testing environment.",
-            "fix": "State that Google's security teams blocked the attacker's access (outlet:p003)."
+            "question": "what",
+            "problem": "The text does not say the intrusion was contained.",
+            "fix": "State that Google's security teams blocked the attacker's access to the testing environment (outlet:p003)."
           },
           {
             "question": "meaning",
-            "problem": "The countermeasures are thinner than in the source: anti-distillation sampling, rapid account enforcement and SAIF are missing, and so are distillation attempts and the call for collective defense.",
-            "fix": "Mention attempts to distill models, the anti-distillation sampling and SAIF controls, and Google's call for collective industry defense (outlet:p004, outlet:p005)."
+            "problem": "Paragraph 4 says Google described this incident as 'one of many attempts'. The source says only, 'more broadly', that Google has seen a number of attempts. It does not explicitly place this incident among them.",
+            "fix": "Rephrase as: more broadly, Google says it has seen many attempts to access, distill or exfiltrate AI model code from Google and other AI companies (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's closing point, that defending against these attackers needs collective defense and threat-intelligence sharing across the industry, is missing.",
+            "fix": "Optionally add Google's call for collective defense and threat-intelligence sharing with partners (outlet:p005)."
           }
         ],
         "writer_boats": [
@@ -333931,8 +333926,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8951e41769c6712d658fcf1bbd616a4d3ba02c997ca3dcd4b863b99346e658e0",
-        "scored_at": "2026-12-29T17:16:07.261467+00:00"
+        "prose_sha256": "669e73b86d5d5c0a0071e5ab7a18eda58d7b673d43c7434eaa4d65d7424d2cd2",
+        "scored_at": "2026-12-29T19:20:35.346214+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -333976,10 +333971,10 @@
       "use_original_title": true,
       "source_url": "https://kantiai.com/",
       "key_points": [
-        "Trang Kanti cho biết Kanti Tiny đã chạy trên bo ESP32-C3 thật và mất 9,96 giây để tạo câu “Hello, I am Kanti.”; mẫu âm thanh thu được khớp bản chạy trên máy tính. Trang này hướng dẫn dùng bản phần mềm riêng cho ESP32-C3, không cần PSRAM, tức bộ nhớ RAM bổ sung.",
-        "Trang Kanti nói mã trong kho cần khoảng 0,5 MB RAM; bo ESP32 không có PSRAM không đủ bộ nhớ để chạy bản đó. Theo trang này, phiên bản ESP32 có PSRAM thì đủ bộ nhớ.",
-        "ESP32-C3 mất 9,96 giây để tạo câu “Hello, I am Kanti.” trên bo thật. Với ESP32-S3 N16R8, trang Kanti mới ước tính hai lõi cần 0,56–0,97 giây xử lý cho mỗi giây lời nói; đầu ra khớp bản máy tính trong trình giả lập ESP32-S3 có 8 MB PSRAM.",
-        "Kết quả trên ESP32-C3 cho thấy Kanti Tiny tạo được âm thanh trên bo thật, nhưng trang Kanti lưu ý phải chờ trước mỗi câu nói. Khả năng chạy còn tùy bộ nhớ của từng bo: theo trang Kanti, mã trong kho cần khoảng 0,5 MB RAM mà ESP32 không có PSRAM không đáp ứng được."
+        "Kanti Tiny theo kịp tốc độ lời nói trên bo Olimex ESP32-P4-PC: khi chạy trên hai lõi có bộ phận xử lý vector, nó cần 0,50 giây xử lý để tạo một giây lời nói. Nico Cesar viết mã và đo trên bo của mình; đầu ra của cả 50 câu thử nghiệm khớp bản chạy trên máy tính.",
+        "Bản riêng cho ESP32-C3 không cần PSRAM.",
+        "Trên bo ESP32-C3 thật, Kanti Tiny mất 9,96 giây tạo câu “Hello, I am Kanti.”; trang Kanti dự báo phải chờ trước mỗi câu nói. Với ESP32-S3 N16R8 và Arduino Nano ESP32, trang Kanti ước tính hai lõi có thể theo kịp lời nói, cần 0,56–0,97 giây xử lý cho mỗi giây lời nói; đầu ra được đối chiếu trong trình giả lập (phần mềm mô phỏng bo mạch).",
+        "Bo đủ bộ nhớ vẫn có thể phải chờ lâu: trang Kanti ước tính Teensy 4.1 cần 1,4–7,2 giây, còn Pico 2 dùng lõi RISC-V (một loại bộ xử lý) cần 14–85 giây xử lý cho mỗi giây lời nói."
       ],
       "same_event_coverage_ids": [
         "e38eb7526d19107a7ac9"
@@ -333993,7 +333988,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Kanti Tiny chạy trên ESP32-C3 thật, mất 9,96 giây tạo một câu nói; nhiều bo khác mới được giả lập",
+      "editorial_headline_vi": "Kanti Tiny theo kịp lời nói trên bo ESP32-P4 được đo thực tế; nhiều bo khác mới có ước tính",
       "summary_sources": [
         {
           "id": "outlet",
@@ -334006,34 +334001,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.75,
+        "value": 6.55,
         "answers": {
-          "what": 7,
-          "why": 10,
-          "notable": 8,
-          "meaning": 6
+          "what": 6,
+          "why": 2,
+          "notable": 10,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader sees the figure \"0,56–0,97 giây xử lý cho mỗi giây lời nói\" but is never told its meaning: the ESP32-S3 with PSRAM may keep up with speech on two cores. That is the main contrast with the C3's pause.",
-            "fix": "State that, by the page's estimate, the ESP32-S3 N16R8 (and the Arduino Nano ESP32) may speak in real time on two cores, and that this is an emulator estimate (p003, p004, p007)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Only the ESP32 without PSRAM is named as too small, so the reader may think it is the only excluded board.",
-            "fix": "Add that the ESP32-C6, ESP8266, Raspberry Pi Pico/Pico W, STM32F407 Discovery, nRF52840 DK and Arduino Uno R4 Minima also lack the roughly 0.5 MB of RAM the repo code needs (p049-p067)."
-          },
-          {
-            "question": "meaning",
-            "problem": "\"Nhiều bo khác mới được giả lập\" hides weaker caveats: the ESP32-P4 was only checked for fit, not run; for the Pico 2, Teensy and NUCLEO only the processor was emulated; and the S3 without PSRAM has no speed figure yet.",
-            "fix": "Mention that for the ESP32-P4 the page only checked fit (p020), that the Pico 2, Teensy 4.1 and NUCLEO results emulate only the processor (p024, p028, p032, p036), and that the S3 N8's speed is unknown (p043)."
-          },
-          {
             "question": "what",
-            "problem": "The reader does not learn that Kanti Tiny fits a wide range of boards beyond the C3 and S3, or how slow some are: the WROVER, Pico 2, Teensy 4.1 and NUCLEO all show a pause before each line.",
-            "fix": "Briefly list the other boards that fit, with their rough estimates, e.g. Teensy 4.1 at 1.4-7.2 s and Pico 2 RISC-V at 14-85 s of work per second of speech (p015, p023, p027, p031, p035)."
+            "problem": "The reader never learns that Kanti Tiny does not fit on many popular boards (ESP32 WROOM, ESP32-C6, ESP8266, Pico/Pico W, STM32F407, nRF52840 DK, Arduino Uno R4 Minima).",
+            "fix": "Add a sentence listing the boards where Kanti Tiny needs more memory (outlet:p045-p067)."
+          },
+          {
+            "question": "why",
+            "problem": "The memory requirement that decides compatibility is missing.",
+            "fix": "State that the repo code needs about 0.5 MB of RAM, so boards without PSRAM fall short, while the ESP32 version with PSRAM has enough (outlet:p047, p048)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Teensy and Pico 2 figures read as if they were checked on the whole board.",
+            "fix": "Note that for Pico 2, Teensy 4.1 and NUCLEO only the processor was emulated, not the whole board (outlet:p024, p028, p032, p036)."
           }
         ],
         "writer_boats": [
@@ -334041,8 +334031,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "38f1b51951bc4a04a56247ee731dfeb5f01e9d2ca39b2aa24555552996b062d9",
-        "scored_at": "2026-12-29T17:11:46.909216+00:00"
+        "prose_sha256": "a17a830a290a1d150e0054514b90bd81a2238e2c8ebc23b50b7333ab53a3e6c0",
+        "scored_at": "2026-12-29T19:17:26.464218+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -334190,10 +334180,10 @@
       "use_original_title": true,
       "source_url": "https://gptzero.me/news/ai-generated-writing-is-infiltrating-the-op-ed",
       "key_points": [
-        "GPTZero cho biết công cụ của họ gắn nhãn “AI” hoặc “Mixed” (pha trộn chữ do người và AI viết) cho trung bình 5,5% trong mẫu 13.743 bài bình luận đăng trên sáu ấn phẩm từ ngày 1/9/2025 đến 19/11/2026; hơn 12% bài của tác giả khách mời bị gắn nhãn.",
-        "GPTZero đặt câu hỏi về mức độ dùng AI trên trang bình luận sau khi Stanley Druckenmiller bảo vệ việc dùng AI viết bài cho Wall Street Journal mà trước đó không công khai, còn biên tập viên Paul Gigot ủng hộ khách mời dùng AI mà không tiết lộ.",
-        "Trong mẫu của GPTZero, tỷ lệ bài bị gắn nhãn dao động từ 1,1% ở Atlantic đến 9,6% ở Washington Post; bài của khách mời bị gắn nhãn ở mức cao gấp khoảng 13 lần bài do người trong tòa soạn viết. Với chủ đề y tế, công cụ gắn nhãn 25% bài khách mời tại Wall Street Journal và Washington Post, so với 3% tại New York Times.",
-        "GPTZero cho rằng xu hướng này gợi ý nhiều tác giả đang đưa AI vào toàn bộ quá trình viết, và công ty đề nghị báo chí công khai việc dùng văn bản do AI tạo. Công ty lưu ý điểm số máy dò không phải bằng chứng tuyệt đối về từng bài, còn tỷ lệ chung của mẫu không đại diện cho riêng từng ấn phẩm."
+        "GPTZero dùng công cụ phát hiện của mình, GPTZero 5.0, quét 13.743 bài bình luận đăng trên sáu ấn phẩm từ ngày 1/9/2025 đến 19/11/2026. Công ty cho biết trung bình 5,5% bài trong mẫu bị gắn nhãn “AI” hoặc “Mixed” (có cả chữ do người và AI viết); hơn 12% bài của tác giả khách mời bị gắn nhãn.",
+        "GPTZero đặt câu hỏi về mức độ dùng AI trong mục bình luận sau khi Stanley Druckenmiller bảo vệ việc dùng AI viết bài cho Wall Street Journal mà trước đó không công khai. Biên tập viên WSJ Paul Gigot cũng ủng hộ việc tác giả khách mời dùng AI mà không tiết lộ.",
+        "GPTZero cho biết máy dò chấm 352 bài có xác suất 100% hoàn toàn do AI tạo, gồm bài của Druckenmiller, nhưng điểm số không phải bằng chứng tuyệt đối cho từng bài. Trong nhóm bài khách mời về y tế, tỷ lệ bị gắn nhãn là 25% tại WSJ và Washington Post, so với 3% tại New York Times.",
+        "Trong mẫu khảo sát, GPTZero cho biết tỷ lệ bài được máy dò chấm xác suất 100% do AI tạo tăng gấp ba từ tháng 9/2025 đến tháng 4/2026. GPTZero lưu ý điểm số của công cụ không phải bằng chứng tuyệt đối rằng một bài cụ thể do AI viết toàn bộ hoặc một phần."
       ],
       "same_event_coverage_ids": [
         "3adc3d71d235c80092ce"
@@ -334210,7 +334200,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "GPTZero: Hơn 12% bài bình luận khách mời trong mẫu của sáu ấn phẩm bị gắn nhãn AI hoặc pha trộn",
+      "editorial_headline_vi": "GPTZero: Trong mẫu sáu ấn phẩm, tỷ lệ bài bị chấm 100% AI tăng gấp ba từ tháng 9/2025 đến 4/2026",
       "summary_sources": [
         {
           "id": "outlet",
@@ -334225,34 +334215,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.25,
+        "value": 7.85,
         "answers": {
-          "what": 9,
-          "why": 9,
-          "notable": 8,
-          "meaning": 6
+          "what": 8,
+          "why": 8,
+          "notable": 9,
+          "meaning": 5
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "'Xu hướng này' (this trend) refers to a trend the reader is never told about: AI-generated text rose substantially through April 2026, and the share of columns scanning as 100% AI tripled between September 2025 and April 2026.",
-            "fix": "State that the share of columns scanning as 100% AI tripled from September 2025 to April 2026, with 38 such columns in April 2026 alone (outlet:p004, outlet:p011)."
+            "problem": "The reader is told only that scores are not proof. They never learn what GPTZero concludes or recommends.",
+            "fix": "Add that GPTZero reads the rise as authors building AI into their whole writing process (p011), and that it believes AI use in journalism should be disclosed, especially at prestigious outlets (p040)."
           },
           {
-            "question": "notable",
-            "problem": "The text leaves out that 352 columns scored a 100% probability of being fully AI-generated, including Druckenmiller's own column. That figure ties the study back to the story that prompted it.",
-            "fix": "Add that the detector rated 352 columns as having a 100% probability of being fully AI-written, Druckenmiller's among them (outlet:p006)."
-          },
-          {
-            "question": "why",
-            "problem": "Paul Gigot is called only 'biên tập viên' (an editor), so the reader cannot tell that he is the WSJ editor whose position made the case significant.",
-            "fix": "Identify Gigot as the WSJ editor (outlet:p002)."
+            "question": "what",
+            "problem": "The six publications are never named, and the gap between guest and in-house columns is missing.",
+            "fix": "Name the six outlets: WaPo, WSJ, NYT, FT, the Economist and the Atlantic (p003). Add that guest columns were flagged about 13 times as often as in-house columns, at all six outlets (p020)."
           },
           {
             "question": "meaning",
-            "problem": "The reader is not told that GPTZero, which ran the study, makes the detector it used. The source calls it 'the world's most accurate detector', a vendor's own claim.",
-            "fix": "Make clear that GPTZero scanned the columns with its own detector, GPTZero 5.0 (outlet:p003)."
+            "problem": "The 5.5% average could be read as the rate at each paper.",
+            "fix": "Add the source's caveat that flag rates per paper ranged from 1.1% (the Atlantic) to 9.6% (the Washington Post), so the average is not the rate at any one paper (p007)."
+          },
+          {
+            "question": "why",
+            "problem": "Gigot's actual rule is left out, so the reader cannot see why guest columns differ from staff columns.",
+            "fix": "Add that Gigot said WSJ staff must write their own columns without AI, while guest contributors are not held to that rule (p020)."
+          },
+          {
+            "question": "notable",
+            "problem": "The tripling has no absolute number attached.",
+            "fix": "Add that 38 columns scanning as 100% AI were published in April 2026 alone (p011)."
           }
         ],
         "writer_boats": [
@@ -334260,8 +334255,496 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ef8f8fcfd3ef142a396ca322bfe7fc5585bb79f69b6599df9f3a28b73fdcdc89",
-        "scored_at": "2026-12-29T17:16:07.261554+00:00"
+        "prose_sha256": "b8056b853a2cd2baf71a2be2e0b78ae7482454c65b943d4db740c2261bcfa97c",
+        "scored_at": "2026-12-29T19:17:26.464317+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ce2ffe5e2601e0ab78a0",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://osano.ai/words/anthropic-is-evil",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "24007d3de09906925e8b"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Criticism of Anthropic",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "cb67675350d20e6e7975",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://fedscoop.com/federal-agencies-invisible-workforce-ai-agents/",
+      "key_points": [
+        "Bộ Ngoại giao Mỹ đang đưa tác nhân AI (phần mềm có thể tự thực hiện nhiều bước công việc) vào xử lý việc hành chính bằng khoản đầu tư 17,3 triệu USD. Theo bài viết của Catherine Ganduri trên FedScoop, khi triển khai đầy đủ, dự án được dự báo tiết kiệm hơn 100.000 giờ làm việc mỗi năm cho các nhóm hỗ trợ và chính sách.",
+        "Ngay cả việc kiểm tra tình trạng thị thực hoặc gửi yêu cầu công tác cũng có thể phải đi qua ít nhất 15 ứng dụng, theo bài viết.",
+        "Trong một sự cố vận hành của Grafana Labs, tác nhân AI xác định vấn đề sau tám phút, so với 28 phút của nhóm kỹ sư, theo Ganduri. Tại Spotify, tác nhân lập trình ban đầu hiểu sai cách ánh xạ dữ liệu; sau khi kỹ sư bổ sung chỉ dẫn và yêu cầu con người rà soát trường hợp mơ hồ, nhóm tạo ra 240 đề xuất chuyển đổi tự động.",
+        "Bà nhấn mạnh nhân viên vẫn phải có năng lực và thẩm quyền phán đoán khi máy móc đảm nhận thêm việc hành chính."
+      ],
+      "same_event_coverage_ids": [
+        "c3a264b4a84e078c7613"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI agents in federal agencies",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bộ Ngoại giao Mỹ đưa tác nhân AI vào việc hành chính, dự kiến tiết kiệm hơn 100.000 giờ mỗi năm",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "fedscoop",
+          "url": "https://fedscoop.com/federal-agencies-invisible-workforce-ai-agents/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.15,
+        "answers": {
+          "what": 7,
+          "why": 7,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader takes this for a State Department news report. It is an opinion piece arguing that agencies can deploy agents within their existing infrastructure, with the State Department as the example.",
+            "fix": "Say this is the author's argument, that agencies can give administrative work to AI agents without replacing existing systems (p001, p003), and present the State Department as her example. Name the Technology Modernization Fund as the source of the $17.3M (p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The author's central recommendation is missing.",
+            "fix": "Add that each agent should have an owner, documented responsibilities, authorized access and explicit conditions for seeking human approval (p015), and that procurement should test how an agent escalates exceptions (p016)."
+          },
+          {
+            "question": "why",
+            "problem": "The scale that motivates the investment is missing, and the 15-application burden is not tied to it.",
+            "fix": "Add the 450+ systems and roughly 80,000 users (p002) and present the 15-plus applications as the problem the agents are meant to solve."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e32e468de23a78d8222e5ebd2559037c22a197b226c5378799bc99797a105670",
+        "scored_at": "2026-12-29T19:07:06.507383+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "53b74e514f92212dc748",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The AWS post explains an architecture and implementation choices for reusing AI engineering assets; it does not report a new release.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "fc27bf3f06ac28b58fe6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e305072f15d9569e8058",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The post shows how to configure governed model access for unattended coding agents.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8597cb0906187468f1d7"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "376c6c9453f30ec9fc66",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "key_points": [
+        "Tháng 4/2026, Anthropic công bố mô hình Mythos phát hiện lỗ hổng nghiêm trọng trong OpenBSD. Đọc lại lịch sử mã nguồn, Niels Provos lần ra commit do chính ông viết tháng 11/1998 liên quan đến phần mã có lỗ hổng.",
+        "Trong các công trình khác của Provos, bcrypt cho phép điều chỉnh quá trình xử lý mật khẩu chậm hơn khi máy tính nhanh hơn. HoneyD cho một máy tính giả làm hàng nghìn máy mồi, mỗi máy có hệ điều hành và dịch vụ riêng, để người phòng thủ quan sát kẻ tìm cách xâm nhập.",
+        "Theo Provos, người biết lỗ hổng OpenBSD có thể làm sập máy bị ảnh hưởng chỉ bằng một gói tin, dù lỗi đã nằm đó 27 năm mà không bị phát hiện. Một công trình khác của ông là Google Safe Browsing; Google cho biết hệ thống cảnh báo trang web độc hại này giúp bảo vệ hơn năm tỷ thiết bị.",
+        "Tác giả bài phỏng vấn nhận xét sự nghiệp của ông gắn với việc hình dung hệ thống có thể hỏng ở đâu rồi thiết kế cách giảm những rủi ro đó."
+      ],
+      "same_event_coverage_ids": [
+        "d5a3706b3e7113396e60",
+        "e30bf15f0e9b31daea06"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Niels Provos on AI and cybersecurity",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Niels Provos"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Anthropic công bố Mythos tìm ra lỗ hổng OpenBSD; Provos lần về commit ông viết năm 1998",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.25,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told what the 1998 commit did. 'Liên quan đến phần mã có lỗ hổng' also blurs Provos's own admission that he was responsible for the bug.",
+            "fix": "Say the commit added TCP selective and forward acknowledgements (p001), and that Provos says the vulnerability was something he was responsible for (p002)."
+          },
+          {
+            "question": "notable",
+            "problem": "Provos is never introduced, so the reader does not learn why his link to the bug matters. The text also presents bcrypt as his work alone.",
+            "fix": "Introduce him as co-creator of bcrypt with David Mazières, a builder of Google Safe Browsing and a former head of security at Stripe (p005, p014)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's point that old code is easily assumed safe, yet this bug stayed dangerous, is only implied.",
+            "fix": "Add that it is easy to assume old code is safe, but 27 years undiscovered did not make the bug harmless (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "1580492e35b1d9af7c2184783b947798d660a281b298796fbd5216392e3d35a7",
+        "scored_at": "2026-12-29T19:10:25.166960+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "40ca5041fcdd22aeb1fc",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "key_points": [
+        "Diễn giả cho biết sẽ trình bày cách huấn luyện chatbot rất nhỏ từ đầu bằng dữ liệu tự tạo, đặt câu hỏi công nghệ ngôn ngữ sẽ ra sao nếu được xây dựng chung để giống con người. Theo diễn giả, sản phẩm của cách làm này có lỗi, thiếu sót và mang dấu ấn cá nhân, giống con người.",
+        "Diễn giả mô tả ngôn ngữ nằm trong mỗi người và dẫn quan điểm ngôn ngữ học rằng sự đa dạng ấy thúc đẩy thay đổi. Ngược lại, theo diễn giả, các mô hình ngôn ngữ lớn của doanh nghiệp gom dữ liệu tập thể thành một hệ thống mô phỏng cách con người dùng lời nói.",
+        "Bài nói chuyện sẽ giới thiệu một mô hình nhỏ được xây dựng cho loạt chương trình triết học “Maschinenraum der Zukunft” tại Schauspielhaus Hamburg, với Eva von Redecker và Fulvia Modica. Một hệ thống khác được xây dựng cho không gian số “display” ở Frankfurt.",
+        "Theo diễn giả, tương tác với các chatbot tự tạo này giúp hiểu mô hình của doanh nghiệp và can thiệp vào quy trình của chúng, biến chatbot thành phương tiện thử nghiệm."
+      ],
+      "same_event_coverage_ids": [
+        "234e5199c970bf643f02"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Small, collectively built language models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Diễn giả giới thiệu cách tự làm chatbot nhỏ, mang dấu ấn cá nhân như cách con người dùng ngôn ngữ",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.8,
+        "answers": {
+          "what": 10,
+          "why": 7,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The critique of corporate LLMs is thinned. The reader does not learn that they are called monolithic, or that this changes how chatbots mediate our interactions and our relation to our language faculty.",
+            "fix": "Add 'monolithic' and the stated consequences for mediation and our relation to language (p002). Also mention conceptual innovation alongside language change (p001)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Vietnamese says the chatbots become the medium for experimentation, while the source's 'them' most plausibly refers to the corporate models' processes.",
+            "fix": "Rephrase so that intervening in the corporate models' processes turns them into a medium for experimentation (p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "91534d3492ea203e987658a6f3dae58cda27727e91e0f1812f7b85bbe8399f74",
+        "scored_at": "2026-12-29T19:10:25.167047+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "4ac269f09f654826836f",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "10a5cfb0ee93006a9476"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic's training opt-out policy",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e69ef195ac7c92080dfb",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a roundup of separate announcements already made during December, with no single new event or substantive analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "a7bdad8f5fc0fcd128fb"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "cfa353ab78cfbcc42a22",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This year-end list recaps many earlier Google announcements rather than reporting one new event.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7a6cb361648690d095fe"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1a3249ff1b5ff342c8ca",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html",
+      "key_points": [
+        "Trong bài bình luận, tác giả kêu gọi toán học chuyển sang hướng thực nghiệm, chấp nhận cả những cách chứng minh chưa hoàn toàn chặt chẽ.",
+        "Tác giả cho rằng mô hình ngôn ngữ lớn đã tiến xa đến mức máy tính có thể chứng minh nhanh và tốt hơn con người, làm việc chỉ tìm ra chứng minh trở nên kém thú vị đối với nhà toán học. Ông cũng thừa nhận phương pháp tiên đề và chứng minh chặt chẽ từng có hiệu quả trong một thời gian.",
+        "Tác giả lấy COQ và Lean làm ví dụ về phần mềm kiểm chứng chứng minh, rồi nêu quan điểm rằng nhiều hiểu biết và giả thuyết toán học sẽ không bao giờ có chứng minh hoàn toàn chặt chẽ, kể cả với sự hỗ trợ của AI. Ông đề nghị dùng chứng minh chặt chẽ một phần nếu có thể, và trong nhiều trường hợp chấp nhận cách làm không hoàn toàn chặt chẽ.",
+        "Theo tác giả, toán học vẫn còn vô hạn điều để khám phá, và con người nên tiếp tục tìm hiểu chúng với sự hỗ trợ của máy tính, dù ông dự đoán nhiều hiểu biết sẽ không có chứng minh đầy đủ."
+      ],
+      "same_event_coverage_ids": [
+        "b201066c9cbbde93efa8"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI's effect on mathematics",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Lauren Williams"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả kêu gọi toán học theo hướng thực nghiệm khi cho rằng AI đã vượt con người trong chứng minh",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.8,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 4,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns the author's most concrete claim: a proof of the Riemann Hypothesis now exists, and he dismisses it as a 'bureaucratic rubber stamp' because RH was already known to be true from heuristics and numerics.",
+            "fix": "Add that the author says a proof of the Riemann Hypothesis now exists, and that he considers a formal proof 'just a bureaucratic rubber stamp' because the result was already accepted on heuristic and numerical grounds (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The context is missing: the piece is a response to Lauren Williams' New York Times opinion piece 'How Math Will Survive AI', and the author says the flexibility needed goes far beyond what she had in mind.",
+            "fix": "Say that the post responds to Lauren Williams' NYT op-ed 'How Math Will Survive AI', agreeing on flexibility but asking for far more of it (outlet:p002, outlet:p003)."
+          },
+          {
+            "question": "why",
+            "problem": "Part of the stated reason is lost: humans cannot even understand many proofs produced by LLMs.",
+            "fix": "Add that, according to the author, humans cannot understand many of the LLMs' proofs (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The closing framing is thinner than the source. It leaves out the 'Old Testament vs New Testament' contrast, the author's note that he preached this 33 years ago, and his description of machines as 'former servants, now our masters'.",
+            "fix": "Mention that the author presents this as replacing the 'Old Testament' of rigorous proof with a 'New Testament' of experimental math, a view he says he has preached for 33 years (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "64b8b9302b286f7ccf184be297b724df8b8b6d77315b7c184bea0a28347ff306",
+        "scored_at": "2026-12-29T19:07:06.507535+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
