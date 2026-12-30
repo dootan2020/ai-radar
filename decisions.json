@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T21:08:30.783365+00:00",
-  "input_generated_at": "2026-12-30T20:47:03Z",
+  "generated_at": "2026-12-30T23:12:13.189662+00:00",
+  "input_generated_at": "2026-12-30T22:46:26Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -340073,10 +340073,10 @@
       "use_original_title": true,
       "source_url": "https://www.semafor.com/article/12/30/2026/billionaires-are-beating-cancer-and-youre-not",
       "key_points": [
-        "Max Hodak, nhà sáng lập Science Corporation, cho rằng hiện nay tỷ phú có thể tiếp cận cách điều trị ung thư mà người khác chưa thể tiếp cận. Ông từng đồng sáng lập Neuralink và hiện làm thiết bị cấy ghép giúp người mù nhìn thấy.",
-        "Theo Hodak, người giàu tiếp cận thuốc và liệu pháp từ những khám phá công nghệ mới vì họ có thể tự trả tiền và tìm đường vượt qua quy định của chính phủ.",
-        "Hodak nêu trường hợp người muốn thử thuốc nhưng chưa được phép dùng: theo ông, họ phải đặt riêng một đợt sản xuất, điều ông nói chưa phải hành vi thông thường của người dùng. Semafor nhận xét cách đó không thể cung cấp chăm sóc sức khỏe trên quy mô lớn.",
-        "Hodak cho rằng các quy định bị nhóm hưởng lợi chi phối đang cản trở khả năng mở rộng chăm sóc sức khỏe; theo ông, công nghệ mới chỉ giúp được xã hội nếu quy định của chính phủ cũng thay đổi."
+        "Trong cuộc phỏng vấn với Reed Albergotti trên Future Proof của Semafor Technology, Max Hodak, nhà sáng lập kiêm CEO Science Corporation, nói viễn cảnh AI đổi mới y học hiện phần lớn dành cho người có khả năng chi trả. Ông nói các tỷ phú đang chữa được ung thư trong khi người khác thì không, và cảnh báo xã hội sẽ khó chấp nhận tình trạng ấy lâu dài.",
+        "Theo Hodak, người giàu tiếp cận được thuốc và liệu pháp từ những khám phá công nghệ mới vì họ có thể tự trả tiền và tìm đường vượt qua quy định của chính phủ.",
+        "Hodak nêu trường hợp một bệnh nhân muốn thử thuốc nhưng chưa được phép dùng: theo ông, người đó phải đặt riêng một đợt sản xuất.",
+        "Semafor nhận xét cách đặt sản xuất riêng không thể cung cấp chăm sóc y tế trên quy mô lớn. Hodak cho rằng công nghệ mới chỉ giúp ích cho xã hội nếu quy định của chính phủ cũng thay đổi."
       ],
       "same_event_coverage_ids": [
         "6b6f50f2b21d66b414eb"
@@ -340094,7 +340094,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Max Hodak nói tỷ phú tiếp cận cách chữa ung thư người khác chưa có, quy định cản trở mở rộng y tế",
+      "editorial_headline_vi": "Max Hodak cảnh báo viễn cảnh AI đổi mới y học hiện phần lớn dành cho người có tiền",
       "summary_sources": [
         {
           "id": "outlet",
@@ -340107,29 +340107,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.35,
+        "value": 8.55,
         "answers": {
-          "what": 8,
-          "why": 9,
-          "notable": 9,
+          "what": 10,
+          "why": 8,
+          "notable": 8,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader never learns Hodak's warning that society will not tolerate billionaires beating cancer while others cannot.",
-            "fix": "Add his line \"I don't think society will tolerate that very long\" (outlet:p001), ideally next to the billionaire quote in paragraph 1."
+            "problem": "The reader misses Hodak's central diagnosis that the problem is regulatory capture holding back abundance in healthcare.",
+            "fix": "Add his line that this is 'regulatory capture that holds back abundance in healthcare' (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text drops his remark that ordering your own manufacturing run is not normal consumer behavior, which shows how out of reach the route is.",
+            "fix": "Add that Hodak calls a private manufacturing run 'not normal consumer behavior at this point' (outlet:p003)."
           },
           {
             "question": "what",
-            "problem": "The AI framing is missing. The source says the promise that AI will revolutionize medicine currently looks reserved for people who can pay, so the reader misses why Hodak is talking about this.",
-            "fix": "Open with the context in outlet:p001: AI is expected to transform medicine, but for now that future is largely for those who can pay."
-          },
-          {
-            "question": "what",
-            "problem": "The setting is missing: the remarks were made to Reed Albergotti on Semafor's Future Proof podcast.",
-            "fix": "Say the remarks came from Hodak's interview with Reed Albergotti on Future Proof from Semafor Technology (outlet:p001)."
+            "problem": "The text leaves out Hodak's credentials: Neuralink co-founder with Elon Musk, and maker of implants that let blind people see.",
+            "fix": "Briefly add his Neuralink co-founding and Science Corp's vision implants (outlet:p002)."
           }
         ],
         "writer_boats": [
@@ -340137,8 +340137,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "6133de9f73d61f5c41655f280b33636ff357b082f5290004128dc4b3ed058178",
-        "scored_at": "2026-12-30T21:08:30.775191+00:00"
+        "prose_sha256": "476d2bdca4ad1eac816e3d4a94010c1015104dcf09f46280a4a9fff24743ff23",
+        "scored_at": "2026-12-30T23:10:45.364094+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -340248,10 +340248,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "key_points": [
-        "Alexandr Wang, lãnh đạo AI của Meta, xin lỗi về lời lẽ ông dùng tại một sự kiện kín mùa hè năm ngoái, gọi chúng là sai trái và nhận trách nhiệm. Bản ghi The New York Times có được cho thấy ông dùng từ miệt thị người khuyết tật, gọi con người ngu ngốc và nói AI sẽ giỏi xây dựng doanh nghiệp hơn con người.",
-        "Wang nói ông được yêu cầu thảo luận các kịch bản gây tranh cãi về tương lai AI tại sự kiện kín, và cho rằng những đoạn phát biểu được công bố đã bị tách khỏi ngữ cảnh.",
-        "Theo The New York Times được The Verge dẫn lại, Wang dự đoán AI sẽ thay thế người lao động, nhưng chính phủ có thể phân phối lại của cải do AI tạo ra. Ông cũng nêu rủi ro sinh học, sụp đổ xã hội và chiến tranh với Trung Quốc trên con đường mà ông hình dung sẽ dẫn tới sự sung túc do AI tạo ra.",
-        "The Verge nhận xét lời trong bản ghi khác giọng điệu công khai của Meta và Mark Zuckerberg; Zuckerberg từng viết rằng công cụ AI sẽ giúp mọi người tạo doanh nghiệp mới."
+        "Alexandr Wang, lãnh đạo AI của Meta, xin lỗi về lời lẽ ông dùng tại một sự kiện kín mùa hè năm ngoái, sau khi The New York Times có được bản ghi phát biểu của ông. Theo bản ghi được The Verge dẫn lại, Wang dùng từ miệt thị người khuyết tật, gọi con người ngu ngốc và nói AI rồi sẽ vượt năng lực con người, kể cả trong việc xây dựng doanh nghiệp.",
+        "Neil Mehta của Greenoaks, đơn vị tổ chức sự kiện không công khai nội dung, cũng mô tả đây là bài thảo luận có chủ ý về các kết cục giả định và gây tranh luận.",
+        "Theo The New York Times, khi trả lời khán giả, Wang nói AI sẽ thay người lao động nhưng chính phủ có thể phân phối lại của cải do AI tạo ra; ông còn cho rằng những người theo chủ nghĩa vị tha hiệu quả đúng về gần như mọi vấn đề.",
+        "The Verge nhận xét lời Wang trong bản ghi khác giọng điệu công khai của Meta và Mark Zuckerberg, người từng viết rằng công cụ AI sẽ giúp nhiều người tạo doanh nghiệp mới. Trong tuyên bố phản hồi, Wang nói ông coi trọng rủi ro AI nhưng tin rằng có thể giảm thiểu chúng và phòng nghiên cứu của ông đang làm việc đó."
       ],
       "same_event_coverage_ids": [
         "2a11815d25a54b5af8d7",
@@ -340271,53 +340271,52 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Lãnh đạo AI Meta xin lỗi lời lẽ tại sự kiện kín, bản ghi hé lộ dự đoán AI sẽ thay người lao động",
+      "editorial_headline_vi": "Lãnh đạo AI Meta xin lỗi lời lẽ trong bản ghi sự kiện kín, nói AI có thể vượt năng lực con người",
       "summary_sources": [
         {
           "id": "outlet",
           "role": "outlet",
           "name": "the-verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-        },
-        {
-          "id": "coverage1",
-          "role": "coverage",
-          "name": "scmp",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak"
         }
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 7.85,
         "answers": {
           "what": 9,
-          "why": 8,
+          "why": 7,
           "notable": 7,
-          "meaning": 7
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader misses Wang's criticism of his own company, calling Meta's earlier AI work a 'shit show' and Llama 4 a 'bad model'.",
-            "fix": "Add a sentence on those remarks from the 45-minute talk (outlet:p009)."
+            "question": "why",
+            "problem": "Wang's own defense, that he was asked to explore provocative scenarios in the spirit of debate and that the excerpts were 'clearly taken out of context', is missing. As a result, the 'cũng' in the Mehta paragraph refers to nothing.",
+            "fix": "Add that Wang said he had been asked to explore provocative scenarios as a debate exercise and that the excerpts were taken out of context (outlet:p005, p012), then keep Mehta's corroboration."
           },
           {
             "question": "why",
-            "problem": "The provocative-exercise explanation comes only from Wang himself.",
-            "fix": "Add that event host Neil Mehta of Greenoaks says he challenged Wang to explore uncomfortable, hypothetical scenarios at the off-the-record event (outlet:p007)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Wang's position that AI risks can be mitigated, and that his lab works on this daily, is missing.",
-            "fix": "Include that line from his statement (outlet:p005, outlet:p013)."
+            "problem": "The reader is not told that Mehta himself challenged Wang to explore uncomfortable scenarios about AI's future, which is the source's account of why the remarks were made.",
+            "fix": "State that Mehta said he challenged Wang to 'explore uncomfortable scenarios about the future of AI' at the off-the-record Greenoaks event (outlet:p007)."
           },
           {
             "question": "what",
-            "problem": "Context on who Wang is and how he came to Meta is missing.",
-            "fix": "Mention he is 29 and joined when Meta bought into Scale AI for $14 billion (outlet:p001, outlet:p008)."
+            "problem": "The headline says AI 'có thể' (may) surpass human ability. The source quotes Wang saying it would 'obviously' outrun human capabilities and is 'definitely going to be better' at building businesses, so the headline softens his claim.",
+            "fix": "Render the claim at its stated strength, e.g. 'nói AI chắc chắn sẽ vượt con người' (outlet:p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "Wang's criticism of Meta's earlier AI work ('shit show') and of Llama 4 ('bad model') is left out, though it is a newsworthy part of the talk.",
+            "fix": "Add one sentence that in the 45-minute talk Wang called Meta's earlier AI work a 'shit show' and Llama 4 a 'bad model' (outlet:p009)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The risks Wang named on the road to AI abundance are omitted, so the reader gets only the reassuring 'mitigable risks' line.",
+            "fix": "Mention that he said humanity could 'totally fuck ourselves' through bio-risk, societal collapse or a war with China (outlet:p010)."
           }
         ],
         "writer_boats": [
@@ -340325,8 +340324,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "14e2d74d7ed10278f3ee208251dec4b98798ec26ee364c59bc287b5b039885e8",
-        "scored_at": "2026-12-30T21:07:17.514684+00:00"
+        "prose_sha256": "e8baaab59babb43d4ee4a0897143964418a09eb9ea7a76aa2a1437d4ec486ae5",
+        "scored_at": "2026-12-30T23:12:13.181260+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -340600,6 +340599,403 @@
         "availability": "unknown",
         "is_leak": true
       }
+    },
+    {
+      "id": "f151b8afc8377a681c80",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The main story concerns threats to Germany’s electrical grid; AI is mentioned as one factor in broader cybersecurity risks.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.semafor.com/article/12/30/2026/german-grid-faces-threats-every-day",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5711fcf861006a482ed0"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "17813373ac93de62f7e1",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/30/2026/spacex-accused-training-ai-model-on-anthropics-claude",
+      "key_points": [
+        "Semafor dẫn tin từ The New York Times rằng Anthropic đã đình chỉ quyền truy cập các mô hình của hãng tại SpaceX vào tháng trước.",
+        "Theo bản tin được dẫn lại, Anthropic làm vậy sau khi xác định các kỹ sư của Elon Musk dùng Claude để huấn luyện AI của mình theo cách gọi là distillation (dùng một mô hình để huấn luyện mô hình khác).",
+        "Musk phản bác thông tin này và nói chính ông đã cắt quyền truy cập của Anthropic.",
+        "Theo Musk, các công ty đã giải quyết bất đồng và quyền truy cập đã được khôi phục."
+      ],
+      "same_event_coverage_ids": [
+        "ed51377424a8e87c098f"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic and SpaceX dispute over Claude access",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Elon Musk",
+          "Mustafa Suleyman"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Theo tin được Semafor dẫn lại, Anthropic đình chỉ quyền dùng Claude tại SpaceX; Musk phản bác",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/30/2026/spacex-accused-training-ai-model-on-anthropics-claude"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.65,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told that Anthropic is SpaceX's biggest customer, and that fact frames Musk's claim that he cut off Anthropic.",
+            "fix": "Add that Musk called Anthropic SpaceX's biggest customer (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The context that Musk is frustrated about SpaceX lagging in AI is missing.",
+            "fix": "Add that Musk reportedly renamed an internal chat 'Sell compute because we can't compete' (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8ea8fd5a372c7a519db0e67f82be7544ca44040f1daf35f25cddca7bbe7bb475",
+        "scored_at": "2026-12-30T23:06:30.873660+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "bdab50ca3a24c55e0ea5",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "edce1eb95d211a5ff730"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Yann LeCun’s view of AI intelligence",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Yann LeCun"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "9c0396797ea1a6d8b9df",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://sff-index.com/en/news/houmo-m50-lq50-local-ai-accelerator",
+      "key_points": [
+        "LQ50 của Houmo là bộ tăng tốc AI kích thước 80 × 22 mm, có 24 GB bộ nhớ; bộ tăng tốc hoàn chỉnh được quảng cáo dùng 13 W. Chip MOMAGIC M50 bên trong đã được giới thiệu ngày 25/7/2025; theo bài viết, chip này ngày càng được dùng trong máy tính AI thương mại suốt năm 2026.",
+        "Theo bài viết, việc chuyển dữ liệu giữa bộ nhớ và bộ xử lý là trở ngại lớn khi chạy mô hình ngôn ngữ ngay trên thiết bị. Houmo tích hợp một số phép tính vào mạch nhớ SRAM nhằm giảm việc chuyển dữ liệu và cải thiện hiệu quả điện năng; mô hình lớn vẫn cần bộ nhớ LPDDR5 hoặc LPDDR5X bên ngoài.",
+        "Firefly niêm yết riêng bộ tăng tốc 24 GB ở mức 1.199–1.299 USD.",
+        "SFF Index nhận định M50 cho thấy AI chạy tại chỗ có thể dùng dạng phần cứng khác card đồ họa truyền thống, nhưng chưa chứng minh thay được card NVIDIA đầu bảng. Với mức giá Firefly niêm yết, bài viết cho rằng Houmo còn cần chứng minh hiệu quả chạy mô hình và khả năng hỗ trợ phần mềm để thuyết phục người mua."
+      ],
+      "same_event_coverage_ids": [
+        "73bcbb82c4d077e4844c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Houmo AI’s compact local AI accelerator",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "LQ50 của Houmo có 24 GB bộ nhớ, công suất quảng cáo 13 W nhưng chưa thay được card NVIDIA đầu bảng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://sff-index.com/en/news/houmo-m50-lq50-local-ai-accelerator"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.55,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 6,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told why 24 GB does not make it an RTX 4090: the 4090 has about 6.6× the bandwidth, and the 5090 nearly 12× (outlet:p016).",
+            "fix": "Add the bandwidth comparison next to the 24 GB claim."
+          },
+          {
+            "question": "why",
+            "problem": "It is not stated that memory bandwidth remains a significant limit even with compute-in-memory.",
+            "fix": "Add that bandwidth is still a major constraint (outlet:p012)."
+          },
+          {
+            "question": "notable",
+            "problem": "The M50's real-world use is missing: Great Wall's N90 Pro, the Lenovo AI Host P7 with 80 GB, and Tiiny's long-context slowdown to almost nine minutes for the first token.",
+            "fix": "Add one sentence on the P7 or the Tiiny benchmark (outlet:p022-p028, p051)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "ac29c90d8149eb6e1f49ac50b5ed78b52e6875002f2aa5a934d3e87457da83a2",
+        "scored_at": "2026-12-30T23:06:30.873740+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "bec81f185ab20152752c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "key_points": [
+        "Truyện Damaged in Transit của Kailum Graves không còn được ghi là tác phẩm thắng giải Jennifer Burbidge trị giá $500 trên website giải vào thứ Ba, giữa lúc ông bị cáo buộc dùng AI viết tác phẩm.",
+        "Theo Grove, kết luận của ban tổ chức dựa trên chứng cứ nặc danh, cuộc điều tra riêng và số tác phẩm Graves công bố trong năm 2026 dù trước đó ông chưa có lịch sử xuất bản. Theo CV trực tuyến của Graves, ông chưa công bố tác phẩm văn học nào trước năm 2026; trong năm qua, ông giành ít nhất tám giải và lọt danh sách rút gọn của sáu giải khác.",
+        "Với The Magpies Have Unionised, truyện thắng giải Furphy trị giá $15.000, công cụ nhận diện AI Pangram đánh giá tác phẩm có khả năng hoàn toàn do AI tạo; ban giải nói đang tự kiểm tra cáo buộc. Tạp chí Jacaranda rút hai tác phẩm của Graves sau khi điều tra cáo buộc dùng AI; nhà xuất bản nói ông từ chối cung cấp bản thảo và lịch sử chỉnh sửa để họ xác minh.",
+        "Nhà văn kiêm biên tập viên Zowie Douglas-Kinghorn lo người viết phải cạnh tranh với tác phẩm do AI tạo trong các giải dựa vào tài trợ ngày càng khan hiếm, tiền độc giả và phí dự thi; Graves vẫn phủ nhận dùng AI viết tác phẩm và nói Grammarly có thể ảnh hưởng kết quả nhận diện."
+      ],
+      "same_event_coverage_ids": [
+        "13c8b5844f979fe0331e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-use allegations against writer Kailum Graves",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Kailum Graves",
+          "Jane Austen"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Truyện của Kailum Graves không còn được ghi thắng giải Jennifer Burbidge giữa nghi vấn dùng AI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.15,
+        "answers": {
+          "what": 7,
+          "why": 7,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The paragraph says Grove's organisers reached a conclusion but never says what it was, so the reader cannot tell whether the prize found against Graves.",
+            "fix": "State that Willy Lit Fest concluded the allegations were most likely true, and that Grove said she was 'pretty convinced by the range of evidence' (outlet:p011-p012)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline frames the story as one $500 prize delisting, though the main story is an accusation covering a whole run of prizes.",
+            "fix": "Lead with Graves being accused of winning at least eight literary prizes, including the $15,000 Furphy, with AI-generated work (outlet:p001, p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "The total value at stake and the international reach are missing.",
+            "fix": "Add the conservative estimate of at least A$18,000 in prizes and payments (outlet:p003), and the Jane Austen Literacy Foundation win that Pangram also flagged as 100% AI (outlet:p034)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Graves's offer to return the Burbidge prize money, while denying AI use, is omitted.",
+            "fix": "Add that Graves denied his writing was AI-generated and offered to return the prize money to Willy Lit Fest (outlet:p013)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "60006226edd19704bf97da69d5eb6dc72347e111a817c54791bf800e7cead755",
+        "scored_at": "2026-12-30T23:08:59.660200+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "01f2028524724043f976",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+      "key_points": [
+        "Google cho biết hacker đã lấy mã phần mềm của hai mô hình AI mới phát hành, Gemini 4 Hydrogen và Gemini 4 Carbon, từ môi trường thử nghiệm trên đám mây.",
+        "Theo Google, kẻ xâm nhập khai thác lỗ hổng liên quan thông tin đăng nhập của một nhân viên để vào môi trường này và lấy mã trong thứ Năm và thứ Sáu. Google chưa nêu phạm vi mã bị lấy.",
+        "The Verge dẫn Financial Times đưa tin FBI đang điều tra vụ tấn công và Google đang làm việc với cơ quan này, theo một người am hiểu sự việc.",
+        "Các chuyên gia được SCMP dẫn lời coi đây là vụ đánh cắp công nghệ AI đầu tiên được công bố ở một hãng lớn tại Thung lũng Silicon."
+      ],
+      "same_event_coverage_ids": [
+        "10291fdd7a31758e9f8b",
+        "752064001afefde46661",
+        "8e9468b94a503b7d5252",
+        "d7136920d51ecc7c8a9c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Theft of Google Gemini model code",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Google nói hacker lấy mã hai mô hình Gemini; FBI được đưa tin đang điều tra vụ tấn công",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach"
+        },
+        {
+          "id": "coverage2",
+          "role": "coverage",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The market reaction is missing.",
+            "fix": "Add that Alphabet shares fell nearly 2%, more than the S&P 500 and Nasdaq, before paring losses by early afternoon (outlet:p005)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2fff496c806b829a97ab274232a325eb42474e98452a86462ef3b832dafe6feb",
+        "scored_at": "2026-12-30T23:08:59.660236+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
