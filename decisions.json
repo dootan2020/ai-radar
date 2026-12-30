@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T01:14:51.467980+00:00",
-  "input_generated_at": "2026-12-30T00:49:02Z",
+  "generated_at": "2026-12-30T03:37:28.157204+00:00",
+  "input_generated_at": "2026-12-30T03:07:21Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -335139,10 +335139,10 @@
       "use_original_title": true,
       "source_url": "https://en.yna.co.kr/view/AEN20261229009000320",
       "key_points": [
-        "Chính quyền Seoul cho biết hệ thống hỗ trợ cứu hộ bằng AI với ba drone sẽ hoạt động tại cầu Banpo từ tháng 2. Trong buổi diễn tập tuần trước, drone tìm một hình nộm rơi xuống sông Hàn, thả phao gần đó và xuồng cứu hộ đưa hình nộm lên bờ trong khoảng năm phút.",
-        "Theo Yonhap, việc xác định vị trí người rơi từ các cây cầu xuống sông từ lâu gặp khó khăn, nhất là trong bóng tối, khi các vụ cố gắng tự tử xảy ra thường xuyên nhất. Hệ thống dùng AI nhận biết tiếng vật rơi xuống nước và ảnh nhiệt để tìm vị trí; theo hội đồng thành phố, 5.341 vụ cố gắng tự tử được ghi nhận tại 20 cầu bắc qua sông Hàn trong giai đoạn 2022–2024.",
-        "Một quan chức Seoul cho biết trong thử nghiệm sơ bộ, drone thả phao cứu hộ vào phạm vi 1,5 mét quanh mục tiêu ở chín trên mười lần thử. Quan chức này nói mục tiêu tiếp theo là thu hẹp khoảng cách đó xuống phạm vi một mét.",
-        "Một quan chức Bộ Khoa học Hàn Quốc nhận định công nghệ có thể áp dụng cho các cầu khác nếu hệ thống tăng được độ chính xác tại Banpo."
+        "Chính quyền Seoul cho biết từ tháng 2 sẽ vận hành hệ thống cứu hộ dùng ba drone tại cầu Banpo ở phía nam thành phố, sau một buổi diễn tập trên sông Hàn. Trong buổi diễn tập kéo dài khoảng năm phút, drone tìm được hình nộm rơi xuống sông rồi thả phao; xuồng cứu hộ sau đó đưa hình nộm lên.",
+        "Theo Yonhap, việc xác định vị trí người rơi xuống sông lâu nay khó khăn, nhất là ban đêm, thời điểm xảy ra nhiều vụ tự tử. Dự án Pungdeong dùng AI nhận biết tiếng vật rơi xuống mặt nước và ảnh nhiệt để tìm vị trí người rơi.",
+        "Một quan chức Seoul cho biết trong thử nghiệm sơ bộ, drone thả phao trong bán kính 1,5 mét quanh mục tiêu ở chín trên mười lần. AI nhận biết âm thanh được huấn luyện bằng khoảng 1.500 đoạn ghi tiếng vật rơi từ cầu Gwangjin.",
+        "Bộ Khoa học Hàn Quốc nói hệ thống vẫn cần tăng độ chính xác nhận biết âm thanh và rút thời gian điều drone, hiện khoảng hai phút. Một quan chức bộ cảnh báo nguy cơ báo động nhầm tại cầu Banpo rất cao do tiếng ồn từ người đi bộ và xe cộ."
       ],
       "same_event_coverage_ids": [
         "7b1aa47b41b17f3b8f8c"
@@ -335156,7 +335156,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Seoul dự kiến dùng ba drone cứu người tại cầu Banpo từ tháng 2, sau thử nghiệm thả phao gần mục tiêu",
+      "editorial_headline_vi": "Seoul sẽ dùng ba drone hỗ trợ cứu người tại cầu Banpo từ tháng 2, sau buổi diễn tập trên sông Hàn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -335169,45 +335169,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.55,
+        "value": 8.2,
         "answers": {
           "what": 9,
-          "why": 9,
-          "notable": 9,
-          "meaning": 6
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "xuồng cứu hộ đưa hình nộm lên bờ",
-            "explanation": "The source says the boat with rescue workers pulled the dummy out of the water (outlet:p003). It does not say the dummy was brought to shore."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn that the system still has technical hurdles: sound-detection accuracy, a high false-alarm rate at Banpo from pedestrian and traffic noise, and a dispatch time of about two minutes.",
-            "fix": "Add the science ministry's stated limits (outlet:p017, p018)."
+            "problem": "The reader does not learn what comes next beyond the February start: the plan to refine the system by 2029 and then expand it to other bridges.",
+            "fix": "Add that Seoul aims to enrich the data and improve the rescue process by 2029 before expanding to other bridges, and that the ministry says success at noisy Banpo would make that easy (outlet:p019, outlet:p020)."
           },
           {
-            "question": "meaning",
-            "problem": "The timeline is missing. The city will refine the system until 2029 before expanding it to other bridges.",
-            "fix": "State that Seoul plans to enrich the data and improve the process by 2029 before expanding (outlet:p020)."
-          },
-          {
-            "question": "what",
-            "problem": "The boat 'brought the dummy to shore', but the source says it pulled the dummy out of the water.",
-            "fix": "Say the rescue boat pulled the dummy out of the water (outlet:p003)."
-          },
-          {
-            "question": "what",
-            "problem": "The first paragraph does not say the system is meant for people attempting suicide from the bridges, so the purpose only becomes clear later.",
-            "fix": "State in the lead that the system aims to rescue people attempting suicide from Han River bridges (outlet:p004)."
+            "question": "why",
+            "problem": "The scale of the problem the system addresses is missing.",
+            "fix": "Add that 5,341 suicide attempts were reported at 20 Han River bridges from 2022 to 2024, and that 97.2% of those people survived thanks to rescue efforts (outlet:p006, outlet:p007)."
           },
           {
             "question": "notable",
-            "problem": "The context that 97.2% of attempters survive thanks to rescue efforts is left out. It shows that speed of locating the person is the key problem.",
-            "fix": "Add the 97.2% survival figure (outlet:p007)."
+            "problem": "The accuracy goal is missing, so the reader cannot tell the 1.5-meter result is a step toward a tighter target.",
+            "fix": "Add the stated goal of narrowing the drop to a 1-meter radius (outlet:p015)."
           }
         ],
         "writer_boats": [
@@ -335215,8 +335199,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "5208ebb2dacf24609df80fd3fe8a5f981175a3d6d345bfda42d2a76db114f4fa",
-        "scored_at": "2026-12-30T01:12:38.748246+00:00"
+        "prose_sha256": "309ed3ba7256bb6f490d62e88c53d9aba550c7f55395df77cd5555f144f0016c",
+        "scored_at": "2026-12-30T03:35:42.881658+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -335543,10 +335527,10 @@
       "use_original_title": false,
       "source_url": "https://en.yna.co.kr/view/AEN20261230002200315",
       "key_points": [
-        "Đồn cảnh sát Seodaemun ở Seoul cho biết đã xin lệnh bắt một nam thanh niên 20 tuổi bị nghi dùng AI tạo sinh gian lận trong kỳ thi tuyển chuyển trường của Đại học Yonsei ngày 19 tháng 12. Người này bị cáo buộc cản trở hoạt động bằng thủ đoạn gian dối.",
+        "Đồn cảnh sát Seodaemun ở Seoul cho biết đã xin lệnh bắt vào thứ Năm tuần trước đối với một nam thanh niên 20 tuổi bị nghi dùng AI tạo sinh gian lận kỳ thi tuyển sinh chuyển tiếp của Đại học Yonsei ngày 19 tháng 12. Người này đối mặt cáo buộc cản trở hoạt động bằng thủ đoạn gian dối.",
         "Cảnh sát viện dẫn mức độ nghiêm trọng của vụ việc và nguy cơ nghi phạm tiêu hủy chứng cứ khi xin lệnh bắt.",
-        "Một cuộc điều tra riêng đang xem xét nghi vấn một phụ nữ ngoài 20 tuổi giấu điện thoại và camera siêu nhỏ khi tìm cách dự kỳ thi Yonsei cùng ngày.",
-        "Yonhap nhận định các vụ gian lận có hỗ trợ của AI gần đây đã gây xáo trộn trong giới giáo dục và những lĩnh vực khác."
+        "Các vụ gian lận thi cử khác cũng đang được chú ý: theo Yonhap, người đạt điểm cao nhất kỳ thi kế toán thuế toàn quốc năm nay đã thừa nhận dùng camera siêu nhỏ để gian lận vào tháng trước.",
+        "Theo Yonhap, yêu cầu bắt giữ diễn ra giữa đợt truy quét gian lận bằng AI đang tiếp diễn; tờ báo nhận xét vấn đề này gần đây gây xáo trộn trong giáo dục và các lĩnh vực khác."
       ],
       "same_event_coverage_ids": [
         "d031ab6de4c31b66f353"
@@ -335560,7 +335544,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Cảnh sát Seoul xin lệnh bắt người bị nghi dùng AI gian lận kỳ thi chuyển trường ở Yonsei",
+      "editorial_headline_vi": "Cảnh sát Seoul xin lệnh bắt người bị nghi dùng AI gian lận thi vào Yonsei giữa đợt truy quét",
       "summary_sources": [
         {
           "id": "outlet",
@@ -335573,29 +335557,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.3,
+        "value": 9.25,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
-          "notable": 7,
-          "meaning": 7
+          "notable": 8,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The reader is not told the warrant is part of an ongoing crackdown on AI-assisted cheating.",
-            "fix": "Add that the warrant request comes amid an ongoing crackdown on AI-assisted cheating (outlet:p001)."
-          },
-          {
             "question": "notable",
-            "problem": "The examples showing how widespread the problem is are missing.",
-            "fix": "Mention that this year's top scorer on the tax accountant exam confessed to cheating with a miniature camera, and that a perfect scorer on a law school entrance exam suspected of AI cheating allegedly killed himself (outlet:p006)."
+            "problem": "The reader does not learn that a second suspect from the same Yonsei exam day is under investigation, which shows the case is not isolated.",
+            "fix": "Add that police are separately investigating a woman in her 20s suspected of trying to sit a Yonsei exam on Dec. 19 with a hidden cellphone and miniature camera (outlet:p004)."
           },
           {
-            "question": "what",
-            "problem": "The date of the warrant request is missing.",
-            "fix": "Say the warrant was requested last Thursday (outlet:p002)."
+            "question": "meaning",
+            "problem": "The only other example given involves a camera, not AI, so the AI-cheating context is thinner than in the source.",
+            "fix": "Mention the law school entrance exam perfect scorer suspected of AI-assisted cheating who allegedly killed himself at a Seoul motel last month (outlet:p006)."
           }
         ],
         "writer_boats": [
@@ -335603,8 +335582,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b9787d003d1c42b818fda635213ee243c2dffd2c6202f3935d3d04b44d65b9e5",
-        "scored_at": "2026-12-30T01:05:58.053585+00:00"
+        "prose_sha256": "ba541df8917d6ad0a42f4faf3314de54a8c10a4e0dc1c72f4ac0742307a73b76",
+        "scored_at": "2026-12-30T03:35:42.881604+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -335821,10 +335800,10 @@
       "use_original_title": false,
       "source_url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
       "key_points": [
-        "Một người dùng GitHub ẩn danh có sử dụng AI đã đăng bản chứng minh được tuyên bố là bao quát một phần chưa từng có của chương trình Langlands; kết quả này chưa được xác nhận hoàn tất. Chương trình này gồm nhiều phỏng đoán toán học do Robert Langlands nêu ra từ thập niên 1960.",
-        "Chương trình Langlands mô tả mối liên hệ được phỏng đoán giữa lý thuyết số và các đối tượng toán học có tính lặp lại, chẳng hạn như sóng.",
-        "Bản chứng minh tuyên bố thiết lập mối liên hệ ấy cho mọi “nhóm tuyến tính tổng quát”, một tập hợp rất lớn các trường hợp thuộc phỏng đoán.",
-        "Nhà toán học Hector Pasten nhận định mối liên hệ được bản chứng minh tuyên bố thiết lập có thể giúp diễn giải nhiều đối tượng của lý thuyết số qua lĩnh vực còn lại."
+        "Một người dùng GitHub ẩn danh có sử dụng AI đã đăng bản chứng minh được tuyên bố bao quát một phần chưa từng có của chương trình Langlands, cụ thể là trường hợp mọi nhóm tuyến tính tổng quát.",
+        "Chương trình Langlands phỏng đoán mối liên hệ sâu rộng giữa lý thuyết số và các dạng tự đẳng cấu (những đối tượng toán học có tính lặp lại, như sóng). Bản chứng minh mới tuyên bố thiết lập mối liên hệ ấy cho mọi nhóm tuyến tính tổng quát, một tập hợp rất lớn trong số các trường hợp được phỏng đoán.",
+        "Bài viết cho biết mọi chứng minh có quy mô tương đương trước đó đều đến từ mô hình nội bộ của OpenAI hoặc Anthropic, còn việc nhà toán học Levent Alpöge của Anthropic đứng sau bài đăng hiện chỉ là suy đoán lan truyền trên mạng xã hội.",
+        "Nhà toán học Hector Pasten nhận định mối liên hệ mà bản chứng minh tuyên bố thiết lập có thể giúp diễn giải nhiều đối tượng của lý thuyết số qua các dạng tự đẳng cấu, điều ông xem là một công cụ quý giá."
       ],
       "same_event_coverage_ids": [
         "3803387d97c017a47108"
@@ -335840,7 +335819,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Người dùng GitHub ẩn danh đăng bản chứng minh một phần lớn chương trình Langlands bằng AI, còn chờ thẩm định",
+      "editorial_headline_vi": "Người dùng GitHub ẩn danh dùng AI đăng bản chứng minh một phần Langlands; cuộc kiểm tra còn tiếp diễn",
       "summary_sources": [
         {
           "id": "outlet",
@@ -335853,39 +335832,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.45,
+        "value": 7.85,
         "answers": {
-          "what": 8,
+          "what": 9,
           "why": 10,
-          "notable": 3,
-          "meaning": 5
+          "notable": 6,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader never learns how the proof is being checked or what the check has found.",
-            "fix": "Add that MIT mathematician Andrew Sutherland's independent AI-assisted audit of the nearly 100 GB, 18-million-line drop had found no errors so far, and that it is still ongoing (outlet:p012)."
+            "question": "meaning",
+            "problem": "The headline mentions an ongoing check, but the body never explains it, so the reader cannot tell how far the claim has been verified.",
+            "fix": "Add that MIT mathematician Andrew Sutherland's independent AI-assisted audit of the nearly 100 GB, 18-million-line drop had found no errors as of the morning, but the assessment is ongoing (outlet:p012)."
           },
           {
             "question": "notable",
-            "problem": "Nothing tells the reader how big the result is.",
-            "fix": "Mention that resolving just one thread of these connections let Andrew Wiles prove Fermat's Last Theorem in 1995 (outlet:p006)."
+            "problem": "The reader gets no sense of scale for 'all general linear groups'.",
+            "fix": "Add that by resolving just one tiny thread of these connections, Andrew Wiles proved Fermat's last theorem in 1995 (outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The OpenAI/Anthropic sentence drops the source's inference, so its relevance is unclear.",
+            "fix": "State that this makes it likely the anonymous poster has access to such models at one of the two companies (outlet:p008). Optionally add that the speculation about Alpöge rests on the README's fragmented style and that he proved the Riemann hypothesis in November (outlet:p009)."
           },
           {
             "question": "meaning",
-            "problem": "Pasten's assessment is softened, and his point that this came far sooner than expected is missing.",
-            "fix": "Say it 'already allows' interpreting many number-theory objects in the automorphic world and is 'an invaluable tool that previously we could only dream of'. Add that people saw this as far in the future (outlet:p007, outlet:p013). Give his affiliation (outlet:p007)."
-          },
-          {
-            "question": "notable",
-            "problem": "The speculation about who is behind the proof is missing.",
-            "fix": "Note that comparable proofs have come only from OpenAI or Anthropic internal models, and that social media widely speculates Anthropic's Levent Alpöge is the poster (outlet:p008, outlet:p009)."
-          },
-          {
-            "question": "what",
-            "problem": "The second field is never named.",
-            "fix": "Name it as the theory of automorphic forms, and mention the program's 'grand unified theory of mathematics' nickname (outlet:p001, outlet:p003)."
+            "problem": "Pasten's point that this was expected to be far in the future is missing, and his assessment is softened.",
+            "fix": "Add Pasten's quote that people saw this as 'really far in the future' (outlet:p013), and keep that the tool is one 'previously we could only dream of' (outlet:p007). Optionally give his affiliation at the Pontifical Catholic University of Chile."
           }
         ],
         "writer_boats": [
@@ -335893,12 +335867,480 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "7bfe0dcb0488a3711e8c4072fec069d707598647c602fb0df59b8ef2e2bc0bf1",
-        "scored_at": "2026-12-30T01:05:58.053692+00:00"
+        "prose_sha256": "9a08e126ced17a0aee194c10ed40c854f3b4fca0e46d17a2dd1e6b00e36b3b0f",
+        "scored_at": "2026-12-30T03:37:28.107688+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "52bfdc706a706402985b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The available title and teaser describe a humanities plan; AI appears as context rather than the plan's main subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261230003400315",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "579a2ba78cc01b221037"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "d2a920607ff603834b3e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/30/openais-skydive-has-a-chinese-challenger-is-talking-the-new-clicking/",
+      "key_points": [
+        "CyboPal giới thiệu PauliBot, một trợ lý máy tính đang thử nghiệm, hai ngày sau khi OpenAI công bố Skydive. Skydive cho phép điều khiển máy tính bằng giọng nói hoặc văn bản theo thời gian thực; PauliBot hiện có bản thử nghiệm riêng trên Mac dành cho người được mời.",
+        "Người sáng lập CyboPal, Peng Tianfang, nói ngành thay đổi nhanh đến mức chờ thêm một tháng có thể đã quá muộn.",
+        "Skydive truyền hình ảnh màn hình trực tiếp tới mô hình, còn PauliBot đọc chữ, nút bấm và các thành phần giao diện; theo TechNode, PauliBot chỉ chụp màn hình khi cần để giảm chi phí. CyboPal còn kỳ vọng ghép PauliBot với CyboPal ONE, robot để bàn có màn hình chuyển động.",
+        "Peng cho rằng khả năng thu hút người dùng cuối cùng phụ thuộc vào chi phí, độ trễ và tỷ lệ hoàn tất tác vụ. Kỳ vọng tạo khác biệt bằng phần cứng của CyboPal vẫn gắn với một PauliBot mới ở giai đoạn thử nghiệm riêng trên Mac."
+      ],
+      "same_event_coverage_ids": [
+        "46c2ebe60519259cab32"
+      ],
+      "split_coverage_ids": [],
+      "subject": "CyboPal PauliBot",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Peng Tianfang",
+          "Louis Grenard"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "CyboPal giới thiệu PauliBot hai ngày sau Skydive, thử nghiệm trên Mac với cách đọc giao diện để giảm chi phí",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/30/openais-skydive-has-a-chinese-challenger-is-talking-the-new-clicking/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.6,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns Peng's central view that there is little lasting technological moat. The story's framing question depends on it.",
+            "fix": "Add that Peng says software can be reverse-engineered and any model advantage lasts three to six months at most (p003-p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The closing line makes PauliBot look confined to Mac, but the source describes planned expansion.",
+            "fix": "Mention that Windows support could come soon and that Linux and Android are in internal testing (p016). Add that the CyboPal ONE integration could roll out in Q1 or early Q2 2027 (p024)."
+          },
+          {
+            "question": "notable",
+            "problem": "The open-sourcing of PauliBot's macOS client and protocols is left out. The source presents it as how a latecomer shows its technical capability.",
+            "fix": "Add the open-sourcing and Peng's reason for it (p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "444027c9480d009f9eab55d8aa08f7ea01834ea8c52233f1f32cc430fdebd972",
+        "scored_at": "2026-12-30T03:25:50.433909+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ff4476206bc50de60f5c",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "key_points": [
+        "Theo tác giả bài viết, tổng người nghe hằng tháng trên Spotify của 19 nghệ sĩ AI lớn nhất trong danh mục theo dõi giảm 68%, từ 17,3 triệu vào tháng 6 xuống 5,5 triệu vào tháng 12/2026. Tổng số này không tính mikeeysmind, tài khoản có phần lớn người nghe từ một bản cover bằng AI.",
+        "Tác giả ghi số liệu ngày 29/6 và 30/12; chỉ số người nghe hằng tháng của Spotify tính những người đã phát nhạc của nghệ sĩ trong 28 ngày gần nhất. Bài viết nói số liệu không chỉ ra nguyên nhân từng nghệ sĩ giảm người nghe; cùng thời kỳ, Spotify loại hơn 50 triệu bài nhạc rác khỏi đề xuất, Deezer thêm bộ lọc nhạc hoàn toàn do AI tạo và Tidal cấm loại nhạc này.",
+        "Ca khúc của MEOMURU là bài đầu tiên có AI hỗ trợ đứng đầu Melon Top 100 ngày 13/11, với lời do người viết và giọng hát tạo bằng Suno.",
+        "Theo tác giả, bản cover bài hát quen thuộc và vài nghệ sĩ từng có thành tích bảng xếp hạng giữ người nghe tốt hơn, còn các nghệ sĩ AI ẩn danh từng xuất hiện nhiều trên playlist được nghe ít hơn. Trong bức tranh các nghệ sĩ AI vẫn có bài vào bảng xếp hạng nhưng nhóm được theo dõi giảm người nghe, Enlly Blue là trường hợp duy nhất trong danh sách tăng, từ 197.000 lên 256.000 người nghe hằng tháng."
+      ],
+      "same_event_coverage_ids": [
+        "363bab0bf2733ebdfefe"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Spotify audiences for AI music acts",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "19 nghệ sĩ AI thuộc nhóm lớn nhất trang theo dõi giảm 68% người nghe Spotify trong sáu tháng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.45,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns about the source's key contrast case: the one AI cover (mikeeysmind's 'Papaoutai (Afro Soul)') still has 12.7M listeners and fell only 20%. Without it, the later claim that a cover held up better has no evidence behind it.",
+            "fix": "Add that mikeeysmind's AI cover of Stromae's 'Papaoutai' went from 16M to 12.7M listeners (-20%), far milder than the rest of the list (p031, p036)."
+          },
+          {
+            "question": "notable",
+            "problem": "The size of the individual collapses is missing.",
+            "fix": "Mention the steepest falls: V A E L O R A -87%, Red Village -81%, The Naughty Jukebox -80%. Add that several acts with over a million listeners in June now have 200,000–300,000 (p029)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The 'chart success' half of the conclusion rests only on MEOMURU. The US gospel chart evidence is omitted.",
+            "fix": "Add that Billboard's 2026 year-end Hot Gospel Songs chart includes seven songs by four AI acts, including Xania Monet (p043, p079)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'bản cover bài hát quen thuộc' drops that it is an AI cover, so the reader may not see that it is itself an AI act.",
+            "fix": "Say 'bản cover bằng AI của một bài hát nổi tiếng' (an AI cover of a famous song) (p079)."
+          },
+          {
+            "question": "notable",
+            "problem": "The MEOMURU paragraph does not say that Melon is Korea's biggest chart or name the song, which weakens the significance.",
+            "fix": "Name the song 'The Adult I Dreamed Of', and say MEOMURU is a project of the producer duo Glorywave and that Melon is South Korea's biggest chart (p038, p079)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3c3bf948988acbf8a0624db519413cf7321e818001c1d993d039545bbc6a9ccb",
+        "scored_at": "2026-12-30T03:30:49.474014+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "14e14a91cbe8c58da0cb",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/huawei-openpangu-five-ascend-engineering-technical-reports-open-source",
+      "key_points": [
+        "Nhóm openPangu của Huawei công bố năm báo cáo kỹ thuật từ công việc vận hành trên chip Ascend, gồm huấn luyện, suy luận, học tăng cường, nền tảng chạy thử biệt lập và các phép xử lý cốt lõi, theo Pandaily dẫn Xinzhiyuan. Mã liên quan đang được phát hành dần qua cộng đồng openPangu.",
+        "Trong huấn luyện mô hình đa phương thức, thiết kế LEGO xếp lịch cho bộ xử lý ảnh, âm thanh và mô hình ngôn ngữ chạy với các kích thước lô dữ liệu khác nhau trên cùng chip. Ở học tăng cường, hệ thống ước lượng thời gian của các tác vụ tương tự rồi đưa tác vụ dài vào luồng xử lý nhanh trước.",
+        "Trong các kịch bản văn phòng và sáng tạo, thời gian chờ trung bình tới token đầu tiên (đơn vị đầu ra của mô hình) giảm từ 2.504 xuống 460 mili giây so với bản tối ưu của chính nhóm hồi tháng 6.",
+        "Pandaily mô tả các báo cáo là kinh nghiệm xử lý vấn đề khi nhóm chạy mô hình trên cụm hơn 10.000 chip và trong dịch vụ đang hoạt động, thay vì kết quả benchmark (bài đo hiệu năng chuẩn hóa) trong phòng thí nghiệm. Các mức cải thiện được nêu gắn với bài huấn luyện cụ thể và phép so sánh với bản tối ưu trước đó của chính nhóm."
+      ],
+      "same_event_coverage_ids": [
+        "508798b370a57a0fc74f"
+      ],
+      "split_coverage_ids": [
+        "e38eb7526d19107a7ac9"
+      ],
+      "subject": "Huawei openPangu Ascend engineering reports",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Huawei openPangu công bố năm báo cáo Ascend; độ trễ văn phòng giảm so với bản tối ưu tháng 6",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/huawei-openpangu-five-ascend-engineering-technical-reports-open-source"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.9,
+        "answers": {
+          "what": 10,
+          "why": 7,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The most striking result, the training efficiency gain, is missing. The closing line refers to 'bài huấn luyện cụ thể' but no training figure is given.",
+            "fix": "Add that in 512K long-sequence training of the 505B model, chips fell from about 14,000 to about 9,000, throughput rose about 120% and run time fell about 55% (p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reinforcement-learning and sandbox descriptions give no results.",
+            "fix": "Add the 53.1% rise in tokens per second on the same hardware (p006). Add the more-than-10x online sandboxes and the more-than-eightfold rise in chip utilization (p007)."
+          },
+          {
+            "question": "why",
+            "problem": "The production-practice framing is credited to Pandaily. The source gives it as the team's own description, Ascend's 'customer zero'.",
+            "fix": "Credit it to the team: it calls itself Ascend's 'customer zero', and the reports present the fixes as production practice (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The headline's 'độ trễ văn phòng' narrows the scope. The figure covers office and creative scenarios and measures the average wait for the first token.",
+            "fix": "Say 'thời gian chờ token đầu tiên trong kịch bản văn phòng và sáng tạo' (p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader isn't told where to find the reports.",
+            "fix": "Mention that they are collected on the openPangu community's AtomGit page (p010)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "5465e960024df5be773a20851fd6dc48b586cf1d32351bed9e66f71fa6f4332d",
+        "scored_at": "2026-12-30T03:25:50.434097+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "50aea2d23139b1bc9da2",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-features/30-people-shaping-indian-ai-in-2027",
+      "key_points": [
+        "Analytics India Magazine (AIM) chọn 30 người mà tạp chí dự đoán sẽ định hình AI Ấn Độ năm 2027, từ các nhà sáng lập, lãnh đạo doanh nghiệp dịch vụ công nghệ và tập đoàn công nghệ lớn đến giới làm chính sách. Danh sách dựa trên tin bài của AIM trong năm 2026 và không xếp thứ tự trong từng nhóm.",
+        "AIM giải thích rằng mỗi người được chọn đều từng được đưa tin trong năm 2026 và có một quyết định hoặc thời hạn sắp tới vào năm 2027.",
+        "Ở mảng xây mô hình, Pratyush Kumar của Sarvam AI ra mắt các mô hình 30B và 105B, đồng thời lập luận rằng Ấn Độ nên tự xây mô hình AI.",
+        "Theo dự đoán của AIM, quyết định của những người xây mô hình, kinh doanh dịch vụ, bán công nghệ và hoạch định chính sách sẽ cùng định hình AI Ấn Độ năm 2027. Tạp chí cũng nêu phép thử tại Wipro: lượng hợp đồng sụt giảm đang thách thức câu chuyện AI của hãng, dù Sandhya Arun nói công việc AI đã tạo thêm năng lực tương đương 20.000 nhân viên."
+      ],
+      "same_event_coverage_ids": [
+        "d72ca2d13f7b35032348"
+      ],
+      "split_coverage_ids": [],
+      "subject": "People shaping Indian AI in 2027",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Pratyush Kumar",
+          "Vivek Raghavan",
+          "Ritu Mehrotra",
+          "Utkarsh Saxena",
+          "Aarthi Subramanian",
+          "Irina Ghose"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "AIM chọn 30 người có thể định hình AI Ấn Độ năm 2027, từ Sarvam AI đến TCS",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/30-people-shaping-indian-ai-in-2027"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.15,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns how the list is made up, which is the source's lead.",
+            "fix": "State that the 30 include ten founders, six IT services leaders and nine women, and give one or two examples such as TCS's Aarthi Subramanian and Anthropic's Irina Ghose (p002-p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The headline names TCS, but the body says nothing about TCS.",
+            "fix": "Add that TCS COO Aarthi Subramanian is on the list as TCS's annualised AI revenue passed $3.1 billion (p056), or change the headline."
+          },
+          {
+            "question": "what",
+            "problem": "The list of groups leaves out the researchers and investors sections the list also contains.",
+            "fix": "Mention the researchers group, such as BharatGen's Ganesh Ramakrishnan and AI4Bharat's Mitesh Khapra (p043-p049), and the investors section (p104)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Kumar's point is thinner than the source: it loses 'not just consume' and where he made the argument.",
+            "fix": "Say Kumar launched the 30B and 105B models at the AI Impact Summit and argued at Cypher that India must build AI models, not just consume them (p015)."
+          },
+          {
+            "question": "notable",
+            "problem": "Sandhya Arun appears with no role, so the reader cannot see why her claim matters.",
+            "fix": "Identify her as Wipro's Chief Technology Officer (p067)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c35c20981d6ac2b60c1926850a5207fabd9daeeb103b0b09bf6face91db8710b",
+        "scored_at": "2026-12-30T03:25:50.434146+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7576effde48e39524747",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a brief personal demonstration and reaction, without a reported event or substantive analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2d383aad766f03e53419"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c990b185b83d553effeb",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The December card resurfaces a May blog post and shows no new reporting or update.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c1510711e23dd3583dcb"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "5b7c48bfa741c5bbbe83",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.46070",
+      "key_points": [
+        "The paper proposes TFM-Rank, combining adaptive query clustering, anchored compression and a shared ranking adapter.",
+        "It also introduces TFM-Rank Lite, a training-free variant that omits the adapter.",
+        "The authors evaluate the methods across eight search and recommendation benchmarks and seven context budgets."
+      ],
+      "same_event_coverage_ids": [
+        "da3ba3da44ed306ebef0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "TFM-Rank",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      }
     }
   ]
 }
