@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T07:15:45.474074+00:00",
-  "input_generated_at": "2026-12-30T06:46:54Z",
+  "generated_at": "2026-12-30T09:21:40.277432+00:00",
+  "input_generated_at": "2026-12-30T08:46:22Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -336820,9 +336820,9 @@
       "source_url": "https://technode.com/2026/12/30/deepseek-suffers-three-service-disruptions-in-a-single-day/",
       "key_points": [
         "DeepSeek gặp ba đợt gián đoạn riêng biệt hôm thứ Ba; chatbot trên web và dịch vụ API hoạt động chập chờn tổng cộng 103 phút.",
-        "Đợt đầu kéo dài 34 phút, đợt tiếp theo kéo dài 28 phút.",
-        "Đợt thứ ba ảnh hưởng dịch vụ chat và API cho DeepSeek V4 Pro cùng V4.1 Flash. TechNode cho biết tất cả dịch vụ bị ảnh hưởng đã được khôi phục.",
-        "Sự cố diễn ra trong lúc ba phiên bản V4.1 Flash chiếm 56,3% tổng lượng token được sử dụng trên nền tảng tập hợp mô hình OpenRouter trong tuần kết thúc ngày 27/12, theo TechNode."
+        "Các đợt bắt đầu lúc 3:25 chiều, 4:41 chiều và 7:54 tối theo giờ Bắc Kinh.",
+        "Đợt đầu kéo dài 34 phút, đợt thứ hai kéo dài 28 phút; đợt thứ ba ảnh hưởng dịch vụ chat và API của DeepSeek V4 Pro cùng V4.1 Flash. Tất cả dịch vụ bị ảnh hưởng đã khôi phục trước 8:35 tối.",
+        "TechNode đặt các sự cố trong bối cảnh nhu cầu dùng mô hình DeepSeek tiếp tục tăng: ba phiên bản V4.1 Flash chiếm 56,3% tổng lượng token tiêu thụ trên nền tảng tập hợp mô hình OpenRouter trong tuần kết thúc ngày 27/12."
       ],
       "same_event_coverage_ids": [
         "efa39378804f1f005467"
@@ -336836,7 +336836,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "DeepSeek gián đoạn dịch vụ ba lần trong một ngày, chatbot web và API bị ảnh hưởng tổng cộng 103 phút",
+      "editorial_headline_vi": "DeepSeek gián đoạn ba lần trong một ngày, chatbot web và API chập chờn tổng cộng 103 phút",
       "summary_sources": [
         {
           "id": "outlet",
@@ -336849,24 +336849,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.8,
+        "value": 9.85,
         "answers": {
           "what": 10,
           "why": 10,
-          "notable": 7,
-          "meaning": 8
+          "notable": 10,
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "No incident times are given, so the reader cannot place the outages or see when service came back.",
-            "fix": "Add the start times of 3:25 p.m., 4:41 p.m. and 7:54 p.m. Beijing time and the restoration by 8:35 p.m. (outlet:p002)."
-          },
-          {
             "question": "meaning",
-            "problem": "The source frames the outages against growing demand, and this is missing.",
-            "fix": "Say the disruptions come as demand for DeepSeek's models keeps growing (outlet:p003)."
+            "problem": "The 56.3% OpenRouter figure is given without its original source, so readers cannot tell it is a secondary report.",
+            "fix": "Add that the figure comes from iFanr, as cited in outlet:p003."
           }
         ],
         "writer_boats": [
@@ -336874,8 +336869,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "658a20de5ac63735426c11a03172e4397170b9908faba62a0ba89992e2c97134",
-        "scored_at": "2026-12-30T07:09:18.259008+00:00"
+        "prose_sha256": "2697bb685e014776b8ac73dc2b9335e66be237aec4136daa711a1bbd103b2d80",
+        "scored_at": "2026-12-30T09:21:40.221083+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -337401,6 +337396,962 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "084327d5c39105ad072b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report",
+      "key_points": [
+        "Oracle được cho là đã thu xếp vay tới 15,7 tỷ USD từ Broadcom để mua chip AI Jalapeño do OpenAI thiết kế, rồi có thể cho OpenAI thuê lại. Theo The Information, tổng giá trị mua chip theo phương án này có thể vượt khoản vay.",
+        "Theo Analytics India Magazine, phương án tài trợ xuất hiện khi Oracle mở rộng hạ tầng phục vụ nhu cầu điện toán ngày càng tăng của OpenAI. The Wall Street Journal trước đó đưa tin OpenAI đã đồng ý mua khoảng 300 tỷ USD năng lực điện toán từ Oracle trong khoảng năm năm.",
+        "Oracle và Broadcom công bố các điều khoản vay tương ứng trong hồ sơ riêng nhưng không nêu tên bên kia hoặc thiết bị được mua. Oracle cho biết có thể rút vốn đến ngày 29/3/2029 với lãi suất cố định 5,5% mỗi năm; mỗi lần rút được trả góp hằng quý trong năm năm, và đến 30/11 hãng chưa có dư nợ theo thỏa thuận.",
+        "Theo The Information, GPU NVIDIA đến nay chiếm phần lớn chip trong các trung tâm dữ liệu của Oracle, còn Jalapeño là chip AI đầu tiên OpenAI tự thiết kế, dành cho suy luận AI (quá trình mô hình đã huấn luyện tạo câu trả lời). Analytics India Magazine nhận xét việc mở rộng hạ tầng làm tăng cam kết tài chính của Oracle: hãng công bố thêm 263 tỷ USD cam kết thuê tính đến 30/11, gần như toàn bộ liên quan đến trung tâm dữ liệu."
+      ],
+      "same_event_coverage_ids": [
+        "33c5af603c4c43238564"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Khoản vay dự kiến của Oracle để mua chip AI Jalapeño",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Oracle được cho là thu xếp vay tới 15,7 tỷ USD từ Broadcom để mua chip Jalapeño của OpenAI",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.1,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn how capable the chip is said to be, which is why it matters.",
+            "fix": "Add that Yole Group analyst Adrien Sanchez told CNBC that Jalapeño could match or beat NVIDIA Blackwell-class GPUs in inference efficiency (p012)."
+          },
+          {
+            "question": "notable",
+            "problem": "The last paragraph opens with 'Theo The Information', so the Jalapeño description also reads as The Information's reporting. In the source it comes from the outlet's own background (p011).",
+            "fix": "Split the sentence so that only the NVIDIA share is credited to The Information (p015)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The broader Jalapeño rollout is missing.",
+            "fix": "Mention the reported talks with SB Energy to deploy about 300 MW of Jalapeño chips (p016) and Oracle finishing the Stargate Abilene campus ahead of schedule (p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a981bafd75c5069d09023f214346777602162328c67df7b53ea5c88c92ea6bcd",
+        "scored_at": "2026-12-30T09:19:10.507193+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "95bd769d8545a1475498",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft",
+      "key_points": [
+        "Alphabet báo cáo với Ủy ban Chứng khoán Mỹ rằng một kẻ tấn công bên ngoài đã sao chép mã từ hai mô hình công khai Gemini 4 Hydrogen và Gemini 4 Carbon. Theo hồ sơ, vụ xâm nhập diễn ra ngày 24 và 25/12 trong một môi trường thử nghiệm đám mây độc lập, trước khi đội an ninh Google chặn quyền truy cập.",
+        "Hồ sơ cho biết kẻ tấn công đã khai thác lỗ hổng liên quan đến thông tin đăng nhập của một nhân viên để vào môi trường thử nghiệm.",
+        "Đây là lần đầu Google nộp báo cáo theo mục dành cho sự cố an ninh mạng trọng yếu. Theo Alphabet, công ty không thấy dấu hiệu mô hình bị sửa đổi hoặc dữ liệu khách hàng, người dùng hay dữ liệu huấn luyện bị truy cập trái phép; Google chưa cho biết kẻ tấn công có lấy trọng số mô hình hay không.",
+        "Theo Analytics India Magazine, việc nộp báo cáo theo mục này cho thấy Alphabet xếp vụ sao chép mã trong môi trường thử nghiệm độc lập là trọng yếu đối với nhà đầu tư, dù không có gián đoạn dịch vụ hay mất dữ liệu người dùng."
+      ],
+      "same_event_coverage_ids": [
+        "ffeefdd1943c3c6c0363"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Vụ đánh cắp mã mô hình Gemini tại Google",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Alphabet báo cáo vụ sao chép mã Gemini 4 từ môi trường thử nghiệm là sự cố trọng yếu",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.1,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 7,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn why the Carbon theft is more concerning.",
+            "fix": "Add that Carbon is built for sustained multi-step problem solving and scored 88.2% on SEC-bench Pro at finding real-world software vulnerabilities (outlet:p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Operational status and the response are missing.",
+            "fix": "State that products and operations continue normally and that Google is working with law enforcement to identify the perpetrator (outlet:p013). Also add that there was no sign of insider involvement or of the attacker reaching other systems, including unreleased models (outlet:p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses Google's wider context on attacks against AI labs.",
+            "fix": "Add that Google said it has seen a number of attempts to access, distil or exfiltrate AI model code from Google and other AI companies (outlet:p016)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3d18e483224f33ee52befa082f45468b8ad464a35475cbee7346ca4992c3d9e5",
+        "scored_at": "2026-12-30T09:12:56.029263+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "0969818e7c64db6c6845",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/1x-begins-neo-humanoid-home-deliveries-to-open-developer-rollout-in-2027",
+      "key_points": [
+        "Theo Analytics India Magazine, hãng robot Na Uy 1X đã bắt đầu giao NEO cho bạn bè và người thân có đơn đặt trước tại Mỹ, khởi đầu ở vùng vịnh San Francisco. 1X dự kiến bắt đầu giao robot cho nhà phát triển từ năm 2027; người nhận phải có đơn đặt trước và được công ty phê duyệt.",
+        "Theo Analytics India Magazine, 1X muốn xây dựng mạng lưới dịch vụ trước khi mở rộng việc giao NEO tới các hộ gia đình. Trong từng giai đoạn, công ty ưu tiên nơi gần trung tâm dịch vụ đang hoạt động, rồi xét đơn đặt trước và điều kiện tham gia.",
+        "Theo công ty, NEO có thể lập bản đồ nơi lạ, nhận diện người và đồ vật, di chuyển và thử thực hiện việc theo lệnh người dùng.",
+        "Việc giao NEO mới ở giai đoạn đầu: nhóm nhận robot hiện là bạn bè và gia đình có đơn đặt trước, còn 1X chưa đưa ra lịch cụ thể cho việc giao rộng rãi tới hộ gia đình."
+      ],
+      "same_event_coverage_ids": [
+        "e23f1099c486ddaf5aad"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Đợt giao robot gia đình NEO đầu tiên của 1X",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "region_locked:United States",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "1X bắt đầu giao robot NEO cho nhóm đầu tiên tại Mỹ, chưa công bố lịch bán đại trà",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/1x-begins-neo-humanoid-home-deliveries-to-open-developer-rollout-in-2027"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.75,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader is not told that NEO's abilities now run on onboard computing and that remote operation was removed, so they may assume the robot is teleoperated.",
+            "fix": "Add that NEO now operates autonomously with its World Model and navigation onboard, and that remote operation (Expert Mode) was removed from the core product (outlet:p015-p016)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The next expansion step is missing.",
+            "fix": "Mention that 1X plans to expand deliveries to Los Angeles next, then to households more broadly (outlet:p008)."
+          },
+          {
+            "question": "notable",
+            "problem": "The demand and production scale behind the rollout is absent.",
+            "fix": "Optionally add the more than 10,000 reservations in the first five days of pre-orders (outlet:p020) and the 10x increase in manufacturing capacity (outlet:p018)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "509592acc66177fbeddd128926057b5879046edd6689eb6eed10f6e85149cd4f",
+        "scored_at": "2026-12-30T09:12:56.029316+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "4bbe4c4ca504853310af",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/who-is-responsible-when-ai-agents-go-wrong-rbi-raises-concerns-over-agentic-ai-in-finance",
+      "key_points": [
+        "Sau loạt sự cố an ninh mạng tại các ngân hàng và công ty tài chính phi ngân hàng Ấn Độ trong tháng này, Ngân hàng Dự trữ Ấn Độ (RBI) nêu lo ngại về trách nhiệm khi AI được trao thêm quyền tự chủ trong ngành tài chính. Trong báo cáo công bố ngày 29/12, RBI bàn về AI tác nhân (hệ thống có thể làm việc qua nhiều hệ thống và thực hiện hành động với ít can thiệp của con người, trong giới hạn định sẵn).",
+        "RBI cho rằng việc dùng AI ngày càng nhiều làm xuất hiện thêm rủi ro về khả năng giải thích, trách nhiệm, công bằng, quyền riêng tư và bảo mật dữ liệu, độ tin cậy của mô hình, sự phụ thuộc vào bên thứ ba và bảo vệ khách hàng. Ngân hàng trung ương cũng đặt câu hỏi liệu khách hàng có biết họ đang tương tác với máy thay vì người hay không.",
+        "RBI cũng dùng mô hình học máy để hỗ trợ kiểm tra tuân thủ quy định xác minh khách hàng và hiệu quả quản trị, cùng công cụ phân tích để phát hiện khả năng phân loại sai hoặc báo cáo thiếu.",
+        "Hướng dẫn được báo cáo RBI viện dẫn khuyến nghị các tổ chức tài chính đánh giá việc nào phù hợp cho AI tự thực hiện, mức tự chủ được giao và lúc nào cần con người can thiệp. Đây hiện là hướng dẫn tự nguyện, theo Analytics India Magazine."
+      ],
+      "same_event_coverage_ids": [
+        "66a742bac63fa79c6d85"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Quan ngại của RBI về AI agent trong ngành tài chính",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "region_locked:India",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Sau loạt sự cố an ninh mạng, RBI nêu rủi ro trách nhiệm khi AI được trao thêm quyền trong tài chính",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/who-is-responsible-when-ai-agents-go-wrong-rbi-raises-concerns-over-agentic-ai-in-finance"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 9,
+          "why": 8,
+          "notable": 7,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader gets no evidence of how widely the sector already uses AI.",
+            "fix": "Add the RBI survey of 28 upper- and middle-layer NBFCs: 35.7% integrated across functions, 32.1% piloting, about 57% with an internal AI governance framework (p015-p016)."
+          },
+          {
+            "question": "why",
+            "problem": "The report's balance is lost: the RBI accepts that agentic AI could improve efficiency before raising questions.",
+            "fix": "Add that the RBI agreed it could improve operational efficiency (p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "The paragraph on the RBI's own AI use does not say what it is for and drops 'regulatory filings'.",
+            "fix": "Say that the RBI uses AI tools to complement risk-based supervision, and that analytics look for misclassification and under-reporting in regulatory filings (p019-p020)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The guidance is described but not named or framed.",
+            "fix": "Name the RBI's Guidance on Responsible Adoption of Artificial Intelligence and say that it recommends a risk-based approach (p012)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "dc66cedd935a752a3f8287c6679cca57f2c73367f9b3b032fcefd685ba65c3fc",
+        "scored_at": "2026-12-30T09:19:10.507369+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b4948b372269f438a544",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/deepin-27-official-release-fashion-mode-ai-assistant",
+      "key_points": [
+        "deepin phát hành phiên bản chính thức của hệ điều hành Linux deepin 27, đưa thanh tác vụ nổi Fashion Mode trở lại và nâng cấp AI Assistant tích hợp. Bản phát hành bổ sung nhập giọng nói khi không có mạng và nhận dạng bảng trong ảnh chụp màn hình.",
+        "Fashion Mode chia thanh tác vụ thành ba phần cho tiện ích, biểu tượng ứng dụng và khay hệ thống; thanh này co giãn theo nội dung. Theo ghi chú phát hành, người dùng có thể nhóm ứng dụng cùng tệp thường dùng và ghim nhóm ứng dụng từ Launcher lên thanh tác vụ.",
+        "Theo deepin, AI Assistant có thể lập kế hoạch, thực hiện tác vụ, ghi nhớ tùy chọn của người dùng và lưu quy trình thành kỹ năng dùng lại; người dùng có thể xem, sửa hoặc xóa phần ghi nhớ đó. Nhập giọng nói có thể chạy trên thiết bị khi không có mạng, còn tính năng trích xuất bảng giữ hàng và cột để chỉnh sửa trong Excel chỉ có trên các nền tảng được hỗ trợ.",
+        "deepin cho rằng những khả năng của AI Assistant đưa hệ thống tiến gần hơn tới một hệ điều hành có tác nhân AI trên máy tính, tức phần mềm có thể tự thực hiện tác vụ theo yêu cầu."
+      ],
+      "same_event_coverage_ids": [
+        "5bd78d89aeb442e4d579"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Bản phát hành deepin 27 và AI Assistant",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "deepin 27 ra mắt, đưa Fashion Mode trở lại và nâng cấp trợ lý AI trên máy tính",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/deepin-27-official-release-fashion-mode-ai-assistant"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.05,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "Readers don't learn that the Treeland desktop environment is now officially available or that the system covers x86_64, ARM64, LoongArch 64 and RISC-V 64.",
+            "fix": "Add one sentence on Treeland becoming official (outlet:p007) and the four supported architectures (outlet:p008)."
+          },
+          {
+            "question": "what",
+            "problem": "The release date is missing.",
+            "fix": "State that it was released on Dec. 30 (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "016af731775c7c5fa3942cf27a067239cb3fae2bbffbff5c9277aa3b575dd412",
+        "scored_at": "2026-12-30T09:12:56.029397+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "902f9cea47d8df316516",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/ai2-robotics-alphabrain-2-embodied-model-hour-scale-memory",
+      "key_points": [
+        "AI² Robotics công bố báo cáo kỹ thuật AlphaBrain 2.0 và thông báo sẽ mở mã nguồn mô hình AI điều khiển hành động này. Công ty nói bộ nhớ SynapMem kéo dài khả năng nhớ tác vụ từ phút lên giờ, với tầm truy hồi tương đương khoảng 2,4 giờ khi quy đổi theo bước điều khiển.",
+        "Theo bài báo, SynapMem lưu các tham số bộ nhớ khi tác vụ tạm dừng và chiếm khoảng 1,6% tổng số tham số của mô hình. Báo cáo kỹ thuật mô tả cách bộ phận này nén lịch sử tương tác vào một trạng thái có kích thước cố định.",
+        "Trong RoboTwin 2.0, một bộ đánh giá qua tác vụ thử, nhóm thử 50 tác vụ với 100 lượt mỗi tác vụ ở cảnh tiêu chuẩn và cảnh biến đổi; AI² Robotics báo cáo tỷ lệ thành công tương ứng là 94,92% và 91,52%. Công ty cũng cho biết ở các tác vụ trên máy tính như đếm hành động và nhớ vật bị che khuất, phiên bản có bộ nhớ thành công nhiều hơn gấp đôi phiên bản không có bộ nhớ.",
+        "Báo cáo kỹ thuật đã công khai, nhưng khi bài báo kiểm tra, kho chứa trọng số mà mã tải xuống trỏ tới vẫn chưa thể truy cập công khai."
+      ],
+      "same_event_coverage_ids": [
+        "f29db4b0a224e215f91e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Mô hình robot AlphaBrain 2.0",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "AI² Robotics công bố AlphaBrain 2.0 với bộ nhớ tác vụ tính bằng giờ, trọng số chưa mở công khai",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/ai2-robotics-alphabrain-2-embodied-model-hour-scale-memory"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.8,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "các tác vụ trên máy tính như đếm hành động và nhớ vật bị che khuất",
+            "explanation": "'Desktop tasks' in outlet:p007 are physical tabletop robot tasks (action counting, remembering occluded objects), not tasks on a computer. 'Trên máy tính' mistranslates the setting."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The memory comparison is framed as computer tasks, but these are tabletop robot-manipulation tasks.",
+            "fix": "Render 'desktop tasks' as tasks on a tabletop ('trên mặt bàn') (outlet:p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The RoboTwin results lose their condition and comparison: the model was fine-tuned only on standard-scene demonstrations, and the company says the average of 93.22% is close to twice π0.5.",
+            "fix": "Add the standard-scene-only fine-tuning and the company's π0.5 comparison (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The RoboDojo result is missing: a score of 50.87 with a 46.83% success rate, which the company says is 36 times NVIDIA's GR00T N1.7.",
+            "fix": "Add the RoboDojo figures as company claims (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Readers aren't told that a GitHub inference/evaluation repo for RoboCasa365 already exists under the MIT License. Only the inaccessible weights are mentioned.",
+            "fix": "Mention the AlphaBrainGroup GitHub repo and its MIT License alongside the inaccessible weights (outlet:p009)."
+          },
+          {
+            "question": "notable",
+            "problem": "'Theo bài báo' suggests the fast-weights and 1.6% details come from the paper, but outlet:p007 credits them to Sina Tech.",
+            "fix": "Attribute these details to Sina Tech's report (outlet:p007)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f00f6623c98aa0313c488f67766e43d1f03ec9c9f6bcc0609c61014891703dbc",
+        "scored_at": "2026-12-30T09:12:56.029429+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "176578af7af50a99c9e0",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-features/11-indian-ai-leaders-who-made-the-most-news-in-2026",
+      "key_points": [
+        "Analytics India Magazine điểm lại 11 lãnh đạo mà tạp chí cho là đã góp phần phát triển AI tại Ấn Độ trong năm 2026. Bài viết đặt họ trong bối cảnh hội nghị India AI Impact Summit thu hút hơn 250.000 người tham dự cùng các sáng kiến về nguồn lực tính toán, mô hình trong nước và dữ liệu.",
+        "Theo tác giả, những người đứng sau các sáng kiến này gồm cả nhóm xây mô hình AI lẫn nhóm hỗ trợ nguồn lực tính toán và cơ hội phát triển sản phẩm. Các vai trò trải từ chính sách công đến doanh nghiệp xây sản phẩm và cung cấp hạ tầng.",
+        "Bộ trưởng Ashwini Vaishnaw công bố bổ sung 20.000 GPU vào nguồn lực tính toán quốc gia tại hội nghị tháng 2; phía doanh nghiệp, Sarvam AI do Vivek Raghavan đồng sáng lập ra mắt Sarvam Vision cho việc trích xuất nội dung tài liệu ở 22 ngôn ngữ được công nhận của Ấn Độ. Danh sách còn có Irina Ghose, người gia nhập Anthropic tháng 1/2026 với vai trò giám đốc điều hành đầu tiên của hãng tại Ấn Độ.",
+        "Theo cách nhìn của Analytics India Magazine, sự phát triển AI tại Ấn Độ trong năm này gắn với nhiều vai trò khác nhau, từ người xây mô hình đến người tạo điều kiện về hạ tầng và cơ hội cho các công ty khởi nghiệp."
+      ],
+      "same_event_coverage_ids": [
+        "73449016d83e42a6673c"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Những người định hình AI Ấn Độ năm 2026",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Ashwini Vaishnaw",
+          "Vivek Raghavan",
+          "Irina Ghose",
+          "Abhishek Upperwal"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bài viết điểm lại 11 lãnh đạo góp phần định hình AI Ấn Độ năm 2026, từ chính sách đến mô hình",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-features/11-indian-ai-leaders-who-made-the-most-news-in-2026"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.05,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The concrete policy push is missing: the tax holiday for foreign AI infrastructure players, 20 indigenous foundation models, the AIKosh expansion and the ₹1,27,500 crore Semicon 2.0 programme.",
+            "fix": "Add one sentence listing these measures (outlet:p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "Readers don't learn that the summit was the first global AI summit held in the Global South, or that the GPU pool grew beyond 38,000 and then to 62,000.",
+            "fix": "Add both details (outlet:p014)."
+          },
+          {
+            "question": "what",
+            "problem": "Only three of the 11 leaders are named.",
+            "fix": "Briefly name a few more with their roles, e.g. Ganesh Ramakrishnan (BharatGen) and Pragya Misra (OpenAI's first India hire) (outlet:p022, outlet:p047)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3b1095367f69c11f85582f8ff54a8febcd2d509569113e81abfe0605216f4feb",
+        "scored_at": "2026-12-30T09:12:56.029456+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "ca0fec2366340a098ac5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5162271d78b3ea632a52"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Chương trình thử nghiệm AI phòng thủ mạng của HKMA",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "region_locked:Hong Kong",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "8db9101f2c0a30f0482f",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "00662e55627d80dfca42"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Xu hướng tấn công mạng dùng AI tại Trung Quốc",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Li Jihui"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "13ff0c3f579e2671f8f1",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://en.yna.co.kr/view/AEN20261230004900320",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b708d03de93b2f8591a6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Kế hoạch phân phối 33.000 GPU của Hàn Quốc",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "region_locked:South Korea",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "3d555aef275b17438b3f",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "key_points": [
+        "Trong 57 trò Atari được thử ở cả hai lần, tác giả báo điểm trung bình lần này thắng mức cao nhất cũ ở 53 trò, hòa 2 và thua 2. Tác giả lưu ý điều kiện bắt đầu và cách xử lý hình ảnh giữa các cột kết quả khác nhau.",
+        "Tác giả thử lại sau sáu tháng khi đặt câu hỏi liệu kết quả cũ cho thấy giới hạn của Heuristic Learning (HL, cách tìm chương trình giải bài toán) hay của các tác nhân viết mã ông dùng lúc ấy. Ông mô tả HL là hướng tìm cách viết chương trình giải bài toán và nêu khả năng mở thêm các phiên Codex để làm việc đó.",
+        "Ở Montezuma’s Revenge, tác giả báo điểm trung bình lần này là 389.348, còn mức cao nhất trước đây là 400; trong phép thử Atari, HL dùng ảnh thang xám và đưa ra hành động sau mỗi bốn khung hình. Bài viết cũng trình bày cách kiểm tra kết quả ở MuJoCo, CIFAR-100, ImageNet và Go.",
+        "Theo dự đoán cá nhân của tác giả, HL cuối cùng có thể tạo AI tổng quát không cần mạng nơ-ron, dựa trên kỳ vọng Codex thông minh hơn và chi phí HL giảm. Ông đặt cược thế hệ tiếp theo sẽ vượt mức chính xác top-1 69,8% của ResNet-18 trên ImageNet-1K, nhưng cũng nêu giới hạn của mã trong nhận thức phức tạp và khả năng khái quát qua chuỗi tác vụ dài."
+      ],
+      "same_event_coverage_ids": [
+        "844d42db5b8b0f55e9c1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Lập luận về bộ phân loại ImageNet viết bằng mã",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả báo điểm trung bình thắng mức cao nhất cũ ở 53 trò Atari trong phép thử riêng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://trinkle23897.github.io/beating-neural-nets/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.4,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "'Thế hệ tiếp theo' is vague. The reader cannot tell what the next generation is, or that the bet is to beat ResNet-18 without neural nets or gradient descent.",
+            "fix": "Say: rerun from scratch with the next generation after the 6.3 Astra model, and the resulting policy would beat 69.8% top-1 still without neural networks or gradient descent (p105)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline and lead never say what HL is set against: the code-instead-of-neural-network idea is only implied.",
+            "fix": "State early that HL means having coding agents write programs that solve the task directly, without neural networks (p015, p019)."
+          },
+          {
+            "question": "notable",
+            "problem": "The Atari comparison leaves out the evaluation settings that qualify it.",
+            "fix": "Add 31 starts per game, sticky actions off and a 108,000-frame limit, and that LBG and Agent57 are the comparison columns (p039)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The Vietnamese calls the author 'ông', but the source never gives the author's gender.",
+            "fix": "Use 'tác giả' throughout."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "55af97ce29fcc336772964c6b8f5a6256f32573ee439dd0e7b2f38103422b341",
+        "scored_at": "2026-12-30T09:19:10.507476+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "cd40e5d60eace9675c5b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Chỉ có tiêu đề của một bài đăng mạng xã hội; không có nội dung nguồn để xác định đây là bản tin có tường thuật thực chất.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4c2047e89e6ab75f0bf6"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "4e9f45ad158c2be3777d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Trang repo chủ yếu là lời giới thiệu tính năng và hướng dẫn cài đặt, không có thông báo phát hành cụ thể.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/elsyegvirre/claw-shield",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f153aa02eac3bef5bcfd"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "aeae2033061a9066088f",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Đây là thẻ ứng dụng đơn lẻ, không có teaser hoặc nội dung nguồn cho thấy một thông báo hay bản tin.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://huggingface.co/spaces/Lynote/ai-study-guide-maker",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "259a917908a368c81381"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c281b3bdbb274ec59147",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; checker rejected claims; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "checker rejected claims",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://arxiv.org/abs/2612.46997",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ff51c0af9d690d322c5d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Perspective-only adaptation for 360° video generation",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "ad572de19852fcfcf062",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; checker rejected claims; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "checker rejected claims",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://arxiv.org/abs/2612.47029",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0439a36b8ffee80604fd"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ForenEvolve image detection research",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "4b84570caa5c84fdc502",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; checker rejected claims; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "checker rejected claims",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://arxiv.org/abs/2612.47064",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "f6639295b3ea84861b05"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Efficient formulas from code world models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
