@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T19:13:06.269112+00:00",
-  "input_generated_at": "2026-12-30T18:46:55Z",
+  "generated_at": "2026-12-30T21:08:30.783365+00:00",
+  "input_generated_at": "2026-12-30T20:47:03Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -340073,10 +340073,10 @@
       "use_original_title": true,
       "source_url": "https://www.semafor.com/article/12/30/2026/billionaires-are-beating-cancer-and-youre-not",
       "key_points": [
-        "Trong chương trình Future Proof của Semafor Technology, Max Hodak, nhà sáng lập kiêm CEO Science Corporation, cho rằng nhiều lợi ích y học được kỳ vọng từ AI hiện dường như chỉ dành cho người đủ tiền chi trả.",
-        "Theo Hodak, người giàu tiếp cận thuốc và liệu pháp từ những phát hiện công nghệ mới vì họ có thể tự trả tiền và tìm đường vượt qua quy định của chính phủ.",
-        "Ông nêu trường hợp một bệnh nhân muốn thử thuốc mới nhưng chưa được phép dùng: theo ông, cách xử lý là đặt riêng một đợt sản xuất thuốc. Hodak nói đây không phải cách thông thường của người bệnh và cũng không thể áp dụng cho chăm sóc y tế ở quy mô lớn.",
-        "Hodak cho rằng công nghệ mới sẽ không giúp được toàn xã hội nếu quy định của chính phủ không thay đổi; đây là nhận định của ông về rào cản tiếp cận, không phải kết quả đo lường tác dụng điều trị."
+        "Max Hodak, nhà sáng lập Science Corporation, cho rằng hiện nay tỷ phú có thể tiếp cận cách điều trị ung thư mà người khác chưa thể tiếp cận. Ông từng đồng sáng lập Neuralink và hiện làm thiết bị cấy ghép giúp người mù nhìn thấy.",
+        "Theo Hodak, người giàu tiếp cận thuốc và liệu pháp từ những khám phá công nghệ mới vì họ có thể tự trả tiền và tìm đường vượt qua quy định của chính phủ.",
+        "Hodak nêu trường hợp người muốn thử thuốc nhưng chưa được phép dùng: theo ông, họ phải đặt riêng một đợt sản xuất, điều ông nói chưa phải hành vi thông thường của người dùng. Semafor nhận xét cách đó không thể cung cấp chăm sóc sức khỏe trên quy mô lớn.",
+        "Hodak cho rằng các quy định bị nhóm hưởng lợi chi phối đang cản trở khả năng mở rộng chăm sóc sức khỏe; theo ông, công nghệ mới chỉ giúp được xã hội nếu quy định của chính phủ cũng thay đổi."
       ],
       "same_event_coverage_ids": [
         "6b6f50f2b21d66b414eb"
@@ -340094,7 +340094,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "CEO Science Corporation cho rằng lợi ích y học mới đang nghiêng về người có tiền",
+      "editorial_headline_vi": "Max Hodak nói tỷ phú tiếp cận cách chữa ung thư người khác chưa có, quy định cản trở mở rộng y tế",
       "summary_sources": [
         {
           "id": "outlet",
@@ -340107,39 +340107,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.5,
+        "value": 8.35,
         "answers": {
           "what": 8,
-          "why": 7,
-          "notable": 8,
-          "meaning": 6
+          "why": 9,
+          "notable": 9,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader never sees Hodak's warning that society will not tolerate billionaires beating cancer while others do not. That warning is the story's central claim.",
-            "fix": "Add the quote 'The billionaires are beating their cancer and you're not… I don't think society will tolerate that very long' (outlet:p001)."
-          },
-          {
-            "question": "why",
-            "problem": "Hodak's diagnosis that regulatory capture holds back abundance in healthcare is missing.",
-            "fix": "State that Hodak calls it 'regulatory capture that holds back abundance in healthcare' (outlet:p003)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The closing sentence adds the writer's own framing ('không phải kết quả đo lường tác dụng điều trị'), which the source does not raise.",
-            "fix": "Replace it with what the source says: regulation has to evolve for new technology to help society (outlet:p003)."
-          },
-          {
-            "question": "notable",
-            "problem": "The point that this is not a way to do healthcare at scale comes from the outlet's narration, but the Vietnamese credits it to Hodak.",
-            "fix": "Give the scale point as the article's observation, or soften the attribution (outlet:p003)."
+            "problem": "The reader never learns Hodak's warning that society will not tolerate billionaires beating cancer while others cannot.",
+            "fix": "Add his line \"I don't think society will tolerate that very long\" (outlet:p001), ideally next to the billionaire quote in paragraph 1."
           },
           {
             "question": "what",
-            "problem": "The reader does not learn why Hodak's view carries weight: he co-founded Neuralink and makes implants that let blind people see.",
-            "fix": "Add his background briefly (outlet:p002)."
+            "problem": "The AI framing is missing. The source says the promise that AI will revolutionize medicine currently looks reserved for people who can pay, so the reader misses why Hodak is talking about this.",
+            "fix": "Open with the context in outlet:p001: AI is expected to transform medicine, but for now that future is largely for those who can pay."
+          },
+          {
+            "question": "what",
+            "problem": "The setting is missing: the remarks were made to Reed Albergotti on Semafor's Future Proof podcast.",
+            "fix": "Say the remarks came from Hodak's interview with Reed Albergotti on Future Proof from Semafor Technology (outlet:p001)."
           }
         ],
         "writer_boats": [
@@ -340147,8 +340137,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "0f028db5183f01afb271b5d2579ad0e83be187181e071ab0da815d4296b2313f",
-        "scored_at": "2026-12-30T19:05:30.855660+00:00"
+        "prose_sha256": "6133de9f73d61f5c41655f280b33636ff357b082f5290004128dc4b3ed058178",
+        "scored_at": "2026-12-30T21:08:30.775191+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -340258,10 +340248,10 @@
       "use_original_title": false,
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "key_points": [
-        "Alexandr Wang, lãnh đạo AI của Meta, đã xin lỗi về lời lẽ ông dùng tại một sự kiện kín, nói rằng cách diễn đạt ấy sai và ông chịu trách nhiệm. Theo bản ghi mà The New York Times có được, Wang dùng từ miệt thị người khuyết tật, gọi con người là ngu ngốc và dự đoán AI sẽ giỏi xây dựng doanh nghiệp hơn con người.",
-        "Nhà đầu tư Neil Mehta nói sự kiện do Greenoaks tổ chức và gọi phần trao đổi đó là một bài thảo luận có chủ ý về các kết quả giả định.",
-        "The Verge dẫn các phát biểu khác trong buổi nói chuyện, trong đó Wang chê công việc AI trước đây của Meta và gọi Llama 4 là một mô hình tệ. Theo The New York Times được The Verge dẫn lại, Wang dự đoán AI sẽ thay thế người lao động nhưng chính phủ có thể phân phối lại của cải; ông cũng nêu rủi ro sinh học, sụp đổ xã hội và chiến tranh với Trung Quốc.",
-        "The Verge nhận xét lời lẽ trong bản ghi khác giọng điệu Meta và Mark Zuckerberg dùng khi công khai nói về AI như công cụ giúp nhiều người lập doanh nghiệp. Wang nói ông coi trọng các rủi ro AI nhưng tin rằng chúng có thể được giảm bớt."
+        "Alexandr Wang, lãnh đạo AI của Meta, xin lỗi về lời lẽ ông dùng tại một sự kiện kín mùa hè năm ngoái, gọi chúng là sai trái và nhận trách nhiệm. Bản ghi The New York Times có được cho thấy ông dùng từ miệt thị người khuyết tật, gọi con người ngu ngốc và nói AI sẽ giỏi xây dựng doanh nghiệp hơn con người.",
+        "Wang nói ông được yêu cầu thảo luận các kịch bản gây tranh cãi về tương lai AI tại sự kiện kín, và cho rằng những đoạn phát biểu được công bố đã bị tách khỏi ngữ cảnh.",
+        "Theo The New York Times được The Verge dẫn lại, Wang dự đoán AI sẽ thay thế người lao động, nhưng chính phủ có thể phân phối lại của cải do AI tạo ra. Ông cũng nêu rủi ro sinh học, sụp đổ xã hội và chiến tranh với Trung Quốc trên con đường mà ông hình dung sẽ dẫn tới sự sung túc do AI tạo ra.",
+        "The Verge nhận xét lời trong bản ghi khác giọng điệu công khai của Meta và Mark Zuckerberg; Zuckerberg từng viết rằng công cụ AI sẽ giúp mọi người tạo doanh nghiệp mới."
       ],
       "same_event_coverage_ids": [
         "2a11815d25a54b5af8d7",
@@ -340281,47 +340271,53 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Lãnh đạo AI Meta xin lỗi sau khi bản ghi tại sự kiện kín hé lộ lời miệt thị và dự đoán về AI",
+      "editorial_headline_vi": "Lãnh đạo AI Meta xin lỗi lời lẽ tại sự kiện kín, bản ghi hé lộ dự đoán AI sẽ thay người lao động",
       "summary_sources": [
         {
           "id": "outlet",
           "role": "outlet",
           "name": "the-verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        },
+        {
+          "id": "coverage1",
+          "role": "coverage",
+          "name": "scmp",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak"
         }
       ],
       "summary_limitations": [],
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.0,
+        "value": 7.9,
         "answers": {
           "what": 9,
-          "why": 7,
-          "notable": 8,
+          "why": 8,
+          "notable": 7,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "notable",
+            "problem": "The reader misses Wang's criticism of his own company, calling Meta's earlier AI work a 'shit show' and Llama 4 a 'bad model'.",
+            "fix": "Add a sentence on those remarks from the 45-minute talk (outlet:p009)."
+          },
+          {
             "question": "why",
-            "problem": "The reader never hears Wang's main defense, that the excerpts were 'clearly taken out of context' and that he had been specifically asked to explore provocative scenarios.",
-            "fix": "Add Wang's statement that he was asked, in the spirit of debate, to explore provocative scenarios and that the excerpts are clearly taken out of context (outlet:p005, p012)."
+            "problem": "The provocative-exercise explanation comes only from Wang himself.",
+            "fix": "Add that event host Neil Mehta of Greenoaks says he challenged Wang to explore uncomfortable, hypothetical scenarios at the off-the-record event (outlet:p007)."
           },
           {
             "question": "meaning",
-            "problem": "The apology is shown without Wang's acknowledgment that people might see the remarks as confirming their worst opinions of him and of AI.",
-            "fix": "Add that he called the language 'totally dumb and wrong' and said people might see it as confirming their worst opinions of him and AI (outlet:p006)."
+            "problem": "Wang's position that AI risks can be mitigated, and that his lab works on this daily, is missing.",
+            "fix": "Include that line from his statement (outlet:p005, outlet:p013)."
           },
           {
-            "question": "why",
-            "problem": "Mehta's framing loses that the event was off-the-record and that Mehta himself challenged Wang to explore uncomfortable, intentionally provocative scenarios.",
-            "fix": "Say Mehta's firm Greenoaks held the event off the record and that Mehta challenged Wang to explore uncomfortable, intentionally provocative hypothetical outcomes (outlet:p007)."
-          },
-          {
-            "question": "notable",
-            "problem": "Context on why Wang joined Meta, and his view of effective altruists, is missing.",
-            "fix": "Optionally add that Wang joined Meta after its $14 billion investment in Scale AI, describing the choice as join the most important event in history or be left 'as a dry bone' (outlet:p008)."
+            "question": "what",
+            "problem": "Context on who Wang is and how he came to Meta is missing.",
+            "fix": "Mention he is 29 and joined when Meta bought into Scale AI for $14 billion (outlet:p001, outlet:p008)."
           }
         ],
         "writer_boats": [
@@ -340329,8 +340325,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "f0f81d34cef088b2e4b8074634abfef19f170feb25961b54234a053b49f9e692",
-        "scored_at": "2026-12-30T19:07:26.184853+00:00"
+        "prose_sha256": "14e2d74d7ed10278f3ee208251dec4b98798ec26ee364c59bc287b5b039885e8",
+        "scored_at": "2026-12-30T21:07:17.514684+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -340428,6 +340424,182 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "0e93454cb2159b50d474",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "3b759177d3fe41b68ee6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "The future of AI and its public reception",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Mustafa Suleyman"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "e70507e10a948c1ea9d6",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A casual forum discussion expressing concern about AI messaging, without substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51123267",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b2c4cc68d49dda6c537b"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "6e70aac713bf980f6c4b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An AWS account of how a customer built and uses its logistics agent.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9a50e1821b6403718e5e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0f4a0e08f828f9966664",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An unsupported personal account of a model safeguard, with no substantive reporting.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://imgur.com/a/3YQon9a",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "fe6977906dd6e6bebe75"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "45196804f947b1376746",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4154ffa8aebe2a299207",
+        "728336a5877b748ce44a",
+        "d38486b337a0c69551c0"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Reported SpaceX use of Anthropic AI to train Grok",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      }
+    },
+    {
+      "id": "ee58eba2192ab734c443",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The post promotes an update to a Hacker News app; its AI-related feature is only a post-filter toggle.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51121498",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "0542f9a30d1720817141"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "8fc32d8966601f43d36d",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "key_points": [
+        "The FBI is reportedly investigating the cyberattack against Google.",
+        "The attack enabled hackers to steal code from two recently released Gemini AI models.",
+        "The extent of what was stolen remains unconfirmed.",
+        "Google described the attack as a material cybersecurity incident in an SEC filing."
+      ],
+      "same_event_coverage_ids": [
+        "8e9468b94a503b7d5252"
+      ],
+      "split_coverage_ids": [
+        "10291fdd7a31758e9f8b",
+        "752064001afefde46661",
+        "d7136920d51ecc7c8a9c"
+      ],
+      "subject": "FBI investigation of Google Gemini code breach",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": true
+      }
     }
   ]
 }
