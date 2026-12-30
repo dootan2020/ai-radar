@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T05:19:26.223488+00:00",
-  "input_generated_at": "2026-12-30T04:46:20Z",
+  "generated_at": "2026-12-30T07:15:45.474074+00:00",
+  "input_generated_at": "2026-12-30T06:46:54Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -336074,10 +336074,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/huawei-openpangu-five-ascend-engineering-technical-reports-open-source",
       "key_points": [
-        "Nhóm openPangu của Huawei công bố năm báo cáo kỹ thuật từ công việc vận hành trên chip Ascend, bao quát huấn luyện, suy luận, học tăng cường, nền tảng chạy thử biệt lập và các phép xử lý cốt lõi; mã liên quan được phát hành dần qua cộng đồng openPangu.",
-        "Theo Pandaily, các tác vụ học tăng cường dài ngắn rất khác nhau, nên hệ thống ước lượng thời gian từ tác vụ tương tự rồi đưa tác vụ dài nhất vào luồng xử lý nhanh trước.",
-        "Với nền tảng chạy thử biệt lập, nhóm cho biết cách chỉ cấp chip AI lúc kiểm chứng giúp duy trì số môi trường trực tuyến nhiều hơn trên 10 lần trên cùng số chip và tăng mức sử dụng chip hơn tám lần. Ở các kịch bản văn phòng và sáng tạo, thời gian chờ trung bình tới token đầu tiên giảm từ 2.504 xuống 460 mili giây so với bản tối ưu của chính nhóm hồi tháng 6.",
-        "Pandaily nhận xét các báo cáo trình bày giải pháp từ vận hành thực tế, thay vì kết quả đo chuẩn trong phòng thí nghiệm; nhóm tự gọi mình là bên đầu tiên sử dụng Ascend khi chạy mô hình trên cụm hơn 10.000 chip và trong dịch vụ đang hoạt động. Các báo cáo về kinh nghiệm vận hành này được tập hợp trên trang AtomGit của cộng đồng openPangu."
+        "Nhóm openPangu của Huawei công bố năm báo cáo kỹ thuật từ công việc vận hành trên chip Ascend, về huấn luyện, suy luận, học tăng cường, nền tảng chạy thử biệt lập và các phép xử lý cốt lõi; mã liên quan được phát hành dần qua cộng đồng openPangu.",
+        "Theo Pandaily, do tác vụ học tăng cường dài ngắn khác nhau, hệ thống ước lượng thời gian từ tác vụ tương tự rồi đưa tác vụ dài nhất vào luồng xử lý nhanh trước.",
+        "Ở suy luận cho kịch bản văn phòng và sáng tạo, thời gian chờ trung bình tới token đầu tiên giảm từ 2.504 xuống 460 mili giây so với bản tối ưu của chính nhóm hồi tháng 6.",
+        "Nhóm trình bày các giải pháp trong báo cáo như kinh nghiệm vận hành trên cụm hơn 10.000 chip và dịch vụ đang hoạt động, thay vì kết quả đo chuẩn trong phòng thí nghiệm. Với nền tảng chạy thử biệt lập, nhóm nói cách chỉ cấp chip AI lúc kiểm chứng hỗ trợ hơn 10 lần số môi trường trực tuyến trên cùng số chip và tăng mức sử dụng chip hơn tám lần."
       ],
       "same_event_coverage_ids": [
         "508798b370a57a0fc74f"
@@ -336093,7 +336093,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Báo cáo openPangu: huấn luyện chuỗi dài 512K trên Ascend dùng ít chip hơn khoảng 36%",
+      "editorial_headline_vi": "Báo cáo openPangu: huấn luyện chuỗi 512K trên Ascend dùng ít chip hơn khoảng 36%",
       "summary_sources": [
         {
           "id": "outlet",
@@ -336108,40 +336108,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.0,
+        "value": 8.3,
         "answers": {
           "what": 10,
           "why": 9,
           "notable": 6,
-          "meaning": 6
+          "meaning": 8
         },
-        "hard_errors": [
-          {
-            "kind": "role",
-            "summary_text": "Pandaily nhận xét các báo cáo trình bày giải pháp từ vận hành thực tế, thay vì kết quả đo chuẩn trong phòng thí nghiệm",
-            "explanation": "p004 says the reports themselves present the fixes as production practice rather than lab benchmarks. This is the team's own framing, not an independent judgment by Pandaily."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The headline's 36% figure never appears in the body. The reader is not told that it concerns the 505-billion-parameter model, nor that throughput rose about 120% and run time fell about 55%.",
-            "fix": "Add a training paragraph: 512K training of the 505B model went from about 14,000 to about 9,000 chips, throughput rose about 120% (2.2x) and run time fell about 55% (p005)."
+            "problem": "The headline's 36% chip reduction has no context anywhere in the body. Readers do not learn that it applies to the 505B model, that the count fell from about 14,000 to about 9,000 chips, or that throughput rose about 120% and training time fell about 55%.",
+            "fix": "Add a training paragraph: for 512K long-sequence production training of the 505-billion-parameter model, chips fell from about 14,000 to about 9,000, cluster throughput rose about 2.2x and an equivalent run took about 55% less time, using LEGO and Hyper FSDP (outlet:p005)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reinforcement-learning paragraph describes the scheduling method but leaves out its measured result.",
+            "fix": "Add that on the same hardware the 505B model generated 53.1% more tokens per second across the cluster in mixed code training (outlet:p006)."
           },
           {
             "question": "meaning",
-            "problem": "The team's self-description is presented as Pandaily's assessment.",
-            "fix": "Say that the reports describe themselves as production practice rather than lab benchmarks (p004)."
+            "problem": "Readers are not told where to find the reports.",
+            "fix": "Mention that the reports are collected on the openPangu community's AtomGit page (outlet:p010)."
           },
           {
-            "question": "notable",
-            "problem": "The first-token result sits in the sandbox paragraph, so the reader may tie it to sandboxes.",
-            "fix": "Mark it as an inference result, alongside FusionPool, FlexMoE and the weight cut from about 517GB to about 270GB (p008)."
-          },
-          {
-            "question": "notable",
-            "problem": "The RL scheduling is described without its result.",
-            "fix": "Add that, on the same hardware, the 505B model generated 53.1% more tokens per second in mixed code training (p006)."
+            "question": "why",
+            "problem": "The 'customer zero' framing is lost: the team worked through problems first while running its own models.",
+            "fix": "State that the team calls itself Ascend's 'customer zero', having worked through problems first on its own clusters of more than 10,000 chips and in live services (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -336149,8 +336143,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "643ebe43fcc106502a623cbeaf6965a315b681cf26570068d4d15307f30f0239",
-        "scored_at": "2026-12-30T05:16:43.879660+00:00"
+        "prose_sha256": "7f6e068f93e2cad5554fa99507df7ec1adb2b64cd228da39bfe241e2bbcbbc3c",
+        "scored_at": "2026-12-30T07:14:40.423539+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -336176,10 +336170,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-features/30-people-shaping-indian-ai-in-2027",
       "key_points": [
-        "Analytics India Magazine (AIM) chọn 30 người mà tạp chí dự đoán sẽ định hình AI Ấn Độ năm 2027, từ các nhà sáng lập, lãnh đạo doanh nghiệp dịch vụ công nghệ và tập đoàn công nghệ lớn đến giới làm chính sách. Danh sách dựa trên tin bài của AIM trong năm 2026 và không xếp thứ tự trong từng nhóm.",
-        "AIM giải thích rằng mỗi người được chọn đều từng được đưa tin trong năm 2026 và có một quyết định hoặc thời hạn sắp tới vào năm 2027.",
-        "Ở mảng xây mô hình, Pratyush Kumar của Sarvam AI ra mắt các mô hình 30B và 105B, đồng thời lập luận rằng Ấn Độ nên tự xây mô hình AI.",
-        "Theo dự đoán của AIM, quyết định của những người xây mô hình, kinh doanh dịch vụ, bán công nghệ và hoạch định chính sách sẽ cùng định hình AI Ấn Độ năm 2027. Tạp chí cũng nêu phép thử tại Wipro: lượng hợp đồng sụt giảm đang thách thức câu chuyện AI của hãng, dù Sandhya Arun nói công việc AI đã tạo thêm năng lực tương đương 20.000 nhân viên."
+        "Analytics India Magazine (AIM) chọn 30 người mà tạp chí cho là có thể định hình AI Ấn Độ năm 2027, thuộc các nhóm nhà sáng lập, nhà nghiên cứu, lãnh đạo dịch vụ công nghệ thông tin, tập đoàn công nghệ lớn, giới chính sách và nhà đầu tư. Danh sách có 10 nhà sáng lập, sáu lãnh đạo dịch vụ công nghệ thông tin và chín phụ nữ, trong đó có Aarthi Subramanian của TCS và Irina Ghose của Anthropic.",
+        "AIM cho biết họ chọn những người từng được tạp chí đưa tin trong năm 2026 và có quyết định hoặc thời hạn sắp tới vào năm 2027; danh sách không xếp thứ tự trong từng nhóm.",
+        "Pratyush Kumar của Sarvam AI ra mắt các mô hình 30B và 105B tại AI Impact Summit; tại Cypher, ông lập luận rằng Ấn Độ cần tự xây mô hình AI thay vì chỉ sử dụng. Ở mảng dịch vụ công nghệ thông tin, Aarthi Subramanian là giám đốc vận hành TCS khi doanh thu AI quy đổi theo năm của hãng vượt 3,1 tỷ USD.",
+        "Theo AIM, quyết định của những người xây mô hình, kinh doanh dịch vụ, bán công nghệ và hoạch định chính sách có thể định hình AI Ấn Độ năm 2027. Tại Wipro, giám đốc công nghệ Sandhya Arun nói công việc AI tạo ra năng lực tương đương 20.000 nhân viên, nhưng AIM lưu ý tình trạng sụt giảm hợp đồng đang thử thách triển vọng AI của hãng."
       ],
       "same_event_coverage_ids": [
         "d72ca2d13f7b35032348"
@@ -336200,7 +336194,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "AIM chọn 30 người có thể định hình AI Ấn Độ năm 2027, từ Sarvam AI đến TCS",
+      "editorial_headline_vi": "AIM chọn 30 người có thể định hình AI Ấn Độ năm 2027: 10 nhà sáng lập, 9 phụ nữ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -336215,39 +336209,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.15,
+        "value": 9.4,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
-          "notable": 6,
+          "notable": 9,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader never learns how the list is made up, which is the source's lead.",
-            "fix": "State that the 30 include ten founders, six IT services leaders and nine women, and give one or two examples such as TCS's Aarthi Subramanian and Anthropic's Irina Ghose (p002-p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "The headline names TCS, but the body says nothing about TCS.",
-            "fix": "Add that TCS COO Aarthi Subramanian is on the list as TCS's annualised AI revenue passed $3.1 billion (p056), or change the headline."
-          },
-          {
-            "question": "what",
-            "problem": "The list of groups leaves out the researchers and investors sections the list also contains.",
-            "fix": "Mention the researchers group, such as BharatGen's Ganesh Ramakrishnan and AI4Bharat's Mitesh Khapra (p043-p049), and the investors section (p104)."
+            "problem": "The list is framed around what each person faces in 2027, but the examples give only what happened in 2026.",
+            "fix": "Add one 2027 stake, e.g. that Sarvam has a five-year defence deal, a trillion-parameter model in its sights and is reported to be raising at a $3 billion valuation (outlet:p015, p018)."
           },
           {
             "question": "meaning",
-            "problem": "Kumar's point is thinner than the source: it loses 'not just consume' and where he made the argument.",
-            "fix": "Say Kumar launched the 30B and 105B models at the AI Impact Summit and argued at Cypher that India must build AI models, not just consume them (p015)."
-          },
-          {
-            "question": "notable",
-            "problem": "Sandhya Arun appears with no role, so the reader cannot see why her claim matters.",
-            "fix": "Identify her as Wipro's Chief Technology Officer (p067)."
+            "problem": "The thesis is softened: the source says a small group will shape Indian AI, and that officials write the rules and the cheques.",
+            "fix": "Say that AIM argues a small group will shape Indian AI in 2027, including the officials who write the rules and the cheques (outlet:p010)."
           }
         ],
         "writer_boats": [
@@ -336255,8 +336234,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "c35c20981d6ac2b60c1926850a5207fabd9daeeb103b0b09bf6face91db8710b",
-        "scored_at": "2026-12-30T03:25:50.434146+00:00"
+        "prose_sha256": "5b60a9ff8e9af80d2103177769917b611feed5fc473ec76e339538e4db428a1c",
+        "scored_at": "2026-12-30T07:14:40.423620+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -336668,6 +336647,760 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "3e738cbfa09182ac751b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The leaked concept is a laptop design story; its AI connection is limited to branding and a Copilot key.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://technode.com/2026/12/30/lenovos-leaked-six-in-one-thinkbook-concept-doubles-as-a-dual-monitor-workstation/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "7fdea55720945ed65bae"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "44742e0204b3f52a970b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/30/horizon-robotics-overtakes-nvidia-in-chinas-advanced-driver-assistance-chip-market/",
+      "key_points": [
+        "Theo dữ liệu tháng 11 của NE Times, Horizon Robotics lần đầu vượt Nvidia về số chip lắp trong bộ điều khiển hỗ trợ lái nâng cao tại Trung Quốc.",
+        "TechNode cho biết đà tăng đến từ việc các hãng xe dùng bộ xử lý Journey 6 rộng rãi hơn, khi những tính năng như hỗ trợ dẫn đường đô thị xuất hiện trên xe giá phải chăng hơn.",
+        "Horizon Robotics ghi nhận 282.002 lượt lắp đặt trong tháng, chiếm 29,65% thị phần ở nhóm chip này. BYD cũng công bố kế hoạch tăng sở hữu tại công ty thông qua khoản đầu tư có thể lên tới 100 triệu USD.",
+        "Kết quả dẫn trước chỉ áp dụng cho lượt lắp đặt trong một tháng ở thị trường chip hỗ trợ lái nâng cao tại Trung Quốc; TechNode cho biết dòng Journey đã được giao 17 triệu chip, hiện diện trên gần 500 mẫu xe của hơn 40 thương hiệu."
+      ],
+      "same_event_coverage_ids": [
+        "bfdf4d085bca28a6f376"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Horizon Robotics' share of China's advanced driver-assistance chip market",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Horizon Robotics lần đầu vượt Nvidia về số chip hỗ trợ lái nâng cao lắp trên xe tại Trung Quốc trong tháng 11",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/30/horizon-robotics-overtakes-nvidia-in-chinas-advanced-driver-assistance-chip-market/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.85,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The BYD stake plan is given with no timing, so it reads as part of the November data.",
+            "fix": "Say BYD announced the plan earlier this week (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "7be0e167f9da7f9c00cf590060e374cf8702cfd6d43d4e416b2b11134bbb38e8",
+        "scored_at": "2026-12-30T07:09:18.258869+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "26e52621d8bb0cc909d5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/30/bytedances-seedworld-lets-users-draw-motion-paths-to-control-ai-generated-worlds/",
+      "key_points": [
+        "ByteDance công bố khả năng mới của SeedWorld: người dùng vẽ đường chuyển động cho từng vật thể và điều khiển diễn biến trong cảnh do AI tạo ra.",
+        "Người dùng có thể dừng thời gian rồi đổi góc máy, tạo góc nhìn không có trong video gốc và chỉnh thời điểm từng sự kiện. Mô hình cũng tạo âm thanh môi trường, lời thoại và nhạc đồng bộ với hình ảnh.",
+        "Trong một màn trình diễn, người dùng vẽ đường lăn của quả trứng trên bàn; SeedWorld tự tạo cảnh con mèo gần đó nhìn theo và đưa chân ra.",
+        "Theo TechNode, màn trình diễn cho thấy SeedWorld có thể mô phỏng tương tác ngoài những chuyển động được lập trình rõ. SeedWorld 1.0 Preview hiện chỉ mở cho một số đối tác doanh nghiệp."
+      ],
+      "same_event_coverage_ids": [
+        "0208aec7aff4997bdb69"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ByteDance SeedWorld 1.0 Preview",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SeedWorld của ByteDance cho vẽ đường chuyển động trong cảnh AI, hiện mở cho một số đối tác doanh nghiệp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/30/bytedances-seedworld-lets-users-draw-motion-paths-to-control-ai-generated-worlds/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "cf3419668e5eacb5e9ad22448997c912e6a44d49639ba5c5b7525512bafd8b55",
+        "scored_at": "2026-12-30T07:11:01.101178+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2a5ab0297c2ad947e1ff",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/30/deepseek-suffers-three-service-disruptions-in-a-single-day/",
+      "key_points": [
+        "DeepSeek gặp ba đợt gián đoạn riêng biệt hôm thứ Ba; chatbot trên web và dịch vụ API hoạt động chập chờn tổng cộng 103 phút.",
+        "Đợt đầu kéo dài 34 phút, đợt tiếp theo kéo dài 28 phút.",
+        "Đợt thứ ba ảnh hưởng dịch vụ chat và API cho DeepSeek V4 Pro cùng V4.1 Flash. TechNode cho biết tất cả dịch vụ bị ảnh hưởng đã được khôi phục.",
+        "Sự cố diễn ra trong lúc ba phiên bản V4.1 Flash chiếm 56,3% tổng lượng token được sử dụng trên nền tảng tập hợp mô hình OpenRouter trong tuần kết thúc ngày 27/12, theo TechNode."
+      ],
+      "same_event_coverage_ids": [
+        "efa39378804f1f005467"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DeepSeek service disruptions",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "DeepSeek gián đoạn dịch vụ ba lần trong một ngày, chatbot web và API bị ảnh hưởng tổng cộng 103 phút",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/30/deepseek-suffers-three-service-disruptions-in-a-single-day/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.8,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 7,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "No incident times are given, so the reader cannot place the outages or see when service came back.",
+            "fix": "Add the start times of 3:25 p.m., 4:41 p.m. and 7:54 p.m. Beijing time and the restoration by 8:35 p.m. (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source frames the outages against growing demand, and this is missing.",
+            "fix": "Say the disruptions come as demand for DeepSeek's models keeps growing (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "658a20de5ac63735426c11a03172e4397170b9908faba62a0ba89992e2c97134",
+        "scored_at": "2026-12-30T07:09:18.259008+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "b62691f924e259321c66",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/30/moonshot-ai-brings-kimi-into-drug-discovery-with-new-life-sciences-toolkit/",
+      "key_points": [
+        "Moonshot AI ra mắt bộ công cụ khoa học sự sống cho trợ lý AI Kimi hôm thứ Tư, đưa sản phẩm vào các ứng dụng nghiên cứu dược và y sinh. Bộ công cụ có trên Kimi Work và Kimi.com.",
+        "Kimi tự chọn công cụ phù hợp với tác vụ nghiên cứu và hỗ trợ nhà khoa học đọc tài liệu, phân tích dữ liệu, trình bày kết quả bằng hình ảnh và viết học thuật.",
+        "Bộ công cụ tích hợp khoảng 20 công cụ chuyên biệt, kết nối hơn 10 cơ sở dữ liệu y sinh, gồm PubMed, Open Targets, ChEMBL và UniProt.",
+        "Moonshot AI nhắc lại cam kết phát hành trọng số mô hình; theo TechNode, việc này sẽ cho phép các viện nghiên cứu huấn luyện tiếp mô hình trên dữ liệu riêng bằng hạ tầng tính toán của họ."
+      ],
+      "same_event_coverage_ids": [
+        "5c1201b32a9c3c3e3317"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Kimi life sciences toolkit",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Moonshot AI ra mắt bộ công cụ khoa học sự sống cho Kimi, kết nối hơn 10 cơ sở dữ liệu y sinh",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/30/moonshot-ai-brings-kimi-into-drug-discovery-with-new-life-sciences-toolkit/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 10.0,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f1f44233a6d94c722502ad44ad7f9676dd243f445ef98c76433c41dc2b2b9a1d",
+        "scored_at": "2026-12-30T07:09:18.259047+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "e275d4fce0027cade09b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+      "key_points": [
+        "Alibaba phát hành dòng mô hình AI giọng nói Qwen-Audio-4 hôm thứ Tư; một phần quá trình hậu huấn luyện được thực hiện trên chip Zhenwu do công ty con T-Head phát triển.",
+        "Dòng sản phẩm gồm các mô hình trò chuyện bằng giọng nói theo thời gian thực, tạo tiếng nói từ văn bản và nhận dạng lời nói.",
+        "Qwen-Audio-4-Live vừa nghe vừa nói, dựa vào ngữ cảnh, giọng điệu và khoảng dừng để chọn lúc đáp lời; người dùng cũng có thể ra, sửa hoặc hủy lệnh lập trình bằng giọng nói khi mô hình đang làm việc.",
+        "Cả ba mô hình đã có trên nền tảng Qwen API của Alibaba, với giá thoại thời gian thực khởi điểm 0,18 nhân dân tệ mỗi phút. Theo đánh giá mới nhất của Artificial Analysis được TechNode dẫn lại, mô hình tạo tiếng nói từ văn bản đứng đầu về tổng hợp giọng nói và sao chép giọng nói, trong phạm vi các bài đánh giá đó."
+      ],
+      "same_event_coverage_ids": [
+        "bea35fda84176c919dc3"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Alibaba Qwen-Audio-4",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Alibaba ra mắt Qwen-Audio-4, dùng chip Zhenwu cho một phần hậu huấn luyện và mở API thoại từ 0,18 nhân dân tệ mỗi phút",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "technode",
+          "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 8,
+          "meaning": 10
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that the TTS model supports 138 languages and 24 dialects, the clearest measure of its reach.",
+            "fix": "Add that the text-to-speech model supports 138 languages and 24 dialects (outlet:p003)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "0987d4572f8a19f773b6f4631549cda86f32721533fdb80888ca5db5be301f12",
+        "scored_at": "2026-12-30T07:09:18.259086+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "79d917b314f399872b2e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261230004800315",
+      "key_points": [
+        "Hàn Quốc công bố hướng dẫn khẩn cấp hôm thứ Tư cho nhân viên tổng đài công khi tiếp nhận cuộc gọi từ trợ lý AI. Các bộ phụ trách nội vụ, lao động và khoa học cùng những cơ quan liên quan ban hành hướng dẫn này.",
+        "Theo Yonhap, dịch vụ AI gọi hỏi thông tin hoặc đặt chỗ thay người dùng lan rộng, gây lúng túng trong một số trường hợp và tăng khối lượng việc ở tổng đài công.",
+        "Hướng dẫn cho phép nhân viên kết thúc cuộc gọi nếu trợ lý AI không tự nhận diện, gọi ít nhất ba lần về cùng chủ đề, kéo dài cuộc gọi quá lâu hoặc dùng lời lẽ lăng mạ.",
+        "Hướng dẫn còn khuyến nghị người dùng nói rõ yêu cầu và trực tiếp trao đổi khi cần xác minh danh tính; nhà phát triển được khuyến nghị cho AI tự nhận diện và ngắt máy khi bị từ chối."
+      ],
+      "same_event_coverage_ids": [
+        "4566dbc59eed90f44df6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "South Korean guidelines for AI calls to public call centers",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "region_locked:South Korea",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Hàn Quốc ra hướng dẫn cho tổng đài công kết thúc một số cuộc gọi từ trợ lý AI gây gián đoạn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261230004800315"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.0,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader misses the concrete problems behind the rules: AI callers tying up lines and asking for sensitive personal information without verifying the user.",
+            "fix": "Add that AI callers frequently occupied lines or requested sensitive personal information without user verification (outlet:p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The user advice leaves out the request to avoid repeated or unnecessary calls across multiple agencies.",
+            "fix": "Add that users are urged to avoid repeated or unnecessary calls to multiple agencies (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The conditions read as a complete list, but the source says there are others.",
+            "fix": "Add 'cùng một số điều kiện khác' after the list (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "afdb213d2cbaf52338b8478b92ff65c8a7f286c529841ebf48737ed88a3432d3",
+        "scored_at": "2026-12-30T07:09:18.259122+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c8c4d7fcfaf9b36ef70e",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The card provides only an unverified social-media allegation, with no accessible reporting or substantive supporting detail.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "18a0b29d01c0c94e9815"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "ea9f0f3aee2a34afd6d4",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The reported apology concerns remarks at a private event; the card identifies Wang's AI role but gives no substantive AI subject.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "82d6e31ce6f79672be10"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "c0049a30a63532ee7c4a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.45943",
+      "key_points": [
+        "Nhóm tác giả MemGist báo cáo kiến trúc bộ nhớ này vượt các kiến trúc bộ nhớ tích hợp vào mô hình ngôn ngữ được so sánh qua nhiều benchmark (bộ bài kiểm tra), trong phạm vi các tác vụ được thử nghiệm.",
+        "Theo nhóm tác giả, những kiến trúc hiện có thường mất thông tin khi nén dữ liệu và khó thích ứng do cách quản lý bộ nhớ được định sẵn. MemGist lưu cả biểu diễn rút gọn lẫn văn bản gốc để mô hình chọn lúc giữ, gọi lại hoặc truy xuất chi tiết.",
+        "Với lịch sử hội thoại dài 128K token, nhóm tác giả báo cáo tốc độ giải mã của MemGist nhanh gấp 3,66 lần so với cách dùng bộ nhớ đệm KV đầy đủ làm mốc.",
+        "Theo nhóm tác giả, kết quả trên các benchmark cho thấy cách MemGist kết hợp thông tin rút gọn với văn bản gốc có hiệu quả trong các tác vụ cần nhớ thông tin dài hạn."
+      ],
+      "same_event_coverage_ids": [
+        "265946832fd4b0cff295"
+      ],
+      "split_coverage_ids": [],
+      "subject": "MemGist",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "MemGist giải mã nhanh hơn 3,66 lần so với bộ nhớ đệm KV đầy đủ trong thử nghiệm với lịch sử 128K token",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.45943"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "'Lịch sử hội thoại' narrows the source's '128K-token history', which applies to long interactions and agentic tasks generally, not only conversations.",
+            "fix": "Say 'lịch sử dài 128K token' without limiting it to conversation (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader does not learn how MemGist is trained: three supervised fine-tuning stages followed by reinforcement learning.",
+            "fix": "Add one sentence on the three SFT stages followed by RL to refine memory management (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The conclusion leaves out efficiency and the reported strong contextualized recall.",
+            "fix": "Add that the authors report strong contextualized recall and conclude MemGist is both effective and efficient (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "6acccfa2416184dda51da5ae2e88b7c343e2577b334eb83e00e4f3287c63f036",
+        "scored_at": "2026-12-30T07:09:18.259163+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "83af4354c611c921b887",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.46308",
+      "key_points": [
+        "Nhóm tác giả giới thiệu Robota-PD, phương pháp huấn luyện cho agent điều khiển robot (chương trình AI chọn hành động), và báo cáo kết quả giảm lượng suy luận hoặc giờ GPU trong các bài kiểm tra tác vụ robot.",
+        "Theo nhóm tác giả, chuỗi suy luận dài làm chậm từng bước điều khiển, còn huấn luyện bằng học tăng cường tốn kém. Phép thử dùng một mô hình học và một mô hình hướng dẫn cố định cùng họ, trong đó mô hình hướng dẫn có thêm khả năng suy luận hoặc thông tin từ mô phỏng.",
+        "Theo nhóm tác giả, Robota-PD-Lite chỉ dùng ảnh RGB đạt tỷ lệ thành công 72,7% trên ba bộ bài thử LIBERO sau 4k+ giờ GPU, so với 73,6% sau 13k+ giờ GPU của PEAR.",
+        "Kết quả benchmark (bộ bài kiểm tra) cho thấy Robota-PD-Lite dùng ít giờ GPU hơn nhưng có tỷ lệ thành công thấp hơn PEAR trong so sánh này; nhóm tác giả cũng báo cáo cùng chiều hướng trên cả bốn bộ bài thử."
+      ],
+      "same_event_coverage_ids": [
+        "8ae3ac3e08474914b794"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Robota-PD",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Robota-PD-Lite đạt tỷ lệ thành công 72,7% trên LIBERO ba bộ bài thử với ít giờ GPU hơn PEAR",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.46308"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.8,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 5,
+          "meaning": 6
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns Robota-PD-Fast's results, half of the method's contribution.",
+            "fix": "Add that Robota-PD-Fast raises low-effort success from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The four-suite result is summarized as 'the same pattern' with no numbers, which hides the larger compute gap.",
+            "fix": "Give the figures: 71.3% in 6k+ GPU-hours versus 74.4% in 20k+ for PEAR (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is left with only a trade-off (cheaper but worse) and misses the gains the source reports.",
+            "fix": "Add that Lite lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm and preserves the base model's general capabilities (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "Calling it a 'phép thử' makes the method sound like a test, and the key mechanism is missing.",
+            "fix": "Describe it as the method's setup and add that the teacher influences the student only through rewards and advantages within pure RL (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4a440636050c0cec82a808adb08ae44edf4d05897652dda7aa6dd3e7be2a6098",
+        "scored_at": "2026-12-30T07:09:18.259204+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "6d83da79f23afe7bd5d7",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.47147",
+      "key_points": [
+        "Nhóm tác giả báo cáo PixelWorld dùng GPT-6.3-Astra vượt các phương pháp tạo video khuếch tán và kết hợp được so sánh ở chỉ số chính của chín benchmark (bộ bài kiểm tra) về video vật lý, video tương tác và hình ảnh.",
+        "Theo nhóm tác giả, video tạo bằng AI có thể trông thật nhưng vẫn khó giữ chuyển động nhất quán với quy luật vật lý. PixelWorld cho mô hình ngôn ngữ viết và chạy mã Python để tính chuyển động rồi xuất trực tiếp từng khung hình màu, không qua bộ dựng 3D hay mô hình khuếch tán.",
+        "Trong so sánh có kiểm soát dùng GPT-6.2-Sol, nhóm tác giả báo cáo PixelWorld vượt Blender và phương pháp kết hợp Blender với khuếch tán ở các tác vụ video vật lý được thử.",
+        "Nhóm tác giả xem kết quả benchmark là cơ sở cho cách tạo cảnh vật lý bằng mã điều khiển trực tiếp từng điểm ảnh; kết luận này gắn với các mô hình, chỉ số và bộ bài thử đã so sánh."
+      ],
+      "same_event_coverage_ids": [
+        "d0c17e631c3ef08df175"
+      ],
+      "split_coverage_ids": [],
+      "subject": "PixelWorld",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "PixelWorld với GPT-6.3-Astra dẫn trước các phương pháp được so sánh trên chỉ số chính của chín bộ bài thử",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.47147"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.05,
+        "answers": {
+          "what": 8,
+          "why": 7,
+          "notable": 6,
+          "meaning": 7
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "video tương tác",
+            "explanation": "The source names the benchmark category 'embodied video' (outlet:p004), not 'interactive video'. Translating it as 'video tương tác' misstates what the benchmarks cover."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader does not learn that PixelWorld can cost less to run than commercial video APIs, or that with GPT-6.3-Astra it still beats video diffusion baselines even without visual tokens.",
+            "fix": "Add one sentence: the authors report generation costs that can be lower than commercial video APIs, and that with GPT-6.3-Astra it still beats diffusion baselines even without visual tokens (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The result that holds across models is missing: on the physical video tasks the authors tested 14 LLMs, and several backbones broadly beat existing video generators.",
+            "fix": "Mention the 14-LLM evaluation and that several LLM backbones broadly surpass existing video generators (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "'video tương tác' mistranslates 'embodied video', and the reader is not told that the framework needs no training or that it skips external physics engines.",
+            "fix": "Translate 'embodied video' as video of embodied agents (for example 'video tác tử hiện thân'), call the framework training-free ('không cần huấn luyện'), and list physics engines among the components it does without (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader does not learn why hybrid methods fall short: building the 3D scene can distort geometry or materials, and the diffusion step can change the intended motion.",
+            "fix": "Add the hybrid-pipeline problem that the source gives as the motivation (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The conclusion is weaker than the source's own claim: the authors say pixel programming is a 'simple, general paradigm' for physical world modeling with LLMs directly in pixel space.",
+            "fix": "State the authors' conclusion as written, a simple, general paradigm for physical world modeling with LLMs in pixel space, credited to the authors (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4502a2626ad085a30b7a2696538fdae6c8e7f9bf6580cae96da75df60f600f99",
+        "scored_at": "2026-12-30T07:09:18.259256+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
