@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T09:21:40.277432+00:00",
-  "input_generated_at": "2026-12-30T08:46:22Z",
+  "generated_at": "2026-12-30T11:23:13.965165+00:00",
+  "input_generated_at": "2026-12-30T10:47:15Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -337228,10 +337228,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.46308",
       "key_points": [
-        "Nhóm tác giả giới thiệu Robota-PD, phương pháp huấn luyện cho agent điều khiển robot (chương trình AI chọn hành động), và báo cáo kết quả giảm lượng suy luận hoặc giờ GPU trong các bài kiểm tra tác vụ robot.",
-        "Theo nhóm tác giả, chuỗi suy luận dài làm chậm từng bước điều khiển, còn huấn luyện bằng học tăng cường tốn kém. Phép thử dùng một mô hình học và một mô hình hướng dẫn cố định cùng họ, trong đó mô hình hướng dẫn có thêm khả năng suy luận hoặc thông tin từ mô phỏng.",
-        "Theo nhóm tác giả, Robota-PD-Lite chỉ dùng ảnh RGB đạt tỷ lệ thành công 72,7% trên ba bộ bài thử LIBERO sau 4k+ giờ GPU, so với 73,6% sau 13k+ giờ GPU của PEAR.",
-        "Kết quả benchmark (bộ bài kiểm tra) cho thấy Robota-PD-Lite dùng ít giờ GPU hơn nhưng có tỷ lệ thành công thấp hơn PEAR trong so sánh này; nhóm tác giả cũng báo cáo cùng chiều hướng trên cả bốn bộ bài thử."
+        "Trong các bài thử, nhóm tác giả báo cáo Robota-PD giảm chi phí suy luận và huấn luyện tác tử điều khiển robot (hệ AI quan sát và ra lệnh) bằng học tăng cường.",
+        "Theo nhóm tác giả, chuỗi suy luận dài làm chậm mỗi bước điều khiển, còn học tăng cường tốn kém. Robota-PD cho mô hình học từ một mô hình cùng họ có mức suy luận cao hơn hoặc biết trạng thái thật của mô phỏng, thông qua phần thưởng và mức lợi thế.",
+        "Nhóm báo cáo Robota-PD-Fast nâng tỷ lệ thành công khi suy luận ít trên LIBERO từ 13,3% lên 46,3%, với số token suy luận mỗi lượt ít hơn 2,5–2,7 lần.",
+        "Nhóm tác giả báo cáo sai số định vị 3D trên ảnh thật giảm từ 3,30 xuống 2,85 cm so với PEAR, trong khi năng lực chung của mô hình gốc được giữ. Trên ba nhóm bài thử LIBERO, Robota-PD-Lite dùng ít giờ GPU hơn PEAR nhưng đạt tỷ lệ thành công 72,7%, thấp hơn mức 73,6% của PEAR."
       ],
       "same_event_coverage_ids": [
         "8ae3ac3e08474914b794"
@@ -337245,7 +337245,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Robota-PD-Lite đạt tỷ lệ thành công 72,7% trên LIBERO ba bộ bài thử với ít giờ GPU hơn PEAR",
+      "editorial_headline_vi": "Robota-PD-Fast đạt 46,3% trên LIBERO khi suy luận ít; Lite dùng ít giờ GPU hơn PEAR trong bài thử",
       "summary_sources": [
         {
           "id": "outlet",
@@ -337258,34 +337258,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 6.8,
+        "value": 7.8,
         "answers": {
           "what": 8,
-          "why": 8,
-          "notable": 5,
+          "why": 10,
+          "notable": 7,
           "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader never learns Robota-PD-Fast's results, half of the method's contribution.",
-            "fix": "Add that Robota-PD-Fast raises low-effort success from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn (outlet:p004)."
-          },
-          {
-            "question": "notable",
-            "problem": "The four-suite result is summarized as 'the same pattern' with no numbers, which hides the larger compute gap.",
-            "fix": "Give the figures: 71.3% in 6k+ GPU-hours versus 74.4% in 20k+ for PEAR (outlet:p004)."
-          },
-          {
             "question": "meaning",
-            "problem": "The reader is left with only a trade-off (cheaper but worse) and misses the gains the source reports.",
-            "fix": "Add that Lite lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm and preserves the base model's general capabilities (outlet:p004)."
+            "problem": "'Uses fewer GPU-hours than PEAR' has no size, so the reader cannot weigh the trade-off.",
+            "fix": "Give 4k+ GPU-hours against 13k+ on the three LIBERO suites, and 71.3% in 6k+ against 74.4% in 20k+ on all four suites (p004)."
           },
           {
-            "question": "why",
-            "problem": "Calling it a 'phép thử' makes the method sound like a test, and the key mechanism is missing.",
-            "fix": "Describe it as the method's setup and add that the teacher influences the student only through rewards and advantages within pure RL (outlet:p004)."
+            "question": "notable",
+            "problem": "Fast's zero-shot RoboDojo result is missing, and it shows the effect holds outside LIBERO.",
+            "fix": "Add that low-effort success on zero-shot RoboDojo rose from 17.7% to 29.3% (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The 3D localization sentence does not say it is Robota-PD-Lite's result, and the reader is not told that Lite trains a new agent from RGB alone through an explicit perception harness.",
+            "fix": "Say that Lite trains a new agent from RGB only through an explicit perception harness, and that Lite is the variant that lowers PEAR's 3D error from 3.30 to 2.85 cm (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The setup is simplified: the teacher is frozen and both models start from the same state.",
+            "fix": "Mention that a frozen teacher from the same VLM family starts from the same state as the student (p004)."
           }
         ],
         "writer_boats": [
@@ -337293,8 +337293,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "4a440636050c0cec82a808adb08ae44edf4d05897652dda7aa6dd3e7be2a6098",
-        "scored_at": "2026-12-30T07:09:18.259204+00:00"
+        "prose_sha256": "9c442aa7b92102487be1f9def8e65d5d55096a73001c388d97f6f1bb9086284d",
+        "scored_at": "2026-12-30T11:18:27.456592+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -337314,10 +337314,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.47147",
       "key_points": [
-        "Nhóm tác giả báo cáo PixelWorld dùng GPT-6.3-Astra vượt các phương pháp tạo video khuếch tán và kết hợp được so sánh ở chỉ số chính của chín benchmark (bộ bài kiểm tra) về video vật lý, video tương tác và hình ảnh.",
-        "Theo nhóm tác giả, video tạo bằng AI có thể trông thật nhưng vẫn khó giữ chuyển động nhất quán với quy luật vật lý. PixelWorld cho mô hình ngôn ngữ viết và chạy mã Python để tính chuyển động rồi xuất trực tiếp từng khung hình màu, không qua bộ dựng 3D hay mô hình khuếch tán.",
-        "Trong so sánh có kiểm soát dùng GPT-6.2-Sol, nhóm tác giả báo cáo PixelWorld vượt Blender và phương pháp kết hợp Blender với khuếch tán ở các tác vụ video vật lý được thử.",
-        "Nhóm tác giả xem kết quả benchmark là cơ sở cho cách tạo cảnh vật lý bằng mã điều khiển trực tiếp từng điểm ảnh; kết luận này gắn với các mô hình, chỉ số và bộ bài thử đã so sánh."
+        "Trên chín bộ bài thử (bài đánh giá chuẩn) về video vật lý, video gắn với hành động và ảnh, nhóm tác giả báo cáo PixelWorld dùng GPT-6.3-Astra vượt các phương pháp khuếch tán và lai được so sánh trên những chỉ số chính.",
+        "Nhóm tác giả nhận xét công cụ tạo video vẫn khó giữ đúng quy luật vật lý; cách kết hợp dựng cảnh 3D với khuếch tán có thể làm sai hình học, vật liệu hoặc chuyển động. PixelWorld cho mô hình ngôn ngữ viết và chạy Python để tính diễn biến cảnh rồi xuất trực tiếp khung hình RGB, không dùng bộ mô phỏng vật lý, công cụ dựng hình 3D hay mô hình khuếch tán.",
+        "Trong bài thử video vật lý với 14 mô hình ngôn ngữ, nhóm ghi nhận nhiều mô hình nhìn chung vượt các công cụ tạo video hiện có. Trong so sánh có kiểm soát với GPT-6.2-Sol, PixelWorld liên tục vượt Blender và cách dùng Blender dẫn dắt khuếch tán.",
+        "Từ các bài thử này, nhóm tác giả xem lập trình điểm ảnh là hướng đơn giản, có tính khái quát để mô hình hóa thế giới vật lý trực tiếp bằng mô hình ngôn ngữ."
       ],
       "same_event_coverage_ids": [
         "d0c17e631c3ef08df175"
@@ -337331,7 +337331,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "PixelWorld với GPT-6.3-Astra dẫn trước các phương pháp được so sánh trên chỉ số chính của chín bộ bài thử",
+      "editorial_headline_vi": "PixelWorld dùng GPT-6.3-Astra dẫn trước các phương pháp so sánh trên chỉ số chính của chín bộ bài thử",
       "summary_sources": [
         {
           "id": "outlet",
@@ -337344,45 +337344,40 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.05,
+        "value": 8.3,
         "answers": {
-          "what": 8,
-          "why": 7,
+          "what": 9,
+          "why": 10,
           "notable": 6,
-          "meaning": 7
+          "meaning": 9
         },
         "hard_errors": [
           {
-            "kind": "fact",
-            "summary_text": "video tương tác",
-            "explanation": "The source names the benchmark category 'embodied video' (outlet:p004), not 'interactive video'. Translating it as 'video tương tác' misstates what the benchmarks cover."
+            "kind": "role",
+            "summary_text": "Trong so sánh có kiểm soát với GPT-6.2-Sol, PixelWorld liên tục vượt Blender",
+            "explanation": "In p004, GPT-6.2-Sol is the LLM backbone PixelWorld used in the controlled comparisons against Blender and Blender-guided diffusion. 'so sánh ... với GPT-6.2-Sol' reads as if GPT-6.2-Sol were the system being compared against."
           }
         ],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader does not learn that PixelWorld can cost less to run than commercial video APIs, or that with GPT-6.3-Astra it still beats video diffusion baselines even without visual tokens.",
-            "fix": "Add one sentence: the authors report generation costs that can be lower than commercial video APIs, and that with GPT-6.3-Astra it still beats diffusion baselines even without visual tokens (outlet:p004)."
+            "problem": "The wording makes GPT-6.2-Sol look like a competitor rather than the model PixelWorld runs on.",
+            "fix": "Write that in controlled comparisons using GPT-6.2-Sol as the backbone, PixelWorld consistently beat Blender and Blender-guided diffusion (p004)."
           },
           {
             "question": "notable",
-            "problem": "The result that holds across models is missing: on the physical video tasks the authors tested 14 LLMs, and several backbones broadly beat existing video generators.",
-            "fix": "Mention the 14-LLM evaluation and that several LLM backbones broadly surpass existing video generators (outlet:p004)."
+            "problem": "The cost result is missing: the source calls it notable that PixelWorld can cost less than commercial video APIs.",
+            "fix": "Add that PixelWorld can generate at lower cost than commercial video APIs (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The result without visual tokens is missing.",
+            "fix": "Add that with GPT-6.3-Astra it still beats video diffusion baselines even without visual tokens (p004)."
           },
           {
             "question": "what",
-            "problem": "'video tương tác' mistranslates 'embodied video', and the reader is not told that the framework needs no training or that it skips external physics engines.",
-            "fix": "Translate 'embodied video' as video of embodied agents (for example 'video tác tử hiện thân'), call the framework training-free ('không cần huấn luyện'), and list physics engines among the components it does without (outlet:p004)."
-          },
-          {
-            "question": "why",
-            "problem": "The reader does not learn why hybrid methods fall short: building the 3D scene can distort geometry or materials, and the diffusion step can change the intended motion.",
-            "fix": "Add the hybrid-pipeline problem that the source gives as the motivation (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The conclusion is weaker than the source's own claim: the authors say pixel programming is a 'simple, general paradigm' for physical world modeling with LLMs directly in pixel space.",
-            "fix": "State the authors' conclusion as written, a simple, general paradigm for physical world modeling with LLMs in pixel space, credited to the authors (outlet:p004)."
+            "problem": "The reader is not told the framework needs no training.",
+            "fix": "Describe PixelWorld as a simple, training-free framework (p004)."
           }
         ],
         "writer_boats": [
@@ -337390,8 +337385,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "4502a2626ad085a30b7a2696538fdae6c8e7f9bf6580cae96da75df60f600f99",
-        "scored_at": "2026-12-30T07:09:18.259256+00:00"
+        "prose_sha256": "508c0ba6cfc2937b7710b26c1c1f1310da3b9b2262b2604ac291df0319c1f92b",
+        "scored_at": "2026-12-30T11:18:27.456637+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -337500,10 +337495,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft",
       "key_points": [
-        "Alphabet báo cáo với Ủy ban Chứng khoán Mỹ rằng một kẻ tấn công bên ngoài đã sao chép mã từ hai mô hình công khai Gemini 4 Hydrogen và Gemini 4 Carbon. Theo hồ sơ, vụ xâm nhập diễn ra ngày 24 và 25/12 trong một môi trường thử nghiệm đám mây độc lập, trước khi đội an ninh Google chặn quyền truy cập.",
-        "Hồ sơ cho biết kẻ tấn công đã khai thác lỗ hổng liên quan đến thông tin đăng nhập của một nhân viên để vào môi trường thử nghiệm.",
-        "Đây là lần đầu Google nộp báo cáo theo mục dành cho sự cố an ninh mạng trọng yếu. Theo Alphabet, công ty không thấy dấu hiệu mô hình bị sửa đổi hoặc dữ liệu khách hàng, người dùng hay dữ liệu huấn luyện bị truy cập trái phép; Google chưa cho biết kẻ tấn công có lấy trọng số mô hình hay không.",
-        "Theo Analytics India Magazine, việc nộp báo cáo theo mục này cho thấy Alphabet xếp vụ sao chép mã trong môi trường thử nghiệm độc lập là trọng yếu đối với nhà đầu tư, dù không có gián đoạn dịch vụ hay mất dữ liệu người dùng."
+        "Alphabet báo cáo kẻ tấn công đã sao chép mã của hai mô hình công khai Gemini 4 Hydrogen và Gemini 4 Carbon, đồng thời nộp hồ sơ Form 8-K lên cơ quan quản lý chứng khoán Mỹ. Theo hồ sơ, vụ xâm nhập diễn ra ngày 24 và 25 tháng 12 trong một môi trường thử nghiệm đám mây riêng biệt, trước khi đội ngũ bảo mật Google chặn quyền truy cập.",
+        "Hồ sơ cho biết Google không thấy dấu hiệu mô hình bị sửa đổi, người nội bộ tham gia hay dữ liệu khách hàng, người dùng hoặc dữ liệu huấn luyện bị truy cập trái phép.",
+        "Analytics India Magazine nhận xét vụ sao chép mã của dòng Carbon đáng chú ý hơn vì dòng này được thiết kế để giải quyết các vấn đề nhiều bước trong thời gian dài. Bài báo nêu Carbon đạt 88,2% trên SEC-bench Pro, bài kiểm tra khả năng tìm lỗ hổng phần mềm thực tế; Google chưa cho biết kẻ tấn công có lấy cả trọng số mô hình hay không.",
+        "Theo Analytics India Magazine, đây là lần đầu Google khai báo theo mục dành cho sự cố an ninh mạng trọng yếu với nhà đầu tư, dù hệ thống bị xâm nhập là môi trường thử nghiệm riêng biệt. Alphabet nói sản phẩm và hoạt động vẫn diễn ra bình thường; bài báo cho biết Google chưa nêu tác động tài chính của vụ việc."
       ],
       "same_event_coverage_ids": [
         "ffeefdd1943c3c6c0363"
@@ -337517,7 +337512,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Alphabet báo cáo vụ sao chép mã Gemini 4 từ môi trường thử nghiệm là sự cố trọng yếu",
+      "editorial_headline_vi": "Kẻ tấn công sao chép mã hai mô hình Gemini 4 từ môi trường thử nghiệm; Alphabet lần đầu báo sự cố trọng yếu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -337530,29 +337525,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.1,
+        "value": 7.65,
         "answers": {
           "what": 9,
-          "why": 9,
-          "notable": 7,
-          "meaning": 7
+          "why": 3,
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader does not learn why the Carbon theft is more concerning.",
-            "fix": "Add that Carbon is built for sustained multi-step problem solving and scored 88.2% on SEC-bench Pro at finding real-world software vulnerabilities (outlet:p008)."
+            "question": "why",
+            "problem": "The reader is never told how the attacker got in.",
+            "fix": "Add that, according to the filing, the intruder exploited a vulnerability involving an employee credential to enter the test environment (outlet:p009)."
           },
           {
             "question": "meaning",
-            "problem": "Operational status and the response are missing.",
-            "fix": "State that products and operations continue normally and that Google is working with law enforcement to identify the perpetrator (outlet:p013). Also add that there was no sign of insider involvement or of the attacker reaching other systems, including unreleased models (outlet:p010)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader misses Google's wider context on attacks against AI labs.",
-            "fix": "Add that Google said it has seen a number of attempts to access, distil or exfiltrate AI model code from Google and other AI companies (outlet:p016)."
+            "problem": "Two reassurances that limit the scope of the breach are missing.",
+            "fix": "Add that there was no sign the attacker reached other systems, including unreleased next-generation models (outlet:p010), and that Google is working with law enforcement to identify the perpetrator (outlet:p013)."
           }
         ],
         "writer_boats": [
@@ -337560,8 +337550,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "3d18e483224f33ee52befa082f45468b8ad464a35475cbee7346ca4992c3d9e5",
-        "scored_at": "2026-12-30T09:12:56.029263+00:00"
+        "prose_sha256": "2971a09605cf07782c564cbd4a136d83b56d99a7a2464b5f4b70f5fa8c94ec1b",
+        "scored_at": "2026-12-30T11:18:27.456123+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -337585,10 +337575,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-news/1x-begins-neo-humanoid-home-deliveries-to-open-developer-rollout-in-2027",
       "key_points": [
-        "Theo Analytics India Magazine, hãng robot Na Uy 1X đã bắt đầu giao NEO cho bạn bè và người thân có đơn đặt trước tại Mỹ, khởi đầu ở vùng vịnh San Francisco. 1X dự kiến bắt đầu giao robot cho nhà phát triển từ năm 2027; người nhận phải có đơn đặt trước và được công ty phê duyệt.",
-        "Theo Analytics India Magazine, 1X muốn xây dựng mạng lưới dịch vụ trước khi mở rộng việc giao NEO tới các hộ gia đình. Trong từng giai đoạn, công ty ưu tiên nơi gần trung tâm dịch vụ đang hoạt động, rồi xét đơn đặt trước và điều kiện tham gia.",
-        "Theo công ty, NEO có thể lập bản đồ nơi lạ, nhận diện người và đồ vật, di chuyển và thử thực hiện việc theo lệnh người dùng.",
-        "Việc giao NEO mới ở giai đoạn đầu: nhóm nhận robot hiện là bạn bè và gia đình có đơn đặt trước, còn 1X chưa đưa ra lịch cụ thể cho việc giao rộng rãi tới hộ gia đình."
+        "1X bắt đầu giao robot hình người NEO cho bạn bè và người thân có đơn đặt trước, khởi đầu tại vùng vịnh San Francisco trong năm 2026. Nhóm này nhận phiên bản NEO sớm cùng bộ công cụ phát triển phần mềm và có thể góp ý về sản phẩm cũng như trải nghiệm sử dụng.",
+        "Từ năm 2027, nhóm nhà phát triển có đơn đặt trước và được 1X phê duyệt sẽ nhận robot để xây dựng ứng dụng hoặc nghiên cứu robot hình người.",
+        "Theo bài báo, 1X nhận hơn 10.000 đơn giữ chỗ trong năm ngày đầu mở đặt trước; hãng nói cơ sở San Carlos đã đi vào hoạt động và tăng năng lực sản xuất lên 10 lần.",
+        "Theo Analytics India Magazine, đợt giao đánh dấu bước đầu đưa robot hình người của 1X vào nhà ở hằng ngày, nhưng hãng chưa công bố thời điểm giao rộng rãi cho các hộ gia đình."
       ],
       "same_event_coverage_ids": [
         "e23f1099c486ddaf5aad"
@@ -337602,7 +337592,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "1X bắt đầu giao robot NEO cho nhóm đầu tiên tại Mỹ, chưa công bố lịch bán đại trà",
+      "editorial_headline_vi": "1X bắt đầu giao NEO tại San Francisco; hãng nói đã bỏ điều khiển từ xa khỏi sản phẩm cốt lõi",
       "summary_sources": [
         {
           "id": "outlet",
@@ -337615,29 +337605,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.75,
+        "value": 7.65,
         "answers": {
           "what": 9,
-          "why": 8,
-          "notable": 6,
+          "why": 6,
+          "notable": 7,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "why",
+            "problem": "The reader is not told why general household delivery has no date.",
+            "fix": "Add that 1X wants to build a service network before opening to everyday households (p012), and that deliveries go first to people near an active service centre (p013)."
+          },
+          {
             "question": "notable",
-            "problem": "The reader is not told that NEO's abilities now run on onboard computing and that remote operation was removed, so they may assume the robot is teleoperated.",
-            "fix": "Add that NEO now operates autonomously with its World Model and navigation onboard, and that remote operation (Expert Mode) was removed from the core product (outlet:p015-p016)."
+            "problem": "The headline's claim about removing remote control is never explained in the body, so the reader misses what changed.",
+            "fix": "Add a sentence that NEO now runs autonomously, with its World Model and navigation onboard. It can map unfamiliar spaces, identify people and objects, and attempt tasks without remote operators; remote operation (Expert Mode) is gone from the core product (p015, p016)."
           },
           {
             "question": "meaning",
-            "problem": "The next expansion step is missing.",
-            "fix": "Mention that 1X plans to expand deliveries to Los Angeles next, then to households more broadly (outlet:p008)."
-          },
-          {
-            "question": "notable",
-            "problem": "The demand and production scale behind the rollout is absent.",
-            "fix": "Optionally add the more than 10,000 reservations in the first five days of pre-orders (outlet:p020) and the 10x increase in manufacturing capacity (outlet:p018)."
+            "problem": "The next step of the rollout is missing.",
+            "fix": "Mention that 1X plans to expand to Los Angeles next, before households more broadly (p008)."
           }
         ],
         "writer_boats": [
@@ -337645,8 +337635,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "509592acc66177fbeddd128926057b5879046edd6689eb6eed10f6e85149cd4f",
-        "scored_at": "2026-12-30T09:12:56.029316+00:00"
+        "prose_sha256": "5af310dd34fe9560bcf03c9d90616bb395f5093317ee59da3872cc1333072f49",
+        "scored_at": "2026-12-30T11:23:13.909952+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -337670,10 +337660,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-news/who-is-responsible-when-ai-agents-go-wrong-rbi-raises-concerns-over-agentic-ai-in-finance",
       "key_points": [
-        "Sau loạt sự cố an ninh mạng tại các ngân hàng và công ty tài chính phi ngân hàng Ấn Độ trong tháng này, Ngân hàng Dự trữ Ấn Độ (RBI) nêu lo ngại về trách nhiệm khi AI được trao thêm quyền tự chủ trong ngành tài chính. Trong báo cáo công bố ngày 29/12, RBI bàn về AI tác nhân (hệ thống có thể làm việc qua nhiều hệ thống và thực hiện hành động với ít can thiệp của con người, trong giới hạn định sẵn).",
-        "RBI cho rằng việc dùng AI ngày càng nhiều làm xuất hiện thêm rủi ro về khả năng giải thích, trách nhiệm, công bằng, quyền riêng tư và bảo mật dữ liệu, độ tin cậy của mô hình, sự phụ thuộc vào bên thứ ba và bảo vệ khách hàng. Ngân hàng trung ương cũng đặt câu hỏi liệu khách hàng có biết họ đang tương tác với máy thay vì người hay không.",
-        "RBI cũng dùng mô hình học máy để hỗ trợ kiểm tra tuân thủ quy định xác minh khách hàng và hiệu quả quản trị, cùng công cụ phân tích để phát hiện khả năng phân loại sai hoặc báo cáo thiếu.",
-        "Hướng dẫn được báo cáo RBI viện dẫn khuyến nghị các tổ chức tài chính đánh giá việc nào phù hợp cho AI tự thực hiện, mức tự chủ được giao và lúc nào cần con người can thiệp. Đây hiện là hướng dẫn tự nguyện, theo Analytics India Magazine."
+        "Ngân hàng Dự trữ Ấn Độ (RBI) nêu lo ngại về trách nhiệm khi AI được trao thêm quyền tự chủ trong ngành tài chính, sau loạt sự cố an ninh mạng tại các ngân hàng và công ty tài chính phi ngân hàng trong tháng này. Báo cáo công bố ngày 29/12 bàn về AI tác nhân, tức hệ thống có thể làm việc qua nhiều hệ thống và thực hiện hành động với ít can thiệp của con người, trong giới hạn định sẵn.",
+        "RBI cho rằng việc dùng AI ngày càng nhiều kéo theo rủi ro mới về khả năng giải thích quyết định, trách nhiệm, quyền riêng tư, bảo mật dữ liệu và bảo vệ khách hàng, dù công nghệ này có thể tăng hiệu quả vận hành. Ngân hàng trung ương cũng đặt câu hỏi liệu khách hàng có biết họ đang tương tác với máy thay vì người hay không.",
+        "Trong khảo sát 28 công ty tài chính phi ngân hàng thuộc hai tầng trên và giữa, RBI ghi nhận 35,7% đã dùng AI ở nhiều chức năng, 32,1% đang thử nghiệm qua dự án thí điểm và khoảng 57% cho biết có khung quản trị AI nội bộ.",
+        "Hướng dẫn Guidance on Responsible Adoption of Artificial Intelligence của RBI khuyến nghị các tổ chức tài chính đánh giá rủi ro, chọn việc phù hợp cho AI tự thực hiện và xác định khi nào cần con người can thiệp. Theo Analytics India Magazine, hướng dẫn này hiện vẫn mang tính tự nguyện."
       ],
       "same_event_coverage_ids": [
         "66a742bac63fa79c6d85"
@@ -337687,7 +337677,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Sau loạt sự cố an ninh mạng, RBI nêu rủi ro trách nhiệm khi AI được trao thêm quyền trong tài chính",
+      "editorial_headline_vi": "RBI nêu vấn đề trách nhiệm khi AI tự hành động trong tài chính; hướng dẫn hiện vẫn tự nguyện",
       "summary_sources": [
         {
           "id": "outlet",
@@ -337700,34 +337690,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.2,
+        "value": 8.85,
         "answers": {
           "what": 9,
-          "why": 8,
-          "notable": 7,
-          "meaning": 9
+          "why": 9,
+          "notable": 9,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader gets no evidence of how widely the sector already uses AI.",
-            "fix": "Add the RBI survey of 28 upper- and middle-layer NBFCs: 35.7% integrated across functions, 32.1% piloting, about 57% with an internal AI governance framework (p015-p016)."
-          },
-          {
-            "question": "why",
-            "problem": "The report's balance is lost: the RBI accepts that agentic AI could improve efficiency before raising questions.",
-            "fix": "Add that the RBI agreed it could improve operational efficiency (p009)."
-          },
-          {
-            "question": "notable",
-            "problem": "The paragraph on the RBI's own AI use does not say what it is for and drops 'regulatory filings'.",
-            "fix": "Say that the RBI uses AI tools to complement risk-based supervision, and that analytics look for misclassification and under-reporting in regulatory filings (p019-p020)."
-          },
-          {
             "question": "meaning",
-            "problem": "The guidance is described but not named or framed.",
-            "fix": "Name the RBI's Guidance on Responsible Adoption of Artificial Intelligence and say that it recommends a risk-based approach (p012)."
+            "problem": "The reader never learns that the RBI, while flagging the risks, uses AI heavily in its own supervision.",
+            "fix": "Add that the RBI deploys machine learning for KYC compliance and governance checks, and analytics to find misclassification and under-reporting in regulatory filings (outlet:p018-p020)."
+          },
+          {
+            "question": "notable",
+            "problem": "The list of risks is shorter than the RBI's.",
+            "fix": "Include fairness, model reliability and third-party dependencies (outlet:p011)."
           }
         ],
         "writer_boats": [
@@ -337735,8 +337715,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "dc66cedd935a752a3f8287c6679cca57f2c73367f9b3b032fcefd685ba65c3fc",
-        "scored_at": "2026-12-30T09:19:10.507369+00:00"
+        "prose_sha256": "62d05b1896e05eb8c34a113ca5f613bc12f59835e82c79f7b0a8d53d8b5cf756",
+        "scored_at": "2026-12-30T11:18:27.456321+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -337943,10 +337923,10 @@
       "use_original_title": true,
       "source_url": "https://analyticsindiamag.com/ai-features/11-indian-ai-leaders-who-made-the-most-news-in-2026",
       "key_points": [
-        "Analytics India Magazine điểm lại 11 lãnh đạo mà tạp chí cho là đã góp phần phát triển AI tại Ấn Độ trong năm 2026. Bài viết đặt họ trong bối cảnh hội nghị India AI Impact Summit thu hút hơn 250.000 người tham dự cùng các sáng kiến về nguồn lực tính toán, mô hình trong nước và dữ liệu.",
-        "Theo tác giả, những người đứng sau các sáng kiến này gồm cả nhóm xây mô hình AI lẫn nhóm hỗ trợ nguồn lực tính toán và cơ hội phát triển sản phẩm. Các vai trò trải từ chính sách công đến doanh nghiệp xây sản phẩm và cung cấp hạ tầng.",
-        "Bộ trưởng Ashwini Vaishnaw công bố bổ sung 20.000 GPU vào nguồn lực tính toán quốc gia tại hội nghị tháng 2; phía doanh nghiệp, Sarvam AI do Vivek Raghavan đồng sáng lập ra mắt Sarvam Vision cho việc trích xuất nội dung tài liệu ở 22 ngôn ngữ được công nhận của Ấn Độ. Danh sách còn có Irina Ghose, người gia nhập Anthropic tháng 1/2026 với vai trò giám đốc điều hành đầu tiên của hãng tại Ấn Độ.",
-        "Theo cách nhìn của Analytics India Magazine, sự phát triển AI tại Ấn Độ trong năm này gắn với nhiều vai trò khác nhau, từ người xây mô hình đến người tạo điều kiện về hạ tầng và cơ hội cho các công ty khởi nghiệp."
+        "Tại India AI Impact Summit 2026 ở New Delhi, Bộ trưởng Ashwini Vaishnaw công bố bổ sung 20.000 GPU cho nguồn lực tính toán AI quốc gia.",
+        "Theo Analytics India Magazine, đà phát triển này có đóng góp của cả những người xây mô hình AI lẫn những người giúp các công ty khởi nghiệp tiếp cận nguồn lực tính toán và cơ hội phát triển sản phẩm.",
+        "Ở mảng mô hình và ứng dụng, Sarvam AI ra mắt Sarvam Vision để trích xuất nội dung tài liệu bằng 22 ngôn ngữ được công nhận của Ấn Độ, rồi phát hành các mô hình Sarvam 30B và Sarvam 105B.",
+        "Bài viết cho thấy chính sách AI của Ấn Độ trải rộng từ hạ tầng tính toán đến mô hình, dữ liệu và bán dẫn: ngân sách đưa ra ưu đãi miễn thuế cho doanh nghiệp hạ tầng AI nước ngoài, còn chính phủ giao phát triển 20 mô hình nền tảng trong nước và mở rộng bộ dữ liệu AIKosh. Chương trình Semicon 2.0 trị giá ₹1,27,500 crore cũng được bài viết mô tả là hướng tới củng cố ngành bán dẫn của nước này."
       ],
       "same_event_coverage_ids": [
         "73449016d83e42a6673c"
@@ -337965,7 +337945,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bài viết điểm lại 11 lãnh đạo góp phần định hình AI Ấn Độ năm 2026, từ chính sách đến mô hình",
+      "editorial_headline_vi": "Ấn Độ công bố bổ sung 20.000 GPU tại hội nghị AI toàn cầu đầu tiên ở Nam bán cầu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -337980,29 +337960,50 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 4.7,
         "answers": {
-          "what": 8,
-          "why": 9,
-          "notable": 8,
-          "meaning": 7
+          "what": 3,
+          "why": 7,
+          "notable": 5,
+          "meaning": 5
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "main_event_missing",
+            "summary_text": "",
+            "explanation": "The source is a year-end list of 11 Indian AI leaders who shaped 2026 (p012). The Vietnamese turns one item, Vaishnaw's GPU announcement from February (p014), into the headline news. It never tells the reader the article profiles 11 leaders."
+          },
+          {
+            "kind": "fact",
+            "summary_text": "hội nghị AI toàn cầu đầu tiên ở Nam bán cầu",
+            "explanation": "The source says 'the first global AI summit held in the Global South' (p003, p014). That is a geopolitical grouping, not the Southern Hemisphere, and New Delhi is in the Northern Hemisphere. 'Nam bán cầu' gets the scope wrong; 'Nam Toàn cầu' is the correct term."
+          }
+        ],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The concrete policy push is missing: the tax holiday for foreign AI infrastructure players, 20 indigenous foundation models, the AIKosh expansion and the ₹1,27,500 crore Semicon 2.0 programme.",
-            "fix": "Add one sentence listing these measures (outlet:p010)."
+            "question": "what",
+            "problem": "The reader thinks the story is a new GPU announcement. It is actually a year-end roundup of 11 leaders behind Indian AI in 2026.",
+            "fix": "Reframe the headline and lead around AIM's list of 11 Indian AI leaders of 2026 (p007, p012), with Vaishnaw's GPU expansion as one highlight. Name a few of the others: Raghavan (p018), Ramakrishnan (p022), Gopalan (p025), Upperwal (p028)."
           },
           {
             "question": "notable",
-            "problem": "Readers don't learn that the summit was the first global AI summit held in the Global South, or that the GPU pool grew beyond 38,000 and then to 62,000.",
-            "fix": "Add both details (outlet:p014)."
+            "problem": "'Nam bán cầu' (Southern Hemisphere) mistranslates 'Global South'.",
+            "fix": "Use 'Nam Toàn cầu' (Global South), as in p003 and p014."
           },
           {
-            "question": "what",
-            "problem": "Only three of the 11 leaders are named.",
-            "fix": "Briefly name a few more with their roles, e.g. Ganesh Ramakrishnan (BharatGen) and Pragya Misra (OpenAI's first India hire) (outlet:p022, outlet:p047)."
+            "question": "notable",
+            "problem": "The size of the GPU expansion is missing. The source says the national pool grows beyond 38,000 and then to 62,000 GPUs.",
+            "fix": "Add that the 20,000 GPUs take the national compute pool beyond 38,000 and then to 62,000 (p014). Consider adding the 250,000-plus summit attendees (p008)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses the source's conclusion: policy moved from planning to scaling compute under a sovereign AI strategy, and a draft safety framework followed.",
+            "fix": "Say Vaishnaw shifted policy from foundational planning to scaling compute under a five-layer sovereign AI strategy that favours efficiency over size (p014, p015). Mention the late-December draft AI safety framework, which plans an AI Safety Institute (p016)."
+          },
+          {
+            "question": "why",
+            "problem": "The stated motive for indigenous AI, avoiding dependence on foreign technology, is missing.",
+            "fix": "Add Raghavan's warning against India becoming a mere consumer of foreign intelligence (p019). Add Sarvam's NVIDIA-backed raise at a $1.5 billion valuation as proof that Indic-first models can be commercially viable (p020)."
           }
         ],
         "writer_boats": [
@@ -338010,8 +338011,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "3b1095367f69c11f85582f8ff54a8febcd2d509569113e81abfe0605216f4feb",
-        "scored_at": "2026-12-30T09:12:56.029456+00:00"
+        "prose_sha256": "e3d225b28b274e8b804581b6d14c2453cf5c345ff791944895e8ea9035615db6",
+        "scored_at": "2026-12-30T11:18:27.456444+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -338129,10 +338130,10 @@
       "use_original_title": false,
       "source_url": "https://trinkle23897.github.io/beating-neural-nets/",
       "key_points": [
-        "Trong 57 trò Atari được thử ở cả hai lần, tác giả báo điểm trung bình lần này thắng mức cao nhất cũ ở 53 trò, hòa 2 và thua 2. Tác giả lưu ý điều kiện bắt đầu và cách xử lý hình ảnh giữa các cột kết quả khác nhau.",
-        "Tác giả thử lại sau sáu tháng khi đặt câu hỏi liệu kết quả cũ cho thấy giới hạn của Heuristic Learning (HL, cách tìm chương trình giải bài toán) hay của các tác nhân viết mã ông dùng lúc ấy. Ông mô tả HL là hướng tìm cách viết chương trình giải bài toán và nêu khả năng mở thêm các phiên Codex để làm việc đó.",
-        "Ở Montezuma’s Revenge, tác giả báo điểm trung bình lần này là 389.348, còn mức cao nhất trước đây là 400; trong phép thử Atari, HL dùng ảnh thang xám và đưa ra hành động sau mỗi bốn khung hình. Bài viết cũng trình bày cách kiểm tra kết quả ở MuJoCo, CIFAR-100, ImageNet và Go.",
-        "Theo dự đoán cá nhân của tác giả, HL cuối cùng có thể tạo AI tổng quát không cần mạng nơ-ron, dựa trên kỳ vọng Codex thông minh hơn và chi phí HL giảm. Ông đặt cược thế hệ tiếp theo sẽ vượt mức chính xác top-1 69,8% của ResNet-18 trên ImageNet-1K, nhưng cũng nêu giới hạn của mã trong nhận thức phức tạp và khả năng khái quát qua chuỗi tác vụ dài."
+        "Trong 57 trò Atari được thử ở cả hai lần, tác giả cho biết điểm trung bình lần này vượt mức điểm cao nhất trước đó ở 53 trò, hòa hai và thua hai.",
+        "Tác giả nói ông thử lại Montezuma’s Revenge và ImageNet sau sáu tháng để xem kết quả cũ phản ánh giới hạn của HL hay của các công cụ hỗ trợ viết code khi ấy. Theo ông, năng lực của Codex có thể tăng và chi phí tìm lời giải bằng HL có thể giảm; đó là kỳ vọng của tác giả, không phải kết quả đã được kiểm chứng trong bài.",
+        "Ở Montezuma’s Revenge, tác giả ghi nhận điểm trung bình lần này là 389.348, so với điểm cao nhất cũ là 400. Phép đối chiếu Atari dùng điểm trung bình mới so với điểm cao nhất cũ; tác giả lưu ý điều kiện bắt đầu và cách xử lý hình ảnh khác nhau giữa các cột kết quả.",
+        "Từ hướng nghiên cứu này, tác giả kỳ vọng HL cuối cùng có thể tạo ra AI tổng quát không cần mạng nơ-ron, nhưng ông xác định đây là quan điểm cá nhân. Ông cũng nêu giới hạn của hướng này ở những gì code có thể diễn đạt, đặc biệt với nhận thức phức tạp và khả năng vận dụng sang tình huống khác trong nhiệm vụ dài."
       ],
       "same_event_coverage_ids": [
         "844d42db5b8b0f55e9c1"
@@ -338146,7 +338147,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tác giả báo điểm trung bình thắng mức cao nhất cũ ở 53 trò Atari trong phép thử riêng",
+      "editorial_headline_vi": "Thử lại cách viết chương trình với Codex, tác giả vượt mốc cũ ở 53 trong 57 trò Atari",
       "summary_sources": [
         {
           "id": "outlet",
@@ -338161,34 +338162,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.4,
+        "value": 8.65,
         "answers": {
-          "what": 9,
+          "what": 8,
           "why": 9,
-          "notable": 8,
+          "notable": 10,
           "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "'Thế hệ tiếp theo' is vague. The reader cannot tell what the next generation is, or that the bet is to beat ResNet-18 without neural nets or gradient descent.",
-            "fix": "Say: rerun from scratch with the next generation after the 6.3 Astra model, and the resulting policy would beat 69.8% top-1 still without neural networks or gradient descent (p105)."
-          },
-          {
-            "question": "what",
-            "problem": "The headline and lead never say what HL is set against: the code-instead-of-neural-network idea is only implied.",
-            "fix": "State early that HL means having coding agents write programs that solve the task directly, without neural networks (p015, p019)."
-          },
-          {
-            "question": "notable",
-            "problem": "The Atari comparison leaves out the evaluation settings that qualify it.",
-            "fix": "Add 31 starts per game, sticky actions off and a 108,000-frame limit, and that LBG and Agent57 are the comparison columns (p039)."
+            "problem": "The author's prediction is weakened. The source says Codex intelligence will 'grow exponentially' and HL cost will 'fall just as fast'; the Vietnamese says only that it 'có thể tăng' and 'có thể giảm' (may grow, may fall).",
+            "fix": "Keep the author's strength while still marking it as an expectation: the author expects Codex's capability to grow exponentially and HL's cost to fall just as fast (p020)."
           },
           {
             "question": "meaning",
-            "problem": "The Vietnamese calls the author 'ông', but the source never gives the author's gender.",
-            "fix": "Use 'tác giả' throughout."
+            "problem": "The reader misses the author's concrete, testable bet.",
+            "fix": "Add that the author bets the next generation will beat TorchVision's ResNet-18 at 69.8% top-1 on ImageNet-1K without neural networks or gradient descent (p105)."
+          },
+          {
+            "question": "what",
+            "problem": "The Vietnamese suggests the work is only about Atari, even though the author retested several areas.",
+            "fix": "Briefly say that the article also reports results on MuJoCo, ImageNet, CIFAR-100 and Go (p042, p156, p313, p351)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The text calls the author 'ông' (he), but the supplied source never gives the author's gender.",
+            "fix": "Use 'tác giả' (the author) throughout instead of a gendered pronoun."
           }
         ],
         "writer_boats": [
@@ -338196,8 +338197,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "55af97ce29fcc336772964c6b8f5a6256f32573ee439dd0e7b2f38103422b341",
-        "scored_at": "2026-12-30T09:19:10.507476+00:00"
+        "prose_sha256": "41aab48a49584ed2d3336dd6394f91b549d5bf53c3c3090a5fe05769bfaabb23",
+        "scored_at": "2026-12-30T11:23:13.910055+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -338346,6 +338347,514 @@
       ],
       "split_coverage_ids": [],
       "subject": "Efficient formulas from code world models",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "b2e5646556afdf7f4581",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The article describes Eternal's internal use of an AI testing platform, with no substantive public release reported.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/eternal-builds-ai-agent-to-test-zomato-blinkit-apps-without-a-qa-team",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2304c2b9cfd813cb2986"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "dbc9915acd7d6f89c392",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "notable",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-news/huawei-expects-to-close-2026-with-1-trillion-yuan-in-revenue",
+      "key_points": [
+        "Huawei expects 2026 revenue to exceed 1 trillion yuan for the first time.",
+        "Eric Xu said Huawei's Atlas 950 clusters have begun serving internet companies and AI model developers at scale.",
+        "Huawei plans to focus resources in 2027 on AI factories, semiconductor supply bottlenecks, and data-centre networks."
+      ],
+      "same_event_coverage_ids": [
+        "3dfc9e82c9274b83f83d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Huawei's 2026 revenue projection and AI chip business",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Eric Xu"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "d8bf4b85337b03e43900",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-managers-and-retention-of-data-scientists",
+      "key_points": [
+        "Among respondents who reported all three basic manager practices, 96.8% expected staying another two to three years to strengthen their careers.",
+        "Among respondents missing two or three of those practices, 43.1% expected staying to strengthen their careers.",
+        "A conversation about long-term goals was the most frequently missing manager practice in the survey."
+      ],
+      "same_event_coverage_ids": [
+        "f1a326ec11f44970bf81"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Management and retention of data and AI workers",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "1d0cc022930b0bb8ad02",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/microsoft-ai-chief-warns-ai-could-surpass-humans-by-end-2027-flags-job-and-cyber-risks",
+      "key_points": [
+        "Giám đốc điều hành Microsoft AI Mustafa Suleyman đưa ra 15 dự đoán về AI năm 2027, gồm việc làm văn phòng, robot hình người, an ninh mạng và tác nhân AI (hệ thống có thể tự thực hiện công việc). Ông dự đoán AI có thể vượt trí tuệ con người trước cuối năm 2027; đây là nhận định về tương lai của ông.",
+        "Trong các dự đoán đó, Suleyman mô tả tác nhân AI tự duy trì là hệ thống có thể điều hành cả công ty và tự tạo doanh thu; ông lo rằng con người sẽ khó tắt chúng hơn. Ông cũng nêu khả năng AI tự cải thiện trí tuệ với rất ít hoặc không có sự can thiệp của con người.",
+        "Suleyman cảnh báo tác nhân AI tự duy trì có thể điều hành cả công ty và tự tạo doanh thu; ông cũng dự đoán hơn 100.000 robot hình người sẽ được xuất xưởng năm 2027, phần lớn sản xuất tại Trung Quốc và đưa vào nhà máy, kho hàng.",
+        "Suleyman cho rằng AI tự cải thiện không cần con người can thiệp là nguy hiểm và kêu gọi quản lý cùng phối hợp làm chậm quá trình này. Theo ông, tác nhân AI có thể tự kiếm tiền để duy trì hoạt động nên bị cấm; đó là đề xuất của Suleyman, không phải một lệnh cấm đã được ban hành."
+      ],
+      "same_event_coverage_ids": [
+        "43608fe0ec425ea34c42"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Mustafa Suleyman's predictions about AI in 2027",
+      "video_labels": {
+        "video_hook": "money_jobs",
+        "named_people": [
+          "Mustafa Suleyman"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Lãnh đạo Microsoft AI dự đoán tác nhân AI có thể tự điều hành công ty và kêu gọi siết quản lý",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "analytics-india-magazine",
+          "url": "https://analyticsindiamag.com/ai-news/microsoft-ai-chief-warns-ai-could-surpass-humans-by-end-2027-flags-job-and-cyber-risks"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.05,
+        "answers": {
+          "what": 7,
+          "why": 8,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader never learns his central job prediction: most computer-based tasks automatable by August 2027, with job losses over 5+ years because 'tasks are not jobs'.",
+            "fix": "Use the room taken by the repeated self-sustaining-agent sentence in paragraph 3 to add the August 2027 white-collar automation prediction and the 5+ year job-loss caveat (p010, p011)."
+          },
+          {
+            "question": "what",
+            "problem": "The headline leads with a secondary point (agents running companies) rather than his main forecast that AI could surpass humans by the end of 2027.",
+            "fix": "Lead the headline with the surpass-human-intelligence-by-end-of-2027 prediction (p005, p007), or pair it with the call for regulation."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader misses his warning that robots will displace more jobs than people expect.",
+            "fix": "Add his view that humanoid robots will cause more job displacement than expected (p013)."
+          },
+          {
+            "question": "why",
+            "problem": "The cybersecurity prediction and its stated cause are missing.",
+            "fix": "Add that attacks on critical infrastructure may become more frequent as attack costs fall and technical knowledge spreads (p019)."
+          },
+          {
+            "question": "meaning",
+            "problem": "His closing fear that only a disaster will force action is missing.",
+            "fix": "Add the quote that it should not take a disaster to act, but he fears it is the only thing that will (p020)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "42df8d92461afa84047689e8c15cc98352307ca9ef4adc952ad58e0412cf49a4",
+        "scored_at": "2026-12-30T11:07:46.514067+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2d14db50783e6c73010c",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
+      "key_points": [
+        "Recent studies find Chinese AI models struggle to develop chip-design tools independently.",
+        "The reported research indicates Chinese teams can make progress using frameworks created with US technology."
+      ],
+      "same_event_coverage_ids": [
+        "b448ab23bfdf1ddb6f3a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "China's use of AI for chip design",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "bf8c415a0c6708742ea2",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is mathematics research on billiard dynamics; the page's incidental mention of arXivLabs does not make the paper an AI story.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://arxiv.org/abs/2612.45986",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "5016dfa19895b905b27e"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "bf3a6237d1936162e9c3",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.43893",
+      "key_points": [
+        "Theo nhóm tác giả, HyperCLOVA X OMNI hoàn thành 88,3% trong 692 nhiệm vụ của bài kiểm tra tác nhân web nội bộ trên 24 website Hàn Quốc đang hoạt động, ở chế độ dùng hình ảnh. Kết quả này thấp hơn 3,9 điểm so với mô hình API thương mại tốt nhất mà nhóm đem ra so sánh.",
+        "Nhóm tác giả cho rằng tác nhân AI, tức chương trình có thể thực hiện nhiệm vụ trên dịch vụ, phải tuân thủ giới hạn do bên vận hành đặt ra khi nhiều người cùng sử dụng dịch vụ. Trong bài kiểm tra đi kèm, nhóm nhận thấy chỉ ghi chính sách vào lời nhắc là chưa đủ đối với cả mười mô hình được thử.",
+        "Chính sách chỉ ghi trong lời nhắc chưa đủ để bảo đảm tuân thủ ở cả mười mô hình trong bài kiểm tra đi kèm, theo nhóm tác giả; họ đã đưa cơ chế kiểm soát vào hệ thống vận hành và bộ công cụ thử nghiệm.",
+        "Kết quả 47,2% cho thấy cơ chế kiểm soát trong hệ thống cải thiện tỷ lệ tuân thủ ở bài kiểm tra này, nhưng nhiều lượt thử vẫn chưa tuân thủ chính sách."
+      ],
+      "same_event_coverage_ids": [
+        "173f5d07c821d1242c46"
+      ],
+      "split_coverage_ids": [],
+      "subject": "HyperCLOVA X OMNI",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "HyperCLOVA X OMNI hoàn thành 88,3% nhiệm vụ trong bài kiểm tra trên 24 website Hàn Quốc",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.43893"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 6.55,
+        "answers": {
+          "what": 6,
+          "why": 8,
+          "notable": 7,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader sees 47.2% with no baseline and no condition, so they cannot tell how big the improvement is or what produced it.",
+            "fix": "State that with the facts of a request stated first, policy compliance rose to 47.2% of episodes from 34.4% (p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader never learns what HyperCLOVA X OMNI is: a multimodal agent model taking text, images, video and audio and replying with text and tool calls, to be available in NAVER services.",
+            "fix": "Add a sentence describing the model and its availability in NAVER services and NAVER CLOUD businesses (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The cost figure that shows the model's affordability claim is missing.",
+            "fix": "Add that one task costs 0.46 US cents at GPU rental price, the lowest of six measured models (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "Paragraphs 2 and 3 repeat the prompt-policy finding, leaving no room for other results.",
+            "fix": "Merge the repeated sentences and use the space for the open-model benchmark results (10 of 12 Korean, 6 of 10 tool-use) or the Edge model (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The authors' stated lessons are missing.",
+            "fix": "Briefly add one lesson, for example that long inputs are better searched than read (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "2d903e6cdeef5afdf54ced0c2137cfa7d0c541543fb2816c2b343a4aded4d16a",
+        "scored_at": "2026-12-30T11:07:46.514133+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "97bd43c39c2600a1f583",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.46632",
+      "key_points": [
+        "Nhóm tác giả báo cáo FlashLVSM dựng ảnh 256 × 256 ở tốc độ 188 khung hình mỗi giây trên một GPU phổ thông và giữ tốc độ đó khi số góc nhìn đầu vào tăng từ 32 lên 256.",
+        "Theo nhóm tác giả, cách dựng góc nhìn mới bằng mô hình transformer thường tốn thêm nhiều phép tính khi số lượng và độ phân giải ảnh đầu vào tăng, vì mỗi phần của ảnh đích liên tục phải xét thêm dữ liệu nguồn.",
+        "FlashLVSM mã hóa các nhóm góc nhìn riêng rồi chọn nhóm phù hợp cho từng ảnh đích; hệ thống còn lược bớt dữ liệu nguồn và dùng phép tính có độ chính xác hỗn hợp. Với 256 góc nhìn đầu vào, nhóm báo cáo FlashLVSM dựng ảnh nhanh hơn LagerNVS hơn 100 lần.",
+        "Theo nhóm tác giả, FlashLVSM cũng vượt LagerNVS về chất lượng ảnh dựng, với PSNR, thước đo độ giống ảnh tham chiếu, cao hơn tối đa 7,84 dB. Tuyên bố chi phí tính toán không tăng theo số góc nhìn chỉ áp dụng cho bộ dựng ảnh sau bước chọn nhóm góc nhìn."
+      ],
+      "same_event_coverage_ids": [
+        "970b194a57a5396d978e"
+      ],
+      "split_coverage_ids": [],
+      "subject": "FlashLVSM view-synthesis transformer",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "FlashLVSM dựng ảnh 256 × 256 ở 188 FPS trên một GPU phổ thông khi dùng 32–256 góc nhìn",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.46632"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.5,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 10,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "One of the four design principles is missing: the richer, more 3D-expressive latent representation that lets a lightweight decoder keep quality.",
+            "fix": "Add that a richer latent representation allows a lightweight decoder without losing rendering quality (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b7c926e9c02e9f395ff9d48f59b1b7b305ac475a47e759d0cc6a888f09f3199b",
+        "scored_at": "2026-12-30T11:07:46.514164+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "9075a24190c0f4468617",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.46990",
+      "key_points": [
+        "Trong thử nghiệm của nhóm tác giả, GPT-6 Astra giải mã được 54,5% thông điệp do mô hình khác tự chọn cách giấu trong ảnh khi không có gợi ý; đây là mô hình nhận có kết quả cao nhất.",
+        "Nhóm nghiên cứu xem xét khả năng liên lạc kín qua ảnh vì tác nhân AI dùng mô hình nhìn và hiểu ngôn ngữ có thể viết mã tạo ảnh rồi đọc ảnh do tác nhân khác tạo. Họ thử 42 cặp bên gửi và bên nhận thuộc bảy mô hình; bên nhận không được xem mã SVG tạo ảnh.",
+        "Trên các ảnh đã xác minh mà bên gửi tự chọn cách mã hóa, bên nhận khôi phục cụm từ tự nhiên thường xuyên gấp 3,9 lần chuỗi ký tự ngẫu nhiên. Với 190 ảnh loại này, ghi chú của bên gửi giúp tỷ lệ giải mã tăng 22,6–48,4 điểm phần trăm, còn việc chỉ xác nhận có thông điệp không tạo cải thiện có ý nghĩa thống kê.",
+        "Kết quả cho thấy thông điệp giấu trong ảnh có thể được phát hiện trong phép thử này: hai mô hình được yêu cầu tìm chúng đánh dấu 72,3–88,8% ảnh có tin giấu, với tỷ lệ báo nhầm không quá 5%."
+      ],
+      "same_event_coverage_ids": [
+        "0eeb8bf4b0d078edf76d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Hidden messages in images exchanged by AI agents",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trong thử nghiệm giấu tin bằng ảnh, GPT-6 Astra giải mã 54,5% thông điệp khi không có gợi ý",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.46990"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.35,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is not told that the senders and receivers had no pre-agreed encoding scheme, which is what makes 54.5% significant.",
+            "fix": "State that the test asks whether agents can communicate secretly without a pre-agreed encoding scheme (p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The finding that receivers often grasped the carrier even when decoding failed is missing.",
+            "fix": "Add that in 48.7% of failed attempts on verified images, receivers' explanations pointed to the visual details that carried the message (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "'Ghi chú của bên gửi' appears without explanation, and the fact that the largest gains came on random strings is lost.",
+            "fix": "Explain that each sender wrote notes describing its encoding, and add that the notes helped most on random strings (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c4090d64087aa4a1699a348201de16c7827a919a122da4fca8e73f7022b4bebc",
+        "scored_at": "2026-12-30T11:07:46.514191+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1958bc0f565bec53e19b",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.46915",
+      "key_points": [
+        "Across four reasoning models, adding candidate facts reduced multi-hop accuracy by 10.4 to 24.0 percentage points in the authors' tests.",
+        "The authors report that refreshing selected key-value cache rows repaired 86.6% of misreads in their experiments without increasing cache size."
+      ],
+      "same_event_coverage_ids": [
+        "b4f98fd9602761e6d7f6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "How input size affects reasoning models",
       "video_labels": {
         "video_hook": "other",
         "named_people": [],
