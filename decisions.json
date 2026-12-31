@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T23:12:13.189662+00:00",
-  "input_generated_at": "2026-12-30T22:46:26Z",
+  "generated_at": "2026-12-31T01:15:06.330233+00:00",
+  "input_generated_at": "2026-12-31T00:47:05Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -340636,9 +340636,9 @@
       "source_url": "https://www.semafor.com/article/12/30/2026/spacex-accused-training-ai-model-on-anthropics-claude",
       "key_points": [
         "Semafor dẫn tin từ The New York Times rằng Anthropic đã đình chỉ quyền truy cập các mô hình của hãng tại SpaceX vào tháng trước.",
-        "Theo bản tin được dẫn lại, Anthropic làm vậy sau khi xác định các kỹ sư của Elon Musk dùng Claude để huấn luyện AI của mình theo cách gọi là distillation (dùng một mô hình để huấn luyện mô hình khác).",
-        "Musk phản bác thông tin này và nói chính ông đã cắt quyền truy cập của Anthropic.",
-        "Theo Musk, các công ty đã giải quyết bất đồng và quyền truy cập đã được khôi phục."
+        "Theo bản tin được dẫn lại, Anthropic làm vậy sau khi xác định các kỹ sư của Elon Musk dùng Claude để huấn luyện AI theo cách gọi là distillation (dùng một mô hình để huấn luyện mô hình khác).",
+        "Musk bác thông tin đó và nói chính ông đã cắt quyền truy cập của Anthropic, khách hàng lớn nhất của SpaceX.",
+        "Semafor cho biết Musk từng bày tỏ bực bội vì SpaceX tụt lại trong AI; ông được cho là đã đổi tên một nhóm chat nội bộ thành “Sell compute because we can’t compete.”"
       ],
       "same_event_coverage_ids": [
         "ed51377424a8e87c098f"
@@ -340655,7 +340655,7 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Theo tin được Semafor dẫn lại, Anthropic đình chỉ quyền dùng Claude tại SpaceX; Musk phản bác",
+      "editorial_headline_vi": "Theo NYT, Anthropic ngừng cho SpaceX truy cập Claude vì cách huấn luyện AI; Musk bác tin",
       "summary_sources": [
         {
           "id": "outlet",
@@ -340668,24 +340668,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.65,
+        "value": 8.75,
         "answers": {
-          "what": 10,
+          "what": 9,
           "why": 10,
-          "notable": 7,
-          "meaning": 7
+          "notable": 10,
+          "meaning": 4
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The reader is not told that Anthropic is SpaceX's biggest customer, and that fact frames Musk's claim that he cut off Anthropic.",
-            "fix": "Add that Musk called Anthropic SpaceX's biggest customer (outlet:p002)."
+            "question": "meaning",
+            "problem": "Readers are not told that Musk says the companies have resolved their differences and access has been restored, so the cutoff looks ongoing.",
+            "fix": "Add Musk's statement that the two sides have settled their differences and access has been restored (outlet:p002)."
           },
           {
             "question": "meaning",
-            "problem": "The context that Musk is frustrated about SpaceX lagging in AI is missing.",
-            "fix": "Add that Musk reportedly renamed an internal chat 'Sell compute because we can't compete' (outlet:p003)."
+            "problem": "The wider context of firms competing at the AI frontier, with Suleyman saying Microsoft lags on purpose because the frontier is very costly, is left out.",
+            "fix": "Optionally add a short line on Suleyman's remark that \"the cost of being at the absolute frontier is very high\" (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -340693,8 +340693,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "8ea8fd5a372c7a519db0e67f82be7544ca44040f1daf35f25cddca7bbe7bb475",
-        "scored_at": "2026-12-30T23:06:30.873660+00:00"
+        "prose_sha256": "9cbd14c7d143f635a970f7e6813519dff597bb190fc7be169c5485b26bb38b0b",
+        "scored_at": "2026-12-31T01:13:25.314412+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -340751,10 +340751,10 @@
       "use_original_title": true,
       "source_url": "https://sff-index.com/en/news/houmo-m50-lq50-local-ai-accelerator",
       "key_points": [
-        "LQ50 của Houmo là bộ tăng tốc AI kích thước 80 × 22 mm, có 24 GB bộ nhớ; bộ tăng tốc hoàn chỉnh được quảng cáo dùng 13 W. Chip MOMAGIC M50 bên trong đã được giới thiệu ngày 25/7/2025; theo bài viết, chip này ngày càng được dùng trong máy tính AI thương mại suốt năm 2026.",
-        "Theo bài viết, việc chuyển dữ liệu giữa bộ nhớ và bộ xử lý là trở ngại lớn khi chạy mô hình ngôn ngữ ngay trên thiết bị. Houmo tích hợp một số phép tính vào mạch nhớ SRAM nhằm giảm việc chuyển dữ liệu và cải thiện hiệu quả điện năng; mô hình lớn vẫn cần bộ nhớ LPDDR5 hoặc LPDDR5X bên ngoài.",
-        "Firefly niêm yết riêng bộ tăng tốc 24 GB ở mức 1.199–1.299 USD.",
-        "SFF Index nhận định M50 cho thấy AI chạy tại chỗ có thể dùng dạng phần cứng khác card đồ họa truyền thống, nhưng chưa chứng minh thay được card NVIDIA đầu bảng. Với mức giá Firefly niêm yết, bài viết cho rằng Houmo còn cần chứng minh hiệu quả chạy mô hình và khả năng hỗ trợ phần mềm để thuyết phục người mua."
+        "Bộ tăng tốc AI LQ50 của Houmo AI có 24 GB bộ nhớ trên thẻ 80 × 22 mm trông như SSD NVMe; sản phẩm hoàn chỉnh được quảng cáo dùng 13 W. Theo SFF Index, nhà sản xuất có thể tích hợp thẻ qua khe M.2 và giao tiếp PCIe 4.0 ×4 trong mini PC nếu xử lý được nguồn điện, tản nhiệt và tương thích phần mềm.",
+        "SFF Index nêu việc chuyển dữ liệu giữa bộ nhớ và bộ xử lý là trở ngại lớn khi chạy mô hình ngôn ngữ ngay trên thiết bị; Houmo đưa một số phép tính vào mạch nhớ SRAM để giảm lượng dữ liệu phải chuyển. Bài viết lưu ý hệ thống vẫn cần bộ nhớ ngoài để chứa mô hình lớn và băng thông bộ nhớ vẫn là giới hạn đáng kể.",
+        "SFF Index chưa tự đo kiểm các số liệu Tiiny này.",
+        "SFF Index kết luận M50 cho thấy phần cứng chạy AI tại chỗ có thể mang hình dạng khác card đồ họa truyền thống, nhưng chưa chứng minh thay được card NVIDIA đầu bảng. Với giá Firefly niêm yết 1.199–1.299 USD cho riêng bộ tăng tốc 24 GB, bài viết cho rằng Houmo cần chứng minh hiệu quả chạy mô hình và hỗ trợ phần mềm để thuyết phục người mua."
       ],
       "same_event_coverage_ids": [
         "73bcbb82c4d077e4844c"
@@ -340768,7 +340768,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "LQ50 của Houmo có 24 GB bộ nhớ, công suất quảng cáo 13 W nhưng chưa thay được card NVIDIA đầu bảng",
+      "editorial_headline_vi": "LQ50 của Houmo có 24 GB trên thẻ M.2 công suất quảng cáo 13 W, nhưng chưa thay được GPU đầu bảng",
       "summary_sources": [
         {
           "id": "outlet",
@@ -340783,29 +340783,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.55,
+        "value": 7.1,
         "answers": {
-          "what": 8,
-          "why": 8,
-          "notable": 6,
+          "what": 7,
+          "why": 9,
+          "notable": 5,
           "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader is not told why 24 GB does not make it an RTX 4090: the 4090 has about 6.6× the bandwidth, and the 5090 nearly 12× (outlet:p016).",
-            "fix": "Add the bandwidth comparison next to the 24 GB claim."
-          },
-          {
-            "question": "why",
-            "problem": "It is not stated that memory bandwidth remains a significant limit even with compute-in-memory.",
-            "fix": "Add that bandwidth is still a major constraint (outlet:p012)."
+            "problem": "Paragraph 3 says SFF Index did not independently measure 'these Tiiny figures', but no Tiiny device or figure appears anywhere in the Vietnamese text, so the sentence has nothing to refer to.",
+            "fix": "Either add the Tiiny GPT-OSS 120B result: time to first token goes from 2.65 s at 1,039 input tokens to 537.78 s (almost 9 minutes) at 105,280 tokens, and generation speed drops from 16.5 to 3.9 tok/s. This is a manufacturer benchmark not measured by SFF Index (p046-p051, p050). Or delete the sentence."
           },
           {
             "question": "notable",
-            "problem": "The M50's real-world use is missing: Great Wall's N90 Pro, the Lenovo AI Host P7 with 80 GB, and Tiiny's long-context slowdown to almost nine minutes for the first token.",
-            "fix": "Add one sentence on the P7 or the Tiiny benchmark (outlet:p022-p028, p051)."
+            "problem": "The headline and text set the 24 GB against flagship GPUs but never say why matching capacity does not mean matching performance.",
+            "fix": "Add that the RTX 4090 has about 6.6 times the memory bandwidth of a single M50, and the RTX 5090 nearly 12 times (p016), so capacity alone is not enough (p014-p015)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader is not told that the M50 is the processor inside the LQ50, so the conclusion's switch from 'LQ50' to 'M50' reads as a jump. The chip's adoption in commercial products is also left out.",
+            "fix": "State that the LQ50 is built on Houmo's MOMAGIC M50, introduced on July 25, 2025 (p003). Mention that the M50 appears in Great Wall's N90 Pro laptop (May 2026) and the Lenovo AI Host P7: 80 GB total, but only 48 GB attached to the M50, priced at 17,999 yuan (p022-p030)."
           }
         ],
         "writer_boats": [
@@ -340813,8 +340813,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "ac29c90d8149eb6e1f49ac50b5ed78b52e6875002f2aa5a934d3e87457da83a2",
-        "scored_at": "2026-12-30T23:06:30.873740+00:00"
+        "prose_sha256": "441b8e659415396577ed9ed8ee10c5fcb48e17d99751d5901139c0448b1dd80b",
+        "scored_at": "2026-12-31T01:15:06.288327+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -340996,6 +340996,370 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "753ddb3af311aadc3a7e",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
+      "key_points": [
+        "Feng Ji, nhà sáng lập kiêm CEO Game Science, đề xuất chia đều cho mọi người một phần của cải do AI tạo ra, trước nguy cơ AI gây thất nghiệp trên diện rộng. Ông gọi đó là khoản cổ tức mà mỗi người được hưởng với tư cách “cổ đông ban đầu” của nền văn minh nhân loại.",
+        "Theo Feng, năng lực AI dựa trên tri thức nhân loại tích lũy qua hàng nghìn năm, từ ngôn ngữ, văn bản đến mã và nghệ thuật. Ông cho rằng di sản tri thức chung ấy không thuộc riêng công ty nào, dù các công ty đã đầu tư lớn vào nghiên cứu và phát triển AI.",
+        "Feng dự đoán người sáng tạo tầm trung có thể bị chèn ép khi nội dung AI ngày càng nhiều, còn khán giả có thể nghiêng về những thương hiệu quen thuộc như GTA VI. Ông lưu ý công cụ sáng tạo đã dễ tiếp cận hơn, nhưng cơ hội tiếp cận kênh phân phối, sức tính toán và nguồn thu chưa trở nên bình đẳng hơn.",
+        "Feng cho rằng giá trị con người phải là điều vốn có, không phụ thuộc vào đóng góp kinh tế; đó là cách ông muốn nhìn nhận con người nếu AI làm giảm nhu cầu lao động. Đề xuất chia của cải của ông vẫn ghi nhận rằng các nhà khoa học và doanh nhân tiên phong xứng đáng nhận lợi ích thương mại đáng kể trong giai đoạn đầu."
+      ],
+      "same_event_coverage_ids": [
+        "0b812cc2bf64c4ad6b91"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Feng Ji’s views on human worth in a post-AI world",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Feng Ji"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Feng Ji đề xuất chia của cải AI cho mọi người, không lấy năng suất làm thước đo giá trị con người",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": null,
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "7383b16ce4cbe0b32e7a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "key_points": [
+        "Amazon đã đưa tính năng đề xuất cấu hình chạy mô hình ngôn ngữ lên các cụm SageMaker HyperPod dùng Amazon EKS, kèm khả năng thử tối ưu hóa mô hình.",
+        "Theo Amazon, cấu hình phù hợp nhất thay đổi theo mô hình, loại máy, dạng lưu lượng và phiên bản phần mềm; việc chỉnh thủ công vì thế phải qua nhiều lượt triển khai và thử tải. Giờ đây, tác vụ đề xuất thử các cấu hình trên một máy tạm thêm vào cụm HyperPod rồi lưu cấu hình triển khai đã đo vào Amazon S3.",
+        "Trong bài thử thông lượng, cấu hình không dùng mô hình dự đoán token đứng đầu với 6.466,74 token đầu ra mỗi giây khi có 256 yêu cầu đồng thời; cấu hình có mô hình dự đoán đạt 3.309,78 token mỗi giây ở cùng mức tải.",
+        "Theo Amazon, hai bài thử cho thấy hệ thống áp dụng và báo cáo kết quả tối ưu hóa ra sao, chứ không cho biết mô hình khác sẽ tăng tốc bao nhiêu. Amazon cũng lưu ý các phép đo đều được đánh dấu suy giảm chất lượng kiểm tra: chúng chỉ gợi ý hiệu quả của cấu hình, chưa phải số liệu được xác nhận."
+      ],
+      "same_event_coverage_ids": [
+        "d1d0109e77b3d6e901d1"
+      ],
+      "split_coverage_ids": [],
+      "subject": "SageMaker inference recommendations on HyperPod clusters",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Hai bài thử trên HyperPod xếp cấu hình không tối ưu hóa đầu bảng với Llama-3.2-3B-Instruct",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "amazon",
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.4,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 6,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The headline says 'Hai bài thử', but only the throughput test is described. The reader never learns that the TTFT kernel-tuning job produced nothing to apply.",
+            "fix": "Add that in the TTFT job the tuner produced nothing to apply and the job reported this (p077)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader gets no reason why speculative decoding lost, and may conclude it simply doesn't work.",
+            "fix": "Add that the model accepted only 23 percent of draft tokens (p062). Also add that a second run with a better dataset reached 44 percent acceptance and was 13 percent faster at 4 requests in flight, but slower at peak concurrency (p078)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Pricing and the practical advice are missing.",
+            "fix": "Add that the feature has no additional charge beyond the benchmark node, load generator and optimization jobs (p188). Add that teams with low-concurrency traffic should compare levels in the manifest headers, not only the top recommendation (p078)."
+          },
+          {
+            "question": "why",
+            "problem": "The cost motive is lost: teams pay for every instance whether or not its capacity is used.",
+            "fix": "Add the cost point and the example of 12 minutes to the first request plus 58 minutes to test three configs (p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "6d9b445e930e0ab5396b9326d1abacb203c40662641ce7529aa27a67ba8fa27f",
+        "scored_at": "2026-12-31T01:07:55.031807+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "1c83ee1062fabd963adf",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "key_points": [
+        "Feng Ji published an essay titled “The Most Important Question of the Post-AI Era.”",
+        "The article reports that the essay drew more than 100,000 views within eight hours."
+      ],
+      "same_event_coverage_ids": [
+        "485445e511527bfecaea",
+        "8546dea1d813520b41cd"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Feng Ji’s essay on the social impact of AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Feng Ji"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "7823b4190eac485dee02",
+      "decision": "hold",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "bfcba9f74cde6df40d79"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e002be22f0d8040df3b9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "key_points": [
+        "Alexandr Wang told startup founders at a private event that AI would eventually surpass their capabilities.",
+        "Wang said excerpts of his remarks were taken out of context."
+      ],
+      "same_event_coverage_ids": [
+        "aa8c5088f2f80d62ca2d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Alexandr Wang’s private remarks about AI surpassing humans",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Alexandr Wang",
+          "Mark Zuckerberg"
+        ],
+        "availability": "unknown",
+        "is_leak": true
+      }
+    },
+    {
+      "id": "9c1358610e1ab2b2c81e",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
+      "key_points": [
+        "Trong bài viết kể trải nghiệm cá nhân, Mikołaj Biernat nói anh đã hoãn mọi kế hoạch nghỉ phép vô thời hạn sau khi một đồng nghiệp đi nghỉ một tuần rồi trở lại và thấy nhóm đang thử nhiều cách làm việc mới. Anh từng tích lũy đủ ngày phép để nghỉ cả quý, nhưng lo rằng khi quay lại, mình có thể không còn nhận ra công việc.",
+        "Từng hoài nghi AI, anh bắt đầu đổi cách nhìn sau một buổi gặp mặt về Claude Code, nơi các nhà thiết kế trình bày những việc họ đã làm trong thực tế.",
+        "Biernat kể tại buổi gặp mặt, một nhà thiết kế bỏ Figma để làm việc trực tiếp với kỹ sư trong kho mã; những ví dụ ấy khiến anh lần đầu cảm thấy mình bị bỏ lại trong nghề. Ở chỗ làm của anh, chuyên viên hệ thống thiết kế tự sửa thư viện mã, còn các quản lý sản phẩm gửi phương án khác chỉ một giờ sau khi anh trình bày ý tưởng.",
+        "Anh nói giờ đây AI có thể hữu ích, nhưng vẫn kêu gọi mọi người chia sẻ điều đã học và để đồng nghiệp tiếp thu theo nhịp riêng: công việc của họ là thiết kế sản phẩm tốt."
+      ],
+      "same_event_coverage_ids": [
+        "1e4751b476c8a1a44791",
+        "6b44c8f10aa396045d97"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI adoption and anxiety about taking time away from work",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Mikołaj Biernat"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Hoãn nghỉ phép vì lo tụt lại trước AI, Mikołaj Biernat tính nghỉ mỗi thứ Sáu trong năm tới",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.55,
+        "answers": {
+          "what": 9,
+          "why": 7,
+          "notable": 7,
+          "meaning": 6
+        },
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "Mikołaj Biernat tính nghỉ mỗi thứ Sáu trong năm tới",
+            "explanation": "The source does not report a plan to take Fridays off. p030 says, as a closing quip, 'if AI's big promise of the four-day workweek is still years away, fine. I have enough PTO to take every Friday off for the next year.' That states he has the leave to do it, under a condition. It is not a stated intention, and the Vietnamese body never mentions it."
+          }
+        ],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The headline presents taking every Friday off as Biernat's plan, and the body never explains it, so the reader believes he has decided on a new leave schedule.",
+            "fix": "Either drop the Friday clause from the headline, or explain in the body that he only remarks he has enough leave to take every Friday off next year if AI's promised four-day workweek is still years away (p030)."
+          },
+          {
+            "question": "why",
+            "problem": "The reader misses the wider cause the author gives: pressure so great that nobody can keep their own pace, and his choice to put his employment above both work and life.",
+            "fix": "Add that he feels the current climate is different: everyone gives in to the hustle, sitting it out means being left behind, and he is protecting his job rather than putting work above life (p025-p026)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The ending reads as resolved optimism. The source keeps the worry: he wonders how long until he falls behind again, and he contrasts designing good products with burning through tokens.",
+            "fix": "Include 'how long until I'm behind again?' (p028) and the line that they are paid to design good products, not to burn through tokens (p029)."
+          },
+          {
+            "question": "what",
+            "problem": "The meetup speakers are all described as designers ('các nhà thiết kế'), but the source names only the first as a designer. The other two are 'another' and 'a third' (p014).",
+            "fix": "Say 'người trình bày' (presenters), or name only the first speaker as a designer (p014)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "590b587c03c9e483ead1019af631f2c3f8ea2e7201e87826f9b87f679c726b3e",
+        "scored_at": "2026-12-31T01:10:04.552722+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "bc224d95e5e9f14c3c7e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.38354",
+      "key_points": [
+        "The paper models and tests whether it pays to delay work while AI improves.",
+        "Its authors find that delaying work helps in some cases, but only for a limited time.",
+        "The paper reports that problem statements, verified proofs and data carried over to newer models in its 2026 cases, while trained weights did not."
+      ],
+      "same_event_coverage_ids": [
+        "7b0e797339cb0fd1693a"
+      ],
+      "split_coverage_ids": [],
+      "subject": "The Big Sleep Theory research paper",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
