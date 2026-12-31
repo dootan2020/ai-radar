@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T11:18:46.511986+00:00",
-  "input_generated_at": "2026-12-31T10:46:37Z",
+  "generated_at": "2026-12-31T13:10:35.484650+00:00",
+  "input_generated_at": "2026-12-31T12:52:21Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -343755,6 +343755,327 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "6ef3c02f3386b01bab79",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "fe8b37eb4ed9c420e8fa"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "f1ae40b8f953705dd003",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "key_points": [
+        "Dự án trung tâm dữ liệu AI của Meta ở Louisiana đã mở rộng thành đề xuất trị giá 50 tỷ USD; Entergy hiện dự tính xây 10 nhà máy điện khí, còn nhu cầu điện lúc cao điểm của dự án được ước tính gấp bốn lần New Orleans.",
+        "The Verge nhận định nhu cầu phục vụ AI tạo sinh đang thúc đẩy xây các trung tâm dữ liệu lớn trên khắp Mỹ và kéo theo hạ tầng điện mới. Theo bài viết, tự tạo điện tại chỗ còn giúp nhà phát triển tránh thời gian chờ kết nối lưới điện có thể kéo dài nhiều năm.",
+        "The Verge xem việc Google mua Intersect, công ty phát triển hạ tầng điện cho trung tâm dữ liệu, là ví dụ cho xu hướng hãng công nghệ tự sở hữu và vận hành nguồn điện. Xu hướng này không chỉ gắn với điện khí: Google và Constellation Energy dự kiến nâng cấp các lò phản ứng hạt nhân tại sáu địa điểm, với kỳ vọng tăng tổng cộng 890 megawatt công suất trong năm năm tới.",
+        "Trong nghiên cứu trên bốn hệ thống điện lớn của Mỹ, nhóm Cornell phát hiện các trung tâm dữ liệu chỉ trả trung bình khoảng 38% chi phí hạ tầng phát sinh từ nhu cầu của họ, đặt ra câu hỏi ai gánh phần chi phí còn lại. The Verge nhận xét tác động vật chất của AI đang làm thay đổi cảnh quan và hạ tầng tại những nơi đặt trung tâm dữ liệu."
+      ],
+      "same_event_coverage_ids": [
+        "c7965c395cb0956055e5"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI data centers and US electricity systems",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Dự án AI của Meta tại Louisiana mở rộng, Entergy dự tính xây 10 nhà máy điện khí",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "the-verge",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.55,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 8,
+          "meaning": 5
+        },
+        "hard_errors": [
+          {
+            "kind": "role",
+            "summary_text": "The Verge xem việc Google mua Intersect, công ty phát triển hạ tầng điện cho trung tâm dữ liệu, là ví dụ cho xu hướng hãng công nghệ tự sở hữu và vận hành nguồn điện",
+            "explanation": "In the source, David Brown of Wood Mackenzie calls Google's acquisition of Intersect a significant turning point; The Verge does not say this in its own voice (p012)."
+          }
+        ],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The Cornell result ends on an open question ('who pays the rest?'), but the source answers it.",
+            "fix": "Say that households are subsidizing data centers and that rural and lower-income residents carry proportionally higher bills, citing Fengqi You (p028, p029). Also add the $3.12 billion of $8.25 billion figure."
+          },
+          {
+            "question": "notable",
+            "problem": "The view of Google's Intersect purchase is credited to The Verge instead of the analyst who said it.",
+            "fix": "Credit it to David Brown, director at Wood Mackenzie, who called it a turning point and said tech companies now face energy-company risks (p012, p013)."
+          },
+          {
+            "question": "what",
+            "problem": "Without the baseline, the reader can't see how far the project grew.",
+            "fix": "Say the project was first a $27 billion plan with three gas plants (p001) before it grew to $50 billion and 10 plants (p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's main conclusion, that tech firms are becoming energy companies while deepening fossil-fuel reliance, is missing.",
+            "fix": "Add Brown's line 'They're not just buyers of power anymore' (p008) and the EDF finding that fossil fuels rose from 5% to 30% of the new-capacity pipeline and could reach 70% in 2030 (p025)."
+          },
+          {
+            "question": "why",
+            "problem": "On-site generation is explained only as a way to avoid wait times.",
+            "fix": "Add the industry's stated reason of avoiding grid strain and the Data Center Coalition's 'build, bring, or buy' standard (p015)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e02ad14908081a231f715ff1077046612a880ed464cd24b47ddb7a09f57275d9",
+        "scored_at": "2026-12-31T13:06:15.994232+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "54b51dc4d5fe5c6643f9",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "no verified event date for promoted tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "no verified event date for promoted tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
+      "key_points": [
+        "Cơ quan quản lý công nghệ và công nghiệp Trung Quốc vừa ra cảnh báo khẩn thứ hai trong ba ngày về việc tin tặc dùng công cụ AI rút tiền từ tài khoản doanh nghiệp qua đường kết nối thanh toán trực tiếp với ngân hàng.",
+        "Theo nền tảng chia sẻ thông tin an ninh mạng NVDB thuộc bộ quản lý ngành, kẻ tấn công khai thác lỗi trong hệ thống văn phòng, tài chính, thanh toán của doanh nghiệp và cơ chế xác thực yếu để giả lệnh chi tiền.",
+        "Đường kết nối trực tiếp cho phép doanh nghiệp tự động hóa thanh toán; SCMP mô tả trường hợp tin tặc chiếm quyền phần mềm của doanh nghiệp rồi thực hiện giao dịch trái phép.",
+        "Theo SCMP, cách tấn công này có thể làm doanh nghiệp mất tiền dù hệ thống lõi của ngân hàng không bị xâm nhập."
+      ],
+      "same_event_coverage_ids": [
+        "b5293b402d330a5fcce2"
+      ],
+      "split_coverage_ids": [],
+      "subject": "China’s warning about AI-assisted corporate payment attacks",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Trung Quốc cảnh báo lần hai trong ba ngày về tin tặc dùng AI rút tiền từ tài khoản doanh nghiệp",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.2,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "'SCMP mô tả trường hợp' suggests SCMP reported a specific incident. The source only explains in general how such attacks are possible.",
+            "fix": "Describe it as an explanation of the mechanism: compromising a company's own software is enough, with no need to breach the bank's core system (p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's framing of growing alarm is only implied.",
+            "fix": "Say the alert shows Beijing's growing alarm over AI-assisted attacks on corporate financial infrastructure (p002), and name the Ministry of Industry and Information Technology (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "c0bd219802a8bfe83be2512cae564e0149d78db583a9f96da96fa59330230d28",
+        "scored_at": "2026-12-31T13:06:15.994281+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "5647219813fdab82222f",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "The main subject is the projected size of Infosys’ cybersecurity business; AI tools are a supporting detail.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/ai-news/infosys-cybersecurity-business-could-reach-15-billion-as-ai-risks-grow",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "bddb1851635e16d6ef3d"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "1820fcf1c8e985082ff9",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://analyticsindiamag.com/enterprise-ai/indias-banks-are-losing-to-hackers-in-the-race-against-time",
+      "key_points": [
+        "The article says AI systems authorized to initiate financial transactions make banks’ cybersecurity risks more complex.",
+        "The article reports that India’s central bank asked banks to run cyberattack drills."
+      ],
+      "same_event_coverage_ids": [
+        "3f6f6d80cfa5107fb84d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Agentic AI and cybersecurity risks for Indian banks",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "1f5133343d7fca69d983",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://news.ycombinator.com/item?id=51130664",
+      "key_points": [
+        "Người đăng jansan trên Hacker News cho biết giá API trả phí của Gemini 3.8 Flash và 3.6 Flash sẽ tăng gấp đôi từ ngày 1/1/2027.",
+        "Theo bài đăng, giá Caching, Batch, Priority và các mô hình Gemini 3.8 TTS cũng tăng gấp đôi; ngày áp dụng đã xuất hiện trên trang giá trong nhiều tháng.",
+        "Với hai mẫu Flash này, jansan nêu giá đầu vào tăng từ 0,75 lên 1,50 USD và giá đầu ra từ 3,75 lên 7,50 USD cho mỗi triệu token (đơn vị văn bản được xử lý).",
+        "Jansan cho biết Gemini 4 Carbon và Argon đã chịu mức tăng tương tự từ ngày 1/12, còn Flash-Lite tạm thời chưa tăng giá. Một người bình luận trên Hacker News nhận xét hiện chưa thể xây ứng dụng AI rồi cố định mô hình và giá trong nhiều năm mà không cần bảo trì."
+      ],
+      "same_event_coverage_ids": [
+        "bae03e7cc3c98d026d53"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Gemini Flash API price increases",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Bài đăng Hacker News: giá API trả phí của Gemini 3.8 Flash và 3.6 Flash sẽ tăng gấp đôi từ ngày 1/1/2027",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51130664"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.4,
+        "answers": {
+          "what": 10,
+          "why": 10,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader is not told that nothing about the model changes and only the bill doubles. That is the poster's core point and the reason the lock-in comment matters.",
+            "fix": "Add jansan's point that it is the same model, same code and same answers for twice the price (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "b3456dbbe2d34ab0d33de6490aef87b0e0ff67bfb87bccf77c4727597a1f71ea",
+        "scored_at": "2026-12-31T13:07:41.494762+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
