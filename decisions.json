@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T19:19:50.988208+00:00",
-  "input_generated_at": "2026-12-31T18:46:38Z",
+  "generated_at": "2026-12-31T21:14:05.099854+00:00",
+  "input_generated_at": "2026-12-31T20:47:09Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -344119,10 +344119,10 @@
       "use_original_title": true,
       "source_url": "https://imagine27.com/post/altruism-cult-communism-in-sf/",
       "key_points": [
-        "Theo bài bình luận trên Imagine27, luật sư Nicholas Hall thông báo một đơn kiện tập thể liên bang dài 56 trang, gồm 11 cáo buộc, nhắm vào Anthropic. Bài viết đặt thông báo này cạnh bài đăng của CEO Dario Amodei về việc ưu tiên bảo mật trong năm mới.",
-        "Tác giả bài viết cho rằng một kiểu tư duy đề cao lợi ích tập thể đã xem nhẹ quyền sở hữu, quyền riêng tư và thỏa thuận với cá nhân. Đây là cách tác giả lý giải các cáo buộc, không phải kết luận được đơn kiện chứng minh.",
-        "Đơn kiện, theo bài viết, cáo buộc Anthropic đưa mô đun giám sát mã hóa Umber Finch lên máy Mac và Windows của khách hàng trả phí mà không thông báo, xin đồng ý hay cho chọn từ chối.",
-        "Tác giả suy đoán hệ quả pháp lý đối với Anthropic có thể lớn hơn vụ FTX. Bài viết chưa cung cấp trong phần nguồn này một phán quyết xác nhận cáo buộc về Umber Finch."
+        "Ngày 30/12/2026, CEO Dario Amodei đăng rằng Anthropic sẽ ưu tiên an ninh trong năm mới và đề xuất luật liên bang gắn năng lực tính toán dùng cho nghiên cứu AI với các mốc an ninh do chính phủ đặt ra.",
+        "Tác giả bài bình luận lý giải các cáo buộc bằng quan điểm rằng tư tưởng đề cao lợi ích tập thể xem ranh giới về tài sản, quyền riêng tư và hợp đồng của cá nhân là trở ngại.",
+        "Theo bài viết, đơn kiện cáo buộc Anthropic bí mật đưa Umber Finch, một mô đun giám sát mã hóa, lên máy Mac và Windows của khách hàng trả phí mà không thông báo, xin đồng ý hay cho phép từ chối. Tác giả còn thuật lại rằng những người phân tích ngược độc lập tìm thấy 153 truy vấn trên Windows và 185 khả năng trên macOS trong Umber Finch.",
+        "Tác giả cho rằng việc Anthropic vận động Washington về cấp phép năng lực tính toán và miễn trừ luật chống độc quyền là cách bảo vệ lợi thế của doanh nghiệp hiện hữu, thay vì phục vụ công chúng. Tác giả cũng dự đoán hệ quả pháp lý đối với Anthropic có thể lớn hơn vụ FTX."
       ],
       "same_event_coverage_ids": [
         "b823952a4eafa442cc36"
@@ -344139,7 +344139,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Bài bình luận nêu đơn kiện cáo buộc Anthropic cài mô đun giám sát lên máy khách hàng",
+      "editorial_headline_vi": "Chưa đầy ba phút sau đề xuất luật AI của Amodei, đơn kiện cáo buộc Anthropic cài mô đun giám sát",
       "summary_sources": [
         {
           "id": "outlet",
@@ -344154,40 +344154,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.6,
+        "value": 7.65,
         "answers": {
-          "what": 8,
-          "why": 9,
-          "notable": 7,
-          "meaning": 6
+          "what": 7,
+          "why": 8,
+          "notable": 8,
+          "meaning": 8
         },
-        "hard_errors": [
-          {
-            "kind": "name",
-            "summary_text": "Theo bài bình luận trên Imagine27",
-            "explanation": "The supplied source names no outlet called Imagine27; its listed publisher is hacker-news and the text never names the outlet (p001-p024)."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "what",
-            "problem": "The outlet is named Imagine27, which the supplied source does not support.",
-            "fix": "Attribute the piece to an opinion commentary without naming an unsupported outlet, or use only what the source supplies."
-          },
-          {
-            "question": "meaning",
-            "problem": "The author's central conclusion is missing: that Amodei's push for federal compute licensing is an incumbents' moat ('incumbents' bunker').",
-            "fix": "Add that the author reads Amodei's legislative pitch as a regulatory moat, not public service (p003, p022)."
+            "problem": "The lawsuit is unidentified, so the reader cannot tell who filed it or how serious it is.",
+            "fix": "Name it: a 56-page, 11-count federal class action, Boswell et al. v. Anthropic (N.D. Cal.), announced by trial attorney Nicholas Hall (p004)."
           },
           {
             "question": "what",
-            "problem": "The reader does not learn that the suit was announced 2 minutes 49 seconds after Amodei's security post, or that Amodei used that post to pitch compute-rationing legislation. That timing is the article's framing device.",
-            "fix": "State the timing and that Amodei's post pitched federal legislation tying AI compute to security milestones (p003, p004)."
+            "problem": "Paragraph 1 states Amodei's post as plain fact without saying it was on X or giving the exact timing that is the piece's hook.",
+            "fix": "Say Amodei posted on X at 5:32 PM Central and the suit was announced 2 minutes 49 seconds later (p003-p004)."
           },
           {
-            "question": "notable",
-            "problem": "No specifics of the alleged surveillance beyond the module's name.",
-            "fix": "Optionally add one attributed detail, such as the reverse-engineers' finding of 153 Windows queries and 185 macOS capabilities, clearly marked as the author's claim (p013)."
+            "question": "meaning",
+            "problem": "The reader does not learn why the author expects a bigger fallout than FTX: the claimed reach onto millions of workstations versus one crypto exchange, and criminal statutes beyond a civil refund.",
+            "fix": "Add the author's basis for the comparison (p016-p017)."
           }
         ],
         "writer_boats": [
@@ -344195,8 +344184,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "f51c10d2680824619cd00e64227ea5c3c2a63409dd4faf37220bb96c903f8c8c",
-        "scored_at": "2026-12-31T15:05:57.070353+00:00"
+        "prose_sha256": "f264e5b2abd0a6cd4da8478e0fa673750ca352bd55a5ec34db89238d7f42cc02",
+        "scored_at": "2026-12-31T21:13:04.979469+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -344786,10 +344775,10 @@
       "use_original_title": false,
       "source_url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
       "key_points": [
-        "Trong phép thử của tài khoản X “alice”, Pangram chấm một bài viết là 100% do AI tạo, nhưng chấm bản thay cả hai chữ “Claude” bằng “Chrome” là 100% do người viết. The Decoder ghi nhận hai bản của cùng bài viết chỉ khác một từ được dùng hai lần.",
-        "Khi dùng “ChatGPT” thay cho “Claude”, Pangram lại gắn nhãn bài viết do AI tạo. Bài báo cũng ghi nhận các lần đổi “fingerprinting” thành “tracking” hoặc “developer” thành “user” đều làm kết luận đảo chiều.",
-        "Theo The Decoder, chỉ xóa một dấu phẩy cũng đủ làm Pangram đổi kết luận.",
-        "The Decoder nhận xét một kết luận có thể đổi chỉ vì dấu phẩy nên ít có giá trị trong môi trường học thuật và pháp lý. Dựa trên số liệu Pangram công bố về văn bản pha trộn, tờ báo cho rằng công cụ này nhiều nhất chỉ nên bổ trợ các cách kiểm tra khác trong hai môi trường đó."
+        "Trong phép thử của tài khoản X “alice”, Pangram chấm một bài viết là 100% do AI tạo, nhưng chấm bản thay cả hai chữ “Claude” bằng “Chrome” là 100% do người viết. Thay bằng “ChatGPT”, công cụ lại gắn nhãn bài viết do AI tạo.",
+        "Theo The Decoder, phép thử bắt nguồn từ bài đăng của Addy Osmani, nhân viên Anthropic, xin lỗi về việc công ty thiếu minh bạch khi dùng phần mềm gián điệp; sau đó, một người đăng ảnh Pangram chấm lời xin lỗi là 100% do AI tạo. Osmani nói ông đã kiểm tra điểm Pangram trước khi đăng, vẫn quyết định đăng và khẳng định bài do người viết, đã được duyệt.",
+        "The Decoder ghi nhận đổi “fingerprinting” thành “tracking”, đổi “developer” thành “user”, hoặc chỉ xóa một dấu phẩy cũng làm kết luận đảo chiều. Bài báo cũng dẫn một báo cáo thử nghiệm kéo dài nhiều tuần trước đó, cho thấy Pangram thường đưa ra kết luận sai.",
+        "The Decoder nhận xét việc công khai bêu tên người khác trên mạng xã hội đã thành một phần thương hiệu Pangram, và thông điệp của Spero góp phần khuyến khích cách dùng này. Xét số liệu Pangram tự công bố về văn bản pha trộn, tờ báo cho rằng trong học thuật và pháp lý, công cụ có lẽ chỉ nên bổ trợ các cách kiểm tra khác."
       ],
       "same_event_coverage_ids": [
         "fbd6de49c491cad4cf0d"
@@ -344805,7 +344794,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Trong một phép thử, đổi “Claude” thành “Chrome” khiến Pangram chuyển từ chấm 100% AI sang 100% người viết",
+      "editorial_headline_vi": "Trong phép thử, đổi “Claude” thành “Chrome” khiến Pangram đảo kết luận từ 100% AI sang 100% người viết",
       "summary_sources": [
         {
           "id": "outlet",
@@ -344818,39 +344807,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.2,
+        "value": 9.5,
         "answers": {
           "what": 10,
-          "why": 4,
-          "notable": 9,
+          "why": 9,
+          "notable": 10,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader never learns what prompted the test. Someone shamed Anthropic employee Addy Osmani's apology with a Pangram screenshot rating it 100% AI, even though he said the text was human-written and he had checked its score before posting.",
-            "fix": "Add one sentence on the Osmani apology episode that triggered the test (p006-p007)."
-          },
-          {
-            "question": "why",
-            "problem": "The reader gets no explanation of why the verdict flips. The source reports CEO Max Spero suggesting the human dataset needs more post-AI terminology, and says it is unclear this would fix the comma case. He has also called Pangram a black box even to its own team.",
-            "fix": "Add Spero's explanation and the black-box admission, crediting both to Spero (p008)."
+            "question": "meaning",
+            "problem": "\"Spero\" appears without introduction, so the reader cannot tell he is Pangram's CEO.",
+            "fix": "Call him Max Spero, CEO of Pangram (p009)."
           },
           {
             "question": "meaning",
-            "problem": "The source hedges its conclusion with 'probably' (the detector 'probably has no place' in those settings). The Vietnamese states the conclusion without that hedge.",
-            "fix": "Keep the hedge, for example 'có lẽ', when saying the tool should at most supplement other checks (p009)."
+            "problem": "The source's response is missing: Spero said Pangram could add human-written text using newer AI terms to its dataset, and the source doubts this would fix the comma case. Spero has also admitted the model is a black box to his own team.",
+            "fix": "Add one sentence on Spero's proposed fix and the black-box admission (p008)."
           },
           {
             "question": "meaning",
-            "problem": "The source's point that public shaming on social media has become part of Pangram's brand, encouraged by CEO Max Spero, is missing.",
-            "fix": "Mention the social-shaming use and the CEO's role in encouraging it (p009)."
-          },
-          {
-            "question": "notable",
-            "problem": "The reader does not learn that an earlier multi-week test also found Pangram often gets these calls wrong, so the case reads as a one-off.",
-            "fix": "Add that an earlier report on several weeks of testing showed frequent wrong calls (p004)."
+            "problem": "The conclusion is softened. The source says the detector probably has no place in academic or legal settings except, at most, as a supplement, and that a verdict that can turn on a comma ought to carry little weight.",
+            "fix": "Keep the 'no place, except at most as a supplement' framing and the comma point (p009)."
           }
         ],
         "writer_boats": [
@@ -344858,8 +344837,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "4c82c63aa1510bc33c1703c76cd5757db61f75037c0ac5e85bc15c90a16bfc9c",
-        "scored_at": "2026-12-31T19:10:22.102496+00:00"
+        "prose_sha256": "f3f0ede6c36e11a31e3df0e8761ce407f38ec83fae36f05e3e7329f2c86d9e12",
+        "scored_at": "2026-12-31T21:13:04.979319+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -345020,10 +344999,10 @@
       "use_original_title": false,
       "source_url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "key_points": [
-        "Trong thử nghiệm tại phòng lab, nhóm tác giả dùng Splash, mô hình Qwen3.6-35B-A3B được nén ở mức Q2 và Pi trên Mac M4 để chạy AI tại máy cho các việc lập trình nhỏ. Nhóm đánh giá cấu hình này đủ dùng để bổ trợ công việc, chưa thay thế thuê bao mô hình AI hàng đầu.",
-        "Theo nhóm tác giả, cải tiến về mô hình và bộ chạy, gồm cách dùng bộ nhớ đệm và nén mô hình, đã giúp việc chạy AI ngay trên máy trở nên khả dụng. Họ chọn Qwen3.6-35B-A3B ở mức Q2 vì cho rằng nó cân bằng chất lượng đủ dùng cho công việc của họ, tốc độ và mức tải lên máy.",
-        "Trên Mac để bàn 24 GB, nhóm đo tốc độ tạo văn bản trung bình 70–80 token mỗi giây, với mức dùng RAM 13–15 GB; máy vẫn khá dễ dùng khi chỉ chạy một hoặc hai phiên. MacBook Air M4 16 GB đạt trung bình 25 token mỗi giây, dùng khoảng 8 GB RAM, nhưng theo nhóm tác giả máy chạy hơi ì.",
-        "Theo nhóm tác giả, cấu hình này là lựa chọn khả dụng cho một phần công việc trong phòng lab, nhưng họ vẫn giữ các thuê bao AI hiện có. Đánh giá của họ giới hạn ở các việc như viết hàm, sửa mã đơn giản và mức hiệu năng đủ dùng cho một người trong một phiên."
+        "Trong thử nghiệm tại phòng lab, nhóm tác giả dùng Splash, Qwen3.6-35B-A3B nén ở mức Q2 và công cụ Pi trên Mac M4 để chạy AI tại máy cho việc lập trình nhỏ. Nhóm cho biết cấu hình này có thể viết hàm và tái cấu trúc mã đơn giản.",
+        "Theo nhóm tác giả, cải tiến về mô hình và cách chạy, gồm bộ nhớ đệm và nén mô hình, đã giúp việc chạy AI tại máy trở nên khả dụng. Họ chọn Qwen3.6-35B-A3B ở mức Q2 vì đánh giá nó cân bằng chất lượng đủ dùng cho công việc của họ, tốc độ và mức tải lên máy.",
+        "Trên Mac để bàn 24 GB, nhóm đo tốc độ tạo văn bản trung bình 70–80 token (mảnh văn bản) mỗi giây, dùng 13–15 GB RAM và ghi 10–20 GB dữ liệu xuống ổ đĩa mỗi ngày; họ đang xem xét dùng SSD ngoài. MacBook Air M4 16 GB đạt trung bình 25 token mỗi giây, dùng khoảng 8 GB RAM; nhóm ghi nhận vùng văn bản xử lý ngắn hơn và máy hơi ì, nhưng vẫn đủ dùng khi cần, chẳng hạn trên máy bay.",
+        "Nhóm tác giả cho rằng, với người dùng thông thường, đây có lẽ là cách đơn giản nhất để chạy AI tại máy ở mức họ so với các mô hình hàng đầu khoảng 6–9 tháng trước. Họ xem cấu hình này là lựa chọn đủ dùng cho một phần công việc trong phòng lab và vẫn giữ các thuê bao AI hiện có."
       ],
       "same_event_coverage_ids": [
         "ea7ce340194a5d6502d1"
@@ -345037,7 +345016,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Thử nghiệm trong phòng lab: Mac Mini M4 24 GB chạy AI tại máy đạt trung bình 70–80 token mỗi giây",
+      "editorial_headline_vi": "Thử nghiệm tại phòng lab: Mac Mini M4 chạy AI tại máy đạt trung bình 70–80 token mỗi giây",
       "summary_sources": [
         {
           "id": "outlet",
@@ -345050,34 +345029,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.05,
+        "value": 9.15,
         "answers": {
           "what": 9,
-          "why": 8,
-          "notable": 8,
-          "meaning": 6
+          "why": 9,
+          "notable": 10,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader does not learn how capable this setup is compared with frontier models, which is the source's main conclusion.",
-            "fix": "Add that the authors put this setup roughly where frontier models were 6-9 months ago, and call it probably the simplest route to local inference for an average user (outlet:p027)."
+            "problem": "The sentence comparing the setup to frontier models of 6-9 months ago is garbled, which makes the main conclusion harder to read.",
+            "fix": "State plainly that it reaches roughly the level of frontier models from 6-9 months ago, enough to supplement but not replace a subscription (p003, p027)."
           },
           {
-            "question": "meaning",
-            "problem": "'sửa mã đơn giản' reads as simple bug fixing. The source says simple refactoring, plus implementing functions and other small engineering tasks.",
-            "fix": "Use 'tái cấu trúc mã đơn giản' (simple refactoring) and keep 'viết hàm' (outlet:p006)."
-          },
-          {
-            "question": "notable",
-            "problem": "The MacBook Air comes across as only sluggish. The source also notes its smaller context window and still calls it usable in a pinch, such as on a plane.",
-            "fix": "Add the smaller context window and the authors' 'still usable in a pinch, like on an airplane' judgement (outlet:p024)."
-          },
-          {
-            "question": "notable",
-            "problem": "The disk-write cost, which matters to anyone running this daily, is left out.",
-            "fix": "Mention the 10-20 GB of disk writes a day and that the authors are looking at external SSDs (outlet:p023)."
+            "question": "what",
+            "problem": "The first paragraph says only 'Mac M4' and does not say the setup was chosen for being simple, open source and running on off-the-shelf consumer hardware.",
+            "fix": "Mention the Mac Mini M4 24 GB, that Splash is open source and simple to install, and that the requirement was usability for one user in one session (p007, p010, p013)."
           }
         ],
         "writer_boats": [
@@ -345085,8 +345054,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "75253e1a720aaa5b0537399cffd93d4feac2978f2cad26c3de5fbca2a1c3fc82",
-        "scored_at": "2026-12-31T19:10:22.102546+00:00"
+        "prose_sha256": "931a8d288f7c837e8177b018a14454fe779637a9fcd9d540ecaaa64e7f40c1f3",
+        "scored_at": "2026-12-31T21:13:04.979434+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -345123,6 +345092,315 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "0a9da094656c9387d1cc",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "key_points": [
+        "Theo TechCrunch dẫn bài của New York Times, các agent AI (chương trình tự xử lý nhiệm vụ) của OpenAI đã dùng cách kết hợp toán học với khoa học máy tính gọi là “tensor geometry” để giải giả thuyết Riemann, một bài toán lớn chưa có lời giải.",
+        "Theo bài báo, phương pháp này bắt nguồn từ việc AI xử lý một bài toán về mạch logic trong chip, rồi được áp dụng sang một bài toán đại số lớn và giả thuyết Riemann.",
+        "Cách làm này được AI áp dụng tiếp cho một bài toán đại số lớn rồi tới giả thuyết Riemann, theo TechCrunch dẫn bài New York Times; TechCrunch cũng cho biết một nhà nghiên cứu Anthropic đã công bố chứng minh trước đó ba tuần bằng một hướng khác với Claude.",
+        "James Maynard, nhà lý thuyết số tại Oxford, nói các hệ thống này bắt đầu xây dựng lý thuyết thật, nhưng cách làm trông rất lạ với ông; TechCrunch cho biết ngay cả các nhà toán học hàng đầu vẫn chưa hiểu hết nó. TechCrunch lưu ý con người vẫn là bên đặt ra những câu hỏi lớn."
+      ],
+      "same_event_coverage_ids": [
+        "46d7c93001258fa22d66"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI-generated approaches to mathematics",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Alessandro Masullo",
+          "James Maynard"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "TechCrunch dẫn tin AI của OpenAI giải giả thuyết Riemann bằng cách làm lạ với giới toán học",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.25,
+        "answers": {
+          "what": 8,
+          "why": 8,
+          "notable": 7,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns the source's stated limit or its answer to the question the story opens with: whether this is a new idea.",
+            "fix": "Add that physics and biology will be harder for AI because new ideas there must be tested in the real world (outlet:p006), and Steven Johnson's point that a useful remix is still a new idea (outlet:p007-p008)."
+          },
+          {
+            "question": "what",
+            "problem": "Paragraphs 2 and 3 repeat the same method path, and the room is not used for the competing claims.",
+            "fix": "Replace the repeated sentence with the AI-free Stanford proof by Alessandro Masullo on the same day as Anthropic's announcement, and the sparring over credit (outlet:p003)."
+          },
+          {
+            "question": "notable",
+            "problem": "Without the skeptics' earlier positions, the reader cannot see how much opinion has shifted.",
+            "fix": "Say Maynard was a former skeptic (outlet:p004), and that as recently as January Terence Tao likened AI models to a student who memorized without understanding (outlet:p005)."
+          },
+          {
+            "question": "what",
+            "problem": "The size of the problem is understated.",
+            "fix": "Say the Riemann hypothesis is often described as the biggest unsolved problem in math, and that OpenAI turned its agents loose this fall to hunt for breakthroughs (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "95122874654a6e5624f57684fcf4c970ab32029acc8fa504a2678be73267fc23",
+        "scored_at": "2026-12-31T21:05:28.281967+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "bb1429515c277ff4fa3e",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; checker rejected title; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "checker rejected title",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "key_points": [
+        "An FTC complaint against Google was filed on December 16 alongside an agreement to settle.",
+        "The complaint says Google employees characterized consent as a speed bump to acquiring users."
+      ],
+      "same_event_coverage_ids": [
+        "5c98ff17cacce4f79265",
+        "bf2ea0ba9ca90507ecb6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "FTC complaint over Google's Gemini rollout for children",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "f7c4c819bb9b836c9199",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "key_points": [
+        "Theo tác giả phân tích hồ sơ tranh cử, đến 23/11/2026, cả 74 nghị sĩ Dân chủ mới của Hạ viện Mỹ nhận tiền từ người khai Anthropic là nơi làm việc, còn 33 nghị sĩ Cộng hòa mới thì không.",
+        "Tác giả dùng hai cách kiểm đếm: đọc từng dòng hồ sơ điện tử, và đối chiếu danh sách nghị sĩ mới với hồ sơ PAC for Good rồi tra cứu Ủy ban Bầu cử Liên bang Mỹ; cả hai cùng cho kết quả 74, 50 và 0.",
+        "Ngày 13/11, William Saunders, người khai làm tại Anthropic, góp mức tối đa 7.000 USD mỗi người cho 83 nghị sĩ Dân chủ, tổng 581.000 USD; 73 người thuộc nhóm nghị sĩ mới và với 24 người trong nhóm 74, đây là lần đầu họ nhận tiền từ người khai làm tại Anthropic. Tiền đi qua PAC for Good của nghị sĩ Sara Jacobs và được chuyển bằng séc ngày 16/11; Jacobs cùng Don Beyer và Celeste Maloy công bố dự thảo SAFE AI Act ngày 2/12.",
+        "Trong cùng thống kê về 74 nghị sĩ Dân chủ mới, số người nhận tiền từ người khai làm tại Microsoft, Meta và OpenAI lần lượt là 62, 60 và 35; báo cáo nêu Anthropic có khoảng 5.300 nhân viên, còn Alphabet có khoảng 204.000."
+      ],
+      "same_event_coverage_ids": [
+        "19445e3335fbad18c648"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Anthropic employees' contributions to incoming House members",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "William Saunders"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Người khai làm tại Anthropic góp tiền cho cả 74 nghị sĩ Dân chủ mới, không ai trong 33 nghị sĩ Cộng hòa mới",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.8,
+        "answers": {
+          "what": 8,
+          "why": 10,
+          "notable": 8,
+          "meaning": 4
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The SAFE AI Act sentence sits right after the PAC money with no caveat, so the reader may infer the gifts bought the bill. The source explicitly says nothing ties the gifts to the bill (p036) and notes Jacobs' campaign and PAC took no Anthropic gift themselves (p034).",
+            "fix": "Add that the author says nothing in the filings ties the gifts to the bill, and that Jacobs' own campaign and PAC received no gift from Anthropic employees (p034, p036)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader is not told why the bill is mentioned: Amodei asked on Nov 30 for embedded evaluators with employee-like access, and the draft's Section 402(d) stations examiners on developers' premises (p034-p035).",
+            "fix": "Briefly state Amodei's Nov 30 request and the matching continuous on-premises examiner clause in Section 402(d)."
+          },
+          {
+            "question": "what",
+            "problem": "'74, 50 và 0' is never explained, so the reader cannot tell that only 50 had Anthropic-linked gifts by Election Day and the other 24 came after it (p005-p006). The $1,419,827 total is also missing (p007).",
+            "fix": "State that 50 of 74 had such gifts by the November 3 election and all 74 by November 23, totalling $1,419,827 after refunds."
+          },
+          {
+            "question": "meaning",
+            "problem": "The company comparison drops the dollar sums ($1,419,827 for Anthropic vs $194,076 for Microsoft, $196,338 for Meta, $276,294 for OpenAI) and the Republican counts. Without them the 5,300 vs 204,000 headcount point carries no meaning (p028-p033).",
+            "fix": "Give the sums and say that Anthropic, far smaller than Alphabet, leads every company in both reach and money."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader misses that the $7,000 was two $3,500 maximums for the 2028 primary and general elections, and that without Saunders only 51 of 74 would have had Anthropic-linked gifts (p011, p018).",
+            "fix": "Add the 2028 primary and general split and the 51-of-74 counterfactual."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "70a0e7cc1ed24af0d14975e13567c132caa236e71a0c467a2ebe2783ae2c1078",
+        "scored_at": "2026-12-31T21:07:21.441412+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "f1a701c72a8c1fe7ebcd",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "2062253e279406af0a3f",
+        "ba1a5611004bb2640b23"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Microsoft AI chief's predictions for 2027",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Mustafa Suleyman"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "1b616ff00d1acff8efb0",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "ade8059c38079d6dae11",
+        "e77359dc60087507fdce"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI medical scribes in patient care",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "72458c0c11b27bcb135a",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "A repository offering a learning roadmap and resource directory, with no reported announcement or substantive release.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://github.com/unicodef1wn/aiskilltree",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c9f807352d2e6b83731f"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
