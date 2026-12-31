@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T09:24:01.602049+00:00",
-  "input_generated_at": "2026-12-31T08:47:09Z",
+  "generated_at": "2026-12-31T11:18:46.511986+00:00",
+  "input_generated_at": "2026-12-31T10:46:37Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -342095,10 +342095,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.48085",
       "key_points": [
-        "Nhóm tác giả báo cáo WeaveWAM đạt 96,37% trên RoboTwin 2.0, cao nhất trong các mô hình đối chiếu của bộ phép thử này. Mô hình khoảng 31 tỷ tham số này được huấn luyện chỉ bằng dữ liệu nguồn mở và dữ liệu được truy cập công khai.",
-        "Theo nhóm tác giả, chỉ dùng dữ liệu điều khiển robot từ xa không còn đủ để mở rộng mô hình hành động tổng quát; video của người, thiết bị cầm tay và robot trở thành nguồn dữ liệu bổ sung. Việc kết hợp các nguồn này gặp khó do góc quay, cách mô tả và hình dạng bàn tay, tay gắp khác nhau.",
-        "Nhóm tác giả xử lý hơn 60.000 giờ video từ góc nhìn người thực hiện, gồm lọc cảnh máy quay nhảy đột ngột và dựng lại bàn tay cùng camera ở dạng 3D. Trong đánh giá RoboDojo còn mang tính thăm dò, WeaveWAM đạt 28,53% khi chạy độc lập và 31,48% khi có bộ hỗ trợ ít cần can thiệp.",
-        "Nhóm tác giả cho rằng kết hợp dữ liệu người và robot công khai có thể tạo nền tảng cho mô hình thao tác robot tổng quát mà không cần kho dữ liệu điều khiển từ xa độc quyền; kết quả RoboDojo vẫn là đánh giá thăm dò."
+        "Nhóm tác giả báo cáo WeaveWAM đạt 96,37% trên bộ đánh giá robot RoboTwin 2.0, cao nhất trong các mô hình được so sánh. Đây là mô hình học từ video để dự đoán và điều khiển hành động, được huấn luyện bằng dữ liệu công khai.",
+        "Theo nhóm tác giả, dữ liệu điều khiển robot từ xa không còn đủ để mở rộng loại mô hình này; video quay con người và robot là nguồn dữ liệu bổ sung. Họ xử lý hơn 60.000 giờ video từ góc nhìn người thực hiện và kết hợp dữ liệu đó với nhật ký hoạt động của robot.",
+        "Nhóm tác giả báo cáo tỷ lệ thao tác thành công của robot hai tay là 90,0% và 80,0% trong hai thử nghiệm thực tế, khi chạy trên một RTX 5090 với cấu hình W4A16. Kết quả trong đánh giá RoboDojo còn mang tính thăm dò: 28,53% khi chạy riêng và 31,48% khi có hỗ trợ thiết lập ở mức thấp.",
+        "Từ các kết quả này, nhóm tác giả cho rằng dữ liệu công khai từ con người và robot có thể tạo nền tảng để mở rộng mô hình thao tác robot tổng quát mà không cần đội robot điều khiển từ xa độc quyền."
       ],
       "same_event_coverage_ids": [
         "71f20190eb08dd16cb69"
@@ -342112,7 +342112,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "WeaveWAM xử lý hơn 60.000 giờ video, đạt 96,37% trên RoboTwin 2.0, cao nhất trong các mô hình đối chiếu",
+      "editorial_headline_vi": "WeaveWAM đạt 96,37% trên RoboTwin 2.0 và báo cáo kết quả thử nghiệm trên robot hai tay",
       "summary_sources": [
         {
           "id": "outlet",
@@ -342125,19 +342125,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.4,
+        "value": 9.15,
         "answers": {
           "what": 9,
           "why": 9,
-          "notable": 7,
-          "meaning": 9
+          "notable": 9,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
+            "question": "what",
+            "problem": "The model's scale and the strictness of the public-data claim are missing.",
+            "fix": "State that WeaveWAM is a ~31B-parameter model trained exclusively on publicly available open-source and open-access data (outlet:p004)."
+          },
+          {
             "question": "notable",
-            "problem": "The reader does not learn that the model works on real robots on modest hardware.",
-            "fix": "Add the 90.0%/80.0% real-world dual-arm success on one RTX 5090 under W4A16, at 37.8-50.0 actions/s (p004)."
+            "problem": "The on-device deployment result lacks its speed figure, which shows the result is practical.",
+            "fix": "Add that on one RTX 5090 under W4A16 the model runs at 37.8 to 50.0 actions per second (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -342145,8 +342150,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "d1fad2ed1b2028564ba165c92cd475d85f8855e376647357673e86b8dfdc4501",
-        "scored_at": "2026-12-31T09:21:04.113248+00:00"
+        "prose_sha256": "d69fc1ce87a3fb92f21812ee7f05e037c6a99f82fc0f2e55674b61de7681db5c",
+        "scored_at": "2026-12-31T11:16:02.512702+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -342334,10 +342339,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.47620",
       "key_points": [
-        "Nhóm tác giả báo cáo biểu diễn bệnh nhân do LYNIC tạo ra hỗ trợ nhiều nhiệm vụ lâm sàng trong đánh giá trên 606 bài toán dự đoán và tìm kiếm, thuộc 10 nhóm nhiệm vụ. Đánh giá sử dụng dữ liệu của 37.074 bệnh nhân từ hai nhóm bệnh viện.",
-        "Theo nhóm tác giả, dữ liệu nội trú khó gộp thành một biểu diễn chung vì các quan sát và can thiệp lâm sàng xuất hiện dày đặc, vào những thời điểm không đều. LYNIC học dự đoán thời điểm và biểu diễn của sự kiện lâm sàng tiếp theo, rồi kết hợp sự kiện đã quan sát với sự kiện dự đoán để biểu diễn bệnh nhân.",
-        "Nhóm tác giả huấn luyện trước LYNIC trên 506,4 triệu sự kiện lâm sàng, từ 2,09 triệu lượt nằm viện của 1,49 triệu bệnh nhân. Trong đánh giá, biểu diễn của mô hình được giữ cố định nhưng vẫn hỗ trợ phân nhóm đặc điểm bệnh nhân, đánh giá nguy cơ và dự đoán kết quả trong hoặc sau thời gian nằm viện.",
-        "Nhóm tác giả xem LYNIC là nền tảng tiềm năng cho dự đoán lâm sàng và nghiên cứu dựa trên dữ liệu; họ cũng cho thấy tiềm năng tìm bệnh nhân có diễn biến tương tự, trong phạm vi các nhóm dữ liệu và nhiệm vụ đã đánh giá."
+        "Nhóm tác giả giới thiệu LYNIC, mô hình học diễn biến lâm sàng của bệnh nhân nội trú từ hồ sơ theo thời gian. Mô hình được huấn luyện trước trên 2,09 triệu đợt nằm viện của 1,49 triệu bệnh nhân, gồm 506,4 triệu sự kiện lâm sàng.",
+        "Theo nhóm tác giả, việc kết hợp dữ liệu bệnh nhân nội trú khó hơn do quan sát lâm sàng và can thiệp điều trị diễn ra dày đặc, không đều theo thời gian. LYNIC học dự đoán thời điểm và dạng biểu diễn của sự kiện lâm sàng tiếp theo từ các sự kiện đã ghi nhận.",
+        "Nhóm tác giả đánh giá mô hình qua 606 nhiệm vụ dự đoán và tìm kiếm thuộc 10 nhóm công việc lâm sàng, với 37.074 bệnh nhân từ hai nhóm bệnh viện. Họ cũng trình bày khả năng tìm bệnh nhân có diễn biến tương tự và tìm nhóm bệnh nhân ứng viên bằng tiêu chí viết bằng văn bản.",
+        "Nhóm tác giả xem LYNIC là nền tảng tiềm năng cho dự đoán lâm sàng và nghiên cứu dựa trên dữ liệu; phần đánh giá được báo cáo chỉ gồm hai nhóm bệnh viện."
       ],
       "same_event_coverage_ids": [
         "919a0e661a6338bb69cb"
@@ -342351,7 +342356,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "LYNIC hỗ trợ nhiều nhiệm vụ lâm sàng trong đánh giá trên hai nhóm bệnh nhân tại bệnh viện",
+      "editorial_headline_vi": "LYNIC học diễn biến bệnh nhân nội trú, cho kết quả trên 606 bài đánh giá từ hai nhóm bệnh viện",
       "summary_sources": [
         {
           "id": "outlet",
@@ -342364,29 +342369,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.9,
+        "value": 7.75,
         "answers": {
-          "what": 8,
-          "why": 9,
-          "notable": 7,
+          "what": 9,
+          "why": 8,
+          "notable": 6,
           "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The reader misses the clinical-search use of retrieving candidate cohorts from free-text eligibility criteria.",
-            "fix": "Add that LYNIC can retrieve candidate cohorts based on free-text eligibility criteria (p004)."
+            "problem": "The reader learns how many tasks were run but not what LYNIC achieved on them.",
+            "fix": "Say that frozen LYNIC representations supported a broad range of applications: patient phenotyping, clinical risk assessment, and outcome prediction during and after hospitalization (outlet:p004)."
           },
           {
             "question": "notable",
-            "problem": "The breadth of the representation is not conveyed.",
-            "fix": "Mention the unified space of 53,000+ standardized concepts across diagnoses, medications, labs, examinations and procedures, plus free-text narratives (p004)."
+            "problem": "'hai nhóm bệnh viện' reads as two groups of hospitals. The source says two hospital cohorts, meaning patient cohorts.",
+            "fix": "Render it as two hospital patient cohorts, e.g. 'hai nhóm bệnh nhân (cohort) từ bệnh viện' (outlet:p004)."
           },
           {
-            "question": "what",
-            "problem": "The headline and lead never say what LYNIC is.",
-            "fix": "Describe it as a medical world model that learns inpatient clinical trajectories (p004)."
+            "question": "meaning",
+            "problem": "The closing clause presents 'only two hospital cohorts' as a stated limitation. The source states no such limit.",
+            "fix": "Drop the 'chỉ gồm' framing, or state the cohort count neutrally without presenting it as the authors' caveat (outlet:p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The underlying goal of unified, task-general patient representations is lost.",
+            "fix": "Add that the core challenge is integrating heterogeneous clinical data into unified patient representations that generalize across clinical tasks (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -342394,8 +342404,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "5a50870059f78b2499b91a62e0d6b45214adf3279279662212591fda2e6fee20",
-        "scored_at": "2026-12-31T09:21:04.113281+00:00"
+        "prose_sha256": "087048aeac82d2db1a4f062506c895aeb040c58453609a8d0a4ea159956638ee",
+        "scored_at": "2026-12-31T11:16:02.512725+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -342540,10 +342550,10 @@
       "use_original_title": false,
       "source_url": "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
       "key_points": [
-        "Tencent kêu gọi đưa mọi mảng kinh doanh chủ chốt vào tuyến đầu AI trong năm 2027 và phá bỏ các rào cản nội bộ. Lời kêu gọi nằm trong thư năm mới gửi nhân viên, được CEO Pony Ma Huateng, Chủ tịch Martin Lau Chi-ping và ban điều hành ký tên.",
-        "Bài viết mô tả Tencent đang chịu áp lực theo kịp lĩnh vực AI thay đổi nhanh.",
-        "Trong thư, Tencent yêu cầu cả những mảng kinh doanh đã ổn định tìm nhu cầu, trải nghiệm và thị trường mới.",
-        "Theo Tencent, cuộc cải tổ được kêu gọi trong thư đòi hỏi hình dung lại hoạt động kinh doanh, thay vì chỉ dùng công nghệ mới để làm công việc cũ nhanh hơn."
+        "Tencent kêu gọi đưa mọi mảng kinh doanh chủ chốt vào trọng tâm AI trong năm 2027 và phá bỏ rào cản giữa các bộ phận. Lời kêu gọi nằm trong thư năm mới gửi nhân viên, do CEO Pony Ma Huateng, President Martin Lau Chi-ping và ban điều hành ký.",
+        "SCMP cho biết Tencent đang chịu áp lực theo kịp lĩnh vực AI thay đổi nhanh.",
+        "Trong thư, Tencent kêu gọi cả những mảng kinh doanh đã ổn định khơi lại tinh thần khởi nghiệp. Công ty muốn các mảng này tìm nhu cầu, trải nghiệm và thị trường mới.",
+        "Theo Tencent, dùng công nghệ mới để làm việc cũ tốt hơn, nhanh hơn là chưa đủ; công ty kêu gọi hình dung lại chính hoạt động kinh doanh."
       ],
       "same_event_coverage_ids": [
         "80bef91eae0b194cda22"
@@ -342560,7 +342570,7 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tencent kêu gọi cải tổ toàn công ty bằng AI trong năm 2027 giữa áp lực theo kịp đối thủ",
+      "editorial_headline_vi": "Tencent kêu gọi cải tổ các mảng kinh doanh bằng AI trong năm 2027 giữa áp lực theo kịp lĩnh vực này",
       "summary_sources": [
         {
           "id": "outlet",
@@ -342573,30 +342583,24 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.35,
+        "value": 8.8,
         "answers": {
-          "what": 8,
-          "why": 9,
-          "notable": 8,
+          "what": 9,
+          "why": 8,
+          "notable": 9,
           "meaning": 9
         },
-        "hard_errors": [
-          {
-            "kind": "role",
-            "summary_text": "Chủ tịch Martin Lau Chi-ping",
-            "explanation": "The source calls Martin Lau Chi-ping President (p005). In Vietnamese corporate usage, 'Chủ tịch' means chairman, so this misstates his title."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "what",
-            "problem": "Martin Lau is called 'Chủ tịch' (chairman), but the source calls him President.",
-            "fix": "Render his title as President (for example 'Tổng giám đốc' or 'Chủ tịch điều hành (President)'), per p005."
+            "question": "why",
+            "problem": "The pressure is described only as keeping up with the AI field. The source's headline says the overhaul is meant to keep pace with rivals.",
+            "fix": "Say the overhaul is meant to keep pace with rivals (outlet:p001) as well as with the fast-changing landscape (outlet:p003)."
           },
           {
-            "question": "notable",
-            "problem": "The letter's call for 'every mature business' to show renewed entrepreneurial drive is reduced to a generic request.",
-            "fix": "Say the letter asks every mature business to take up a renewed entrepreneurial drive (p004)."
+            "question": "what",
+            "problem": "The pledge to reinvent the company's operations and the fact that the letter was sent on Thursday are left out.",
+            "fix": "Add that Tencent pledged to reinvent its operations, and that the letter went to staff on Thursday and was seen by SCMP (outlet:p003, outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -342604,8 +342608,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "bae7250d9a2fbdfc48b061a992475b4b1176838c15d0b06ec778b4b1e9512e18",
-        "scored_at": "2026-12-31T09:11:01.017812+00:00"
+        "prose_sha256": "bfd41632c122bb997b72cae7c4c92374180c703bafba9f00a89f05526d08be0a",
+        "scored_at": "2026-12-31T11:16:02.512536+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -342701,10 +342705,10 @@
       "use_original_title": false,
       "source_url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
       "key_points": [
-        "XingChen AGI Lab của China Telecom phát hành mở trọng số Xing4.1-Flash trên Hugging Face theo giấy phép Apache 2.0 ngày 30/12/2026, sau bản Xing4.1-Preview ngày 28/11. Theo thẻ thông tin mô hình, Xing4.1-Flash có 285 tỷ tham số, kích hoạt 17 tỷ tham số cho mỗi token và hỗ trợ ngữ cảnh một triệu token; China Telecom nói mô hình được huấn luyện trên 8.192 chip Ascend 910C.",
-        "Pandaily cho biết bản nâng cấp hướng tới lập trình và tác vụ của agent (hệ thống AI thực hiện các bước công việc); phòng thí nghiệm nói họ thiết kế mô hình quanh Ascend 910C, thay vì chuyển nguyên thiết kế có sẵn sang chip này.",
-        "Trong đánh giá của chính China Telecom, Xing4.1-Flash đạt 50 điểm trên Terminal-Bench 4.1, một benchmark (bộ bài kiểm tra mô hình), so với 32,3 của DeepSeek-V4.1-Flash-1017 và 40,9 của GLM-5.3; thẻ mô hình lưu ý bảng kết quả trộn điểm từ Artificial Analysis với đánh giá nội bộ. Cũng theo bảng này, Xing4.1-Flash đứng sau DeepSeek-V4.1-Flash-1017 trên DeepSWE v1.1, với 73,5 so với 74,3 điểm.",
-        "Ngoài trọng số gốc định dạng MindSpore, kho phát hành có trọng số PyTorch chuyển đổi thành các tệp safetensors; phòng thí nghiệm nói chúng có thể chạy với Transformers, vLLM và SGLang, đồng thời cung cấp tài liệu triển khai vLLM-Ascend. Tuy nhiên, Pandaily cho biết riêng phần trọng số ở độ chính xác BF16 cần khoảng tám GPU 80 GB."
+        "China Telecom mở trọng số Xing4.1-Flash trên Hugging Face ngày 30/12/2026 theo giấy phép Apache 2.0, sau bản xem trước hồi tháng 11. Theo thẻ mô hình, hệ thống có tổng cộng 285 tỷ tham số, kích hoạt 17 tỷ tham số cho mỗi token (đơn vị văn bản được xử lý) và hỗ trợ ngữ cảnh dài một triệu token.",
+        "Theo Pandaily, bản nâng cấp dòng Xing 4 hướng tới tác vụ tác nhân AI (hệ thống thực hiện nhiều bước để hoàn thành việc được giao) và lập trình. XingChen AGI Lab cho biết họ thiết kế mô hình theo đặc tính Ascend 910C: chip mạnh về tính toán ma trận nhưng hạn chế hơn ở tính toán vector.",
+        "China Telecom cho biết mô hình được huấn luyện bằng MindSpore trên 8.192 chip Ascend 910C. Trong bảng đánh giá China Telecom công bố, Xing4.1-Flash đạt 50 điểm Terminal-Bench 4.1, so với 32,3 của DeepSeek-V4.1-Flash-1017 và 40,9 của GLM-5.3.",
+        "Bảng điểm đó trộn kết quả từ bảng xếp hạng Artificial Analysis với đánh giá nội bộ; ở MMLU-Pro, Xing4.1-Flash đạt 86,8 điểm, dưới mức 87,8 của DeepSeek-V4.1-Flash-1017. Kho phát hành có trọng số chuyển sang PyTorch mà phòng thí nghiệm nói có thể nạp bằng Transformers, vLLM và SGLang; ở độ chính xác BF16, riêng trọng số cần khoảng tám GPU 80 GB."
       ],
       "same_event_coverage_ids": [
         "c3c77a560a7793061730"
@@ -342718,7 +342722,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "China Telecom mở trọng số Xing4.1-Flash sau bản xem trước; hãng công bố mô hình 285 tỷ tham số",
+      "editorial_headline_vi": "China Telecom mở trọng số Xing4.1-Flash 285 tỷ tham số, công bố điểm thử có cả mặt thua",
       "summary_sources": [
         {
           "id": "outlet",
@@ -342731,34 +342735,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.95,
+        "value": 8.9,
         "answers": {
           "what": 9,
-          "why": 6,
+          "why": 10,
           "notable": 8,
-          "meaning": 8
+          "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader learns the model was designed around the Ascend 910C but not why.",
-            "fix": "Add that the lab describes the 910C as strong in matrix compute but constrained in vector compute, so it used a wide-and-shallow 45-layer layout with hidden size 4,096 to enlarge matrix multiplications for the Cube units (outlet:p006)."
-          },
-          {
-            "question": "why",
-            "problem": "The long-context design and its purpose are missing.",
-            "fix": "Mention that MLA, DSA and IndexShare were combined to cut KV storage, attention compute and indexing overhead, and that IndexShare reduces indexer executions per group by 75% (outlet:p005)."
+            "question": "notable",
+            "problem": "The reader does not see the SWE-Bench ProMax result, which is the model's headline coding benchmark.",
+            "fix": "Add that it scored 65.6 on SWE-Bench ProMax vs 45 for DeepSeek-V4.1-Flash-1017 and 61.8 for GLM-5.3, in the company's own evaluation (outlet:p008)."
           },
           {
             "question": "notable",
-            "problem": "Only one benchmark lead is shown.",
-            "fix": "Add SWE-Bench ProMax: 65.6 against 45 for DeepSeek and 61.8 for GLM-5.3 (outlet:p008)."
+            "problem": "The long-context efficiency design is missing.",
+            "fix": "Mention MLA + DeepSeek Sparse Attention + IndexShare: every four layers share one set of Top-K indices, which the company says cuts indexer executions by 75% (outlet:p005)."
           },
           {
-            "question": "what",
-            "problem": "The model type and training framework are not stated.",
-            "fix": "Say it is a sparse mixture-of-experts model trained with MindSpore (outlet:p004)."
+            "question": "meaning",
+            "problem": "The reader is not told the native weights are MindSpore and that the PyTorch weights are conversions.",
+            "fix": "State that the native weights are in MindSpore format, the repo provides converted PyTorch safetensors, and vLLM-Ascend deployment docs are included (outlet:p009)."
           }
         ],
         "writer_boats": [
@@ -342766,8 +342765,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "314228f89985ecef2456bcd87a0287075506cb2d2c3ec1b722b53e41f7a691de",
-        "scored_at": "2026-12-31T09:15:34.585521+00:00"
+        "prose_sha256": "1f2cc2c9cbe6240ae903604ae8e99f759cb4591c2fb26fbd090351e3f9b05a8a",
+        "scored_at": "2026-12-31T11:18:46.493195+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -342860,10 +342859,10 @@
       "use_original_title": false,
       "source_url": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
       "key_points": [
-        "Yuyuan Tantian, tài khoản mạng xã hội liên kết với đài CCTV, nói các nhà phát triển mô hình AI Trung Quốc, gồm Z.ai còn gọi là Zhipu, đang điều chỉnh để dùng chip sản xuất trong nước và đã đạt kết quả trong phát triển mô hình.",
-        "Bài đăng của Yuyuan Tantian mô tả tiến triển ở hai việc: thích ứng với chip nội địa và phát triển mô hình AI.",
-        "Tài khoản này còn nói “tin tốt” dự kiến sớm được công bố, nhưng không chỉ rõ tin đó liên quan đến thành quả nào.",
-        "South China Morning Post cho biết nội dung bước tiến chưa được nêu rõ, nên thông tin hiện có chưa xác định được kết quả cụ thể của Z.ai hay các hãng khác."
+        "Yuyuan Tantian, tài khoản mạng xã hội liên kết với CCTV, nói các nhà phát triển mô hình AI Trung Quốc, gồm Z.ai còn gọi là Zhipu, đang thích ứng với chip sản xuất trong nước và đã đạt kết quả trong phát triển mô hình.",
+        "South China Morning Post đặt thông tin này trong bối cảnh Washington siết quy định xuất khẩu và Bắc Kinh thúc đẩy tự chủ về công nghệ.",
+        "Yuyuan Tantian nói sắp có “tin tốt”, nhưng không cho biết bước tiến được nhắc tới là gì.",
+        "Theo South China Morning Post, truyền thông nhà nước Trung Quốc cho rằng quy định xuất khẩu mới của Mỹ sẽ không quyết định cuộc đua AI và các đột phá đang đến gần; nội dung thành quả vẫn chưa được nêu cụ thể."
       ],
       "same_event_coverage_ids": [
         "23df9361a61f48cf63b4"
@@ -342877,7 +342876,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Tài khoản liên kết CCTV nói Z.ai đang thích ứng với chip nội địa, nhưng chưa nêu bước tiến cụ thể",
+      "editorial_headline_vi": "Tài khoản liên kết CCTV nói Z.ai tiến triển với chip nội địa, song chưa nêu thành quả cụ thể",
       "summary_sources": [
         {
           "id": "outlet",
@@ -342890,29 +342889,19 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.2,
+        "value": 9.65,
         "answers": {
           "what": 9,
-          "why": 3,
-          "notable": 9,
-          "meaning": 5
+          "why": 10,
+          "notable": 10,
+          "meaning": 10
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The reader is never told that this claim comes amid tightening US export curbs, as part of Beijing's self-reliance push.",
-            "fix": "Add that the post comes as Washington tightens export rules and that state media frames it as part of China's self-reliance push (outlet:p001, outlet:p002)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader misses state media's central argument that the new US export rules will not decide the AI race, and its claim that breakthroughs are near.",
-            "fix": "State that state media argued Washington's new export rules will not decide the AI race and that breakthroughs are near (outlet:p002)."
-          },
-          {
             "question": "what",
-            "problem": "Paragraph 2 only repeats paragraph 1, and that room could carry the missing context.",
-            "fix": "Replace the repeated paragraph with the US-curbs framing from outlet:p002."
+            "problem": "The reader is not told that CCTV is China's state broadcaster, which matters for judging the claim.",
+            "fix": "Describe CCTV as the state broadcaster (outlet:p003)."
           }
         ],
         "writer_boats": [
@@ -342920,8 +342909,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "39e2d6341847afea3c313bd2d9fce1bd2787b31cb773696288aa847a8b5d3e6e",
-        "scored_at": "2026-12-31T09:11:01.017987+00:00"
+        "prose_sha256": "937548626d67cbd5a9a02caac300c1a24b7fac58f779ea43402967b2600945da",
+        "scored_at": "2026-12-31T11:16:02.512619+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -342941,10 +342930,10 @@
       "use_original_title": false,
       "source_url": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
       "key_points": [
-        "Bang Andhra Pradesh của Ấn Độ mở AI Living Labs, cho sinh viên, startup và nhà nghiên cứu thuê năng lực GPU NVIDIA H100 đã đặt trước với giá ₹100 mỗi giờ. Người dùng không phải tự mua và bảo trì phần cứng; nền tảng còn niêm yết AMD MI210 giá ₹45, Intel Gaudi 3 giá ₹50 và NVIDIA L40S giá ₹75 mỗi giờ.",
-        "Analytics India Magazine nhận xét hạ tầng tính toán hiệu năng cao thường tốn kém để mua và vận hành; dùng chung hạ tầng có thể giảm chi phí ban đầu khi thử nghiệm ứng dụng AI.",
-        "Theo Lokesh, người phát triển có thể xây dựng ứng dụng bằng dữ liệu chính phủ đã rà soát và các mô hình được lưu trữ sẵn, gồm những mô hình tập trung vào tiếng Telugu. Theo PTI, sáng kiến còn bao gồm đào tạo kỹ năng AI, hỗ trợ người phát triển, giải quyết vấn đề thực tế, kiểm thử và xác nhận, cùng nghiên cứu và đổi mới; bang dự định mở giáo dục AI miễn phí từ lớp 6.",
-        "Analytics India Magazine lưu ý giá thuê GPU chỉ là một phần chi phí: bảng giá còn ghi CPU ₹1.600 mỗi lõi mỗi tháng, bộ nhớ ₹720 mỗi GB mỗi tháng và lưu trữ đối tượng ₹12.000 mỗi TB mỗi tháng. Theo trang web của nền tảng, 200 GB lưu trữ dự án vẫn bị tính phí khi không có hoạt động, cho đến lúc dự án được xóa."
+        "Bang Andhra Pradesh mở AI Living Labs, cho sinh viên, startup và nhà nghiên cứu thuê năng lực GPU NVIDIA H100 đã đặt trước với giá ₹100 mỗi giờ. Người dùng có thể thuê năng lực tính toán mà không phải tự mua và bảo trì phần cứng.",
+        "Bộ trưởng Công nghệ thông tin Nara Lokesh nói AI không nên là đặc quyền của vài công ty lớn. Theo ông, người phát triển còn có thể dùng dữ liệu chính phủ đã rà soát và các mô hình được lưu trữ sẵn, gồm mô hình về tiếng Telugu.",
+        "Ngoài H100, nền tảng niêm yết AMD MI210 giá ₹45, Intel Gaudi 3 giá ₹50 và NVIDIA L40S giá ₹75 mỗi giờ. Theo PTI, AI Living Labs tập trung vào năm mảng gồm đào tạo kỹ năng, hỗ trợ người phát triển, giải quyết vấn đề thực tế, thử nghiệm và nghiên cứu; bang dự kiến dạy AI miễn phí từ lớp 6 tại trường học, cao đẳng và cơ sở đào tạo nghề.",
+        "Analytics India Magazine nhận xét hạ tầng dùng chung có thể giảm chi phí ban đầu khi thử nghiệm ứng dụng AI, nhưng giá thuê GPU chỉ là một phần chi phí dự án. Bảng giá còn tính CPU ₹1.600 mỗi lõi mỗi tháng và bộ nhớ ₹720 mỗi GB mỗi tháng; theo trang web nền tảng, 200 GB lưu trữ dự án vẫn bị tính phí khi không có hoạt động, cho đến lúc dự án bị xóa."
       ],
       "same_event_coverage_ids": [
         "2335d5f8a57c8f3a7d1a"
@@ -342960,7 +342949,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Andhra Pradesh mở thuê GPU NVIDIA H100 giá ₹100 mỗi giờ cho sinh viên, startup; còn phí hạ tầng khác",
+      "editorial_headline_vi": "Andhra Pradesh cho sinh viên, startup thuê NVIDIA H100 giá ₹100 mỗi giờ, còn tính phí hạ tầng khác",
       "summary_sources": [
         {
           "id": "outlet",
@@ -342973,24 +342962,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.95,
+        "value": 9.35,
         "answers": {
           "what": 10,
-          "why": 7,
+          "why": 9,
           "notable": 9,
           "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "why",
-            "problem": "The government's stated motive is missing, and Lokesh appears without any role.",
-            "fix": "Introduce him as IT Minister Nara Lokesh and include his statement on X on December 30 that AI should not be a privilege of a few big companies (outlet:p007)."
+            "question": "notable",
+            "problem": "The reader misses the cheaper partial-H100 options, which matter most to small developers.",
+            "fix": "Add the MIG-backed vGPU prices: 1g.10gb at ₹30, 2g.20gb at ₹40 and 7g.80gb at ₹250 per GPU-hour (outlet:p011)."
           },
           {
-            "question": "notable",
-            "problem": "Cheaper fractional H100 options are not mentioned.",
-            "fix": "Optionally add the MIG-backed configurations: 1g.10gb at ₹30 and 7g.80gb at ₹250 per GPU-hour (outlet:p011)."
+            "question": "meaning",
+            "problem": "The extra-cost picture leaves out object storage, one of its largest line items.",
+            "fix": "Add object storage at ₹12,000 per TB per month (outlet:p012)."
+          },
+          {
+            "question": "why",
+            "problem": "The minister's statement is not tied to its venue or date.",
+            "fix": "Note that Lokesh said this in a post on X on December 30 (outlet:p007)."
           }
         ],
         "writer_boats": [
@@ -342998,8 +342992,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "d8c87afe8984fd5227568fd6a644d5e5208bd4a1f219eabc73dc81f3aeb2d33b",
-        "scored_at": "2026-12-31T09:15:34.585573+00:00"
+        "prose_sha256": "0a39947de5ebd8701cf4b31d3cc163d6ec6408d123f6692952ffe846c19a33ae",
+        "scored_at": "2026-12-31T11:18:46.493238+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -343023,10 +343017,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.48898",
       "key_points": [
-        "Nhóm tác giả công bố PAMPA, bộ dữ liệu mở gồm 118 triệu văn bản đa ngôn ngữ gắn vị trí địa lý mô tả bề mặt Trái Đất.",
-        "Theo nhóm, dữ liệu văn bản gắn tọa độ hiện dùng trong viễn thám chủ yếu bắt nguồn từ chú thích ảnh độ phân giải rất cao hoặc bản đồ lớp phủ đất, nên bị giới hạn về vốn từ và độ phủ địa lý.",
-        "PAMPA có 99,9 triệu câu bằng 88 ngôn ngữ gắn với 2,60 triệu vùng OpenStreetMap, lấy từ các trang web, Wikipedia, Wikivoyage và mô tả của người lập bản đồ. Phần còn lại gồm 17,8 triệu chú thích do hai mô hình kết hợp hình ảnh và ngôn ngữ tạo cho 8,9 triệu ảnh gắn tọa độ từ tám nền tảng.",
-        "Theo nhóm, PAMPA được thiết kế làm dữ liệu huấn luyện cho mô hình kết hợp hình ảnh và ngôn ngữ xử lý dữ liệu địa lý, với vốn từ mở và độ phủ địa lý rộng hơn các bộ dữ liệu hiện có."
+        "Nhóm tác giả công bố PAMPA, bộ dữ liệu mở gồm 118 triệu văn bản đa ngôn ngữ gắn vị trí địa lý để mô tả bề mặt Trái Đất.",
+        "Theo nhóm, dữ liệu văn bản gắn tọa độ hiện dùng trong viễn thám thường lấy từ chú thích ảnh độ phân giải rất cao hoặc bản đồ lớp phủ đất, nên bị giới hạn về vốn từ và độ phủ địa lý.",
+        "PAMPA gồm 99,9 triệu câu bằng 88 ngôn ngữ gắn với 2,60 triệu vùng OpenStreetMap, cùng 17,8 triệu chú thích cho 8,9 triệu ảnh có tọa độ. Mỗi câu có hai nhãn mức liên quan đến sử dụng đất từ hai mô hình ngôn ngữ nhỏ được chọn qua phép thử có người gắn nhãn; câu không phải tiếng Anh có bản dịch, còn câu liên quan có biểu diễn số để máy xử lý.",
+        "Nhóm cũng thấy câu được gắn nhãn liên quan đến sử dụng đất chứa nhiều tín hiệu hơn các câu khác, còn việc dịch văn bản hầu như không ảnh hưởng kết quả trong thử nghiệm này."
       ],
       "same_event_coverage_ids": [
         "b99f0e8364947d080ba6"
@@ -343040,7 +343034,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "PAMPA công bố 118 triệu văn bản địa lý; thử nghiệm cho thấy văn bản giúp dự đoán sinh cảnh và lớp phủ đất",
+      "editorial_headline_vi": "PAMPA công bố 118 triệu văn bản địa lý; văn bản giúp dự đoán tốt hơn trong đa số phép thử",
       "summary_sources": [
         {
           "id": "outlet",
@@ -343053,29 +343047,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.65,
+        "value": 7.1,
         "answers": {
-          "what": 10,
+          "what": 9,
           "why": 10,
-          "notable": 8,
-          "meaning": 5
+          "notable": 5,
+          "meaning": 3
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The evaluation result appears only in the headline and has no conditions, so it reads stronger than the source states.",
-            "fix": "Add a paragraph: on a spatially held-out set, text predicted EUNIS habitats and ESA WorldCover classes better than baselines that ignore text, in most settings considered (outlet:p004)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The secondary findings are missing.",
-            "fix": "State that sentences labelled relevant for land use carry more signal than others, and that translating text barely affects performance (outlet:p004)."
-          },
-          {
             "question": "notable",
-            "problem": "The annotations that make the corpus usable are omitted.",
-            "fix": "Mention that every sentence carries two land-use relevance labels from two small language models chosen on a human-annotated benchmark, plus an English translation when needed and an embedding when it is relevant (outlet:p004)."
+            "problem": "The body never states the main evaluation result. The headline's 'dự đoán tốt hơn' gives no target and no comparison.",
+            "fix": "Add that on a spatially held-out set, the text predicts EUNIS habitat and ESA WorldCover classes better than baselines that ignore the text, in most settings considered (outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The dataset's stated purpose and its advantage over existing data are missing.",
+            "fix": "Close with the authors' framing: PAMPA is designed as a training dataset for geospatial VLMs, with a broader open vocabulary and geographic coverage than existing datasets (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The sources of the texts and captions are omitted, so the reader cannot judge where the data comes from.",
+            "fix": "Mention that the sentences come from websites, Wikipedia, Wikivoyage and mappers' descriptions, and that the photo captions were generated by two vision-language models from photos on eight online platforms (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -343083,8 +343077,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "a331e0932c3b55c030e9cab4025848650fd6c76aefadeafdfd73f406e3b9c5c1",
-        "scored_at": "2026-12-31T09:15:34.585608+00:00"
+        "prose_sha256": "e3fc25c01b69ff79185bb60cd0c0b3a1e3c8d4e49979b503397386bff21f925d",
+        "scored_at": "2026-12-31T11:16:02.512678+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -343184,10 +343178,10 @@
       "use_original_title": false,
       "source_url": "https://arxiv.org/abs/2612.48633",
       "key_points": [
-        "Nhóm nghiên cứu giới thiệu Youtu-VL-GUI, tác nhân AI (hệ thống tự thao tác máy tính) dùng mô hình gọn để điều khiển macOS, Windows và Ubuntu chỉ qua ảnh chụp màn hình, chuột và bàn phím.",
-        "Nhóm chọn cách thao tác qua giao diện vì người dùng có thể quan sát cùng màn hình, ngắt hoặc sửa thao tác; họ cũng nêu khoảng cách hiệu năng giữa mô hình mở và hệ thống đóng khi chỉ dùng giao diện.",
-        "Trong phép so sánh của nhóm trên macOS, Youtu-VL-GUI dẫn các mô hình mở với điểm 75,0% ở MacAgentBench và 89,6% ở MacArena, hai bộ bài kiểm tra khả năng thao tác máy tính. Trên các bài kiểm tra khác, nhóm báo cáo điểm 56,1% cho quy trình nhiều bước của OSWorld2.1 trên Ubuntu và 67,5% trên Windows Agent Arena.",
-        "Theo nhóm, trong đánh giá chỉ dùng giao diện, mô hình đạt kết quả cạnh tranh trên cả ba hệ điều hành dù chỉ kích hoạt một phần nhỏ số tham số so với các tác nhân mã nguồn mở mạnh nhất; nhận định này nằm trong phạm vi các bài kiểm tra của họ."
+        "Nhóm tác giả giới thiệu Youtu-VL-GUI, một tác nhân mở (phần mềm tự thao tác máy tính) dùng mô hình gọn để điều khiển macOS, Windows và Ubuntu chỉ qua ảnh màn hình, chuột và bàn phím.",
+        "Theo nhóm tác giả, cách dùng giao diện cho phép người dùng theo dõi, ngắt và sửa thao tác trên cùng màn hình; họ cũng muốn kiểm tra mô hình mở làm được đến đâu khi không dùng lệnh hay API ứng dụng.",
+        "Trong phép so sánh của nhóm trên macOS, Youtu-VL-GUI dẫn đầu các mô hình mở với điểm 75,0% ở MacAgentBench và 89,6% ở MacArena, hai bộ kiểm thử thao tác máy tính. Ở các bài kiểm thử chỉ dùng giao diện, mô hình đạt 56,1% trên quy trình nhiều bước của OSWorld2.1 ở Ubuntu và 67,5% trên Windows Agent Arena.",
+        "Nhóm tác giả đánh giá Youtu-VL-GUI có kết quả cạnh tranh trên cả ba hệ điều hành trong phép thử chỉ dùng giao diện, dù chỉ kích hoạt một phần nhỏ số tham số của những tác nhân nguồn mở mạnh nhất; các điểm số này là kết quả trong các bộ kiểm thử của nhóm."
       ],
       "same_event_coverage_ids": [
         "3f0e5dbc7a5584386002"
@@ -343201,7 +343195,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Nhóm nghiên cứu: Youtu-VL-GUI dẫn đầu mô hình mở trong phép so sánh trên hai bài kiểm tra macOS",
+      "editorial_headline_vi": "Youtu-VL-GUI dẫn đầu các mô hình mở trong phép so sánh trên hai bài kiểm tra thao tác macOS qua giao diện",
       "summary_sources": [
         {
           "id": "outlet",
@@ -343214,29 +343208,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.95,
+        "value": 8.05,
         "answers": {
-          "what": 8,
-          "why": 7,
-          "notable": 8,
-          "meaning": 9
+          "what": 9,
+          "why": 8,
+          "notable": 7,
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "notable",
-            "problem": "The Ubuntu and Windows scores appear without the comparisons that make them meaningful.",
-            "fix": "Say that 56.1% on OSWorld2.1 is the strongest GUI-only score in the comparison, and that 67.5% on Windows Agent Arena is competitive with open models an order of magnitude larger (p004)."
+            "problem": "The Ubuntu and Windows scores lose their significance: the reader sees bare percentages with no ranking.",
+            "fix": "Add that 56.1% on OSWorld2.1 is the strongest GUI-only score in the authors' comparison, and that 67.5% on Windows Agent Arena is competitive with open-source models an order of magnitude larger (outlet:p004)."
           },
           {
-            "question": "what",
-            "problem": "The reader is not told the agent is open, and gets nothing on how it was trained.",
-            "fix": "Call it an open agent and add one line on training: SFT on verified demonstrations, then reinforcement learning on live desktops with prefix-tree credit assignment (p004)."
+            "question": "meaning",
+            "problem": "'các bộ kiểm thử của nhóm' can make readers think the authors designed MacAgentBench, MacArena, OSWorld2.1 and Windows Agent Arena. The source only says the comparison is theirs.",
+            "fix": "Rephrase as 'trong phép so sánh do nhóm thực hiện' so it is clear the comparison, not the benchmarks, is the authors' own (outlet:p004)."
           },
           {
             "question": "why",
-            "problem": "Part of the motivation is missing.",
-            "fix": "Add that the GUI route needs nothing beyond the interface software already offers humans, and that strong open results usually rely on shells or APIs, leaving open how far the screen alone can go (p004)."
+            "problem": "The gap the work targets, open models trailing closed systems under GUI-only control, is missing.",
+            "fix": "Add that open models still trail closed systems under GUI-only control, and that their best published results often rely on shells or application APIs (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "How the agent was trained is absent.",
+            "fix": "Briefly note supervised fine-tuning on verified demonstrations of program-checkable tasks, plus reinforcement learning on live desktops, with prefix trees assigning credit to individual turns (outlet:p004)."
           }
         ],
         "writer_boats": [
@@ -343244,8 +343243,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "6b8a6ae38e16f72f298805401e27af9c027df7aca0e02fa6c74bfd16d7d4d9af",
-        "scored_at": "2026-12-31T09:11:01.018091+00:00"
+        "prose_sha256": "ada4dba1211d1892274ba7ced9edbe37da62adb00f3d4682bca1d807d9ce3cbf",
+        "scored_at": "2026-12-31T11:16:02.512748+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -343355,6 +343354,407 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "3987ad9ea930287cbc30",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "checker rejected title; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected title",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "key_points": [
+        "AI scribes listen to clinical conversations and draft notes for medical records.",
+        "Hospitals are testing AI scribes designed for nurses."
+      ],
+      "same_event_coverage_ids": [
+        "ade8059c38079d6dae11"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI medical scribes in patient care",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "05d14e6cc735ada6c833",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "This is a broad China technology year in review covering AI alongside robotics, chips, games and cars; AI is one topic among several.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://technode.com/2026/12/31/china-tech-in-2026-ai-robotics-chips-wuxia-and-auto-journeys-2026-in-review/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "38764ece41bc3047f8c0"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "e1ff8df9af7965d31e31",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "key_points": [
+        "Theo cuộc điều tra của The Times, gần 300 người dự một lớp trực tuyến của Geeth Sooriyapura, mỗi người trả £17 để học kiếm tiền từ video AI mang nội dung phân biệt chủng tộc nhắm tới người dùng Facebook ở Anh. Riêng lớp này đem về khoảng £5.000; The Times cho biết ông đã dạy hàng nghìn người.",
+        "Học viên được khuyên xây lượng người theo dõi tại địa phương rồi chuyển sang Anh, Mỹ và Canada, nơi lượt xem đem lại nhiều tiền hơn; họ cũng được khuyến khích dùng ChatGPT làm video khơi phản ứng.",
+        "The Times tìm thấy Britain Uncovered, trang do học viên điều hành, có 12.000 người theo dõi và được lập tại Sri Lanka nhưng ghi địa chỉ, số điện thoại của Fallsbrook Motors ở London; gara nói không liên quan. Sooriyapura tuyên bố đã kiếm $300.000 từ Facebook và khoe đã lách biện pháp Meta dùng để cắt tiền các trang đăng nội dung giả hoặc gây hại.",
+        "Theo The Times, Meta từ chối gỡ ba tài khoản chính vẫn quảng bá khóa học, dù trước đó Meta nói đã gỡ các trang bị báo vi phạm quy định về hành vi không xác thực. Một học viên hiện tại nói với The Times rằng cô chưa kiếm được tiền từ khóa học."
+      ],
+      "same_event_coverage_ids": [
+        "0b5e4b2ccbd714876c1f",
+        "f5b88d13b32d5cd5a7aa"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Geeth Sooriyapura’s AI-generated hate-video training operation",
+      "video_labels": {
+        "video_hook": "drama_person",
+        "named_people": [
+          "Geeth Sooriyapura"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "The Times: gần 300 người trả tiền học làm video AI phân biệt chủng tộc nhắm tới người dùng Facebook ở Anh",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.75,
+        "answers": {
+          "what": 8,
+          "why": 6,
+          "notable": 9,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader is never told that Sooriyapura is a Sri Lankan influencer or that he was already exposed in November 2025, so he appears from nowhere.",
+            "fix": "Introduce him as a Sri Lankan influencer who was exposed in November 2025 and linked to 128 Facebook pages and groups with about 1.6 million followers (p002, p004)."
+          },
+          {
+            "question": "why",
+            "problem": "The structural driver is missing: Meta pays creators for high-engagement posts, and ISD concluded the network was profit-driven rather than ideological.",
+            "fix": "Add that he opened Soori Academy in 2024 when Meta expanded its engagement-payment scheme, and that ISD found the network driven by profit rather than ideology (p012, p018)."
+          },
+          {
+            "question": "why",
+            "problem": "His stated targeting of older people because of their hostility to immigrants is omitted.",
+            "fix": "Mention that he said he targets older people because of their hostility to immigrants (p012)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The wider pattern of Sri Lanka-run anti-immigration pages aimed at Britain is absent.",
+            "fix": "Briefly note the BBC's May 2026 finding about 'Great British People', a page run from Sri Lanka whose AI video drew 1.3 million views (p017)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "4f5ff9b8feb50b682ff201156b51cb0b26162f3f8d18549bf8210c092d2d0122",
+        "scored_at": "2026-12-31T11:08:36.202464+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "d6da1f75ced862066da8",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "key_points": [
+        "Tác giả công bố các tệp bộ nhớ đệm lấy từ Claude Desktop trên macOS và cho rằng chúng cho thấy Sift Science nhận tiêu đề chat riêng ở dạng đọc được, cùng mã tài khoản và thông số nhận diện thiết bị.",
+        "Theo tác giả, tín hiệu ghi lượt xem trang dùng tên miền s-cdn.anthropic.com, tên miền này trỏ tới b-0.hexagon-cdn.com; Anthropic liệt kê Sift là bên xử lý dữ liệu cho việc phát hiện gian lận và lạm dụng.",
+        "Một tệp tác giả chọn làm ví dụ ghi tiêu đề chat về câu hỏi sức khỏe, đường dẫn chat, mã tài khoản và khoảng 75 tham số nhận diện thiết bị trong tín hiệu ảnh 1×1 pixel. Tác giả nói tệp này không phải trường hợp nhạy cảm nhất trong số dữ liệu của họ được gửi tới Sift.",
+        "Tác giả cho biết người từng dùng Claude Desktop trên macOS có thể tự kiểm tra bộ nhớ đệm cục bộ. Theo tài liệu, tín hiệu được nêu có tiêu đề chat và mã định danh, nhưng không chứa nội dung tin nhắn."
+      ],
+      "same_event_coverage_ids": [
+        "18198d758e3d3aed2b45"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Claude Desktop telemetry sent to Sift Science",
+      "video_labels": {
+        "video_hook": "drama_company",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Tác giả công bố bộ nhớ đệm Claude Desktop, nói tiêu đề chat riêng xuất hiện trong dữ liệu gửi tới Sift",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 9.2,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The point that this is first-party CNAME cloaking, with a third-party tracker disguised under an anthropic.com subdomain, is flattened into a plain domain redirect.",
+            "fix": "Say the author describes it as CNAME cloaking that makes Sift appear as first-party s-cdn.anthropic.com (outlet:p001, p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f43f2164645dd9bfc3696c8db98f0e2386cd97a50535a7061294b5ef12f7ca68",
+        "scored_at": "2026-12-31T11:06:52.504593+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "65e43173822239cf03ff",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.47762",
+      "key_points": [
+        "Nhóm tác giả giới thiệu DofiAvatar; trong thử nghiệm trên một Ascend 910B4, bản 5B tạo video 832x480 ở 24 FPS, với chi phí ước tính 0,005 USD cho mỗi phút video.",
+        "Theo nhóm tác giả, tạo avatar (nhân vật số) theo thời gian thực vẫn tốn nhiều tài nguyên tính toán. Họ huấn luyện bằng dữ liệu chọn lọc, tinh chỉnh dần và tối ưu theo đánh giá ưu tiên; sau đó điều chỉnh Diffusion Forcing và dùng Rolling Forcing để tạo video trực tiếp qua ít bước hơn.",
+        "Trên một Ascend 910B4, nhóm ước tính chi phí tạo mỗi phút video bằng DofiAvatar-5B là 0,005 USD, thấp hơn 6–34 lần so với các cấu hình tạo video thời gian thực mà họ đánh giá.",
+        "Trong các đánh giá tự động và bằng người trên bộ dữ liệu công khai lẫn nội bộ, nhóm tác giả ghi nhận hình ảnh tốt, chuyển động tự nhiên và khả năng làm theo chỉ dẫn. Kết quả chi phí vẫn là ước tính cho việc tạo video trên một Ascend 910B4."
+      ],
+      "same_event_coverage_ids": [
+        "be9ae96a00bf04a258a4"
+      ],
+      "split_coverage_ids": [],
+      "subject": "DofiAvatar avatar-generation framework",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Nhóm tác giả: DofiAvatar-5B tạo video 24 FPS trên một Ascend 910B4, chi phí ước tính 0,005 USD mỗi phút",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.47762"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.95,
+        "answers": {
+          "what": 6,
+          "why": 9,
+          "notable": 9,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "what",
+            "problem": "The reader doesn't learn what the system does: audio-driven animation and text-guided motion for real humans, virtual characters and animals, in two model sizes.",
+            "fix": "State in the first paragraph that DofiAvatar animates avatars from audio and text across humans, virtual characters and animals, with a 4-step 14B offline model and a 5B real-time streaming model (p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The real-time factor of 0.85 and the hardware-specific training and inference optimizations on Ascend, which explain the low cost, are omitted.",
+            "fix": "Add the 0.85 real-time factor and that hardware-specific optimizations on Huawei Ascend accelerators cut resource needs (p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "a4de46486b3eb6eac2cc20460de15be79b90661d40c248f5a1de60e84b5a7a9d",
+        "scored_at": "2026-12-31T11:08:36.202505+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "6106a5c43908d6097acf",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "survey",
+      "round": "chief",
+      "reason": "analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "analysis is standard tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.47699",
+      "key_points": [
+        "Nhóm tác giả khảo sát dữ liệu tiếng nói, nghe nhìn và hành động trong môi trường dùng để huấn luyện mô hình đa phương thức, dựa trên thông tin mỗi mẫu giữ lại, điều mô hình dự đoán và cách kiểm tra kết quả.",
+        "Theo nhóm tác giả, bản chép lời có thể ghi đúng lời nói nhưng không xác định người nói; hành động của robot cũng có thể khó hiểu nếu thiếu hệ tọa độ.",
+        "Khảo sát lập 15 bảng với 287 mục tài nguyên, tính một tài nguyên ở mỗi nhóm mà nó xuất hiện. Nhóm tác giả lưu ý phần mềm mô phỏng có thể kiểm tra câu trả lời về vị trí bằng trạng thái đã lưu, nhưng điều đó không chứng minh robot vật lý thực hiện được hành động.",
+        "Theo nhóm tác giả, các phân biệt này giúp chọn cách chia dữ liệu để đánh giá và so sánh dữ liệu mô hình đã tiếp xúc; nhãn mới vẫn không loại bỏ sự trùng lặp với bản ghi dùng để kiểm tra."
+      ],
+      "same_event_coverage_ids": [
+        "f0fcb1700e334c22706d"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Speech, audiovisual and embodied data for multimodal AI",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Khảo sát 287 mục tài nguyên dữ liệu đa phương thức chỉ ra giới hạn khi đối chiếu và đánh giá mô hình",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "huggingface",
+          "url": "https://arxiv.org/abs/2612.47699"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "One of the three stated uses is missing: interpreting redistribution terms. The point that common tools do not imply shared audio is also dropped.",
+            "fix": "Add that the distinctions also guide how redistribution terms are read, and that shared tools do not mean shared audio (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The survey's scope, data for pretraining and mid-training, is generalised to 'training'.",
+            "fix": "Say the survey covers data for pretraining and mid-training (outlet:p002, p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "53c72c0119f7f34a835d1c8b4f7218afa13871020cb1f95846de7b8db61d40cc",
+        "scored_at": "2026-12-31T11:06:52.504663+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "2b8ef5137a4fcf080594",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "claims",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://arxiv.org/abs/2612.47778",
+      "key_points": [
+        "ENCORE is a training-free, post-hoc correction for few-step diffusion sampling.",
+        "The authors say it reuses differences between denoising outputs at consecutive steps without an additional network evaluation."
+      ],
+      "same_event_coverage_ids": [
+        "d92a5126456f423c2e95"
+      ],
+      "split_coverage_ids": [],
+      "subject": "ENCORE diffusion-sampling method",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
     }
   ]
 }
