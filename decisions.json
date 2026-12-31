@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T21:14:05.099854+00:00",
-  "input_generated_at": "2026-12-31T20:47:09Z",
+  "generated_at": "2026-12-31T23:10:20.395260+00:00",
+  "input_generated_at": "2026-12-31T22:47:00Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -345238,10 +345238,10 @@
       "use_original_title": false,
       "source_url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
       "key_points": [
-        "Theo tác giả phân tích hồ sơ tranh cử, đến 23/11/2026, cả 74 nghị sĩ Dân chủ mới của Hạ viện Mỹ nhận tiền từ người khai Anthropic là nơi làm việc, còn 33 nghị sĩ Cộng hòa mới thì không.",
-        "Tác giả dùng hai cách kiểm đếm: đọc từng dòng hồ sơ điện tử, và đối chiếu danh sách nghị sĩ mới với hồ sơ PAC for Good rồi tra cứu Ủy ban Bầu cử Liên bang Mỹ; cả hai cùng cho kết quả 74, 50 và 0.",
-        "Ngày 13/11, William Saunders, người khai làm tại Anthropic, góp mức tối đa 7.000 USD mỗi người cho 83 nghị sĩ Dân chủ, tổng 581.000 USD; 73 người thuộc nhóm nghị sĩ mới và với 24 người trong nhóm 74, đây là lần đầu họ nhận tiền từ người khai làm tại Anthropic. Tiền đi qua PAC for Good của nghị sĩ Sara Jacobs và được chuyển bằng séc ngày 16/11; Jacobs cùng Don Beyer và Celeste Maloy công bố dự thảo SAFE AI Act ngày 2/12.",
-        "Trong cùng thống kê về 74 nghị sĩ Dân chủ mới, số người nhận tiền từ người khai làm tại Microsoft, Meta và OpenAI lần lượt là 62, 60 và 35; báo cáo nêu Anthropic có khoảng 5.300 nhân viên, còn Alphabet có khoảng 204.000."
+        "Theo báo cáo đối chiếu hồ sơ tranh cử, đến 23/11/2026, cả 74 nghị sĩ Dân chủ mới của Hạ viện Mỹ nhận tiền từ người khai Anthropic là nơi làm việc; không ai trong 33 nghị sĩ Cộng hòa mới có khoản góp như vậy.",
+        "Tác giả dùng hai cách kiểm đếm hồ sơ điện tử và danh sách nghị sĩ mới của Thư ký Hạ viện; cả hai cho cùng các kết quả 74, 50 và 0.",
+        "Ngày 13/11, William Saunders góp mức tối đa 7.000 USD cho mỗi người trong 83 nghị sĩ Dân chủ, chia đều cho bầu cử sơ bộ và tổng tuyển cử năm 2028; 73 người là nghị sĩ mới. Với 24 trong 74 nghị sĩ Dân chủ mới, đó là khoản đầu tiên từ người khai làm tại Anthropic; nếu không tính Saunders, chỉ 51 người trong nhóm có khoản góp như vậy.",
+        "Dario Amodei của Anthropic kêu gọi luật cho người đánh giá tiếp cận như nhân viên, còn dự thảo SAFE AI Act quy định đặt thanh tra thường trực tại cơ sở nhà phát triển; tác giả nói báo cáo không liên hệ các khoản góp với dự luật, và chiến dịch cùng PAC của Sara Jacobs không nhận tiền từ người ở Anthropic."
       ],
       "same_event_coverage_ids": [
         "19445e3335fbad18c648"
@@ -345257,7 +345257,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Người khai làm tại Anthropic góp tiền cho cả 74 nghị sĩ Dân chủ mới, không ai trong 33 nghị sĩ Cộng hòa mới",
+      "editorial_headline_vi": "Báo cáo: cả 74 nghị sĩ Dân chủ mới nhận tiền từ người khai làm tại Anthropic, 33 nghị sĩ Cộng hòa thì không",
       "summary_sources": [
         {
           "id": "outlet",
@@ -345270,39 +345270,45 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.8,
+        "value": 7.65,
         "answers": {
           "what": 8,
           "why": 10,
-          "notable": 8,
-          "meaning": 4
+          "notable": 7,
+          "meaning": 5
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "chiến dịch cùng PAC của Sara Jacobs không nhận tiền từ người ở Anthropic",
+            "explanation": "The source says Jacobs' campaign and PAC have no gift 'for themselves' from anybody at Anthropic (outlet:p034). Her PAC for Good did receive Saunders' $581,000 and passed it on by check on November 16 (outlet:p019). The Vietnamese wording says the PAC took no money from Anthropic people at all."
+          }
+        ],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The SAFE AI Act sentence sits right after the PAC money with no caveat, so the reader may infer the gifts bought the bill. The source explicitly says nothing ties the gifts to the bill (p036) and notes Jacobs' campaign and PAC took no Anthropic gift themselves (p034).",
-            "fix": "Add that the author says nothing in the filings ties the gifts to the bill, and that Jacobs' own campaign and PAC received no gift from Anthropic employees (p034, p036)."
-          },
-          {
-            "question": "meaning",
-            "problem": "The reader is not told why the bill is mentioned: Amodei asked on Nov 30 for embedded evaluators with employee-like access, and the draft's Section 402(d) stations examiners on developers' premises (p034-p035).",
-            "fix": "Briefly state Amodei's Nov 30 request and the matching continuous on-premises examiner clause in Section 402(d)."
-          },
-          {
-            "question": "what",
-            "problem": "'74, 50 và 0' is never explained, so the reader cannot tell that only 50 had Anthropic-linked gifts by Election Day and the other 24 came after it (p005-p006). The $1,419,827 total is also missing (p007).",
-            "fix": "State that 50 of 74 had such gifts by the November 3 election and all 74 by November 23, totalling $1,419,827 after refunds."
-          },
-          {
-            "question": "meaning",
-            "problem": "The company comparison drops the dollar sums ($1,419,827 for Anthropic vs $194,076 for Microsoft, $196,338 for Meta, $276,294 for OpenAI) and the Republican counts. Without them the 5,300 vs 204,000 headcount point carries no meaning (p028-p033).",
-            "fix": "Give the sums and say that Anthropic, far smaller than Alphabet, leads every company in both reach and money."
+            "problem": "The reader is not told that Sara Jacobs co-wrote the SAFE AI Act draft, so the bill paragraph and the Jacobs remark are not connected.",
+            "fix": "Say the draft was published on December 2, 2026 by Reps. Don Beyer, Sara Jacobs and Celeste Maloy, two days after Amodei's November 30 call (outlet:p034, p035)."
           },
           {
             "question": "notable",
-            "problem": "The reader misses that the $7,000 was two $3,500 maximums for the 2028 primary and general elections, and that without Saunders only 51 of 74 would have had Anthropic-linked gifts (p011, p018).",
-            "fix": "Add the 2028 primary and general split and the 51-of-74 counterfactual."
+            "problem": "The reader does not learn that Saunders' money went through Rep. Sara Jacobs' leadership PAC, or that it totalled $581,000.",
+            "fix": "Add that the 166 contributions, $581,000 in total, were routed through PAC for Good, Jacobs' leadership PAC, which passed them on by check on November 16 (outlet:p011, p019)."
+          },
+          {
+            "question": "meaning",
+            "problem": "'Không nhận tiền' tells the reader Jacobs' PAC took no Anthropic-linked money, but it acted as the conduit.",
+            "fix": "Translate as 'không nhận khoản góp nào cho chính mình' from people at Anthropic, while the PAC forwarded the money (outlet:p019, p034)."
+          },
+          {
+            "question": "what",
+            "problem": "The '50' in '74, 50 và 0' is never explained, and the $1,419,827 total is missing.",
+            "fix": "Say that 50 of the 74 had such gifts by Election Day (November 3, 2026), all 74 did by November 23, and the sum after refunds is $1,419,827 (outlet:p005-p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The comparison that frames the figure is missing.",
+            "fix": "Add that 67 new Democrats got gifts from people at the unnamed company in p029 (described in p033 as Alphabet, Google's parent), 62 from Microsoft staff, 60 from Meta staff and 35 from OpenAI staff, while Anthropic has about 5,300 employees to Alphabet's 204,000 (outlet:p028-p033)."
           }
         ],
         "writer_boats": [
@@ -345310,8 +345316,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "70a0e7cc1ed24af0d14975e13567c132caa236e71a0c467a2ebe2783ae2c1078",
-        "scored_at": "2026-12-31T21:07:21.441412+00:00"
+        "prose_sha256": "b8f28ba4d40aca7f5f7e7d01420d1e38ac94238716db56377a786cbffffd3990",
+        "scored_at": "2026-12-31T23:09:27.824617+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -345401,6 +345407,322 @@
         "c9f807352d2e6b83731f"
       ],
       "split_coverage_ids": []
+    },
+    {
+      "id": "18dd20263ae70348c40c",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+      "key_points": [
+        "Giám đốc Tình báo Quốc gia Jay Clayton nói với Semafor rằng OpenAI, Anthropic, Meta và các hãng công nghệ lớn khác đã chọn công ty độc lập giám sát an toàn AI theo thỏa thuận không ràng buộc với Nhà Trắng.",
+        "Semafor cho biết các bên ký kết đã chỉ định nhóm giám sát nội bộ và lập ủy ban độc lập ở cấp hội đồng quản trị, đáp ứng hạn chót ngày 31 tháng Mười Hai của thỏa thuận.",
+        "Google, SpaceX và Nvidia cũng ký thỏa thuận; Amazon và Microsoft tham gia gần đây hơn.",
+        "Semafor nhận xét việc đúng hạn củng cố thông điệp của chính quyền rằng các hãng AI có thể tự giám sát mà không cần những quy định do nhà lập pháp đề xuất. Tuy vậy, theo Semafor, các hãng vẫn phải xác định thế nào là model “an toàn”, trong khi hoạt động kiểm toán bên ngoài từng bị chỉ trích về nguồn tài trợ và khả năng kiểm tra đầy đủ hành vi model."
+      ],
+      "same_event_coverage_ids": [
+        "01b9aac5c6c843c6d8bf"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Các hãng AI thực hiện thỏa thuận giám sát an toàn với Nhà Trắng",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [
+          "Jay Clayton"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "OpenAI, Anthropic và Meta chọn bên giám sát an toàn AI theo thỏa thuận không ràng buộc với Nhà Trắng",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "semafor",
+          "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.75,
+        "answers": {
+          "what": 10,
+          "why": 9,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The reader never learns that the voluntary approach is about to be challenged. The coming pressure for stricter regulation and the planned hearing are both missing.",
+            "fix": "Add that in January, newly empowered Democrats and many Republicans are expected to call for stricter regulation beyond the voluntary accord, and that a congressional hearing with the CEOs of the major AI companies is already planned (outlet:p006)."
+          },
+          {
+            "question": "notable",
+            "problem": "The criticism of outside audits is blurred to 'nguồn tài trợ' (funding source). The source's specific point is that these audits are funded by the industry itself.",
+            "fix": "Say that external AI auditing has sometimes been criticized for being industry-funded (outlet:p005)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The official's own view of what the step achieves is missing.",
+            "fix": "Add Clayton's statement that signatories have made important strides toward giving Americans access to the very best and also the very safest SI models (outlet:p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The text does not say what the board committees are for, and it never names the accord.",
+            "fix": "Say the board-level committees monitor internal controls, and name the White House Accord on Super Intelligence (outlet:p002)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "babb527668d253a4c603c7468432f02da40130f78426f7b06aa1927e8b78f559",
+        "scored_at": "2026-12-31T23:05:29.175866+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "6503424f519c35ec7463",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "no readable same-event source; original title not source-checked; too few verified claims for summary; analysis is standard tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [
+        "no readable same-event source",
+        "original title not source-checked",
+        "too few verified claims for summary",
+        "analysis is standard tier"
+      ],
+      "use_original_title": true,
+      "source_url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "cc9ac97ce235bfbf216f",
+        "da3a91e89e8541d49f63"
+      ],
+      "split_coverage_ids": [],
+      "subject": "AI kiểm tra sai sót và gian lận trong bài báo khoa học",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "67cfbbb11d2d2b4e0c44",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Đây là tài liệu về tung hứng từ năm 1993 được đăng lại, không có diễn biến mới.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "23194ab977edc7c765c2"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "7b2f26d3ed0ef70dc71f",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "interview",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "6c717729407d74dcb2f1"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "61c0c50aa96cca9d155a",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Một bài đăng mạng xã hội kể phản ứng với câu đùa, không có tường thuật hay diễn biến đáng kể.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "4fa45e7db6b2c42caf05"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "158ff34ecea5a0646f37",
+      "decision": "hold",
+      "content_kind": "analysis",
+      "analysis_kind": "opinion",
+      "round": "chief",
+      "reason": "paywalled or login-only source, no readable alternative",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "c4252392e898a3ec75dc"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "53fb9191f5acc1177c6b",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "Nội dung chính là triển vọng thị trường IPO nói chung; Anthropic chỉ là một ví dụ được nhắc đến.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "8dd5cfa0903cf9b32289"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "a9bb8718d103af4c3943",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; too few verified claims for summary; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "too few verified claims for summary",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://spacexsi.com/news/grok-5",
+      "key_points": [
+        "Bên phát triển mở bản beta Grok 5 cho lập trình, kỹ thuật và công việc tri thức; họ nói model vượt các model công khai trên những bài thử kỹ thuật của SpaceX và Tesla. Người dùng có thể đăng ký tham gia beta, giai đoạn mà bên phát triển công bố giá API giảm 50%.",
+        "Trong Grok Bot, tác nhân AI chính (phần mềm xử lý nhiều bước công việc) phân việc cho các tác nhân hỗ trợ, một số chuyên về công việc tri thức hoặc thao tác máy tính. Theo bên phát triển, Grok Bot có thể điều chỉnh model và mức công sức cho từng việc.",
+        "Trên Databricks OfficeQA Pro V2, bài thử trả lời câu hỏi từ tài liệu doanh nghiệp, bên phát triển nói chi phí mỗi tác vụ của Grok 5 thấp hơn khoảng 40% so với Gemini 4 Neon và 60% so với Claude Fable 5.2. Họ cũng nói Grok 5 đạt điểm cao nhất trong số các model họ thử trên bộ bài toán điều hướng và điều khiển tên lửa của SpaceX.",
+        "Dù công bố kết quả cao trên các bài thử kỹ thuật, bên phát triển cho biết mức hài lòng của người dùng với Grok 5 trong Grok Bot chỉ ngang các model hàng đầu khác."
+      ],
+      "same_event_coverage_ids": [
+        "51a301b2780bf63bff95"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Grok 5 ra mắt bản beta",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "Grok 5 mở bản beta; bên phát triển nói model dẫn đầu bài thử kỹ thuật SpaceX và Tesla",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "hacker-news",
+          "url": "https://spacexsi.com/news/grok-5"
+        }
+      ],
+      "summary_limitations": [
+        "partial_source"
+      ],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.95,
+        "answers": {
+          "what": 10,
+          "why": 8,
+          "notable": 7,
+          "meaning": 5
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The words 'Dù… chỉ ngang' present parity in user satisfaction as a weakness. The source presents it as an improvement gained by training Grok 5 on the Bot harness and on past user dissatisfaction.",
+            "fix": "State neutrally that the developer says Grok 5 is on par with other frontier models in user satisfaction. Add that the developer credits this improvement to training on the Bot harness and on past dissatisfaction (outlet:p011)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader gets the discount but not the price it applies to, or what happens after the beta.",
+            "fix": "Add the price of $2/M input, $6/M output and $0.2/M cached tokens, the higher usage limits during the beta, and that 1M long context will cost 3x the standard price after the beta (outlet:p046)."
+          },
+          {
+            "question": "meaning",
+            "problem": "Grok Bot is described, but not the measured gains there.",
+            "fix": "Add the early results: ~25-40% faster per turn and a first response ~60% faster (outlet:p010)."
+          },
+          {
+            "question": "notable",
+            "problem": "The headline claims the lead on Tesla tests, but the body never explains the Tesla result.",
+            "fix": "Mention that the developer says Grok 5 set a record on TeslaBench, which tests embedded vehicle and Optimus software work in a production codebase (outlet:p015, outlet:p016)."
+          },
+          {
+            "question": "why",
+            "problem": "The safety claims and the beta's feedback purpose are missing.",
+            "fix": "Note that the beta is open to users willing to give feedback (outlet:p004). Add that Grok 5 had safety testing, including by independent external evaluators in some high-risk domains, with details promised in a model card (outlet:p041, outlet:p044)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "f5226ce9b99c982ed056896d398f1af247f8c656ced2ff771097b4ab47262eb4",
+        "scored_at": "2026-12-31T23:05:29.175934+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
