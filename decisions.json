@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T01:15:06.330233+00:00",
-  "input_generated_at": "2026-12-31T00:47:05Z",
+  "generated_at": "2026-12-31T03:13:11.619001+00:00",
+  "input_generated_at": "2026-12-31T02:47:00Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -340635,10 +340635,10 @@
       "use_original_title": false,
       "source_url": "https://www.semafor.com/article/12/30/2026/spacex-accused-training-ai-model-on-anthropics-claude",
       "key_points": [
-        "Semafor dẫn tin từ The New York Times rằng Anthropic đã đình chỉ quyền truy cập các mô hình của hãng tại SpaceX vào tháng trước.",
-        "Theo bản tin được dẫn lại, Anthropic làm vậy sau khi xác định các kỹ sư của Elon Musk dùng Claude để huấn luyện AI theo cách gọi là distillation (dùng một mô hình để huấn luyện mô hình khác).",
-        "Musk bác thông tin đó và nói chính ông đã cắt quyền truy cập của Anthropic, khách hàng lớn nhất của SpaceX.",
-        "Semafor cho biết Musk từng bày tỏ bực bội vì SpaceX tụt lại trong AI; ông được cho là đã đổi tên một nhóm chat nội bộ thành “Sell compute because we can’t compete.”"
+        "Semafor dẫn The New York Times đưa tin Anthropic đã đình chỉ quyền truy cập các mô hình của hãng tại SpaceX vào tháng trước.",
+        "Theo bản tin được dẫn lại, Anthropic làm vậy sau khi xác định các kỹ sư của Elon Musk dùng Claude để huấn luyện AI theo cách gọi là distillation (dùng đầu ra của một mô hình để huấn luyện mô hình khác).",
+        "Musk bác bản tin và nói chính ông đã cắt quyền truy cập của Anthropic.",
+        "Theo Musk, SpaceX và Anthropic đã giải quyết bất đồng và quyền truy cập đã được khôi phục."
       ],
       "same_event_coverage_ids": [
         "ed51377424a8e87c098f"
@@ -340655,7 +340655,7 @@
         "is_leak": true
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Theo NYT, Anthropic ngừng cho SpaceX truy cập Claude vì cách huấn luyện AI; Musk bác tin",
+      "editorial_headline_vi": "Theo NYT, Anthropic từng đình chỉ SpaceX truy cập mô hình vì cách huấn luyện AI; Musk bác tin",
       "summary_sources": [
         {
           "id": "outlet",
@@ -340668,24 +340668,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.75,
+        "value": 8.2,
         "answers": {
-          "what": 9,
+          "what": 10,
           "why": 10,
-          "notable": 10,
+          "notable": 7,
           "meaning": 4
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "Readers are not told that Musk says the companies have resolved their differences and access has been restored, so the cutoff looks ongoing.",
-            "fix": "Add Musk's statement that the two sides have settled their differences and access has been restored (outlet:p002)."
+            "question": "notable",
+            "problem": "The reader doesn't learn that Anthropic is SpaceX's biggest customer, which is what makes Musk's counter-claim significant.",
+            "fix": "Add that Anthropic is SpaceX's biggest customer (p002)."
           },
           {
             "question": "meaning",
-            "problem": "The wider context of firms competing at the AI frontier, with Suleyman saying Microsoft lags on purpose because the frontier is very costly, is left out.",
-            "fix": "Optionally add a short line on Suleyman's remark that \"the cost of being at the absolute frontier is very high\" (outlet:p004)."
+            "problem": "The context the source gives on SpaceX's position in AI is missing.",
+            "fix": "Add that Musk has voiced frustration that SpaceX lags in AI and reportedly renamed a group chat 'Sell compute because we can't compete' (p003)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The source's closing frontier-cost framing is dropped.",
+            "fix": "Optionally add Mustafa Suleyman's remark that Microsoft lags by design because being at the absolute frontier is very costly (p004)."
           }
         ],
         "writer_boats": [
@@ -340693,8 +340698,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "9cbd14c7d143f635a970f7e6813519dff597bb190fc7be169c5485b26bb38b0b",
-        "scored_at": "2026-12-31T01:13:25.314412+00:00"
+        "prose_sha256": "2de0175bec86988e804374829fe1d580e7e995ed46793164e5275b118bd2ff4b",
+        "scored_at": "2026-12-31T03:09:54.818663+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -340751,10 +340756,10 @@
       "use_original_title": true,
       "source_url": "https://sff-index.com/en/news/houmo-m50-lq50-local-ai-accelerator",
       "key_points": [
-        "Bộ tăng tốc AI LQ50 của Houmo AI có 24 GB bộ nhớ trên thẻ 80 × 22 mm trông như SSD NVMe; sản phẩm hoàn chỉnh được quảng cáo dùng 13 W. Theo SFF Index, nhà sản xuất có thể tích hợp thẻ qua khe M.2 và giao tiếp PCIe 4.0 ×4 trong mini PC nếu xử lý được nguồn điện, tản nhiệt và tương thích phần mềm.",
-        "SFF Index nêu việc chuyển dữ liệu giữa bộ nhớ và bộ xử lý là trở ngại lớn khi chạy mô hình ngôn ngữ ngay trên thiết bị; Houmo đưa một số phép tính vào mạch nhớ SRAM để giảm lượng dữ liệu phải chuyển. Bài viết lưu ý hệ thống vẫn cần bộ nhớ ngoài để chứa mô hình lớn và băng thông bộ nhớ vẫn là giới hạn đáng kể.",
-        "SFF Index chưa tự đo kiểm các số liệu Tiiny này.",
-        "SFF Index kết luận M50 cho thấy phần cứng chạy AI tại chỗ có thể mang hình dạng khác card đồ họa truyền thống, nhưng chưa chứng minh thay được card NVIDIA đầu bảng. Với giá Firefly niêm yết 1.199–1.299 USD cho riêng bộ tăng tốc 24 GB, bài viết cho rằng Houmo cần chứng minh hiệu quả chạy mô hình và hỗ trợ phần mềm để thuyết phục người mua."
+        "Thẻ tăng tốc AI LQ50 của Houmo AI dùng bộ xử lý MOMAGIC M50 ra mắt ngày 25/7/2025, có kích thước 80 × 22 mm, bộ nhớ 24 GB và công suất được quảng cáo là 13 W. M50 cũng có trong laptop N90 Pro của Great Wall và Lenovo AI Host P7; P7 có tổng 80 GB bộ nhớ nhưng chỉ 48 GB gắn trực tiếp với M50.",
+        "Theo SFF Index, việc chuyển dữ liệu giữa bộ nhớ và bộ xử lý là trở ngại lớn khi chạy mô hình ngôn ngữ ngay trên thiết bị. Houmo đưa một số phép tính vào mạch nhớ SRAM nhằm giảm lượng dữ liệu phải chuyển, nhưng mô hình lớn vẫn cần bộ nhớ ngoài và băng thông vẫn là giới hạn đáng kể.",
+        "Dù LQ50 có cùng dung lượng bộ nhớ với RTX 4090, SFF Index cho biết băng thông bộ nhớ của RTX 4090 gấp khoảng 6,6 lần một M50, còn RTX 5090 gần 12 lần.",
+        "SFF Index kết luận M50 cho thấy phần cứng chạy AI tại chỗ có thể mang hình dạng khác card đồ họa, nhưng chưa chứng minh thay được card NVIDIA đầu bảng. Với giá Firefly niêm yết 1.199–1.299 USD cho riêng thẻ 24 GB, SFF Index cho rằng Houmo cần chứng minh hiệu quả chạy mô hình và hỗ trợ phần mềm để thuyết phục người mua."
       ],
       "same_event_coverage_ids": [
         "73bcbb82c4d077e4844c"
@@ -340768,7 +340773,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "LQ50 của Houmo có 24 GB trên thẻ M.2 công suất quảng cáo 13 W, nhưng chưa thay được GPU đầu bảng",
+      "editorial_headline_vi": "M50 của Houmo đã vào máy AI thương mại, nhưng thẻ LQ50 24 GB còn hạn chế về băng thông",
       "summary_sources": [
         {
           "id": "outlet",
@@ -340783,29 +340788,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.1,
+        "value": 7.85,
         "answers": {
-          "what": 7,
-          "why": 9,
-          "notable": 5,
+          "what": 8,
+          "why": 8,
+          "notable": 7,
           "meaning": 9
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "Paragraph 3 says SFF Index did not independently measure 'these Tiiny figures', but no Tiiny device or figure appears anywhere in the Vietnamese text, so the sentence has nothing to refer to.",
-            "fix": "Either add the Tiiny GPT-OSS 120B result: time to first token goes from 2.65 s at 1,039 input tokens to 537.78 s (almost 9 minutes) at 105,280 tokens, and generation speed drops from 16.5 to 3.9 tok/s. This is a manufacturer benchmark not measured by SFF Index (p046-p051, p050). Or delete the sentence."
+            "question": "what",
+            "problem": "The reader is never told that the LQ50 is an M.2 card shaped like an NVMe SSD for mini PCs. That is the core idea of the product.",
+            "fix": "Say that the LQ50 goes in a mini PC's M.2 slot, looks like an NVMe SSD, and needs no large cooler or dedicated high-wattage power supply (p001-p002, p017)."
           },
           {
             "question": "notable",
-            "problem": "The headline and text set the 24 GB against flagship GPUs but never say why matching capacity does not mean matching performance.",
-            "fix": "Add that the RTX 4090 has about 6.6 times the memory bandwidth of a single M50, and the RTX 5090 nearly 12 times (p016), so capacity alone is not enough (p014-p015)."
+            "problem": "The size advantage and its conditions are missing. The reader gets only the bandwidth drawback, not why the compact form matters.",
+            "fix": "Add that the 13 W card fits where a desktop graphics card cannot, and that its PCIe 4.0 ×4 interface lets mini PC makers add AI if power delivery, cooling and software compatibility are solved (p017-p018)."
+          },
+          {
+            "question": "why",
+            "problem": "The stated aim of compute-in-memory is not given.",
+            "fix": "Add that cutting data movement is meant to improve energy efficiency and make AI inference possible in smaller devices (p011)."
           },
           {
             "question": "what",
-            "problem": "The reader is not told that the M50 is the processor inside the LQ50, so the conclusion's switch from 'LQ50' to 'M50' reads as a jump. The chip's adoption in commercial products is also left out.",
-            "fix": "State that the LQ50 is built on Houmo's MOMAGIC M50, introduced on July 25, 2025 (p003). Mention that the M50 appears in Great Wall's N90 Pro laptop (May 2026) and the Lenovo AI Host P7: 80 GB total, but only 48 GB attached to the M50, priced at 17,999 yuan (p022-p030)."
+            "problem": "The commercial products appear without the specifics that show what they can do.",
+            "fix": "Add that the Great Wall N90 Pro advertises offline 35B-parameter models (p022), and that the Lenovo P7 advertises MoE models up to 125B parameters at 30 W and sold in China for 17,999 yuan, about $2,684 (p027-p028)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The bandwidth limit stays abstract, so the reader cannot see what it means in use.",
+            "fix": "Optionally add Houmo's own documentation: one 24 GB M50 is enough for Qwen3.8-27B, but its tested Qwen3.8-Flash-Next build uses two 48 GB accelerators (p031)."
           }
         ],
         "writer_boats": [
@@ -340813,8 +340828,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "441b8e659415396577ed9ed8ee10c5fcb48e17d99751d5901139c0448b1dd80b",
-        "scored_at": "2026-12-31T01:15:06.288327+00:00"
+        "prose_sha256": "f23563dcfafae32f5bf8c19b9c9e8a650284a4bfd0fff10d9a888109ff2809f4",
+        "scored_at": "2026-12-31T03:09:54.818733+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -341045,7 +341060,46 @@
         "partial_source"
       ],
       "key_points_prompt_version": "summary-vi-7-bullets",
-      "score": null,
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 7.5,
+        "answers": {
+          "what": 7,
+          "why": 8,
+          "notable": 8,
+          "meaning": 7
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "why",
+            "problem": "The reader does not learn Feng's central structural argument: AI turns intelligence from a factor of labour into a factor of capital, which undermines the social contract of exchanging labour for pay.",
+            "fix": "Add one sentence: capital used to need to hire people to get intelligence, but can now buy it at scale with chips and electricity (p003)."
+          },
+          {
+            "question": "what",
+            "problem": "The reader does not know these views come from a published essay, or what the essay is called.",
+            "fix": "Say that Feng set out these views in the essay The Most Important Question in the Post-AI Era, and name Game Science as the developer of Black Myth: Wukong (p001)."
+          },
+          {
+            "question": "notable",
+            "problem": "The reader misses the analogy that sets out how far company rights reach: a return on investment, not ownership.",
+            "fix": "Add the hydroelectric-station-on-a-public-river comparison (p005), and note that the dividend is neither charity nor ordinary universal basic income (p006)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The reader misses the end goal Feng states.",
+            "fix": "Add that the aim is free development for every person: the freedom not to work merely to survive and the freedom not to have to prove one's usefulness to others (p006, p223)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "e01e1da78a647edb26bade843622e4484eac5ce7709001f2f02f9142de61342c",
+        "scored_at": "2026-12-31T03:13:11.616549+00:00"
+      },
       "writer_models": [
         "gpt-6-sol"
       ]
@@ -341068,10 +341122,10 @@
       "use_original_title": false,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
       "key_points": [
-        "Amazon đã đưa tính năng đề xuất cấu hình chạy mô hình ngôn ngữ lên các cụm SageMaker HyperPod dùng Amazon EKS, kèm khả năng thử tối ưu hóa mô hình.",
-        "Theo Amazon, cấu hình phù hợp nhất thay đổi theo mô hình, loại máy, dạng lưu lượng và phiên bản phần mềm; việc chỉnh thủ công vì thế phải qua nhiều lượt triển khai và thử tải. Giờ đây, tác vụ đề xuất thử các cấu hình trên một máy tạm thêm vào cụm HyperPod rồi lưu cấu hình triển khai đã đo vào Amazon S3.",
-        "Trong bài thử thông lượng, cấu hình không dùng mô hình dự đoán token đứng đầu với 6.466,74 token đầu ra mỗi giây khi có 256 yêu cầu đồng thời; cấu hình có mô hình dự đoán đạt 3.309,78 token mỗi giây ở cùng mức tải.",
-        "Theo Amazon, hai bài thử cho thấy hệ thống áp dụng và báo cáo kết quả tối ưu hóa ra sao, chứ không cho biết mô hình khác sẽ tăng tốc bao nhiêu. Amazon cũng lưu ý các phép đo đều được đánh dấu suy giảm chất lượng kiểm tra: chúng chỉ gợi ý hiệu quả của cấu hình, chưa phải số liệu được xác nhận."
+        "Amazon đã đưa tính năng đề xuất cấu hình chạy mô hình ngôn ngữ lên các cụm SageMaker HyperPod dùng Amazon EKS, kèm khả năng thử tối ưu hóa mô hình. Tác vụ tự thử tải trên một máy tạm thêm vào cụm rồi lưu cấu hình triển khai đã đo vào Amazon S3.",
+        "Theo Amazon, khách hàng trả tiền cho mọi máy trong cụm dù chưa dùng hết công suất, còn việc chỉnh cấu hình thủ công phải qua nhiều lượt triển khai và thử tải. Trong lần thử của hãng với Llama-3.2-3B-Instruct, máy mới mất 12 phút mới nhận yêu cầu đầu tiên và thêm 58 phút để thử ba cấu hình.",
+        "Theo Amazon, cả hai bài thử với tải giả lập đều xếp cấu hình không tối ưu hóa đầu bảng. Song trong lần thử thứ hai, mô hình dự đoán đạt thông lượng token đầu ra cao hơn 13% tại bốn yêu cầu đồng thời.",
+        "Amazon nói kết quả trên một mô hình, một loại máy và một tải giả lập cho thấy cách hệ thống đánh giá tối ưu hóa, chứ không dự báo mức tăng tốc cho mô hình khác; các phép đo được đánh dấu suy giảm cũng chỉ mang tính tham khảo. Hãng khuyên nhóm có ít yêu cầu đồng thời xem kết quả ở từng mức tải thay vì chỉ chọn cấu hình đứng đầu; tính năng không thu thêm phí, nhưng khách hàng vẫn trả tiền cho máy thử tải, bộ tạo tải và các tác vụ tối ưu hóa."
       ],
       "same_event_coverage_ids": [
         "d1d0109e77b3d6e901d1"
@@ -341085,7 +341139,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Hai bài thử trên HyperPod xếp cấu hình không tối ưu hóa đầu bảng với Llama-3.2-3B-Instruct",
+      "editorial_headline_vi": "Trong hai bài thử trên HyperPod, cấu hình Llama-3.2-3B-Instruct không tối ưu hóa đều đứng đầu",
       "summary_sources": [
         {
           "id": "outlet",
@@ -341100,34 +341154,35 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.4,
+        "value": 7.45,
         "answers": {
           "what": 8,
-          "why": 8,
-          "notable": 6,
-          "meaning": 8
+          "why": 9,
+          "notable": 5,
+          "meaning": 9
         },
-        "hard_errors": [],
+        "hard_errors": [
+          {
+            "kind": "fact",
+            "summary_text": "Song trong lần thử thứ hai, mô hình dự đoán đạt thông lượng token đầu ra cao hơn 13% tại bốn yêu cầu đồng thời.",
+            "explanation": "The 13% gain at 4 requests in flight came from a separate, additional throughput run whose draft model was trained on the Magpie dataset (p078). It did not come from the second of the 'two tests' just mentioned; that was the TTFT job, which used kernel tuning, had no draft model, and whose tuner produced nothing to apply (p047, p077)."
+          }
+        ],
         "findings": [
           {
             "question": "notable",
-            "problem": "The headline says 'Hai bài thử', but only the throughput test is described. The reader never learns that the TTFT kernel-tuning job produced nothing to apply.",
-            "fix": "Add that in the TTFT job the tuner produced nothing to apply and the job reported this (p077)."
+            "problem": "Readers will think the 13% gain came from the second of the two tests just mentioned, which was the TTFT/kernel-tuning job.",
+            "fix": "Say it came from an additional throughput run whose draft model was trained on a better dataset (3,000 Magpie conversations), with acceptance rising from 23% to 44% (p078)."
           },
           {
             "question": "notable",
-            "problem": "The reader gets no reason why speculative decoding lost, and may conclude it simply doesn't work.",
-            "fix": "Add that the model accepted only 23 percent of draft tokens (p062). Also add that a second run with a better dataset reached 44 percent acceptance and was 13 percent faster at 4 requests in flight, but slower at peak concurrency (p078)."
+            "problem": "The 13% gain is given without its limits, so readers may think speculative decoding helped overall.",
+            "fix": "Add that in that run the draft model was 2-4% slower at 32 and 40 requests in flight. Because the job compares at the highest-throughput level, it still ranked the baseline first (p078)."
           },
           {
-            "question": "meaning",
-            "problem": "Pricing and the practical advice are missing.",
-            "fix": "Add that the feature has no additional charge beyond the benchmark node, load generator and optimization jobs (p188). Add that teams with low-concurrency traffic should compare levels in the manifest headers, not only the top recommendation (p078)."
-          },
-          {
-            "question": "why",
-            "problem": "The cost motive is lost: teams pay for every instance whether or not its capacity is used.",
-            "fix": "Add the cost point and the example of 12 minutes to the first request plus 58 minutes to test three configs (p002)."
+            "question": "notable",
+            "problem": "The strongest figure in the first throughput job is missing.",
+            "fix": "Add that with the draft model, throughput was only 51% of baseline (3,309.78 against 6,466.74 tokens/s) because only 23% of proposed tokens were accepted (p062)."
           }
         ],
         "writer_boats": [
@@ -341135,8 +341190,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "6d9b445e930e0ab5396b9326d1abacb203c40662641ce7529aa27a67ba8fa27f",
-        "scored_at": "2026-12-31T01:07:55.031807+00:00"
+        "prose_sha256": "02153ead73ee4805ecefe16a9eb128a0f468886b5be2e0779eb18966b2b615fe",
+        "scored_at": "2026-12-31T03:09:54.818620+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -341250,10 +341305,10 @@
       "use_original_title": true,
       "source_url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
       "key_points": [
-        "Trong bài viết kể trải nghiệm cá nhân, Mikołaj Biernat nói anh đã hoãn mọi kế hoạch nghỉ phép vô thời hạn sau khi một đồng nghiệp đi nghỉ một tuần rồi trở lại và thấy nhóm đang thử nhiều cách làm việc mới. Anh từng tích lũy đủ ngày phép để nghỉ cả quý, nhưng lo rằng khi quay lại, mình có thể không còn nhận ra công việc.",
-        "Từng hoài nghi AI, anh bắt đầu đổi cách nhìn sau một buổi gặp mặt về Claude Code, nơi các nhà thiết kế trình bày những việc họ đã làm trong thực tế.",
-        "Biernat kể tại buổi gặp mặt, một nhà thiết kế bỏ Figma để làm việc trực tiếp với kỹ sư trong kho mã; những ví dụ ấy khiến anh lần đầu cảm thấy mình bị bỏ lại trong nghề. Ở chỗ làm của anh, chuyên viên hệ thống thiết kế tự sửa thư viện mã, còn các quản lý sản phẩm gửi phương án khác chỉ một giờ sau khi anh trình bày ý tưởng.",
-        "Anh nói giờ đây AI có thể hữu ích, nhưng vẫn kêu gọi mọi người chia sẻ điều đã học và để đồng nghiệp tiếp thu theo nhịp riêng: công việc của họ là thiết kế sản phẩm tốt."
+        "Trong bài viết về trải nghiệm cá nhân, nhà thiết kế Mikołaj Biernat kể anh hoãn kế hoạch nghỉ phép vô thời hạn sau khi một đồng nghiệp trở về từ kỳ nghỉ một tuần và thấy như phải bắt đầu lại. Từng hoài nghi AI, anh bắt đầu nhìn công cụ này khác đi sau buổi gặp mặt về Claude Code, nơi anh thấy những trường hợp sử dụng trong công việc.",
+        "Anh ghi nhận có người trấn an rằng nghỉ dài không hại sự nghiệp, nhưng tự nhận mình đang đặt khả năng giữ việc làm lên trên cả công việc lẫn cuộc sống.",
+        "Tại buổi gặp mặt, Biernat thấy một nhà thiết kế bỏ Figma để cộng tác trực tiếp với kỹ sư trong kho mã; ở công ty anh, chuyên viên hệ thống thiết kế đã tự sửa thư viện mã. Anh còn kể các quản lý sản phẩm gửi phương án khác chỉ một giờ sau khi anh trình bày ý tưởng.",
+        "Anh đề nghị đồng nghiệp chia sẻ điều đã học và cho nhau thời gian tiếp thu theo nhịp riêng."
       ],
       "same_event_coverage_ids": [
         "1e4751b476c8a1a44791",
@@ -341270,7 +341325,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Hoãn nghỉ phép vì lo tụt lại trước AI, Mikołaj Biernat tính nghỉ mỗi thứ Sáu trong năm tới",
+      "editorial_headline_vi": "Sau khi hoãn nghỉ phép vì lo tụt lại với AI, nhà thiết kế tính nghỉ mỗi thứ Sáu trong năm tới",
       "summary_sources": [
         {
           "id": "outlet",
@@ -341283,40 +341338,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.55,
+        "value": 8.0,
         "answers": {
-          "what": 9,
-          "why": 7,
-          "notable": 7,
+          "what": 8,
+          "why": 8,
+          "notable": 9,
           "meaning": 6
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "Mikołaj Biernat tính nghỉ mỗi thứ Sáu trong năm tới",
-            "explanation": "The source does not report a plan to take Fridays off. p030 says, as a closing quip, 'if AI's big promise of the four-day workweek is still years away, fine. I have enough PTO to take every Friday off for the next year.' That states he has the leave to do it, under a condition. It is not a stated intention, and the Vietnamese body never mentions it."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
-            "question": "notable",
-            "problem": "The headline presents taking every Friday off as Biernat's plan, and the body never explains it, so the reader believes he has decided on a new leave schedule.",
-            "fix": "Either drop the Friday clause from the headline, or explain in the body that he only remarks he has enough leave to take every Friday off next year if AI's promised four-day workweek is still years away (p030)."
-          },
-          {
-            "question": "why",
-            "problem": "The reader misses the wider cause the author gives: pressure so great that nobody can keep their own pace, and his choice to put his employment above both work and life.",
-            "fix": "Add that he feels the current climate is different: everyone gives in to the hustle, sitting it out means being left behind, and he is protecting his job rather than putting work above life (p025-p026)."
+            "question": "meaning",
+            "problem": "The Friday plan appears only in the headline, as a firm plan ('tính nghỉ mỗi thứ Sáu'). The body never explains it, so readers miss what it means: a wry answer to the four-day workweek AI promised, which is still years away.",
+            "fix": "Add to the body that, with AI's promised four-day week still years away, he says he has enough PTO to take every Friday off for the next year (p030)."
           },
           {
             "question": "meaning",
-            "problem": "The ending reads as resolved optimism. The source keeps the worry: he wonders how long until he falls behind again, and he contrasts designing good products with burning through tokens.",
-            "fix": "Include 'how long until I'm behind again?' (p028) and the line that they are paid to design good products, not to burn through tokens (p029)."
+            "problem": "The ending leaves out that he now finds AI genuinely useful, still worries about falling behind again, and reminds readers they are paid to design good products, not to burn tokens.",
+            "fix": "Add his admission that AI can be genuinely useful and his question about how long until he is behind again (p028), plus 'we're still getting paid to design good products, not burn through our tokens' (p029)."
+          },
+          {
+            "question": "why",
+            "problem": "The body does not say that AI became the default at his own workplace, or that the pressure to keep up is so big nobody can keep their own pace. That is the reason he gives for why this time feels different.",
+            "fix": "Add that AI became the default at his work with nothing settled yet (p019, p021), and that he says the pressure is too big to keep his own pace, so sitting out means being left behind (p025)."
           },
           {
             "question": "what",
-            "problem": "The meetup speakers are all described as designers ('các nhà thiết kế'), but the source names only the first as a designer. The other two are 'another' and 'a third' (p014).",
-            "fix": "Say 'người trình bày' (presenters), or name only the first speaker as a designer (p014)."
+            "problem": "The reader never learns that he has hoarded enough PTO for a sabbatical, which is what makes putting off his vacation stand out.",
+            "fix": "Mention that he has saved enough PTO to take a full quarter off and was even rehearsing how to ask his manager (p007)."
           }
         ],
         "writer_boats": [
@@ -341324,8 +341373,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "590b587c03c9e483ead1019af631f2c3f8ea2e7201e87826f9b87f679c726b3e",
-        "scored_at": "2026-12-31T01:10:04.552722+00:00"
+        "prose_sha256": "6b73d5e23b37812091c13e364bff18a2aa2249f887d9895b88a4ca870f01065f",
+        "scored_at": "2026-12-31T03:12:40.119591+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -341360,6 +341409,274 @@
         "availability": "unknown",
         "is_leak": false
       }
+    },
+    {
+      "id": "c814ae075854d99ffc97",
+      "decision": "publish",
+      "content_kind": "analysis",
+      "analysis_kind": "analysis",
+      "round": "chief",
+      "reason": "checker rejected claims; analysis is standard tier; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "written",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "analysis is standard tier",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027",
+      "key_points": [
+        "Theo SCMP, đơn hàng cho nhà cung cấp chip nội địa Trung Quốc tăng, trong khi thiếu bộ nhớ và giới hạn năng lực sản xuất chip vẫn là thách thức.",
+        "SCMP cho biết các biện pháp siết chặt của Mỹ thúc đẩy đơn hàng nội địa. Nhu cầu hạ tầng AI tăng mạnh trên toàn cầu cũng giữ nguồn cung bộ nhớ ở mức căng thẳng, theo SCMP.",
+        "SCMP ghi nhận các nhà cung cấp Trung Quốc tăng thị phần ở chip xử lý AI và thiết bị sản xuất chip trong bối cảnh Bắc Kinh thúc đẩy ngành này.",
+        "Dù thị phần tăng, SCMP cho rằng năng lực sản xuất chip tiên tiến và nguồn bộ nhớ băng thông cao (HBM) dự kiến vẫn là nút thắt suốt năm 2027, hạn chế tốc độ tăng sản lượng của các hãng chip AI Trung Quốc."
+      ],
+      "same_event_coverage_ids": [
+        "5b0841a59c6c1dd03900"
+      ],
+      "split_coverage_ids": [],
+      "subject": "China's AI chip supply chain",
+      "video_labels": {
+        "video_hook": "other",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "SCMP: Đơn hàng chip nội địa Trung Quốc tăng, nhưng nút thắt sản xuất và HBM dự kiến kéo dài tới 2027",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "scmp",
+          "url": "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.9,
+        "answers": {
+          "what": 9,
+          "why": 10,
+          "notable": 8,
+          "meaning": 9
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The headline says the bottlenecks last 'tới 2027' (up to 2027). A reader can take that to mean they end when 2027 begins. The source says they persist throughout 2027.",
+            "fix": "Change the headline to 'kéo dài suốt năm 2027' to match outlet:p003 and the body text."
+          },
+          {
+            "question": "notable",
+            "problem": "The Vietnamese leaves out that tight global memory supply puts further pressure on Chinese firms racing to build home-grown alternatives.",
+            "fix": "Add to the second paragraph that tight memory supply adds pressure on Chinese firms racing to build domestic alternatives (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "8f4b3fb2f72de07c7943fcdf106ec6a6e10f17f57ee0ba0ee85ce78f278a59ae",
+        "scored_at": "2026-12-31T03:04:35.691556+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "89f3cdffd2958a79a1f5",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://pandaily.com/ant-group-inclusionai-llada3-air-preview-vision-language-model-open-source",
+      "key_points": [
+        "Nhóm inclusionAI của Ant Group công bố mã nguồn mở LLaDA3.0-Air-Preview, mô hình xử lý hình ảnh và ngôn ngữ được nhóm mô tả là có hơn 100 tỷ tham số. Trọng số mô hình được đăng trên Hugging Face theo giấy phép MIT; bản phát hành được ghi là preview.",
+        "Theo Pandaily, cơ chế Self-Spec tạo nhiều phần văn bản cùng lúc theo từng khối, rồi kiểm tra chúng trong một lượt xử lý tuần tự, nên không cần mô hình tạo bản nháp riêng.",
+        "Nhóm inclusionAI báo cáo tốc độ xử lý đầu cuối ở các tác vụ thông thường cao hơn 3,27 lần so với cách tạo văn bản tuần tự tiêu chuẩn, khi thử cùng mô hình BF16 trên mẫu từ 16 bộ phép thử (benchmark). Trong phép thử riêng với một yêu cầu trên sáu bộ phép thử toán và lập trình, nhóm báo cáo mức tăng tốc đầu cuối từ 2,29 lần trên LiveCodeBench v6 đến 4,05 lần trên MATH-500.",
+        "Các kết quả thử nghiệm cho thấy Self-Spec có thể tăng tốc xử lý, nhưng nhóm inclusionAI lưu ý mức tăng thay đổi theo tác vụ, phần cứng và cách vận hành mô hình."
+      ],
+      "same_event_coverage_ids": [
+        "30e2fd517a553ccdd140"
+      ],
+      "split_coverage_ids": [],
+      "subject": "inclusionAI's LLaDA3.0-Air-Preview",
+      "video_labels": {
+        "video_hook": "usable_now",
+        "named_people": [],
+        "availability": "global",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "inclusionAI mở nguồn mô hình LLaDA3.0-Air-Preview, báo cáo tăng tốc 3,27 lần trong bài thử",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "pandaily",
+          "url": "https://pandaily.com/ant-group-inclusionai-llada3-air-preview-vision-language-model-open-source"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.2,
+        "answers": {
+          "what": 8,
+          "why": 9,
+          "notable": 8,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "notable",
+            "problem": "The reader gets no sense of the model's quality, only its speed.",
+            "fix": "Add a few of the reported scores (e.g. 93.33 AIME 2026, 79.52 LiveCodeBench v6, 51.98 SWE-bench Pro, across 19 benchmarks), with the caveat that evaluation settings vary across models (outlet:p007)."
+          },
+          {
+            "question": "notable",
+            "problem": "The agentic and vision-language speedups are missing, though the model is a vision-language model.",
+            "fix": "Mention 2.58x on vision-language tasks and 2.44x per model step on agentic tasks (outlet:p006)."
+          },
+          {
+            "question": "what",
+            "problem": "The architecture scale is thinner than the source gives.",
+            "fix": "Add that the base model Ling-3.2-Air is a mixture-of-experts model with 124B total and 5.5B active parameters (outlet:p003, outlet:p004)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The practical limits for a reader who wants to run the model are missing.",
+            "fix": "Note that serving needs four GPUs supporting BF16 and FlashAttention-3 and about 233 GiB, with a native context of 262,144 tokens (outlet:p008)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "143855f36c8405ddbd8df7a004b48e5919a9f393699f9475fe279d792ee1a297",
+        "scored_at": "2026-12-31T03:03:45.350716+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
+    },
+    {
+      "id": "c5ef41ebb8a2f7c0b965",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An unsupported forum accusation with no substantive reporting available.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "b6cdc11396061550a6de"
+      ],
+      "split_coverage_ids": []
+    },
+    {
+      "id": "0a2cac248025a063a03a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "news and claims checked",
+      "importance_tier": "standard",
+      "tier_capped": false,
+      "summary": "written",
+      "degradation_reasons": [],
+      "use_original_title": false,
+      "source_url": "https://en.yna.co.kr/view/AEN20261231001800320",
+      "key_points": [
+        "LG Electronics cho biết sẽ giới thiệu LG AI Onspire, giải pháp tích hợp các chức năng của xe bằng AI, tại CES 2027 ở Las Vegas.",
+        "LG nói hãng phát triển giải pháp này để đáp ứng xu hướng xe được định hình bằng AI.",
+        "Theo Yonhap, LG AI Onspire kết hợp năm lĩnh vực: cảm nhận môi trường, tính toán hiệu năng cao, kết nối, màn hình và tác nhân AI (phần mềm có thể thực hiện tác vụ).",
+        "Eun Seok-hyun, lãnh đạo mảng giải pháp xe của LG, nói Onspire thể hiện tầm nhìn đưa AI thành yếu tố cốt lõi của trải nghiệm di chuyển mới."
+      ],
+      "same_event_coverage_ids": [
+        "aff1778d4b9812c775c6"
+      ],
+      "split_coverage_ids": [],
+      "subject": "LG AI Onspire",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [
+          "Eun Seok-hyun"
+        ],
+        "availability": "unknown",
+        "is_leak": false
+      },
+      "written_by": "nguoi-viet",
+      "editorial_headline_vi": "LG dự kiến giới thiệu LG AI Onspire, giải pháp tích hợp chức năng xe bằng AI, tại CES 2027",
+      "summary_sources": [
+        {
+          "id": "outlet",
+          "role": "outlet",
+          "name": "yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261231001800320"
+        }
+      ],
+      "summary_limitations": [],
+      "key_points_prompt_version": "summary-vi-7-bullets",
+      "score": {
+        "version": "cham-4-cau-1",
+        "value": 8.85,
+        "answers": {
+          "what": 9,
+          "why": 9,
+          "notable": 9,
+          "meaning": 8
+        },
+        "hard_errors": [],
+        "findings": [
+          {
+            "question": "meaning",
+            "problem": "The contrast at the heart of the quote is lost.",
+            "fix": "Add that LG wants AI to be a core element rather than merely an added feature in vehicles (outlet:p004)."
+          },
+          {
+            "question": "what",
+            "problem": "The show dates are missing.",
+            "fix": "Add that CES 2027 runs Jan. 6-9 in Las Vegas (outlet:p002)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The speaker's title is vaguer than the source.",
+            "fix": "Call Eun Seok-hyun the president of LG Electronics' vehicle solution division (outlet:p004)."
+          }
+        ],
+        "writer_boats": [
+          "codex"
+        ],
+        "scorer_boat": "claude",
+        "scorer_provider": "claude-code",
+        "prose_sha256": "3305b97987ff58f50c68df798f7c094795bece8482b173cfa51545820bff0dbc",
+        "scored_at": "2026-12-31T03:03:45.350745+00:00"
+      },
+      "writer_models": [
+        "gpt-6-sol"
+      ]
     }
   ]
 }
