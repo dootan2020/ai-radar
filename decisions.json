@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T01:07:52.951478+00:00",
+  "generated_at": "2027-01-01T03:05:12.782129+00:00",
   "input_generated_at": "2026-12-31T23:48:59Z",
   "decisions": [
     {
@@ -345421,9 +345421,9 @@
       "source_url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
       "key_points": [
         "Giám đốc Tình báo Quốc gia Jay Clayton nói với Semafor rằng OpenAI, Anthropic, Meta và các hãng công nghệ lớn khác đã chọn công ty độc lập giám sát an toàn AI theo thỏa thuận không ràng buộc với Nhà Trắng.",
-        "Semafor cho biết các bên ký kết đã chỉ định nhóm giám sát nội bộ và lập ủy ban độc lập ở cấp hội đồng quản trị, đáp ứng hạn chót ngày 31 tháng Mười Hai của thỏa thuận.",
-        "Google, SpaceX và Nvidia cũng ký thỏa thuận; Amazon và Microsoft tham gia gần đây hơn.",
-        "Semafor nhận xét việc đúng hạn củng cố thông điệp của chính quyền rằng các hãng AI có thể tự giám sát mà không cần những quy định do nhà lập pháp đề xuất. Tuy vậy, theo Semafor, các hãng vẫn phải xác định thế nào là model “an toàn”, trong khi hoạt động kiểm toán bên ngoài từng bị chỉ trích về nguồn tài trợ và khả năng kiểm tra đầy đủ hành vi model."
+        "Các bên ký kết đã đáp ứng hạn chót ngày 31 tháng Mười Hai của White House Accord on Super Intelligence: họ chỉ định nhóm bảo đảm nội bộ và lập ủy ban độc lập cấp hội đồng quản trị.",
+        "Các ủy ban cấp hội đồng quản trị giám sát biện pháp kiểm soát nội bộ; Google, SpaceX và Nvidia cũng ký thỏa thuận, còn Amazon và Microsoft tham gia gần đây hơn.",
+        "Theo Semafor, thỏa thuận tự nguyện sắp đối mặt với sức ép đòi quy định chặt hơn từ các nghị sĩ Dân chủ và nhiều nghị sĩ Cộng hòa trong tháng Một; một phiên điều trần với lãnh đạo các hãng AI lớn đã được lên kế hoạch."
       ],
       "same_event_coverage_ids": [
         "01b9aac5c6c843c6d8bf"
@@ -345452,34 +345452,29 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 8.75,
+        "value": 8.8,
         "answers": {
           "what": 10,
-          "why": 9,
-          "notable": 8,
-          "meaning": 7
+          "why": 7,
+          "notable": 10,
+          "meaning": 6
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader never learns that the voluntary approach is about to be challenged. The coming pressure for stricter regulation and the planned hearing are both missing.",
-            "fix": "Add that in January, newly empowered Democrats and many Republicans are expected to call for stricter regulation beyond the voluntary accord, and that a congressional hearing with the CEOs of the major AI companies is already planned (outlet:p006)."
+            "problem": "The reader does not learn that external AI auditing has been criticized as industry-funded or unable to fully examine model behavior, or that the companies still have to define what a 'safe' model is.",
+            "fix": "Add a sentence saying the companies must now define a 'safe' model and that external AI audits have been criticized as industry-funded or limited in what they can examine (outlet:p005)."
           },
           {
-            "question": "notable",
-            "problem": "The criticism of outside audits is blurred to 'nguồn tài trợ' (funding source). The source's specific point is that these audits are funded by the industry itself.",
-            "fix": "Say that external AI auditing has sometimes been criticized for being industry-funded (outlet:p005)."
+            "question": "why",
+            "problem": "The political weight of meeting the deadline is missing: it supports the administration's message that AI companies can police themselves without the regulations lawmakers have proposed.",
+            "fix": "State that meeting the deadline strengthens the administration's argument that AI firms can regulate themselves instead of facing the rules lawmakers have proposed (outlet:p004)."
           },
           {
             "question": "meaning",
-            "problem": "The official's own view of what the step achieves is missing.",
-            "fix": "Add Clayton's statement that signatories have made important strides toward giving Americans access to the very best and also the very safest SI models (outlet:p007)."
-          },
-          {
-            "question": "notable",
-            "problem": "The text does not say what the board committees are for, and it never names the accord.",
-            "fix": "Say the board-level committees monitor internal controls, and name the White House Accord on Super Intelligence (outlet:p002)."
+            "problem": "Clayton's own judgment of the progress is absent, so the reader gets no official framing of what the step means.",
+            "fix": "Add Clayton's statement that signatories made important strides toward the President's goal of giving Americans the best and safest SI models (outlet:p007)."
           }
         ],
         "writer_boats": [
@@ -345487,8 +345482,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "babb527668d253a4c603c7468432f02da40130f78426f7b06aa1927e8b78f559",
-        "scored_at": "2026-12-31T23:05:29.175866+00:00"
+        "prose_sha256": "f84ace33a4ed95943caa7ba8e5baf5ca2722efcb56fa3f580099026cd0b0d485",
+        "scored_at": "2027-01-01T03:03:42.149364+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -345639,10 +345634,10 @@
       "use_original_title": false,
       "source_url": "https://spacexsi.com/news/grok-5",
       "key_points": [
-        "Bên phát triển mở bản beta Grok 5 cho lập trình, kỹ thuật và công việc tri thức; họ nói model vượt các model công khai trên những bài thử kỹ thuật của SpaceX và Tesla. Người dùng có thể đăng ký tham gia beta, giai đoạn mà bên phát triển công bố giá API giảm 50%.",
-        "Trong Grok Bot, tác nhân AI chính (phần mềm xử lý nhiều bước công việc) phân việc cho các tác nhân hỗ trợ, một số chuyên về công việc tri thức hoặc thao tác máy tính. Theo bên phát triển, Grok Bot có thể điều chỉnh model và mức công sức cho từng việc.",
-        "Trên Databricks OfficeQA Pro V2, bài thử trả lời câu hỏi từ tài liệu doanh nghiệp, bên phát triển nói chi phí mỗi tác vụ của Grok 5 thấp hơn khoảng 40% so với Gemini 4 Neon và 60% so với Claude Fable 5.2. Họ cũng nói Grok 5 đạt điểm cao nhất trong số các model họ thử trên bộ bài toán điều hướng và điều khiển tên lửa của SpaceX.",
-        "Dù công bố kết quả cao trên các bài thử kỹ thuật, bên phát triển cho biết mức hài lòng của người dùng với Grok 5 trong Grok Bot chỉ ngang các model hàng đầu khác."
+        "Grok 5 mở bản beta cho lập trình, kỹ thuật và công việc tri thức; nhóm phát triển công bố model lập kỷ lục trên TeslaBench, bài kiểm tra công việc kỹ sư Tesla. Nhóm này nói Grok 5 vượt các model được cung cấp công khai trên những bài kiểm tra kỹ thuật của SpaceX và Tesla, đồng thời giảm 50% giá API trong giai đoạn beta.",
+        "Nhóm phát triển quy mức cải thiện trong Grok Bot cho việc huấn luyện Grok 5 hiểu cách Bot điều phối tác vụ và học từ những kết quả từng khiến người dùng không hài lòng.",
+        "Theo nhóm phát triển, kỷ lục TeslaBench của Grok 5 đến từ bài kiểm tra liệu model có xử lý được công việc của kỹ sư Tesla về phần mềm nhúng cho xe và Optimus hay không. Trong bài kiểm tra này, mã phải phù hợp với kho mã hiện có, chạy trên nhiều bộ vi điều khiển và vượt qua phép thử mô phỏng xe theo thời gian thực.",
+        "Theo nhóm phát triển, mức hài lòng của người dùng Grok Bot với Grok 5 ngang các model hàng đầu khác; đó là kết quả họ đo qua tín hiệu sử dụng Bot, không phải kết luận từ TeslaBench. Nhóm này cho biết việc đánh giá an toàn độc lập trước beta chỉ áp dụng ở một số lĩnh vực rủi ro cao; thông tin chi tiết hơn được hẹn trong tài liệu về model sắp công bố."
       ],
       "same_event_coverage_ids": [
         "51a301b2780bf63bff95"
@@ -345656,7 +345651,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Grok 5 mở bản beta; bên phát triển nói model dẫn đầu bài thử kỹ thuật SpaceX và Tesla",
+      "editorial_headline_vi": "Grok 5 mở beta, nhóm phát triển công bố kỷ lục TeslaBench và giảm 50% giá API trong giai đoạn thử nghiệm",
       "summary_sources": [
         {
           "id": "outlet",
@@ -345671,39 +345666,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.95,
+        "value": 8.4,
         "answers": {
           "what": 10,
           "why": 8,
           "notable": 7,
-          "meaning": 5
+          "meaning": 8
         },
         "hard_errors": [],
         "findings": [
           {
-            "question": "meaning",
-            "problem": "The words 'Dù… chỉ ngang' present parity in user satisfaction as a weakness. The source presents it as an improvement gained by training Grok 5 on the Bot harness and on past user dissatisfaction.",
-            "fix": "State neutrally that the developer says Grok 5 is on par with other frontier models in user satisfaction. Add that the developer credits this improvement to training on the Bot harness and on past dissatisfaction (outlet:p011)."
-          },
-          {
             "question": "notable",
-            "problem": "The reader gets the discount but not the price it applies to, or what happens after the beta.",
-            "fix": "Add the price of $2/M input, $6/M output and $0.2/M cached tokens, the higher usage limits during the beta, and that 1M long context will cost 3x the standard price after the beta (outlet:p046)."
-          },
-          {
-            "question": "meaning",
-            "problem": "Grok Bot is described, but not the measured gains there.",
-            "fix": "Add the early results: ~25-40% faster per turn and a first response ~60% faster (outlet:p010)."
-          },
-          {
-            "question": "notable",
-            "problem": "The headline claims the lead on Tesla tests, but the body never explains the Tesla result.",
-            "fix": "Mention that the developer says Grok 5 set a record on TeslaBench, which tests embedded vehicle and Optimus software work in a production codebase (outlet:p015, outlet:p016)."
+            "problem": "The reader learns of a 50% discount but not the price it applies to, or the claimed cost advantage over rival models.",
+            "fix": "Give the standard price of $2 per million input tokens, $6 per million output tokens and $0.2 per million cached tokens (outlet:p046), and one cost claim, e.g. leading GPT-6.3 Astra on AA Briefcase at 55% lower cost (outlet:p017)."
           },
           {
             "question": "why",
-            "problem": "The safety claims and the beta's feedback purpose are missing.",
-            "fix": "Note that the beta is open to users willing to give feedback (outlet:p004). Add that Grok 5 had safety testing, including by independent external evaluators in some high-risk domains, with details promised in a model card (outlet:p041, outlet:p044)."
+            "problem": "Paragraph 2 speaks of an 'improvement' in Grok Bot without saying what improved, and the result (satisfaction on par with frontier models) only appears two paragraphs later.",
+            "fix": "Put the cause right after the result: satisfaction is on par with other frontier models because Grok 5 was trained on the Bot harness and on past dissatisfaction (outlet:p011). Optionally add the 25-40% faster turns (outlet:p010)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The conditions that apply after the beta are missing, and the beta's stated purpose of gathering feedback is not mentioned.",
+            "fix": "Say that 1M-token long context will cost 3x the standard price after the beta (outlet:p046) and that users can apply to join the beta by agreeing to give feedback (outlet:p004)."
+          },
+          {
+            "question": "notable",
+            "problem": "The SpaceX GNC result, the other headline engineering benchmark, is left out.",
+            "fix": "Add that Grok 5 scored highest among the frontier models tested on SpaceX guidance, navigation and control tasks, saturating the test suite (outlet:p012, outlet:p013)."
           }
         ],
         "writer_boats": [
@@ -345711,8 +345701,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "f5226ce9b99c982ed056896d398f1af247f8c656ced2ff771097b4ab47262eb4",
-        "scored_at": "2026-12-31T23:05:29.175934+00:00"
+        "prose_sha256": "0e141d536a5c6b19694917f9129f4ef02ebd0f2d767e64e3f40ef06d8012c603",
+        "scored_at": "2027-01-01T03:03:42.149418+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
