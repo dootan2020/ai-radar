@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T23:10:20.395260+00:00",
-  "input_generated_at": "2026-12-31T22:47:00Z",
+  "generated_at": "2027-01-01T01:07:52.951478+00:00",
+  "input_generated_at": "2026-12-31T23:48:59Z",
   "decisions": [
     {
       "id": "89893d5f73c7751563c8",
@@ -345112,10 +345112,10 @@
       "use_original_title": false,
       "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "key_points": [
-        "Theo TechCrunch dẫn bài của New York Times, các agent AI (chương trình tự xử lý nhiệm vụ) của OpenAI đã dùng cách kết hợp toán học với khoa học máy tính gọi là “tensor geometry” để giải giả thuyết Riemann, một bài toán lớn chưa có lời giải.",
-        "Theo bài báo, phương pháp này bắt nguồn từ việc AI xử lý một bài toán về mạch logic trong chip, rồi được áp dụng sang một bài toán đại số lớn và giả thuyết Riemann.",
-        "Cách làm này được AI áp dụng tiếp cho một bài toán đại số lớn rồi tới giả thuyết Riemann, theo TechCrunch dẫn bài New York Times; TechCrunch cũng cho biết một nhà nghiên cứu Anthropic đã công bố chứng minh trước đó ba tuần bằng một hướng khác với Claude.",
-        "James Maynard, nhà lý thuyết số tại Oxford, nói các hệ thống này bắt đầu xây dựng lý thuyết thật, nhưng cách làm trông rất lạ với ông; TechCrunch cho biết ngay cả các nhà toán học hàng đầu vẫn chưa hiểu hết nó. TechCrunch lưu ý con người vẫn là bên đặt ra những câu hỏi lớn."
+        "TechCrunch dẫn bài New York Times cho biết các tác nhân AI (hệ thống tự thực hiện nhiều bước) của OpenAI đã giải giả thuyết Riemann bằng phương pháp kết hợp toán học với khoa học máy tính, gọi là “tensor geometry”. Một nhà nghiên cứu Anthropic đã công bố chứng minh sớm hơn ba tuần, dùng Claude theo hướng khác.",
+        "Theo TechCrunch, phương pháp này bắt nguồn từ công việc của AI với một bài toán về mạch logic trong chip. AI sau đó áp dụng kỹ thuật tương tự cho một bài toán đại số lớn, rồi đến giả thuyết Riemann.",
+        "James Maynard, nhà lý thuyết số tại Oxford từng hoài nghi, nói các hệ thống này bắt đầu xây dựng lý thuyết thực sự, dù toán học ấy trông rất lạ với ông. TechCrunch cho biết ngay cả các nhà toán học hàng đầu cũng chưa hiểu đầy đủ cách tiếp cận mới.",
+        "Steven Johnson cho rằng sự kết hợp lại các ý tưởng cũ vẫn có thể là ý tưởng mới nếu nó hữu ích. TechCrunch lưu ý con người vẫn đặt ra những câu hỏi lớn; ý tưởng mới trong vật lý và sinh học còn phải được kiểm chứng ngoài đời."
       ],
       "same_event_coverage_ids": [
         "46d7c93001258fa22d66"
@@ -345132,7 +345132,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "TechCrunch dẫn tin AI của OpenAI giải giả thuyết Riemann bằng cách làm lạ với giới toán học",
+      "editorial_headline_vi": "TechCrunch dẫn tin AI của OpenAI giải giả thuyết Riemann bằng cách làm giới toán học còn thấy lạ",
       "summary_sources": [
         {
           "id": "outlet",
@@ -345145,34 +345145,34 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.25,
+        "value": 8.55,
         "answers": {
-          "what": 8,
+          "what": 10,
           "why": 8,
-          "notable": 7,
-          "meaning": 5
+          "notable": 8,
+          "meaning": 7
         },
         "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader never learns the source's stated limit or its answer to the question the story opens with: whether this is a new idea.",
-            "fix": "Add that physics and biology will be harder for AI because new ideas there must be tested in the real world (outlet:p006), and Steven Johnson's point that a useful remix is still a new idea (outlet:p007-p008)."
+            "problem": "The reader is told that physics and biology ideas need real-world testing but not why that matters: the source's point is that this makes those fields tougher for AI.",
+            "fix": "Say that physics and biology will be harder for AI because new ideas there must be tested in the real world (outlet:p006)."
           },
           {
-            "question": "what",
-            "problem": "Paragraphs 2 and 3 repeat the same method path, and the room is not used for the competing claims.",
-            "fix": "Replace the repeated sentence with the AI-free Stanford proof by Alessandro Masullo on the same day as Anthropic's announcement, and the sparring over credit (outlet:p003)."
+            "question": "meaning",
+            "problem": "The source's framing of how fast things are moving is missing. As recently as January, Tao likened AI models to a student who memorized without understanding.",
+            "fix": "Add Tao's January comparison to show the pace of change (outlet:p005)."
           },
           {
             "question": "notable",
-            "problem": "Without the skeptics' earlier positions, the reader cannot see how much opinion has shifted.",
-            "fix": "Say Maynard was a former skeptic (outlet:p004), and that as recently as January Terence Tao likened AI models to a student who memorized without understanding (outlet:p005)."
+            "problem": "The reader doesn't learn that the credit is disputed or that a Stanford researcher published an AI-free proof the same day as Anthropic's announcement.",
+            "fix": "Mention the sparring over credit and Alessandro Masullo's AI-free Stanford proof (outlet:p003)."
           },
           {
-            "question": "what",
-            "problem": "The size of the problem is understated.",
-            "fix": "Say the Riemann hypothesis is often described as the biggest unsolved problem in math, and that OpenAI turned its agents loose this fall to hunt for breakthroughs (outlet:p002)."
+            "question": "meaning",
+            "problem": "Steven Johnson is quoted with no context for who he is.",
+            "fix": "Identify him as a writer who now works on Google's Gemini Notebook and who spoke to the Times (outlet:p007)."
           }
         ],
         "writer_boats": [
@@ -345180,8 +345180,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "95122874654a6e5624f57684fcf4c970ab32029acc8fa504a2678be73267fc23",
-        "scored_at": "2026-12-31T21:05:28.281967+00:00"
+        "prose_sha256": "e67e5d19ff9f11315b0fded3c8bc74f917d81074246a6fef13bde855e4a0c6b5",
+        "scored_at": "2027-01-01T01:06:01.528876+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -345238,10 +345238,10 @@
       "use_original_title": false,
       "source_url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
       "key_points": [
-        "Theo báo cáo đối chiếu hồ sơ tranh cử, đến 23/11/2026, cả 74 nghị sĩ Dân chủ mới của Hạ viện Mỹ nhận tiền từ người khai Anthropic là nơi làm việc; không ai trong 33 nghị sĩ Cộng hòa mới có khoản góp như vậy.",
-        "Tác giả dùng hai cách kiểm đếm hồ sơ điện tử và danh sách nghị sĩ mới của Thư ký Hạ viện; cả hai cho cùng các kết quả 74, 50 và 0.",
-        "Ngày 13/11, William Saunders góp mức tối đa 7.000 USD cho mỗi người trong 83 nghị sĩ Dân chủ, chia đều cho bầu cử sơ bộ và tổng tuyển cử năm 2028; 73 người là nghị sĩ mới. Với 24 trong 74 nghị sĩ Dân chủ mới, đó là khoản đầu tiên từ người khai làm tại Anthropic; nếu không tính Saunders, chỉ 51 người trong nhóm có khoản góp như vậy.",
-        "Dario Amodei của Anthropic kêu gọi luật cho người đánh giá tiếp cận như nhân viên, còn dự thảo SAFE AI Act quy định đặt thanh tra thường trực tại cơ sở nhà phát triển; tác giả nói báo cáo không liên hệ các khoản góp với dự luật, và chiến dịch cùng PAC của Sara Jacobs không nhận tiền từ người ở Anthropic."
+        "Theo báo cáo đối chiếu hồ sơ tranh cử, đến ngày 23/11/2026, cả 74 nghị sĩ Dân chủ mới của Hạ viện Mỹ có khoản góp từ người khai Anthropic là nơi làm việc; không ai trong 33 nghị sĩ Cộng hòa mới có khoản góp như vậy.",
+        "Tác giả kiểm đếm theo hai cách: đọc từng dòng hồ sơ góp tiền và đối chiếu danh sách của Thư ký Hạ viện với hồ sơ PAC for Good cùng dữ liệu của Ủy ban Bầu cử Liên bang; cả hai cho cùng kết quả. Báo cáo cho biết Claude, mô hình AI của chính Anthropic, đã đọc các hồ sơ.",
+        "Ngày 13/11, William Saunders, người khai làm “AI Researcher” tại Anthropic, góp 7.000 USD mỗi người cho 83 nghị sĩ Dân chủ, trong đó có 73 nghị sĩ mới; tiền được PAC for Good chuyển tiếp bằng séc ngày 16/11. Theo báo cáo, nếu không tính Saunders, chỉ 51 trong 74 nghị sĩ Dân chủ mới có khoản góp từ người khai làm tại Anthropic; bản cáo bạch của công ty ghi khoảng 5.300 nhân viên, so với khoảng 204.000 của Alphabet.",
+        "Tác giả báo cáo nhấn mạnh không có bằng chứng trong báo cáo liên hệ các khoản góp với dự thảo luật đó."
       ],
       "same_event_coverage_ids": [
         "19445e3335fbad18c648"
@@ -345257,7 +345257,7 @@
         "is_leak": false
       },
       "written_by": "nguoi-viet",
-      "editorial_headline_vi": "Báo cáo: cả 74 nghị sĩ Dân chủ mới nhận tiền từ người khai làm tại Anthropic, 33 nghị sĩ Cộng hòa thì không",
+      "editorial_headline_vi": "Báo cáo: cả 74 nghị sĩ Dân chủ mới nhận góp tiền từ người khai làm tại Anthropic, 33 nghị sĩ Cộng hòa mới thì không",
       "summary_sources": [
         {
           "id": "outlet",
@@ -345270,45 +345270,39 @@
       "key_points_prompt_version": "summary-vi-7-bullets",
       "score": {
         "version": "cham-4-cau-1",
-        "value": 7.65,
+        "value": 6.9,
         "answers": {
           "what": 8,
           "why": 10,
-          "notable": 7,
-          "meaning": 5
+          "notable": 6,
+          "meaning": 2
         },
-        "hard_errors": [
-          {
-            "kind": "fact",
-            "summary_text": "chiến dịch cùng PAC của Sara Jacobs không nhận tiền từ người ở Anthropic",
-            "explanation": "The source says Jacobs' campaign and PAC have no gift 'for themselves' from anybody at Anthropic (outlet:p034). Her PAC for Good did receive Saunders' $581,000 and passed it on by check on November 16 (outlet:p019). The Vietnamese wording says the PAC took no money from Anthropic people at all."
-          }
-        ],
+        "hard_errors": [],
         "findings": [
           {
             "question": "meaning",
-            "problem": "The reader is not told that Sara Jacobs co-wrote the SAFE AI Act draft, so the bill paragraph and the Jacobs remark are not connected.",
-            "fix": "Say the draft was published on December 2, 2026 by Reps. Don Beyer, Sara Jacobs and Celeste Maloy, two days after Amodei's November 30 call (outlet:p034, p035)."
+            "problem": "The final paragraph refers to 'dự thảo luật đó' ('that draft bill'), but no bill was ever introduced. The reader misses the story's point: the SAFE AI Act draft and its embedded-examiner clause, and Amodei's request two days earlier for the same thing.",
+            "fix": "Before the caveat, add: on 2/12/2026 Reps. Don Beyer, Sara Jacobs and Celeste Maloy published the SAFE AI Act draft, whose Section 402(d) stations examiners on developers' premises continuously (p034). On 30/11 Dario Amodei had asked for 'embedded evaluators' with roughly employee-like access (p035). Then keep the caveat that nothing ties the gifts to the bill (p036)."
           },
           {
             "question": "notable",
-            "problem": "The reader does not learn that Saunders' money went through Rep. Sara Jacobs' leadership PAC, or that it totalled $581,000.",
-            "fix": "Add that the 166 contributions, $581,000 in total, were routed through PAC for Good, Jacobs' leadership PAC, which passed them on by check on November 16 (outlet:p011, p019)."
-          },
-          {
-            "question": "meaning",
-            "problem": "'Không nhận tiền' tells the reader Jacobs' PAC took no Anthropic-linked money, but it acted as the conduit.",
-            "fix": "Translate as 'không nhận khoản góp nào cho chính mình' from people at Anthropic, while the PAC forwarded the money (outlet:p019, p034)."
+            "problem": "PAC for Good is presented without saying whose it is, which hides the link to the bill's co-author. The size and character of the gifts are also thinned.",
+            "fix": "State that PAC for Good is the leadership PAC of Rep. Sara Jacobs (p019) and that her own campaign and PAC got no Anthropic gifts (p034). Add that the $7,000 was split $3,500 for the primary and $3,500 for the general election of 2028, the legal maximum, with $581,000 in total (p011)."
           },
           {
             "question": "what",
-            "problem": "The '50' in '74, 50 và 0' is never explained, and the $1,419,827 total is missing.",
-            "fix": "Say that 50 of the 74 had such gifts by Election Day (November 3, 2026), all 74 did by November 23, and the sum after refunds is $1,419,827 (outlet:p005-p007)."
+            "problem": "The before/after-election split and the total amount are missing, so the reader cannot see that a third of the members got their first gift after the vote.",
+            "fix": "Add that 50 of the 74 had gifts by Election Day on 3/11/2026 and all 74 by 23/11 (p005-p006), and that the total after refunds is $1,419,827 (p007)."
           },
           {
             "question": "notable",
-            "problem": "The comparison that frames the figure is missing.",
-            "fix": "Add that 67 new Democrats got gifts from people at the unnamed company in p029 (described in p033 as Alphabet, Google's parent), 62 from Microsoft staff, 60 from Meta staff and 35 from OpenAI staff, while Anthropic has about 5,300 employees to Alphabet's 204,000 (outlet:p028-p033)."
+            "problem": "The employee figures (5,300 vs 204,000) sit there without the comparison across companies they support, so the reader does not know why they are given. The Sept 30, 2026 date is also dropped.",
+            "fix": "Add the comparison: people naming Microsoft gave to 62 of the 74 new Democrats, Meta to 60 and OpenAI to 35 (p030-p032), against Anthropic's 74 (p028). Then give Anthropic's headcount of about 5,300 on 30/9/2026 per its prospectus, against Alphabet's about 204,000 (p033)."
+          },
+          {
+            "question": "meaning",
+            "problem": "The second channel of Anthropic-linked money, through a super PAC, is omitted.",
+            "fix": "Optionally note that Anthropic announced $40 million in total for Public First Action, which supplied almost all the outside money of Defending Our Values PAC. That PAC ran $758,575.50 in ads for John Cowan, but no filing traces Anthropic's dollars into those ads (p037)."
           }
         ],
         "writer_boats": [
@@ -345316,8 +345310,8 @@
         ],
         "scorer_boat": "claude",
         "scorer_provider": "claude-code",
-        "prose_sha256": "b8f28ba4d40aca7f5f7e7d01420d1e38ac94238716db56377a786cbffffd3990",
-        "scored_at": "2026-12-31T23:09:27.824617+00:00"
+        "prose_sha256": "d939d6e882c3ecc729645274e50dc17179136da9114eb09758bf8eab79071f21",
+        "scored_at": "2027-01-01T01:07:52.943921+00:00"
       },
       "writer_models": [
         "gpt-6-sol"
@@ -345723,6 +345717,57 @@
       "writer_models": [
         "gpt-6-sol"
       ]
+    },
+    {
+      "id": "1ccd002b76f4572a309a",
+      "decision": "publish",
+      "content_kind": "event_news",
+      "analysis_kind": null,
+      "round": "chief",
+      "reason": "checker rejected claims; incomplete checker support caps tier",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "claims",
+      "degradation_reasons": [
+        "checker rejected claims",
+        "incomplete checker support caps tier"
+      ],
+      "use_original_title": false,
+      "source_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "key_points": [
+        "The source says Artificial Analysis scored Grok 5 at 60, equal to Gemini 4 Neon.",
+        "The source reports that Grok 5 is a 1.8 trillion parameter looped transformer trained on 100 trillion tokens."
+      ],
+      "same_event_coverage_ids": [
+        "2c9b4f4c9a10dfde6ffb"
+      ],
+      "split_coverage_ids": [],
+      "subject": "Grok 5",
+      "video_labels": {
+        "video_hook": "launch",
+        "named_people": [],
+        "availability": "unknown",
+        "is_leak": false
+      }
+    },
+    {
+      "id": "47bc13f02e6a31c32f7d",
+      "decision": "hold",
+      "content_kind": "junk",
+      "analysis_kind": null,
+      "round": "editor",
+      "reason": "An Ask HN post seeking alternatives to Claude and describing one user's experience; it does not substantively report an event or provide a reported analysis.",
+      "importance_tier": "standard",
+      "tier_capped": true,
+      "summary": "none",
+      "degradation_reasons": [],
+      "use_original_title": true,
+      "source_url": "https://news.ycombinator.com/item?id=51139409",
+      "key_points": [],
+      "same_event_coverage_ids": [
+        "9889a5c379f38b16aa46"
+      ],
+      "split_coverage_ids": []
     }
   ]
 }
